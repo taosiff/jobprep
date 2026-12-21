@@ -1,0 +1,1374 @@
+{
+  "id": "math-buet-nondept-prev",
+  "subject": "math",
+  "partId": "buet-nondept-prev",
+  "title": "BUET Non-Dept Prev — Math & Analytical",
+  "subtitle": "BUET-held Engineering Job Exams Previous Math, Algebra, Arithmetic & Probability MCQs (86 MCQs)",
+  "examTakers": [
+    "BUET",
+    "GENERAL"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 52,
+  "tags": [
+    "BUET Non-Dept Prev",
+    "BUET",
+    "MATH"
+  ],
+  "notesMarkdown": "## BUET Non-Dept Prev — Math & Analytical\n\n- **Total Verified MCQs:** 86\n- **Source:** `Buet-Non-Dept-Mcq.pdf` (BUET-held Engineering Job Non-Departmental Exams)\n- **Included Exams:** BADC SAE 2022, BAPEX SAE 2023 (BUET), BDCCL SAE 2022 (BUET), BIWTA AE 2022 (BUET), BUET Non-Dept (Diagonal Set), CPGCBL SAE 2022 (BUET), CPGCBL AE 2022 Math (BUET), CPGCBL (Math), DESCO AE (20-05-2023), EGCB SAE (20-01-2023), EGCB (2023), ERLB AE (02-12-2022), DPDC AE (02-12-2022), RAJUK SAE (31-03-2023) ...\n\nUse **No-MCQ** to revise all 86 questions and answers directly, or click **MCQ** to practice.",
+  "mcqs": [
+    {
+      "id": "math-buet-nondept-prev-q1",
+      "question": "কোন সংখ্যাটি বৃহত্তম?",
+      "options": [
+        "০.১০০০",
+        "০.০১০০",
+        "০.০০১০",
+        "০.০০০১"
+      ],
+      "correctIndex": 0,
+      "explanation": "দশমিকের পর প্রথম অঙ্ক ১ হওয়ায় ০.১০০০ (= ০.১) বাকি সংখ্যাগুলোর চেয়ে বৃহত্তম।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BADC SAE 2022 • Q11"
+    },
+    {
+      "id": "math-buet-nondept-prev-q2",
+      "question": "a - 1/a = 3 হলে a² + 1/a² = ?",
+      "options": [
+        "11",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "a² + 1/a² = (a - 1/a)² + 2 = 3² + 2 = 9 + 2 = 11।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BADC SAE 2022 • Q12"
+    },
+    {
+      "id": "math-buet-nondept-prev-q3",
+      "question": "নিচের কোনটি মৌলিক সংখ্যা নয়?",
+      "options": [
+        "৩",
+        "১৩",
+        "৭",
+        "৯"
+      ],
+      "correctIndex": 3,
+      "explanation": "৯ = ৩ × ৩, তাই ৯ যৌগিক সংখ্যা (মৌলিক সংখ্যা নয়), অথচ ৩, ৭ ও ১৩ মৌলিক।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BADC SAE 2022 • Q13"
+    },
+    {
+      "id": "math-buet-nondept-prev-q4",
+      "question": "১৩¾% এর সমান-",
+      "options": [
+        "১১/৮০",
+        "১১/২০",
+        "১/৯",
+        "১/৮"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৩¾% = (৫৫/৪) ÷ ১০০ = ৫৫/৪০০ = ১১/৮০।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BADC SAE 2022 • Q14"
+    },
+    {
+      "id": "math-buet-nondept-prev-q5",
+      "question": "৫০ পয়সার ৫০ দিনের সুদ ৫০ পয়সা হলে দৈনিক সুদ কত?",
+      "options": [
+        "১ টাকা",
+        "০.১ টাকা",
+        "০.০১ টাকা",
+        "১০ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "৫০ দিনের সুদ ৫০ পয়সা হলে দৈনিক সুদ = ৫০/৫০ = ১ পয়সা = ০.০১ টাকা।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BADC SAE 2022 • Q15"
+    },
+    {
+      "id": "math-buet-nondept-prev-q6",
+      "question": "৫% লবণযুক্ত ৬ লিটারের একটি দ্রবণ থেকে ১ লিটার পানি বাষ্পীভূত করলে অবশিষ্ট দ্রবণে কত শতাংশ লবণ থাকবে?",
+      "options": [
+        "৩%",
+        "৪%",
+        "৫%",
+        "৬%"
+      ],
+      "correctIndex": 3,
+      "explanation": "লবণের পরিমাণ = ৬ × ৫% = ০.৩ লিটার; অবশিষ্ট ৫ লিটার দ্রবণে লবণের হার = (০.৩/৫) × ১০০% = ৬%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q21"
+    },
+    {
+      "id": "math-buet-nondept-prev-q7",
+      "question": "কোনো দ্রব্যের দাম ২০% বাড়ালে এবং ব্যবহার ২০% কমালে শতকরা কত হ্রাস/বৃদ্ধি হবে?",
+      "options": [
+        "৪% হ্রাস",
+        "৪% বৃদ্ধি",
+        "৫% হ্রাস",
+        "৫% বৃদ্ধি"
+      ],
+      "correctIndex": 0,
+      "explanation": "নিট পরিবর্তন = +২০ - ২০ + (২০ × (-২০))/১০০ = -৪%, অর্থাৎ ৪% হ্রাস পাবে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q22"
+    },
+    {
+      "id": "math-buet-nondept-prev-q8",
+      "question": "কোন আসলের প্রথম দুই বছর ৪ টাকা হারের সরল সুদে, পরবর্তী ৪ বছর ৬ টাকা হারে এবং ৬ বছরের পরের সময়ে ৮ টাকা হারে মুনাফা দেয়া হয়। ঐ আসলের ৯ বছরে ১১২০ টাকা মুনাফা হলে আসল কত টাকা?",
+      "options": [
+        "২০০০",
+        "৩০০০",
+        "১৫০০",
+        "২৫০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "মোট সুদের হার = (২×৪ + ৪×৬ + ৩×৮)% = ৫৬%; আসলের ৫৬% = ১১২০ টাকা হলে আসল = (১১২০ × ১০০)/৫৬ = ২০০০ টাকা।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q27"
+    },
+    {
+      "id": "math-buet-nondept-prev-q9",
+      "question": "একটি শ্রেণিতে ছাত্র-ছাত্রীর গড় বয়স ১৫.৮ বছর। ছাত্রদের গড় বয়স ১৬.৪ এবং ছাত্রীদের গড় বয়স ১৫.৪ হলে, ছাত্র এবং ছাত্রীর অনুপাত কত?",
+      "options": [
+        "১:২",
+        "২:৩",
+        "৩:৪",
+        "৩:৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "মিশ্রণ সূত্র অনুযায়ী ছাত্র : ছাত্রী = (১৫.৮ - ১৫.৪) : (১৬.৪ - ১৫.৮) = ০.৪ : ০.৬ = ২ : ৩।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q28"
+    },
+    {
+      "id": "math-buet-nondept-prev-q10",
+      "question": "এক প্যাকেট তাস থেকে যদি রুইতনের রাজা নিয়ে নেওয়া হয়, তাহলে পরবর্তীতে ঐ তাস থেকে একটি তাস নিলে তা হরতনের রাজা হওয়ার সম্ভাবনা কত?",
+      "options": [
+        "১/৫১",
+        "৩/১৫",
+        "১/৫২",
+        "১/১৭"
+      ],
+      "correctIndex": 0,
+      "explanation": "৫২টি তাস থেকে ১টি তুলে নেওয়ার পর অবশিষ্ট থাকে ৫১টি তাস, যার মধ্যে হরতনের রাজা ১টি; তাই সম্ভাবনা ১/৫১।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q35"
+    },
+    {
+      "id": "math-buet-nondept-prev-q11",
+      "question": "একটি ২৮০ মিটার লম্বা ট্রেন ঘণ্টায় ৬৩ কিলোমিটার বেগে চলে একটি খুঁটি অতিক্রম করলে ট্রেনের কত সময় লাগবে?",
+      "options": [
+        "১৩ সেকেন্ড",
+        "১৬ সেকেন্ড",
+        "১৭ সেকেন্ড",
+        "১৯ সেকেন্ড"
+      ],
+      "correctIndex": 1,
+      "explanation": "বেগ = ৬৩ × (৫/১৮) = ১৭.৫ মি/সে; সুতরাং খুঁটি অতিক্রম করতে সময় = ২৮০ / ১৭.৫ = ১৬ সেকেন্ড।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q37"
+    },
+    {
+      "id": "math-buet-nondept-prev-q12",
+      "question": "কোনো আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হলে আসল কত?",
+      "options": [
+        "৫০০০ টাকা",
+        "৬,৫০০ টাকা",
+        "৮,০০০ টাকা",
+        "৯,৫০০ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "পরবর্তী ৫ বছরের সুদ = ১২,০০০ - ১০,০০০ = ২,০০০ টাকা; সুতরাং আসল = ১০,০০০ - ২,০০০ = ৮,০০০ টাকা।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BDCCL SAE 2022 (BUET) • Q1"
+    },
+    {
+      "id": "math-buet-nondept-prev-q13",
+      "question": "১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা কত লাভ হবে?",
+      "options": [
+        "২২%",
+        "৩৬%",
+        "৩৩%",
+        "৪৪%"
+      ],
+      "correctIndex": 3,
+      "explanation": "১টির ক্রয়মূল্য = ১০০/১২ = ২৫/৩ টাকা ও বিক্রয়মূল্য = ১২ টাকা; লাভের হার = ((১২ - ২৫/৩) / (২৫/৩)) × ১০০% = ৪৪%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BDCCL SAE 2022 (BUET) • Q2"
+    },
+    {
+      "id": "math-buet-nondept-prev-q14",
+      "question": "একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজিতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী কত?",
+      "options": [
+        "২৩%",
+        "২৭%",
+        "২৮%",
+        "৩৩%"
+      ],
+      "correctIndex": 0,
+      "explanation": "কমপক্ষে এক বিষয়ে অকৃতকার্য = ৫২% + ৪২% - ১৭% = ৭৭%; সুতরাং উভয় বিষয়ে কৃতকার্য = ১০০% - ৭৭% = ২৩%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BDCCL SAE 2022 (BUET) • Q3"
+    },
+    {
+      "id": "math-buet-nondept-prev-q15",
+      "question": "কোনো আয়তাকার বস্তুর দৈর্ঘ্য ৬০% বৃদ্ধি পেলে প্রস্থ কত কমালে ক্ষেত্রফল একই থাকবে?",
+      "options": [
+        "২৫%",
+        "৩৭.৫%",
+        "৪৯.৫%",
+        "৬২.৫%"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রস্থ কমাতে হবে = (৬০ / (১০০ + ৬০)) × ১০০% = (৬০/১৬০) × ১০০% = ৩৭.৫%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BDCCL SAE 2022 (BUET) • Q4"
+    },
+    {
+      "id": "math-buet-nondept-prev-q16",
+      "question": "2³⁰ + 2³⁰ + 2³⁰ + 2³⁰ = কত?",
+      "options": [
+        "2¹²⁰",
+        "8³⁰",
+        "2³²",
+        "8¹²⁰"
+      ],
+      "correctIndex": 2,
+      "explanation": "2³⁰ + 2³⁰ + 2³⁰ + 2³⁰ = 4 × 2³⁰ = 2² × 2³⁰ = 2³²।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BDCCL SAE 2022 (BUET) • Q5"
+    },
+    {
+      "id": "math-buet-nondept-prev-q17",
+      "question": "2³⁰ + 2³⁰ + 2³⁰ + 2³⁰ = ?",
+      "options": [
+        "2¹²⁰",
+        "8³⁰",
+        "2³²",
+        "8¹²⁰"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adding 2³⁰ four times gives 4 × 2³⁰ = 2² × 2³⁰ = 2³².",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q24"
+    },
+    {
+      "id": "math-buet-nondept-prev-q18",
+      "question": "x + 1/x = 2 হলে, x² + 1/x² এর মান কত?",
+      "options": [
+        "২",
+        "৭",
+        "১১",
+        "৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "x² + 1/x² = (x + 1/x)² - 2 = 2² - 2 = 4 - 2 = 2।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q25"
+    },
+    {
+      "id": "math-buet-nondept-prev-q19",
+      "question": "If f(x) = (x + 2)/(x - 2) and x ≠ 2 then the highest value of f(x) is -",
+      "options": [
+        "f(1)",
+        "f(-1)",
+        "f(3)",
+        "f(-3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Evaluating each option: f(1) = -3, f(-1) = -1/3, f(3) = 5, and f(-3) = 1/5; thus f(3) = 5 is the highest.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q26"
+    },
+    {
+      "id": "math-buet-nondept-prev-q20",
+      "question": "If log_x(1/16) = -2, then x = ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "log_x(1/16) = -2 implies x⁻² = 1/16, so x² = 16 and x = 4 (since base x > 0).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q27"
+    },
+    {
+      "id": "math-buet-nondept-prev-q21",
+      "question": "A farmer has some hens and some cows. If the total number of animal heads is 40 and the total number of animal legs is 100, what is the number of cows?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "cannot be determined"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let c + h = 40 and 4c + 2h = 100; subtracting 2(c + h) = 80 gives 2c = 20, so c = 10 cows.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q28"
+    },
+    {
+      "id": "math-buet-nondept-prev-q22",
+      "question": "\"A+B\" means A is the son of B. \"A-B\" means A is the wife of B. Then what does P+R-Q mean?",
+      "options": [
+        "Q is the son of P",
+        "Q is the wife of P",
+        "Q is the father of P",
+        "Q is the brother of P"
+      ],
+      "correctIndex": 2,
+      "explanation": "P+R means P is the son of R, and R-Q means R is the wife of Q; therefore, Q is the father of P.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q3"
+    },
+    {
+      "id": "math-buet-nondept-prev-q23",
+      "question": "গাড়ির নম্বর প্লেট তৈরির জন্য ২টি অক্ষর (A-Z) থেকে এবং ২টি সংখ্যা (0-9) ব্যবহার করে (সংখ্যা ও বর্ণমালার পুনরাবৃত্তি এড়িয়ে) মোট কতটি নম্বর প্লেট তৈরি করা যাবে?",
+      "options": [
+        "৫৮৫০০",
+        "১৪৬২৫",
+        "৩৫৫০০",
+        "৫৩০০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "পুনরাবৃত্তি ছাড়া ২টি অক্ষর ও ২টি অঙ্ক সাজানোর উপায় = ২৬ × ২৫ × ১০ × ৯ = ৫৮,৫০০টি।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q5"
+    },
+    {
+      "id": "math-buet-nondept-prev-q24",
+      "question": "What is the sum of the squares of the first 20 natural numbers?",
+      "options": [
+        "12,245",
+        "44,100",
+        "1,900",
+        "2,870"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using n(n+1)(2n+1)/6 for n = 20: (20 × 21 × 41) / 6 = 2,870.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q9"
+    },
+    {
+      "id": "math-buet-nondept-prev-q25",
+      "question": "2 feet : 4 yards = ?",
+      "options": [
+        "1 : 8",
+        "1 : 7",
+        "1 : 6",
+        "1 : 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 1 yard = 3 feet, 4 yards = 12 feet; therefore 2 feet : 12 feet = 1 : 6.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q1"
+    },
+    {
+      "id": "math-buet-nondept-prev-q26",
+      "question": "একটি সমবাহু ত্রিভুজের প্রত্যেকটি কোণের পরিমাণ হবে-",
+      "options": [
+        "৯০°",
+        "৪৫°",
+        "৭৫°",
+        "৬০°"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমবাহু ত্রিভুজের তিনটি কোণ সমান, তাই প্রতিটি কোণ = ১৮০° / ৩ = ৬০°।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q2"
+    },
+    {
+      "id": "math-buet-nondept-prev-q27",
+      "question": "দুটি ঘণ্টা যথাক্রমে ৬ ঘণ্টা ও ৮ ঘণ্টা পর পর বাজলে কত সময় পর তারা একত্রে বাজবে?",
+      "options": [
+        "৫ ঘণ্টা",
+        "৮ ঘণ্টা",
+        "১২ ঘণ্টা",
+        "২৪ ঘণ্টা"
+      ],
+      "correctIndex": 3,
+      "explanation": "৬ ও ৮ এর ল.সা.গু = ২৪, তাই ঘণ্টা দুটি ২৪ ঘণ্টা পর একত্রে বাজবে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q3"
+    },
+    {
+      "id": "math-buet-nondept-prev-q28",
+      "question": "১২টি আম, ১৬টি লিচু এবং ২৪টি কলা সর্বোচ্চ কতজনের মধ্যে সমানভাবে ভাগ করে দেওয়া যাবে?",
+      "options": [
+        "২",
+        "৪",
+        "৩",
+        "৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "১২, ১৬ ও ২৪ এর গ.সা.গু = ৪, তাই সর্বোচ্চ ৪ জনের মধ্যে সমানভাবে ভাগ করা যাবে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q4"
+    },
+    {
+      "id": "math-buet-nondept-prev-q29",
+      "question": "এক ব্যক্তি এক সৈন্যকে জিজ্ঞেস করলেন সৈন্যদলে আপনারা মোট কতজন এসেছেন? সৈন্য উত্তর দিলেন, 'আছে যত, আসবে তত, তার অর্ধেক, তার সিকি, আপনাকে নিয়ে মোট একশত।' সেই সৈন্য দলে কতজন এসেছেন?",
+      "options": [
+        "৮",
+        "১৮",
+        "৩৬",
+        "১০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি সৈন্যসংখ্যা x; প্রশ্নমতে x + x + x/2 + x/4 + 1 = 100 ⇒ 11x/4 = 99 ⇒ x = ৩৬ জন।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q6"
+    },
+    {
+      "id": "math-buet-nondept-prev-q30",
+      "question": "x - y = 2 এবং x² - y² = 16 হলে, x এর মান কত?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "x + y = (x² - y²)/(x - y) = 16/2 = 8; x - y = 2 যোগ করে পাই 2x = 10 ⇒ x = 5।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q7"
+    },
+    {
+      "id": "math-buet-nondept-prev-q31",
+      "question": "যদি m ও n এর গড় ৫০ এবং p ও q এর গড় ৭০ হয়, তবে m, n, p, q এর গড় কত হবে?",
+      "options": [
+        "৫৫",
+        "৬০",
+        "৬৫",
+        "৭০"
+      ],
+      "correctIndex": 1,
+      "explanation": "m+n = ১০০ এবং p+q = ১৪০; সুতরাং চারটির গড় = (১০০ + ১৪০) / ৪ = ৬০।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL SAE 2022 (BUET) • Q8"
+    },
+    {
+      "id": "math-buet-nondept-prev-q32",
+      "question": "If the radius of a circle is increased by 10% then what is the percentage increase in the area?",
+      "options": [
+        "16%",
+        "21%",
+        "25%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area is proportional to r², so a 10% radius increase gives (1.1² - 1) × 100% = 21% area increase.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL AE 2022 Math (BUET) • Q1"
+    },
+    {
+      "id": "math-buet-nondept-prev-q33",
+      "question": "A train is 500 ft long and it has a speed of 500 ft/min. How long will it take to cross a bridge of 750 ft?",
+      "options": [
+        "2 minute",
+        "3 minute",
+        "2.5 minute",
+        "5 minute"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total distance to cross = 500 + 750 = 1250 ft; time = 1250 / 500 = 2.5 minutes.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL AE 2022 Math (BUET) • Q2"
+    },
+    {
+      "id": "math-buet-nondept-prev-q34",
+      "question": "A work is to be done by 15 labors working 44 hours in a week. 4 person become ill. How many hours will be needed in a week for the remaining workers to do it?",
+      "options": [
+        "60 hour",
+        "55 hour",
+        "50 hour",
+        "65 hour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total work = 15 × 44 = 660 labor-hours; with 11 remaining workers, hours needed = 660 / 11 = 60 hours.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL AE 2022 Math (BUET) • Q4"
+    },
+    {
+      "id": "math-buet-nondept-prev-q35",
+      "question": "A rectangular field's area is 200 m². The length is twice than the width. If 100 tk is needed to put fence around per meter, what is the total cost?",
+      "options": [
+        "6000 tk",
+        "5000 tk",
+        "5500 tk",
+        "7000 tk"
+      ],
+      "correctIndex": 0,
+      "explanation": "2w² = 200 ⇒ w = 10 m and l = 20 m; perimeter = 2(10 + 20) = 60 m, so cost = 60 × 100 = 6000 tk.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL AE 2022 Math (BUET) • Q5"
+    },
+    {
+      "id": "math-buet-nondept-prev-q36",
+      "question": "If the cost price of 10 shirts is equal to the selling price of 8 shirts. What is the profit margin?",
+      "options": [
+        "20%",
+        "25%",
+        "16%",
+        "75%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit percentage = ((10 - 8) / 8) × 100% = (2 / 8) × 100% = 25%.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL AE 2022 Math (BUET) • Q6"
+    },
+    {
+      "id": "math-buet-nondept-prev-q37",
+      "question": "A man goes to a place at 20 mph and returns at 30 mph. What is the average speed?",
+      "options": [
+        "20 mph",
+        "24 mph",
+        "26 mph",
+        "29 mph"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed for equal distances is 2xy/(x+y) = (2 × 20 × 30)/(20 + 30) = 1200/50 = 24 mph.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL (Math) • Q6"
+    },
+    {
+      "id": "math-buet-nondept-prev-q38",
+      "question": "Find the next term in the following series: 144, 81, 36, ....?",
+      "options": [
+        "9",
+        "3",
+        "12",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "The series consists of squares of decreasing multiples of 3: 12², 9², 6², so the next term is 3² = 9.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL (Math) • Q7"
+    },
+    {
+      "id": "math-buet-nondept-prev-q39",
+      "question": "If a + b = 5 and a - b = 3, then ab = ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using ab = [(a + b)² - (a - b)²]/4 = (5² - 3²)/4 = (25 - 9)/4 = 4.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL (Math) • Q8"
+    },
+    {
+      "id": "math-buet-nondept-prev-q40",
+      "question": "Circumference of a wheel is 8 ft. How many times does it have to turn to cross 1000m?",
+      "options": [
+        "410",
+        "300",
+        "500",
+        "337"
+      ],
+      "correctIndex": 0,
+      "explanation": "1000 meters is approximately 3280.84 feet, so the wheel makes 3280.84 / 8 ≈ 410 turns.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL (Math) • Q9"
+    },
+    {
+      "id": "math-buet-nondept-prev-q41",
+      "question": "If x:y = a:b, x = 6, y = 5 and a = 36, then b = ?",
+      "options": [
+        "30",
+        "43.2",
+        "40",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 6/5 = 36/b, solving for b gives b = (36 × 5)/6 = 30.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "CPGCBL (Math) • Q10"
+    },
+    {
+      "id": "math-buet-nondept-prev-q42",
+      "question": "কোন কুয়ার গভীরতা ১০ মিটার এবং ব্যাসার্ধ ১ মিটার হলে ঐ কুয়ার আয়তন কত?",
+      "options": [
+        "100π",
+        "10π",
+        "1000",
+        "π²"
+      ],
+      "correctIndex": 1,
+      "explanation": "সিলিন্ডার আকৃতির কুয়ার আয়তন V = πr²h = π × 1² × 10 = 10π ঘনমিটার।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q32"
+    },
+    {
+      "id": "math-buet-nondept-prev-q43",
+      "question": "১৮ ফুট উঁচু একটি খুঁটি এমনভাবে ভেঙে গেল যে, ভাঙা অংশটি বিচ্ছিন্ন না হয়ে ভূমির সঙ্গে ৩০° কোণে স্পর্শ করলো। খুঁটিটি মাটি থেকে কত ফুট উঁচুতে ভেঙে গিয়েছিল?",
+      "options": [
+        "১২ ফুট",
+        "৯ ফুট",
+        "৬ ফুট",
+        "৩ ফুট"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি মাটি থেকে x ফুট উঁচুতে ভাঙলে অতিভুজ (18 - x), সুতরাং sin 30° = x/(18 - x) => 1/2 = x/(18 - x) => x = 6 ফুট।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q33"
+    },
+    {
+      "id": "math-buet-nondept-prev-q44",
+      "question": "A problem is given to three students whose chances of solving it are 1/2, 1/3, and 1/4 respectively. What is the probability that the problem will be solved?",
+      "options": [
+        "1/4",
+        "2/3",
+        "1/2",
+        "3/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Probability that none solves it is (1 - 1/2)(1 - 1/3)(1 - 1/4) = 1/4, so the probability it is solved is 1 - 1/4 = 3/4.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q34"
+    },
+    {
+      "id": "math-buet-nondept-prev-q45",
+      "question": "A train moves past a telegraph post and a bridge 264 m long in 8 seconds and 20 seconds respectively. What is the speed of the train?",
+      "options": [
+        "78.4",
+        "79.2",
+        "64",
+        "81.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "The train travels 264 m in (20 - 8) = 12 s, giving a speed of 264/12 = 22 m/s = 22 × 18/5 = 79.2 km/h.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q35"
+    },
+    {
+      "id": "math-buet-nondept-prev-q46",
+      "question": "a, b, c ক্রমিক সমানুপাতিক হলে নিচের কোনটি সঠিক?",
+      "options": [
+        "a² = b",
+        "b² = ac",
+        "ab = bc",
+        "a = b = c"
+      ],
+      "correctIndex": 1,
+      "explanation": "a, b, c ক্রমিক সমানুপাতিক হলে a/b = b/c হয়, অর্থাৎ b² = ac।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q36"
+    },
+    {
+      "id": "math-buet-nondept-prev-q47",
+      "question": "একটি বর্গের বাহুর দৈর্ঘ্য তিনগুণ করলে এর ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+      "options": [
+        "৩ গুণ",
+        "৬ গুণ",
+        "৮ গুণ",
+        "৯ গুণ"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাহুর দৈর্ঘ্য ৩ গুণ করলে ক্ষেত্রফল (3a)² = 9a² অর্থাৎ ৯ গুণ হয়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q37"
+    },
+    {
+      "id": "math-buet-nondept-prev-q48",
+      "question": "নিচের ধারাটির সাধারণ অন্তর কোনটি? log2 + log4 + log8 + ...........",
+      "options": [
+        "2",
+        "4",
+        "log2",
+        "2log2"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধারাটি হলো log2 + 2log2 + 3log2 + ..., সুতরাং এর সাধারণ অন্তর 2log2 - log2 = log2।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q15"
+    },
+    {
+      "id": "math-buet-nondept-prev-q49",
+      "question": "p, q, r তিনটি ক্রমিক সমানুপাতিক হলে p,q,r এর মধ্যে সম্পর্ক হলো-",
+      "options": [
+        "p² = qr",
+        "q² = pr",
+        "pq = pr",
+        "p = q = r"
+      ],
+      "correctIndex": 1,
+      "explanation": "p, q, r ক্রমিক সমানুপাতিক হলে p/q = q/r হয়, অর্থাৎ q² = pr।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q16"
+    },
+    {
+      "id": "math-buet-nondept-prev-q50",
+      "question": "5, 3, 7, 8 সেটের মধ্যমা কত?",
+      "options": [
+        "3",
+        "7",
+        "6",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "মানের ক্রমানুসারে সাজালে 3, 5, 7, 8 হয়; মধ্যবর্তী দুটি সংখ্যার গড় (5 + 7) / 2 = 6।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "EGCB (2023) • Q32"
+    },
+    {
+      "id": "math-buet-nondept-prev-q51",
+      "question": "একটি বৃত্তের ব্যাস ২ মিটার হলে বৃত্তের অভ্যন্তরে অবস্থিত সবচেয়ে বড় বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+      "options": [
+        "1 m²",
+        "2 m²",
+        "4 m²",
+        "√2 m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "বৃত্তের ব্যাসই অন্তর্লিখিত বর্গের কর্ণ (d = 2 m), তাই বর্গক্ষেত্রের ক্ষেত্রফল = d² / 2 = 4 / 2 = 2 m²।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "EGCB (2023) • Q45"
+    },
+    {
+      "id": "math-buet-nondept-prev-q52",
+      "question": "If log₄ x = 12, then log₂ (x/4) = ?",
+      "options": [
+        "11",
+        "22",
+        "44",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since log₄ x = 12, x = 4¹² = 2²⁴, so log₂ (x/4) = log₂ (2²⁴ / 2²) = log₂ (2²²) = 22.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q9"
+    },
+    {
+      "id": "math-buet-nondept-prev-q53",
+      "question": "√5 percent of 5√5 = ?",
+      "options": [
+        "0.05",
+        "0.25",
+        "0.5",
+        "2.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "(√5 / 100) × 5√5 = (5 × 5) / 100 = 25 / 100 = 0.25.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q10"
+    },
+    {
+      "id": "math-buet-nondept-prev-q54",
+      "question": "If 2x + 2y = 7z, then what is the average of x, y and z?",
+      "options": [
+        "1.5z",
+        "3z",
+        "2z + 1",
+        "z/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since x + y = 3.5z, the average of x, y, and z is (x + y + z) / 3 = (3.5z + z) / 3 = 4.5z / 3 = 1.5z.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "DPDC AE (02-12-2022) • Q11"
+    },
+    {
+      "id": "math-buet-nondept-prev-q55",
+      "question": "x + 1/x = 3 হলে, x³ + 1/x³ এর মান কত?",
+      "options": [
+        "12",
+        "18",
+        "21",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 3³ − 3(3) = 27 − 9 = 18।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q11"
+    },
+    {
+      "id": "math-buet-nondept-prev-q56",
+      "question": "একজন ব্যবসায়ী ১০০ টাকায় ১২টি কলা ক্রয় করে এবং ১০টি কলা ১২০ টাকায় বিক্রয় করে। ব্যবসায়ীর মুনাফা কত?",
+      "options": [
+        "৪০%",
+        "৪৪%",
+        "৪৬%",
+        "৪৮%"
+      ],
+      "correctIndex": 1,
+      "explanation": "১টি কলার ক্রয়মূল্য ১০০/১২ টাকা এবং বিক্রয়মূল্য ১২ টাকা; শতকরা লাভ = ((১২ − ১০০/১২) / (১০০/১২)) × ১০০% = ৪৪%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q12"
+    },
+    {
+      "id": "math-buet-nondept-prev-q57",
+      "question": "৫% লবণযুক্ত ৬ লিটারের একটি দ্রবণ থেকে ১ লিটার পানি বাষ্পীভূত করলে অবশিষ্ট দ্রবণে কত শতাংশ লবণ থাকবে?",
+      "options": [
+        "৪%",
+        "৩%",
+        "৬%",
+        "৫%"
+      ],
+      "correctIndex": 2,
+      "explanation": "লবণের পরিমাণ = ৬ এর ৫% = ০.৩ লিটার; ১ লিটার পানি কমলে দ্রবণ হয় ৫ লিটার, তাই লবণের হার = (০.৩ / ৫) × ১০০% = ৬%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q13"
+    },
+    {
+      "id": "math-buet-nondept-prev-q58",
+      "question": "কোন দ্রব্যের মূল্য ২০% কমলো কিন্তু দ্রব্যের ব্যবহার ২০% বৃদ্ধি পেল। এতে দ্রব্যের ব্যয় শতকরা কত বাড়লো বা কমলো?",
+      "options": [
+        "৪% কমলো",
+        "৪% বাড়লো",
+        "৫% কমলো",
+        "৫% বাড়লো"
+      ],
+      "correctIndex": 0,
+      "explanation": "নিট পরিবর্তন = −২০ + ২০ + (−২০ × ২০)/১০০ = −৪%, অর্থাৎ ব্যয় ৪% কমলো।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q14"
+    },
+    {
+      "id": "math-buet-nondept-prev-q59",
+      "question": "২৮০ মি. দৈর্ঘ্যের একটি চলন্ত ট্রেন ঘন্টায় ৬০ কি.মি. বেগে একটি ল্যাম্পপোস্ট অতিক্রম করতে কত সময় লাগবে?",
+      "options": [
+        "১৬.৮ সে.",
+        "১৬ সে.",
+        "১২ সে.",
+        "২০ সে."
+      ],
+      "correctIndex": 0,
+      "explanation": "বেগ = ৬০ × (৫/১৮) = ৫০/৩ মি./সে.; সময় = ২৮০ / (৫০/৩) = ৮৪০ / ৫০ = ১৬.৮ সেকেন্ড।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q15"
+    },
+    {
+      "id": "math-buet-nondept-prev-q60",
+      "question": "একজন ফল বিক্রেতা ৩০% কমলা বিক্রি করল এবং তার নিকট আরো ৬৩০ টি কমলা আছে। সে সর্বমোট কয়টি কমলা কিনেছিল?",
+      "options": [
+        "৩০০",
+        "৭০০",
+        "৯০০",
+        "১০০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাকি ৭০% = ৬৩০টি কমলা হলে মোট কমলা = (৬৩০ × ১০০) / ৭০ = ৯০০টি।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q11"
+    },
+    {
+      "id": "math-buet-nondept-prev-q61",
+      "question": "ধানে চাল ও তুষের অনুপাত ৮:২ হলে এতে কি পরিমাণ চাল আছে?",
+      "options": [
+        "৮০%",
+        "৮৫%",
+        "৯০%",
+        "৭০%"
+      ],
+      "correctIndex": 0,
+      "explanation": "মোট অনুপাত = ৮ + ২ = ১০; তাই চালের শতকরা পরিমাণ = (৮ / ১০) × ১০০% = ৮০%।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q12"
+    },
+    {
+      "id": "math-buet-nondept-prev-q62",
+      "question": "x² + y² = 8 এবং xy = 11 হলে (x + y)² = ?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x + y)² = x² + y² + 2xy = 8 + 2(11) = 8 + 22 = 30।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q13"
+    },
+    {
+      "id": "math-buet-nondept-prev-q63",
+      "question": "x² + 6x - 16 এর উৎপাদক বিশ্লেষণ",
+      "options": [
+        "(x+3)(x-5)",
+        "(x-4)(x+5)",
+        "(x+2)(x-8)",
+        "(x-2)(x+8)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x² + 8x − 2x − 16 = x(x + 8) − 2(x + 8) = (x − 2)(x + 8)।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q14"
+    },
+    {
+      "id": "math-buet-nondept-prev-q64",
+      "question": "একটি গাড়ীর চাকার পরিধি ৫ মিটার। ১.৫ কিঃ মিঃ পথ যেতে চাকাটি কতবার ঘুরবে?",
+      "options": [
+        "২০০",
+        "২৫০",
+        "৩০০",
+        "৩৫০"
+      ],
+      "correctIndex": 2,
+      "explanation": "১.৫ কি.মি. = ১৫০০ মিটার; চাকা ঘুরবে = ১৫০০ / ৫ = ৩০০ বার।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q15"
+    },
+    {
+      "id": "math-buet-nondept-prev-q65",
+      "question": "১, ৪, ৯, ১৬, ___, ৩৬, ৪৯ শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": [
+        "২২",
+        "২৩",
+        "২৪",
+        "২৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধারাটি স্বাভাবিক সংখ্যার বর্গ (১², ২², ৩², ৪², ৫², ৬², ৭²), তাই শূন্যস্থানে ৫² = ২৫ বসবে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q20"
+    },
+    {
+      "id": "math-buet-nondept-prev-q66",
+      "question": "শুভ একটি নির্দিষ্ট স্থান হতে যাত্রা শুরু করে পশ্চিম দিকে ২২ মিটার হাঁটল। সে বামে ঘুরে ২০ মিটার হাঁটল। আবার বামে ২২ মিটার হাঁটার পর পুনরায় ডানে ঘুরে ১২ মিটার হাঁটল। যাত্রাস্থান থেকে শুভ এখন কোন দিকে কত মিটার দূরে আছে?",
+      "options": [
+        "৩২ মিটার দক্ষিণে",
+        "৮ মিটার উত্তরে",
+        "৩২ মিটার উত্তরে",
+        "৮ মিটার দক্ষিণে"
+      ],
+      "correctIndex": 0,
+      "explanation": "পশ্চিমে ২২ মি., তারপর দক্ষিণে ২০ মি., পূর্বে ২২ মি. (পূর্ব-পশ্চিম শূন্য) এবং শেষে দক্ষিণে ১২ মি. হাঁটায় মোট ২০ + ১২ = ৩২ মিটার দক্ষিণে আছে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q21"
+    },
+    {
+      "id": "math-buet-nondept-prev-q67",
+      "question": "একটি আয়তক্ষেত্রের ক্ষেত্রফল ২০০০ বর্গমিটার। যদি এর দৈর্ঘ্য ১০ মিটার কম হতো তাহলে এটি একটি বর্গক্ষেত্র হতো। আয়তক্ষেত্রটির দৈর্ঘ্য কত মিটার?",
+      "options": [
+        "৬০",
+        "৫৫",
+        "৫০",
+        "৪৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "দৈর্ঘ্য x হলে প্রস্থ x − ১০; x(x − ১০) = ২০০০ সমীকরণ সমাধান করলে x = ৫০ মিটার পাওয়া যায়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q16"
+    },
+    {
+      "id": "math-buet-nondept-prev-q68",
+      "question": "১৬ জন লোকের ১ সপ্তাহে ৫৬ কেজি চাল লাগে। ২৪ জন লোকের ৬ সপ্তাহে কত কেজি চাল লাগবে?",
+      "options": [
+        "৫০৪",
+        "৫০৬",
+        "৫০৮",
+        "কোনটি নয়"
+      ],
+      "correctIndex": 0,
+      "explanation": "১ জন লোকের ১ সপ্তাহে লাগে ৫৬/১৬ = ৩.৫ কেজি; ২৪ জনের ৬ সপ্তাহে লাগবে ২৪ × ৬ × ৩.৫ = ৫০৪ কেজি।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q17"
+    },
+    {
+      "id": "math-buet-nondept-prev-q69",
+      "question": "দুইটি সংখ্যার সমষ্টি ৪৭ এবং তাদের অন্তর ৭ হলে সংখ্যা দুইটির গুণফল কত?",
+      "options": [
+        "৫৩০",
+        "৫৪০",
+        "৫৫০",
+        "৫৬০"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংখ্যা দুটি (৪৭+৭)/২ = ২৭ এবং (৪৭−৭)/২ = ২০; তাদের গুণফল = ২৭ × ২০ = ৫৪০।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q18"
+    },
+    {
+      "id": "math-buet-nondept-prev-q70",
+      "question": "বৃত্তের পরিধি ও ব্যাসের অনুপাত-",
+      "options": [
+        "৩.১৪১৬",
+        "২২/৭",
+        "pi(π)",
+        "সব কয়টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "বৃত্তের পরিধি ও ব্যাসের অনুপাত একটি ধ্রুবক π (pi), যার আসন্ন মান ৩.১৪১৬ বা ২২/৭।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "BREB Sub-Assistant Engineer (09-09-2022) • Q46"
+    },
+    {
+      "id": "math-buet-nondept-prev-q71",
+      "question": "সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ৬ মিটার হলে, ত্রিভুজটির ক্ষেত্রফল হবে-",
+      "options": [
+        "৬√৩",
+        "৯√৩",
+        "১৬√৩",
+        "১২√৩"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3/4) × বাহু² = (√3/4) × 6² = 9√3 বর্গমিটার।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q1"
+    },
+    {
+      "id": "math-buet-nondept-prev-q72",
+      "question": "tan(3A) = √3 হলে, A এর মান কত ডিগ্রী?",
+      "options": [
+        "45",
+        "30",
+        "20",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "tan(3A) = √3 = tan(60°) হওয়ায় 3A = 60°, সুতরাং A = 20°।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q2"
+    },
+    {
+      "id": "math-buet-nondept-prev-q73",
+      "question": "নিচের ধারাটির সাধারণ অন্তর কোনটি? log2 + log4 + log8 + .........",
+      "options": [
+        "2",
+        "4",
+        "log2",
+        "2log2"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমান্তর ধারাটির সাধারণ অন্তর = দ্বিতীয় পদ − প্রথম পদ = log4 − log2 = log(4/2) = log2।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q3"
+    },
+    {
+      "id": "math-buet-nondept-prev-q74",
+      "question": "একটি আয়তকার ক্ষেত্রের প্রস্থ ও উচ্চতা সমান। দৈর্ঘ্য প্রস্থের দ্বিগুণ। যদি সেখানে ১৬,২০০ লিটার পানি থাকে, তাহলে আয়তকার ক্ষেত্রের দৈর্ঘ্য কত?",
+      "options": [
+        "৩.২ মিটার",
+        "৩ মিটার",
+        "৪.০২ মিটার",
+        "৪.২ মিটার"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৬,২০০ লিটার = ১৬.২ ঘনমিটার; প্রস্থ = উচ্চতা = x এবং দৈর্ঘ্য = 2x হলে 2x³ = 16.2 ⇒ x ≈ 2.01 মিটার, তাই দৈর্ঘ্য 2x ≈ ৪.০২ মিটার।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q4"
+    },
+    {
+      "id": "math-buet-nondept-prev-q75",
+      "question": "ব্যাটসম্যান থেকে বাউন্ডারির দূরত্ব 40 মিটার হলে, সর্বনিম্ন কত বেগে বলকে আঘাত করলে বাউন্ডারি অতিক্রম (ছক্কা হবে) করবে?",
+      "options": [
+        "28 m/s",
+        "20 m/s",
+        "22 m/s",
+        "18 m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "সর্বোচ্চ অনুভূমিক পাল্লা R_max = v²/g সূত্রে R = 40 m ও g = 10 m/s² ধরলে v = √(40 × 10) = 20 m/s।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q5"
+    },
+    {
+      "id": "math-buet-nondept-prev-q76",
+      "question": "অবনতি কোণের মান কত ডিগ্রি হলে একটি খুঁটির দৈর্ঘ্য ও ছায়ার দৈর্ঘ্য সমান হবে?",
+      "options": [
+        "৩০",
+        "৬০",
+        "৪৫",
+        "৯০"
+      ],
+      "correctIndex": 2,
+      "explanation": "খুঁটির দৈর্ঘ্য ও ছায়ার দৈর্ঘ্য সমান হলে tanθ = 1 হয়, অর্থাৎ কোণ θ = ৪৫°।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q6"
+    },
+    {
+      "id": "math-buet-nondept-prev-q77",
+      "question": "স্রোতের অনুকূলে ৩০ কি.মি. যেতে ৩ ঘন্টা লাগে ও একই দূরত্বে প্রতিকূলে ফিরে আসতে ৫ ঘন্টা সময় লাগে। স্রোতের বেগ কত?",
+      "options": [
+        "২ কি.মি./ঘন্টা",
+        "৪ কি.মি./ঘন্টা",
+        "৫ কি.মি./ঘন্টা",
+        "১০ কি.মি./ঘন্টা"
+      ],
+      "correctIndex": 0,
+      "explanation": "অনুকূলে বেগ = 30/3 = 10 কি.মি./ঘন্টা ও প্রতিকূলে বেগ = 30/5 = 6 কি.মি./ঘন্টা; সুতরাং স্রোতের বেগ = (10 − 6)/2 = ২ কি.মি./ঘন্টা।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q7"
+    },
+    {
+      "id": "math-buet-nondept-prev-q78",
+      "question": "a,b,c তিনটি ক্রমিক সমানুপাতিক হলে নিচের কোনটি সঠিক?",
+      "options": [
+        "a² = bc",
+        "b² = ac",
+        "ab = ac",
+        "a = b = c"
+      ],
+      "correctIndex": 1,
+      "explanation": "a, b, c ক্রমিক সমানুপাতিক হলে a/b = b/c হয়, যা থেকে b² = ac পাওয়া যায়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q8"
+    },
+    {
+      "id": "math-buet-nondept-prev-q79",
+      "question": "A হচ্ছে B এর 3/2 অংশ, আবার C এর 2/3 অংশ। তাহলে C, B এর কত অংশ?",
+      "options": [
+        "9/4",
+        "4/9",
+        "5/4",
+        "11/9"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = (3/2)B এবং A = (2/3)C হওয়ায় (2/3)C = (3/2)B ⇒ C = (9/4)B।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) [MATH Part] • Q9"
+    },
+    {
+      "id": "math-buet-nondept-prev-q80",
+      "question": "What is the numerical value of the following infinite series? 1 + (1/2) + (1/2)² + (1/2)³ + (1/2)⁴ + ........",
+      "options": [
+        "3",
+        "infinity",
+        "1.98",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথম পদ a = 1 এবং সাধারণ অনুপাত r = 1/2 বিশিষ্ট অসীম গুণোত্তর ধারাটির সমষ্টি S = a/(1 − r) = 1/(1 − 1/2) = 2।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q1"
+    },
+    {
+      "id": "math-buet-nondept-prev-q81",
+      "question": "With reference to a 2-dimensional coordinate system, the vertices of a uniform and thin triangular plate are given by (0,0), (1,4) and (-7,8) points. The centroid of the plate is",
+      "options": [
+        "(-2, 4)",
+        "(2, -4)",
+        "(-3, 6)",
+        "none of the above"
+      ],
+      "correctIndex": 0,
+      "explanation": "ত্রিভুজটির ভরকেন্দ্রের স্থানাঙ্ক = ((0 + 1 − 7)/3, (0 + 4 + 8)/3) = (−2, 4)।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q2"
+    },
+    {
+      "id": "math-buet-nondept-prev-q82",
+      "question": "Given, x is a real number. What is the minimum value of x² - 4x + 5?",
+      "options": [
+        "2",
+        "1",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² − 4x + 5 = (x − 2)² + 1; যেহেতু যেকোনো বাস্তব সংখ্যার জন্য (x − 2)² ≥ 0, তাই রাশিটির সর্বনিম্ন মান 1।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q3"
+    },
+    {
+      "id": "math-buet-nondept-prev-q83",
+      "question": "What is the 4th number of the series 2, 18, 50, ___",
+      "options": [
+        "94",
+        "66",
+        "98",
+        "none"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধারাটির পদগুলো 2×1² = 2, 2×3² = 18, 2×5² = 50 নিয়ম মেনে চলে, তাই চতুর্থ পদ হবে 2×7² = 98।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q16"
+    },
+    {
+      "id": "math-buet-nondept-prev-q84",
+      "question": "If a square is inscribed in a circle of 2m diameter, what will be the area of square?",
+      "options": [
+        "2",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "বৃত্তের ব্যাস ২ মিটার হওয়ায় অন্তর্লিখিত বর্গের কর্ণ d = 2 মিটার, সুতরাং বর্গের ক্ষেত্রফল = d²/2 = 2²/2 = 2 বর্গমিটার।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q17"
+    },
+    {
+      "id": "math-buet-nondept-prev-q85",
+      "question": "Aditya walked 15m towards south, took a right turned and walked 3m. He took a right turn again and walked 15m before stopping. Which direction did Aditya face after stopping?",
+      "options": [
+        "West",
+        "South",
+        "East",
+        "North"
+      ],
+      "correctIndex": 3,
+      "explanation": "দক্ষিণ দিকে গিয়ে পরপর দুবার ডানে ঘোরার ফলে আদিত্য বিপরীত দিক অর্থাৎ উত্তর (North) দিকে মুখ করে থামবে।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q18"
+    },
+    {
+      "id": "math-buet-nondept-prev-q86",
+      "question": "A to B, \"Yesterday I met the only brother of the daughter of my grand mother\". Whom did A meet?",
+      "options": [
+        "Cousin",
+        "Brother",
+        "Nephew",
+        "Father"
+      ],
+      "correctIndex": 3,
+      "explanation": "দাদির মেয়ের (ফুফুর) একমাত্র ভাই হলেন A-এর বাবা (Father)।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (MATH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q19"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "math-buet-nondept-prev-fc1",
+      "front": "কোন সংখ্যাটি বৃহত্তম?",
+      "back": "Ans: ০.১০০০ — দশমিকের পর প্রথম অঙ্ক ১ হওয়ায় ০.১০০০ (= ০.১) বাকি সংখ্যাগুলোর চেয়ে বৃহত্তম।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc2",
+      "front": "a - 1/a = 3 হলে a² + 1/a² = ?",
+      "back": "Ans: 11 — a² + 1/a² = (a - 1/a)² + 2 = 3² + 2 = 9 + 2 = 11।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc3",
+      "front": "নিচের কোনটি মৌলিক সংখ্যা নয়?",
+      "back": "Ans: ৯ — ৯ = ৩ × ৩, তাই ৯ যৌগিক সংখ্যা (মৌলিক সংখ্যা নয়), অথচ ৩, ৭ ও ১৩ মৌলিক।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc4",
+      "front": "১৩¾% এর সমান-",
+      "back": "Ans: ১১/৮০ — ১৩¾% = (৫৫/৪) ÷ ১০০ = ৫৫/৪০০ = ১১/৮০।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc5",
+      "front": "৫০ পয়সার ৫০ দিনের সুদ ৫০ পয়সা হলে দৈনিক সুদ কত?",
+      "back": "Ans: ০.০১ টাকা — ৫০ দিনের সুদ ৫০ পয়সা হলে দৈনিক সুদ = ৫০/৫০ = ১ পয়সা = ০.০১ টাকা।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc6",
+      "front": "৫% লবণযুক্ত ৬ লিটারের একটি দ্রবণ থেকে ১ লিটার পানি বাষ্পীভূত করলে অবশিষ্ট দ্রবণে কত শতাংশ লবণ থাকবে?",
+      "back": "Ans: ৬% — লবণের পরিমাণ = ৬ × ৫% = ০.৩ লিটার; অবশিষ্ট ৫ লিটার দ্রবণে লবণের হার = (০.৩/৫) × ১০০% = ৬%।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc7",
+      "front": "কোনো দ্রব্যের দাম ২০% বাড়ালে এবং ব্যবহার ২০% কমালে শতকরা কত হ্রাস/বৃদ্ধি হবে?",
+      "back": "Ans: ৪% হ্রাস — নিট পরিবর্তন = +২০ - ২০ + (২০ × (-২০))/১০০ = -৪%, অর্থাৎ ৪% হ্রাস পাবে।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc8",
+      "front": "কোন আসলের প্রথম দুই বছর ৪ টাকা হারের সরল সুদে, পরবর্তী ৪ বছর ৬ টাকা হারে এবং ৬ বছরের পরের সময়ে ৮ টাকা হারে মুনাফা দেয়া হয়। ঐ আসলের ৯ বছরে ১১২০ টাকা মুনাফা হলে আসল কত টাকা?",
+      "back": "Ans: ২০০০ — মোট সুদের হার = (২×৪ + ৪×৬ + ৩×৮)% = ৫৬%; আসলের ৫৬% = ১১২০ টাকা হলে আসল = (১১২০ × ১০০)/৫৬ = ২০০০ টাকা।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc9",
+      "front": "একটি শ্রেণিতে ছাত্র-ছাত্রীর গড় বয়স ১৫.৮ বছর। ছাত্রদের গড় বয়স ১৬.৪ এবং ছাত্রীদের গড় বয়স ১৫.৪ হলে, ছাত্র এবং ছাত্রীর অনুপাত কত?",
+      "back": "Ans: ২:৩ — মিশ্রণ সূত্র অনুযায়ী ছাত্র : ছাত্রী = (১৫.৮ - ১৫.৪) : (১৬.৪ - ১৫.৮) = ০.৪ : ০.৬ = ২ : ৩।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc10",
+      "front": "এক প্যাকেট তাস থেকে যদি রুইতনের রাজা নিয়ে নেওয়া হয়, তাহলে পরবর্তীতে ঐ তাস থেকে একটি তাস নিলে তা হরতনের রাজা হওয়ার সম্ভাবনা কত?",
+      "back": "Ans: ১/৫১ — ৫২টি তাস থেকে ১টি তুলে নেওয়ার পর অবশিষ্ট থাকে ৫১টি তাস, যার মধ্যে হরতনের রাজা ১টি; তাই সম্ভাবনা ১/৫১।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc11",
+      "front": "একটি ২৮০ মিটার লম্বা ট্রেন ঘণ্টায় ৬৩ কিলোমিটার বেগে চলে একটি খুঁটি অতিক্রম করলে ট্রেনের কত সময় লাগবে?",
+      "back": "Ans: ১৬ সেকেন্ড — বেগ = ৬৩ × (৫/১৮) = ১৭.৫ মি/সে; সুতরাং খুঁটি অতিক্রম করতে সময় = ২৮০ / ১৭.৫ = ১৬ সেকেন্ড।"
+    },
+    {
+      "id": "math-buet-nondept-prev-fc12",
+      "front": "কোনো আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হলে আসল কত?",
+      "back": "Ans: ৮,০০০ টাকা — পরবর্তী ৫ বছরের সুদ = ১২,০০০ - ১০,০০০ = ২,০০০ টাকা; সুতরাং আসল = ১০,০০০ - ২,০০০ = ৮,০০০ টাকা।"
+    }
+  ]
+}

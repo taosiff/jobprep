@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-41-50",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 05: Words 41–50 (Alacrity → Ambiguous)",
+  "subtitle": "Set 05 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 05 (Words 41–50)",
+  "summaryPoints": [
+    "41. Alacrity (noun) — Cheerful readiness, brisk enthusiasm, and [Lightning Eagerness]",
+    "42. Allege (verb) — To claim or assert that something is true— [Unproven Claim]",
+    "43. Alleviate (verb) — To ease, lighten, or make pain, stress, or a [Instant Relief]",
+    "44. Allocate (verb) — To divide up, assign, or set aside specific [Smart Budgeter]",
+    "45. Alloy (noun / verb) — (n.) A combination or mixture of two or more [Fused Power]",
+    "46. Allusion (noun) — An indirect reference or subtle nod to a famous [Winking Book Hint]",
+    "47. Aloof (adj.) — Distant, detached, and uninvolved—standing [Iceberg Cool Distance]",
+    "48. Altruism (noun) — Unselfish concern and genuine devotion to [Golden-Heart Selflessness]",
+    "49. Ambience (noun) — The mood, atmosphere, or surrounding char- [Cozy Fairy-Light Vibe]",
+    "50. Ambiguous (adj.) — Unclear in meaning, confusing, or open to [Double-Arrow Foggy Sign]"
+  ],
+  "quickFormulasOrRules": [
+    "Alacrity (Lightning Eagerness) vs Allege (Unproven Claim)",
+    "Allocate (Smart Budgeter) vs Alloy (Fused Power)",
+    "Altruism (Golden-Heart Selflessness) vs Ambiguous (Double-Arrow Foggy Sign)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws05-41",
+      "front": "Alacrity (noun)",
+      "back": "Cheerful readiness, brisk enthusiasm, and",
+      "mnemonic": "Lightning Eagerness — Latin “ALACER” (“lively,",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-42",
+      "front": "Allege (verb)",
+      "back": "To claim or assert that something is true—",
+      "mnemonic": "Unproven Claim — Sounds like “A-LEDGE”! →An",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-43",
+      "front": "Alleviate (verb)",
+      "back": "To ease, lighten, or make pain, stress, or a",
+      "mnemonic": "Instant Relief — “AD-” (to) + “LEVIS” (light in",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-44",
+      "front": "Allocate (verb)",
+      "back": "To divide up, assign, or set aside specific",
+      "mnemonic": "Smart Budgeter — “AD-” (to) + “LOCARE” (to",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-45",
+      "front": "Alloy (noun / verb)",
+      "back": "(n.) A combination or mixture of two or more",
+      "mnemonic": "Fused Power — Latin “ALLIGARE” (“to bind",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-46",
+      "front": "Allusion (noun)",
+      "back": "An indirect reference or subtle nod to a famous",
+      "mnemonic": "Winking Book Hint — From Latin ad- (toward) + ludere (to",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-47",
+      "front": "Aloof (adj.)",
+      "back": "Distant, detached, and uninvolved—standing",
+      "mnemonic": "Iceberg Cool Distance — Originally a sailing term: a- + loof",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-48",
+      "front": "Altruism (noun)",
+      "back": "Unselfish concern and genuine devotion to",
+      "mnemonic": "Golden-Heart Selflessness — From Latin alter (meaning “other”—",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-49",
+      "front": "Ambience (noun)",
+      "back": "The mood, atmosphere, or surrounding char-",
+      "mnemonic": "Cozy Fairy-Light Vibe — From Latin ambi- (all around—like",
+      "tag": "Word Smart 41–50"
+    },
+    {
+      "id": "fc-ws05-50",
+      "front": "Ambiguous (adj.)",
+      "back": "Unclear in meaning, confusing, or open to",
+      "mnemonic": "Double-Arrow Foggy Sign — AMBI- (both ways, like ambidex-",
+      "tag": "Word Smart 41–50"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws05-01",
+      "question": "Hiring managers notice candidates who tackle unfamiliar system-design follow-ups with _____ and structured curiosity rather than freezing up.",
+      "options": [
+        "alloy",
+        "alacrity",
+        "allusion",
+        "ambience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alacrity (noun) means Cheerful readiness, brisk enthusiasm, and",
+      "mnemonic": "Lightning Eagerness = Alacrity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#41)"
+    },
+    {
+      "id": "mcq-ws05-02",
+      "question": "When audit reports _____ unauthorized access to a production database, the security team immediately inspects immutable access logs to verify or refute the claim.",
+      "options": [
+        "aloof",
+        "allege",
+        "alleviate",
+        "allocate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Allege (verb) means To claim or assert that something is true—",
+      "mnemonic": "Unproven Claim = Allege.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#42)"
+    },
+    {
+      "id": "mcq-ws05-03",
+      "question": "Adding an in-memory Redis caching layer helped _____ database read bottlenecks during high-traffic flash sales.",
+      "options": [
+        "ambience",
+        "allege",
+        "allocate",
+        "alleviate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Alleviate (verb) means To ease, lighten, or make pain, stress, or a",
+      "mnemonic": "Instant Relief = Alleviate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#43)"
+    },
+    {
+      "id": "mcq-ws05-04",
+      "question": "In C and C++, developers must carefully _____ and free dynamic heap memory so long-running embedded services never suffer from memory leaks.",
+      "options": [
+        "alacrity",
+        "allocate",
+        "alleviate",
+        "allege"
+      ],
+      "correctIndex": 1,
+      "explanation": "Allocate (verb) means To divide up, assign, or set aside specific",
+      "mnemonic": "Smart Budgeter = Allocate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#44)"
+    },
+    {
+      "id": "mcq-ws05-05",
+      "question": "Selecting a corrosion-resistant nickel _____ for the antenna mount ensures reliable field performance in humid coastal environments.",
+      "options": [
+        "alacrity",
+        "alloy",
+        "altruism",
+        "ambience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alloy (noun / verb) means (n.) A combination or mixture of two or more",
+      "mnemonic": "Fused Power = Alloy.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#45)"
+    },
+    {
+      "id": "mcq-ws05-06",
+      "question": "In my project presentation, I avoided vague _____ to legacy architecture and showed concrete benchmark numbers instead.” 4",
+      "options": [
+        "alacrity",
+        "allusions",
+        "altruism",
+        "ambience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Allusion (noun) means An indirect reference or subtle nod to a famous",
+      "mnemonic": "Winking Book Hint = Allusion.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 41–50 (#46)"
+    },
+    {
+      "id": "mcq-ws05-07",
+      "question": "Effective team leads never stay _____ from day-to-day debugging; staying approachable helps junior engineers flag issues early.",
+      "options": [
+        "aloof",
+        "alleviate",
+        "allege",
+        "ambiguous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aloof (adj.) means Distant, detached, and uninvolved—standing",
+      "mnemonic": "Iceberg Cool Distance = Aloof.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 41–50 (#47)"
+    },
+    {
+      "id": "mcq-ws05-08",
+      "question": "Open-source communities thrive on a mix of technical curiosity and _____, where engineers maintain critical libraries for millions of users for free.",
+      "options": [
+        "alloy",
+        "allusion",
+        "ambience",
+        "altruism"
+      ],
+      "correctIndex": 3,
+      "explanation": "Altruism (noun) means Unselfish concern and genuine devotion to",
+      "mnemonic": "Golden-Heart Selflessness = Altruism.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#48)"
+    },
+    {
+      "id": "mcq-ws05-09",
+      "question": "Choose the closest ANTONYM of 'AMBIENCE':",
+      "options": [
+        "Emptiness",
+        "Assert",
+        "Relieve",
+        "Unclear"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ambience (noun) means the mood, atmosphere, or surrounding char-; its direct antonym is emptiness (antonyms: emptiness, sterility, void).",
+      "mnemonic": "Cozy Fairy-Light Vibe = Ambience (opposite = Emptiness).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#49)"
+    },
+    {
+      "id": "mcq-ws05-10",
+      "question": "In signal protocol specs, we eliminate _____ error codes so every diagnostic state maps to one deterministic recovery action.” 7",
+      "options": [
+        "altruism",
+        "aloof",
+        "ambiguous",
+        "alleviate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ambiguous (adj.) means Unclear in meaning, confusing, or open to",
+      "mnemonic": "Double-Arrow Foggy Sign = Ambiguous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 41–50 (#50)"
+    }
+  ],
+  "written": []
+}

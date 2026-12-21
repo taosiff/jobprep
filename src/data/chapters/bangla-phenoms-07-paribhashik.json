@@ -1,0 +1,256 @@
+{
+  "id": "bangla-phenoms-07-paribhashik",
+  "subject": "bangla",
+  "partId": "phenoms-iba-bangla",
+  "title": "পারিভাষিক শব্দ",
+  "subtitle": "Technical/Administrative Terms • ইংরেজি-বাংলা পরিভাষা • 12 MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 8,
+  "tags": [
+    "Phenom's IBA Bangla",
+    "পারিভাষিক শব্দ",
+    "ব্যাকরণ"
+  ],
+  "notesMarkdown": "## 07. পারিভাষিক শব্দ\n\nTechnical/Administrative Terms • ইংরেজি-বাংলা পরিভাষা\n\n- মোট প্রশ্ন: **12টি MCQ** (IBA, Non-cadre ও Private Bank বিগত সালের ব্যাখ্যাসহ উত্তর)।\n- প্রতিটি প্রশ্নের সাথে মূল বইয়ের ব্যাখ্যা যুক্ত করা হয়েছে। **No-MCQ** বাটনে ক্লিক করে সরাসরি প্রশ্ন-উত্তর ও ব্যাখ্যা রিভিশন দিন।",
+  "mcqs": [
+    {
+      "id": "bangla-phenoms-07-paribhashik-q1",
+      "question": "'Manifesto' শব্দের বাংলা পরিভাষা কোনটি?",
+      "options": [
+        "প্রস্তাব",
+        "প্রজ্ঞাপন",
+        "ইশতেহার",
+        "বিজ্ঞাপন"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Manifesto' শব্দের বাংলা পরিভাষা ইশতেহার।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ সেতু কর্তৃপক্ষের সহকারী পরিচালক ২০২০ (Ch 07 • Q1)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q2",
+      "question": "Sponsor শব্দের পারিভাষিক অর্থ কোনটি?",
+      "options": [
+        "কৌশল",
+        "অনুদান",
+        "পোষক",
+        "পুরস্কার"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sponsor শব্দের পারিভাষিক অর্থ পোষক এবং Donation অর্থ অনুদান।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বেসামরিক বিমান চলাচল কর্তৃপক্ষের হিসাব নিরীক্ষক/হিসাবরক্ষক/খাজাঞ্চি ২০১৭ (Ch 07 • Q2)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q3",
+      "question": "'Civil' শব্দের পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "কেরানি",
+        "দেওয়ানি",
+        "দেশীয়",
+        "নাগরিক"
+      ],
+      "correctIndex": 1,
+      "explanation": "Civil এর পারিভাষিক শব্দ দেওয়ানি বা অসামরিক। অন্যদিকে Clerk অর্থ কেরানি, Indigenous অর্থ দেশীয় এবং Military অর্থ সামরিক।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ গ্যাস ফিল্ডস কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক ২০১৭ (Ch 07 • Q3)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q4",
+      "question": "'Wisdom' শব্দের বাংলা অর্থ কোনটি?",
+      "options": [
+        "জ্ঞান",
+        "মেধা",
+        "বুদ্ধি",
+        "প্রজ্ঞা"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wisdom শব্দের বাংলা পরিভাষা প্রজ্ঞা। Knowledge অর্থ জ্ঞান, Talent/Intellect অর্থ মেধা এবং Consideration অর্থ বিবেচনা।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান অ্যাসিস্ট্যান্ট অফিসার ২০১৪ (Ch 07 • Q4)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q5",
+      "question": "'Basin' পরিভাষাটির বাংলা প্রতিশব্দ কী?",
+      "options": [
+        "জলধারা",
+        "অববাহিকা",
+        "উপদ্বীপ",
+        "মৈত্রীজোট"
+      ],
+      "correctIndex": 1,
+      "explanation": "Basin এর বাংলা প্রতিশব্দ অববাহিকা। Peninsula অর্থ উপদ্বীপ এবং Alliance অর্থ মৈত্রীজোট।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ পানি উন্নয়ন বোর্ড (BWDB)-এর ডাটা এন্ট্রি অপারেটর ২০১৯ (Ch 07 • Q5)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q6",
+      "question": "'Bribe' শব্দের বাংলা পরিভাষা-",
+      "options": [
+        "উপহার",
+        "সেলামী",
+        "সাহসী",
+        "উৎকোচ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bribe শব্দের বাংলা পরিভাষা উৎকোচ বা ঘুষ। উপহার অর্থ Gift এবং সাহসী অর্থ Brave।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের স্টোর কিপার ২০১৭ (Ch 07 • Q6)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q7",
+      "question": "'Code' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "নীতি",
+        "নিয়ম",
+        "সংকেত",
+        "বিধি"
+      ],
+      "correctIndex": 2,
+      "explanation": "Code শব্দের পরিভাষা সংকেত, সংকেতলিপি বা আইনের সংকলনগ্রন্থ। Rule/Provision অর্থ নিয়ম বা বিধান এবং Policy/Principle অর্থ নীতি।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "NSI (Junior Field Officer-2019) (Ch 07 • Q7)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q8",
+      "question": "পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "মেঘালয়",
+        "বিচারালয়",
+        "সচিবালয়",
+        "হিমালয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলা ভাষায় প্রচলিত বিদেশি শব্দের ভাবানুবাদ প্রতিশব্দকে পারিভাষিক শব্দ বলে। যেমন- Secretariat এর পারিভাষিক শব্দ সচিবালয়।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানি (DESCO)-এর অ্যাসিস্ট্যান্ট কমপ্লেইন্ট সুপারভাইজার ২০১৯ (Ch 07 • Q10)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q9",
+      "question": "'Etiquette' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "নিয়মানুবর্তিতা",
+        "নিয়ম নীতি",
+        "সদাচরণ",
+        "শৃঙ্খলা"
+      ],
+      "correctIndex": 2,
+      "explanation": "Etiquette শব্দের পরিভাষা শিষ্টাচার বা সদাচরণ।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স (CGDF)-এর কার্যালয়ের অধীন অডিটর ২০১৯ (Ch 07 • Q8)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q10",
+      "question": "'Subconscious' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "সচেতন",
+        "অচেতন",
+        "অবচেতন",
+        "অর্ধচেতন"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subconscious শব্দের পারিভাষিক অর্থ অবচেতন। Conscious অর্থ সচেতন, Unconscious অর্থ অচেতন এবং Semi-conscious অর্থ অর্ধচেতন।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প কর্পোরেশন (BSCIC)-এর সম্প্রসারণ অফিসার, পরিদর্শন অফিসার ও অন্যান্য পদ ২০১৮ (Ch 07 • Q9)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q11",
+      "question": "Glossary শব্দের বাংলা অর্থ কী?",
+      "options": [
+        "সূচক",
+        "নির্ঘণ্ট",
+        "ভঙ্গুর",
+        "টীকাপঞ্জি"
+      ],
+      "correctIndex": 3,
+      "explanation": "Glossary শব্দের বাংলা অর্থ শব্দপঞ্জি, টীকাপঞ্জি বা শব্দকোষ। Index অর্থ সূচক এবং Fragile/Brittle অর্থ ভঙ্গুর।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "কৃষি সম্প্রসারণ অধিদপ্তরের ক্যাশিয়ার ২০১৮ (Ch 07 • Q11)"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-q12",
+      "question": "'Quack'-এর পরিভাষা কোনটি?",
+      "options": [
+        "ভূমিকম্প",
+        "দ্রুতগামী",
+        "হাতুড়ে",
+        "ভূমিধস"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Quack' শব্দের বাংলা পরিভাষা হাতুড়ে বা অশিক্ষিত চিকিৎসক।",
+      "examTaker": "IBA",
+      "topic": "পারিভাষিক শব্দ",
+      "sourceTag": "রাজধানী উন্নয়ন কর্তৃপক্ষ (রাজউক)-এর সহকারী পরিচালক ২০২২ (Ch 07 • Q12)"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc1",
+      "front": "'Manifesto' শব্দের বাংলা পরিভাষা কোনটি?",
+      "back": "উত্তর: ইশতেহার — 'Manifesto' শব্দের বাংলা পরিভাষা ইশতেহার।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc2",
+      "front": "Sponsor শব্দের পারিভাষিক অর্থ কোনটি?",
+      "back": "উত্তর: পোষক — Sponsor শব্দের পারিভাষিক অর্থ পোষক এবং Donation অর্থ অনুদান।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc3",
+      "front": "'Civil' শব্দের পারিভাষিক শব্দ কোনটি?",
+      "back": "উত্তর: দেওয়ানি — Civil এর পারিভাষিক শব্দ দেওয়ানি বা অসামরিক। অন্যদিকে Clerk অর্থ কেরানি, Indigenous অর্থ দেশীয় এবং Military অর্থ সামরিক।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc4",
+      "front": "'Wisdom' শব্দের বাংলা অর্থ কোনটি?",
+      "back": "উত্তর: প্রজ্ঞা — Wisdom শব্দের বাংলা পরিভাষা প্রজ্ঞা। Knowledge অর্থ জ্ঞান, Talent/Intellect অর্থ মেধা এবং Consideration অর্থ বিবেচনা।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc5",
+      "front": "'Basin' পরিভাষাটির বাংলা প্রতিশব্দ কী?",
+      "back": "উত্তর: অববাহিকা — Basin এর বাংলা প্রতিশব্দ অববাহিকা। Peninsula অর্থ উপদ্বীপ এবং Alliance অর্থ মৈত্রীজোট।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc6",
+      "front": "'Bribe' শব্দের বাংলা পরিভাষা-",
+      "back": "উত্তর: উৎকোচ — Bribe শব্দের বাংলা পরিভাষা উৎকোচ বা ঘুষ। উপহার অর্থ Gift এবং সাহসী অর্থ Brave।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc7",
+      "front": "'Code' শব্দের সঠিক পরিভাষা কোনটি?",
+      "back": "উত্তর: সংকেত — Code শব্দের পরিভাষা সংকেত, সংকেতলিপি বা আইনের সংকলনগ্রন্থ। Rule/Provision অর্থ নিয়ম বা বিধান এবং Policy/Principle অর্থ নীতি।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc8",
+      "front": "পারিভাষিক শব্দ কোনটি?",
+      "back": "উত্তর: সচিবালয় — বাংলা ভাষায় প্রচলিত বিদেশি শব্দের ভাবানুবাদ প্রতিশব্দকে পারিভাষিক শব্দ বলে। যেমন- Secretariat এর পারিভাষিক শব্দ সচিবালয়।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc9",
+      "front": "'Etiquette' শব্দের সঠিক পরিভাষা কোনটি?",
+      "back": "উত্তর: সদাচরণ — Etiquette শব্দের পরিভাষা শিষ্টাচার বা সদাচরণ।"
+    },
+    {
+      "id": "bangla-phenoms-07-paribhashik-fc10",
+      "front": "'Subconscious' শব্দের সঠিক পরিভাষা কোনটি?",
+      "back": "উত্তর: অবচেতন — Subconscious শব্দের পারিভাষিক অর্থ অবচেতন। Conscious অর্থ সচেতন, Unconscious অর্থ অচেতন এবং Semi-conscious অর্থ অর্ধচেতন।"
+    }
+  ]
+}

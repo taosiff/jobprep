@@ -1,0 +1,139 @@
+{
+  "id": "english-cliffs-02-gerund-infinitive-need",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 02: Infinitive, Gerund, Prep+Gerund & Need (pp. 83–91)",
+  "subtitle": "Must-Memorize 24 Infinitive Verbs, 21 Gerund Verbs, Preposition+Gerund Lists & Verb Need",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Items 8 & 9 (pp. 83–91)",
+  "summaryPoints": [
+    "MUST MEMORIZE — 24 Verbs ALWAYS Followed by Infinitive (to + V1, p. 84): agree, attempt, claim, decide, demand, desire, expect, fail, forget, hesitate, hope, intend, learn, need, offer, plan, prepare, pretend, refuse, seem, strive, tend, want, wish.",
+    "MUST MEMORIZE — 21 Verbs ALWAYS Followed by Gerund (V-ing, p. 84): admit, appreciate, avoid, can't help, consider, delay, deny, enjoy, finish, mind, miss, postpone, practice, quit, recall, report, resent, resist, resume, risk, suggest.",
+    "MUST MEMORIZE — Verbs + Prepositions + Gerund (p. 85): approve of, be better off, count on, depend on, give up, insist on, keep on, put off, rely on, succeed in, think about, think of, worry about.",
+    "MUST MEMORIZE — 'to'-Preposition Traps + Gerund (p. 86): object to, look forward to, confess to (+ V-ing, NEVER V1!).",
+    "MUST MEMORIZE — Adjectives + Prepositions + Gerund (p. 86): accustomed to, afraid of, capable of, fond of, intent on, interested in, successful in, tired of.",
+    "MUST MEMORIZE — Pronouns Before Gerund (p. 89): Use POSSESSIVE form before a gerund! ('We understand YOUR not being able to stay' — NOT 'you not being able').",
+    "MUST MEMORIZE — The Verb NEED (p. 90): Animate subject + need + to V1 ('John needs to paint his house'); Inanimate subject + need + V-ing OR to be V3 ('The house needs painting' / 'The house needs to be painted')."
+  ],
+  "quickFormulasOrRules": [
+    "Negative Infinitive/Gerund: put 'not' BEFORE to+V1 or V-ing ('decided not to buy', 'mind not smoking')",
+    "Pronoun before Gerund = POSSESSIVE ('my/your/his/our/their + V-ing')",
+    "Thing + needs + [V-ing OR to be V3] ('The grass needs cutting' = 'needs to be cut')"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl02-01",
+      "front": "Cliffs p. 84: Name 10 high-trap verbs ALWAYS followed by Gerund (V-ing)!",
+      "back": "admit, appreciate, avoid, can't help, consider, delay, deny, enjoy, finish, mind, miss, postpone, practice, quit, recall, report, resent, resist, resume, risk, suggest.",
+      "mnemonic": "Risk/Consider/Avoid/Mind/Postpone/Deny/Suggest → ALWAYS V-ing!",
+      "tag": "Cliffs p. 84"
+    },
+    {
+      "id": "fc-cl02-02",
+      "front": "Cliffs p. 86: Which 3 verb+'to' expressions MUST take Gerund (V-ing) instead of V1?",
+      "back": "object to + V-ing, look forward to + V-ing, confess to + V-ing (plus adj: accustomed to + V-ing).",
+      "mnemonic": "Object to / Look forward to / Confess to / Accustomed to → V-ing!",
+      "tag": "Cliffs p. 86"
+    },
+    {
+      "id": "fc-cl02-03",
+      "front": "Cliffs p. 90: 'The television needs _____ (repair).' Give BOTH correct forms!",
+      "back": "1) 'needs repairing' (V-ing) OR 2) 'needs to be repaired' (to be + V3). Because 'television' is an inanimate thing!",
+      "mnemonic": "Thing + needs + V-ing / to be V3",
+      "tag": "Cliffs p. 90"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl02-01",
+      "question": "You shouldn't risk _____ that dilapidated building in its present condition.",
+      "options": ["to enter", "entering", "enter", "to entering"],
+      "correctIndex": 1,
+      "explanation": "'Risk' is in Cliffs TOEFL's mandatory gerund list (p. 84) → 'risk entering'.",
+      "mnemonic": "Risk + V-ing.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 84"
+    },
+    {
+      "id": "mcq-cl02-02",
+      "question": "Fred confessed _____ the jewels during the police interrogation.",
+      "options": ["to steal", "stealing", "to stealing", "for stealing"],
+      "correctIndex": 2,
+      "explanation": "'Confess to' contains the preposition 'to' and must be followed by a gerund (Cliffs p. 86): 'confessed to stealing'.",
+      "mnemonic": "Confess to + V-ing.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 86"
+    },
+    {
+      "id": "mcq-cl02-03",
+      "question": "Would you mind _____ in this conference room?",
+      "options": ["to not smoke", "not to smoke", "not smoking", "don't smoke"],
+      "correctIndex": 2,
+      "explanation": "'Mind' takes a gerund; negative particle 'not' goes directly before the gerund (Cliffs p. 85): 'mind not smoking'.",
+      "mnemonic": "Mind + (not) + V-ing.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 85"
+    },
+    {
+      "id": "mcq-cl02-04",
+      "question": "We understand _____ able to stay until the end of the seminar.",
+      "options": ["you not being", "your not being", "you not to be", "yours not being"],
+      "correctIndex": 1,
+      "explanation": "A pronoun directly preceding a gerund must be in the POSSESSIVE adjective form (Cliffs p. 89): 'your not being'.",
+      "mnemonic": "Possessive + Gerund ('your not being').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 89"
+    },
+    {
+      "id": "mcq-cl02-05",
+      "question": "The grass in front of the office building is overgrown and definitely needs _____.",
+      "options": ["to cut", "cutting", "be cut", "cut"],
+      "correctIndex": 1,
+      "explanation": "When an inanimate thing is the subject of 'need', use V-ing ('needs cutting') or passive infinitive ('needs to be cut') (Cliffs p. 90).",
+      "mnemonic": "Inanimate + needs + V-ing / to be V3.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 90"
+    },
+    {
+      "id": "mcq-cl02-06",
+      "question": "You would be better off _____ early tomorrow morning instead of driving through rush-hour traffic.",
+      "options": ["to leave", "leave", "leaving", "left"],
+      "correctIndex": 2,
+      "explanation": "'Be better off' is a Cliffs p. 85 expression always followed by a gerund: 'better off leaving'.",
+      "mnemonic": "Be better off + V-ing.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 85–86"
+    },
+    {
+      "id": "mcq-cl02-07",
+      "question": "Michael was considering _____ a new laptop before the semester started.",
+      "options": ["to buy", "buy", "buying", "bought"],
+      "correctIndex": 2,
+      "explanation": "'Consider' is always followed by a gerund (Cliffs p. 84): 'considering buying'.",
+      "mnemonic": "Consider + V-ing.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 84"
+    },
+    {
+      "id": "mcq-cl02-08",
+      "question": "The budget committee decided _____ the quarterly review meeting until Friday.",
+      "options": ["postponing", "to postpone", "postpone", "to postponing"],
+      "correctIndex": 1,
+      "explanation": "'Decide' is in Cliffs p. 84's mandatory infinitive list → 'decided to postpone'.",
+      "mnemonic": "Decide + to V1.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 84"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,31 @@
+{
+  "name": "bd-grade9-job-prep-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "description": "BD 9th Grade Govt & Autonomous Job Preparation Platform (Bangladesh Bank, Petrobangla, NSI, Power Sector - BUET/IBA/BIBM/BPSC) with MCQ & Written Exams, Active Recall, 10-Day Revision Alerts, and GitOps CI/CD.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "validate:content": "tsx scripts/validate-content.ts",
+    "build": "npm run validate:content && tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.6",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.6",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

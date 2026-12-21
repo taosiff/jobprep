@@ -1,0 +1,356 @@
+{
+  "id": "cse-se-part-b-requirements-srs",
+  "subject": "cse",
+  "partId": "software-engineering",
+  "title": "Part B: Requirements Engineering & SRS (Q31–Q50)",
+  "subtitle": "IEEE 830 SRS, Functional vs NFR, Ethnography, JAD, RTM & MoSCoW Prioritization (20 MCQs)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "IBA",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Software Engineering",
+    "CSE Technical",
+    "BD Govt IT & Bank Jobs"
+  ],
+  "notesMarkdown": "## Part B: Requirements Engineering & SRS (Q31–Q50)\n\nIEEE 830 SRS, Functional vs NFR, Ethnography, JAD, RTM & MoSCoW Prioritization\n\n- **Q31.** SRS stands for: → **`Software Requirement Specification`** (SRS = Software Requirement Specification.)\n- **Q32.** Which IEEE standard specifically governs Software Requirement Specifications? → **`IEEE 830`** (IEEE 830 (and ISO/IEC/IEEE 29148) specifies recommended practice for Software Requirements Specifications.)\n- **Q33.** In which SDLC phase is the SRS document produced? → **`Requirement Analysis`** (The SRS is the primary deliverable of the Requirement Analysis phase.)\n- **Q34.** “The banking app must respond to a balance inquiry within 1.5 seconds” is a: → **`Non-functional requirement`** (Response time / speed is a performance Non-Functional Requirement (NFR).)\n- **Q35.** “The user shall be able to transfer money to another bank via BEFTN” is a: → **`Functional requirement`** (Specific system capabilities/actions the user can perform are Functional Requirements.)\n- **Q36.** An SRS is said to be unambiguous if: → **`Every requirement has one and only one interpretation`** (Unambiguous means every requirement stated in the SRS has one and only one interpretation.)\n- **Q37.** Which requirement elicitation technique involves observing users in their actual work environment? → **`Ethnography`** (Ethnography involves observing users in their real operational workplace to uncover implicit workflows.)\n- **Q38.** JAD in Requirements Engineering stands for: → **`Joint Application Development`** (JAD = Joint Application Development (structured workshops with stakeholders and developers).)\n- **Q39.** RTM in software engineering stands for: → **`Requirements Traceability Matrix`** (RTM = Requirements Traceability Matrix.)\n- **Q40.** What is the primary purpose of an RTM? → **`Map every requirement to design and test cases to ensure 100% coverage`** (An RTM maps every requirement to design artifacts and test cases to guarantee complete coverage.)\n- **Q41.** In MoSCoW prioritization, the \"M\" stands for: → **`Must have`** (MoSCoW = Must have, Should have, Could have, Won't have.)\n- **Q42.** Which is NOT a characteristic of a good SRS according to IEEE 830? → **`Implementation-dependent`** (A good SRS must be implementation-independent (describe WHAT, not HOW).)\n- **Q43.** Checking whether the SRS reflects what the customer actually needs is called: → **`Requirement Validation`** (Requirement Validation verifies that the documented requirements match actual customer needs.)\n- **Q44.** Fixing a requirement error is cheapest during which phase? → **`Requirement Analysis`** (Defect fixing cost grows exponentially later in the SDLC; fixing during Requirement Analysis is cheapest.)\n- **Q45.** Which document acts as a formal agreement/contract between client and developer? → **`SRS`** (The SRS serves as the formal contract/agreement between client and development team.)\n- **Q46.** “The system must comply with Bangladesh Bank ICT Security Guidelines” is an example of: → **`External non-functional requirement`** (Regulatory/legal compliance constraints are External Non-Functional Requirements.)\n- **Q47.** Which requirement is NOT verifiable? → **`The UI should look nice and friendly`** ('Nice and friendly' is subjective and cannot be objectively measured or verified.)\n- **Q48.** High-Level Design (HLD) takes its direct input from: → **`SRS`** (System Design (HLD) directly translates the approved SRS into architectural design.)\n- **Q49.** Requirements that change frequently during a project are called: → **`Volatile requirements`** (Volatile requirements evolve or change frequently during development or operation.)\n- **Q50.** Which is a Non-Functional requirement? → **`Support 10,000 concurrent users`** (Supporting 10,000 concurrent users is a scalability/capacity Non-Functional Requirement.)",
+  "mcqs": [
+    {
+      "id": "cse-se-part-b-requirements-srs-q1",
+      "question": "SRS stands for:",
+      "options": [
+        "System Resource Specification",
+        "Software Requirement Specification",
+        "Software Reliability Standard",
+        "System Review Sheet"
+      ],
+      "correctIndex": 1,
+      "explanation": "SRS = Software Requirement Specification.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q31"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q2",
+      "question": "Which IEEE standard specifically governs Software Requirement Specifications?",
+      "options": [
+        "IEEE 802.11",
+        "IEEE 830",
+        "IEEE 754",
+        "IEEE 1012"
+      ],
+      "correctIndex": 1,
+      "explanation": "IEEE 830 (and ISO/IEC/IEEE 29148) specifies recommended practice for Software Requirements Specifications.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q32"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q3",
+      "question": "In which SDLC phase is the SRS document produced?",
+      "options": [
+        "Requirement Analysis",
+        "System Design",
+        "Implementation",
+        "Maintenance"
+      ],
+      "correctIndex": 0,
+      "explanation": "The SRS is the primary deliverable of the Requirement Analysis phase.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q33"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q4",
+      "question": "“The banking app must respond to a balance inquiry within 1.5 seconds” is a:",
+      "options": [
+        "Functional requirement",
+        "Non-functional requirement",
+        "Domain myth",
+        "Design pattern"
+      ],
+      "correctIndex": 1,
+      "explanation": "Response time / speed is a performance Non-Functional Requirement (NFR).",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q34"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q5",
+      "question": "“The user shall be able to transfer money to another bank via BEFTN” is a:",
+      "options": [
+        "Functional requirement",
+        "Non-functional requirement",
+        "Portability constraint",
+        "Legal constraint"
+      ],
+      "correctIndex": 0,
+      "explanation": "Specific system capabilities/actions the user can perform are Functional Requirements.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q35"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q6",
+      "question": "An SRS is said to be unambiguous if:",
+      "options": [
+        "It is under 5 pages",
+        "Every requirement has one and only one interpretation",
+        "It includes C++ code",
+        "It has no diagrams"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unambiguous means every requirement stated in the SRS has one and only one interpretation.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q36"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q7",
+      "question": "Which requirement elicitation technique involves observing users in their actual work environment?",
+      "options": [
+        "Ethnography",
+        "Brainstorming",
+        "Questionnaire",
+        "Unit Testing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ethnography involves observing users in their real operational workplace to uncover implicit workflows.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q37"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q8",
+      "question": "JAD in Requirements Engineering stands for:",
+      "options": [
+        "Java Application Design",
+        "Joint Application Development",
+        "Junior Analyst Document",
+        "JSON API Definition"
+      ],
+      "correctIndex": 1,
+      "explanation": "JAD = Joint Application Development (structured workshops with stakeholders and developers).",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q38"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q9",
+      "question": "RTM in software engineering stands for:",
+      "options": [
+        "Real-Time Monitoring",
+        "Requirements Traceability Matrix",
+        "Rapid Testing Model",
+        "Risk Tracking Metric"
+      ],
+      "correctIndex": 1,
+      "explanation": "RTM = Requirements Traceability Matrix.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q39"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q10",
+      "question": "What is the primary purpose of an RTM?",
+      "options": [
+        "Estimate LOC",
+        "Map every requirement to design and test cases to ensure 100% coverage",
+        "Compile code",
+        "Draw UML"
+      ],
+      "correctIndex": 1,
+      "explanation": "An RTM maps every requirement to design artifacts and test cases to guarantee complete coverage.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q40"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q11",
+      "question": "In MoSCoW prioritization, the \"M\" stands for:",
+      "options": [
+        "Might have",
+        "Must have",
+        "Medium priority",
+        "Minimal"
+      ],
+      "correctIndex": 1,
+      "explanation": "MoSCoW = Must have, Should have, Could have, Won't have.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q41"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q12",
+      "question": "Which is NOT a characteristic of a good SRS according to IEEE 830?",
+      "options": [
+        "Verifiable",
+        "Traceable",
+        "Implementation-dependent",
+        "Consistent"
+      ],
+      "correctIndex": 2,
+      "explanation": "A good SRS must be implementation-independent (describe WHAT, not HOW).",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q42"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q13",
+      "question": "Checking whether the SRS reflects what the customer actually needs is called:",
+      "options": [
+        "Requirement Validation",
+        "Code Compilation",
+        "Stress Testing",
+        "Refactoring"
+      ],
+      "correctIndex": 0,
+      "explanation": "Requirement Validation verifies that the documented requirements match actual customer needs.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q43"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q14",
+      "question": "Fixing a requirement error is cheapest during which phase?",
+      "options": [
+        "Maintenance",
+        "System Testing",
+        "Requirement Analysis",
+        "Deployment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Defect fixing cost grows exponentially later in the SDLC; fixing during Requirement Analysis is cheapest.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q44"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q15",
+      "question": "Which document acts as a formal agreement/contract between client and developer?",
+      "options": [
+        "Source code",
+        "SRS",
+        "Bug report",
+        "Gantt chart"
+      ],
+      "correctIndex": 1,
+      "explanation": "The SRS serves as the formal contract/agreement between client and development team.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q45"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q16",
+      "question": "“The system must comply with Bangladesh Bank ICT Security Guidelines” is an example of:",
+      "options": [
+        "Functional requirement",
+        "External non-functional requirement",
+        "UI requirement",
+        "Unit test"
+      ],
+      "correctIndex": 1,
+      "explanation": "Regulatory/legal compliance constraints are External Non-Functional Requirements.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q46"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q17",
+      "question": "Which requirement is NOT verifiable?",
+      "options": [
+        "System uptime ≥ 99.9%",
+        "Login takes ≤ 2s",
+        "The UI should look nice and friendly",
+        "Password must be ≥ 8 chars"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Nice and friendly' is subjective and cannot be objectively measured or verified.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q47"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q18",
+      "question": "High-Level Design (HLD) takes its direct input from:",
+      "options": [
+        "Test Plan",
+        "SRS",
+        "User Manual",
+        "Maintenance Log"
+      ],
+      "correctIndex": 1,
+      "explanation": "System Design (HLD) directly translates the approved SRS into architectural design.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q48"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q19",
+      "question": "Requirements that change frequently during a project are called:",
+      "options": [
+        "Volatile requirements",
+        "Enduring requirements",
+        "Static requirements",
+        "Hard requirements"
+      ],
+      "correctIndex": 0,
+      "explanation": "Volatile requirements evolve or change frequently during development or operation.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q49"
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-q20",
+      "question": "Which is a Non-Functional requirement?",
+      "options": [
+        "Calculate interest",
+        "Print receipt",
+        "Support 10,000 concurrent users",
+        "Search customer by NID"
+      ],
+      "correctIndex": 2,
+      "explanation": "Supporting 10,000 concurrent users is a scalability/capacity Non-Functional Requirement.",
+      "examTaker": "BIBM",
+      "topic": "Part B",
+      "sourceTag": "Software Engineering Master Book • Q50"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-se-part-b-requirements-srs-fc1",
+      "front": "SRS stands for:",
+      "back": "Software Requirement Specification — SRS = Software Requirement Specification."
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-fc2",
+      "front": "Which IEEE standard specifically governs Software Requirement Specifications?",
+      "back": "IEEE 830 — IEEE 830 (and ISO/IEC/IEEE 29148) specifies recommended practice for Software Requirements Specifications."
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-fc3",
+      "front": "In which SDLC phase is the SRS document produced?",
+      "back": "Requirement Analysis — The SRS is the primary deliverable of the Requirement Analysis phase."
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-fc4",
+      "front": "“The banking app must respond to a balance inquiry within 1.5 seconds” is a:",
+      "back": "Non-functional requirement — Response time / speed is a performance Non-Functional Requirement (NFR)."
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-fc5",
+      "front": "“The user shall be able to transfer money to another bank via BEFTN” is a:",
+      "back": "Functional requirement — Specific system capabilities/actions the user can perform are Functional Requirements."
+    },
+    {
+      "id": "cse-se-part-b-requirements-srs-fc6",
+      "front": "An SRS is said to be unambiguous if:",
+      "back": "Every requirement has one and only one interpretation — Unambiguous means every requirement stated in the SRS has one and only one interpretation."
+    }
+  ]
+}

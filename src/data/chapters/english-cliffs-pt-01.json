@@ -1,0 +1,251 @@
+{
+  "id": "english-cliffs-pt-01",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Practice Test 1 — Structure (Part A: Q1–15)",
+  "subtitle": "Cliffs TOEFL Practice Test 1 (pp. 324–327) • Official Structure MCQs with Answer Key & Explanations",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Cliffs TOEFL",
+    "Practice Test 1",
+    "Structure",
+    "Sentence Completion"
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-pt-01-q1",
+      "question": "After the funeral, the residents of the apartment building _____",
+      "options": [
+        "sent faithfully flowers all weeks to the cemetery",
+        "sent to the cemetery each week flowers faithfully",
+        "sent flowers faithfully to the cemetery each week",
+        "sent each week faithfully to the cemetery flowers"
+      ],
+      "correctIndex": 2,
+      "explanation": "The word order should be: subject + verb + complement + modifier Of manner + modifier of time.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q1",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q2",
+      "question": "Because the first pair Of pants did not fit properly, he asked for _____",
+      "options": [
+        "another pants",
+        "Others pants",
+        "the others ones",
+        "another pair"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choice (A) is incorrect because another is singular and pants is plural. (B) and (C) are incorrect because other cannot be used in the plural form when it is functioning as an adjective. (D) is correct; pair is preceded by the singular article (an + other pair).",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q2",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q3",
+      "question": "The committee has met and _____",
+      "options": [
+        "they have reached a decision",
+        "it has formulated themselves some opinions",
+        "its decision was reached at",
+        "it has reached a decision"
+      ],
+      "correctIndex": 3,
+      "explanation": "Committee is singular, so the pronoun that follows it must be it and the verb must be has. Choice (B) is verbose and uses a plural reflexive pronoun, themselves, incorrectly. (C) is passive and thus not parallel. It also contains an unnecessary preposi- tion, at.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q3",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q4",
+      "question": "Alfred Adams has not _____",
+      "options": [
+        "lived lonelynessly in times previous",
+        "never before lived sole",
+        "ever lived alone before",
+        "before lived without the company of his friends"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choice (A) is incorrect because lonelynessly is a and the expression in times pevious should read in (or better, veviously). Choice (B) creates a double never, and sole means only. It does not mean alone. (D) E verbose.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q4",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q5",
+      "question": "John's score on the test is the highest in the class; _____",
+      "options": [
+        "he should study last night",
+        "he should have studied last night",
+        "he must have studied last night",
+        "he must had to study last night"
+      ],
+      "correctIndex": 2,
+      "explanation": "Must + perfective indicates a logical conclusion. (He the highest score, so we assume that he studied.)",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q5",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q6",
+      "question": "Henry will not be able to attend the meeting tonight because _____",
+      "options": [
+        "he must to teach a class",
+        "he will be teaching a class",
+        "of he will teach a class",
+        "he will have teaching a class"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modal + [verb in simple form]. (Will be teaching = future progressive.) Choice (A) is incorrect because must sh(Nld be followed by the infinitive. (C) is incorrect because because q cannot be followed by a complete sentence. (D) is inmrrect because have cannot be followed by a [verb + i,'W).",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q6",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q7",
+      "question": "Having been served lunch, _____",
+      "options": [
+        "the problem was discussed by the members of the committee",
+        "the committee members discussed the problem",
+        "it was discussed by the committee members the problem",
+        "a discussion of the problem was made by the members of the committee"
+      ],
+      "correctIndex": 1,
+      "explanation": "Choices (A), (C), and (D) all have dangling participles (suggesting that theproblem, it, or the discussion may have been served lunch). \"The subject of the participial phrase must be the committee merürs.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q7",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q8",
+      "question": "22222 8. Florida has not yet ratified the amendment, and'* _____",
+      "options": [
+        "several other states hasn't either",
+        "neither has some of the others states",
+        "some other states also have not either",
+        "neither have several other States"
+      ],
+      "correctIndex": 3,
+      "explanation": "Follow the negative agreement rule: neither + auxiliary + subject. Choice (A) is incorrect because states is plural hasn 't is singular. (B) is incorrect for the same reason, and it has others before a noun. (C) is incorrect because also is redundant when used with either.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q8",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q9",
+      "question": "The chairman requested that _____",
+      "options": [
+        "the members studied more carefully the problem",
+        "the problem was more carefulnessly studied",
+        "with more carefulness the problem could be studied",
+        "the members study the problem more carefully"
+      ],
+      "correctIndex": 3,
+      "explanation": "This sentence requires the subjunctive form: requested that + [verb in simple form). In choice (A) the verb is in the tense (studied) rather than in the simple form (study), and modifier (more carefully) is incorrectly placed before the coc* ment (the problem). (B) also contains the verb in past tense and carefulnessly, which is not a word.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q9",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q10",
+      "question": "IO. California relies heavily on income from fruit _____",
+      "options": [
+        "Florida also",
+        "Florida too",
+        "Florida isas well",
+        "so does Florida"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use the affirmative agreement rule: so + auxiliary subject. Choices (A) and (B) do not have an auxüiary, and (C) has an incorrect auxiliary (is instead of does).",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q10",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q11",
+      "question": "II. The professor said that _____",
+      "options": [
+        "the students can turn over their reports on the Monday",
+        "the reports on Monday could be received frcxn then dents by him",
+        "the students could hand in their reports on Mmday",
+        "the students will on Monday the reports turn in"
+      ],
+      "correctIndex": 2,
+      "explanation": "The sequence of tenses should be said ... could (past . past). In choice (A) can is present tense, and the usually cannot recede a day of the week. Choice (B) is passive. The passive construction is not necessary here and makes the sentence verbose. Choice (D) contains incorrect word order.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q11",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q12",
+      "question": "This year will be difficult for this organization becaß _____",
+      "options": [
+        "they have less money and volunteers than they had IS year",
+        "it has less money and fewer volunteers than it had",
+        "the last year it did not have as few and little Wlunteers money",
+        "there are fewer money and volunteers that in the there were"
+      ],
+      "correctIndex": 1,
+      "explanation": "Organization is singular and requires a singular verb, has. Less is used with non-count nouns and fewer with count nouns. I Choice (A) contains a plural pronoun and verb, and volunteers should be preceded by fewer. (C) uses incorrect word order. (D) is incorrect because you should use than, not that, in a comparative.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q12",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q13",
+      "question": "The teachers have had some problems deciding _____",
+      "options": [
+        "when to the students they shall return the final papers",
+        "when are they going to return to the students the final papers",
+        "when they should return the final papers to the students",
+        "the time when the final papers they should return for the students"
+      ],
+      "correctIndex": 2,
+      "explanation": "This is an embedded question: question word + subject + verb. Choices (A), (B), and (D) do not follow this order. (D) also has the expression the time when, which is redundant. 14. (9) Use much + non-count nouns. Choice (A) uses many instead of much. (B) and (D) are verbose and use the incorrectly (sugar here is general, not specific).",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q13",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q14",
+      "question": "She wanted to serve some coffee to her guests; however, _____",
+      "options": [
+        "she hadn't many sugar",
+        "there was not a great amount of the sugar",
+        "she did not have much sugar",
+        "she was lacking in amount of the sugar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL Practice Test Answer: (C).",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q14",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-01-q15",
+      "question": "There has not been a great response to the sale, _____",
+      "options": [
+        "does there",
+        "hasn't there",
+        "hasn't it",
+        "has there"
+      ],
+      "correctIndex": 3,
+      "explanation": "This is a tag question. Has is the auxiliary in the main clause; therefore, has must be used in the tag. The main clause is negative, so the tag should be affrmative. When there is used as the subject of the main clause, it must also be the subject Of the tag.",
+      "sourceTag": "Cliffs TOEFL Practice Test 1 • Q15",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    }
+  ],
+  "written": [],
+  "flashcards": [],
+  "notesMarkdown": "Cliffs TOEFL Practice Test 1 — Section 2, Part A (Structure, Questions 1–15, pp. 324–327).\n\nFocuses on high-frequency IBA/TOEFL grammar rules: word order, non-count nouns, subject-verb agreement, dangling modifiers, subjunctive, conditionals, parallelism, and embedded questions."
+}

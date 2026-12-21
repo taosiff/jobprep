@@ -1,0 +1,166 @@
+{
+  "id": "bangla-phenoms-28-probad-bakko",
+  "subject": "bangla",
+  "partId": "phenoms-iba-bangla",
+  "title": "ইংরেজী প্রবাদ বাক্য",
+  "subtitle": "ইংরেজি প্রবাদ-প্রবচনের যথাযথ বাংলা বঙ্গানুবাদ • 7 MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 5,
+  "tags": [
+    "Phenom's IBA Bangla",
+    "ইংরেজী প্রবাদ বাক্য",
+    "ব্যাকরণ"
+  ],
+  "notesMarkdown": "## 28. ইংরেজী প্রবাদ বাক্য\n\nইংরেজি প্রবাদ-প্রবচনের যথাযথ বাংলা বঙ্গানুবাদ\n\n- মোট প্রশ্ন: **7টি MCQ** (IBA, Non-cadre ও Private Bank বিগত সালের ব্যাখ্যাসহ উত্তর)।\n- প্রতিটি প্রশ্নের সাথে মূল বইয়ের ব্যাখ্যা যুক্ত করা হয়েছে। **No-MCQ** বাটনে ক্লিক করে সরাসরি প্রশ্ন-উত্তর ও ব্যাখ্যা রিভিশন দিন।",
+  "mcqs": [
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q1",
+      "question": "'Nothing succeeds like success'-এর বঙ্গানুবাদ হলো–",
+      "options": [
+        "চোর পালালে বুদ্ধি বাড়ে",
+        "জলেই জল বাঁধে",
+        "জীবন থাকলেই আশা থাকবে",
+        "চাঁদেরও কলঙ্ক আছে"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Nothing succeeds like success' ইংরেজি প্রবাদটির বঙ্গানুবাদ হলো 'জলেই জল বাঁধে'।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "সাধারণ বীমা কর্পোরেশনের জুনিয়র অফিসার ২০১৬ (Ch 28 • Q1)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q2",
+      "question": "'Barking dogs seldom bite'– এর বাংলা প্রবাদ কি?",
+      "options": [
+        "যত গর্জে তত বর্ষে না",
+        "মশা মারতে কামান দাগা",
+        "পচা আদায় ঝাল বেশি",
+        "AC উভয়ই"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Barking dogs seldom bite' এর বাংলা প্রবাদ 'যত গর্জে তত বর্ষে না'। সহজে ঘটে না (rare) এমন বোঝাতে seldom ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের সহকারী হিসাবরক্ষণ কর্মকর্তা ও সহকারী নিরীক্ষণ কর্মকর্তা ২০১৯ (Ch 28 • Q2)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q3",
+      "question": "'অতি ভক্তি চোরের লক্ষণ'",
+      "options": [
+        "Too much obedience is a symbol of thief.",
+        "High obedience is a symbol of craft.",
+        "Too much courtesy, too much craft",
+        "Too much obedience, too much thief."
+      ],
+      "correctIndex": 2,
+      "explanation": "'অতি ভক্তি চোরের লক্ষণ' প্রবাদটির সঠিক ইংরেজি অনুবাদ হলো 'Too much courtesy, too much craft'।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বাণিজ্য মন্ত্রণালয়ের অফিস সহায়ক ২০১৮ (Ch 28 • Q4)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q4",
+      "question": "The English equivalent of 'তিলকে তাল করা'",
+      "options": [
+        "Turn a molehill in a mountain.",
+        "Make a mountain out of a molehill.",
+        "Action speaks louder than words.",
+        "Don't count your chickens before they match."
+      ],
+      "correctIndex": 1,
+      "explanation": "'তিলকে তাল করা'-এর ইংরেজি প্রবাদ হলো 'Make a mountain out of a molehill.'",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বেসামরিক বিমান চলাচল কর্তৃপক্ষের প্রশাসনিক কর্মকর্তা ২০১৭ (Ch 28 • Q6)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q5",
+      "question": "Use the correct phrase/word : A stitch in time saves–",
+      "options": [
+        "ten",
+        "five",
+        "seven",
+        "nine"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক ইংরেজি প্রবাদটি হলো 'A stitch in time saves nine', যার অর্থ সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান কর্মকর্তা ২০১৭ (Ch 28 • Q7)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q6",
+      "question": "One swallow does not make a–",
+      "options": [
+        "summer",
+        "quarrel",
+        "treaty",
+        "autumn"
+      ],
+      "correctIndex": 0,
+      "explanation": "'One swallow does not make a summer' ইংরেজি প্রবাদটির বাংলা অর্থ 'এক মাঘে শীত যায় না'।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান কর্মকর্তা ২০১৭ (Ch 28 • Q5)"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-q7",
+      "question": "A friend — need is a friend indeed.",
+      "options": [
+        "to",
+        "at",
+        "of",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রবাদ বাক্যটি হলো 'A friend in need is a friend indeed', যার অর্থ অসময়ের বন্ধুই প্রকৃত বন্ধু।",
+      "examTaker": "IBA",
+      "topic": "ইংরেজী প্রবাদ বাক্য",
+      "sourceTag": "বেসামরিক বিমান চলাচল কর্তৃপক্ষের প্রশাসনিক কর্মকর্তা ২০১৭ (Ch 28 • Q8)"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc1",
+      "front": "'Nothing succeeds like success'-এর বঙ্গানুবাদ হলো–",
+      "back": "উত্তর: জলেই জল বাঁধে — 'Nothing succeeds like success' ইংরেজি প্রবাদটির বঙ্গানুবাদ হলো 'জলেই জল বাঁধে'।"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc2",
+      "front": "'Barking dogs seldom bite'– এর বাংলা প্রবাদ কি?",
+      "back": "উত্তর: যত গর্জে তত বর্ষে না — 'Barking dogs seldom bite' এর বাংলা প্রবাদ 'যত গর্জে তত বর্ষে না'। সহজে ঘটে না (rare) এমন বোঝাতে seldom ব্যবহৃত হয়।"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc3",
+      "front": "'অতি ভক্তি চোরের লক্ষণ'",
+      "back": "উত্তর: Too much courtesy, too much craft — 'অতি ভক্তি চোরের লক্ষণ' প্রবাদটির সঠিক ইংরেজি অনুবাদ হলো 'Too much courtesy, too much craft'।"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc4",
+      "front": "The English equivalent of 'তিলকে তাল করা'",
+      "back": "উত্তর: Make a mountain out of a molehill. — 'তিলকে তাল করা'-এর ইংরেজি প্রবাদ হলো 'Make a mountain out of a molehill.'"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc5",
+      "front": "Use the correct phrase/word : A stitch in time saves–",
+      "back": "উত্তর: nine — সঠিক ইংরেজি প্রবাদটি হলো 'A stitch in time saves nine', যার অর্থ সময়ের এক ফোঁড় অসময়ের দশ ফোঁড়।"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc6",
+      "front": "One swallow does not make a–",
+      "back": "উত্তর: summer — 'One swallow does not make a summer' ইংরেজি প্রবাদটির বাংলা অর্থ 'এক মাঘে শীত যায় না'।"
+    },
+    {
+      "id": "bangla-phenoms-28-probad-bakko-fc7",
+      "front": "A friend — need is a friend indeed.",
+      "back": "উত্তর: in — প্রবাদ বাক্যটি হলো 'A friend in need is a friend indeed', যার অর্থ অসময়ের বন্ধুই প্রকৃত বন্ধু।"
+    }
+  ]
+}

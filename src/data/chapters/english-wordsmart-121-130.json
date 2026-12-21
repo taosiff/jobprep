@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-121-130",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 13: Words 121–130 (Bequest → Brevity)",
+  "subtitle": "Set 13 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 13 (Words 121–130)",
+  "summaryPoints": [
+    "121. Bequest (noun) — Money, property, or a cherished gift formally left to someone in a will [Legacy Gift]",
+    "122. Bereaved (adj.) — Grieving and deeply saddened after losing a [Grieving Heart]",
+    "123. Beset (verb) — To trouble, attack, or overwhelm relentlessly [Storm Surrounded]",
+    "124. Blasphemy (noun) — Disrespectful or irreverent speech or behavior [Pure Sacrilege]",
+    "125. Blatant (adj.) — Completely obvious, shameless, and done [Zero Disguise]",
+    "126. Blight (noun / verb) — A spreading disease, curse, or destructive force [Spreading Decay]",
+    "127. Blithe (adj.) — Carefree, cheerful, and light-hearted—often [Zero Stress Mode]",
+    "128. Bourgeois (adj. / noun) — Middle-class and focused on material comfort, [Boujee Status Vibes]",
+    "129. Bovine (adj.) — Cow-like—either literally relating to cattle, or [Moo... Zero Rush]",
+    "130. Brevity (noun) — Shortness of time or crisp conciseness in speech [Short = Smart]"
+  ],
+  "quickFormulasOrRules": [
+    "Bequest (Legacy Gift) vs Bereaved (Grieving Heart)",
+    "Blasphemy (Pure Sacrilege) vs Blatant (Zero Disguise)",
+    "Bourgeois (Boujee Status Vibes) vs Brevity (Short = Smart)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws13-121",
+      "front": "Bequest (noun)",
+      "back": "Money, property, or a cherished gift formally left to someone in a will; more broadly, any lasting legacy passed down to future generations (plural: bequests; related verb: bequeath).",
+      "mnemonic": "Legacy Gift — ",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-122",
+      "front": "Bereaved (adj.)",
+      "back": "Grieving and deeply saddened after losing a",
+      "mnemonic": "Grieving Heart — Old English “BE-” + “REAF” (to",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-123",
+      "front": "Beset (verb)",
+      "back": "To trouble, attack, or overwhelm relentlessly",
+      "mnemonic": "Storm Surrounded — Old English “BE-” (all around)",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-124",
+      "front": "Blasphemy (noun)",
+      "back": "Disrespectful or irreverent speech or behavior",
+      "mnemonic": "Pure Sacrilege — Greek “BLASPHEMIA” (speak-",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-125",
+      "front": "Blatant (adj.)",
+      "back": "Completely obvious, shameless, and done",
+      "mnemonic": "Zero Disguise — Coined by Edmund Spenser (from",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-126",
+      "front": "Blight (noun / verb)",
+      "back": "A spreading disease, curse, or destructive force",
+      "mnemonic": "Spreading Decay — Originally a mysterious plant disease",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-127",
+      "front": "Blithe (adj.)",
+      "back": "Carefree, cheerful, and light-hearted—often",
+      "mnemonic": "Zero Stress Mode — Old English blithe (joyous, merry)—",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-128",
+      "front": "Bourgeois (adj. / noun)",
+      "back": "Middle-class and focused on material comfort,",
+      "mnemonic": "Boujee Status Vibes — French bourgeois (town-dweller /",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-129",
+      "front": "Bovine (adj.)",
+      "back": "Cow-like—either literally relating to cattle, or",
+      "mnemonic": "Moo... Zero Rush — Latin bos / bovis (ox, cow)—think",
+      "tag": "Word Smart 121–130"
+    },
+    {
+      "id": "fc-ws13-130",
+      "front": "Brevity (noun)",
+      "back": "Shortness of time or crisp conciseness in speech",
+      "mnemonic": "Short = Smart — Latin brevis (short)—same root as",
+      "tag": "Word Smart 121–130"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws13-01",
+      "question": "Thanks to a philanthropist’s multimillion-dollar _____, the public university established full scholarships for first-generation science students.",
+      "options": [
+        "blasphemy",
+        "bequest",
+        "brevity",
+        "blight"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bequest (noun) means Money, property, or a cherished gift formally left to someone in a will; more broadly, any lasting legacy passed down to future generations (plural: bequests; related verb: bequeath).",
+      "mnemonic": "Legacy Gift = Bequest.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#121)"
+    },
+    {
+      "id": "mcq-ws13-02",
+      "question": "Community volunteers organized a support group and meal deliveries to assist _____ families navigating the difficult months after a sudden loss.",
+      "options": [
+        "bovine",
+        "bereaved",
+        "blatant",
+        "blithe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bereaved (adj.) means Grieving and deeply saddened after losing a",
+      "mnemonic": "Grieving Heart = Bereaved.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#122)"
+    },
+    {
+      "id": "mcq-ws13-03",
+      "question": "Coastal towns along the delta are frequently _____ by seasonal cyclones, prompting engineers to invest heavily in resilient drainage and early-warning networks.",
+      "options": [
+        "beset",
+        "brevity",
+        "blatant",
+        "blithe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beset (verb) means To trouble, attack, or overwhelm relentlessly",
+      "mnemonic": "Storm Surrounded = Beset.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#123)"
+    },
+    {
+      "id": "mcq-ws13-04",
+      "question": "In seventeenth-century Europe, astronomers who argued that the Earth revolved around the Sun were harshly condemned for _____ by entrenched authorities.",
+      "options": [
+        "blasphemy",
+        "bequest",
+        "brevity",
+        "blight"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blasphemy (noun) means Disrespectful or irreverent speech or behavior",
+      "mnemonic": "Pure Sacrilege = Blasphemy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#124)"
+    },
+    {
+      "id": "mcq-ws13-05",
+      "question": "Choose the closest SYNONYM of 'BLATANT':",
+      "options": [
+        "Grieving",
+        "Sacrilege",
+        "Flagrant",
+        "Legacy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Blatant (adj.) means completely obvious, shameless, and done. Synonyms: flagrant, glaring, shameless, brazen.",
+      "mnemonic": "Zero Disguise = Blatant.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#125)"
+    },
+    {
+      "id": "mcq-ws13-06",
+      "question": "A sudden fungal _____ wiped out nearly half the regional potato harvest before agricultural officers could contain the outbreak.",
+      "options": [
+        "blight",
+        "blasphemy",
+        "brevity",
+        "bequest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blight (noun / verb) means A spreading disease, curse, or destructive force",
+      "mnemonic": "Spreading Decay = Blight.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 121–130 (#126)"
+    },
+    {
+      "id": "mcq-ws13-07",
+      "question": "Tourists sometimes show a _____ disregard for rip-current warning flags until lifeguards blow their whistles to call them back.",
+      "options": [
+        "blithe",
+        "blatant",
+        "bovine",
+        "bourgeois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blithe (adj.) means Carefree, cheerful, and light-hearted—often",
+      "mnemonic": "Zero Stress Mode = Blithe.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 121–130 (#127)"
+    },
+    {
+      "id": "mcq-ws13-08",
+      "question": "Nineteenth-century European novels frequently satirized _____ obsession with parlor appearances, property titles, and respectable marriages.",
+      "options": [
+        "blithe",
+        "bereaved",
+        "bourgeois",
+        "blatant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bourgeois (adj. / noun) means Middle-class and focused on material comfort,",
+      "mnemonic": "Boujee Status Vibes = Bourgeois.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#128)"
+    },
+    {
+      "id": "mcq-ws13-09",
+      "question": "Choose the closest ANTONYM of 'BOVINE':",
+      "options": [
+        "Legacy",
+        "Carefree",
+        "Sharp",
+        "Flagrant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bovine (adj.) means cow-like—either literally relating to cattle, or; its direct antonym is sharp (antonyms: sharp, alert, nimble, agile).",
+      "mnemonic": "Moo... Zero Rush = Bovine (opposite = Sharp).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#129)"
+    },
+    {
+      "id": "mcq-ws13-10",
+      "question": "Emergency radio operators prize _____ above all else so critical coordinates stay clear even over noisy channels.",
+      "options": [
+        "blasphemy",
+        "blight",
+        "brevity",
+        "bequest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brevity (noun) means Shortness of time or crisp conciseness in speech",
+      "mnemonic": "Short = Smart = Brevity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 121–130 (#130)"
+    }
+  ],
+  "written": []
+}

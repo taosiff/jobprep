@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-111-120",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 12: Words 111–120 (Beget → Benign)",
+  "subtitle": "Set 12 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 12 (Words 111–120)",
+  "summaryPoints": [
+    "111. Beget (verb) — To cause, trigger, or give rise to something— [Chain Spark]",
+    "112. Belabor (verb) — To explain, argue, or harp on a point far too [Over-Explainer]",
+    "113. Beleaguer (verb) — To surround and overwhelm with constant [360 Siege Mode]",
+    "114. Belie (verb) — To give a false or misleading impression of [Fake Calm Mask]",
+    "115. Belittle (verb) — To make someone or something seem small, [Shrink-Ray Shade]",
+    "116. Belligerent (adj.) — Combative, hostile, and eager to pick a fight— [Fight Mode: Always On]",
+    "117. Bemused (adj.) — Puzzled, bewildered, or mildly lost in [Brain Loading... 404?]",
+    "118. Benefactor (noun) — A generous supporter or financial angel who [Angel Sponsor]",
+    "119. Benevolent (adj.) — Deeply kind, charitable, and genuinely wishing [Pure Goodwill 100%]",
+    "120. Benign (adj.) — Harmless, gentle, and non-threatening— [100% Safe & Harmless]"
+  ],
+  "quickFormulasOrRules": [
+    "Beget (Chain Spark) vs Belabor (Over-Explainer)",
+    "Belie (Fake Calm Mask) vs Belittle (Shrink-Ray Shade)",
+    "Benefactor (Angel Sponsor) vs Benign (100% Safe & Harmless)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws12-111",
+      "front": "Beget (verb)",
+      "back": "To cause, trigger, or give rise to something—",
+      "mnemonic": "Chain Spark — Old English “BE-” (thoroughly) +",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-112",
+      "front": "Belabor (verb)",
+      "back": "To explain, argue, or harp on a point far too",
+      "mnemonic": "Over-Explainer — “BE-” (excessively) + “LABOR”",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-113",
+      "front": "Beleaguer (verb)",
+      "back": "To surround and overwhelm with constant",
+      "mnemonic": "360 Siege Mode — Dutch “BELEGEREN” (to camp",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-114",
+      "front": "Belie (verb)",
+      "back": "To give a false or misleading impression of",
+      "mnemonic": "Fake Calm Mask — “BE-” + “LIE” (deceive/mis-",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-115",
+      "front": "Belittle (verb)",
+      "back": "To make someone or something seem small,",
+      "mnemonic": "Shrink-Ray Shade — “BE-” (make) + “LITTLE”",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-116",
+      "front": "Belligerent (adj.)",
+      "back": "Combative, hostile, and eager to pick a fight—",
+      "mnemonic": "Fight Mode: Always On — Latin bellum (war) + gerere (to",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-117",
+      "front": "Bemused (adj.)",
+      "back": "Puzzled, bewildered, or mildly lost in",
+      "mnemonic": "Brain Loading... 404? — Prefix be- (thoroughly) + muse",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-118",
+      "front": "Benefactor (noun)",
+      "back": "A generous supporter or financial angel who",
+      "mnemonic": "Angel Sponsor — Latin bene (good, well) + fac-",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-119",
+      "front": "Benevolent (adj.)",
+      "back": "Deeply kind, charitable, and genuinely wishing",
+      "mnemonic": "Pure Goodwill 100% — Latin bene (good) + volens (wishing,",
+      "tag": "Word Smart 111–120"
+    },
+    {
+      "id": "fc-ws12-120",
+      "front": "Benign (adj.)",
+      "back": "Harmless, gentle, and non-threatening—",
+      "mnemonic": "100% Safe & Harmless — Latin benignus (kindly, favorable,",
+      "tag": "Word Smart 111–120"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws12-01",
+      "question": "History repeatedly warns that unchecked revenge only _____ further violence until someone chooses to break the cycle.",
+      "options": [
+        "belittle",
+        "beleaguer",
+        "belie",
+        "begets"
+      ],
+      "correctIndex": 3,
+      "explanation": "Beget (verb) means To cause, trigger, or give rise to something—",
+      "mnemonic": "Chain Spark = Beget.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#111)"
+    },
+    {
+      "id": "mcq-ws12-02",
+      "question": "Skilled keynote speakers make their argument sharply and move forward, knowing that _____ an obvious statistic quickly loses the audience’s attention.",
+      "options": [
+        "beget",
+        "beleaguer",
+        "belaboring",
+        "belie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Belabor (verb) means To explain, argue, or harp on a point far too",
+      "mnemonic": "Over-Explainer = Belabor.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#112)"
+    },
+    {
+      "id": "mcq-ws12-03",
+      "question": "The _____ airline struggled to rebook thousands of stranded passengers after a sudden winter storm shut down three major hubs.",
+      "options": [
+        "belittle",
+        "belabor",
+        "beleaguered",
+        "belie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Beleaguer (verb) means To surround and overwhelm with constant",
+      "mnemonic": "360 Siege Mode = Beleaguer.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#113)"
+    },
+    {
+      "id": "mcq-ws12-04",
+      "question": "The tiny roadside cafe’s faded wooden door _____ the warm, bustling kitchen and award-winning biryani waiting inside.",
+      "options": [
+        "beleaguer",
+        "beget",
+        "belied",
+        "belittle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Belie (verb) means To give a false or misleading impression of",
+      "mnemonic": "Fake Calm Mask = Belie.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#114)"
+    },
+    {
+      "id": "mcq-ws12-05",
+      "question": "Choose the closest SYNONYM of 'BELITTLE':",
+      "options": [
+        "Bewildered",
+        "Contradict",
+        "Disparage",
+        "Besiege"
+      ],
+      "correctIndex": 2,
+      "explanation": "Belittle (verb) means to make someone or something seem small,. Synonyms: disparage, demean, deprecate, downgrade.",
+      "mnemonic": "Shrink-Ray Shade = Belittle.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#115)"
+    },
+    {
+      "id": "mcq-ws12-06",
+      "question": "Airline crews are trained to de-escalate _____ passengers swiftly before a minor seating dispute threatens cabin safety.",
+      "options": [
+        "benevolent",
+        "bemused",
+        "benign",
+        "belligerent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Belligerent (adj.) means Combative, hostile, and eager to pick a fight—",
+      "mnemonic": "Fight Mode: Always On = Belligerent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 111–120 (#116)"
+    },
+    {
+      "id": "mcq-ws12-07",
+      "question": "Tourists often stand _____ in front of complex subway transfer maps until a local commuter points them toward the right platform.",
+      "options": [
+        "bemused",
+        "belligerent",
+        "benign",
+        "benevolent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bemused (adj.) means Puzzled, bewildered, or mildly lost in",
+      "mnemonic": "Brain Loading... 404? = Bemused.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 111–120 (#117)"
+    },
+    {
+      "id": "mcq-ws12-08",
+      "question": "Countless rural scholarships and free medical clinics survive thanks to the steady support of a dedicated _____.",
+      "options": [
+        "benefactor",
+        "benign",
+        "belligerent",
+        "beleaguer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Benefactor (noun) means A generous supporter or financial angel who",
+      "mnemonic": "Angel Sponsor = Benefactor.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#118)"
+    },
+    {
+      "id": "mcq-ws12-09",
+      "question": "Choose the closest ANTONYM of 'BENEVOLENT':",
+      "options": [
+        "Hostile",
+        "Disparage",
+        "Malevolent",
+        "Generate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benevolent (adj.) means deeply kind, charitable, and genuinely wishing; its direct antonym is malevolent (antonyms: malevolent, cruel, selfish, malicious).",
+      "mnemonic": "Pure Goodwill 100% = Benevolent (opposite = Malevolent).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#119)"
+    },
+    {
+      "id": "mcq-ws12-10",
+      "question": "What looks like a _____ default router setting can sometimes expose sensitive diagnostics if left unreviewed on a public network.",
+      "options": [
+        "benevolent",
+        "bemused",
+        "benign",
+        "belligerent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benign (adj.) means Harmless, gentle, and non-threatening—",
+      "mnemonic": "100% Safe & Harmless = Benign.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 111–120 (#120)"
+    }
+  ],
+  "written": []
+}

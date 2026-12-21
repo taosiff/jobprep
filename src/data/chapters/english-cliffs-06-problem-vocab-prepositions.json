@@ -1,0 +1,173 @@
+{
+  "id": "english-cliffs-06-problem-vocab-prepositions",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 06: Problem Vocabulary, Prepositions & Mini-Test 6",
+  "subtitle": "Noun/Verb/Adj + Prepositions (pp. 289–290) & Authentic Mini-Test 6 Practice Set (pp. 293–299)",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Problem Vocabulary & Prepositions (pp. 264–299) + Mini-Test 6",
+  "summaryPoints": [
+    "MUST MEMORIZE — Nouns + Prepositions (p. 289): equivalent of, number of, example of, quality of, pair of, reason for, exception to, sample of, possibility of (fear/method/hatred/need/means can take 'of' or 'for').",
+    "MUST MEMORIZE — Verbs + Prepositions (p. 290): decide on, detract from, emerge from, participate in, confide in, plan on, engage in, pay for, escape from, depend on, approve of, succeed in, mingle with, remove from, rely on.",
+    "MUST MEMORIZE — Adjectives + Prepositions (p. 290): satisfied with, fond of, divorced from, isolated from, guilty of, afraid of, interested in, accustomed to, amenable to, inferior to, similar to, different from.",
+    "MUST MEMORIZE — High-Trap Confusing Words (Mini-Test 6, pp. 293–299): 'already' (before now) vs 'all ready' (completely prepared); 'useless' (no use) vs 'helpless' (unable to help oneself); 'except for' (NOT 'excepting for'); 'late' (tardy) vs 'lately' (recently); 'loose' (not tight) vs 'lose' (misplace); 'costumes' (outfits) vs 'customs' (traditions); 'formerly' (previously) vs 'formally' (officially); 'imaginative' (creative) vs 'imaginary' (unreal); 'consecutive' (in a row) vs 'consequent' (resulting)."
+  ],
+  "quickFormulasOrRules": [
+    "Adjectives: inferior TO | similar TO | different FROM | satisfied WITH | guilty OF | amenable TO",
+    "Verbs: confide IN | participate IN | detract FROM | emerge FROM | mingle WITH | approve OF",
+    "Mini-Test 6 Verbal Idioms: look after (take care of) | figure out (solve) | deprived of | according to | admittance to | known for"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl06-01",
+      "front": "Cliffs p. 290: Exact prepositions for: different ___, similar ___, inferior ___, amenable ___, satisfied ___?",
+      "back": "different FROM, similar TO, inferior TO, amenable TO, satisfied WITH.",
+      "mnemonic": "Different FROM (never 'than'!); Inferior/Similar/Amenable TO",
+      "tag": "Cliffs p. 290"
+    },
+    {
+      "id": "fc-cl06-02",
+      "front": "Cliffs Mini-Test 6: 'already' vs 'all ready', 'formerly' vs 'formally', 'loose' vs 'lose'?",
+      "back": "already = previously / before now; all ready = everyone prepared. formerly = previously; formally = officially. loose = not tight (adj); lose = fail to keep (verb).",
+      "mnemonic": "Already = time; All ready = 2 words = everyone ready!",
+      "tag": "Cliffs Mini-Test 6"
+    },
+    {
+      "id": "fc-cl06-03",
+      "front": "Cliffs p. 289–290: Exact prepositions for: exception ___, confide ___, detract ___, mingle ___?",
+      "back": "exception TO, confide IN, detract FROM, mingle WITH.",
+      "mnemonic": "Exception TO; Confide IN; Detract FROM; Mingle WITH",
+      "tag": "Cliffs pp. 289–290"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl06-01",
+      "question": "[Cliffs Mini-Test 6 Q.1] Even though the girls have _____ visited St. Augustine, they want to return to the Castillo de San Marcos.",
+      "options": ["all ready", "already", "all ready to", "always ready"],
+      "correctIndex": 1,
+      "explanation": "'Already' (one word) means previously/before now. 'All ready' means completely prepared (Cliffs p. 293, 299).",
+      "mnemonic": "Already = before now; All ready = everyone prepared.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.1 (p. 293)"
+    },
+    {
+      "id": "mcq-cl06-02",
+      "question": "[Cliffs Mini-Test 6 Q.2] As a result of his inconsistency _____ his constituents, the senator was not reelected.",
+      "options": ["in represent", "in representing", "to represent", "of represent"],
+      "correctIndex": 1,
+      "explanation": "Preposition 'in' must be followed by a gerund: 'in representing' (Cliffs p. 293, 299).",
+      "mnemonic": "Preposition + Gerund (`in representing`).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.2 (p. 293)"
+    },
+    {
+      "id": "mcq-cl06-03",
+      "question": "[Cliffs Mini-Test 6 Q.3] Knowing that it would be _____ to continue working for a nearly bankrupt company, Louise decided to find another job.",
+      "options": ["helpless", "useless", "usefully", "helplessly"],
+      "correctIndex": 1,
+      "explanation": "An action/effort is 'useless' (futile/of no use), whereas a person/creature is 'helpless' (unable to help oneself) (Cliffs p. 293, 299).",
+      "mnemonic": "Effort = useless; Person = helpless.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs Mini-Test 6 Q.3 (p. 293)"
+    },
+    {
+      "id": "mcq-cl06-04",
+      "question": "[Cliffs Mini-Test 6 Q.4] _____ the graduate students, everyone will have to take the exam on the same day.",
+      "options": ["Excepting for", "Except for", "Exception for", "Except of"],
+      "correctIndex": 1,
+      "explanation": "Use 'Except for' (NOT 'Excepting for') to exclude a group (Cliffs p. 293, 299).",
+      "mnemonic": "Except for (never 'Excepting for').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.4 (p. 293)"
+    },
+    {
+      "id": "mcq-cl06-05",
+      "question": "[Cliffs Mini-Test 6 Q.5] John always arrives _____ for his chemistry class even though he leaves his dormitory in plenty of time.",
+      "options": ["lately", "late", "latest", "laterly"],
+      "correctIndex": 1,
+      "explanation": "'Late' means tardy/after the scheduled time; 'lately' means recently (Cliffs p. 293, 299).",
+      "mnemonic": "Arrive LATE (tardy); LATELY = recently.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.5 (p. 293)"
+    },
+    {
+      "id": "mcq-cl06-06",
+      "question": "[Cliffs Mini-Test 6 Q.8] Many rural communities were deprived _____ clean drinking water after the cyclone.",
+      "options": ["from", "with", "of", "by"],
+      "correctIndex": 2,
+      "explanation": "'Deprived' always takes the preposition 'of' (Cliffs p. 299).",
+      "mnemonic": "Deprived OF.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.8 (p. 299)"
+    },
+    {
+      "id": "mcq-cl06-07",
+      "question": "[Cliffs Mini-Test 6 Q.12] It took the engineers nearly three hours to _____ the root cause of the memory leak.",
+      "options": ["figure in", "figure out", "figure on", "figure up"],
+      "correctIndex": 1,
+      "explanation": "'Figure out' is the verbal idiom meaning to solve or understand (Cliffs p. 299).",
+      "mnemonic": "Figure out = solve/understand.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs Mini-Test 6 Q.12 (p. 299)"
+    },
+    {
+      "id": "mcq-cl06-08",
+      "question": "[Cliffs Mini-Test 6 Q.22–23] The team won five _____ matches, thanks to their _____ strategy.",
+      "options": [
+        "consequent, imaginary",
+        "consecutive, imaginative",
+        "consecutive, imaginary",
+        "consequent, imaginative"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Consecutive' = following in unbroken sequence (in a row); 'imaginative' = creative/original (vs 'imaginary' = unreal) (Cliffs p. 299).",
+      "mnemonic": "Consecutive = in a row; Imaginative = creative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs Mini-Test 6 Q.22–23 (p. 299)"
+    },
+    {
+      "id": "mcq-cl06-09",
+      "question": "[Cliffs Mini-Test 6 Q.24–25] _____ an analyst at a private bank, she was finally granted admittance _____ the central bank's research wing.",
+      "options": [
+        "Formally, in",
+        "Formerly, to",
+        "Formally, to",
+        "Formerly, into"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Formerly' = previously (vs 'formally' = officially); 'admittance' takes the preposition 'to' (Cliffs p. 299).",
+      "mnemonic": "Formerly = previously; Admittance TO.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs Mini-Test 6 Q.24–25 (p. 299)"
+    },
+    {
+      "id": "mcq-cl06-10",
+      "question": "[Cliffs p. 290] The newly updated curriculum is significantly different _____ the older syllabus and is much more amenable _____ practical lab work.",
+      "options": [
+        "than, with",
+        "from, to",
+        "to, from",
+        "from, with"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cliffs p. 290 Adjectives + Prepositions: 'different FROM' (never 'than'!) and 'amenable TO'.",
+      "mnemonic": "Different FROM; Amenable TO.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 290"
+    }
+  ],
+  "written": []
+}

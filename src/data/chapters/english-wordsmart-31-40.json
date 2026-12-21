@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-31-40",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 04: Words 31–40 (Adverse → Agnostic)",
+  "subtitle": "Set 04 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 04 (Words 31–40)",
+  "summaryPoints": [
+    "31. Adverse (adj.) — Unfavorable, hostile, or working directly [Headwind Storm]",
+    "32. Aesthetic (adj.) — Concerned with beauty, art, and refined visual [Gallery-Grade Vibe]",
+    "33. Affable (adj.) — Warm, easy to talk to, genuinely friendly, [Golden Retriever Energy]",
+    "34. Affectation (noun) — Artificial, phony, or pretentious behavior, [Fake-Posh Flex]",
+    "35. Affinity (noun) — A natural liking, effortless attraction, or deep [Instant Magnetic Spark]",
+    "36. Affluent (adj.) —  [Diamond-Stack Wealth]",
+    "37. Agenda (noun) — A list of items to discuss or accomplish at a [Checklist + Hidden Plan]",
+    "38. Agrarian (adj.) — Relating to land, farming, agriculture, or [Sunny Red-Barn Farmland]",
+    "39. Aggregate (noun / verb) — (n.) A sum total or whole formed by combin- [4-in-1 Golden Total]",
+    "40. Agnostic (noun / adj.) — Someone who believes we cannot know for sure [Balanced Neutral Scale]"
+  ],
+  "quickFormulasOrRules": [
+    "Adverse (Headwind Storm) vs Aesthetic (Gallery-Grade Vibe)",
+    "Affectation (Fake-Posh Flex) vs Affinity (Instant Magnetic Spark)",
+    "Agrarian (Sunny Red-Barn Farmland) vs Agnostic (Balanced Neutral Scale)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws04-31",
+      "front": "Adverse (adj.)",
+      "back": "Unfavorable, hostile, or working directly",
+      "mnemonic": "Headwind Storm — “AD-” (toward/against) + “VER-",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-32",
+      "front": "Aesthetic (adj.)",
+      "back": "Concerned with beauty, art, and refined visual",
+      "mnemonic": "Gallery-Grade Vibe — Greek “AISTHETIKOS” (“sen-",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-33",
+      "front": "Affable (adj.)",
+      "back": "Warm, easy to talk to, genuinely friendly,",
+      "mnemonic": "Golden Retriever Energy — “AD-” (to) + “FARI” (to speak—",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-34",
+      "front": "Affectation (noun)",
+      "back": "Artificial, phony, or pretentious behavior,",
+      "mnemonic": "Fake-Posh Flex — “AD-” (to) + “FACERE” (to",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-35",
+      "front": "Affinity (noun)",
+      "back": "A natural liking, effortless attraction, or deep",
+      "mnemonic": "Instant Magnetic Spark — “AD-” (near/to) + “FINIS” (bor-",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-36",
+      "front": "Affluent (adj.)",
+      "back": "",
+      "mnemonic": "Diamond-Stack Wealth — From Latin ad- (toward) + fluere (to",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-37",
+      "front": "Agenda (noun)",
+      "back": "A list of items to discuss or accomplish at a",
+      "mnemonic": "Checklist + Hidden Plan — From Latin agere (to do—literally",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-38",
+      "front": "Agrarian (adj.)",
+      "back": "Relating to land, farming, agriculture, or",
+      "mnemonic": "Sunny Red-Barn Farmland — Spot AGRI- (as in agriculture!) from",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-39",
+      "front": "Aggregate (noun / verb)",
+      "back": "(n.) A sum total or whole formed by combin-",
+      "mnemonic": "4-in-1 Golden Total — AG- (to) + GREG (flock or herd,",
+      "tag": "Word Smart 31–40"
+    },
+    {
+      "id": "fc-ws04-40",
+      "front": "Agnostic (noun / adj.)",
+      "back": "Someone who believes we cannot know for sure",
+      "mnemonic": "Balanced Neutral Scale — A- (without) + GNOST (knowl-",
+      "tag": "Word Smart 31–40"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws04-01",
+      "question": "Our radio-link simulation tests how the receiver maintains low bit-error rates even under _____ atmospheric interference and multipath fading.",
+      "options": [
+        "affluent",
+        "adverse",
+        "aesthetic",
+        "affable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adverse (adj.) means Unfavorable, hostile, or working directly",
+      "mnemonic": "Headwind Storm = Adverse.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#31)"
+    },
+    {
+      "id": "mcq-ws04-02",
+      "question": "Great UI engineering pairs fast backend performance with clean _____ hierarchy so users immediately trust the product.",
+      "options": [
+        "affluent",
+        "aesthetic",
+        "agrarian",
+        "affable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aesthetic (adj.) means Concerned with beauty, art, and refined visual",
+      "mnemonic": "Gallery-Grade Vibe = Aesthetic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#32)"
+    },
+    {
+      "id": "mcq-ws04-03",
+      "question": "His _____ leadership style encourages junior engineers to ask candid questions during design reviews without fear of judgment.",
+      "options": [
+        "adverse",
+        "aesthetic",
+        "agrarian",
+        "affable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Affable (adj.) means Warm, easy to talk to, genuinely friendly,",
+      "mnemonic": "Golden Retriever Energy = Affable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#33)"
+    },
+    {
+      "id": "mcq-ws04-04",
+      "question": "Strong technical communicators explain complex algorithms clearly without hiding behind jargon or intellectual _____.",
+      "options": [
+        "affectation",
+        "agenda",
+        "aggregate",
+        "affinity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Affectation (noun) means Artificial, phony, or pretentious behavior,",
+      "mnemonic": "Fake-Posh Flex = Affectation.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#34)"
+    },
+    {
+      "id": "mcq-ws04-05",
+      "question": "Choose the closest SYNONYM of 'AFFINITY':",
+      "options": [
+        "Amiable",
+        "Kinship",
+        "Unfavorable",
+        "Skeptical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Affinity (noun) means a natural liking, effortless attraction, or deep. Synonyms: kinship, rapport, attraction, fondness.",
+      "mnemonic": "Instant Magnetic Spark = Affinity.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#35)"
+    },
+    {
+      "id": "mcq-ws04-06",
+      "question": "When designing telecom infrastructure, we have to ensure rural coverage stays just as reliable as service in _____ urban districts.” 4",
+      "options": [
+        "adverse",
+        "aesthetic",
+        "affluent",
+        "agrarian"
+      ],
+      "correctIndex": 2,
+      "explanation": "Affluent (adj.) means ",
+      "mnemonic": "Diamond-Stack Wealth = Affluent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 31–40 (#36)"
+    },
+    {
+      "id": "mcq-ws04-07",
+      "question": "To keep daily stand-ups crisp, I set a three-point _____—completed milestones, active blockers, and next sprint targets—so nothing drags past fifteen minutes.",
+      "options": [
+        "affectation",
+        "agenda",
+        "affinity",
+        "agnostic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Agenda (noun) means A list of items to discuss or accomplish at a",
+      "mnemonic": "Checklist + Hidden Plan = Agenda.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 31–40 (#37)"
+    },
+    {
+      "id": "mcq-ws04-08",
+      "question": "Low-power IoT soil sensors and LoRaWAN telemetry are revolutionizing _____ regions by automating irrigation and protecting crop yields.",
+      "options": [
+        "affluent",
+        "adverse",
+        "aesthetic",
+        "agrarian"
+      ],
+      "correctIndex": 3,
+      "explanation": "Agrarian (adj.) means Relating to land, farming, agriculture, or",
+      "mnemonic": "Sunny Red-Barn Farmland = Agrarian.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#38)"
+    },
+    {
+      "id": "mcq-ws04-09",
+      "question": "Choose the closest ANTONYM of 'AGGREGATE':",
+      "options": [
+        "Unfavorable",
+        "Agricultural",
+        "Fragment",
+        "Wealthy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aggregate (noun / verb) means (n.) a sum total or whole formed by combin-; its direct antonym is fragment (antonyms: fragment, individual part, disperse, separate).",
+      "mnemonic": "4-in-1 Golden Total = Aggregate (opposite = Fragment).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#39)"
+    },
+    {
+      "id": "mcq-ws04-10",
+      "question": "We built our telemetry pipeline to be cloud-_____ using Docker and standard REST APIs, so it deploys cleanly on AWS, GCP, or on-premise servers.” 7",
+      "options": [
+        "affinity",
+        "agnostic",
+        "aggregate",
+        "agenda"
+      ],
+      "correctIndex": 1,
+      "explanation": "Agnostic (noun / adj.) means Someone who believes we cannot know for sure",
+      "mnemonic": "Balanced Neutral Scale = Agnostic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 31–40 (#40)"
+    }
+  ],
+  "written": []
+}

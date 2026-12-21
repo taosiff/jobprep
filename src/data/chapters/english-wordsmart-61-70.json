@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-61-70",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 07: Words 61–70 (Analogy → Apathy)",
+  "subtitle": "Set 07 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 07 (Words 61–70)",
+  "summaryPoints": [
+    "61. Analogy (noun) — A comparison between two different things [Smart Bridge]",
+    "62. Anarchy (noun) — A state of total lawlessness, disorder, and chaos [Zero Rules]",
+    "63. Anecdote (noun) — A short, entertaining, or revealing true story [Story Gem]",
+    "64. Anguish (noun) — Severe, agonizing emotional grief, heartbreak, [Deep Heartache]",
+    "65. Animosity (noun) — Strong, bitter hostility, deep resentment, or [Bitter Rivalry]",
+    "66. Anomaly (noun) — An irregularity, oddball, or weird exception that breaks the normal pattern—something so out of place that it immediately stands out from everything else in the lineup [Cyber Duck Outlier]",
+    "67. Antecedent (noun) — Someone or something that came before and [Original Blueprint]",
+    "68. Antipathy (noun) — A strong, deep-seated feeling of dislike, aver- [Instant Repel Force]",
+    "69. Antithesis (noun) — The direct, exact opposite of something or [Exact Opposite]",
+    "70. Apathy (noun) — A complete lack of interest, emotion, or [Unbothered Tea Mode]"
+  ],
+  "quickFormulasOrRules": [
+    "Analogy (Smart Bridge) vs Anarchy (Zero Rules)",
+    "Anguish (Deep Heartache) vs Animosity (Bitter Rivalry)",
+    "Antipathy (Instant Repel Force) vs Apathy (Unbothered Tea Mode)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws07-61",
+      "front": "Analogy (noun)",
+      "back": "A comparison between two different things",
+      "mnemonic": "Smart Bridge — Greek “ANA-” (according to",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-62",
+      "front": "Anarchy (noun)",
+      "back": "A state of total lawlessness, disorder, and chaos",
+      "mnemonic": "Zero Rules — Greek “AN-” (without) + “AR-",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-63",
+      "front": "Anecdote (noun)",
+      "back": "A short, entertaining, or revealing true story",
+      "mnemonic": "Story Gem — Greek “ANEKDOTA” (“things",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-64",
+      "front": "Anguish (noun)",
+      "back": "Severe, agonizing emotional grief, heartbreak,",
+      "mnemonic": "Deep Heartache — Latin “ANGUSTUS” (“narrow,",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-65",
+      "front": "Animosity (noun)",
+      "back": "Strong, bitter hostility, deep resentment, or",
+      "mnemonic": "Bitter Rivalry — Latin “ANIMUS” (“spirit, fierce",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-66",
+      "front": "Anomaly (noun)",
+      "back": "An irregularity, oddball, or weird exception that breaks the normal pattern—something so out of place that it immediately stands out from everything else in the lineup.",
+      "mnemonic": "Cyber Duck Outlier — ",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-67",
+      "front": "Antecedent (noun)",
+      "back": "Someone or something that came before and",
+      "mnemonic": "Original Blueprint — Latin ante- (before—like A.M. = ante",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-68",
+      "front": "Antipathy (noun)",
+      "back": "A strong, deep-seated feeling of dislike, aver-",
+      "mnemonic": "Instant Repel Force — Greek anti- (against) + pathos (feel-",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-69",
+      "front": "Antithesis (noun)",
+      "back": "The direct, exact opposite of something or",
+      "mnemonic": "Exact Opposite — Greek anti- (against/opposite) + the-",
+      "tag": "Word Smart 61–70"
+    },
+    {
+      "id": "fc-ws07-70",
+      "front": "Apathy (noun)",
+      "back": "A complete lack of interest, emotion, or",
+      "mnemonic": "Unbothered Tea Mode — Greek a- (without) + pathos",
+      "tag": "Word Smart 61–70"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws07-01",
+      "question": "Great professors rarely drown students in raw jargon; instead, they reach for a crisp everyday _____ that turns an abstract equation into something visual.",
+      "options": [
+        "antithesis",
+        "analogy",
+        "anarchy",
+        "antipathy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Analogy (noun) means A comparison between two different things",
+      "mnemonic": "Smart Bridge = Analogy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#61)"
+    },
+    {
+      "id": "mcq-ws07-02",
+      "question": "When the main traffic signals went dead during the monsoon downpour, the four-way intersection quickly spiraled into honking _____.",
+      "options": [
+        "anecdote",
+        "antithesis",
+        "analogy",
+        "anarchy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Anarchy (noun) means A state of total lawlessness, disorder, and chaos",
+      "mnemonic": "Zero Rules = Anarchy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#62)"
+    },
+    {
+      "id": "mcq-ws07-03",
+      "question": "While personal _____ make a speech memorable, medical researchers rely on large clinical trials rather than anecdotal evidence to prove a treatment works.",
+      "options": [
+        "anarchy",
+        "anecdotes",
+        "antecedent",
+        "anguish"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anecdote (noun) means A short, entertaining, or revealing true story",
+      "mnemonic": "Story Gem = Anecdote.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#63)"
+    },
+    {
+      "id": "mcq-ws07-04",
+      "question": "The documentary captured the quiet _____ of coastal families returning to inspect their flooded homes after the cyclone passed.",
+      "options": [
+        "anguish",
+        "anomaly",
+        "antecedent",
+        "antipathy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anguish (noun) means Severe, agonizing emotional grief, heartbreak,",
+      "mnemonic": "Deep Heartache = Anguish.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#64)"
+    },
+    {
+      "id": "mcq-ws07-05",
+      "question": "Choose the closest SYNONYM of 'ANIMOSITY':",
+      "options": [
+        "Hostility",
+        "Aversion",
+        "Predecessor",
+        "Chaos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Animosity (noun) means strong, bitter hostility, deep resentment, or. Synonyms: hostility, resentment, antagonism, bitterness.",
+      "mnemonic": "Bitter Rivalry = Animosity.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#65)"
+    },
+    {
+      "id": "mcq-ws07-06",
+      "question": "The bank’s fraud system immediately flagged a midnight purchase from another continent as a suspicious _____ and froze the card.",
+      "options": [
+        "apathy",
+        "antipathy",
+        "anomaly",
+        "animosity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Anomaly (noun) means An irregularity, oddball, or weird exception that breaks the normal pattern—something so out of place that it immediately stands out from everything else in the lineup.",
+      "mnemonic": "Cyber Duck Outlier = Anomaly.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 61–70 (#66)"
+    },
+    {
+      "id": "mcq-ws07-07",
+      "question": "Historians trace the mechanical abacus as a distant _____ of today’s high-speed digital calculators and computers.",
+      "options": [
+        "anomaly",
+        "antecedent",
+        "analogy",
+        "animosity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Antecedent (noun) means Someone or something that came before and",
+      "mnemonic": "Original Blueprint = Antecedent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 61–70 (#67)"
+    },
+    {
+      "id": "mcq-ws07-08",
+      "question": "Public _____ toward the sudden parking-fee hike forced the city committee to hold an emergency review meeting.",
+      "options": [
+        "anecdote",
+        "animosity",
+        "antecedent",
+        "antipathy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Antipathy (noun) means A strong, deep-seated feeling of dislike, aver-",
+      "mnemonic": "Instant Repel Force = Antipathy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#68)"
+    },
+    {
+      "id": "mcq-ws07-09",
+      "question": "Choose the closest ANTONYM of 'ANTITHESIS':",
+      "options": [
+        "Agony",
+        "Comparison",
+        "Irregularity",
+        "Identical Twin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Antithesis (noun) means the direct, exact opposite of something or; its direct antonym is identical twin (antonyms: identical twin, mirror image, equivalent, same).",
+      "mnemonic": "Exact Opposite = Antithesis (opposite = Identical Twin).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#69)"
+    },
+    {
+      "id": "mcq-ws07-10",
+      "question": "Low voter turnout in local elections is often blamed less on anger and more on widespread civic _____.",
+      "options": [
+        "apathy",
+        "anarchy",
+        "antithesis",
+        "analogy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Apathy (noun) means A complete lack of interest, emotion, or",
+      "mnemonic": "Unbothered Tea Mode = Apathy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 61–70 (#70)"
+    }
+  ],
+  "written": []
+}

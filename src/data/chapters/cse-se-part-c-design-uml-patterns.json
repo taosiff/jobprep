@@ -1,0 +1,581 @@
+{
+  "id": "cse-se-part-c-design-uml-patterns",
+  "subject": "cse",
+  "partId": "software-engineering",
+  "title": "Part C: Design, Cohesion, Coupling, UML & GoF Patterns (Q51–Q85)",
+  "subtitle": "Cohesion/Coupling Hierarchy, SOLID, MVC, DFD, UML 2.0 & Creational/Structural/Behavioral Patterns (35 MCQs)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "IBA",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 21,
+  "tags": [
+    "Software Engineering",
+    "CSE Technical",
+    "BD Govt IT & Bank Jobs"
+  ],
+  "notesMarkdown": "## Part C: Design, Cohesion, Coupling, UML & GoF Patterns (Q51–Q85)\n\nCohesion/Coupling Hierarchy, SOLID, MVC, DFD, UML 2.0 & Creational/Structural/Behavioral Patterns\n\n- **Q51.** The most desirable combination in modular software design is: → **`High Cohesion, Low Coupling`** (Good modular design maximizes Cohesion (within a module) and minimizes Coupling (between modules).)\n- **Q52.** Which type of Cohesion is the BEST (strongest)? → **`Functional`** (Cohesion from best to worst: Functional > Sequential > Communicational > Procedural > Temporal > Logical > Coincidental.)\n- **Q53.** Which type of Cohesion is the WORST (weakest)? → **`Coincidental`** (Coincidental cohesion groups unrelated tasks arbitrarily and is the weakest form.)\n- **Q54.** Which type of Coupling is the BEST (loosest)? → **`Data Coupling`** (Coupling from best (loosest) to worst (tightest): Data < Stamp < Control < External < Common < Content.)\n- **Q55.** Which type of Coupling is the WORST (tightest)? → **`Content Coupling`** (Content coupling (one module directly modifies another module's internals) is the worst.)\n- **Q56.** Two modules sharing the same global variable exhibit: → **`Common Coupling`** (Common coupling occurs when modules share global data/variables.)\n- **Q57.** Passing an entire data structure (struct/object) when only two fields are needed is: → **`Stamp Coupling`** (Stamp coupling passes a composite data structure when only a subset of its fields is used.)\n- **Q58.** Passing a boolean flag from Module A to control which branch Module B executes is: → **`Control Coupling`** (Control coupling passes control flags to dictate another module's internal execution flow.)\n- **Q59.** Grouping all initialization routines into one module because they run at startup is: → **`Temporal Cohesion`** (Temporal cohesion groups elements executed at the same time (e.g., startup/initialization).)\n- **Q60.** When the output of one part of a module serves as input to the next part, it is: → **`Sequential Cohesion`** (Sequential cohesion chains operations where output of one becomes input to the next.)\n- **Q61.** In SOLID principles, \"O\" stands for: → **`Open/Closed Principle`** (SOLID = Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.)\n- **Q62.** “A class should have only one reason to change” defines which SOLID principle? → **`SRP`** (Single Responsibility Principle (SRP): a class should have one and only one reason to change.)\n- **Q63.** In MVC architecture, which component handles user input and coordinates Model and View? → **`Controller`** (The Controller processes user input, updates the Model, and selects the View to render.)\n- **Q64.** Which symbol is NOT used in a Data Flow Diagram (DFD)? → **`Diamond (Decision)`** (DFDs do not use decision diamonds (those belong to Flowcharts / UML Activity diagrams).)\n- **Q65.** A Level-0 DFD is also called a: → **`Context Diagram`** (Level-0 DFD is known as the Context Diagram (shows the entire system as a single process).)\n- **Q66.** Which component is typically omitted in a Level-0 DFD? → **`Data Stores`** (Data Stores are hidden inside the single system bubble at Level-0 and appear at Level-1+.)\n- **Q67.** How many diagram types are defined in UML 2.0? → **`14`** (UML 2.x defines 14 diagram types (7 Structural + 7 Behavioral).)\n- **Q68.** Which of the following is a Structural UML diagram? → **`Class Diagram`** (Class Diagram is a Structural UML diagram; Sequence, Use Case, and Activity are Behavioral.)\n- **Q69.** Which of the following is a Behavioral UML diagram? → **`Sequence Diagram`** (Sequence Diagram is a Behavioral UML diagram showing interactions over time.)\n- **Q70.** In a UML Use Case diagram, a mandatory sub-behavior is shown using: → **`<<include>>`** (<<include>> represents a mandatory/reused sub-behavior always executed by the base use case.)\n- **Q71.** In a UML Use Case diagram, an optional/conditional behavior is shown using: → **`<<extend>>`** (<<extend>> represents optional or conditional behavior added to a base use case.)\n- **Q72.** In a UML Class diagram, a filled black diamond (◆) represents: → **`Composition`** (A filled diamond denotes Composition (strong whole-part ownership where part dies with whole).)\n- **Q73.** In a UML Class diagram, a hollow diamond (◇) represents: → **`Aggregation`** (A hollow diamond denotes Aggregation (weak whole-part relationship where parts can exist independently).)\n- **Q74.** In a UML Class diagram, a solid line with a hollow triangle arrowhead represents: → **`Generalization (Inheritance)`** (Solid line + hollow triangle arrowhead represents Generalization (Inheritance).)\n- **Q75.** In UML visibility notation, # denotes: → **`Protected`** (UML visibility: + Public, - Private, # Protected, ~ Package.)\n- **Q76.** Which UML diagram best shows the time-ordered sequence of messages between objects? → **`Sequence Diagram`** (Sequence Diagram models time-ordered message exchanges across object lifelines.)\n- **Q77.** Which UML diagram shows physical hardware nodes and deployed software artifacts? → **`Deployment Diagram`** (Deployment Diagram maps software artifacts onto physical hardware nodes.)\n- **Q78.** Which GoF Design Pattern ensures a class has only one instance globally? → **`Singleton`** (Singleton restricts instantiation of a class to a single global instance.)\n- **Q79.** Singleton, Factory Method, and Builder belong to which GoF category? → **`Creational`** (Creational patterns deal with object creation mechanisms (Singleton, Factory, Builder, Prototype).)\n- **Q80.** Adapter, Decorator, Facade, and Proxy belong to which GoF category? → **`Structural`** (Structural patterns compose classes/objects into larger structures.)\n- **Q81.** Observer, Strategy, Command, and Iterator belong to which GoF category? → **`Behavioral`** (Behavioral patterns focus on communication and responsibility assignment between objects.)\n- **Q82.** Which pattern lets incompatible interfaces work together? → **`Adapter`** (Adapter wraps an incompatible interface to make it compatible with the client's expected interface.)\n- **Q83.** Which pattern implements a 1-to-many publish/subscribe notification mechanism? → **`Observer`** (Observer notifies all subscribed dependents automatically when the subject's state changes.)\n- **Q84.** Which pattern provides a simplified front interface to a complex subsystem? → **`Facade`** (Facade provides a unified, simplified interface to a set of complex subsystem interfaces.)\n- **Q85.** Which architectural style breaks an application into small, independently deployable services? → **`Microservices`** (Microservices decompose an app into small, loosely coupled, independently deployable services.)",
+  "mcqs": [
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q1",
+      "question": "The most desirable combination in modular software design is:",
+      "options": [
+        "Low Cohesion, High Coupling",
+        "High Cohesion, Low Coupling",
+        "High Cohesion, High Coupling",
+        "Low Cohesion, Low Coupling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Good modular design maximizes Cohesion (within a module) and minimizes Coupling (between modules).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q51"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q2",
+      "question": "Which type of Cohesion is the BEST (strongest)?",
+      "options": [
+        "Coincidental",
+        "Logical",
+        "Temporal",
+        "Functional"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cohesion from best to worst: Functional > Sequential > Communicational > Procedural > Temporal > Logical > Coincidental.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q52"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q3",
+      "question": "Which type of Cohesion is the WORST (weakest)?",
+      "options": [
+        "Functional",
+        "Sequential",
+        "Coincidental",
+        "Procedural"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coincidental cohesion groups unrelated tasks arbitrarily and is the weakest form.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q53"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q4",
+      "question": "Which type of Coupling is the BEST (loosest)?",
+      "options": [
+        "Content Coupling",
+        "Common Coupling",
+        "Data Coupling",
+        "Control Coupling"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coupling from best (loosest) to worst (tightest): Data < Stamp < Control < External < Common < Content.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q54"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q5",
+      "question": "Which type of Coupling is the WORST (tightest)?",
+      "options": [
+        "Data Coupling",
+        "Stamp Coupling",
+        "Content Coupling",
+        "External Coupling"
+      ],
+      "correctIndex": 2,
+      "explanation": "Content coupling (one module directly modifies another module's internals) is the worst.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q55"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q6",
+      "question": "Two modules sharing the same global variable exhibit:",
+      "options": [
+        "Data Coupling",
+        "Common Coupling",
+        "Stamp Coupling",
+        "Functional Cohesion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Common coupling occurs when modules share global data/variables.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q56"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q7",
+      "question": "Passing an entire data structure (struct/object) when only two fields are needed is:",
+      "options": [
+        "Stamp Coupling",
+        "Content Coupling",
+        "Data Coupling",
+        "External Coupling"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stamp coupling passes a composite data structure when only a subset of its fields is used.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q57"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q8",
+      "question": "Passing a boolean flag from Module A to control which branch Module B executes is:",
+      "options": [
+        "Data Coupling",
+        "Control Coupling",
+        "Common Coupling",
+        "Stamp Coupling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Control coupling passes control flags to dictate another module's internal execution flow.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q58"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q9",
+      "question": "Grouping all initialization routines into one module because they run at startup is:",
+      "options": [
+        "Functional Cohesion",
+        "Temporal Cohesion",
+        "Sequential Cohesion",
+        "Communicational Cohesion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Temporal cohesion groups elements executed at the same time (e.g., startup/initialization).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q59"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q10",
+      "question": "When the output of one part of a module serves as input to the next part, it is:",
+      "options": [
+        "Sequential Cohesion",
+        "Logical Cohesion",
+        "Temporal Cohesion",
+        "Coincidental Cohesion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sequential cohesion chains operations where output of one becomes input to the next.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q60"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q11",
+      "question": "In SOLID principles, \"O\" stands for:",
+      "options": [
+        "Object-Oriented",
+        "Open/Closed Principle",
+        "Optimal Coupling",
+        "Operational Design"
+      ],
+      "correctIndex": 1,
+      "explanation": "SOLID = Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q61"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q12",
+      "question": "“A class should have only one reason to change” defines which SOLID principle?",
+      "options": [
+        "SRP",
+        "OCP",
+        "LSP",
+        "DIP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Single Responsibility Principle (SRP): a class should have one and only one reason to change.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q62"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q13",
+      "question": "In MVC architecture, which component handles user input and coordinates Model and View?",
+      "options": [
+        "Model",
+        "View",
+        "Controller",
+        "Database"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Controller processes user input, updates the Model, and selects the View to render.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q63"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q14",
+      "question": "Which symbol is NOT used in a Data Flow Diagram (DFD)?",
+      "options": [
+        "Circle (Process)",
+        "Rectangle (External Entity)",
+        "Open-ended rectangle (Data Store)",
+        "Diamond (Decision)"
+      ],
+      "correctIndex": 3,
+      "explanation": "DFDs do not use decision diamonds (those belong to Flowcharts / UML Activity diagrams).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q64"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q15",
+      "question": "A Level-0 DFD is also called a:",
+      "options": [
+        "Detailed Diagram",
+        "Context Diagram",
+        "Sequence Diagram",
+        "Entity Diagram"
+      ],
+      "correctIndex": 1,
+      "explanation": "Level-0 DFD is known as the Context Diagram (shows the entire system as a single process).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q65"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q16",
+      "question": "Which component is typically omitted in a Level-0 DFD?",
+      "options": [
+        "External Entities",
+        "Data Flows",
+        "Data Stores",
+        "Central Process"
+      ],
+      "correctIndex": 2,
+      "explanation": "Data Stores are hidden inside the single system bubble at Level-0 and appear at Level-1+.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q66"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q17",
+      "question": "How many diagram types are defined in UML 2.0?",
+      "options": [
+        "5",
+        "9",
+        "14",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "UML 2.x defines 14 diagram types (7 Structural + 7 Behavioral).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q67"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q18",
+      "question": "Which of the following is a Structural UML diagram?",
+      "options": [
+        "Sequence Diagram",
+        "Use Case Diagram",
+        "Class Diagram",
+        "Activity Diagram"
+      ],
+      "correctIndex": 2,
+      "explanation": "Class Diagram is a Structural UML diagram; Sequence, Use Case, and Activity are Behavioral.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q68"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q19",
+      "question": "Which of the following is a Behavioral UML diagram?",
+      "options": [
+        "Class Diagram",
+        "Deployment Diagram",
+        "Component Diagram",
+        "Sequence Diagram"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sequence Diagram is a Behavioral UML diagram showing interactions over time.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q69"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q20",
+      "question": "In a UML Use Case diagram, a mandatory sub-behavior is shown using:",
+      "options": [
+        "<<extend>>",
+        "<<include>>",
+        "Composition",
+        "Aggregation"
+      ],
+      "correctIndex": 1,
+      "explanation": "<<include>> represents a mandatory/reused sub-behavior always executed by the base use case.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q70"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q21",
+      "question": "In a UML Use Case diagram, an optional/conditional behavior is shown using:",
+      "options": [
+        "<<extend>>",
+        "<<include>>",
+        "Realization",
+        "Multiplicity"
+      ],
+      "correctIndex": 0,
+      "explanation": "<<extend>> represents optional or conditional behavior added to a base use case.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q71"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q22",
+      "question": "In a UML Class diagram, a filled black diamond (◆) represents:",
+      "options": [
+        "Association",
+        "Aggregation",
+        "Composition",
+        "Inheritance"
+      ],
+      "correctIndex": 2,
+      "explanation": "A filled diamond denotes Composition (strong whole-part ownership where part dies with whole).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q72"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q23",
+      "question": "In a UML Class diagram, a hollow diamond (◇) represents:",
+      "options": [
+        "Aggregation",
+        "Composition",
+        "Dependency",
+        "Realization"
+      ],
+      "correctIndex": 0,
+      "explanation": "A hollow diamond denotes Aggregation (weak whole-part relationship where parts can exist independently).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q73"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q24",
+      "question": "In a UML Class diagram, a solid line with a hollow triangle arrowhead represents:",
+      "options": [
+        "Composition",
+        "Generalization (Inheritance)",
+        "Dependency",
+        "Aggregation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Solid line + hollow triangle arrowhead represents Generalization (Inheritance).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q74"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q25",
+      "question": "In UML visibility notation, # denotes:",
+      "options": [
+        "Public",
+        "Private",
+        "Protected",
+        "Package"
+      ],
+      "correctIndex": 2,
+      "explanation": "UML visibility: + Public, - Private, # Protected, ~ Package.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q75"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q26",
+      "question": "Which UML diagram best shows the time-ordered sequence of messages between objects?",
+      "options": [
+        "Class Diagram",
+        "Sequence Diagram",
+        "Deployment Diagram",
+        "Package Diagram"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sequence Diagram models time-ordered message exchanges across object lifelines.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q76"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q27",
+      "question": "Which UML diagram shows physical hardware nodes and deployed software artifacts?",
+      "options": [
+        "Deployment Diagram",
+        "Activity Diagram",
+        "Use Case Diagram",
+        "Statechart"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deployment Diagram maps software artifacts onto physical hardware nodes.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q77"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q28",
+      "question": "Which GoF Design Pattern ensures a class has only one instance globally?",
+      "options": [
+        "Factory",
+        "Singleton",
+        "Observer",
+        "Adapter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Singleton restricts instantiation of a class to a single global instance.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q78"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q29",
+      "question": "Singleton, Factory Method, and Builder belong to which GoF category?",
+      "options": [
+        "Creational",
+        "Structural",
+        "Behavioral",
+        "Architectural"
+      ],
+      "correctIndex": 0,
+      "explanation": "Creational patterns deal with object creation mechanisms (Singleton, Factory, Builder, Prototype).",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q79"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q30",
+      "question": "Adapter, Decorator, Facade, and Proxy belong to which GoF category?",
+      "options": [
+        "Creational",
+        "Structural",
+        "Behavioral",
+        "Concurrent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Structural patterns compose classes/objects into larger structures.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q80"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q31",
+      "question": "Observer, Strategy, Command, and Iterator belong to which GoF category?",
+      "options": [
+        "Creational",
+        "Structural",
+        "Behavioral",
+        "Data"
+      ],
+      "correctIndex": 2,
+      "explanation": "Behavioral patterns focus on communication and responsibility assignment between objects.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q81"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q32",
+      "question": "Which pattern lets incompatible interfaces work together?",
+      "options": [
+        "Singleton",
+        "Adapter",
+        "Observer",
+        "Prototype"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adapter wraps an incompatible interface to make it compatible with the client's expected interface.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q82"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q33",
+      "question": "Which pattern implements a 1-to-many publish/subscribe notification mechanism?",
+      "options": [
+        "Facade",
+        "Observer",
+        "Builder",
+        "Proxy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Observer notifies all subscribed dependents automatically when the subject's state changes.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q83"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q34",
+      "question": "Which pattern provides a simplified front interface to a complex subsystem?",
+      "options": [
+        "Facade",
+        "Strategy",
+        "Factory",
+        "Iterator"
+      ],
+      "correctIndex": 0,
+      "explanation": "Facade provides a unified, simplified interface to a set of complex subsystem interfaces.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q84"
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-q35",
+      "question": "Which architectural style breaks an application into small, independently deployable services?",
+      "options": [
+        "Monolith",
+        "Microservices",
+        "Mainframe",
+        "Batch"
+      ],
+      "correctIndex": 1,
+      "explanation": "Microservices decompose an app into small, loosely coupled, independently deployable services.",
+      "examTaker": "BIBM",
+      "topic": "Part C",
+      "sourceTag": "Software Engineering Master Book • Q85"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc1",
+      "front": "The most desirable combination in modular software design is:",
+      "back": "High Cohesion, Low Coupling — Good modular design maximizes Cohesion (within a module) and minimizes Coupling (between modules)."
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc2",
+      "front": "Which type of Cohesion is the BEST (strongest)?",
+      "back": "Functional — Cohesion from best to worst: Functional > Sequential > Communicational > Procedural > Temporal > Logical > Coincidental."
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc3",
+      "front": "Which type of Cohesion is the WORST (weakest)?",
+      "back": "Coincidental — Coincidental cohesion groups unrelated tasks arbitrarily and is the weakest form."
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc4",
+      "front": "Which type of Coupling is the BEST (loosest)?",
+      "back": "Data Coupling — Coupling from best (loosest) to worst (tightest): Data < Stamp < Control < External < Common < Content."
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc5",
+      "front": "Which type of Coupling is the WORST (tightest)?",
+      "back": "Content Coupling — Content coupling (one module directly modifies another module's internals) is the worst."
+    },
+    {
+      "id": "cse-se-part-c-design-uml-patterns-fc6",
+      "front": "Two modules sharing the same global variable exhibit:",
+      "back": "Common Coupling — Common coupling occurs when modules share global data/variables."
+    }
+  ]
+}

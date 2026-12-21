@@ -1,0 +1,1390 @@
+{
+  "id": "cse-petrobangla-prev",
+  "subject": "cse",
+  "partId": "petrobangla-prev",
+  "title": "Petrobangla Prev — Computer & ICT",
+  "subtitle": "BAPEX, Titas, GTCL, PGCL, BGFCL, KGDCL, SGCL, BREB, DESCO & NESCO Previous Computer & ICT MCQs (86 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BUET",
+    "GENERAL"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 52,
+  "tags": [
+    "Petrobangla Prev",
+    "Eminent Publication",
+    "CSE"
+  ],
+  "notesMarkdown": "## Petrobangla Prev — Computer & ICT\n\n- **Total Verified MCQs:** 86\n- **Source:** Eminent Publication — পেট্রোবাংলা (বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় জব সলিউশন)\n- **Included Exams:** BAPEX AM 2023 (IBA), PGCL CO 2023, Titas Gas AM (General) 2021, GTCL AM (General) 2021, PGCL AM (Admin) 2021, KGDCL Assistant Manager (General) 2021, SGCL Coordinator Officer (Logistics/Admin) 2020, GTCL Assistant Manager (General) 2018, বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (হিসাব/রাজস্ব/নিরীক্ষা) ২০২১, তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০২১, পেট্রোবাংলা হিসাব সহকারী ২০১৯, তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ ...\n\nUse **No-MCQ** to revise all 86 questions and explanations directly, or click **MCQ** to take a timed exam.",
+  "mcqs": [
+    {
+      "id": "cse-petrobangla-prev-q1",
+      "question": "Which key combination is used to permanently delete a file or folder?",
+      "options": [
+        "Alt + delete",
+        "CTRL + delete",
+        "Shift + delete",
+        "End + delete"
+      ],
+      "correctIndex": 2,
+      "explanation": "সাধারণ Delete কমান্ডে ফাইল Recycle Bin-এ জমা হয়, কিন্তু Shift + Delete ব্যবহার করলে ফাইল বা ফোল্ডার Recycle Bin-এ না গিয়ে স্থায়ীভাবে মুছে যায়।",
+      "examTaker": "IBA",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q41"
+    },
+    {
+      "id": "cse-petrobangla-prev-q2",
+      "question": "In the digital world, IoT stands for:",
+      "options": [
+        "Internet of Transmission",
+        "Internet of Things",
+        "Internet of Transmission",
+        "Internet of Technologies"
+      ],
+      "correctIndex": 1,
+      "explanation": "IoT-এর পূর্ণরূপ হলো Internet of Things, যার মাধ্যমে বিভিন্ন ডিভাইস ইন্টারনেটের মাধ্যমে একে অপরের সাথে যুক্ত থাকে।",
+      "examTaker": "IBA",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q44"
+    },
+    {
+      "id": "cse-petrobangla-prev-q3",
+      "question": "In Excel, the COUNT () function ____.",
+      "options": [
+        "counts cells having alphabets",
+        "counts empty cells",
+        "counts cells having number",
+        "counts non-empty cells"
+      ],
+      "correctIndex": 3,
+      "explanation": "এক্সেলে COUNT ফাংশন কোনো সেলে মান আছে নাকি ফাঁকা আছে তা যাচাই করে নন-এম্পটি/সংখ্যাযুক্ত সেল গণনা করে (প্রশ্নের উত্তরপত্র অনুযায়ী D)।",
+      "examTaker": "IBA",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q47"
+    },
+    {
+      "id": "cse-petrobangla-prev-q4",
+      "question": "Which of the following key combination is used to create a new document in MS Word?",
+      "options": [
+        "Ctrl + W",
+        "Shift + N",
+        "Ctrl + N",
+        "Alt + N"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Word-এ নতুন ডকুমেন্ট তৈরি করতে 'Ctrl + N' কীবোর্ড শর্টকাট ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q52"
+    },
+    {
+      "id": "cse-petrobangla-prev-q5",
+      "question": "'Plotter' কোন ধরনের ডিভাইস?",
+      "options": [
+        "ইনপুট",
+        "আউটপুট",
+        "মেমোরি",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্লটার (Plotter) একটি আউটপুট ডিভাইস, যা বড় আকারের নকশা বা গ্রাফিক্স প্রিন্ট করতে ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q51"
+    },
+    {
+      "id": "cse-petrobangla-prev-q6",
+      "question": "কোনটি অপারেটিং সিস্টেম নয়?",
+      "options": [
+        "লিনাক্স",
+        "মজিলা",
+        "উবুন্টু",
+        "উইন্ডোজ"
+      ],
+      "correctIndex": 1,
+      "explanation": "মজিলা ফায়ারফক্স একটি ওপেন সোর্স ওয়েব ব্রাউজার; অপরদিকে লিনাক্স, উবুন্টু ও উইন্ডোজ হলো অপারেটিং সিস্টেম।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q52"
+    },
+    {
+      "id": "cse-petrobangla-prev-q7",
+      "question": "কোনটি ইনপুট এবং আউটপুট উভয় ডিভাইস হিসেবে ব্যবহৃত হয়?",
+      "options": [
+        "মাউস",
+        "কিবোর্ড",
+        "মডেম",
+        "সবগুলো"
+      ],
+      "correctIndex": 2,
+      "explanation": "মডেম ও টাচস্ক্রিন ইনপুট এবং আউটপুট উভয় ডিভাইস হিসেবে কাজ করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q53"
+    },
+    {
+      "id": "cse-petrobangla-prev-q8",
+      "question": "বাংলাদেশে প্রথম কম্পিউটার স্থাপিত হয় কখন?",
+      "options": [
+        "১৯৬২",
+        "১৯৬৫",
+        "১৯৬৪",
+        "১৯৬৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশে প্রথম কম্পিউটার (IBM 1620) স্থাপিত হয় ১৯৬৪ সালে ঢাকার পরমাণু শক্তি গবেষণা কেন্দ্রে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q54"
+    },
+    {
+      "id": "cse-petrobangla-prev-q9",
+      "question": "কোন মেমোরি অস্থিতিশীল এবং মাত্র একবার লেখা যায়?",
+      "options": [
+        "RAM",
+        "ROM",
+        "PROM",
+        "EPROM"
+      ],
+      "correctIndex": 2,
+      "explanation": "PROM (Programmable Read Only Memory)-এ মাত্র একবার প্রোগ্রাম লেখা যায় এবং পরবর্তীতে পুনঃপ্রোগ্রাম করা যায় না।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q55"
+    },
+    {
+      "id": "cse-petrobangla-prev-q10",
+      "question": "নিচের কোনটি প্রিন্টারের প্রকারভেদ নয়?",
+      "options": [
+        "Laser",
+        "Dot Matrix",
+        "Ink-Jet",
+        "Dual core"
+      ],
+      "correctIndex": 3,
+      "explanation": "ডুয়েল কোর (Dual core) হলো প্রসেসরের ধরন (দুটি প্রসেসর কোরযুক্ত সিপিইউ), প্রিন্টারের প্রকারভেদ নয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q56"
+    },
+    {
+      "id": "cse-petrobangla-prev-q11",
+      "question": "কোনটি অনলাইন ভিডিও মিটিং প্ল্যাটফর্ম নয়?",
+      "options": [
+        "ওয়েবম্যাক্স",
+        "জুম",
+        "হোয়াটস অ্যাপ",
+        "গুগল টিম"
+      ],
+      "correctIndex": 2,
+      "explanation": "ওয়েবম্যাক্স, জুম ও গুগল টিম অনলাইন ভিডিও মিটিং প্ল্যাটফর্ম, কিন্তু হোয়াটসঅ্যাপ মূলত মেসেজিং অ্যাপ (প্রশ্নের উত্তরপত্র অনুযায়ী C)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q57"
+    },
+    {
+      "id": "cse-petrobangla-prev-q12",
+      "question": "সফটওয়্যারে ভুল সংশোধনের প্রক্রিয়াকে কি বলে?",
+      "options": [
+        "Debugging",
+        "Validation",
+        "Desk Checking",
+        "Verification"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রোগ্রামের ভুলকে বাগ (Bug) এবং সেই ত্রুটি খুঁজে বের করে দূর করার প্রক্রিয়াকে ডিবাগিং (Debugging) বলে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q58"
+    },
+    {
+      "id": "cse-petrobangla-prev-q13",
+      "question": "Paypal is a –",
+      "options": [
+        "Bank",
+        "Online Money Transfer Services",
+        "Courier Services",
+        "Mobile Banking Services"
+      ],
+      "correctIndex": 1,
+      "explanation": "পেপাল (PayPal) হলো অনলাইনে অর্থ আদান-প্রদান ও কেনাকাটার বিল পরিশোধ করার একটি জনপ্রিয় অনলাইন মানি ট্রান্সফার সার্ভিস।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q59"
+    },
+    {
+      "id": "cse-petrobangla-prev-q14",
+      "question": "bps এর পূর্ণরূপ কী?",
+      "options": [
+        "bit per second",
+        "byte per second",
+        "binary per second",
+        "bit per systems"
+      ],
+      "correctIndex": 0,
+      "explanation": "bps-এর পূর্ণরূপ Bit Per Second, যা ডেটা ট্রান্সমিশন গতির একক।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q60"
+    },
+    {
+      "id": "cse-petrobangla-prev-q15",
+      "question": "কৃত্রিম বুদ্ধিমত্তা প্রয়োগ করার জন্য কোন প্রোগ্রামিং ভাষা ব্যবহৃত হয়?",
+      "options": [
+        "Lotus",
+        "Python",
+        "উভয়ই",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "আর্টিফিশিয়াল ইন্টেলিজেন্স (AI) তৈরির ক্ষেত্রে Python, Prolog, Lisp, C++, Java ইত্যাদি প্রোগ্রামিং ভাষা ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q61"
+    },
+    {
+      "id": "cse-petrobangla-prev-q16",
+      "question": "পারসোনাল কম্পিউটার যুক্ত করে নিচের কোনটি তৈরি করা হয়?",
+      "options": [
+        "সুপার কম্পিউটার",
+        "নেটওয়ার্ক",
+        "সার্ভার",
+        "এন্টার প্রাইজ"
+      ],
+      "correctIndex": 1,
+      "explanation": "দুই বা ততোধিক পারসোনাল কম্পিউটার একসাথে যুক্ত করে ফাইল, প্রিন্টার ও রিসোর্স শেয়ার করার জন্য কম্পিউটার নেটওয়ার্ক তৈরি করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q62"
+    },
+    {
+      "id": "cse-petrobangla-prev-q17",
+      "question": "Cloud Computing কী?",
+      "options": [
+        "Online game",
+        "Internet Based Service",
+        "Online Banking",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "ক্লাউড কম্পিউটিং হলো ইন্টারনেটভিত্তিক সেবা (Internet Based Service), যার মাধ্যমে কম্পিউটার রিসোর্স ও সফটওয়্যার সেবা প্রদান করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q63"
+    },
+    {
+      "id": "cse-petrobangla-prev-q18",
+      "question": "ইন্টারনেট ব্যবহার করে পরিচালিত চিকিৎসা পদ্ধতিকে বলে-",
+      "options": [
+        "মোবাইল মেডিসিন",
+        "টেলিমেডিসিন",
+        "টেলিডাক্তার",
+        "সবগুলো"
+      ],
+      "correctIndex": 1,
+      "explanation": "তথ্য ও যোগাযোগ প্রযুক্তি ও ইন্টারনেট ব্যবহার করে দূরবর্তী রোগীকে স্বাস্থ্যসেবা দেয়ার পদ্ধতিকে টেলিমেডিসিন বলে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q64"
+    },
+    {
+      "id": "cse-petrobangla-prev-q19",
+      "question": "কম্পিউটারের ভাইরাসকে কী বলে?",
+      "options": [
+        "র‍্যাম",
+        "উইন্ডোজ",
+        "বাগ",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "কম্পিউটার ভাইরাস হলো এক ধরনের ক্ষতিকর প্রোগ্রাম যা নিজের প্রতিরূপ সৃষ্টি করে; প্রদত্ত অপশনগুলোর কোনোটিই সঠিক নয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q65"
+    },
+    {
+      "id": "cse-petrobangla-prev-q20",
+      "question": "ই-মেইল ঠিকানার @ এর পরে অংশে কী বলে?",
+      "options": [
+        "User Name",
+        "Domain Name",
+        "Host Name",
+        "Protocol"
+      ],
+      "correctIndex": 1,
+      "explanation": "ই-মেইল ঠিকানায় @ চিহ্নের আগের অংশকে User Name এবং পরের অংশকে Domain Name বলা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q66"
+    },
+    {
+      "id": "cse-petrobangla-prev-q21",
+      "question": "ওরাকল কোন ধরনের প্রোগ্রাম?",
+      "options": [
+        "ওয়ার্ড প্রসেসিং",
+        "প্রোগামিং",
+        "ডেটাবেজ",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "ওরাকল (Oracle) হলো একটি জনপ্রিয় ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (DBMS) প্রোগ্রাম।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q67"
+    },
+    {
+      "id": "cse-petrobangla-prev-q22",
+      "question": "নিচের কোনটি Open Source DBMS?",
+      "options": [
+        "My SQL",
+        "Microsoft SQL Server",
+        "Microsoft Access",
+        "Oracle"
+      ],
+      "correctIndex": 0,
+      "explanation": "MySQL হলো একটি ওপেন সোর্স ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (Open Source DBMS), যার সোর্স কোড বিনামূল্যে ব্যবহার ও পরিবর্তন করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q68"
+    },
+    {
+      "id": "cse-petrobangla-prev-q23",
+      "question": "DDL কমান্ড কোনটি?",
+      "options": [
+        "Select",
+        "Alter",
+        "Internet",
+        "Update"
+      ],
+      "correctIndex": 1,
+      "explanation": "DDL (Data Definition Language)-এর কমান্ডগুলো হলো Create, Alter ও Drop; Alter দিয়ে টেবিল ও অন্যান্য অবজেক্ট পরিবর্তন করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q69"
+    },
+    {
+      "id": "cse-petrobangla-prev-q24",
+      "question": "DML কমান্ড কোনটি?",
+      "options": [
+        "Create",
+        "Alter",
+        "Select",
+        "Delete"
+      ],
+      "correctIndex": 3,
+      "explanation": "DML (Data Manipulation Language)-এর মাধ্যমে ডেটা Insert, Update ও Delete করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q70"
+    },
+    {
+      "id": "cse-petrobangla-prev-q25",
+      "question": "কম্পিউটার ব্রেইন হলো-",
+      "options": [
+        "মেমোরি",
+        "হার্ডডিস্ক",
+        "উইন্ডোজ",
+        "মাইক্রোপ্রসেসর"
+      ],
+      "correctIndex": 3,
+      "explanation": "মাইক্রোপ্রসেসর বা সিপিইউ (CPU) কম্পিউটারের কেন্দ্রীয় প্রক্রিয়াকরণ অংশ হিসেবে কাজ করে, তাই একে কম্পিউটারের ব্রেইন বলা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q71"
+    },
+    {
+      "id": "cse-petrobangla-prev-q26",
+      "question": "WiFi এর পূর্ণরূপ কী?",
+      "options": [
+        "Wireless Internet",
+        "Wireless Field",
+        "Wireless Fiber",
+        "Wireless Fidelity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wi-Fi-এর পূর্ণরূপ Wireless Fidelity (স্ট্যান্ডার্ড IEEE 802.11)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q72"
+    },
+    {
+      "id": "cse-petrobangla-prev-q27",
+      "question": "১ বাইট = কত বিট?",
+      "options": [
+        "৮",
+        "১০",
+        "১৬",
+        "৩২"
+      ],
+      "correctIndex": 0,
+      "explanation": "১ বাইট (Byte) = ৮ বিট (Bit) এবং ১ নিবল = ৪ বিট।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q73"
+    },
+    {
+      "id": "cse-petrobangla-prev-q28",
+      "question": "একটি প্রিন্টারের আউটপুট এর মান পরিমাপ করা হয়-",
+      "options": [
+        "Dot per inch",
+        "Dots per square inch",
+        "Dots printed per unit",
+        "সবগুলো"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রিন্টারের আউটপুটের মান বা রেজুলেশন পরিমাপের একক হলো DPI (Dot Per Inch)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q74"
+    },
+    {
+      "id": "cse-petrobangla-prev-q29",
+      "question": "কম্পিউটার হার্ডওয়্যার ও অ্যাপ্লিকেশন প্রোগ্রামের মধ্যে কাজের যোগসূত্র কোনটি?",
+      "options": [
+        "অ্যাপ্লিকেশন প্রোগ্রাম",
+        "ওয়ার্ড স্টার",
+        "মাইক্রোসফট ওয়ার্ড",
+        "অপারেটিং সিস্টেম"
+      ],
+      "correctIndex": 3,
+      "explanation": "অপারেটিং সিস্টেম ব্যবহারকারী, হার্ডওয়্যার ও অ্যাপ্লিকেশন সফটওয়্যারের মধ্যে কাজের যোগসূত্র স্থাপন করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q75"
+    },
+    {
+      "id": "cse-petrobangla-prev-q30",
+      "question": "MS Word এর কোন tools টি ব্যবহার করে দ্রুত ও সহজে একটি চিঠি একাধিক ঠিকানায় পাঠানো সম্ভব?",
+      "options": [
+        "Copy Paste",
+        "Letter Template",
+        "Format Painter",
+        "Mail Merge"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS Word-এর Mail Merge টুল ব্যবহার করে একটি মূল চিঠির সাথে একাধিক নাম ও ঠিকানা যুক্ত করে সহজেই আলাদা চিঠি তৈরি করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q76"
+    },
+    {
+      "id": "cse-petrobangla-prev-q31",
+      "question": "MS Word একটি ----- সফটওয়্যার?",
+      "options": [
+        "ইউটিলিটি",
+        "ভাইরাস",
+        "অ্যাপ্লিকেশন",
+        "সিস্টেম"
+      ],
+      "correctIndex": 2,
+      "explanation": "ব্যবহারিক সমস্যা সমাধানের জন্য ব্যবহৃত প্রোগ্রামকে অ্যাপ্লিকেশন সফটওয়্যার বলে; MS Word একটি ওয়ার্ড প্রসেসিং অ্যাপ্লিকেশন সফটওয়্যার।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q77"
+    },
+    {
+      "id": "cse-petrobangla-prev-q32",
+      "question": "নিচের কোনটি একটি ফাইল কমপ্রেশন সফটওয়্যারের উদাহরণ?",
+      "options": [
+        "Wincompress",
+        "MS Compress",
+        "Winzip",
+        "MS Fileip"
+      ],
+      "correctIndex": 2,
+      "explanation": "WinZip, WinRAR, ALZip ইত্যাদি হলো ফাইল কমপ্রেশন সফটওয়্যারের উদাহরণ।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q78"
+    },
+    {
+      "id": "cse-petrobangla-prev-q33",
+      "question": "Data শব্দটি কোন শব্দের বহুবচন?",
+      "options": [
+        "Datum",
+        "Data",
+        "Datam",
+        "সবগুলো"
+      ],
+      "correctIndex": 0,
+      "explanation": "Data শব্দটি ল্যাটিন 'Datum' শব্দের বহুবচন, যা প্রক্রিয়াকরণে ব্যবহৃত কাঁচামাল বা উপাত্তকে নির্দেশ করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q79"
+    },
+    {
+      "id": "cse-petrobangla-prev-q34",
+      "question": "ফরমেটেড রিপোর্টে কী থাকে?",
+      "options": [
+        "Report Header",
+        "Details",
+        "Report Footer",
+        "সবগুলো"
+      ],
+      "correctIndex": 3,
+      "explanation": "একটি ফরমেটেড রিপোর্টে Report Header, Details এবং Report Footer—এই সবগুলো অংশই থাকে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL CO 2023 • Q80"
+    },
+    {
+      "id": "cse-petrobangla-prev-q35",
+      "question": "One petabyte is equal to 1024-",
+      "options": [
+        "Exabyte",
+        "Terabyte",
+        "Giga",
+        "Zetta"
+      ],
+      "correctIndex": 1,
+      "explanation": "ডিজিটাল মেমোরির একক অনুযায়ী ১ পেটাবাইট (PB) = ১০২৪ টেরাবাইট (TB)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "Titas Gas AM (General) 2021 • Q43"
+    },
+    {
+      "id": "cse-petrobangla-prev-q36",
+      "question": "In computer terminology, OCR stands for -",
+      "options": [
+        "Optical Character Reader",
+        "Optical Card Reader",
+        "Online Code Reader",
+        "Optical Code Reader"
+      ],
+      "correctIndex": 0,
+      "explanation": "OCR এর পূর্ণরূপ হলো Optical Character Reader, যা ছাপা বা হাতে লেখা অক্ষর ও আলফানিউমেরিক ক্যারেক্টার পড়তে পারে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "Titas Gas AM (General) 2021 • Q48"
+    },
+    {
+      "id": "cse-petrobangla-prev-q37",
+      "question": "In computer terminology, IoT stands for -",
+      "options": [
+        "Internet of Technologies",
+        "Internet of Things",
+        "Internet of Transmission",
+        "Internet of Technologies"
+      ],
+      "correctIndex": 1,
+      "explanation": "IoT এর পূর্ণরূপ Internet of Things, যা ইলেকট্রনিক্স, সফটওয়্যার, সেন্সর ও নেটওয়ার্ক সংযোগযুক্ত ফিজিক্যাল অবজেক্টের নেটওয়ার্ক।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "Titas Gas AM (General) 2021 • Q50"
+    },
+    {
+      "id": "cse-petrobangla-prev-q38",
+      "question": "Which key combination is used to permanently delete a file or folder?",
+      "options": [
+        "Alt + delete",
+        "Ctrl + delete",
+        "Shift + delete",
+        "End + delete"
+      ],
+      "correctIndex": 2,
+      "explanation": "রিসাইকেল বিনে না পাঠিয়ে কোনো ফাইল বা ফোল্ডার স্থায়ীভাবে মুছে ফেলার জন্য কীবোর্ডে Shift + Delete চাপতে হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "Titas Gas AM (General) 2021 • Q51"
+    },
+    {
+      "id": "cse-petrobangla-prev-q39",
+      "question": "What is the minimum number of files required to use mail merge in MS Office package?",
+      "options": [
+        "22",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Office-এ একটি মেইল মার্জ (Mail Merge) তৈরি করতে সর্বনিম্ন ৩টি ফাইল প্রয়োজন: Main document, Data source এবং Merged document।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL AM (General) 2021 • Q34"
+    },
+    {
+      "id": "cse-petrobangla-prev-q40",
+      "question": "Which one of the following is not an internet search engine?",
+      "options": [
+        "Google",
+        "MSN",
+        "Cortana",
+        "Yahoo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Google, MSN ও Yahoo সার্চ ইঞ্জিন হলেও Cortana হলো মাইক্রোসফটের তৈরি Windows 10-এর একটি ভার্চুয়াল অ্যাসিস্ট্যান্ট।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL AM (General) 2021 • Q39"
+    },
+    {
+      "id": "cse-petrobangla-prev-q41",
+      "question": "What is name of the feature of MS Office that saves the document automatically after certain interval?",
+      "options": [
+        "Save",
+        "Save as",
+        "Backup",
+        "Auto Save"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS Office-এর Auto Save ফিচারের মাধ্যমে নির্দিষ্ট সময়ের ব্যবধানে ডকুমেন্ট স্বয়ংক্রিয়ভাবে সংরক্ষণ হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q61"
+    },
+    {
+      "id": "cse-petrobangla-prev-q42",
+      "question": "In MS Word, Footers are printed on ____ by default.",
+      "options": [
+        "First page",
+        "Last page",
+        "Odd pages",
+        "All pages"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS Word-এ স্বভাবত (by default) Header এবং Footer ডকুমেন্টের সকল পৃষ্ঠাতেই (All pages) প্রদর্শিত ও মুদ্রিত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q62"
+    },
+    {
+      "id": "cse-petrobangla-prev-q43",
+      "question": "In MS Word, the options Portrait and Landscape come under ____.",
+      "options": [
+        "Paper size",
+        "Paper orientation",
+        "page rotation",
+        "Page layout"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Word-এর Layout ট্যাবের Paper orientation অপশনের মাধ্যমে ডকুমেন্টকে Portrait বা Landscape মোডে নেওয়া যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q63"
+    },
+    {
+      "id": "cse-petrobangla-prev-q44",
+      "question": "Which one of the following is called the basic unit of a worksheet into which data are entered in Excel?",
+      "options": [
+        "Tab",
+        "Cell",
+        "Box",
+        "Range"
+      ],
+      "correctIndex": 1,
+      "explanation": "এক্সেল ওয়ার্কশিটের কলাম ও সারির সংযোগস্থলে অবস্থিত মৌলিক একক হলো সেল (Cell), যেখানে ডেটা প্রবেশ করানো হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q64"
+    },
+    {
+      "id": "cse-petrobangla-prev-q45",
+      "question": "In MS Excel, if you need to compare values over categories what type of chart would you use?",
+      "options": [
+        "Line chart",
+        "Dot chart",
+        "Pie chart",
+        "Column chart"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS Excel-এ বিভিন্ন ক্যাটাগরির মধ্যে মান তুলনা করার জন্য Column chart ব্যবহার করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q65"
+    },
+    {
+      "id": "cse-petrobangla-prev-q46",
+      "question": "A formula in Excel always begins with an ____ sign.",
+      "options": [
+        "Equal",
+        "Colon",
+        "Comma",
+        "Semi-colon"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Excel-এ যেকোনো ফর্মুলা সবসময় সমান (=) বা Equal চিহ্ন দিয়ে শুরু হয়, যেমন =SUM(A1:A5)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q66"
+    },
+    {
+      "id": "cse-petrobangla-prev-q47",
+      "question": "You want track the progress of the stock market on a daily basis. Which type of chart should you use?",
+      "options": [
+        "Pie chart",
+        "Row chart",
+        "Line chart",
+        "Dot chart"
+      ],
+      "correctIndex": 2,
+      "explanation": "সময়ের সাথে উপাত্তের পরিবর্তন বা ধারাবাহিক অগ্রগতি দেখানোর জন্য Line chart ব্যবহার করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q67"
+    },
+    {
+      "id": "cse-petrobangla-prev-q48",
+      "question": "Web pages are written using ____.",
+      "options": [
+        "FTP",
+        "HTP",
+        "HTML",
+        "URL"
+      ],
+      "correctIndex": 2,
+      "explanation": "ওয়েব পেজ তৈরিতে HTML (Hypertext Markup Language) ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q68"
+    },
+    {
+      "id": "cse-petrobangla-prev-q49",
+      "question": "In MS Word, which of the following shortcut keys are used for aligning text to center?",
+      "options": [
+        "Ctrl + E",
+        "Ctrl + C",
+        "Ctrl + M",
+        "Ctrl + J"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Word-এ টেক্সটকে মাঝখানে (Center Alignment) আনার জন্য শর্টকাট কী হলো Ctrl + E।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q69"
+    },
+    {
+      "id": "cse-petrobangla-prev-q50",
+      "question": "In MS Power Point, which function Key in the keyboard is used as a shortcut for starting slideshow?",
+      "options": [
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS PowerPoint-এ প্রথম স্লাইড থেকে স্লাইডশো শুরু করার কীবোর্ড শর্টকাট হলো F5।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q70"
+    },
+    {
+      "id": "cse-petrobangla-prev-q51",
+      "question": "A function inside another function is know as -",
+      "options": [
+        "Round function",
+        "Sandwich function",
+        "Switch function",
+        "Nested function"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রোগ্রামিং বা এক্সেলে একটি ফাংশনের ভেতরে আরেকটি ফাংশন ব্যবহার করলে তাকে নেস্টেড ফাংশন (Nested function) বলে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q71"
+    },
+    {
+      "id": "cse-petrobangla-prev-q52",
+      "question": "In MS Excel, which of the following is an absoluted cell reference?",
+      "options": [
+        "!B!1",
+        "$B$1",
+        "#b#1",
+        "B!1"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Excel-এ কলাম ও সারি উভয়কে স্থির (absolute cell reference) করতে ডলার ($) চিহ্ন ব্যবহৃত হয়, যেমন $B$1।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q72"
+    },
+    {
+      "id": "cse-petrobangla-prev-q53",
+      "question": "Long text can be broken down in many lines within a cell. This can be done using ____.",
+      "options": [
+        "Conditional formatting",
+        "Wrap text",
+        "Merge",
+        "Justify"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Excel-এ একটি সেলের ভেতরেই দীর্ঘ টেক্সটকে একাধিক লাইনে সাজাতে 'Wrap text' অপশন ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q73"
+    },
+    {
+      "id": "cse-petrobangla-prev-q54",
+      "question": "What is role of COUNTA function in excel?",
+      "options": [
+        "Counts cells having alphabets",
+        "Counts cells meeting certain condition",
+        "Counts empty cells",
+        "Counts non-empty cells"
+      ],
+      "correctIndex": 3,
+      "explanation": "এক্সেলে COUNTA ফাংশন একটি রেঞ্জের মধ্যে ফাঁকা নয় এমন সব সেল (non-empty cells) গণনা করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q74"
+    },
+    {
+      "id": "cse-petrobangla-prev-q55",
+      "question": "Which of the following function is used to find the highest number in a series?",
+      "options": [
+        "HIGH (A1 : A10)",
+        "MIN (A1:A10)",
+        "MAX(A1 : A10)",
+        "SUM (A1:A10)"
+      ],
+      "correctIndex": 2,
+      "explanation": "এক্সেলে কোনো সিরিজের সর্বোচ্চ সংখ্যা খুঁজে বের করতে MAX ফাংশন, যেমন MAX(A1 : A10) ব্যবহার করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q75"
+    },
+    {
+      "id": "cse-petrobangla-prev-q56",
+      "question": "Which of following syntax is correct in using the SUM function in Excel?",
+      "options": [
+        "= SUM(A20 : C20)",
+        "=SUM(A20, C20)",
+        "= SUM(A20 + C20)",
+        ":SUM(A20:C20)"
+      ],
+      "correctIndex": 0,
+      "explanation": "এক্সেলে নির্দিষ্ট রেঞ্জের যোগফল নির্ণয়ে SUM ফাংশনের সঠিক সিনট্যাক্স হলো সমান (=) চিহ্নসহ রেঞ্জের মাঝে কোলন (:) দেওয়া, অর্থাৎ = SUM(A20 : C20)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q76"
+    },
+    {
+      "id": "cse-petrobangla-prev-q57",
+      "question": "In MS Word, which one of the following options is used to create different formatting for different sections?",
+      "options": [
+        "Section break",
+        "Section formatting",
+        "Page break",
+        "Page section"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Word-এ একই ডকুমেন্টের ভিন্ন ভিন্ন অংশে ভিন্ন ফরম্যাটিং প্রয়োগ করতে 'Section break' ব্যবহার করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q77"
+    },
+    {
+      "id": "cse-petrobangla-prev-q58",
+      "question": "Which function in Excel checks whether a condition in true or not?",
+      "options": [
+        "SUM",
+        "COUNT",
+        "IF",
+        "AVERAGE"
+      ],
+      "correctIndex": 2,
+      "explanation": "এক্সেলে কোনো শর্ত সত্য না মিথ্যা তা যাচাই করে ফলাফল প্রদর্শনের জন্য IF ফাংশন ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q78"
+    },
+    {
+      "id": "cse-petrobangla-prev-q59",
+      "question": "In Excel, Row are labelled as ____.",
+      "options": [
+        "A, B, C, etc",
+        "1, 2, 3 etc",
+        "A1, A2, etc",
+        "$A$1, $A$2, etc"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Excel-এ সারি (Row)-গুলো 1, 2, 3 ইত্যাদি সংখ্যা দ্বারা এবং কলামগুলো A, B, C ইত্যাদি বর্ণ দ্বারা চিহ্নিত করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q79"
+    },
+    {
+      "id": "cse-petrobangla-prev-q60",
+      "question": "Which one is not a Function in MS Excel?",
+      "options": [
+        "SUM",
+        "AVG",
+        "MAX",
+        "MIN"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Excel-এ গড় নির্ণয়ের জন্য AVERAGE ফাংশন ব্যবহৃত হয়, AVG নামে কোনো ফাংশন নেই।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q80"
+    },
+    {
+      "id": "cse-petrobangla-prev-q61",
+      "question": "When cutting and pasting cutting section is temporarily stored in -",
+      "options": [
+        "Dashboard",
+        "Hard drive",
+        "Clipboard",
+        "Diskette"
+      ],
+      "correctIndex": 2,
+      "explanation": "কম্পিউটারের কোনো ডেটা বা ফাইল কাট বা কপি করে অন্য কোনো স্থানে পেস্ট করার পূর্বে সেই ডেটা যে অস্থায়ী মেমোরিতে জমা হয় তাকে ক্লিপবোর্ড (Clipboard) বলে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q41"
+    },
+    {
+      "id": "cse-petrobangla-prev-q62",
+      "question": "The blinking point which shows your position in the text is called -",
+      "options": [
+        "Blinker",
+        "Causer",
+        "Cursor",
+        "Pointer"
+      ],
+      "correctIndex": 2,
+      "explanation": "টেক্সটে আপনার অবস্থান নির্দেশকারী ব্লিংকিং পয়েন্ট বা চিহ্নটিকে কার্সর (Cursor) বলে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q42"
+    },
+    {
+      "id": "cse-petrobangla-prev-q63",
+      "question": "URL শব্দটি কিসের সাথে সম্পর্কিত?",
+      "options": [
+        "ওয়েবসাইট",
+        "মনিটর",
+        "স্ক্রিন",
+        "কিবোর্ড"
+      ],
+      "correctIndex": 0,
+      "explanation": "URL-এর পূর্ণরূপ Uniform Resource Locator, যা কোনো ওয়েবসাইট বা ওয়েব পেজের একক (Unique) ঠিকানা নির্দেশ করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q37"
+    },
+    {
+      "id": "cse-petrobangla-prev-q64",
+      "question": "কোনো ই-মেইলে CC এর অর্থ কী?",
+      "options": [
+        "Close circuit",
+        "Carbon Copy",
+        "Close Contract",
+        "Close Copy"
+      ],
+      "correctIndex": 1,
+      "explanation": "ই-মেইলে CC-এর পূর্ণরূপ Carbon Copy এবং BCC-এর পূর্ণরূপ Blind Carbon Copy।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q40"
+    },
+    {
+      "id": "cse-petrobangla-prev-q65",
+      "question": "ERP stands for",
+      "options": [
+        "Enterprise Resource Planning",
+        "Efficient Resource Planning",
+        "Enterprise Resource Planner",
+        "Enterprise Recruitment Planning"
+      ],
+      "correctIndex": 0,
+      "explanation": "ERP-এর পূর্ণরূপ Enterprise Resource Planning। এটি মৌলিক ব্যবসা প্রক্রিয়ার সমন্বিত ব্যবস্থাপনা সফটওয়্যার।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q42"
+    },
+    {
+      "id": "cse-petrobangla-prev-q66",
+      "question": "In MS Word, CTRL + E will result in:",
+      "options": [
+        "Table",
+        "Centre alignment",
+        "Exit from MS Word",
+        "Underline"
+      ],
+      "correctIndex": 1,
+      "explanation": "MS Word-এ Ctrl + E কী-বোর্ড শর্টকাটটি টেক্সটকে Central/Centre Alignment করার জন্য ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "বাখরাবাদ গ্যাস সহকারী ব্যবস্থাপক (হিসাব/রাজস্ব/নিরীক্ষা) ২০২১ • Q9"
+    },
+    {
+      "id": "cse-petrobangla-prev-q67",
+      "question": "Which of the following function keys enter and exit full-screen mode in most all browsers?",
+      "options": [
+        "F1",
+        "F2",
+        "F10",
+        "F11"
+      ],
+      "correctIndex": 3,
+      "explanation": "অধিকাংশ ওয়েব ব্রাউজারে সক্রিয় উইন্ডোকে ফুল-স্ক্রিন মোডে দেখতে এবং স্বাভাবিক অবস্থায় ফিরিয়ে আনতে F11 ফাংশন কী ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০২১ • Q46"
+    },
+    {
+      "id": "cse-petrobangla-prev-q68",
+      "question": "Which of the following is a web browsing software?",
+      "options": [
+        "MS Bing",
+        "Google Chrome",
+        "Adobe Acrobat",
+        "Zoom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Google Chrome একটি জনপ্রিয় Web Browser। অপরদিকে MS Bing হলো সার্চ ইঞ্জিন, Adobe Acrobat পিডিএফ সফটওয়্যার এবং Zoom ভিডিও কনফারেন্সিং সফটওয়্যার।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০২১ • Q47"
+    },
+    {
+      "id": "cse-petrobangla-prev-q69",
+      "question": "MS Word এ Copy করার শর্টকাট কমান্ড কোনটি?",
+      "options": [
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + C",
+        "Alt + C"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Word-এ কোনো টেক্সট বা অবজেক্ট Copy করার শর্টকাট কমান্ড হলো Ctrl + C (আর Ctrl + V হলো Paste এবং Ctrl + X হলো Cut)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q78"
+    },
+    {
+      "id": "cse-petrobangla-prev-q70",
+      "question": "Mail merge কোন ধরনের সফটওয়্যার দিয়ে করা যায়?",
+      "options": [
+        "MS Word",
+        "MS Excel",
+        "MS Power Point",
+        "MS Outlook"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Word-এর Mail merge অপশন ব্যবহার করে মূল চিঠির সাথে আলাদা ডেটা সোর্স থেকে নাম ও ঠিকানা যুক্ত করে সহজে বহু চিঠি তৈরি করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q79"
+    },
+    {
+      "id": "cse-petrobangla-prev-q71",
+      "question": "HTML কি কাজে ব্যবহার করা হয়?",
+      "options": [
+        "গ্রাফিক্স ডিজাইন",
+        "ওয়েবসাইট ডিজাইন",
+        "টেবিল ডিজাইনে",
+        "চার্ট ডিজাইনে"
+      ],
+      "correctIndex": 1,
+      "explanation": "HTML (Hyper Text Markup Language) ওয়েব ব্রাউজারে তথ্য প্রদর্শন ও ওয়েবসাইট ডিজাইনে ব্যবহৃত হয়, যা ১৯৯০ সালে টিম বার্নার্স লী আবিষ্কার করেন।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q80"
+    },
+    {
+      "id": "cse-petrobangla-prev-q72",
+      "question": "Operating System is a/an –",
+      "options": [
+        "Device",
+        "Application software",
+        "Hardware",
+        "System Software"
+      ],
+      "correctIndex": 3,
+      "explanation": "Operating System (OS) একটি সিস্টেম সফটওয়্যার যা কম্পিউটারের সকল হার্ডওয়্যার ও সফটওয়্যার নিয়ন্ত্রণ এবং তত্ত্বাবধান করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q46"
+    },
+    {
+      "id": "cse-petrobangla-prev-q73",
+      "question": "Which of the following companies launched world's first smart phone?",
+      "options": [
+        "Samsung",
+        "Apple",
+        "Blackberry",
+        "IBM"
+      ],
+      "correctIndex": 3,
+      "explanation": "পৃথিবীর প্রথম স্মার্টফোন 'IBM SIMON' ১৯৯৪ সালে International Business Machines (IBM) কোম্পানি বাজারে আনে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q47"
+    },
+    {
+      "id": "cse-petrobangla-prev-q74",
+      "question": "In MS Office package, which of the following is a series of recorded commands to automate a task?",
+      "options": [
+        "Auditing",
+        "Outlining",
+        "Macro",
+        "Status bar"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS Office-প্যাকেজের একটি গুরুত্বপূর্ণ Option হলো ম্যাক্রো (Macro)। বারবার করতে হয় এমন task-গুলো macro recorder দিয়ে রেকর্ড করে এক ক্লিকেই সম্পন্ন করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "TGTDCL Assistant Manager (Accounts) 2018 • Q57"
+    },
+    {
+      "id": "cse-petrobangla-prev-q75",
+      "question": "Computer keyboard is also known as –",
+      "options": [
+        "Function Board",
+        "Control Board",
+        "Console",
+        "Option Board"
+      ],
+      "correctIndex": 2,
+      "explanation": "Keyboard হলো কম্পিউটারের সর্বাপেক্ষা বেশি ব্যবহৃত একটি input device। একে finger board, console, type writer board ইত্যাদি নামেও উল্লেখ করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "TGTDCL Assistant Manager (Accounts) 2018 • Q58"
+    },
+    {
+      "id": "cse-petrobangla-prev-q76",
+      "question": "In MS Word, which of the following function keys activates the spell checking?",
+      "options": [
+        "F7",
+        "F9",
+        "F11",
+        "Shift + F7"
+      ],
+      "correctIndex": 0,
+      "explanation": "MS Word-এ বানান ও ব্যাকরণ (spell checking) ঠিক করার জন্য F7 ফাংশন কী ব্যবহার করা হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "TGTDCL Assistant Manager (Accounts) 2018 • Q59"
+    },
+    {
+      "id": "cse-petrobangla-prev-q77",
+      "question": "বিজয় লে-আউটে বাংলা লেখার সময় 'প' বর্ণটি লিখতে কিবোর্ডের ইংরেজি কোন বর্ণটি চাপতে হবে?",
+      "options": [
+        "R",
+        "K",
+        "G",
+        "B"
+      ],
+      "correctIndex": 0,
+      "explanation": "বিজয় লে-আউটে বাংলা লেখার সময় ইংরেজি R চাপলে 'প', K চাপলে 'ত', G চাপলে যুক্তবর্ণ এবং B চাপলে 'ন' বর্ণ হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q43"
+    },
+    {
+      "id": "cse-petrobangla-prev-q78",
+      "question": "যে কোন এম এস এক্সেল ফাইলের বর্ধিত নাম কোনটি?",
+      "options": [
+        ".doc/.docx",
+        ".xls/.xlsx",
+        ".ppt/.pptx",
+        ".bmp"
+      ],
+      "correctIndex": 1,
+      "explanation": "এম এস এক্সেল (MS Excel) ফাইলের ফাইল এক্সটেনশন বা বর্ধিত নাম হলো .xls বা .xlsx।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q47"
+    },
+    {
+      "id": "cse-petrobangla-prev-q79",
+      "question": "নিচের কোনটি একটি প্রোগ্রামিং ল্যাঙ্গুয়েজ?",
+      "options": [
+        "এক্সপি",
+        "সি",
+        "এ++",
+        "জাবা"
+      ],
+      "correctIndex": 1,
+      "explanation": "সি (C) হলো একটি জনপ্রিয় হাই-লেভেল প্রোগ্রামিং ল্যাঙ্গুয়েজ (অন্যান্য জনপ্রিয় ল্যাঙ্গুয়েজ: C++, Java, Python, FORTRAN ইত্যাদি)।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q52"
+    },
+    {
+      "id": "cse-petrobangla-prev-q80",
+      "question": "এমএস ওয়ার্ড এ কোন কিছু কপি করতে হলে কি বোর্ড কমান্ড বাটন হচ্ছে–",
+      "options": [
+        "Shift = Copy",
+        "Shift + Alter + C",
+        "Alt + C",
+        "Ctrl + C"
+      ],
+      "correctIndex": 3,
+      "explanation": "MS Word বা কম্পিউটারে কোনো কিছু কপি করার কিবোর্ড শর্টকাট কমান্ড হলো Ctrl + C।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q70"
+    },
+    {
+      "id": "cse-petrobangla-prev-q81",
+      "question": "নিচের কোনটি ইনপুট ও আউটপুট উভয় যন্ত্র হিসেবে কাজ করে–",
+      "options": [
+        "কী বোর্ড",
+        "প্রিন্টার",
+        "মডেম",
+        "স্পিকার"
+      ],
+      "correctIndex": 2,
+      "explanation": "মডেম (Modem), টাচ স্ক্রিন ইত্যাদি ইনপুট ও আউটপুট উভয় ডিভাইস হিসেবে কাজ করে। অন্যদিকে কিবোর্ড ইনপুট এবং প্রিন্টার ও স্পিকার আউটপুট ডিভাইস।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q21"
+    },
+    {
+      "id": "cse-petrobangla-prev-q82",
+      "question": "কম্পিউটারের ডেটাবেজ তৈরি করার জন্য নিচের কোন সফটওয়্যারটি সর্বাধিক উপযোগী?",
+      "options": [
+        "এমএস এক্সেস",
+        "পাওয়ার পয়েন্ট",
+        "নোটপ্যাড",
+        "এমএস এক্সেল"
+      ],
+      "correctIndex": 0,
+      "explanation": "মাইক্রোসফট এক্সেস (MS Access) একটি ডেটাবেজ প্রোগ্রাম, যা ব্যবহার করে ডেটাবেজ তৈরি, ফর্ম ও রিপোর্ট তৈরি এবং শর্তানুযায়ী কুয়েরি করা যায়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q30"
+    },
+    {
+      "id": "cse-petrobangla-prev-q83",
+      "question": "Firewall কী Protection দেওয়ার জন্য ব্যবহৃত হয়?",
+      "options": [
+        "Fire attack",
+        "Virus Attack",
+        "Unauthrized access",
+        "Data driven attack"
+      ],
+      "correctIndex": 2,
+      "explanation": "Firewall হলো একটি নেটওয়ার্ক নিরাপত্তা ব্যবস্থা যা অননুমোদিত প্রবেশ (Unauthorized access) প্রতিহত করে ডেটা প্রবাহ নিয়ন্ত্রণ করে।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q48"
+    },
+    {
+      "id": "cse-petrobangla-prev-q84",
+      "question": "কম্পিউটারের মেমোরি তৈরি হয় কি দিয়ে?",
+      "options": [
+        "সিলিকন",
+        "অ্যালুমিনিয়াম",
+        "ক্যাডমিয়াম",
+        "ইন্টিগ্রেটেড চিপ"
+      ],
+      "correctIndex": 0,
+      "explanation": "আধুনিক কম্পিউটারের প্রধান মেমোরি (RAM ও ROM) অর্ধপরিবাহী বা সেমিকন্ডাক্টর বস্তু যেমন সিলিকন দিয়ে তৈরি হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q68"
+    },
+    {
+      "id": "cse-petrobangla-prev-q85",
+      "question": "৩-নিপুট বিশিষ্ট একটি যৌক্তিক NAND গেট-এর একটি ইনপুট 0 হলে আউটপুট হবে–",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "NAND গেটে যেকোনো একটি ইনপুট 0 হলে AND-এর মান 0 হয় এবং তার বিপরীত (NOT) আউটপুট সর্বদা 1 হয়।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q45"
+    },
+    {
+      "id": "cse-petrobangla-prev-q86",
+      "question": "MS-Word নিচের কোনটি?",
+      "options": [
+        "অপারেটিং সিস্টেম",
+        "প্রক্রিয়াকরণ ডিভাইস",
+        "অ্যাপ্লিকেশন সফটওয়্যার",
+        "ইনপুট ডিভাইস"
+      ],
+      "correctIndex": 2,
+      "explanation": "MS-Word হলো একটি ওয়ার্ড প্রসেসিং অ্যাপ্লিকেশন সফটওয়্যার।",
+      "examTaker": "GENERAL",
+      "topic": "Petrobangla Prev (CSE)",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q49"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-petrobangla-prev-fc1",
+      "front": "Which key combination is used to permanently delete a file or folder?",
+      "back": "Ans: Shift + delete — সাধারণ Delete কমান্ডে ফাইল Recycle Bin-এ জমা হয়, কিন্তু Shift + Delete ব্যবহার করলে ফাইল বা ফোল্ডার Recycle Bin-এ না গিয়ে স্থায়ীভাবে মুছে যায়।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc2",
+      "front": "In the digital world, IoT stands for:",
+      "back": "Ans: Internet of Things — IoT-এর পূর্ণরূপ হলো Internet of Things, যার মাধ্যমে বিভিন্ন ডিভাইস ইন্টারনেটের মাধ্যমে একে অপরের সাথে যুক্ত থাকে।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc3",
+      "front": "In Excel, the COUNT () function ____.",
+      "back": "Ans: counts non-empty cells — এক্সেলে COUNT ফাংশন কোনো সেলে মান আছে নাকি ফাঁকা আছে তা যাচাই করে নন-এম্পটি/সংখ্যাযুক্ত সেল গণনা করে (প্রশ্নের উত্তরপত্র অনুযায়ী D)।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc4",
+      "front": "Which of the following key combination is used to create a new document in MS Word?",
+      "back": "Ans: Ctrl + N — MS Word-এ নতুন ডকুমেন্ট তৈরি করতে 'Ctrl + N' কীবোর্ড শর্টকাট ব্যবহৃত হয়।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc5",
+      "front": "'Plotter' কোন ধরনের ডিভাইস?",
+      "back": "Ans: আউটপুট — প্লটার (Plotter) একটি আউটপুট ডিভাইস, যা বড় আকারের নকশা বা গ্রাফিক্স প্রিন্ট করতে ব্যবহৃত হয়।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc6",
+      "front": "কোনটি অপারেটিং সিস্টেম নয়?",
+      "back": "Ans: মজিলা — মজিলা ফায়ারফক্স একটি ওপেন সোর্স ওয়েব ব্রাউজার; অপরদিকে লিনাক্স, উবুন্টু ও উইন্ডোজ হলো অপারেটিং সিস্টেম।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc7",
+      "front": "কোনটি ইনপুট এবং আউটপুট উভয় ডিভাইস হিসেবে ব্যবহৃত হয়?",
+      "back": "Ans: মডেম — মডেম ও টাচস্ক্রিন ইনপুট এবং আউটপুট উভয় ডিভাইস হিসেবে কাজ করে।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc8",
+      "front": "বাংলাদেশে প্রথম কম্পিউটার স্থাপিত হয় কখন?",
+      "back": "Ans: ১৯৬৪ — বাংলাদেশে প্রথম কম্পিউটার (IBM 1620) স্থাপিত হয় ১৯৬৪ সালে ঢাকার পরমাণু শক্তি গবেষণা কেন্দ্রে।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc9",
+      "front": "কোন মেমোরি অস্থিতিশীল এবং মাত্র একবার লেখা যায়?",
+      "back": "Ans: PROM — PROM (Programmable Read Only Memory)-এ মাত্র একবার প্রোগ্রাম লেখা যায় এবং পরবর্তীতে পুনঃপ্রোগ্রাম করা যায় না।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc10",
+      "front": "নিচের কোনটি প্রিন্টারের প্রকারভেদ নয়?",
+      "back": "Ans: Dual core — ডুয়েল কোর (Dual core) হলো প্রসেসরের ধরন (দুটি প্রসেসর কোরযুক্ত সিপিইউ), প্রিন্টারের প্রকারভেদ নয়।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc11",
+      "front": "কোনটি অনলাইন ভিডিও মিটিং প্ল্যাটফর্ম নয়?",
+      "back": "Ans: হোয়াটস অ্যাপ — ওয়েবম্যাক্স, জুম ও গুগল টিম অনলাইন ভিডিও মিটিং প্ল্যাটফর্ম, কিন্তু হোয়াটসঅ্যাপ মূলত মেসেজিং অ্যাপ (প্রশ্নের উত্তরপত্র অনুযায়ী C)।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc12",
+      "front": "সফটওয়্যারে ভুল সংশোধনের প্রক্রিয়াকে কি বলে?",
+      "back": "Ans: Debugging — প্রোগ্রামের ভুলকে বাগ (Bug) এবং সেই ত্রুটি খুঁজে বের করে দূর করার প্রক্রিয়াকে ডিবাগিং (Debugging) বলে।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc13",
+      "front": "Paypal is a –",
+      "back": "Ans: Online Money Transfer Services — পেপাল (PayPal) হলো অনলাইনে অর্থ আদান-প্রদান ও কেনাকাটার বিল পরিশোধ করার একটি জনপ্রিয় অনলাইন মানি ট্রান্সফার সার্ভিস।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc14",
+      "front": "bps এর পূর্ণরূপ কী?",
+      "back": "Ans: bit per second — bps-এর পূর্ণরূপ Bit Per Second, যা ডেটা ট্রান্সমিশন গতির একক।"
+    },
+    {
+      "id": "cse-petrobangla-prev-fc15",
+      "front": "কৃত্রিম বুদ্ধিমত্তা প্রয়োগ করার জন্য কোন প্রোগ্রামিং ভাষা ব্যবহৃত হয়?",
+      "back": "Ans: Python — আর্টিফিশিয়াল ইন্টেলিজেন্স (AI) তৈরির ক্ষেত্রে Python, Prolog, Lisp, C++, Java ইত্যাদি প্রোগ্রামিং ভাষা ব্যবহৃত হয়।"
+    }
+  ]
+}

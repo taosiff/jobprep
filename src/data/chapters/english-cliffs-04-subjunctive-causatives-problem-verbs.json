@@ -1,0 +1,138 @@
+{
+  "id": "english-cliffs-04-subjunctive-causatives-problem-verbs",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 04: Subjunctive (p. 183), Causatives & Problem Verbs",
+  "subtitle": "17 Subjunctive Verbs, 11 Subjunctive Adjectives, Have/Get/Make/Let & Rise/Raise, Lie/Lay, Sit/Set",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Items 22–29 (pp. 170–202) + Exercise 39 & Mini-Test 3",
+  "summaryPoints": [
+    "MUST MEMORIZE — 17 Subjunctive Verbs (p. 183): advise, ask, command, decree, demand, insist, move, order, prefer, propose, recommend, request, require, stipulate, suggest, urge (+ that + S + BASE VERB!). NOTE: 'want' is NOT subjunctive!",
+    "MUST MEMORIZE — 11 Subjunctive Adjectives (p. 184): advised, important, imperative, mandatory, necessary, obligatory, proposed, recommended, required, suggested, urgent ('It is urgent that she LEAVE at once').",
+    "MUST MEMORIZE — Causative Verbs (pp. 170–173): 'have + person + V1' ('had the mechanic fix the car'); 'get + person + TO V1' ('got the mechanic TO fix'); 'have/get + THING + V3' ('had the car fixed'); 'make + person/thing + V1'; 'let + V1'; 'help + V1 or to V1'.",
+    "MUST MEMORIZE — Problem Verbs — Intransitive (NO object, pp. 192–194): RISE–rose–risen (go up by itself); LIE–lay–lain (recline/be situated); SIT–sat–sat (be seated).",
+    "MUST MEMORIZE — Problem Verbs — Transitive (MUST have object, pp. 192–194): RAISE–raised–raised (lift something); LAY–laid–laid (put/place something); SET–set–set (put/place something).",
+    "MUST MEMORIZE — Concession (pp. 189–190): 'Despite + Noun Phrase' (NEVER 'despite of'!) = 'In spite of + Noun Phrase' vs 'Although / Even though / Though + Subject + Verb'."
+  ],
+  "quickFormulasOrRules": [
+    "Subjunctive: [Verb/Adj] + THAT + Subject + [Base Verb / NOT Base Verb / BE + V3]",
+    "Causative: have + person + V1  |  get + person + TO V1  |  have/get + thing + V3",
+    "Intransitive (No Obj): rise/rose/risen, lie/lay/lain, sit/sat/sat  ||  Transitive (Obj): raise/raised, lay/laid, set/set"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl04-01",
+      "front": "Cliffs p. 183–184: Name the Subjunctive Verbs & Adjectives + the ONE verb that is NOT subjunctive!",
+      "back": "Verbs: advise, ask, command, decree, demand, insist, move, order, prefer, propose, recommend, request, require, stipulate, suggest, urge. Adjectives: advised, important, imperative, mandatory, necessary, obligatory, proposed, recommended, required, suggested, urgent. TRAP: 'want' is NOT subjunctive!",
+      "mnemonic": "Subjunctive + THAT + Subject + Base Verb (no -s, no -ed, use 'be')",
+      "tag": "Cliffs p. 183–184"
+    },
+    {
+      "id": "fc-cl04-02",
+      "front": "Cliffs p. 171: 'have + person' vs 'get + person' vs 'have/get + thing'?",
+      "back": "have + person + V1 ('Mary had John wash the car'); get + person + TO V1 ('Mary got John TO wash the car'); have/get + THING + V3 ('Mary had/got the car washed').",
+      "mnemonic": "Have person V1; Get person TO V1; Thing = always V3!",
+      "tag": "Cliffs p. 171"
+    },
+    {
+      "id": "fc-cl04-03",
+      "front": "Cliffs p. 192–194: Past tense & Past Participle of LIE (recline) vs LAY (put down)?",
+      "back": "LIE (intransitive, no object): lie – lay – lain – lying ('He lay on the sofa yesterday'). LAY (transitive, object): lay – laid – laid – laying ('He laid the book on the table').",
+      "mnemonic": "You LIE down (lay/lain); you LAY an object down (laid/laid)!",
+      "tag": "Cliffs p. 193"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl04-01",
+      "question": "Fix the error (Cliffs Exercise 39): 'The teacher demanded that the student left the room immediately.'",
+      "options": ["leaves", "leave", "should left", "to leave"],
+      "correctIndex": 1,
+      "explanation": "'Demand' triggers the subjunctive (Cliffs p. 183–184): 'demanded that the student LEAVE the room'.",
+      "mnemonic": "Demand + that + S + Base Verb (`leave`).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL Exercise 39 (p. 184)"
+    },
+    {
+      "id": "mcq-cl04-02",
+      "question": "She intends to move that the committee _____ discussion on this controversial issue.",
+      "options": ["suspends", "suspended", "suspend", "to suspend"],
+      "correctIndex": 2,
+      "explanation": "'Move' (in the parliamentary sense of formally proposing) is a subjunctive verb (Cliffs p. 183–184) → 'move that the committee SUSPEND'.",
+      "mnemonic": "Move + that + S + Base Verb (`suspend`).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL Exercise 39 (p. 184)"
+    },
+    {
+      "id": "mcq-cl04-03",
+      "question": "Congress has decreed that the gasoline tax _____ by the end of the fiscal year.",
+      "options": ["is abolished", "be abolished", "was abolished", "abolished"],
+      "correctIndex": 1,
+      "explanation": "Passive subjunctive uses 'be + V3' (Cliffs p. 184): 'decreed that the gasoline tax BE abolished'.",
+      "mnemonic": "Passive Subjunctive = BE + V3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 184"
+    },
+    {
+      "id": "mcq-cl04-04",
+      "question": "Mary got her brother _____ the car yesterday, and later she had the brakes _____ at the garage.",
+      "options": ["wash, check", "to wash, checked", "washed, checked", "to wash, check"],
+      "correctIndex": 1,
+      "explanation": "'Get + person + TO V1' ('got her brother to wash'); 'have + thing + V3' ('had the brakes checked') (Cliffs p. 171).",
+      "mnemonic": "Get person TO V1; Have thing V3.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 171"
+    },
+    {
+      "id": "mcq-cl04-05",
+      "question": "After returning from the long field survey, the engineer _____ down on the couch for an hour after he had _____ his briefcase on the desk.",
+      "options": ["laid, lain", "lay, laid", "lied, laid", "lay, lain"],
+      "correctIndex": 1,
+      "explanation": "Past tense of intransitive 'lie' (recline) is 'lay'; past participle of transitive 'lay' (place an object: 'briefcase') is 'laid' (Cliffs p. 193).",
+      "mnemonic": "Lay down (past of lie); had laid the briefcase (past part. of lay).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 193"
+    },
+    {
+      "id": "mcq-cl04-06",
+      "question": "The sun _____ at 6:00 AM every morning, and the central bank decided to _____ the policy interest rate by 50 basis points.",
+      "options": ["raises, rise", "rises, raise", "rises, rise", "raises, raise"],
+      "correctIndex": 1,
+      "explanation": "'Rise' is intransitive (no object: 'the sun rises'); 'raise' is transitive (takes object: 'raise the policy interest rate') (Cliffs p. 192).",
+      "mnemonic": "Rise = go up alone; Raise = lift an object.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 192"
+    },
+    {
+      "id": "mcq-cl04-07",
+      "question": "_____ her dislike for coffee, she drank a cup to keep herself awake during the night shift.",
+      "options": ["Despite of", "Although", "Despite", "Even though"],
+      "correctIndex": 2,
+      "explanation": "'Her dislike for coffee' is a noun phrase (no verb). Use 'Despite' (NEVER 'despite of') or 'In spite of' (Cliffs p. 189–191).",
+      "mnemonic": "Despite = NO 'of' + Noun Phrase; Although + S + V.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL Exercise 42 (p. 191)"
+    },
+    {
+      "id": "mcq-cl04-08",
+      "question": "The manager made every trainee _____ the compliance manual before granting system access.",
+      "options": ["to read", "read", "reading", "reads"],
+      "correctIndex": 1,
+      "explanation": "Causative 'make' is always followed by the bare base verb V1 (Cliffs p. 172): 'made every trainee read'.",
+      "mnemonic": "Make / Let + object + V1 (never 'to V1').",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 172"
+    }
+  ],
+  "written": []
+}

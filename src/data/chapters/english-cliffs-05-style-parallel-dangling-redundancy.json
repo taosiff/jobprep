@@ -1,0 +1,133 @@
+{
+  "id": "english-cliffs-05-style-parallel-dangling-redundancy",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 05: Style — Redundancy, Dangling Modifiers, Parallelism & Inversion",
+  "subtitle": "Redundancy Blacklist (p. 219), Dangling Participles, Parallel Structure & Mini-Test 4 (pp. 207–237)",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Style in Written English (pp. 207–237) + Mini-Test 4",
+  "summaryPoints": [
+    "MUST MEMORIZE — Redundancy Blacklist (Cliffs p. 219): NEVER use 'advance forward', 'proceed forward', 'progress forward', 'return back', 'revert back', 'sufficient enough', 'compete together', 'join together', 'repeat again', 'new innovations', 'matinee performance', 'same identical', 'two twins', 'the time when', 'the place where', 'reason ... is because' (use 'reason ... is THAT'!).",
+    "MUST MEMORIZE — Dangling Participial Modifiers (p. 212): An opening participial phrase ('After jumping out of the boat, ...' / 'Having finished the assignment, ...') MUST immediately be followed by the logical doer as the main clause subject.",
+    "MUST MEMORIZE — Parallel Structure (p. 221): Items joined by 'and, or, but, not only...but also, both...and' MUST match in grammatical form ('plows the fields, plants the seeds, and harvests the crop').",
+    "MUST MEMORIZE — Negative/Restrictive Adverbials at Start → Inversion (p. 225): 'Never, Rarely, Seldom, Hardly, Barely, Scarcely, Only after, Not only, Little' at the start of a sentence require Auxiliary + Subject + Verb ('Rarely have I seen such dedication').",
+    "MUST MEMORIZE — Say vs Tell (p. 209): 'Tell' MUST have an indirect object ('told ME that...'); 'Say' takes no personal object directly ('said that...' or 'said TO me that...')."
+  ],
+  "quickFormulasOrRules": [
+    "Redundancy Traps: return back (✗), repeat again (✗), sufficient enough (✗), reason...because (✗ → reason...THAT)",
+    "Opening V-ing / V3 Phrase, [DOER must come right after the comma!]",
+    "Negative Adverbial at start (Never/Rarely/Seldom/Not only) + AUXILIARY + SUBJECT + VERB"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl05-01",
+      "front": "Cliffs p. 219: Spot the 6 most tested Redundancy traps in Cliffs TOEFL & IBA!",
+      "back": "return back (✗), revert back (✗), repeat again (✗), sufficient enough (✗), new innovations (✗), advance/proceed forward (✗), and 'the reason is because' (✗ → 'the reason is THAT').",
+      "mnemonic": "Return = already back; Repeat = already again; Reason = THAT!",
+      "tag": "Cliffs p. 219"
+    },
+    {
+      "id": "fc-cl05-02",
+      "front": "Cliffs p. 225: Invert 'I have rarely seen such an efficient algorithm' starting with 'Rarely'.",
+      "back": "'Rarely HAVE I SEEN such an efficient algorithm.' (Negative adverbial at start → Auxiliary + Subject + Verb).",
+      "mnemonic": "Fronted Negative Adverb → Flip Auxiliary before Subject!",
+      "tag": "Cliffs p. 225"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl05-01",
+      "question": "Identify the sentence that is FREE from redundancy (Cliffs TOEFL p. 219):",
+      "options": [
+        "The committee will return back to the main hall after lunch.",
+        "We do not have sufficient enough funds to complete the migration.",
+        "The reason he resigned is that he received a fellowship abroad.",
+        "Please repeat the instructions again for the new trainees."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Return back', 'sufficient enough', and 'repeat ... again' are all Cliffs TOEFL redundancy errors. 'The reason ... is that' is concise and correct.",
+      "mnemonic": "Reason ... is THAT (never 'is because'); drop 'back/again/enough'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 219 & Mini-Test 4"
+    },
+    {
+      "id": "mcq-cl05-02",
+      "question": "Choose the sentence FREE from a dangling participial modifier (Cliffs p. 212):",
+      "options": [
+        "Having finished the database audit, the final report was submitted to the governor.",
+        "Having finished the database audit, the team submitted the final report to the governor.",
+        "After finishing the database audit, submission of the report took place immediately.",
+        "Finished the database audit, the team submitted the final report to the governor."
+      ],
+      "correctIndex": 1,
+      "explanation": "'The team' (not 'the final report') finished the audit, so 'the team' must immediately follow the comma after 'Having finished the database audit,'.",
+      "mnemonic": "Doer must immediately follow the introductory participial phrase.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 212"
+    },
+    {
+      "id": "mcq-cl05-03",
+      "question": "Seldom _____ such rapid adoption of digital payment infrastructure in South Asia.",
+      "options": [
+        "economists have witnessed",
+        "have economists witnessed",
+        "did economists witnessed",
+        "economists witnessed"
+      ],
+      "correctIndex": 1,
+      "explanation": "A negative adverbial ('Seldom') placed at the beginning of a sentence requires subject-auxiliary inversion (Cliffs p. 225): 'Seldom have economists witnessed'.",
+      "mnemonic": "Seldom/Never/Rarely + Auxiliary + Subject + Verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 225"
+    },
+    {
+      "id": "mcq-cl05-04",
+      "question": "Choose the sentence with CORRECT parallel structure (Cliffs p. 221):",
+      "options": [
+        "The farmer plows the fields, plants the seeds, and harvesting the crop.",
+        "The farmer plows the fields, plants the seeds, and harvests the crop.",
+        "The farmer is plowing the fields, plants the seeds, and harvests the crop.",
+        "The farmer plows the fields, to plant the seeds, and harvests the crop."
+      ],
+      "correctIndex": 1,
+      "explanation": "All three coordinated verbs must share the same tense/form: 'plows ..., plants ..., and harvests ...' (Cliffs p. 257).",
+      "mnemonic": "Match all items in a series: V-s, V-s, and V-s.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL Exercise 49 (p. 257)"
+    },
+    {
+      "id": "mcq-cl05-05",
+      "question": "The director _____ that the quarterly figures would be published on Monday, and she _____ the analysts to prepare a briefing.",
+      "options": ["told, said", "said, told", "told, told", "said, said"],
+      "correctIndex": 1,
+      "explanation": "'Say' does not take a personal object directly ('said that...'); 'tell' requires a personal indirect object ('told the analysts to...') (Cliffs p. 209).",
+      "mnemonic": "Say + that; Tell + someone + to/that.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 209"
+    },
+    {
+      "id": "mcq-cl05-06",
+      "question": "Not only _____ the server outage, but he also documented a permanent failover script.",
+      "options": [
+        "he resolved",
+        "did he resolve",
+        "he did resolve",
+        "did he resolved"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Not only' at the beginning of a sentence requires auxiliary inversion + base verb: 'Not only did he resolve ...'.",
+      "mnemonic": "Not only + did + S + V1.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 225"
+    }
+  ],
+  "written": []
+}

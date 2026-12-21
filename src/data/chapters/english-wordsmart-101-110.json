@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-101-110",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 11: Words 101–110 (Autocratic → Bastion)",
+  "subtitle": "Set 11 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 11 (Words 101–110)",
+  "summaryPoints": [
+    "101. Autocratic (adj.) — Ruling with absolute, unchecked authority and refusing to accept input, debate, or compromise from anyone else [One-Boss Rule]",
+    "102. Autonomous (adj.) — Acting independently and making one’s own decisions without outside control or micromanagement [Self-Run Solo]",
+    "103. Avarice (noun) — Extreme, insatiable greed for money, wealth, [Gold Hoarder]",
+    "104. Avow (verb) — To declare, admit, or assert something openly, [Loud & Clear]",
+    "105. Avuncular (adj.) — Kind, friendly, warm, and gently mentoring [Cool Uncle Vibe]",
+    "106. Awry (adv. / adj.) — Crooked, twisted to one side, or gone to- [Hilariously Off-Track]",
+    "107. Axiom (noun) — A rock-solid, self-evident rule or universal [Self-Evident Truth]",
+    "108. Banal (adj.) — Painfully boring, predictable, and overused [Zero-Effort Cliché]",
+    "109. Bane (noun) — A relentless source of misery, ruin, or nonstop [Ultimate Nemesis]",
+    "110. Bastion (noun) — A heavily fortified castle stronghold—or a [Unbreakable Stronghold]"
+  ],
+  "quickFormulasOrRules": [
+    "Autocratic (One-Boss Rule) vs Autonomous (Self-Run Solo)",
+    "Avow (Loud & Clear) vs Avuncular (Cool Uncle Vibe)",
+    "Banal (Zero-Effort Cliché) vs Bastion (Unbreakable Stronghold)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws11-101",
+      "front": "Autocratic (adj.)",
+      "back": "Ruling with absolute, unchecked authority and refusing to accept input, debate, or compromise from anyone else; bossy and dictatorial (noun: autocracy, autocrat; adv.: autocratically).",
+      "mnemonic": "One-Boss Rule — ",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-102",
+      "front": "Autonomous (adj.)",
+      "back": "Acting independently and making one’s own decisions without outside control or micromanagement; self-governing or self-operating (noun: autonomy; adv.: autonomously).",
+      "mnemonic": "Self-Run Solo — ",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-103",
+      "front": "Avarice (noun)",
+      "back": "Extreme, insatiable greed for money, wealth,",
+      "mnemonic": "Gold Hoarder — Latin “AVARITIA” (greed, from",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-104",
+      "front": "Avow (verb)",
+      "back": "To declare, admit, or assert something openly,",
+      "mnemonic": "Loud & Clear — Latin “ADVOCARE” (to call to",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-105",
+      "front": "Avuncular (adj.)",
+      "back": "Kind, friendly, warm, and gently mentoring",
+      "mnemonic": "Cool Uncle Vibe — Latin “AVUNCULUS” (mother’s",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-106",
+      "front": "Awry (adv. / adj.)",
+      "back": "Crooked, twisted to one side, or gone to-",
+      "mnemonic": "Hilariously Off-Track — Middle English on + wry (twisted,",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-107",
+      "front": "Axiom (noun)",
+      "back": "A rock-solid, self-evident rule or universal",
+      "mnemonic": "Self-Evident Truth — Greek axioma (that which is thought",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-108",
+      "front": "Banal (adj.)",
+      "back": "Painfully boring, predictable, and overused",
+      "mnemonic": "Zero-Effort Cliché — French banal (commonplace, open to",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-109",
+      "front": "Bane (noun)",
+      "back": "A relentless source of misery, ruin, or nonstop",
+      "mnemonic": "Ultimate Nemesis — Old English bana (killer, poison)—",
+      "tag": "Word Smart 101–110"
+    },
+    {
+      "id": "fc-ws11-110",
+      "front": "Bastion (noun)",
+      "back": "A heavily fortified castle stronghold—or a",
+      "mnemonic": "Unbreakable Stronghold — Italian bastione (fortress rampart)—",
+      "tag": "Word Smart 101–110"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws11-01",
+      "question": "Employees rarely stay loyal to an _____ manager who ignores frontline feedback and punishes honest questions.",
+      "options": [
+        "banal",
+        "autocratic",
+        "autonomous",
+        "avuncular"
+      ],
+      "correctIndex": 1,
+      "explanation": "Autocratic (adj.) means Ruling with absolute, unchecked authority and refusing to accept input, debate, or compromise from anyone else; bossy and dictatorial (noun: autocracy, autocrat; adv.: autocratically).",
+      "mnemonic": "One-Boss Rule = Autocratic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#101)"
+    },
+    {
+      "id": "mcq-ws11-02",
+      "question": "Modern _____ warehouse robots use lidar sensors and pathfinding algorithms to sort thousands of packages safely without human drivers.",
+      "options": [
+        "autonomous",
+        "banal",
+        "avuncular",
+        "autocratic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autonomous (adj.) means Acting independently and making one’s own decisions without outside control or micromanagement; self-governing or self-operating (noun: autonomy; adv.: autonomously).",
+      "mnemonic": "Self-Run Solo = Autonomous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#102)"
+    },
+    {
+      "id": "mcq-ws11-03",
+      "question": "History is filled with financial collapses triggered when unchecked _____ pushed institutions to take reckless bets with ordinary people’s savings.",
+      "options": [
+        "avarice",
+        "bastion",
+        "bane",
+        "axiom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avarice (noun) means Extreme, insatiable greed for money, wealth,",
+      "mnemonic": "Gold Hoarder = Avarice.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#103)"
+    },
+    {
+      "id": "mcq-ws11-04",
+      "question": "In her keynote speech, the scientist _____ her commitment to open-source climate data so developing nations could access accurate forecasts for free.",
+      "options": [
+        "avowed",
+        "avarice",
+        "axiom",
+        "autonomous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avow (verb) means To declare, admit, or assert something openly,",
+      "mnemonic": "Loud & Clear = Avow.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#104)"
+    },
+    {
+      "id": "mcq-ws11-05",
+      "question": "Choose the closest SYNONYM of 'AVUNCULAR':",
+      "options": [
+        "Greed",
+        "Independent",
+        "Kindly",
+        "Amiss"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avuncular (adj.) means kind, friendly, warm, and gently mentoring. Synonyms: kindly, genial, warm, paternal.",
+      "mnemonic": "Cool Uncle Vibe = Avuncular.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#105)"
+    },
+    {
+      "id": "mcq-ws11-06",
+      "question": "Even the most thoroughly rehearsed product launches can go _____ when a single payment gateway suffers an unexpected outage.",
+      "options": [
+        "awry",
+        "avuncular",
+        "bastion",
+        "bane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Awry (adv. / adj.) means Crooked, twisted to one side, or gone to-",
+      "mnemonic": "Hilariously Off-Track = Awry.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 101–110 (#106)"
+    },
+    {
+      "id": "mcq-ws11-07",
+      "question": "In Euclidean geometry, the statement that the shortest distance between two points is a straight line serves as a foundational _____.",
+      "options": [
+        "avarice",
+        "axiom",
+        "bane",
+        "bastion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Axiom (noun) means A rock-solid, self-evident rule or universal",
+      "mnemonic": "Self-Evident Truth = Axiom.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 101–110 (#107)"
+    },
+    {
+      "id": "mcq-ws11-08",
+      "question": "Critics panned the television drama for replacing its once-brilliant dialogue with _____ soap-opera tropes in the final season.",
+      "options": [
+        "banal",
+        "autonomous",
+        "avuncular",
+        "autocratic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banal (adj.) means Painfully boring, predictable, and overused",
+      "mnemonic": "Zero-Effort Cliché = Banal.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#108)"
+    },
+    {
+      "id": "mcq-ws11-09",
+      "question": "Choose the closest ANTONYM of 'BANE':",
+      "options": [
+        "Maxim",
+        "Amiss",
+        "Boon",
+        "Dictatorial"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bane (noun) means a relentless source of misery, ruin, or nonstop; its direct antonym is boon (antonyms: boon, blessing, delight, lifesaver).",
+      "mnemonic": "Ultimate Nemesis = Bane (opposite = Boon).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#109)"
+    },
+    {
+      "id": "mcq-ws11-10",
+      "question": "An independent judiciary is widely regarded as a vital _____ of constitutional rights and public accountability.",
+      "options": [
+        "bastion",
+        "bane",
+        "avarice",
+        "axiom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bastion (noun) means A heavily fortified castle stronghold—or a",
+      "mnemonic": "Unbreakable Stronghold = Bastion.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 101–110 (#110)"
+    }
+  ],
+  "written": []
+}

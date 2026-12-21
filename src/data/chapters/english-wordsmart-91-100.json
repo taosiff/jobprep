@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-91-100",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 10: Words 91–100 (Ascetic → Austere)",
+  "subtitle": "Set 10 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 10 (Words 91–100)",
+  "summaryPoints": [
+    "91. Ascetic (adj. / noun) — Practicing strict self-denial and extreme sim- [Monk Mode]",
+    "92. Assiduous (adj.) — Showing constant, tireless, and careful atten- [Non-Stop Grind]",
+    "93. Assimilate (verb) — To fully absorb and understand new infor- [Total Blend-In]",
+    "94. Assuage (verb) — To soothe, calm, or make an unpleasant [Calm Wave]",
+    "95. Astute (adj.) — Clever, sharp-minded, and quick to read a [Sharp Owl IQ]",
+    "96. Attrition (noun) — A gradual, relentless wearing down or shrink- [Slow Grind Wear-Down]",
+    "97. Audacity (noun) — Jaw-dropping, fearless boldness or shameless [Shameless Bold Nerve]",
+    "98. Augment (verb) — To boost, expand, or make something bigger, [Power-Up Boost]",
+    "99. Auspicious (adj.) — Favorable, promising, and bursting with lucky [Lucky Green-Light Start]",
+    "100. Austere (adj.) — Severely simple, strict, and stripped of every [Strict & No-Frills Mode]"
+  ],
+  "quickFormulasOrRules": [
+    "Ascetic (Monk Mode) vs Assiduous (Non-Stop Grind)",
+    "Assuage (Calm Wave) vs Astute (Sharp Owl IQ)",
+    "Augment (Power-Up Boost) vs Austere (Strict & No-Frills Mode)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws10-91",
+      "front": "Ascetic (adj. / noun)",
+      "back": "Practicing strict self-denial and extreme sim-",
+      "mnemonic": "Monk Mode — Greek “ASKETES” (monk, her-",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-92",
+      "front": "Assiduous (adj.)",
+      "back": "Showing constant, tireless, and careful atten-",
+      "mnemonic": "Non-Stop Grind — Latin “ASSIDUUS” (sitting down",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-93",
+      "front": "Assimilate (verb)",
+      "back": "To fully absorb and understand new infor-",
+      "mnemonic": "Total Blend-In — Latin “ASSIMILARE” (to make",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-94",
+      "front": "Assuage (verb)",
+      "back": "To soothe, calm, or make an unpleasant",
+      "mnemonic": "Calm Wave — Latin “ASSUAVIARE” (to make",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-95",
+      "front": "Astute (adj.)",
+      "back": "Clever, sharp-minded, and quick to read a",
+      "mnemonic": "Sharp Owl IQ — Latin “ASTUTUS” (crafty, clever,",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-96",
+      "front": "Attrition (noun)",
+      "back": "A gradual, relentless wearing down or shrink-",
+      "mnemonic": "Slow Grind Wear-Down — Latin ad- (against) + terere (to rub)—",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-97",
+      "front": "Audacity (noun)",
+      "back": "Jaw-dropping, fearless boldness or shameless",
+      "mnemonic": "Shameless Bold Nerve — Latin audax (bold, daring)—think",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-98",
+      "front": "Augment (verb)",
+      "back": "To boost, expand, or make something bigger,",
+      "mnemonic": "Power-Up Boost — Latin augere (to increase, grow)—",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-99",
+      "front": "Auspicious (adj.)",
+      "back": "Favorable, promising, and bursting with lucky",
+      "mnemonic": "Lucky Green-Light Start — Latin auspicium (divination by watch-",
+      "tag": "Word Smart 91–100"
+    },
+    {
+      "id": "fc-ws10-100",
+      "front": "Austere (adj.)",
+      "back": "Severely simple, strict, and stripped of every",
+      "mnemonic": "Strict & No-Frills Mode — Greek austeros (harsh, severe, dry)—",
+      "tag": "Word Smart 91–100"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws10-01",
+      "question": "Many ultramarathon runners adopt an _____ training regimen, waking before dawn and avoiding late nights or rich foods for months at a time.",
+      "options": [
+        "astute",
+        "austere",
+        "ascetic",
+        "assiduous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ascetic (adj. / noun) means Practicing strict self-denial and extreme sim-",
+      "mnemonic": "Monk Mode = Ascetic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#91)"
+    },
+    {
+      "id": "mcq-ws10-02",
+      "question": "Through _____ record-keeping and weekly equipment inspections, the clinic reduced diagnostic delays by nearly forty percent.",
+      "options": [
+        "austere",
+        "ascetic",
+        "assiduous",
+        "auspicious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Assiduous (adj.) means Showing constant, tireless, and careful atten-",
+      "mnemonic": "Non-Stop Grind = Assiduous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#92)"
+    },
+    {
+      "id": "mcq-ws10-03",
+      "question": "Modern languages constantly _____ borrowed words from technology, cuisine, and global culture until speakers forget they were ever foreign.",
+      "options": [
+        "astute",
+        "assimilate",
+        "augment",
+        "assuage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assimilate (verb) means To fully absorb and understand new infor-",
+      "mnemonic": "Total Blend-In = Assimilate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#93)"
+    },
+    {
+      "id": "mcq-ws10-04",
+      "question": "Clear, transparent updates from the airline gate agents went a long way toward _____ the frustration of stranded passengers during the storm delay.",
+      "options": [
+        "audacity",
+        "augment",
+        "assuaging",
+        "assimilate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Assuage (verb) means To soothe, calm, or make an unpleasant",
+      "mnemonic": "Calm Wave = Assuage.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#94)"
+    },
+    {
+      "id": "mcq-ws10-05",
+      "question": "Choose the closest SYNONYM of 'ASTUTE':",
+      "options": [
+        "Austere",
+        "Favorable",
+        "Nerve",
+        "Shrewd"
+      ],
+      "correctIndex": 3,
+      "explanation": "Astute (adj.) means clever, sharp-minded, and quick to read a. Synonyms: shrewd, perceptive, sharp, sagacious.",
+      "mnemonic": "Sharp Owl IQ = Astute.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#95)"
+    },
+    {
+      "id": "mcq-ws10-06",
+      "question": "High employee _____ in customer-support centers often signals burnout, rigid shifts, and inadequate mentorship.",
+      "options": [
+        "augment",
+        "astute",
+        "audacity",
+        "attrition"
+      ],
+      "correctIndex": 3,
+      "explanation": "Attrition (noun) means A gradual, relentless wearing down or shrink-",
+      "mnemonic": "Slow Grind Wear-Down = Attrition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 91–100 (#96)"
+    },
+    {
+      "id": "mcq-ws10-07",
+      "question": "Launching an independent satellite company with a tiny seed budget required immense technical _____ and relentless execution.",
+      "options": [
+        "audacity",
+        "austere",
+        "ascetic",
+        "attrition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Audacity (noun) means Jaw-dropping, fearless boldness or shameless",
+      "mnemonic": "Shameless Bold Nerve = Audacity.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 91–100 (#97)"
+    },
+    {
+      "id": "mcq-ws10-08",
+      "question": "Hospitals increasingly use AI diagnostic models to _____ radiologists’ accuracy rather than replace human clinicians.",
+      "options": [
+        "assimilate",
+        "audacity",
+        "augment",
+        "assuage"
+      ],
+      "correctIndex": 2,
+      "explanation": "Augment (verb) means To boost, expand, or make something bigger,",
+      "mnemonic": "Power-Up Boost = Augment.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#98)"
+    },
+    {
+      "id": "mcq-ws10-09",
+      "question": "Choose the closest ANTONYM of 'AUSPICIOUS':",
+      "options": [
+        "Nerve",
+        "Ominous",
+        "Diligent",
+        "Boost"
+      ],
+      "correctIndex": 1,
+      "explanation": "Auspicious (adj.) means favorable, promising, and bursting with lucky; its direct antonym is ominous (antonyms: ominous, inauspicious, gloomy, foreboding).",
+      "mnemonic": "Lucky Green-Light Start = Auspicious (opposite = Ominous).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#99)"
+    },
+    {
+      "id": "mcq-ws10-10",
+      "question": "During economic downturns, governments sometimes introduce _____ fiscal measures that trim discretionary spending to stabilize debt.",
+      "options": [
+        "austere",
+        "astute",
+        "assiduous",
+        "auspicious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Austere (adj.) means Severely simple, strict, and stripped of every",
+      "mnemonic": "Strict & No-Frills Mode = Austere.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 91–100 (#100)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-51-60",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 06: Words 51–60 (Ambivalent → Anachronism)",
+  "subtitle": "Set 06 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 06 (Words 51–60)",
+  "summaryPoints": [
+    "51. Ambivalent (adj.) — Undecided because you have mixed, conflict- [50/50 Torn]",
+    "52. Ameliorate (verb) — To make a bad, painful, or unsatisfactory sit- [Turnaround Spark]",
+    "53. Amenable (adj.) — Open, willing, and responsive to suggestions, [Open & Agreeable]",
+    "54. Amenity (noun) — A pleasant, useful feature, convenience, or [Comfort Perk]",
+    "55. Amiable (adj.) — Warm, friendly, good-natured, and effortlessly [Warm & Friendly]",
+    "56. Amnesty (noun) — An official pardon granted to a group of people [Golden Pardon Scroll]",
+    "57. Amoral (adj.) — Lacking any sense of right or wrong—not ac- [Neutral Robot Logic]",
+    "58. Amorous (adj.) — Feeling, showing, or expressing romantic love, [Cupid’s Arrow Glow]",
+    "59. Amorphous (adj.) — Having no definite shape, clear structure, or [Shapeless Jelly Blob]",
+    "60. Anachronism (noun) — Something or someone placed in the wrong [Time-Travel Knight]"
+  ],
+  "quickFormulasOrRules": [
+    "Ambivalent (50/50 Torn) vs Ameliorate (Turnaround Spark)",
+    "Amenity (Comfort Perk) vs Amiable (Warm & Friendly)",
+    "Amorous (Cupid’s Arrow Glow) vs Anachronism (Time-Travel Knight)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws06-51",
+      "front": "Ambivalent (adj.)",
+      "back": "Undecided because you have mixed, conflict-",
+      "mnemonic": "50/50 Torn — “AMBI-” (both—like ambidex-",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-52",
+      "front": "Ameliorate (verb)",
+      "back": "To make a bad, painful, or unsatisfactory sit-",
+      "mnemonic": "Turnaround Spark — Latin “AD-” (to) + “MELIOR”",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-53",
+      "front": "Amenable (adj.)",
+      "back": "Open, willing, and responsive to suggestions,",
+      "mnemonic": "Open & Agreeable — Sounds like “A-MEN-able”",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-54",
+      "front": "Amenity (noun)",
+      "back": "A pleasant, useful feature, convenience, or",
+      "mnemonic": "Comfort Perk — Latin “AMOENUS” (“pleasant,",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-55",
+      "front": "Amiable (adj.)",
+      "back": "Warm, friendly, good-natured, and effortlessly",
+      "mnemonic": "Warm & Friendly — Latin “AMICUS” (“friend”—",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-56",
+      "front": "Amnesty (noun)",
+      "back": "An official pardon granted to a group of people",
+      "mnemonic": "Golden Pardon Scroll — Same Greek root as amnesia: a- (with-",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-57",
+      "front": "Amoral (adj.)",
+      "back": "Lacking any sense of right or wrong—not ac-",
+      "mnemonic": "Neutral Robot Logic — A- (without) + moral (ethics). Cru-",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-58",
+      "front": "Amorous (adj.)",
+      "back": "Feeling, showing, or expressing romantic love,",
+      "mnemonic": "Cupid’s Arrow Glow — From Latin amor (love—just like",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-59",
+      "front": "Amorphous (adj.)",
+      "back": "Having no definite shape, clear structure, or",
+      "mnemonic": "Shapeless Jelly Blob — A- (without) + Greek morphē",
+      "tag": "Word Smart 51–60"
+    },
+    {
+      "id": "fc-ws06-60",
+      "front": "Anachronism (noun)",
+      "back": "Something or someone placed in the wrong",
+      "mnemonic": "Time-Travel Knight — Ana- (against/back) + chronos",
+      "tag": "Word Smart 51–60"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws06-01",
+      "question": "Many remote employees remain _____ about returning to the office, appreciating face-to-face teamwork while dreading the two-hour daily commute.",
+      "options": [
+        "amiable",
+        "amorphous",
+        "amorous",
+        "ambivalent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ambivalent (adj.) means Undecided because you have mixed, conflict-",
+      "mnemonic": "50/50 Torn = Ambivalent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#51)"
+    },
+    {
+      "id": "mcq-ws06-02",
+      "question": "Planting shade trees and adding dedicated bus lanes helped _____ both the summer heat and the rush-hour gridlock downtown.",
+      "options": [
+        "amiable",
+        "amenable",
+        "anachronism",
+        "ameliorate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ameliorate (verb) means To make a bad, painful, or unsatisfactory sit-",
+      "mnemonic": "Turnaround Spark = Ameliorate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#52)"
+    },
+    {
+      "id": "mcq-ws06-03",
+      "question": "Because the landlord was _____ to reasonable upgrades, the tenants got permission to install a smart lock and repaint the study room.",
+      "options": [
+        "amorous",
+        "amorphous",
+        "amenable",
+        "amoral"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amenable (adj.) means Open, willing, and responsive to suggestions,",
+      "mnemonic": "Open & Agreeable = Amenable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#53)"
+    },
+    {
+      "id": "mcq-ws06-04",
+      "question": "Modern tech campuses attract top graduates by offering practical _____ such as nap pods, subsidized cafeterias, and on-site fitness centers.",
+      "options": [
+        "anachronism",
+        "amenities",
+        "amorphous",
+        "amnesty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amenity (noun) means A pleasant, useful feature, convenience, or",
+      "mnemonic": "Comfort Perk = Amenity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#54)"
+    },
+    {
+      "id": "mcq-ws06-05",
+      "question": "Choose the closest SYNONYM of 'AMIABLE':",
+      "options": [
+        "Friendly",
+        "Shapeless",
+        "Pardon",
+        "Improve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amiable (adj.) means warm, friendly, good-natured, and effortlessly. Synonyms: friendly, affable, genial, cordial.",
+      "mnemonic": "Warm & Friendly = Amiable.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#55)"
+    },
+    {
+      "id": "mcq-ws06-06",
+      "question": "To encourage people to settle overdue utility accounts, the city council announced a thirty-day penalty _____ program.",
+      "options": [
+        "amenity",
+        "amnesty",
+        "amoral",
+        "anachronism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amnesty (noun) means An official pardon granted to a group of people",
+      "mnemonic": "Golden Pardon Scroll = Amnesty.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 51–60 (#56)"
+    },
+    {
+      "id": "mcq-ws06-07",
+      "question": "Historians often note that technology itself is _____; whether a tool helps or harms depends entirely on the humans wielding it.",
+      "options": [
+        "ambivalent",
+        "amiable",
+        "amoral",
+        "amorphous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amoral (adj.) means Lacking any sense of right or wrong—not ac-",
+      "mnemonic": "Neutral Robot Logic = Amoral.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 51–60 (#57)"
+    },
+    {
+      "id": "mcq-ws06-08",
+      "question": "Every spring, the botanical garden becomes a favorite backdrop for _____ couples taking sunset photos along the rose walkway.",
+      "options": [
+        "amoral",
+        "amorous",
+        "amiable",
+        "ambivalent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amorous (adj.) means Feeling, showing, or expressing romantic love,",
+      "mnemonic": "Cupid’s Arrow Glow = Amorous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#58)"
+    },
+    {
+      "id": "mcq-ws06-09",
+      "question": "Choose the closest ANTONYM of 'AMORPHOUS':",
+      "options": [
+        "Agreeable",
+        "Pardon",
+        "Time-Warp",
+        "Structured"
+      ],
+      "correctIndex": 3,
+      "explanation": "Amorphous (adj.) means having no definite shape, clear structure, or; its direct antonym is structured (antonyms: structured, defined, geometric, crystalline).",
+      "mnemonic": "Shapeless Jelly Blob = Amorphous (opposite = Structured).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#59)"
+    },
+    {
+      "id": "mcq-ws06-10",
+      "question": "With instant digital signatures everywhere, requiring a physical fax machine to confirm a clinic appointment feels like a frustrating _____.",
+      "options": [
+        "ameliorate",
+        "anachronism",
+        "amenity",
+        "amnesty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anachronism (noun) means Something or someone placed in the wrong",
+      "mnemonic": "Time-Travel Knight = Anachronism.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 51–60 (#60)"
+    }
+  ],
+  "written": []
+}

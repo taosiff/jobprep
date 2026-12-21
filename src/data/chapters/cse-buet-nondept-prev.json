@@ -1,0 +1,104 @@
+{
+  "id": "cse-buet-nondept-prev",
+  "subject": "cse",
+  "partId": "buet-nondept-prev",
+  "title": "BUET Non-Dept Prev — Computer & ICT",
+  "subtitle": "BUET-held Engineering Job Exams Previous Computer & ICT MCQs (4 MCQs)",
+  "examTakers": [
+    "BUET",
+    "GENERAL"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 10,
+  "tags": [
+    "BUET Non-Dept Prev",
+    "BUET",
+    "CSE"
+  ],
+  "notesMarkdown": "## BUET Non-Dept Prev — Computer & ICT\n\n- **Total Verified MCQs:** 4\n- **Source:** `Buet-Non-Dept-Mcq.pdf` (BUET-held Engineering Job Non-Departmental Exams)\n- **Included Exams:** CPGCBL AE 2022 (BUET), BPDB AE (24-02-2023), BREB SAE (26-05-2023)\n\nUse **No-MCQ** to revise all 4 questions and answers directly, or click **MCQ** to practice.",
+  "mcqs": [
+    {
+      "id": "cse-buet-nondept-prev-q1",
+      "question": "Which one is the digital currency?",
+      "options": [
+        "BTC",
+        "Rupee",
+        "Euro",
+        "USD"
+      ],
+      "correctIndex": 0,
+      "explanation": "BTC (Bitcoin) is a decentralized digital cryptocurrency, whereas Rupee, Euro, and USD are fiat currencies.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (CSE)",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q40"
+    },
+    {
+      "id": "cse-buet-nondept-prev-q2",
+      "question": "What is chat GPT?",
+      "options": [
+        "Web portal",
+        "Chatbot",
+        "website",
+        "electronic communication system"
+      ],
+      "correctIndex": 1,
+      "explanation": "ChatGPT is an artificial intelligence chatbot developed by OpenAI.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (CSE)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q19"
+    },
+    {
+      "id": "cse-buet-nondept-prev-q3",
+      "question": "25 এর বাইনারী সংখ্যা কত?",
+      "options": [
+        "10011",
+        "11001",
+        "11011",
+        "10001"
+      ],
+      "correctIndex": 1,
+      "explanation": "25 = 16 + 8 + 1 = 2⁴ + 2³ + 2⁰, যা বাইনারিতে 11001।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (CSE)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q22"
+    },
+    {
+      "id": "cse-buet-nondept-prev-q4",
+      "question": "Cut অপারেশনের কম্পিউটার কী-বোর্ডে শর্টকাট কমান্ড কোনটি?",
+      "options": [
+        "Ctrl+C",
+        "Ctrl+V",
+        "Ctrl+X",
+        "Ctrl+B"
+      ],
+      "correctIndex": 2,
+      "explanation": "কম্পিউটারে নির্বাচিত টেক্সট বা ফাইল Cut করার জন্য Ctrl+X শর্টকাট কমান্ড ব্যবহার করা হয়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (CSE)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q23"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-buet-nondept-prev-fc1",
+      "front": "Which one is the digital currency?",
+      "back": "Ans: BTC — BTC (Bitcoin) is a decentralized digital cryptocurrency, whereas Rupee, Euro, and USD are fiat currencies."
+    },
+    {
+      "id": "cse-buet-nondept-prev-fc2",
+      "front": "What is chat GPT?",
+      "back": "Ans: Chatbot — ChatGPT is an artificial intelligence chatbot developed by OpenAI."
+    },
+    {
+      "id": "cse-buet-nondept-prev-fc3",
+      "front": "25 এর বাইনারী সংখ্যা কত?",
+      "back": "Ans: 11001 — 25 = 16 + 8 + 1 = 2⁴ + 2³ + 2⁰, যা বাইনারিতে 11001।"
+    },
+    {
+      "id": "cse-buet-nondept-prev-fc4",
+      "front": "Cut অপারেশনের কম্পিউটার কী-বোর্ডে শর্টকাট কমান্ড কোনটি?",
+      "back": "Ans: Ctrl+X — কম্পিউটারে নির্বাচিত টেক্সট বা ফাইল Cut করার জন্য Ctrl+X শর্টকাট কমান্ড ব্যবহার করা হয়।"
+    }
+  ]
+}

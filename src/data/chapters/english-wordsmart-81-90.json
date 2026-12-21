@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-81-90",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 09: Words 81–90 (Arbitrary → Ascendancy)",
+  "subtitle": "Set 09 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 09 (Words 81–90)",
+  "summaryPoints": [
+    "81. Arbitrary (adj.) — Determined by random choice, personal whim, [Random Whim]",
+    "82. Arcane (adj.) — Understood by only a tiny, specialized group [Secret Lore]",
+    "83. Archaic (adj.) — Very old-fashioned, outdated, or belonging to [Dinosaur Tech]",
+    "84. Archetype (noun) — The original model, master pattern, or classic [Original Blueprint]",
+    "85. Ardent (adj.) — Filled with intense, fiery passion, enthusiasm, [1000% Passion]",
+    "86. Arduous (adj.) — Super tough, exhausting, and requiring relent- [Brutal Uphill Grind]",
+    "87. Aristocratic (adj.) — Noble, refined, and effortlessly regal—having [Royal Class & Aura]",
+    "88. Artful (adj.) — Clever, skillful, and smoothly strategic— [Smooth 200-IQ Play]",
+    "89. Artifice (noun) — A clever trick, deceptive tactic, or staged illu- [Clever Illusion Trick]",
+    "90. Ascendancy (noun) — A position of rising power, supreme domi- [Rising to #1 Dominance]"
+  ],
+  "quickFormulasOrRules": [
+    "Arbitrary (Random Whim) vs Arcane (Secret Lore)",
+    "Archetype (Original Blueprint) vs Ardent (1000% Passion)",
+    "Artful (Smooth 200-IQ Play) vs Ascendancy (Rising to #1 Dominance)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws09-81",
+      "front": "Arbitrary (adj.)",
+      "back": "Determined by random choice, personal whim,",
+      "mnemonic": "Random Whim — Latin “ARBITRARIUS” (de-",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-82",
+      "front": "Arcane (adj.)",
+      "back": "Understood by only a tiny, specialized group",
+      "mnemonic": "Secret Lore — Latin “ARCANUS” (closed up,",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-83",
+      "front": "Archaic (adj.)",
+      "back": "Very old-fashioned, outdated, or belonging to",
+      "mnemonic": "Dinosaur Tech — Greek “ARKHAIOS” (ancient,",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-84",
+      "front": "Archetype (noun)",
+      "back": "The original model, master pattern, or classic",
+      "mnemonic": "Original Blueprint — Greek “ARKHE-” (first / orig-",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-85",
+      "front": "Ardent (adj.)",
+      "back": "Filled with intense, fiery passion, enthusiasm,",
+      "mnemonic": "1000% Passion — Latin “ARDERE” (to burn or",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-86",
+      "front": "Arduous (adj.)",
+      "back": "Super tough, exhausting, and requiring relent-",
+      "mnemonic": "Brutal Uphill Grind — Latin arduus (steep, lofty, hard to",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-87",
+      "front": "Aristocratic (adj.)",
+      "back": "Noble, refined, and effortlessly regal—having",
+      "mnemonic": "Royal Class & Aura — Greek aristos (the best) + kratos",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-88",
+      "front": "Artful (adj.)",
+      "back": "Clever, skillful, and smoothly strategic—",
+      "mnemonic": "Smooth 200-IQ Play — Full of ART (craft, skill, and clever",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-89",
+      "front": "Artifice (noun)",
+      "back": "A clever trick, deceptive tactic, or staged illu-",
+      "mnemonic": "Clever Illusion Trick — Latin ars (skill/craft) + facere (to",
+      "tag": "Word Smart 81–90"
+    },
+    {
+      "id": "fc-ws09-90",
+      "front": "Ascendancy (noun)",
+      "back": "A position of rising power, supreme domi-",
+      "mnemonic": "Rising to #1 Dominance — Spot ASCEND (to climb upward)",
+      "tag": "Word Smart 81–90"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws09-01",
+      "question": "Citizens quickly lose trust in any policy that imposes _____ fines without publishing clear guidelines or offering a fair appeals process.",
+      "options": [
+        "arduous",
+        "ardent",
+        "arbitrary",
+        "aristocratic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Arbitrary (adj.) means Determined by random choice, personal whim,",
+      "mnemonic": "Random Whim = Arbitrary.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#81)"
+    },
+    {
+      "id": "mcq-ws09-02",
+      "question": "Most homebuyers hire an experienced attorney to navigate the _____ legal jargon packed into property deeds and mortgage contracts.",
+      "options": [
+        "arcane",
+        "archaic",
+        "arbitrary",
+        "arduous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arcane (adj.) means Understood by only a tiny, specialized group",
+      "mnemonic": "Secret Lore = Arcane.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#82)"
+    },
+    {
+      "id": "mcq-ws09-03",
+      "question": "Replacing _____ paper ledgers with cloud-based inventory tracking cut the warehouse’s shipping errors in half within a single quarter.",
+      "options": [
+        "archaic",
+        "artful",
+        "arbitrary",
+        "arcane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Archaic (adj.) means Very old-fashioned, outdated, or belonging to",
+      "mnemonic": "Dinosaur Tech = Archaic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#83)"
+    },
+    {
+      "id": "mcq-ws09-04",
+      "question": "The original 2007 touchscreen smartphone became the design _____ that shaped nearly every mobile handset built over the next two decades.",
+      "options": [
+        "artifice",
+        "ascendancy",
+        "arcane",
+        "archetype"
+      ],
+      "correctIndex": 3,
+      "explanation": "Archetype (noun) means The original model, master pattern, or classic",
+      "mnemonic": "Original Blueprint = Archetype.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#84)"
+    },
+    {
+      "id": "mcq-ws09-05",
+      "question": "Choose the closest SYNONYM of 'ARDENT':",
+      "options": [
+        "Strenuous",
+        "Passionate",
+        "Random",
+        "Prototype"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ardent (adj.) means filled with intense, fiery passion, enthusiasm,. Synonyms: passionate, fervent, zealous, enthusiastic.",
+      "mnemonic": "1000% Passion = Ardent.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#85)"
+    },
+    {
+      "id": "mcq-ws09-06",
+      "question": "Rebuilding coastal embankments after a major storm is an _____ undertaking that demands months of coordinated engineering work.",
+      "options": [
+        "arduous",
+        "artful",
+        "arbitrary",
+        "aristocratic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arduous (adj.) means Super tough, exhausting, and requiring relent-",
+      "mnemonic": "Brutal Uphill Grind = Arduous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 81–90 (#86)"
+    },
+    {
+      "id": "mcq-ws09-07",
+      "question": "Even after centuries of change, the historic palace district retains its _____ architecture of marble colonnades and manicured courtyards.",
+      "options": [
+        "archaic",
+        "artful",
+        "aristocratic",
+        "arduous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aristocratic (adj.) means Noble, refined, and effortlessly regal—having",
+      "mnemonic": "Royal Class & Aura = Aristocratic.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 81–90 (#87)"
+    },
+    {
+      "id": "mcq-ws09-08",
+      "question": "The veteran negotiator used _____ phrasing in the contract so both competing vendors felt they had won key concessions.",
+      "options": [
+        "arduous",
+        "artful",
+        "arcane",
+        "archaic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Artful (adj.) means Clever, skillful, and smoothly strategic—",
+      "mnemonic": "Smooth 200-IQ Play = Artful.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#88)"
+    },
+    {
+      "id": "mcq-ws09-09",
+      "question": "Choose the closest ANTONYM of 'ARTIFICE':",
+      "options": [
+        "Strenuous",
+        "Noble",
+        "Prototype",
+        "Candor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Artifice (noun) means a clever trick, deceptive tactic, or staged illu-; its direct antonym is candor (antonyms: candor, sincerity, honesty, openness).",
+      "mnemonic": "Clever Illusion Trick = Artifice (opposite = Candor).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#89)"
+    },
+    {
+      "id": "mcq-ws09-10",
+      "question": "Rapid breakthroughs in battery storage are accelerating the _____ of renewable energy across national power grids.",
+      "options": [
+        "archetype",
+        "ascendancy",
+        "ardent",
+        "artifice"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ascendancy (noun) means A position of rising power, supreme domi-",
+      "mnemonic": "Rising to #1 Dominance = Ascendancy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 81–90 (#90)"
+    }
+  ],
+  "written": []
+}

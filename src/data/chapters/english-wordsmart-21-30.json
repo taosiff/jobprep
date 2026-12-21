@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-21-30",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 03: Words 21–30 (Acrimonious → Adulterate)",
+  "subtitle": "Set 03 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 03 (Words 21–30)",
+  "summaryPoints": [
+    "21. Acrimonious (adj.) —  [Stormcloud Beef]",
+    "22. Acumen (noun) — Razor-sharp mental insight, keen judgment, [Grandmaster IQ]",
+    "23. Acute (adj.) — 1) Extremely sharp, shrewd, and perceptive [Laser-Sharp Precision]",
+    "24. Adamant (adj.) — Completely stubborn, unyielding, and rock- [Unbreakable Diamond]",
+    "25. Address (verb) — 1) To speak formally to a person or crowd [Main-Stage Mic]",
+    "26. Adherent (noun) — A devoted, loyal follower or supporter of a [Loyal-Magnet Fan]",
+    "27. Admonish (verb) — To warn, scold, or reprimand someone firmly [Yellow-Card Warning]",
+    "28. Adroit (adj.) — Clever, skillful, and effortlessly smooth—either [5-Ball Smooth Operator]",
+    "29. Adulation (noun) — Wild, over-the-top praise, flattery, or hero [Superstar Fan-Club Hype]",
+    "30. Adulterate (verb) — To contaminate, water down, or make some- [Pure-Milk Slime Drop]"
+  ],
+  "quickFormulasOrRules": [
+    "Acrimonious (Stormcloud Beef) vs Acumen (Grandmaster IQ)",
+    "Adamant (Unbreakable Diamond) vs Address (Main-Stage Mic)",
+    "Adroit (5-Ball Smooth Operator) vs Adulterate (Pure-Milk Slime Drop)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws03-21",
+      "front": "Acrimonious (adj.)",
+      "back": "",
+      "mnemonic": "Stormcloud Beef — “ACR” (sharp/bitter, like acid",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-22",
+      "front": "Acumen (noun)",
+      "back": "Razor-sharp mental insight, keen judgment,",
+      "mnemonic": "Grandmaster IQ — “ACU” (sharp, like acupuncture",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-23",
+      "front": "Acute (adj.)",
+      "back": "1) Extremely sharp, shrewd, and perceptive",
+      "mnemonic": "Laser-Sharp Precision — “ACU” (sharp/pointed)—just like",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-24",
+      "front": "Adamant (adj.)",
+      "back": "Completely stubborn, unyielding, and rock-",
+      "mnemonic": "Unbreakable Diamond — Greek “ADAMAS” (“unconquer-",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-25",
+      "front": "Address (verb)",
+      "back": "1) To speak formally to a person or crowd",
+      "mnemonic": "Main-Stage Mic — “AD-” (to/toward) + “DIREC-",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-26",
+      "front": "Adherent (noun)",
+      "back": "A devoted, loyal follower or supporter of a",
+      "mnemonic": "Loyal-Magnet Fan — Spot ADHERE (to stick like glue or tape!). An adherent literally sticks to a leader, belief, or movement like colorful little fans pulled onto a giant red horseshoe magnet!",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-27",
+      "front": "Admonish (verb)",
+      "back": "To warn, scold, or reprimand someone firmly",
+      "mnemonic": "Yellow-Card Warning — AD- (to) + MON (warn, as in monitor or premonition). When a mentor admonishes you, they flash a bright yellow caution triangle with a bold exclamation mark: “Hey, tighten up!”",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-28",
+      "front": "Adroit (adj.)",
+      "back": "Clever, skillful, and effortlessly smooth—either",
+      "mnemonic": "5-Ball Smooth Operator — Comes from French à droit (to the right hand—historically the skillful hand!). Picture smooth hands adroitly juggling five glowing colorful spheres in a flawless arc without breaking a sweat!",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-29",
+      "front": "Adulation (noun)",
+      "back": "Wild, over-the-top praise, flattery, or hero",
+      "mnemonic": "Superstar Fan-Club Hype — Think ADULT + ELATION—or",
+      "tag": "Word Smart 21–30"
+    },
+    {
+      "id": "fc-ws03-30",
+      "front": "Adulterate (verb)",
+      "back": "To contaminate, water down, or make some-",
+      "mnemonic": "Pure-Milk Slime Drop — Spot ADULT + ALTER (change it for the worse!). Picture a crisp, pure glass of white milk getting ruined by a dropper squeezing neon-green slime right into it—instantly adulterated!",
+      "tag": "Word Smart 21–30"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws03-01",
+      "question": "Even during tough technical disagreements, strong engineering leaders keep architecture reviews constructive rather than letting them turn _____.",
+      "options": [
+        "adroit",
+        "adamant",
+        "acute",
+        "acrimonious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acrimonious (adj.) means ",
+      "mnemonic": "Stormcloud Beef = Acrimonious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#21)"
+    },
+    {
+      "id": "mcq-ws03-02",
+      "question": "Her combination of deep signal-processing expertise and commercial _____ made her the unanimous choice to lead the new product division.",
+      "options": [
+        "adulation",
+        "acumen",
+        "adherent",
+        "adroit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acumen (noun) means Razor-sharp mental insight, keen judgment,",
+      "mnemonic": "Grandmaster IQ = Acumen.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#22)"
+    },
+    {
+      "id": "mcq-ws03-03",
+      "question": "The audit revealed an _____ bottleneck in the packet-routing buffer that only surfaced under peak network congestion.",
+      "options": [
+        "acute",
+        "adamant",
+        "acrimonious",
+        "adroit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Acute (adj.) means 1) Extremely sharp, shrewd, and perceptive",
+      "mnemonic": "Laser-Sharp Precision = Acute.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#23)"
+    },
+    {
+      "id": "mcq-ws03-04",
+      "question": "Our security lead was _____ that zero-trust authentication had to be verified before the system went live, preventing a major compliance failure.",
+      "options": [
+        "adamant",
+        "adroit",
+        "acrimonious",
+        "acute"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adamant (adj.) means Completely stubborn, unyielding, and rock-",
+      "mnemonic": "Unbreakable Diamond = Adamant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#24)"
+    },
+    {
+      "id": "mcq-ws03-05",
+      "question": "Choose the closest SYNONYM of 'ADDRESS':",
+      "options": [
+        "Shrewdness",
+        "Speak To",
+        "Skillful",
+        "Contaminate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Address (verb) means 1) to speak formally to a person or crowd. Synonyms: speak to, lecture; tackle, confront, handle.",
+      "mnemonic": "Main-Stage Mic = Address.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#25)"
+    },
+    {
+      "id": "mcq-ws03-06",
+      "question": "As a strong _____ of clean, modular firmware architecture, I separate hardware drivers from application logic so debugging stays fast.” 4",
+      "options": [
+        "adherent",
+        "acrimonious",
+        "adulation",
+        "acumen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adherent (noun) means A devoted, loyal follower or supporter of a",
+      "mnemonic": "Loyal-Magnet Fan = Adherent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 21–30 (#26)"
+    },
+    {
+      "id": "mcq-ws03-07",
+      "question": "When a teammate pushed untested code to main, the lead didn’t embarrass him publicly—she privately _____ him and helped set up pre-commit checks.",
+      "options": [
+        "adulterate",
+        "admonished",
+        "address",
+        "adulation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Admonish (verb) means To warn, scold, or reprimand someone firmly",
+      "mnemonic": "Yellow-Card Warning = Admonish.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 21–30 (#27)"
+    },
+    {
+      "id": "mcq-ws03-08",
+      "question": "An _____ signals engineer can pivot smoothly from theoretical Fourier analysis to live oscilloscope debugging under tight operational deadlines.",
+      "options": [
+        "adamant",
+        "adroit",
+        "acute",
+        "acrimonious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adroit (adj.) means Clever, skillful, and effortlessly smooth—either",
+      "mnemonic": "5-Ball Smooth Operator = Adroit.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#28)"
+    },
+    {
+      "id": "mcq-ws03-09",
+      "question": "Choose the closest ANTONYM of 'ADULATION':",
+      "options": [
+        "Unyielding",
+        "Follower",
+        "Speak To",
+        "Scorn"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adulation (noun) means wild, over-the-top praise, flattery, or hero; its direct antonym is scorn (antonyms: scorn, criticism, contempt, condemnation).",
+      "mnemonic": "Superstar Fan-Club Hype = Adulation (opposite = Scorn).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#29)"
+    },
+    {
+      "id": "mcq-ws03-10",
+      "question": "Shielded cabling prevents external electromagnetic interference from _____ the clean analog signal before it hits our ADC.” 7",
+      "options": [
+        "adulterating",
+        "admonish",
+        "adamant",
+        "address"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adulterate (verb) means To contaminate, water down, or make some-",
+      "mnemonic": "Pure-Milk Slime Drop = Adulterate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 21–30 (#30)"
+    }
+  ],
+  "written": []
+}

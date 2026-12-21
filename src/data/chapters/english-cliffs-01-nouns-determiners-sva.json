@@ -1,0 +1,163 @@
+{
+  "id": "english-cliffs-01-nouns-determiners-sva",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 01: Non-Count Nouns (p. 45), Determiners & SVA",
+  "subtitle": "Must-Memorize Non-Count Nouns, Count/Non-Count Determiners, Singular Words (p. 71) & Mini-Test 1",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Items 4 & 6 (pp. 44–77) + Mini-Test 1 (p. 105)",
+  "summaryPoints": [
+    "MUST MEMORIZE — Non-Count Nouns (p. 45): sand, soap, physics, mathematics, news, mumps, air, politics, measles, information, meat, homework, food, economics, advertising*, money (NOTE: 'advertising' is non-count, but 'advertisement' is count!).",
+    "MUST MEMORIZE — Count Determiners (p. 45): a(n), the, some, any, this/that/these/those, many, a lot of, a large number of, (a) few, fewer ... than, more ... than.",
+    "MUST MEMORIZE — Non-Count Determiners (p. 45): the, some, any, this/that, none, much (usually in negatives/questions), a lot of, a large amount of, (a) little, less ... than, more ... than.",
+    "MUST MEMORIZE — Irregular Count Plurals (p. 45): person→people, foot→feet, woman→women, man→men, child→children, mouse→mice, tooth→teeth.",
+    "MUST MEMORIZE — Words Always Taking Singular Verbs & Pronouns (p. 71): any/no/some/every + singular noun; anybody, anyone, anything, nobody, no one, nothing, somebody, someone, something, everybody, everyone, everything, each + singular noun, either* / neither* (when used WITHOUT or/nor).",
+    "MUST MEMORIZE — A Number Of vs The Number Of (p. 75): 'A number of + plural noun + PLURAL verb' ('A number of students are going') vs 'The number of + plural noun + SINGULAR verb' ('The number of days in a week is seven').",
+    "MUST MEMORIZE — Always Plural Nouns (p. 76): scissors, shorts, pants, jeans, tongs, trousers, eyeglasses, pliers, tweezers (singular only with 'a pair of ...').",
+    "Subject Separated from Verb (p. 68): Expressions like 'together with, along with, accompanied by, as well as' NEVER change the number of the subject!"
+  ],
+  "quickFormulasOrRules": [
+    "Count: many / a large number of / (a) few / fewer than  ||  Non-Count: much / a large amount of / (a) little / less than",
+    "A number of + Plural Noun + PLURAL Verb  ||  The number of + Plural Noun + SINGULAR Verb",
+    "None + of the + Non-Count + SINGULAR Verb  ||  None + of the + Plural Count + PLURAL Verb",
+    "Neither/Either + N1 + nor/or + N2 → Verb agrees with N2 (the nearer noun)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl01-01",
+      "front": "Cliffs p. 45 Non-Count Nouns: List the 16 key non-count nouns + the advertising/advertisement trap!",
+      "back": "sand, soap, physics, mathematics, news, mumps, air, politics, measles, information, meat, homework, food, economics, advertising*, money. TRAP: 'advertising' = non-count (too much advertising), 'advertisement' = count (too many advertisements).",
+      "mnemonic": "Subject names ending in -ics (physics, economics, mathematics, politics) + diseases (measles, mumps) + news = SINGULAR Non-Count!",
+      "tag": "Cliffs p. 45"
+    },
+    {
+      "id": "fc-cl01-02",
+      "front": "Cliffs p. 75: 'A number of' vs 'The number of' — which takes singular and which takes plural?",
+      "back": "'A number of' (= several/many) + plural noun + PLURAL verb. 'The number of' (= exact count) + plural noun + SINGULAR verb.",
+      "mnemonic": "A number = Are (plural); The number = Is (singular)",
+      "tag": "Cliffs p. 75"
+    },
+    {
+      "id": "fc-cl01-03",
+      "front": "Cliffs p. 71: Which indefinite words ALWAYS take singular verbs and singular pronouns?",
+      "back": "everybody, everyone, everything, anybody, anyone, anything, somebody, someone, something, nobody, no one, nothing, each, every, and either/neither (without or/nor).",
+      "mnemonic": "All -body / -one / -thing + each/every = ALWAYS SINGULAR!",
+      "tag": "Cliffs p. 71"
+    },
+    {
+      "id": "fc-cl01-04",
+      "front": "Cliffs p. 76: How do you make 'scissors, trousers, pliers, eyeglasses' singular?",
+      "back": "Use 'a pair of' → 'A pair of trousers IS in the drawer' (without 'a pair of', they are always plural: 'The pants ARE in the drawer').",
+      "mnemonic": "Two-part tools/clothes = Plural unless 'a pair of'",
+      "tag": "Cliffs p. 76"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl01-01",
+      "question": "Choose the grammatically CORRECT sentence based on Cliffs TOEFL p. 45–46:",
+      "options": [
+        "There are too much advertisements during television shows.",
+        "There is too many advertising during television shows.",
+        "There are too many advertisements during television shows.",
+        "There are too many advertising during television shows."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Advertisement' is a count noun (takes 'too many' + plural verb 'are'), whereas 'advertising' is a non-count noun ('There is too much advertising').",
+      "mnemonic": "Many advertisements (count) vs Much advertising (non-count).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 45–46"
+    },
+    {
+      "id": "mcq-cl01-02",
+      "question": "_____ students in the class have already submitted their research proposals, while _____ applicants for the scholarship has doubled this year.",
+      "options": [
+        "A number of, the number of",
+        "The number of, a number of",
+        "A large amount of, the number of",
+        "A number of, a large amount of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'A number of + plural noun' takes a plural verb ('have submitted'); 'The number of + plural noun' takes a singular verb ('has doubled').",
+      "mnemonic": "A number → Plural verb; The number → Singular verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 75"
+    },
+    {
+      "id": "mcq-cl01-03",
+      "question": "Anybody who has lost _____ ticket should report immediately to the information desk.",
+      "options": ["their", "his or her", "them", "its"],
+      "correctIndex": 1,
+      "explanation": "In formal Cliffs TOEFL / IBA written English, 'anybody' is strictly singular and takes a singular verb ('has') and singular possessive ('his or her').",
+      "mnemonic": "Anybody = Singular verb + Singular pronoun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 71"
+    },
+    {
+      "id": "mcq-cl01-04",
+      "question": "The actress, along with her manager and some friends, _____ going to a party tonight.",
+      "options": ["are", "were", "is", "have been"],
+      "correctIndex": 2,
+      "explanation": "Accompaniment phrases ('along with', 'together with', 'accompanied by', 'as well as') do NOT make a singular subject plural. Subject = 'The actress' → 'is'.",
+      "mnemonic": "Ignore 'along with / together with / as well as' when picking the verb!",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 68"
+    },
+    {
+      "id": "mcq-cl01-05",
+      "question": "Identify the error: 'The news about the new economic policies are encouraging to foreign investors.'",
+      "options": ["The news", "economic policies", "are encouraging", "to foreign investors"],
+      "correctIndex": 2,
+      "explanation": "'News' is a non-count singular noun (Cliffs p. 45), so the verb must be singular: 'is encouraging'.",
+      "mnemonic": "News / Economics / Physics / Politics = ALWAYS singular.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 45"
+    },
+    {
+      "id": "mcq-cl01-06",
+      "question": "Neither John nor his friends _____ going to the beach today, and neither Jane nor her sister _____ going either.",
+      "options": ["is, are", "are, is", "is, is", "are, are"],
+      "correctIndex": 1,
+      "explanation": "With 'neither...nor' / 'either...or', the verb agrees with the noun nearer to the verb: 'his friends' (plural → 'are'); 'her sister' (singular → 'is').",
+      "mnemonic": "Neither...nor → match the NEARER noun!",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 72"
+    },
+    {
+      "id": "mcq-cl01-07",
+      "question": "Which sentence uses 'less' and 'fewer' CORRECTLY?",
+      "options": [
+        "There were less students in the hall and fewer homework assigned.",
+        "There were fewer students in the hall and less homework assigned.",
+        "There were fewer students in the hall and fewer homework assigned.",
+        "There were less students in the hall and less homework assigned."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Students' is countable → 'fewer'; 'homework' is non-count (p. 45) → 'less'.",
+      "mnemonic": "Fewer = Countable; Less = Non-Count.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 45"
+    },
+    {
+      "id": "mcq-cl01-08",
+      "question": "A pair of sharp scissors _____ missing from the laboratory drawer, though the other pliers _____ still on the shelf.",
+      "options": ["are, is", "is, are", "is, is", "are, are"],
+      "correctIndex": 1,
+      "explanation": "'A pair of + plural noun' takes a SINGULAR verb ('is'); 'pliers' alone is an always-plural noun and takes a PLURAL verb ('are').",
+      "mnemonic": "A pair of X = Singular; Pliers/Scissors alone = Plural.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 76"
+    }
+  ],
+  "written": []
+}

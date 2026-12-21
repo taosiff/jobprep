@@ -1,0 +1,213 @@
+{
+  "id": "english-wordsmart-1-10",
+  "subject": "english",
+  "partId": "vocabulary",
+  "title": "Word Smart 1–10 (Abash → Absolute)",
+  "subtitle": "Set 01 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC MCQs",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Learned 2026-12-19 — Word Smart 1 Set 01 (Words 01–10)",
+  "summaryPoints": [
+    "01. Abash (v.) — Embarrass; make ashamed [Blushing red after tripping on stage]",
+    "02. Abate (v.) — Subside; die down [Raging storm shrinking into gentle drizzle]",
+    "03. Abdicate (v.) — Step down; resign [King casually handing over his crown]",
+    "04. Aberration (n.) — Oddball; rare deviation [Neon-pink duck in a row of yellow ducks]",
+    "05. Abhor (v.) — Hate deeply; detest [Dramatic recoil from a hated horror]",
+    "06. Abject (adj.) — Hopeless; utterly defeated [Gamer face-down under a personal raincloud]",
+    "07. Abnegate (v.) — Deny oneself; renounce [Student swatting away burger & phone bubbles]",
+    "08. Abortive (adj.) — Unsuccessful; cut short [Toy rocket fizzling 2 inches off pad]",
+    "09. Abridge (v.) — Shorten; trim down [Golden scissors clipping a 1000-page tower]",
+    "10. Absolute (adj.) — Total; 100% unlimited [Hero slamming a glowing 100% gold stamp]"
+  ],
+  "quickFormulasOrRules": [
+    "Abash (embarrass) vs Abate (subside) vs Abhor (detest)",
+    "Abdicate (resign power) vs Abnegate (deny oneself pleasure/right)",
+    "Abject (utterly hopeless) vs Abortive (cut short/unsuccessful)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws01-01",
+      "front": "Abash (v.)",
+      "back": "Embarrass; make ashamed or uneasy.",
+      "mnemonic": "Blushing red after tripping on stage",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-02",
+      "front": "Abate (v.)",
+      "back": "Subside; die down; lessen in intensity.",
+      "mnemonic": "Raging storm shrinking into gentle drizzle",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-03",
+      "front": "Abdicate (v.)",
+      "back": "Step down; formally resign from power or a high office.",
+      "mnemonic": "King casually handing over his crown",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-04",
+      "front": "Aberration (n.)",
+      "back": "Oddball; a rare deviation from what is normal or expected.",
+      "mnemonic": "Neon-pink duck in a row of yellow ducks",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-05",
+      "front": "Abhor (v.)",
+      "back": "Hate deeply; detest; regard with disgust.",
+      "mnemonic": "Dramatic recoil from a hated horror",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-06",
+      "front": "Abject (adj.)",
+      "back": "Hopeless; utterly defeated; miserable and degraded.",
+      "mnemonic": "Gamer face-down under a personal raincloud",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-07",
+      "front": "Abnegate (v.)",
+      "back": "Deny oneself; renounce a pleasure, right, or belief.",
+      "mnemonic": "Student swatting away burger & phone bubbles",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-08",
+      "front": "Abortive (adj.)",
+      "back": "Unsuccessful; cut short before completion.",
+      "mnemonic": "Toy rocket fizzling 2 inches off pad",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-09",
+      "front": "Abridge (v.)",
+      "back": "Shorten; trim down a text without losing its core meaning.",
+      "mnemonic": "Golden scissors clipping a 1000-page tower",
+      "tag": "Word Smart 1–10"
+    },
+    {
+      "id": "fc-ws01-10",
+      "front": "Absolute (adj.)",
+      "back": "Total; 100% unlimited; complete and unrestricted.",
+      "mnemonic": "Hero slamming a glowing 100% gold stamp",
+      "tag": "Word Smart 1–10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws01-01",
+      "question": "Even the panel's sharp questioning during the Bangladesh Bank viva failed to _____ the confident CSE candidate.",
+      "options": ["abate", "abash", "abridge", "abdicate"],
+      "correctIndex": 1,
+      "explanation": "`Abash` means to embarrass or make someone feel ashamed/uneasy. Failing to abash = he stayed composed and unembarrassed.",
+      "mnemonic": "Blushing red after tripping on stage = Abash.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#01)"
+    },
+    {
+      "id": "mcq-ws01-02",
+      "question": "After three consecutive interest rate hikes by the central bank, inflationary pressure finally began to _____.",
+      "options": ["abhor", "abate", "abnegate", "abash"],
+      "correctIndex": 1,
+      "explanation": "`Abate` means to subside, die down, or lessen in force or intensity.",
+      "mnemonic": "Raging storm shrinking into gentle drizzle = Abate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#02)"
+    },
+    {
+      "id": "mcq-ws01-03",
+      "question": "Facing mounting public pressure, the monarch decided to _____ the throne in favor of his younger brother.",
+      "options": ["abridge", "abdicate", "abhor", "abash"],
+      "correctIndex": 1,
+      "explanation": "`Abdicate` means to step down from or formally renounce a throne, high office, or responsibility.",
+      "mnemonic": "King casually handing over his crown = Abdicate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#03)"
+    },
+    {
+      "id": "mcq-ws01-04",
+      "question": "The sudden spike in network latency at 3 AM was dismissed as a one-time _____ rather than a systemic hardware failure.",
+      "options": ["aberration", "abnegation", "abdication", "abridgment"],
+      "correctIndex": 0,
+      "explanation": "`Aberration` is a rare deviation or oddball departure from what is normal or expected.",
+      "mnemonic": "Neon-pink duck in a row of yellow ducks = Aberration.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#04)"
+    },
+    {
+      "id": "mcq-ws01-05",
+      "question": "Choose the closest SYNONYM of 'ABHOR':",
+      "options": ["Embarrass", "Detest", "Shorten", "Resign"],
+      "correctIndex": 1,
+      "explanation": "`Abhor` means to hate deeply or detest with strong disgust.",
+      "mnemonic": "Dramatic recoil from a hated horror = Abhor.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#05)"
+    },
+    {
+      "id": "mcq-ws01-06",
+      "question": "Years of mismanagement left the state enterprise in _____ ruin, forcing an emergency bailout.",
+      "options": ["abortive", "abject", "absolute", "abridged"],
+      "correctIndex": 1,
+      "explanation": "`Abject` means hopeless, utterly defeated, or sunk to the lowest miserable condition (often paired with 'abject poverty', 'abject failure', or 'abject ruin').",
+      "mnemonic": "Gamer face-down under a personal raincloud = Abject.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 1–10 (#06)"
+    },
+    {
+      "id": "mcq-ws01-07",
+      "question": "During the final three months before the 9th-grade exam, he chose to _____ social media and fast food to stay completely focused.",
+      "options": ["abnegate", "abash", "abate", "abridge"],
+      "correctIndex": 0,
+      "explanation": "`Abnegate` means to deny oneself or renounce a pleasure, convenience, or right.",
+      "mnemonic": "Student swatting away burger & phone bubbles = Abnegate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 1–10 (#07)"
+    },
+    {
+      "id": "mcq-ws01-08",
+      "question": "Because the team skipped load testing, their _____ product launch had to be rolled back within two hours.",
+      "options": ["absolute", "abortive", "abject", "abridged"],
+      "correctIndex": 1,
+      "explanation": "`Abortive` means unsuccessful or cut short before achieving its intended goal.",
+      "mnemonic": "Toy rocket fizzling 2 inches off pad = Abortive.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#08)"
+    },
+    {
+      "id": "mcq-ws01-09",
+      "question": "Choose the closest ANTONYM of 'ABRIDGE':",
+      "options": ["Condense", "Trim", "Expand", "Resign"],
+      "correctIndex": 2,
+      "explanation": "`Abridge` means to shorten or trim down (especially a book or text); its direct antonym is `expand` or `lengthen`.",
+      "mnemonic": "Golden scissors clipping a 1000-page tower = Abridge (opposite = Expand).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#09)"
+    },
+    {
+      "id": "mcq-ws01-10",
+      "question": "Under the new zero-trust security model, no single administrator is granted _____ control over production database backups.",
+      "options": ["abortive", "abject", "absolute", "aberrant"],
+      "correctIndex": 2,
+      "explanation": "`Absolute` means total, complete, and 100% unlimited or unrestricted.",
+      "mnemonic": "Hero slamming a glowing 100% gold stamp = Absolute.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 1–10 (#10)"
+    }
+  ],
+  "written": []
+}

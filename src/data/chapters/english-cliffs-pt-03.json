@@ -1,0 +1,251 @@
+{
+  "id": "english-cliffs-pt-03",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Practice Test 3 — Structure (Part A: Q1–15)",
+  "subtitle": "Cliffs TOEFL Practice Test 3 (pp. 383–386) • Official Structure MCQs with Answer Key & Explanations",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 15,
+  "tags": [
+    "Cliffs TOEFL",
+    "Practice Test 3",
+    "Structure",
+    "Sentence Completion"
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-pt-03-q1",
+      "question": "The attorney told his client that _____",
+      "options": [
+        "they had little chance ofwinning the case",
+        "the case was of a small chance to win",
+        "it was nearly impossible towin him the case",
+        "the case had a minimum chance to be won by him"
+      ],
+      "correctIndex": 0,
+      "explanation": "Choice (B) includes improper word choice and order. (C) is incorrect because it is not possible to say \"win him the case. Correct form is \"win the case for him.\" (D) is incorrect because minimum is a noun and cannot modiW another noun (chance), it is not clear to whom him refers, and the order is not correct",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q1",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q2",
+      "question": "One of the professor's greatest attributes is _____",
+      "options": [
+        "when he gives lectures",
+        "how in the manner that he lectures",
+        "the way to give lectures",
+        "his ability to lecture"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choices (A) and (B) are in error because it is not correct to say \"an attribute is when\" or \"an attribute is how\"; an attribute is a static quality. Choice (C) would be correct if it were \"the way he gives lectures. \"",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q2",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q3",
+      "question": "The bank sent a notice to its custormers which _____",
+      "options": [
+        "a remembrance that interest rates were to following month",
+        "a reminder that a raise in interest rates was the following",
+        "to remember that the interest rates were going up month",
+        "a reminder that the interest rates would rise the month"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choice (A) uses incorrect vocabulary choice. Remembrante has a sentimental meaning; it should be reminder. Also, the verb rise, not raise should be used. (B) should read the following month. not the month following. (The adjective precedes the noun.) Also, rise, not raise, is required. (C) is incorrect because the verb contained must be followed by a noun, not a verb.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q3",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q4",
+      "question": "was the day before yesterday.",
+      "options": [
+        "The France's Independence Day",
+        "The day of the French independence",
+        "French's Independence Day",
+        "France's Independence Day"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choice (A) incorrectly uses the before a singular country name. (B) uses improper word order and also uses the incor- rectly. (C) is in error because French when used as an adjective cannot be made possessive.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q4",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q5",
+      "question": "It was not until she had arrived home bered her appointment with the doctor.",
+      "options": [
+        "when she",
+        "that she",
+        "and she",
+        "she"
+      ],
+      "correctIndex": 1,
+      "explanation": "The expression should read, ' 'It was not until... that. \" To use when (choice A) is redundant.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q5",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q6",
+      "question": "George would certainly have attended the p _____",
+      "options": [
+        "if he didn't get a fiat tire",
+        "if the flat tire hadn't happened",
+        "had he not had a flat tire",
+        "had the tire not flattened itself 7."
+      ],
+      "correctIndex": 2,
+      "explanation": "In choice (A) there is improper use Of the past conditional. (B) includes improper vocabulary choice. A fiat tire does not happen. (D) makes improper use of the reflexive itself. A tire, being inanimate, could not flatten itself.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q6",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q7",
+      "question": "received law degrees as today.",
+      "options": [
+        "Never so many women have",
+        "Never have so many women",
+        "The women aren't ever",
+        "Women who have never"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct structure is adverbial (never) + auxiliary (have) + subject (so many women) + verb (received).",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q7",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q8",
+      "question": "S. The students liked that professor's course because _____",
+      "options": [
+        "there was few if any homework",
+        "not a lot of homework",
+        "of there wasn't a great amount of homework",
+        "there was little or no homework he could improve his test scores, but he"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choice (A) is incorrect because homework is a non-count noun and few cannot be used with non-count nouns. (B) is incorrect because a complete sentence is required after tycause. Choice (C) is verbose. Also, because of cannot be followed by a complete sentence.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q8",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q9",
+      "question": "George did not have enough time to study.",
+      "options": [
+        "knew to",
+        "knew how",
+        "knew how that",
+        "knew how to he would have come to class."
+      ],
+      "correctIndex": 1,
+      "explanation": "Know how in this sentence means \"to have a practical understanding of something.\" It is not correct to use to after know how unless it is followed by a verb.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q9",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q10",
+      "question": " _____",
+      "options": [
+        "If Mike is able to finish his homework",
+        "Would Mike be able to finish his homework",
+        "If Mike could finish his homework",
+        "If Mike had been able to finish his homework"
+      ],
+      "correctIndex": 3,
+      "explanation": "Choices (A), (B), and (C) are all incorrect past conditions.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q10",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q11",
+      "question": "Lee contributed fifty dollars, but he wishes he could contribute _____",
+      "options": [
+        "one other fifty dollars",
+        "the same amount also",
+        "another fifty",
+        "more fifty dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choice (A) includes improper word choice. One other should be anomer. Choice (B) uses also. Also does not mean the same as agzin, which is the meaning conveyed by the sentence. (D) uses incorrect word order. It should say fifty dollars more.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q11",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q12",
+      "question": "The people at the party were worried about Janet because no one aware she had gone.",
+      "options": [
+        "where that",
+        "of where",
+        "of the place where",
+        "the place"
+      ],
+      "correctIndex": 1,
+      "explanation": "Choices (A) and (D) are incorrect because the adject aware must be followed by of before a noun or noun phrase Choice (C) uses of, but theplace where is redundant.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q12",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q13",
+      "question": "Since he changed professions, Fred's yearly income _____",
+      "options": [
+        "nearly tripled",
+        "got almost three times bigger",
+        "almost grown by three times",
+        "just about gone up three times"
+      ],
+      "correctIndex": 0,
+      "explanation": "Choices (B), (C), and (D) are all too informal for written English and are verbose.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q13",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q14",
+      "question": "Mi Nancy hasn't begun working on her Ph.D. working on her master's.",
+      "options": [
+        "still because she is yet",
+        "yet as a result she is still",
+        "yet because she is still",
+        "still while she is already"
+      ],
+      "correctIndex": 2,
+      "explanation": "Still, yet, and already are misused in the Other answer choices.",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q14",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    },
+    {
+      "id": "english-cliffs-pt-03-q15",
+      "question": "The director of this organization must know _____",
+      "options": [
+        "money management, selling, and able to satisfy the holders",
+        "how to manage money, selling his product, and be able to satisfy stockholders",
+        "how to manage money, sell his product, and satisfy stockholders",
+        "money management, selling, the idea of being able I satisfy the stockholders"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choices (A) and (D) omit the word how, which must follow know before a verb. Only choice (C) uses parallel construction (how to manage... sell... satisfy).",
+      "sourceTag": "Cliffs TOEFL Practice Test 3 • Q15",
+      "examTaker": "IBA",
+      "topic": "Cliffs TOEFL Structure"
+    }
+  ],
+  "written": [],
+  "flashcards": [],
+  "notesMarkdown": "Cliffs TOEFL Practice Test 3 — Section 2, Part A (Structure, Questions 1–15, pp. 383–386).\n\nFocuses on high-frequency IBA/TOEFL grammar rules: word order, non-count nouns, subject-verb agreement, dangling modifiers, subjunctive, conditionals, parallelism, and embedded questions."
+}

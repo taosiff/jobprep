@@ -1,0 +1,506 @@
+{
+  "id": "cse-se-part-e-metrics-cocomo-git",
+  "subject": "cse",
+  "partId": "software-engineering",
+  "title": "Part E: Metrics, COCOMO, FP, PERT, Git, Maintenance & APIs (Q121–Q150)",
+  "subtitle": "Function Points, Basic/Intermediate COCOMO, PERT/CPM, RMMM, Git, Maintenance Types, Availability & REST (30 MCQs)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "IBA",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Software Engineering",
+    "CSE Technical",
+    "BD Govt IT & Bank Jobs"
+  ],
+  "notesMarkdown": "## Part E: Metrics, COCOMO, FP, PERT, Git, Maintenance & APIs (Q121–Q150)\n\nFunction Points, Basic/Intermediate COCOMO, PERT/CPM, RMMM, Git, Maintenance Types, Availability & REST\n\n- **Q121.** Which size metric is programming-language independent? → **`Function Points (FP)`** (Function Points (FP) measure functionality from the user's perspective and are language-independent.)\n- **Q122.** How many information domain characteristics (EI, EO, EQ, ILF, EIF) are counted in Function Point Analysis? → **`5`** (FPA counts 5 domain types: EI, EO, EQ, ILF, and EIF.)\n- **Q123.** What is the valid range of the Value Adjustment Factor (VAF) in Function Point Analysis? → **`0.65 to 1.35`** (VAF = 0.65 + 0.01 * Sum(Fi); since 0 <= Sum(Fi) <= 70, VAF ranges from 0.65 to 1.35.)\n- **Q124.** (Numerical) If UFP = 200 and ∑Fi = 35, what is the Adjusted Function Point (FP)? → **`200`** (FP = UFP * (0.65 + 0.01 * 35) = 200 * (0.65 + 0.35) = 200.)\n- **Q125.** COCOMO stands for: → **`Constructive Cost Model`** (COCOMO = Constructive Cost Model.)\n- **Q126.** Who developed the COCOMO cost estimation model? → **`Barry Boehm`** (Barry Boehm developed COCOMO in 1981 (and COCOMO II later).)\n- **Q127.** Which COCOMO mode applies to tightly constrained real-time hardware/software systems (e.g., avionics, ATM networks)? → **`Embedded`** (Embedded mode covers complex, tightly constrained real-time hardware/software systems.)\n- **Q128.** In Basic COCOMO, which mode has ab = 2.4 and bb = 1.05? → **`Organic`** (Basic COCOMO Organic mode constants: ab = 2.4, bb = 1.05.)\n- **Q129.** (Numerical) For a 10 KLOC Organic project (E = 2.4 × 10^1.05, given 10^1.05 ≈ 11.22), Effort is approximately: → **`26.9 PM`** (E = 2.4 * 11.22 = 26.93 Person-Months (≈ 26.9 PM).)\n- **Q130.** How many cost drivers are used in Intermediate COCOMO? → **`15`** (Intermediate COCOMO uses 15 cost drivers across product, hardware, personnel, and project attributes.)\n- **Q131.** In PERT, if O = 4, M = 6, P = 14 days, what is the Expected Time TE = (O + 4M + P) / 6? → **`7 days`** (TE = (4 + 4*6 + 14) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = 7 days.)\n- **Q132.** On the Critical Path of a CPM network, the Slack (Float) of every task is: → **`Zero`** (Every task on the Critical Path has zero slack/float; any delay delays the entire project.)\n- **Q133.** The Critical Path is always the _____ path through the project network: → **`Longest`** (The Critical Path is the longest duration path determining minimum project completion time.)\n- **Q134.** Which chart uses horizontal bars to visualize project task schedules against time? → **`Gantt Chart`** (Gantt Charts display tasks as horizontal bars plotted along a timeline.)\n- **Q135.** Risk Exposure (RE) is calculated as: → **`Probability × Impact (Cost)`** (Risk Exposure (RE) = Probability of Risk × Impact (Cost/Loss).)\n- **Q136.** In RMMM, the three M's stand for: → **`Mitigation, Monitoring, Management`** (RMMM = Risk Mitigation, Monitoring, and Management.)\n- **Q137.** A formally approved version of a software artifact that serves as a basis for further work is called a: → **`Baseline`** (A Baseline is a formally reviewed and approved version serving as the basis for further development.)\n- **Q138.** Git is an example of a: → **`Distributed VCS`** (Git is a Distributed Version Control System (DVCS) where every clone has full repo history.)\n- **Q139.** Which Git command saves staged changes to your local repository? → **`git commit`** (`git commit` records staged changes to the local repository.)\n- **Q140.** Which Git command uploads local commits to a remote repository (e.g., GitHub)? → **`git push`** (`git push` uploads local commits to a remote repository.)\n- **Q141.** Which type of software maintenance accounts for the largest share (~50%) of maintenance effort? → **`Perfective`** (Perfective maintenance (new features & enhancements) consumes the largest share (~50%–60%).)\n- **Q142.** Fixing bugs discovered after deployment is called: → **`Corrective Maintenance`** (Corrective maintenance fixes residual defects/bugs found after deployment.)\n- **Q143.** Updating banking software to run on a new OS or follow a new Bangladesh Bank rule is: → **`Adaptive`** (Adaptive maintenance modifies software to work in a changed OS, hardware, or regulatory environment.)\n- **Q144.** Refactoring legacy code to make it cleaner and prevent future bugs (without changing external behavior) is: → **`Preventive`** (Preventive maintenance (reengineering/refactoring) improves maintainability to prevent future failures.)\n- **Q145.** Extracting design/architecture documentation from existing legacy source code is called: → **`Reverse Engineering`** (Reverse Engineering analyzes legacy code to recover higher-level design/architecture specifications.)\n- **Q146.** Software Availability is calculated as: → **`MTBF / (MTBF + MTTR)`** (Availability = MTBF / (MTBF + MTTR), where MTBF = Mean Time Between Failures and MTTR = Mean Time To Repair.)\n- **Q147.** In REST APIs, which HTTP method is used to retrieve data without modifying the server? → **`GET`** (HTTP GET is a safe, idempotent method used strictly to retrieve resources.)\n- **Q148.** Which HTTP status code means \"Unauthorized\" (authentication required/failed)? → **`401`** (401 = Unauthorized (auth required/failed); 200 OK, 201 Created, 404 Not Found.)\n- **Q149.** Which data format is most commonly used in modern RESTful APIs? → **`JSON`** (JSON (JavaScript Object Notation) is the lightweight standard format for modern REST APIs.)\n- **Q150.** CI/CD in DevOps stands for: → **`Continuous Integration / Continuous Delivery (or Deployment)`** (CI/CD = Continuous Integration / Continuous Delivery (or Continuous Deployment).)",
+  "mcqs": [
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q1",
+      "question": "Which size metric is programming-language independent?",
+      "options": [
+        "LOC",
+        "KLOC",
+        "Function Points (FP)",
+        "Statement count"
+      ],
+      "correctIndex": 2,
+      "explanation": "Function Points (FP) measure functionality from the user's perspective and are language-independent.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q121"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q2",
+      "question": "How many information domain characteristics (EI, EO, EQ, ILF, EIF) are counted in Function Point Analysis?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "FPA counts 5 domain types: EI, EO, EQ, ILF, and EIF.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q122"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q3",
+      "question": "What is the valid range of the Value Adjustment Factor (VAF) in Function Point Analysis?",
+      "options": [
+        "0.0 to 1.0",
+        "0.65 to 1.35",
+        "1.0 to 2.0",
+        "0.5 to 1.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "VAF = 0.65 + 0.01 * Sum(Fi); since 0 <= Sum(Fi) <= 70, VAF ranges from 0.65 to 1.35.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q123"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q4",
+      "question": "(Numerical) If UFP = 200 and ∑Fi = 35, what is the Adjusted Function Point (FP)?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "235"
+      ],
+      "correctIndex": 1,
+      "explanation": "FP = UFP * (0.65 + 0.01 * 35) = 200 * (0.65 + 0.35) = 200.",
+      "examTaker": "BUET",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q124"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q5",
+      "question": "COCOMO stands for:",
+      "options": [
+        "Common Cost Model",
+        "Constructive Cost Model",
+        "Computer Code Model",
+        "Complete Control Model"
+      ],
+      "correctIndex": 1,
+      "explanation": "COCOMO = Constructive Cost Model.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q125"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q6",
+      "question": "Who developed the COCOMO cost estimation model?",
+      "options": [
+        "Winston Royce",
+        "Barry Boehm",
+        "Allan Albrecht",
+        "Thomas McCabe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Barry Boehm developed COCOMO in 1981 (and COCOMO II later).",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q126"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q7",
+      "question": "Which COCOMO mode applies to tightly constrained real-time hardware/software systems (e.g., avionics, ATM networks)?",
+      "options": [
+        "Organic",
+        "Semi-Detached",
+        "Embedded",
+        "Agile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Embedded mode covers complex, tightly constrained real-time hardware/software systems.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q127"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q8",
+      "question": "In Basic COCOMO, which mode has ab = 2.4 and bb = 1.05?",
+      "options": [
+        "Organic",
+        "Semi-Detached",
+        "Embedded",
+        "Detailed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Basic COCOMO Organic mode constants: ab = 2.4, bb = 1.05.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q128"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q9",
+      "question": "(Numerical) For a 10 KLOC Organic project (E = 2.4 × 10^1.05, given 10^1.05 ≈ 11.22), Effort is approximately:",
+      "options": [
+        "12 PM",
+        "26.9 PM",
+        "50 PM",
+        "100 PM"
+      ],
+      "correctIndex": 1,
+      "explanation": "E = 2.4 * 11.22 = 26.93 Person-Months (≈ 26.9 PM).",
+      "examTaker": "BUET",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q129"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q10",
+      "question": "How many cost drivers are used in Intermediate COCOMO?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intermediate COCOMO uses 15 cost drivers across product, hardware, personnel, and project attributes.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q130"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q11",
+      "question": "In PERT, if O = 4, M = 6, P = 14 days, what is the Expected Time TE = (O + 4M + P) / 6?",
+      "options": [
+        "6 days",
+        "7 days",
+        "8 days",
+        "9 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "TE = (4 + 4*6 + 14) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = 7 days.",
+      "examTaker": "BUET",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q131"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q12",
+      "question": "On the Critical Path of a CPM network, the Slack (Float) of every task is:",
+      "options": [
+        "Maximum",
+        "Zero",
+        "Negative",
+        "Equal to duration"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every task on the Critical Path has zero slack/float; any delay delays the entire project.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q132"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q13",
+      "question": "The Critical Path is always the _____ path through the project network:",
+      "options": [
+        "Shortest",
+        "Longest",
+        "Cheapest",
+        "Easiest"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Critical Path is the longest duration path determining minimum project completion time.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q133"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q14",
+      "question": "Which chart uses horizontal bars to visualize project task schedules against time?",
+      "options": [
+        "Pie Chart",
+        "Gantt Chart",
+        "Histogram",
+        "Scatter Plot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gantt Charts display tasks as horizontal bars plotted along a timeline.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q134"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q15",
+      "question": "Risk Exposure (RE) is calculated as:",
+      "options": [
+        "Probability + Impact",
+        "Probability × Impact (Cost)",
+        "Impact / Probability",
+        "LOC × Cost"
+      ],
+      "correctIndex": 1,
+      "explanation": "Risk Exposure (RE) = Probability of Risk × Impact (Cost/Loss).",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q135"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q16",
+      "question": "In RMMM, the three M's stand for:",
+      "options": [
+        "Make, Measure, Manage",
+        "Mitigation, Monitoring, Management",
+        "Model, Metric, Method",
+        "Maintain, Modify, Merge"
+      ],
+      "correctIndex": 1,
+      "explanation": "RMMM = Risk Mitigation, Monitoring, and Management.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q136"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q17",
+      "question": "A formally approved version of a software artifact that serves as a basis for further work is called a:",
+      "options": [
+        "Branch",
+        "Baseline",
+        "Patch",
+        "Mutant"
+      ],
+      "correctIndex": 1,
+      "explanation": "A Baseline is a formally reviewed and approved version serving as the basis for further development.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q137"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q18",
+      "question": "Git is an example of a:",
+      "options": [
+        "Centralized VCS",
+        "Distributed VCS",
+        "Compiler",
+        "Load Tester"
+      ],
+      "correctIndex": 1,
+      "explanation": "Git is a Distributed Version Control System (DVCS) where every clone has full repo history.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q138"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q19",
+      "question": "Which Git command saves staged changes to your local repository?",
+      "options": [
+        "git push",
+        "git commit",
+        "git pull",
+        "git clone"
+      ],
+      "correctIndex": 1,
+      "explanation": "`git commit` records staged changes to the local repository.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q139"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q20",
+      "question": "Which Git command uploads local commits to a remote repository (e.g., GitHub)?",
+      "options": [
+        "git add",
+        "git commit",
+        "git push",
+        "git init"
+      ],
+      "correctIndex": 2,
+      "explanation": "`git push` uploads local commits to a remote repository.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q140"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q21",
+      "question": "Which type of software maintenance accounts for the largest share (~50%) of maintenance effort?",
+      "options": [
+        "Corrective",
+        "Adaptive",
+        "Perfective",
+        "Preventive"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perfective maintenance (new features & enhancements) consumes the largest share (~50%–60%).",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q141"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q22",
+      "question": "Fixing bugs discovered after deployment is called:",
+      "options": [
+        "Corrective Maintenance",
+        "Adaptive Maintenance",
+        "Perfective Maintenance",
+        "Preventive Maintenance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corrective maintenance fixes residual defects/bugs found after deployment.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q142"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q23",
+      "question": "Updating banking software to run on a new OS or follow a new Bangladesh Bank rule is:",
+      "options": [
+        "Corrective",
+        "Adaptive",
+        "Preventive",
+        "Perfective"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adaptive maintenance modifies software to work in a changed OS, hardware, or regulatory environment.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q143"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q24",
+      "question": "Refactoring legacy code to make it cleaner and prevent future bugs (without changing external behavior) is:",
+      "options": [
+        "Corrective",
+        "Adaptive",
+        "Preventive",
+        "Emergency"
+      ],
+      "correctIndex": 2,
+      "explanation": "Preventive maintenance (reengineering/refactoring) improves maintainability to prevent future failures.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q144"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q25",
+      "question": "Extracting design/architecture documentation from existing legacy source code is called:",
+      "options": [
+        "Forward Engineering",
+        "Reverse Engineering",
+        "Prototyping",
+        "Agile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse Engineering analyzes legacy code to recover higher-level design/architecture specifications.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q145"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q26",
+      "question": "Software Availability is calculated as:",
+      "options": [
+        "MTTR / MTBF",
+        "MTBF / (MTBF + MTTR)",
+        "MTTF × MTTR",
+        "MTBF − MTTR"
+      ],
+      "correctIndex": 1,
+      "explanation": "Availability = MTBF / (MTBF + MTTR), where MTBF = Mean Time Between Failures and MTTR = Mean Time To Repair.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q146"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q27",
+      "question": "In REST APIs, which HTTP method is used to retrieve data without modifying the server?",
+      "options": [
+        "POST",
+        "GET",
+        "DELETE",
+        "PUT"
+      ],
+      "correctIndex": 1,
+      "explanation": "HTTP GET is a safe, idempotent method used strictly to retrieve resources.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q147"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q28",
+      "question": "Which HTTP status code means \"Unauthorized\" (authentication required/failed)?",
+      "options": [
+        "200",
+        "201",
+        "401",
+        "404"
+      ],
+      "correctIndex": 2,
+      "explanation": "401 = Unauthorized (auth required/failed); 200 OK, 201 Created, 404 Not Found.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q148"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q29",
+      "question": "Which data format is most commonly used in modern RESTful APIs?",
+      "options": [
+        "JSON",
+        "Binary COBOL",
+        "Assembly",
+        "LaTeX"
+      ],
+      "correctIndex": 0,
+      "explanation": "JSON (JavaScript Object Notation) is the lightweight standard format for modern REST APIs.",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q149"
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-q30",
+      "question": "CI/CD in DevOps stands for:",
+      "options": [
+        "Code Inspection / Code Design",
+        "Continuous Integration / Continuous Delivery (or Deployment)",
+        "Central Interface / Core Database",
+        "Cloud Infrastructure / Cyber Defense"
+      ],
+      "correctIndex": 1,
+      "explanation": "CI/CD = Continuous Integration / Continuous Delivery (or Continuous Deployment).",
+      "examTaker": "BIBM",
+      "topic": "Part E",
+      "sourceTag": "Software Engineering Master Book • Q150"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc1",
+      "front": "Which size metric is programming-language independent?",
+      "back": "Function Points (FP) — Function Points (FP) measure functionality from the user's perspective and are language-independent."
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc2",
+      "front": "How many information domain characteristics (EI, EO, EQ, ILF, EIF) are counted in Function Point Analysis?",
+      "back": "5 — FPA counts 5 domain types: EI, EO, EQ, ILF, and EIF."
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc3",
+      "front": "What is the valid range of the Value Adjustment Factor (VAF) in Function Point Analysis?",
+      "back": "0.65 to 1.35 — VAF = 0.65 + 0.01 * Sum(Fi); since 0 <= Sum(Fi) <= 70, VAF ranges from 0.65 to 1.35."
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc4",
+      "front": "(Numerical) If UFP = 200 and ∑Fi = 35, what is the Adjusted Function Point (FP)?",
+      "back": "200 — FP = UFP * (0.65 + 0.01 * 35) = 200 * (0.65 + 0.35) = 200."
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc5",
+      "front": "COCOMO stands for:",
+      "back": "Constructive Cost Model — COCOMO = Constructive Cost Model."
+    },
+    {
+      "id": "cse-se-part-e-metrics-cocomo-git-fc6",
+      "front": "Who developed the COCOMO cost estimation model?",
+      "back": "Barry Boehm — Barry Boehm developed COCOMO in 1981 (and COCOMO II later)."
+    }
+  ]
+}

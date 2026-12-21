@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-11-20",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 02: Words 11–20 (Absolve → Acrid)",
+  "subtitle": "Set 02 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 02 (Words 11–20)",
+  "summaryPoints": [
+    "11. Absolve (verb) — To formally forgive or free someone from [Guilt-Free Release]",
+    "12. Abstinent (adj.) — Voluntarily holding back from indulging in [Monk-Mode Discipline]",
+    "13. Abstract (adj.) — Existing purely as an idea, concept, or theory [Pure Theory Mode]",
+    "14. Abstruse (adj.) — Extremely difficult to understand [Brain-Melting Maze]",
+    "15. Abysmal (adj.) — Extremely bad, terrible, or wretched [Rock-Bottom Disaster]",
+    "16. Accolade (noun) — An award, honor, or enthusiastic expression [Trophy-Case Praise]",
+    "17. Accost (verb) — To approach and speak to someone boldly, [Personal-Space Ambush]",
+    "18. Acerbic (adj.) — Sharp, biting, and sour in tone, humor, or [Lemon-Acid Roast]",
+    "19. Acquiesce (verb) — To give in quietly or agree reluctantly with- [White-Flag Surrender]",
+    "20. Acrid (adj.) — Harsh, bitter, and painfully sharp to the nose [Burnt-Toast Stink Cloud]"
+  ],
+  "quickFormulasOrRules": [
+    "Absolve (Guilt-Free Release) vs Abstinent (Monk-Mode Discipline)",
+    "Abstruse (Brain-Melting Maze) vs Abysmal (Rock-Bottom Disaster)",
+    "Acerbic (Lemon-Acid Roast) vs Acrid (Burnt-Toast Stink Cloud)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws02-11",
+      "front": "Absolve (verb)",
+      "back": "To formally forgive or free someone from",
+      "mnemonic": "Guilt-Free Release — “AB” (away) + “SOLVE”",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-12",
+      "front": "Abstinent (adj.)",
+      "back": "Voluntarily holding back from indulging in",
+      "mnemonic": "Monk-Mode Discipline — “ABS” (away) + “TENERE”",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-13",
+      "front": "Abstract (adj.)",
+      "back": "Existing purely as an idea, concept, or theory",
+      "mnemonic": "Pure Theory Mode — “ABS” (away) + “TRACT” (pul-",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-14",
+      "front": "Abstruse (adj.)",
+      "back": "Extremely difficult to understand; deep, ob-",
+      "mnemonic": "Brain-Melting Maze — “ABS” (away) + “TRUDE”",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-15",
+      "front": "Abysmal (adj.)",
+      "back": "Extremely bad, terrible, or wretched; literally,",
+      "mnemonic": "Rock-Bottom Disaster — “ABYSS” (bottomless pit) + “-",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-16",
+      "front": "Accolade (noun)",
+      "back": "An award, honor, or enthusiastic expression",
+      "mnemonic": "Trophy-Case Praise — AC- (to) + COL (neck, as in collar).",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-17",
+      "front": "Accost (verb)",
+      "back": "To approach and speak to someone boldly,",
+      "mnemonic": "Personal-Space Ambush — AC- (to) + COST (rib/side, from Latin costa). Literally walking right up to someone’s ribs and blasting into their personal space with zero warning!",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-18",
+      "front": "Acerbic (adj.)",
+      "back": "Sharp, biting, and sour in tone, humor, or",
+      "mnemonic": "Lemon-Acid Roast — Looks and sounds like ACID + HERB (from Latin acerbus, meaning harsh and sour). Picture an acerbic comment dripping straight sour lemon acid!",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-19",
+      "front": "Acquiesce (verb)",
+      "back": "To give in quietly or agree reluctantly with-",
+      "mnemonic": "White-Flag Surrender — Spot the word QUIET hiding right",
+      "tag": "Word Smart 11–20"
+    },
+    {
+      "id": "fc-ws02-20",
+      "front": "Acrid (adj.)",
+      "back": "Harsh, bitter, and painfully sharp to the nose",
+      "mnemonic": "Burnt-Toast Stink Cloud — Think ACID + RID (get rid of that smell!). From Latin acer (sharp)—an acrid burnt-toast cloud makes your eyes water and your nose instantly regret breathing!",
+      "tag": "Word Smart 11–20"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws02-01",
+      "question": "The post-incident audit completely _____ the backend team of blame, tracing the outage to an unannounced third-party DNS change instead.",
+      "options": [
+        "accost",
+        "absolved",
+        "abstinent",
+        "acquiesce"
+      ],
+      "correctIndex": 1,
+      "explanation": "Absolve (verb) means To formally forgive or free someone from",
+      "mnemonic": "Guilt-Free Release = Absolve.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#11)"
+    },
+    {
+      "id": "mcq-ws02-02",
+      "question": "During the quarterly budget review, the CFO urged every department to adopt a more _____ approach to non-essential software subscriptions.",
+      "options": [
+        "abstinent",
+        "abstruse",
+        "acerbic",
+        "abysmal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abstinent (adj.) means Voluntarily holding back from indulging in",
+      "mnemonic": "Monk-Mode Discipline = Abstinent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#12)"
+    },
+    {
+      "id": "mcq-ws02-03",
+      "question": "Rather than keeping the system design _____, the candidate drew a concrete microservice diagram with real latency targets and failover paths.",
+      "options": [
+        "abstinent",
+        "abstruse",
+        "abysmal",
+        "abstract"
+      ],
+      "correctIndex": 3,
+      "explanation": "Abstract (adj.) means Existing purely as an idea, concept, or theory",
+      "mnemonic": "Pure Theory Mode = Abstract.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#13)"
+    },
+    {
+      "id": "mcq-ws02-04",
+      "question": "Great engineers translate _____ algorithmic trade-offs into crisp, plainEnglish recommendations that non-technical stakeholders can act on immediately.",
+      "options": [
+        "abstruse",
+        "abstinent",
+        "acerbic",
+        "acrid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abstruse (adj.) means Extremely difficult to understand; deep, ob-",
+      "mnemonic": "Brain-Melting Maze = Abstruse.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#14)"
+    },
+    {
+      "id": "mcq-ws02-05",
+      "question": "Choose the closest SYNONYM of 'ABYSMAL':",
+      "options": [
+        "Atrocious",
+        "Confront",
+        "Award",
+        "Biting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abysmal (adj.) means extremely bad, terrible, or wretched. Synonyms: atrocious, dreadful, dismal, appalling.",
+      "mnemonic": "Rock-Bottom Disaster = Abysmal.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#15)"
+    },
+    {
+      "id": "mcq-ws02-06",
+      "question": "Our capstone project received the Best Engineering Design _____ for cutting power consumption by 35% under heavy load.” 4",
+      "options": [
+        "accost",
+        "acrid",
+        "accolade",
+        "abstinent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Accolade (noun) means An award, honor, or enthusiastic expression",
+      "mnemonic": "Trophy-Case Praise = Accolade.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 11–20 (#16)"
+    },
+    {
+      "id": "mcq-ws02-07",
+      "question": "When an upset vendor tried to _____ our junior analyst in the hallway, I stepped in calmly and moved the conversation to a conference room.",
+      "options": [
+        "acquiesce",
+        "absolve",
+        "accost",
+        "abstruse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Accost (verb) means To approach and speak to someone boldly,",
+      "mnemonic": "Personal-Space Ambush = Accost.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 11–20 (#17)"
+    },
+    {
+      "id": "mcq-ws02-08",
+      "question": "During code reviews, I keep feedback constructive and objective rather than letting _____ comments hurt team morale.",
+      "options": [
+        "abstruse",
+        "acerbic",
+        "abstinent",
+        "abstract"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acerbic (adj.) means Sharp, biting, and sour in tone, humor, or",
+      "mnemonic": "Lemon-Acid Roast = Acerbic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#18)"
+    },
+    {
+      "id": "mcq-ws02-09",
+      "question": "Choose the closest ANTONYM of 'ACQUIESCE':",
+      "options": [
+        "Pungent",
+        "Biting",
+        "Confront",
+        "Resist"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acquiesce (verb) means to give in quietly or agree reluctantly with-; its direct antonym is resist (antonyms: resist, protest, refuse, object).",
+      "mnemonic": "White-Flag Surrender = Acquiesce (opposite = Resist).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#19)"
+    },
+    {
+      "id": "mcq-ws02-10",
+      "question": "When we noticed a faint _____ smell near the power supply rack, we immediately cut the breaker and isolated a shorted capacitor before it failed.” 7",
+      "options": [
+        "abysmal",
+        "acrid",
+        "abstruse",
+        "abstract"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acrid (adj.) means Harsh, bitter, and painfully sharp to the nose",
+      "mnemonic": "Burnt-Toast Stink Cloud = Acrid.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 11–20 (#20)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,942 @@
+import React, { useMemo, useState } from 'react';
+import {
+  AlertCircle,
+  ArrowLeft,
+  ArrowRight,
+  BookMarked,
+  BookOpen,
+  Calendar,
+  ChevronRight,
+  ExternalLink,
+  FileText,
+  PenLine,
+  Play,
+  Search,
+} from 'lucide-react';
+import { SUBJECT_META } from '../data/jobBlueprints';
+import { SUBJECT_ORDER, SYLLABUS, resourceUrl } from '../data/syllabus';
+import { StudyChapter, SubjectId } from '../types';
+import {
+  ChapterRevisionStatus,
+  buildIcsReminderFile,
+  formatIsoDateLocal,
+} from '../utils/revisionEngine';
+
+interface SubjectsViewProps {
+  selectedSubject: SubjectId | null;
+  onSelectSubject: (subject: SubjectId | null) => void;
+  statuses: ChapterRevisionStatus[];
+  overdueTotalCount: number;
+  reminderThresholdDays: number;
+  onOpenRevisionQueue: () => void;
+  onOpenChapterReader: (chapter: StudyChapter) => void;
+  onOpenRevisionSheet: (title: string, subtitle: string, chapters: StudyChapter[]) => void;
+  onStartAllSubjectMcq: (subject: SubjectId, chapters: StudyChapter[]) => void;
+  onStartChapterMcq: (chapter: StudyChapter) => void;
+  onStartChapterWritten: (chapter: StudyChapter) => void;
+  onMarkLearnedDate: (chapterId: string, isoDate: string) => void;
+  onOpenStudio: () => void;
+}
+
+export const SubjectsView: React.FC<SubjectsViewProps> = ({
+  selectedSubject,
+  onSelectSubject,
+  statuses,
+  overdueTotalCount,
+  reminderThresholdDays,
+  onOpenRevisionQueue,
+  onOpenChapterReader,
+  onOpenRevisionSheet,
+  onStartAllSubjectMcq,
+  onStartChapterMcq,
+  onStartChapterWritten,
+  onMarkLearnedDate,
+  onOpenStudio,
+}) => {
+  const [selectedPartId, setSelectedPartId] = useState<string | null>(null);
+  const [activeHub, setActiveHub] = useState<'petrobangla-prev' | 'buet-nondept-prev' | null>(null);
+  const [selectedGroup, setSelectedGroup] = useState<string>('ALL');
+  const [searchQuery, setSearchQuery] = useState<string>('');
+  const [editingDateId, setEditingDateId] = useState<string | null>(null);
+  const [dateDraft, setDateDraft] = useState<string>(formatIsoDateLocal());
+
+  const statusById = useMemo(() => {
+    const map = new Map<string, ChapterRevisionStatus>();
+    for (const s of statuses) map.set(s.chapter.id, s);
+    return map;
+  }, [statuses]);
+
+  const handleDownloadIcs = (item: ChapterRevisionStatus) => {
+    const reminderDate =
+      item.nextReminderDate && item.status !== 'OVERDUE'
+        ? item.nextReminderDate
+        : formatIsoDateLocal();
+    const ics = buildIcsReminderFile(item.chapter, reminderDate);
+    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `revision-10d-${item.chapter.id}.ics`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  // DEDICATED EXAM-BANK HUBS (Petrobangla Prev & BUET Based Non-Dept Prev — Subject-Wise View)
+  const petroStatuses = useMemo(
+    () => statuses.filter((s) => s.chapter.partId === 'petrobangla-prev'),
+    [statuses]
+  );
+  const buetNonDeptStatuses = useMemo(
+    () => statuses.filter((s) => s.chapter.partId === 'buet-nondept-prev'),
+    [statuses]
+  );
+
+  if (!selectedSubject && activeHub) {
+    const isBuet = activeHub === 'buet-nondept-prev';
+    const hubStatuses = isBuet ? buetNonDeptStatuses : petroStatuses;
+    const hubChapters = hubStatuses.map((s) => s.chapter);
+    const hubTotalMcqs = hubChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
+    const subjOrder: SubjectId[] = ['bangla', 'english', 'math', 'gk', 'cse'];
+    const orderedHub = subjOrder
+      .map((sub) => hubStatuses.find((s) => s.chapter.subject === sub))
+      .filter((s): s is ChapterRevisionStatus => Boolean(s));
+
+    const hubBadge = isBuet
+      ? 'BUET Non-Dept • 18+ Engineering Exams'
+      : 'Eminent Publication • 34 Previous Exams';
+    const hubTitle = isBuet
+      ? 'BUET Based Non-Dept Prev — Subject-Wise MCQs'
+      : 'Petrobangla Prev — Subject-Wise MCQs';
+    const hubDesc = isBuet
+      ? 'BADC, BAPEX, BIWTA, CPGCBL, DESCO, EGCB, ERLB, DPDC, BPDB, RAJUK, BREB & RNPL non-departmental questions grouped by subject.'
+      : 'BAPEX, Titas, GTCL, PGCL, BGFCL, KGDCL, SGCL, BREB, DESCO & NESCO previous year questions grouped by subject.';
+
+    return (
+      <div className="space-y-6">
+        <div className="space-y-3">
+          <button
+            onClick={() => setActiveHub(null)}
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            All Subjects
+          </button>
+
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="inline-flex rounded-md border border-teal-200 bg-teal-50 px-2 py-0.5 text-[11px] font-semibold text-teal-800">
+                {hubBadge}
+              </span>
+              <h1 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900">
+                {hubTitle}
+              </h1>
+              <p className="text-sm text-slate-500">{hubDesc}</p>
+            </div>
+
+            {hubChapters.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  onClick={() =>
+                    onOpenRevisionSheet(
+                      `${isBuet ? 'BUET Based Non-Dept Prev' : 'Petrobangla Prev'} — All Subjects Revision (No MCQ)`,
+                      'Direct Q&A and explanations across Bangla, English, Math, GK & ICT',
+                      hubChapters
+                    )
+                  }
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                >
+                  <BookOpen className="h-3.5 w-3.5 text-teal-700" />
+                  Revise All (No MCQ)
+                </button>
+                <button
+                  onClick={() => onStartAllSubjectMcq('english', hubChapters)}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  All {isBuet ? 'BUET Non-Dept' : 'Petrobangla'} MCQ ({hubTotalMcqs})
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+
+        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white divide-y divide-slate-100">
+          {orderedHub.map((item, idx) => {
+            const { chapter, progress, status, daysSincePractice } = item;
+            const sMeta = SUBJECT_META[chapter.subject];
+            return (
+              <div key={chapter.id} className="px-5 py-4 transition hover:bg-slate-50/70">
+                <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                  <div className="min-w-0 space-y-1">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <span className="text-xs font-mono text-slate-400 w-5">
+                        {String(idx + 1).padStart(2, '0')}
+                      </span>
+                      <span className={`inline-flex rounded-md border px-2 py-0.5 text-[10px] font-semibold ${sMeta.badgeClass}`}>
+                        {sMeta.label}
+                      </span>
+                      <button
+                        onClick={() => onOpenChapterReader(chapter)}
+                        className="text-sm font-semibold text-slate-900 hover:text-teal-700 text-left cursor-pointer"
+                      >
+                        {chapter.title}
+                      </button>
+                      {status === 'FRESH' && (
+                        <span className="inline-flex items-center rounded-full bg-teal-50 px-2 py-0.5 text-[11px] font-medium text-teal-700">
+                          {daysSincePractice === 0 ? 'Practiced today' : `Fresh • ${daysSincePractice}d ago`}
+                        </span>
+                      )}
+                    </div>
+                    <p className="pl-7 text-xs text-slate-500">
+                      {chapter.mcqs.length} MCQs • {chapter.flashcards.length} Cards
+                      {progress && progress.bestMcqAccuracy > 0 ? ` • Best: ${progress.bestMcqAccuracy}%` : ''}
+                    </p>
+                  </div>
+
+                  <div className="pl-7 lg:pl-0 flex flex-wrap items-center gap-2 shrink-0">
+                    <button
+                      onClick={() => onOpenChapterReader(chapter)}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                    >
+                      <BookOpen className="h-3.5 w-3.5 text-slate-500" />
+                      Study
+                    </button>
+                    <button
+                      onClick={() => onOpenRevisionSheet(chapter.title, chapter.subtitle, [chapter])}
+                      className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                    >
+                      No-MCQ
+                    </button>
+                    <button
+                      onClick={() => onStartChapterMcq(chapter)}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
+                    >
+                      <Play className="h-3.5 w-3.5" />
+                      MCQ ({chapter.mcqs.length})
+                    </button>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
+  // LEVEL 1: CLEAN SUBJECT-FIRST OVERVIEW
+  if (!selectedSubject) {
+    const petroTotalMcqs = petroStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
+    const buetTotalMcqs = buetNonDeptStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
+    return (
+      <div className="space-y-8">
+        <div className="flex flex-col gap-1">
+          <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Subjects</h1>
+          <p className="text-sm text-slate-500">
+            Choose a subject, then pick a book or section to study notes, take MCQs, and track 10-day revisions.
+          </p>
+        </div>
+
+        {overdueTotalCount > 0 && (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3">
+            <div className="flex items-center gap-2.5 text-sm text-amber-900">
+              <AlertCircle className="h-4 w-4 text-amber-600 shrink-0" />
+              <span>
+                <strong>{overdueTotalCount}</strong>{' '}
+                {overdueTotalCount === 1 ? 'item is' : 'items are'} past your{' '}
+                {reminderThresholdDays}-day revision window.
+              </span>
+            </div>
+            <button
+              onClick={onOpenRevisionQueue}
+              className="inline-flex items-center gap-1 text-xs font-semibold text-amber-800 hover:text-amber-950 cursor-pointer"
+            >
+              Open Revision Queue
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {SUBJECT_ORDER.map((subj) => {
+            const meta = SUBJECT_META[subj];
+            const parts = SYLLABUS[subj];
+            const totalSlots = parts.reduce((acc, p) => acc + p.chapters.length, 0);
+            const subjectStatuses = statuses.filter((s) => s.chapter.subject === subj);
+            const builtCount = subjectStatuses.length;
+            const learnedCount = subjectStatuses.filter((s) => s.status !== 'UNLEARNED').length;
+            const overdueCount = subjectStatuses.filter((s) => s.status === 'OVERDUE').length;
+            const mcqCount = subjectStatuses.reduce((a, s) => a + s.chapter.mcqs.length, 0);
+            const pct = totalSlots > 0 ? Math.round((builtCount / totalSlots) * 100) : 0;
+
+            return (
+              <button
+                key={subj}
+                onClick={() => {
+                  setSelectedPartId(null);
+                  setSelectedGroup('ALL');
+                  setSearchQuery('');
+                  onSelectSubject(subj);
+                }}
+                className="group flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 text-left shadow-xs transition hover:border-teal-300 hover:shadow-sm cursor-pointer"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span
+                      className={`inline-flex rounded-md border px-2 py-0.5 text-[11px] font-medium ${meta.badgeClass}`}
+                    >
+                      {parts.length} {parts.length === 1 ? 'Section' : 'Sections'}
+                    </span>
+                    {overdueCount > 0 ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                        {overdueCount} due &gt;10d
+                      </span>
+                    ) : (
+                      <ChevronRight className="h-4 w-4 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
+                    )}
+                  </div>
+
+                  <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
+                    {meta.label}
+                  </h2>
+                  <p className="text-xs text-slate-500 mt-0.5">{meta.banglaLabel}</p>
+
+                  <div className="mt-3 space-y-1">
+                    {parts.map((p) => (
+                      <p key={p.id} className="text-xs text-slate-600 truncate">
+                        • {p.label}
+                        {p.banglaLabel ? ` (${p.banglaLabel})` : ''}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="mt-5 pt-3 border-t border-slate-100 space-y-2">
+                  <div className="flex items-center justify-between text-xs text-slate-500">
+                    <span>
+                      <strong className="text-slate-800">{builtCount}</strong>/{totalSlots} sets ready
+                    </span>
+                    <span>
+                      {learnedCount} learned • {mcqCount} MCQs
+                    </span>
+                  </div>
+                  <div className="h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-teal-600 transition-all"
+                      style={{ width: `${pct}%` }}
+                    />
+                  </div>
+                </div>
+              </button>
+            );
+          })}
+
+          {petroStatuses.length > 0 && (
+            <button
+              onClick={() => setActiveHub('petrobangla-prev')}
+              className="group flex flex-col justify-between rounded-2xl border border-teal-200/90 bg-gradient-to-br from-teal-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-teal-400 hover:shadow-sm cursor-pointer"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex rounded-md border border-teal-200 bg-teal-50 px-2 py-0.5 text-[11px] font-semibold text-teal-800">
+                    Prev Exam Bank • 5 Subjects
+                  </span>
+                  <ChevronRight className="h-4 w-4 text-teal-400 transition group-hover:translate-x-0.5 group-hover:text-teal-700" />
+                </div>
+                <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
+                  Petrobangla Prev
+                </h2>
+                <p className="text-xs text-slate-500 mt-0.5">পেট্রোবাংলা ও বিদ্যুৎ-জ্বালানি বিগত প্রশ্ন (Eminent)</p>
+                <div className="mt-3 space-y-1">
+                  <p className="text-xs text-slate-600 truncate">• Bangla, English, Math, GK &amp; ICT</p>
+                  <p className="text-xs text-slate-600 truncate">• BAPEX, Titas, GTCL, PGCL, BREB, DESCO, NESCO</p>
+                </div>
+              </div>
+              <div className="mt-5 pt-3 border-t border-teal-100 flex items-center justify-between text-xs text-slate-600">
+                <span><strong className="text-slate-900">{petroStatuses.length}</strong> subjects ready</span>
+                <span className="font-semibold text-teal-700">{petroTotalMcqs} MCQs</span>
+              </div>
+            </button>
+          )}
+
+          {buetNonDeptStatuses.length > 0 && (
+            <button
+              onClick={() => setActiveHub('buet-nondept-prev')}
+              className="group flex flex-col justify-between rounded-2xl border border-indigo-200/90 bg-gradient-to-br from-indigo-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-indigo-400 hover:shadow-sm cursor-pointer"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex rounded-md border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-800">
+                    BUET Non-Dept • 5 Subjects
+                  </span>
+                  <ChevronRight className="h-4 w-4 text-indigo-400 transition group-hover:translate-x-0.5 group-hover:text-indigo-700" />
+                </div>
+                <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-indigo-700">
+                  BUET Based Non-Dept Prev
+                </h2>
+                <p className="text-xs text-slate-500 mt-0.5">বুয়েট ভিত্তিক নন-ডিপার্টমেন্ট বিগত প্রশ্ন</p>
+                <div className="mt-3 space-y-1">
+                  <p className="text-xs text-slate-600 truncate">• Bangla, English, Math, GK &amp; ICT</p>
+                  <p className="text-xs text-slate-600 truncate">• BADC, BAPEX, BIWTA, CPGCBL, DESCO, EGCB, BPDB, BREB, RNPL</p>
+                </div>
+              </div>
+              <div className="mt-5 pt-3 border-t border-indigo-100 flex items-center justify-between text-xs text-slate-600">
+                <span><strong className="text-slate-900">{buetNonDeptStatuses.length}</strong> subjects ready</span>
+                <span className="font-semibold text-indigo-700">{buetTotalMcqs} MCQs</span>
+              </div>
+            </button>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  const meta = SUBJECT_META[selectedSubject];
+  const parts = SYLLABUS[selectedSubject];
+  const subjectBuiltChapters = statuses
+    .filter((s) => s.chapter.subject === selectedSubject)
+    .map((s) => s.chapter);
+  const subjectTotalMcqs = subjectBuiltChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
+
+  const activePart = selectedPartId ? parts.find((p) => p.id === selectedPartId) ?? null : null;
+
+  // LEVEL 2: INSIDE A SUBJECT — CLEAN CLICKABLE BOOK / SECTION CARDS
+  if (!activePart) {
+    return (
+      <div className="space-y-6">
+        <div className="space-y-3">
+          <button
+            onClick={() => onSelectSubject(null)}
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            All Subjects
+          </button>
+
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
+                {meta.label}
+              </h1>
+              <p className="text-sm text-slate-500">
+                Choose a book or section below to open its notes and practice sets.
+              </p>
+            </div>
+
+            {subjectBuiltChapters.length > 0 && (
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  onClick={() =>
+                    onOpenRevisionSheet(
+                      `${meta.label} — All Sections Revision (No MCQ)`,
+                      'Direct Q&A and core rules across all sections together',
+                      subjectBuiltChapters
+                    )
+                  }
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                >
+                  <BookOpen className="h-3.5 w-3.5 text-teal-700" />
+                  Revise All (No MCQ)
+                </button>
+                <button
+                  onClick={() => onStartAllSubjectMcq(selectedSubject, subjectBuiltChapters)}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  All {meta.short} MCQ ({subjectTotalMcqs})
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {subjectBuiltChapters.length === 0 ? (
+          <div className="rounded-2xl border border-dashed border-slate-200 bg-white p-12 text-center space-y-2">
+            <p className="text-sm font-semibold text-slate-800">No chapters in {meta.label} yet</p>
+            <p className="text-xs text-slate-500 max-w-md mx-auto">
+              Send your {meta.label} notes, book PDF, or photo in chat whenever you study a chapter — I will extract the questions and organize them here cleanly.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {parts.map((part) => {
+              const partBuilt = part.chapters
+                .map((c) => statusById.get(c.id))
+                .filter((s): s is ChapterRevisionStatus => Boolean(s));
+              const partChapters = partBuilt.map((s) => s.chapter);
+              const partMcqs = partChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
+              const partCards = partChapters.reduce((sum, c) => sum + c.flashcards.length, 0);
+              const overdueCount = partBuilt.filter((s) => s.status === 'OVERDUE').length;
+              const groups = Array.from(
+                new Set(part.chapters.map((c) => c.group).filter(Boolean) as string[])
+              );
+
+              return (
+                <div
+                  key={part.id}
+                  onClick={() => {
+                    setSelectedPartId(part.id);
+                    setSelectedGroup('ALL');
+                    setSearchQuery('');
+                  }}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      setSelectedPartId(part.id);
+                      setSelectedGroup('ALL');
+                      setSearchQuery('');
+                    }
+                  }}
+                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-xs transition hover:border-teal-400 hover:shadow-md cursor-pointer"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 rounded-lg bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-800">
+                        <BookMarked className="h-3.5 w-3.5" />
+                        {partChapters.length} {partChapters.length === 1 ? 'Set' : 'Sets'} • {partMcqs} MCQs
+                      </span>
+                      {overdueCount > 0 ? (
+                        <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                          {overdueCount} due &gt;10d
+                        </span>
+                      ) : (
+                        <ChevronRight className="h-4 w-4 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
+                      )}
+                    </div>
+
+                    <h2 className="mt-3.5 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
+                      {part.label}
+                    </h2>
+                    {part.description && (
+                      <p className="mt-1 text-xs leading-relaxed text-slate-500">
+                        {part.description}
+                      </p>
+                    )}
+
+                    {groups.length > 0 && (
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        {groups.map((g) => (
+                          <span
+                            key={g}
+                            className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600"
+                          >
+                            {g}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  <div
+                    className="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <span className="text-[11px] text-slate-500">
+                      {partCards > 0 ? `${partCards} flashcards` : 'Click to open sets'}
+                    </span>
+                    {partChapters.length > 0 && (
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          onClick={() =>
+                            onOpenRevisionSheet(
+                              `${part.label} — Revision (No MCQ)`,
+                              part.description ?? 'Core notes and direct Q&A',
+                              partChapters
+                            )
+                          }
+                          className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                        >
+                          Revise
+                        </button>
+                        <button
+                          onClick={() => onStartAllSubjectMcq(selectedSubject, partChapters)}
+                          className="inline-flex items-center gap-1 rounded-lg bg-teal-700 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-teal-800 cursor-pointer"
+                        >
+                          <Play className="h-3 w-3" />
+                          MCQ ({partMcqs})
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // LEVEL 3: INSIDE A BOOK / SECTION (e.g. English > Cliffs TOEFL)
+  const pdfShortName = (path: string) =>
+    (path.split('/').pop() ?? path).replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ').slice(0, 28);
+
+  const partGroups = Array.from(
+    new Set(activePart.chapters.map((c) => c.group ?? activePart.label))
+  );
+
+  const partBuiltChapters = activePart.chapters
+    .map((c) => statusById.get(c.id)?.chapter)
+    .filter((c): c is StudyChapter => Boolean(c));
+  const partTotalMcqs = partBuiltChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
+
+  const q = searchQuery.trim().toLowerCase();
+  const visibleGroups =
+    selectedGroup === 'ALL' ? partGroups : partGroups.filter((g) => g === selectedGroup);
+
+  return (
+    <div className="space-y-6">
+      {/* Breadcrumb & Section Header */}
+      <div className="space-y-3">
+        <div className="flex items-center gap-1.5 text-xs font-medium text-slate-500">
+          <button
+            onClick={() => {
+              setSelectedPartId(null);
+              onSelectSubject(null);
+            }}
+            className="hover:text-slate-900 cursor-pointer"
+          >
+            All Subjects
+          </button>
+          <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
+          <button
+            onClick={() => {
+              setSelectedPartId(null);
+              setSelectedGroup('ALL');
+              setSearchQuery('');
+            }}
+            className="hover:text-slate-900 cursor-pointer"
+          >
+            {meta.label}
+          </button>
+          <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
+          <span className="text-slate-900 font-semibold">{activePart.label}</span>
+        </div>
+
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
+              {activePart.label}
+            </h1>
+            {activePart.description && (
+              <p className="text-sm text-slate-500 mt-0.5">{activePart.description}</p>
+            )}
+          </div>
+
+          {partBuiltChapters.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                onClick={() =>
+                  onOpenRevisionSheet(
+                    `${activePart.label} — Complete Revision (No MCQ)`,
+                    activePart.description ?? 'Core notes and direct Q&A',
+                    partBuiltChapters
+                  )
+                }
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                <BookOpen className="h-3.5 w-3.5 text-teal-700" />
+                Revise All (No MCQ)
+              </button>
+              <button
+                onClick={() => onStartAllSubjectMcq(selectedSubject, partBuiltChapters)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
+              >
+                <Play className="h-3.5 w-3.5" />
+                All {activePart.label} MCQ ({partTotalMcqs})
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* Sub-group Tabs + Search (when section has multiple groups like Notes vs Practice Tests) */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          {partGroups.length > 1 ? (
+            <div className="inline-flex flex-wrap rounded-xl border border-slate-200 bg-white p-1">
+              <button
+                onClick={() => setSelectedGroup('ALL')}
+                className={`rounded-lg px-3 py-1.5 text-xs font-medium transition cursor-pointer ${
+                  selectedGroup === 'ALL'
+                    ? 'bg-slate-900 text-white'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                All ({activePart.chapters.length})
+              </button>
+              {partGroups.map((g) => {
+                const count = activePart.chapters.filter((c) => (c.group ?? activePart.label) === g).length;
+                return (
+                  <button
+                    key={g}
+                    onClick={() => setSelectedGroup(g)}
+                    className={`rounded-lg px-3 py-1.5 text-xs font-medium transition cursor-pointer ${
+                      selectedGroup === g
+                        ? 'bg-slate-900 text-white'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {g} ({count})
+                  </button>
+                );
+              })}
+            </div>
+          ) : (
+            <div />
+          )}
+
+          {activePart.chapters.length > 3 && (
+            <div className="relative w-full sm:w-64">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search chapter or topic..."
+                className="w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-900 placeholder:text-slate-400 focus:border-teal-500 focus:outline-none"
+              />
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Grouped Chapter List */}
+      <div className="space-y-8">
+        {visibleGroups.map((groupLabel) => {
+          const groupSlots = activePart.chapters.filter(
+            (c) => (c.group ?? activePart.label) === groupLabel
+          );
+          const filteredSlots = q
+            ? groupSlots.filter(
+                (c) =>
+                  c.title.toLowerCase().includes(q) ||
+                  c.topics.some((t) => t.toLowerCase().includes(q))
+              )
+            : groupSlots;
+          if (filteredSlots.length === 0) return null;
+
+          const groupBuiltChapters = filteredSlots
+            .map((c) => statusById.get(c.id)?.chapter)
+            .filter((c): c is StudyChapter => Boolean(c));
+          const groupMcqTotal = groupBuiltChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
+
+          return (
+            <section key={groupLabel} className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2.5">
+                  <h2 className="text-sm font-semibold text-slate-800">{groupLabel}</h2>
+                  <span className="text-xs text-slate-400">
+                    {filteredSlots.length} {filteredSlots.length === 1 ? 'set' : 'sets'} • {groupMcqTotal} MCQs
+                  </span>
+                </div>
+                {groupBuiltChapters.length > 1 && partGroups.length > 1 && (
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      onClick={() =>
+                        onOpenRevisionSheet(
+                          `${activePart.label} — ${groupLabel} (No MCQ)`,
+                          'Direct Q&A and must-memorize rules for this group',
+                          groupBuiltChapters
+                        )
+                      }
+                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                    >
+                      <BookOpen className="h-3 w-3 text-teal-700" />
+                      Revise Group
+                    </button>
+                    <button
+                      onClick={() => onStartAllSubjectMcq(selectedSubject, groupBuiltChapters)}
+                      className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-2.5 py-1 text-[11px] font-medium text-white hover:bg-slate-800 cursor-pointer"
+                    >
+                      <Play className="h-3 w-3" />
+                      Group MCQ ({groupMcqTotal})
+                    </button>
+                  </div>
+                )}
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white divide-y divide-slate-100">
+                {filteredSlots.map((slot, idx) => {
+                  const item = statusById.get(slot.id);
+
+                  if (!item) {
+                    return (
+                      <div
+                        key={slot.id}
+                        className="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center sm:justify-between bg-slate-50/40"
+                      >
+                        <div className="min-w-0 space-y-1">
+                          <div className="flex items-center gap-2.5">
+                            <span className="text-xs font-mono text-slate-400 w-5">
+                              {String(idx + 1).padStart(2, '0')}
+                            </span>
+                            <span className="text-sm font-medium text-slate-600">{slot.title}</span>
+                          </div>
+                          <p className="pl-7 text-xs text-slate-400 truncate">
+                            {slot.topics.join(' • ')}
+                          </p>
+                        </div>
+                        <button
+                          onClick={onOpenStudio}
+                          className="rounded-lg border border-dashed border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 hover:border-teal-400 hover:text-teal-700 cursor-pointer"
+                        >
+                          + Add Quiz
+                        </button>
+                      </div>
+                    );
+                  }
+
+                  const { chapter, progress, status, daysSincePractice } = item;
+
+                  return (
+                    <div key={chapter.id} className="px-5 py-4 transition hover:bg-slate-50/70">
+                      <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                        <div className="min-w-0 space-y-1">
+                          <div className="flex flex-wrap items-center gap-2.5">
+                            <span className="text-xs font-mono text-slate-400 w-5">
+                              {String(idx + 1).padStart(2, '0')}
+                            </span>
+                            <button
+                              onClick={() => onOpenChapterReader(chapter)}
+                              className="text-sm font-semibold text-slate-900 hover:text-teal-700 text-left cursor-pointer"
+                            >
+                              {slot.title}
+                            </button>
+
+                            {status === 'OVERDUE' && (
+                              <span className="inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                                Revise ({daysSincePractice}d &gt; {reminderThresholdDays}d)
+                              </span>
+                            )}
+                            {status === 'DUE_SOON' && (
+                              <span className="inline-flex items-center rounded-full bg-yellow-50 border border-yellow-200 px-2 py-0.5 text-[11px] font-medium text-yellow-800">
+                                Day {daysSincePractice}/10
+                              </span>
+                            )}
+                            {status === 'FRESH' && (
+                              <span className="inline-flex items-center rounded-full bg-teal-50 px-2 py-0.5 text-[11px] font-medium text-teal-700">
+                                {daysSincePractice === 0 ? 'Practiced today' : `Fresh • ${daysSincePractice}d ago`}
+                              </span>
+                            )}
+                          </div>
+
+                          <div className="pl-7 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
+                            <span>
+                              {chapter.mcqs.length} MCQs
+                              {chapter.flashcards.length > 0 ? ` • ${chapter.flashcards.length} Cards` : ''}
+                              {chapter.written.length > 0 ? ` • ${chapter.written.length} Written` : ''}
+                            </span>
+                            {progress && progress.bestMcqAccuracy > 0 && (
+                              <span className="text-slate-600 font-medium">
+                                Best: {progress.bestMcqAccuracy}%
+                              </span>
+                            )}
+                            {slot.resources.slice(0, 1).map((pdf) => (
+                              <a
+                                key={pdf}
+                                href={resourceUrl(pdf)}
+                                target="_blank"
+                                rel="noreferrer"
+                                title={pdf}
+                                className="inline-flex items-center gap-1 text-teal-700 hover:underline"
+                              >
+                                <FileText className="h-3 w-3" />
+                                {pdfShortName(pdf)}
+                                <ExternalLink className="h-2.5 w-2.5 opacity-60" />
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+
+                        <div className="pl-7 lg:pl-0 flex flex-wrap items-center gap-2 shrink-0">
+                          <button
+                            onClick={() => onOpenChapterReader(chapter)}
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                          >
+                            <BookOpen className="h-3.5 w-3.5 text-slate-500" />
+                            Study
+                          </button>
+                          <button
+                            onClick={() =>
+                              onOpenRevisionSheet(slot.title, chapter.subtitle, [chapter])
+                            }
+                            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                          >
+                            No-MCQ
+                          </button>
+                          <button
+                            onClick={() => onStartChapterMcq(chapter)}
+                            className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
+                          >
+                            <Play className="h-3.5 w-3.5" />
+                            MCQ
+                          </button>
+                          {chapter.written.length > 0 && (
+                            <button
+                              onClick={() => onStartChapterWritten(chapter)}
+                              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                            >
+                              <PenLine className="h-3.5 w-3.5 text-slate-500" />
+                              Written
+                            </button>
+                          )}
+                          <button
+                            title="Set learned/practiced date"
+                            onClick={() => {
+                              setDateDraft(progress?.lastPracticedAt ?? formatIsoDateLocal());
+                              setEditingDateId(editingDateId === chapter.id ? null : chapter.id);
+                            }}
+                            className="rounded-lg border border-slate-200 bg-white p-1.5 text-slate-400 hover:text-slate-700 cursor-pointer"
+                          >
+                            <Calendar className="h-3.5 w-3.5" />
+                          </button>
+                          {progress && (
+                            <button
+                              title="Download 10-day calendar reminder (.ics)"
+                              onClick={() => handleDownloadIcs(item)}
+                              className="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-[11px] font-medium text-slate-500 hover:text-amber-700 cursor-pointer"
+                            >
+                              .ics
+                            </button>
+                          )}
+                        </div>
+                      </div>
+
+                      {editingDateId === chapter.id && (
+                        <div className="mt-3 ml-7 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs">
+                          <span className="text-slate-600 font-medium">Last practiced date:</span>
+                          <input
+                            type="date"
+                            value={dateDraft}
+                            onChange={(e) => setDateDraft(e.target.value)}
+                            className="rounded-md border border-slate-300 bg-white px-2 py-1 text-slate-800"
+                          />
+                          <button
+                            onClick={() => {
+                              onMarkLearnedDate(chapter.id, dateDraft);
+                              setEditingDateId(null);
+                            }}
+                            className="rounded-md bg-teal-700 px-2.5 py-1 font-medium text-white cursor-pointer"
+                          >
+                            Save
+                          </button>
+                          <button
+                            onClick={() => setEditingDateId(null)}
+                            className="text-slate-500 hover:text-slate-800 cursor-pointer"
+                          >
+                            Cancel
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

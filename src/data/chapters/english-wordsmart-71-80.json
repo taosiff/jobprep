@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-71-80",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 08: Words 71–80 (Aphorism → Arbiter)",
+  "subtitle": "Set 08 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-21",
+  "sourceNote": "Word Smart 1 Set 08 (Words 71–80)",
+  "summaryPoints": [
+    "71. Aphorism (noun) — A brief, witty, and memorable saying that [Pocket Wisdom]",
+    "72. Apocalypse (noun) — A catastrophic event causing total destruction [Doomsday Mode]",
+    "73. Apocryphal (adj.) — Of doubtful authenticity or truth, even though [Fake-Check Alert]",
+    "74. Apotheosis (noun) — The highest point of excellence, development, [Peak God-Tier]",
+    "75. Appease (verb) — To calm, soothe, or satisfy an angry, demand- [Peace Offering]",
+    "76. Apprehensive (adj.) — Anxious, uneasy, or nervous about something [Viva Door Jitters]",
+    "77. Approbation (noun) — Warm official approval, enthusiastic praise, or [Golden 10/10 Stamp]",
+    "78. Appropriate (verb) — As a verb (pronounced uh-PROH-pree-ayt), to [Yoink & Allocate]",
+    "79. Aptitude (noun) — A natural-born talent, knack, or quickness for [99% Innate Talent]",
+    "80. Arbiter (noun) — A trusted judge, referee, or ultimate decision- [Final Verdict Gavel]"
+  ],
+  "quickFormulasOrRules": [
+    "Aphorism (Pocket Wisdom) vs Apocalypse (Doomsday Mode)",
+    "Apotheosis (Peak God-Tier) vs Appease (Peace Offering)",
+    "Appropriate (Yoink & Allocate) vs Arbiter (Final Verdict Gavel)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws08-71",
+      "front": "Aphorism (noun)",
+      "back": "A brief, witty, and memorable saying that",
+      "mnemonic": "Pocket Wisdom — Greek “APO-” (off / apart) +",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-72",
+      "front": "Apocalypse (noun)",
+      "back": "A catastrophic event causing total destruction",
+      "mnemonic": "Doomsday Mode — Greek “APOKALYPSIS” (“un-",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-73",
+      "front": "Apocryphal (adj.)",
+      "back": "Of doubtful authenticity or truth, even though",
+      "mnemonic": "Fake-Check Alert — Greek “APOKRYPHOS” (hidden",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-74",
+      "front": "Apotheosis (noun)",
+      "back": "The highest point of excellence, development,",
+      "mnemonic": "Peak God-Tier — Greek “APO-” (completely) +",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-75",
+      "front": "Appease (verb)",
+      "back": "To calm, soothe, or satisfy an angry, demand-",
+      "mnemonic": "Peace Offering — Old French “APAISE” (“A-” to",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-76",
+      "front": "Apprehensive (adj.)",
+      "back": "Anxious, uneasy, or nervous about something",
+      "mnemonic": "Viva Door Jitters — Latin ad- (to) + prehendere (to",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-77",
+      "front": "Approbation (noun)",
+      "back": "Warm official approval, enthusiastic praise, or",
+      "mnemonic": "Golden 10/10 Stamp — Spot APPROB- right inside AP-",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-78",
+      "front": "Appropriate (verb)",
+      "back": "As a verb (pronounced uh-PROH-pree-ayt), to",
+      "mnemonic": "Yoink & Allocate — Watch the pronunciation shift! The",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-79",
+      "front": "Aptitude (noun)",
+      "back": "A natural-born talent, knack, or quickness for",
+      "mnemonic": "99% Innate Talent — Latin aptus (fitted, suited)—just like",
+      "tag": "Word Smart 71–80"
+    },
+    {
+      "id": "fc-ws08-80",
+      "front": "Arbiter (noun)",
+      "back": "A trusted judge, referee, or ultimate decision-",
+      "mnemonic": "Final Verdict Gavel — Same root as arbitration and arbitrator!",
+      "tag": "Word Smart 71–80"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws08-01",
+      "question": "A crisp _____ printed at the start of a book chapter often sticks with readers far longer than the twenty pages of commentary that follow.",
+      "options": [
+        "aphorism",
+        "aptitude",
+        "approbation",
+        "apocalypse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aphorism (noun) means A brief, witty, and memorable saying that",
+      "mnemonic": "Pocket Wisdom = Aphorism.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#71)"
+    },
+    {
+      "id": "mcq-ws08-02",
+      "question": "Whenever a major cyclone warning flashes on the news, neighborhood grocery shelves empty out overnight as shoppers stock up for a weekend _____.",
+      "options": [
+        "aptitude",
+        "apocalypse",
+        "arbiter",
+        "aphorism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apocalypse (noun) means A catastrophic event causing total destruction",
+      "mnemonic": "Doomsday Mode = Apocalypse.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#72)"
+    },
+    {
+      "id": "mcq-ws08-03",
+      "question": "Viral social media quotes attributed to Albert Einstein or Mark Twain are frequently _____, recycled endlessly without anyone verifying the original text.",
+      "options": [
+        "apocalypse",
+        "apprehensive",
+        "apotheosis",
+        "apocryphal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Apocryphal (adj.) means Of doubtful authenticity or truth, even though",
+      "mnemonic": "Fake-Check Alert = Apocryphal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#73)"
+    },
+    {
+      "id": "mcq-ws08-04",
+      "question": "Many classical music lovers consider Beethoven’s Ninth Symphony the _____ of orchestral composition, blending triumph and emotion at an unmatched level.",
+      "options": [
+        "apocalypse",
+        "approbation",
+        "aphorism",
+        "apotheosis"
+      ],
+      "correctIndex": 3,
+      "explanation": "Apotheosis (noun) means The highest point of excellence, development,",
+      "mnemonic": "Peak God-Tier = Apotheosis.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#74)"
+    },
+    {
+      "id": "mcq-ws08-05",
+      "question": "Choose the closest SYNONYM of 'APPEASE':",
+      "options": [
+        "Judge",
+        "Pinnacle",
+        "Pacify",
+        "Anxious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Appease (verb) means to calm, soothe, or satisfy an angry, demand-. Synonyms: pacify, placate, mollify, soothe.",
+      "mnemonic": "Peace Offering = Appease.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#75)"
+    },
+    {
+      "id": "mcq-ws08-06",
+      "question": "Homeowners along the coast grew _____ as the cyclone warning shifted from advisory to red alert overnight.",
+      "options": [
+        "approbation",
+        "apocryphal",
+        "apotheosis",
+        "apprehensive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Apprehensive (adj.) means Anxious, uneasy, or nervous about something",
+      "mnemonic": "Viva Door Jitters = Apprehensive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 71–80 (#76)"
+    },
+    {
+      "id": "mcq-ws08-07",
+      "question": "The neighborhood solar microgrid won widespread _____ from city planners for cutting peak-hour blackouts in half.",
+      "options": [
+        "apotheosis",
+        "aphorism",
+        "arbiter",
+        "approbation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Approbation (noun) means Warm official approval, enthusiastic praise, or",
+      "mnemonic": "Golden 10/10 Stamp = Approbation.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 71–80 (#77)"
+    },
+    {
+      "id": "mcq-ws08-08",
+      "question": "Parliament voted to _____ twenty million dollars exclusively for upgrading rural broadband and emergency fiber links.",
+      "options": [
+        "aphorism",
+        "appropriate",
+        "arbiter",
+        "appease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Appropriate (verb) means As a verb (pronounced uh-PROH-pree-ayt), to",
+      "mnemonic": "Yoink & Allocate = Appropriate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#78)"
+    },
+    {
+      "id": "mcq-ws08-09",
+      "question": "Choose the closest ANTONYM of 'APTITUDE':",
+      "options": [
+        "Ineptitude",
+        "Pinnacle",
+        "Approval",
+        "Seize"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aptitude (noun) means a natural-born talent, knack, or quickness for; its direct antonym is ineptitude (antonyms: ineptitude, inability, clumsiness, incapacity).",
+      "mnemonic": "99% Innate Talent = Aptitude (opposite = Ineptitude).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#79)"
+    },
+    {
+      "id": "mcq-ws08-10",
+      "question": "In championship football, the video assistant referee often serves as the final _____ on razor-thin offside calls.",
+      "options": [
+        "arbiter",
+        "approbation",
+        "apotheosis",
+        "apocalypse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arbiter (noun) means A trusted judge, referee, or ultimate decision-",
+      "mnemonic": "Final Verdict Gavel = Arbiter.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 71–80 (#80)"
+    }
+  ],
+  "written": []
+}

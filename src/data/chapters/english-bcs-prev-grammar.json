@@ -1,0 +1,3071 @@
+{
+  "id": "english-bcs-prev-grammar",
+  "subject": "english",
+  "partId": "bcs-prev-english",
+  "title": "10th–45th BCS English Grammar — Complete Question Bank",
+  "subtitle": "All 201 extracted 10th–45th BCS Grammar MCQs with verified answers & grammar explanations",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 75,
+  "tags": [
+    "10th–45th BCS",
+    "BPSC",
+    "Grammar",
+    "Voice",
+    "Narration",
+    "Preposition",
+    "Conditionals",
+    "Parts of Speech"
+  ],
+  "notesMarkdown": "## 10th–45th BCS English Grammar — High-Yield Rules to Remember\n\n- **Passive Voice Prepositions**: `known to`, `embodied in`, `played on`, `informed of`.\n- **Articles**: No article before languages (`English`), continents (`Africa`), or `hospital` (primary purpose); use `the` for nationalities (`the English`), rivers (`The Nile`), superlatives (`the longest`), and plural class nouns (`The rich are...`).\n- **Conditionals**: Zero (`When water freezes, it turns...`), 1st (`If ruby is heated, it will...`), 2nd (`If I were you, I would...`), 3rd (`Had I known..., I would have...`).\n- **Gerund & Infinitive**: Possessive + gerund (`insisted on his leaving`); `look forward to + V-ing`; `refrain from + V-ing`; `give up + V-ing`; `had better + V1`; `let + obj + V1`; `prefer + V-ing + to + V-ing`.\n- **Always-Tested Verbs & Modifiers**: `lie–lay–lain` (recline) vs `lay–laid–laid` (eggs/place); `hanged` (execution) vs `hung`; `telecast` (same V2/V3); `It's time + S + V2`; `lest + S + should + V1`; `old enough` (adj + enough).\n- **Prepositions**: `enter` (place: no prep) vs `enter into` (agreement); `made from` (paper from wood); `burst into tears`; `by your watch`; `at forty miles an hour`; `credit to an account`; `detrimental to`; `result from/in`.",
+  "mcqs": [
+    {
+      "id": "english-bcs-prev-grammar-q1",
+      "question": "She insisted on ___ leaving the house.",
+      "options": [
+        "he",
+        "him",
+        "himself",
+        "his"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use a possessive adjective (his) before a gerund (leaving).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q1"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q2",
+      "question": "Identify the passive form of the following sentence: \"Who has broken this Jug?\"",
+      "options": [
+        "By whom has this jug been broken?",
+        "By whom has this jug broken?",
+        "By whom this jug has been broken?",
+        "Whom has this Jug been broken?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Who -> By whom + auxiliary (has) + subject (this jug) + been + V3 (broken)?",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q2"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q3",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "She speaks English like English.",
+        "She speaks the English like English.",
+        "She speaks the English like the English.",
+        "She speaks English like the English."
+      ],
+      "correctIndex": 3,
+      "explanation": "Languages take no article ('English'), while nationalities take 'the' ('the English' = English people).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q3"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q4",
+      "question": "This could have worked if I ___ been more far-sighted.",
+      "options": [
+        "have",
+        "had",
+        "might",
+        "would"
+      ],
+      "correctIndex": 1,
+      "explanation": "3rd conditional: would/could have + V3 ... if + subject + had + V3.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q4"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q5",
+      "question": "Identify the imperative sentence:",
+      "options": [
+        "Shut up!",
+        "Shahin is playing football.",
+        "I shall cook dinner now.",
+        "What is your name?"
+      ],
+      "correctIndex": 0,
+      "explanation": "An imperative sentence expresses a command or request and starts with a base verb ('Shut up!').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q5"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q6",
+      "question": "The train is running ___ forty miles an hour.",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Speed and rate take the preposition 'at' (at forty miles an hour).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q6"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q7",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "between",
+        "over",
+        "among",
+        "in between"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'between' for two persons/things and 'among' for more than two.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q7"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q8",
+      "question": "Choose the right form of verb: The boy (to lie) on the floor yesterday.",
+      "options": [
+        "lies",
+        "lied",
+        "lay",
+        "layed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intransitive 'lie' (to recline) has past tense 'lay' (lie – lay – lain).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q8"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q9",
+      "question": "She played on the flute. Passive form is-",
+      "options": [
+        "The flute was played by her.",
+        "The flute was played on by her.",
+        "The flute was played to her.",
+        "The flute was being played by her."
+      ],
+      "correctIndex": 1,
+      "explanation": "The group verb 'play on' retains its preposition 'on' in the passive voice: 'The flute was played on by her.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q9"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q10",
+      "question": "'The old man was tired of walking.' Here 'walking' is a/an-",
+      "options": [
+        "present participle",
+        "adjective",
+        "common noun",
+        "gerund"
+      ],
+      "correctIndex": 3,
+      "explanation": "A verb+ing acting as the object of a preposition ('of') is a gerund.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q26"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q11",
+      "question": "'I will not let you go.' In this sentence 'go' is a/an —",
+      "options": [
+        "infinitive",
+        "gerund",
+        "participle",
+        "verbal noun"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the causative verb 'let', the base verb ('go') is a bare infinitive.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q27"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q12",
+      "question": "When Ushashi entered ___ the room everybody stopped talking.",
+      "options": [
+        "into",
+        "in",
+        "to",
+        "no preposition required"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enter' (a physical place) is transitive and takes no preposition. ('Enter into' is only used for agreements/discussions.)",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q28"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q13",
+      "question": "'Call me if you have any problems regarding your work.' Here 'regarding' is a/an —",
+      "options": [
+        "gerund",
+        "apposition",
+        "preposition",
+        "conjunction"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Regarding' means 'concerning / about' and functions as a preposition before the noun phrase 'your work'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q29"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q14",
+      "question": "Select the correct comparative form of the sentence 'A string of pearls was not so bright as her teeth.'",
+      "options": [
+        "Her teeth was more brighter than a string of pearls.",
+        "Her teeth were brighter than a string of pearls.",
+        "A string of pearls was brighter than her teeth.",
+        "A string of pearls were very bright than her teeth."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Teeth' is plural (were) and 'brighter' is the comparative form of 'bright'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q30"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q15",
+      "question": "'Come on, it's time to go home.' Here 'home' is a/an —",
+      "options": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Home' modifies the verb 'go' (answering 'where?'), so it is an adverb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q31"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q16",
+      "question": "'Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.' In this sentence the verb 'arrived' is —",
+      "options": [
+        "intransitive",
+        "transitive",
+        "causative",
+        "defective"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Arrive' does not take a direct object, so it is an intransitive verb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q32"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q17",
+      "question": "'To win a prize is my ambition.' The underlined part ('To win a prize') of the sentence is a/an —",
+      "options": [
+        "adjective phrase",
+        "noun phrase",
+        "adverb phrase",
+        "conjunctional phrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "'To win a prize' acts as the subject of the verb 'is', so it functions as a noun phrase.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q33"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q18",
+      "question": "'Who's that?' In this sentence 'that' is a/an —",
+      "options": [
+        "pronoun",
+        "conjunction",
+        "adjective",
+        "adverb"
+      ],
+      "correctIndex": 0,
+      "explanation": "'That' stands alone referring to a person, so it is a demonstrative pronoun.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q34"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q19",
+      "question": "'I shall help you provided you obey me.' Here the underlined word ('provided') is a/an —",
+      "options": [
+        "adverb",
+        "adjective",
+        "conjunction",
+        "verb"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Provided (that)' joins two clauses expressing a condition, so it is a subordinating conjunction.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q35"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q20",
+      "question": "Which 'but' is a preposition?",
+      "options": [
+        "It is but right to admit our faults.",
+        "What can we do but sit and wait?",
+        "We tried hard, but did not succeed.",
+        "There is no one but likes him."
+      ],
+      "correctIndex": 1,
+      "explanation": "In (b), 'but' means 'except' (preposition). In (a) it is an adverb ('only'), in (c) a conjunction, in (d) a relative pronoun.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q36"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q21",
+      "question": "Identify the determiner in the following sentence: 'I have no news for you.'",
+      "options": [
+        "have",
+        "news",
+        "no",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'No' specifies quantity before the noun 'news', making it a determiner.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q37"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q22",
+      "question": "'A lost opportunity never returns.' Here 'lost' is a ___.",
+      "options": [
+        "gerund",
+        "participle",
+        "verbal noun",
+        "gerundial infinitive"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lost' is a past participle functioning as an adjective modifying 'opportunity'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q38"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q23",
+      "question": "'He ran with great speed.' The underlined part ('with great speed') of the sentence is a-",
+      "options": [
+        "noun phrase",
+        "adjective phrase",
+        "participle phrase",
+        "adverb phrase"
+      ],
+      "correctIndex": 3,
+      "explanation": "'With great speed' modifies the verb 'ran' (how he ran), so it is an adverb phrase.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q39"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q24",
+      "question": "Change the voice: 'Who is calling me?'",
+      "options": [
+        "By whom am I being called?",
+        "By whom am I called?",
+        "By whom I am called?",
+        "Whom am I called by?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Present continuous passive interrogative: By whom + am/is/are + subject + being + V3?",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q41"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q25",
+      "question": "He went to ___ hospital because he had ___ heart attack. Use article in the gap.",
+      "options": [
+        "no article, an",
+        "a, an",
+        "no article, a",
+        "the, no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "No article before 'hospital' when visited for medical treatment (primary purpose); 'a heart attack' takes 'a'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q42"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q26",
+      "question": "Complete the following sentence: \"Had I known you were waiting outside, I ___.\"",
+      "options": [
+        "had invited you to come in",
+        "would invite you to come in",
+        "would be inviting you to come in",
+        "would have invited you to come in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inverted 3rd conditional: Had + S + V3, S + would have + V3.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q43"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q27",
+      "question": "The warning of the authority falls on deaf ears. Here 'warning' does the function of-",
+      "options": [
+        "adverb",
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "correctIndex": 3,
+      "explanation": "Preceded by 'The' and followed by 'of', 'warning' functions as a noun (subject of 'falls').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q44"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q28",
+      "question": "Identify the correct passive form of the sentence below: 'Do you know them?'",
+      "options": [
+        "Are they known by you?",
+        "Are they known to you?",
+        "Are they known with you?",
+        "Would they be known by you?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Present simple passive of 'know' uses the preposition 'to' ('Are they known to you?').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q45"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q29",
+      "question": "'There was a small reception following the wedding.' The word 'following' in the sentence above is a/an-",
+      "options": [
+        "adjective",
+        "adverb",
+        "Preposition",
+        "noun"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Following' means 'after' before the noun phrase 'the wedding', so it is a preposition.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q46"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q30",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He refrained to take any drastic action",
+        "He refrained on taking any drastic action",
+        "He refrained in taking any drastic action",
+        "He refrained from taking any drastic action"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Refrain' always takes the preposition 'from' followed by a gerund (refrain from taking).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q47"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q31",
+      "question": "A retired officer lives next door. Here, the underlined word ('retired') is used as a/an:",
+      "options": [
+        "Gerund",
+        "adverb",
+        "preposition",
+        "participle"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Retired' is a past participle modifying the noun 'officer'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q48"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q32",
+      "question": "Fill in the gap with the right tense: When water ___ it turns into ice.",
+      "options": [
+        "will freeze",
+        "freezes",
+        "would freeze",
+        "froze"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scientific truths use the zero conditional (Simple Present + Simple Present).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q49"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q33",
+      "question": "Fill in the blank with the correct quantifier: I still have ___ money.",
+      "options": [
+        "a few",
+        "quite a few",
+        "many",
+        "a little"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Money' is a non-count noun, so it takes 'a little' (not a few / many).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q50"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q34",
+      "question": "Select the right compound structure of the sentence: \"Though he is poor, he is honest\".",
+      "options": [
+        "He is poor and honest",
+        "As he is poor, he is honest",
+        "He is poor but honest",
+        "Since he is poor, he is honest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Complex 'Though...' converts to a compound sentence using the coordinating conjunction 'but'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q51"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q35",
+      "question": "Reading is an excellent habit. Here, the underlined word ('Reading') is a-",
+      "options": [
+        "Verbal noun",
+        "Participle",
+        "Verb",
+        "Gerund"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Reading' is a verb+ing acting as the subject of the sentence, so it is a gerund.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q52"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q36",
+      "question": "'Strike while the iron is hot' is an example of-",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverbial clause",
+        "Subordinate clause"
+      ],
+      "correctIndex": 2,
+      "explanation": "'While the iron is hot' tells when to strike, making it an adverbial clause of time.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q54"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q37",
+      "question": "'Among' is a preposition that is used when ___ people are involved.",
+      "options": [
+        "two",
+        "more than two",
+        "two or more than two",
+        "four only"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Among' is used for more than two people/things.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q55"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q38",
+      "question": "Which one is the correct indirect narration? \"Why have you beaten my dog?\" he said to me.",
+      "options": [
+        "He demanded me why had I beaten his dog",
+        "He asked me why I have had beaten his dog",
+        "He enquired me why had I had beaten his dog",
+        "He demanded of me why I had beaten his dog"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indirect WH-question uses statement word order (why + subject + past perfect) and 'demand of someone'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q56"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q39",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "All of it depend on you.",
+        "All of it are depending on you.",
+        "All of it depends on you.",
+        "All of it are depended on you."
+      ],
+      "correctIndex": 2,
+      "explanation": "'All of it' refers to a singular uncountable 'it', so it takes the singular verb 'depends'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q57"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q40",
+      "question": "\"A rolling stone gathers no moss\" The complex form of the sentence is-",
+      "options": [
+        "Since a stone is rolling, it gathers no moss.",
+        "Though a stone rolls, it gathers no moss.",
+        "A stone what rolls gather no moss.",
+        "A stone that rolls gathers no moss."
+      ],
+      "correctIndex": 3,
+      "explanation": "Expand the participle 'rolling' into a relative clause: 'A stone that rolls gathers no moss.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q58"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q41",
+      "question": "The mother sat vigilantly beside the sick baby. Here 'vigilantly' is-",
+      "options": [
+        "a noun",
+        "an adverb",
+        "an adjective",
+        "none of three"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Vigilantly' modifies the verb 'sat' (how she sat), so it is an adverb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q59"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q42",
+      "question": "\"Who planted this tree here?\" The correct passive voice of this sentence is-",
+      "options": [
+        "By whom the tree was planted here?",
+        "Who the tree had been planted hereby?",
+        "The tree was planted by whom?",
+        "By whom had the tree been planted here?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Note: Strict passive of Simple Past is 'By whom was this tree planted here?'; among the given BCS options, (d) is the only one with proper inverted auxiliary order 'By whom + aux + subject + ...?'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q60"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q43",
+      "question": "Frailty the name is women. Here \"Frailty\" is-",
+      "options": [
+        "A noun",
+        "An adjective",
+        "An adverb",
+        "A verb"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Frailty' is an abstract noun (from 'frail').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q61"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q44",
+      "question": "Education is enlightening. Here 'enlightening' is-",
+      "options": [
+        "A gerund",
+        "A participle",
+        "An infinitive",
+        "A finite verb"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Enlightening' describes 'Education' as a participial adjective (present participle).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q62"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q45",
+      "question": "Choose the appropriate word in the blank of the following sentence: The family doesn't ___ going outing this season.",
+      "options": [
+        "in",
+        "on",
+        "like",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Like' is followed by a gerund ('doesn't like going...').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q63"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q46",
+      "question": "Fill in the blank with appropriate use of tense: I couldn't mend the computer myself, so I ___ at a shop.",
+      "options": [
+        "had it mended",
+        "had it mend",
+        "did it mend",
+        "had mended"
+      ],
+      "correctIndex": 0,
+      "explanation": "Passive causative structure: have + object (it) + past participle (mended).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q64"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q47",
+      "question": "He worked with all sincerity. The phrase 'with all sincerity' is-",
+      "options": [
+        "A noun phrase.",
+        "An adjective phrase.",
+        "An infinitive phrase.",
+        "An adverbial phrase."
+      ],
+      "correctIndex": 3,
+      "explanation": "'With all sincerity' modifies the verb 'worked' (manner), so it is an adverbial phrase.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q66"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q48",
+      "question": "This is the book I lost. Here 'I lost' is-",
+      "options": [
+        "A noun clause.",
+        "An adverbial clause.",
+        "An adjective clause.",
+        "None of the three."
+      ],
+      "correctIndex": 2,
+      "explanation": "'I lost' (= that I lost) modifies the noun 'book', so it is an adjective (relative) clause.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q67"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q49",
+      "question": "Teacher said, 'The earth ___ round the sun'.",
+      "options": [
+        "moves",
+        "moved",
+        "has moved",
+        "will be moving"
+      ],
+      "correctIndex": 0,
+      "explanation": "Universal truths always remain in the Simple Present tense ('moves').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q68"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q50",
+      "question": "This could have worked if I ___ been more cautious.",
+      "options": [
+        "had",
+        "have",
+        "might",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "3rd conditional: could have + V3 ... if + S + had + V3.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q69"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q51",
+      "question": "I have been living in Dhaka ___ 2000.",
+      "options": [
+        "since",
+        "from",
+        "after",
+        "till"
+      ],
+      "correctIndex": 0,
+      "explanation": "Present perfect continuous uses 'since' + starting point in time (since 2000).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q70"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q52",
+      "question": "Slow and steady ___ the race.",
+      "options": [
+        "win",
+        "wins",
+        "has won",
+        "won"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Slow and steady' expresses a single combined idea, so it takes the singular verb 'wins'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q71"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q53",
+      "question": "Identify the correct sentence?",
+      "options": [
+        "Yesterday, he has gone home",
+        "Yesterday, he did gone home",
+        "Yesterday, he had gone home",
+        "Yesterday, he went home"
+      ],
+      "correctIndex": 3,
+      "explanation": "Past time markers like 'yesterday' require the Simple Past tense ('went').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q72"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q54",
+      "question": "Credit Tk. 5000 ___ my account.",
+      "options": [
+        "in",
+        "with",
+        "against",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Banking preposition: credit an amount 'to' an account.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q73"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q55",
+      "question": "The correct passive form of \"You must shut these doors\" is-",
+      "options": [
+        "These must be shut doors",
+        "Shut the doors you must",
+        "Shut must be the doors",
+        "These doors must be shut"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modal passive: object + modal (must) + be + V3 (shut).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q74"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q56",
+      "question": "Which word is the determiner in the sentence \"Will it take much time?\"",
+      "options": [
+        "will",
+        "take",
+        "much",
+        "time"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Much' quantifies the non-count noun 'time', so it is a determiner.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q75"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q57",
+      "question": "\"He was a rather disagreeable man.\" Here the word disagreeable is a/an-",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Preposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Disagreeable' modifies the noun 'man', so it is an adjective.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q76"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q58",
+      "question": "This could have worked if I ___ been more far-sighted.",
+      "options": [
+        "had",
+        "might",
+        "have",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "3rd conditional: could have + V3 ... if + S + had + V3.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q77"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q59",
+      "question": "___ amazing song haunted me for a long time.",
+      "options": [
+        "These",
+        "Those",
+        "Thus",
+        "That"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Song' is singular, so it requires the singular demonstrative 'That'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q78"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q60",
+      "question": "I am in the process of collecting material for my story. The underlined word ('material') is a/an-",
+      "options": [
+        "Verb",
+        "Adverb",
+        "Adjective",
+        "Noun"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Material' is the object of the gerund 'collecting', functioning as a noun.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q79"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q61",
+      "question": "Fill in the blank of the following sentence with the right form of verb: If I ___ a king!",
+      "options": [
+        "shall be",
+        "am",
+        "was",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "Unreal wish/condition always uses 'were' for all subjects (If I were a king!).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q81"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q62",
+      "question": "Noureen will discuss the issue with Nasir ___ phone.",
+      "options": [
+        "in",
+        "over",
+        "by",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard idiom: discuss something 'over' the phone (or 'by phone' without article; BCS keys 'over').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q82"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q63",
+      "question": "Each of the sons followed ___ father's trade.",
+      "options": [
+        "their",
+        "her",
+        "his",
+        "whose"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Each' is singular and 'sons' is masculine, so the singular pronoun 'his' is required.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q83"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q64",
+      "question": "Subject-verb agreement refers to —",
+      "options": [
+        "person only",
+        "number, person and gender",
+        "number and person",
+        "number only"
+      ],
+      "correctIndex": 2,
+      "explanation": "In English, verbs agree with their subjects in number (singular/plural) and person (1st/2nd/3rd).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q84"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q65",
+      "question": "The error in the sentence, 'One of the recommendation made by the committee was accepted by the authorities' is-",
+      "options": [
+        "recommendation",
+        "was",
+        "accepted by",
+        "committee"
+      ],
+      "correctIndex": 0,
+      "explanation": "'One of the + plural noun' requires 'recommendations' (not singular 'recommendation').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q85"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q66",
+      "question": "We look forward ___ a response from you.",
+      "options": [
+        "to receiving",
+        "to receive",
+        "in receiving",
+        "for receiving"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Look forward to' ends in the preposition 'to', so it must be followed by a gerund ('to receiving').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q86"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q67",
+      "question": "Identify the incorrect word/phrase in the following sentence: 'Every' man or woman 'should' vote for the candidate of 'their' choice.",
+      "options": [
+        "Every",
+        "should",
+        "vote",
+        "their"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Every man or woman' is singular; formal BCS grammar requires 'his or her' instead of 'their'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q87"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q68",
+      "question": "Choose a suitable word/phrase to fill in the blanks of the given sentence: Travelers ___ their reservation well in advance if they want to visit the St. Martins island.",
+      "options": [
+        "had better to get",
+        "had to better get",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' is always followed by the base form of the verb ('had better get').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q88"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q69",
+      "question": "Choose the suitable word/phrase to fill the blanks: After food has been dried or canned ___ for later consumption.",
+      "options": [
+        "it should be stored",
+        "that it should be stored",
+        "should be stored",
+        "which should be stored"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the adverbial clause 'After food has been dried or canned', an independent main clause ('it should be stored') is required.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q89"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q70",
+      "question": "They suffered much ___ tornado had hit their village.",
+      "options": [
+        "until",
+        "since",
+        "as if",
+        "let alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple Past + 'since' + Past Perfect ('suffered much since tornado had hit').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q90"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q71",
+      "question": "Rishan walks as if he ___ lame.",
+      "options": [
+        "is",
+        "had been",
+        "has",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "After 'as if' with a present tense main verb ('walks'), unreal conditions take 'were'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q91"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q72",
+      "question": "One of the four sentences given in each question is grammatically wrong. That alternative is your answer:-",
+      "options": [
+        "Neither you nor I am in a sound position.",
+        "Laziness is detrimental for success",
+        "He begged the favor of my granting him leave",
+        "Your action is not in conformity with the law"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Detrimental' takes the preposition 'to' (detrimental to success), not 'for'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q92"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q73",
+      "question": "I know him. (Make it passive)",
+      "options": [
+        "He is known by me",
+        "He was known to me",
+        "He has been known by me",
+        "He is known to me"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Know' takes the preposition 'to' in passive voice: 'He is known to me.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q94"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q74",
+      "question": "A lion may be helped even by a little mouse. (Active form)",
+      "options": [
+        "A little mouse may even help a lion",
+        "Even a little mouse may help a lion",
+        "A little mouse can even help a lion",
+        "Even a little mouse ought to help a lion"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Even' modifies 'a little mouse', so active voice is 'Even a little mouse may help a lion.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q95"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q75",
+      "question": "I have not heard from him ___.",
+      "options": [
+        "long since",
+        "for a long time",
+        "since long",
+        "for long"
+      ],
+      "correctIndex": 1,
+      "explanation": "Present perfect negative takes 'for a long time' (standard English; note PDF underlined 'since long', which is non-standard — 'for a long time' is the standard BCS/TOEFL answer).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q96"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q76",
+      "question": "Honey is ___ sweet.",
+      "options": [
+        "very",
+        "too much",
+        "much too",
+        "excessive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Positive adjectives ('sweet') are modified by 'very'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q97"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q77",
+      "question": "What kind of noun is \"Girl\"?",
+      "options": [
+        "Proper",
+        "Collective",
+        "Common",
+        "Material"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Girl' refers to any member of a class, so it is a Common noun.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q98"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q78",
+      "question": "He said that he ___ be unable to come.",
+      "options": [
+        "will",
+        "shall",
+        "should",
+        "would"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sequence of tenses: reporting verb in past ('said') shifts 'will' to 'would'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q99"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q79",
+      "question": "Neither Rini nor Simi ___ qualified for the job.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "With 'neither...nor', the verb agrees with the nearer subject ('Simi' -> singular 'is').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q100"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q80",
+      "question": "He said that he ___ the previous day.",
+      "options": [
+        "has come",
+        "had come",
+        "come",
+        "arrived"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indirect speech of past simple ('came yesterday') becomes Past Perfect ('had come the previous day').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q101"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q81",
+      "question": "He watched the boat ___ down the river.",
+      "options": [
+        "to float",
+        "floating",
+        "was floating",
+        "had floated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Verbs of perception ('watch', 'see', 'hear') take object + bare infinitive or present participle ('floating').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q102"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q82",
+      "question": "Dhaka is becoming one of the ___ cities in Asia.",
+      "options": [
+        "more busy",
+        "busy",
+        "busiest",
+        "most busiest"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One of the + superlative + plural noun' -> 'busiest'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q103"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q83",
+      "question": "He had written the book before he ___.",
+      "options": [
+        "retired",
+        "had retired",
+        "has retired",
+        "will be retired"
+      ],
+      "correctIndex": 0,
+      "explanation": "Past Perfect + 'before' + Simple Past ('had written ... before he retired').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q104"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q84",
+      "question": "The prices of the rice are ___.",
+      "options": [
+        "raising",
+        "risen",
+        "rising",
+        "raised"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Rise' is intransitive (prices are rising); 'raise' requires a direct object.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q105"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q85",
+      "question": "Many prefer donating money ___ distributing clothes.",
+      "options": [
+        "than",
+        "but",
+        "to",
+        "without"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Prefer + gerund + to + gerund' (never 'than').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q106"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q86",
+      "question": "Julia has been ill ___ three months.",
+      "options": [
+        "since",
+        "about",
+        "in",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duration of time ('three months') takes 'for'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q107"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q87",
+      "question": "New program will be ___ next in Bangladesh television.",
+      "options": [
+        "telecast",
+        "published",
+        "telecasted",
+        "broadcasted"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Telecast' has identical past & past participle forms ('telecast', never 'telecasted').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q109"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q88",
+      "question": "Which sentence is correct?",
+      "options": [
+        "This is an unique case.",
+        "This is a unique case.",
+        "This is a very unique case.",
+        "This is the most unique case."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Unique' begins with a /ju:/ consonant sound, so it takes 'a', and being absolute it takes no 'very/most'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q110"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q89",
+      "question": "He ___ consciousness as a result of his head hitting the car's dashboard.",
+      "options": [
+        "failed",
+        "broke",
+        "lost",
+        "passed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Standard collocation: 'lose consciousness' -> 'lost consciousness'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q111"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q90",
+      "question": "Only after I ___ home, did I remember my doctor's appointment.",
+      "options": [
+        "going",
+        "go",
+        "went",
+        "gone"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past tense consistency with 'did I remember' requires Simple Past 'went'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q112"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q91",
+      "question": "Identify the imperative sentence.",
+      "options": [
+        "I shall go to college.",
+        "Motin is singing a song.",
+        "Stand up.",
+        "It has been raining since morning."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Stand up.' is a command (imperative sentence).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q113"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q92",
+      "question": "I took a map with me, as I didn't want to ___ my way on the journey.",
+      "options": [
+        "loose",
+        "lose",
+        "lost",
+        "loss"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lose' (verb) means to misplace/fail to keep; 'loose' is an adjective.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q114"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q93",
+      "question": "What would have happened if ___?",
+      "options": [
+        "the bridge is broken",
+        "the bridge would break",
+        "the bridge had broken",
+        "the bridge has been broken"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional: would have + V3 ... if + Past Perfect ('had broken').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q115"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q94",
+      "question": "Give the correct Passive form of \"My teacher embodies all the good qualities.\"",
+      "options": [
+        "All the good qualities are embodied on my teacher",
+        "All the good qualities are embodied by my teacher",
+        "All the good qualities are embodied in my teacher",
+        "All the good qualities are embodied to my teacher"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Embodied' takes the preposition 'in' in passive voice.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q116"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q95",
+      "question": "Choose the correct indirect speech- She asked me \"Are you happy in your new job?\"",
+      "options": [
+        "She asked me if I was happy in my new job",
+        "She asked me if I have been happy in my new job",
+        "She asked me whether I am happy in my new job",
+        "She asked me if I had been happy in my new job"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yes/No question in present simple ('Are you...') shifts to 'if + subject + past simple' ('if I was happy').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q117"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q96",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "Why have you done this?",
+        "Why you had done this?",
+        "Why you have done this?",
+        "Why did you done this?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct WH-questions invert auxiliary and subject: 'Why have you done this?'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q118"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q97",
+      "question": "Fill in the blank with the appropriate preposition: We have to go ___ five minutes.",
+      "options": [
+        "in",
+        "for",
+        "to",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'In five minutes' means at the end of five minutes from now (note: BCS also tests 'in' for future duration).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q119"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q98",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Every body have gone there.",
+        "Every body are gone there.",
+        "Every body has gone there.",
+        "Every body has went there."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Everybody' is always singular, so it takes 'has gone'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q120"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q99",
+      "question": "Fill in the blank with the right option: I am looking forward ___ you.",
+      "options": [
+        "to seeing",
+        "seeing",
+        "to see",
+        "to have seen"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Look forward to' + gerund ('to seeing').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q121"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q100",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I have looked for a good doctor before I met you.",
+        "I had looked for a good doctor before I met you.",
+        "I looked for a good doctor before I met you.",
+        "I am looking for a good doctor before meeting you."
+      ],
+      "correctIndex": 1,
+      "explanation": "Past Perfect ('had looked') + before + Simple Past ('met').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q123"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q101",
+      "question": "Select the right word: He runs fast lest he ___ miss the train.",
+      "options": [
+        "can",
+        "should",
+        "could",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lest' is always followed by 'subject + should/might + base verb'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q124"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q102",
+      "question": "The Arabian Nights ___ still a great favourite.",
+      "options": [
+        "has",
+        "is",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "explanation": "Book titles are always singular ('The Arabian Nights is...').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q125"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q103",
+      "question": "Select the correct sentence:",
+      "options": [
+        "The man was tall who stole my bag.",
+        "The man stole my bag who was tall.",
+        "The man who stole my bag was tall.",
+        "The man was tall who is stealing tall my bag."
+      ],
+      "correctIndex": 2,
+      "explanation": "A relative clause ('who stole my bag') must immediately follow its antecedent ('The man').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q126"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q104",
+      "question": "Complete the sentence with the correct verb form: Neela ___ her hand when she was cooking dinner.",
+      "options": [
+        "is burning",
+        "burnt",
+        "will burn",
+        "was burning"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sudden past action ('burnt') interrupting an ongoing past action ('was cooking') takes Simple Past.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q127"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q105",
+      "question": "Identify the correct passive form of: He is going to open a shop.",
+      "options": [
+        "He is being gone to open a shop",
+        "A shop is being gone opened by him",
+        "A shop will be opened by him",
+        "A shop is going to be opened by him"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Be going to + V1' passive -> 'be going to be + V3' ('is going to be opened').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q128"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q106",
+      "question": "Fill in the blank with the correct phrase: He ___ arrested if he had tried to leave the country.",
+      "options": [
+        "would",
+        "could be",
+        "would have been",
+        "must be"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional passive: 'would have been + V3' + if + Past Perfect.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q129"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q107",
+      "question": "Choose the right word to fill the blank: Since his retirement, Mr. Chowdhury, who was ___ a teacher, has written four novels.",
+      "options": [
+        "usually",
+        "presently",
+        "already",
+        "formerly"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Formerly' means 'previously / in the past'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q130"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q108",
+      "question": "Choose the right word to fill the blank: I should appreciate it if you could complete this work ___ Thursday.",
+      "options": [
+        "till",
+        "until",
+        "up to",
+        "by"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deadlines ('no later than Thursday') use 'by'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q131"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q109",
+      "question": "Choose the right word to fill the blank: It will be your task to make sure the ___ of traffic is maintained without interruption.",
+      "options": [
+        "circulation",
+        "flow",
+        "current",
+        "procession"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard collocation: 'flow of traffic'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q132"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q110",
+      "question": "As the sun ___, I decided to go out.",
+      "options": [
+        "has shone",
+        "shines",
+        "was shining",
+        "shine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Background ongoing past action ('was shining') + Simple Past ('decided').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q133"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q111",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "over",
+        "in between",
+        "among",
+        "between"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'between' for two persons.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q134"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q112",
+      "question": "He gave up ___ football when he got married.",
+      "options": [
+        "of playing",
+        "playing",
+        "to play",
+        "play"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give up' is a phrasal verb followed by a gerund ('playing').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q136"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q113",
+      "question": "He has been ill ___ Friday last.",
+      "options": [
+        "from",
+        "on",
+        "in",
+        "since"
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect + point of time ('Friday last') takes 'since'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q137"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q114",
+      "question": "Many students will now be starting to ___ about their exams result.",
+      "options": [
+        "worry",
+        "reflect",
+        "inquire",
+        "comment"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Worry about' is the natural collocation for exam results.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q138"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q115",
+      "question": "She told me his name after he ___.",
+      "options": [
+        "left",
+        "had left",
+        "has been left",
+        "has been leaving"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple Past + 'after' + Past Perfect ('told ... after he had left').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q139"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q116",
+      "question": "He advised me ___ smoking.",
+      "options": [
+        "giving up",
+        "to give up",
+        "in giving up",
+        "from giving up"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Advise + object + to-infinitive' ('advised me to give up').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q140"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q117",
+      "question": "The day of my sister's marriage is drawing (near). The bracketed word is a/an-",
+      "options": [
+        "adjective",
+        "verb",
+        "preposition",
+        "adverb"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Near' modifies the verb 'is drawing' (where/how close), so it is an adverb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q142"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q118",
+      "question": "Which of the following sentences is the correct one?",
+      "options": [
+        "My father was in hospital during six weeks in summer.",
+        "In summer during six weeks my father was in hospital.",
+        "My father was in a hospital during six weeks in summer",
+        "My father was in hospital for six weeks during the summer."
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'for' + duration ('for six weeks') and 'during' + named period ('during the summer').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q143"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q119",
+      "question": "\"I ___ remember the holiday I spent in your home\", she said.",
+      "options": [
+        "ever",
+        "hardly",
+        "usually",
+        "always"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Always remember' is the natural idiomatic collocation.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q144"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q120",
+      "question": "Shaheen would never have taken the job if ___ what great demand it would make on his time.",
+      "options": [
+        "he knew",
+        "he had been knowing",
+        "he had known",
+        "he was knowing"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional: would have + V3 ... if + Past Perfect ('he had known').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q145"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q121",
+      "question": "She has ___ her hair a beautiful shade of brown.",
+      "options": [
+        "colored",
+        "given",
+        "dried",
+        "dyed"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Dye' is the standard verb for coloring hair ('dyed her hair').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q146"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q122",
+      "question": "There are ___ dangerous drivers.",
+      "options": [
+        "a very lot of",
+        "a very much of",
+        "a lot of",
+        "very much of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A lot of' works with plural count nouns ('dangerous drivers').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q147"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q123",
+      "question": "I have read the book ___ you lent me.",
+      "options": [
+        "that",
+        "whom",
+        "whose",
+        "what"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relative pronoun for things ('the book') -> 'that' or 'which'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q148"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q124",
+      "question": "Tell me ___ that.",
+      "options": [
+        "whom told you",
+        "that told you",
+        "who told you",
+        "told you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subject of the embedded noun clause ('who told you') requires nominative 'who'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q149"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q125",
+      "question": "I am looking for someone who ___ play the piano.",
+      "options": [
+        "able to",
+        "can be able",
+        "is able",
+        "can"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modal 'can' + base verb ('can play'). 'Able to' lacks 'is'; 'is able' lacks 'to'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q151"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q126",
+      "question": "Don't make a noise while your father ___.",
+      "options": [
+        "is sleeping",
+        "has slept",
+        "asleep",
+        "had slept"
+      ],
+      "correctIndex": 0,
+      "explanation": "An ongoing present action after 'while' takes Present Continuous ('is sleeping').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q152"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q127",
+      "question": "As the sun ___, I decided to go out.",
+      "options": [
+        "shines",
+        "has shone",
+        "shine",
+        "was shining"
+      ],
+      "correctIndex": 3,
+      "explanation": "Background ongoing past action ('was shining') with Simple Past ('decided').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q153"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q128",
+      "question": "He gave up ___ football when he got married.",
+      "options": [
+        "to play",
+        "playing",
+        "play",
+        "of playing"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give up' + gerund ('playing').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q154"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q129",
+      "question": "I have ___ interest in the matter.",
+      "options": [
+        "not",
+        "any",
+        "none",
+        "no"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use the determiner 'no' directly before a noun ('no interest').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q155"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q130",
+      "question": "Just now he ___ his dinner but he says he'll see you when he's finished.",
+      "options": [
+        "is having",
+        "has had",
+        "was having",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Just now' with Present Perfect ('has had') is the standard BCS answer here (note: 'is having' also fits 'when he's finished', but BCS 24th officially keyed 'has had').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q156"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q131",
+      "question": "\"I'll have a cup of tea,\" my father said, \"because I am not hungry.\" Which of the following sentences is the correct indirect speech?",
+      "options": [
+        "My father said that he will have a cup of tea because he wasn't hungry.",
+        "My father said that he would have had a cup of tea because he wasn't hungry.",
+        "My father said that he would have a cup of tea because he wasn't hungry.",
+        "My father said that he had a cup of tea because he wasn't hungry."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Will' -> 'would' and 'am not' -> 'wasn't' in indirect speech.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q157"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q132",
+      "question": "Complete the following sentence: If I had known you were coming ___.",
+      "options": [
+        "I would go to the station",
+        "I had gone to the station",
+        "I would be going to the station",
+        "I would have gone to the station"
+      ],
+      "correctIndex": 3,
+      "explanation": "3rd conditional: If + Past Perfect, S + would have + V3.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q158"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q133",
+      "question": "Choose the correct option: Even as harvesting was going on-",
+      "options": [
+        "The rainy season began",
+        "The rainy season was began",
+        "The rainy season had began",
+        "The rainy season begins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ongoing past action ('was going on') paired with Simple Past ('began').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q159"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q134",
+      "question": "Choose the correct tense-",
+      "options": [
+        "Javed was so exhausted that he lain down for a sleep",
+        "Javed was so exhausted that he had lain down for a sleep",
+        "Javed was so exhausted that he was lying down for a sleep",
+        "Javed was so exhausted that he will lay down for a sleep"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only (c) uses a grammatically valid verb form of 'lie' ('was lying down'); 'lain' needs an auxiliary, 'lay' is transitive.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q160"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q135",
+      "question": "One should be careful about ___ duty.",
+      "options": [
+        "his",
+        "her",
+        "one's",
+        "the"
+      ],
+      "correctIndex": 2,
+      "explanation": "The possessive form of the indefinite pronoun 'one' is always 'one's'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q161"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q136",
+      "question": "Three-fourths of the work ___ finished.",
+      "options": [
+        "have been",
+        "had",
+        "has been",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fractions agree with the noun after 'of': 'work' is non-count singular -> 'has been'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q162"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q137",
+      "question": "We waited until the plane ___.",
+      "options": [
+        "did not take off",
+        "took off",
+        "had not taken off",
+        "had taken off"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Until' is already negative in sense (no 'not'), and pairs with Simple Past ('took off').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q163"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q138",
+      "question": "Complete the sentence: Trees have ___ off their leaves.",
+      "options": [
+        "thrown",
+        "fallen",
+        "cast",
+        "put"
+      ],
+      "correctIndex": 2,
+      "explanation": "Idiom: 'cast off' (= shed) leaves.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q165"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q139",
+      "question": "The path ___ paved, so we were able to walk through the path.",
+      "options": [
+        "was",
+        "had been",
+        "has been",
+        "being"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action completed before another past event ('were able') uses Past Perfect passive ('had been paved').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q166"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q140",
+      "question": "The children studied in a classroom ___ windows were never opened.",
+      "options": [
+        "that",
+        "which",
+        "where",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Possessive relative pronoun for things/people -> 'whose windows'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q167"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q141",
+      "question": "The Parthenon is said ___ erected in the Age of Pericles.",
+      "options": [
+        "to have become",
+        "to have begun",
+        "to have been",
+        "to have had begun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Passive perfect infinitive for a past event: 'is said to have been erected'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q168"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q142",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "among",
+        "between",
+        "in between",
+        "over"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'between' for two persons.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q169"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q143",
+      "question": "As they waited Rahim argued against war ___.",
+      "options": [
+        "while his brother discusses the effects of pollution",
+        "while his brother discussed the effects of pollution",
+        "while his brother was discussing the effects of pollution",
+        "while his brother had discussed the effects of pollution"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parallel simultaneous past action after 'while' uses Past Continuous ('was discussing').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q170"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q144",
+      "question": "A reward has been announced for the employees who ___ hard.",
+      "options": [
+        "have worked",
+        "has worked",
+        "will be work",
+        "have had worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "Antecedent 'employees' is plural -> 'have worked'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q171"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q145",
+      "question": "To ___ the arrival of Spring, Bangladesh Television ___ a special function.",
+      "options": [
+        "commemorate; launched",
+        "announce; telecast",
+        "celebrate; organized",
+        "welcome; sanctions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Natural collocation: 'celebrate the arrival of Spring' and 'organized a special function'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q172"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q146",
+      "question": "The passive form of the sentence \"Some children were helping the wounded man\"-",
+      "options": [
+        "The wounded man was helped by some children",
+        "The wounded man was helping some children",
+        "The wounded man was being helped by some children",
+        "The wounded man was to be helped by some children"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past continuous passive: was/were + being + V3 ('was being helped').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q173"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q147",
+      "question": "Choose the one word or phrase that best completes the sentence: ___ glass is, for all practical purposes, a solid, its molecular structure is that of a liquid.",
+      "options": [
+        "If",
+        "Because",
+        "Since",
+        "Although"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contrast between 'a solid' and 'structure of a liquid' requires 'Although'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q174"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q148",
+      "question": "The intensive search was conducted by the detectives to locate those criminals who ___.",
+      "options": [
+        "have had escaped",
+        "had escaped",
+        "are escaping",
+        "have been escaping"
+      ],
+      "correctIndex": 1,
+      "explanation": "Earlier past action before 'was conducted' takes Past Perfect ('had escaped').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q175"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q149",
+      "question": "If ruby is heated it ___ temporarily lose its colour.",
+      "options": [
+        "would",
+        "will",
+        "does",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "1st conditional: If + Simple Present ('is heated'), S + will + base verb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q176"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q150",
+      "question": "Travelers ___ their reservations well in advance if they want to fly during the Eid holidays.",
+      "options": [
+        "had better to get",
+        "had to get better",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' + base verb ('had better get').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q178"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q151",
+      "question": "Price for bicycles can run ___ Tk. 2,000.",
+      "options": [
+        "as high as",
+        "so high as",
+        "as high to",
+        "as high for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Affirmative equal/upper-limit comparison uses 'as high as'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q179"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q152",
+      "question": "Choose the word or phrase that best fills the blank space: If a ruby is heated it ___ temporarily lose its color.",
+      "options": [
+        "has",
+        "would",
+        "will",
+        "does"
+      ],
+      "correctIndex": 2,
+      "explanation": "1st conditional: If + Simple Present, S + will + base verb.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q180"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q153",
+      "question": "Travelers ___ their reservations well in advance if they want to fly during the Eid holidays.",
+      "options": [
+        "had better to get",
+        "had to get better",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' + base verb ('had better get').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q181"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q154",
+      "question": "A seventeen year old is not ___ to vote in an election.",
+      "options": [
+        "old enough",
+        "as old enough",
+        "enough old",
+        "enough old as"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Enough' always follows an adjective ('old enough').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q182"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q155",
+      "question": "The best passive form of the sentence: 'We don't like idle people'-",
+      "options": [
+        "We are not liked by idle people",
+        "Idle people are not like us",
+        "Idle people are not liked by us",
+        "Idle people are not of our liking"
+      ],
+      "correctIndex": 2,
+      "explanation": "Simple present negative passive: 'Idle people are not liked by us.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q183"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q156",
+      "question": "The correct sentence of the following:",
+      "options": [
+        "The Nile is longest river in Africa",
+        "The Nile is longest river in the Africa",
+        "Nile is longest river in Africa",
+        "The Nile is the longest river in Africa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'the' before river names ('The Nile') and superlatives ('the longest'), but no article before continents ('Africa').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q184"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q157",
+      "question": "The sentence with correct punctuation-",
+      "options": [
+        "Maria my student, is on leave today",
+        "Maria my student is on leave today",
+        "Maria, my student, is on leave today",
+        "Maria my student is, on leave today"
+      ],
+      "correctIndex": 2,
+      "explanation": "Non-restrictive appositive ('my student') must be enclosed by two commas.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q185"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q158",
+      "question": "The correct sentence of the following-",
+      "options": [
+        "A new cabinet has been sworn in Dhaka",
+        "A new cabinet has been sworn a Dhaka",
+        "A new cabinet has been sworn by in Dhaka",
+        "A new cabinet has sworn in Dhaka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Idiom: 'swear in' (passive: 'has been sworn in'). Note: strictly 'sworn in in Dhaka', BCS keyed (a).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q186"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q159",
+      "question": "The correct passive of \"Sheila was writing a letter\" is-",
+      "options": [
+        "A letter was written by Sheila",
+        "A letter was being writing by Sheila",
+        "A letter was being written by Sheila",
+        "A letter was been written by Sheila"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past continuous passive: was + being + V3 ('was being written').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q187"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q160",
+      "question": "Which of the following sentence is correct?",
+      "options": [
+        "One of my friends are a lawyer",
+        "One of my friends is a lawyer",
+        "One of my friend is a lawyer",
+        "One of my friends are lawyers"
+      ],
+      "correctIndex": 1,
+      "explanation": "'One of + plural noun' takes a singular verb ('is a lawyer').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q188"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q161",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "Why you have done this?",
+        "Why did you have done this?",
+        "Why have you done this?",
+        "Why you had done this?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Direct WH-question requires auxiliary before subject: 'Why have you done this?'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q190"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q162",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "I forbade him from going",
+        "I forbade him to go",
+        "I forbade him going",
+        "I forbade him not to go"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Forbid + object + to-infinitive' ('forbade him to go') is standard; note PDF underlined (a), while modern grammar prefers (b). Both are widely tested in BCS — remember 'forbid + object + to-infinitive' (never 'not to go').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q191"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q163",
+      "question": "My uncle has three sons, ___ work in the same office. Which of the following is the best form of pronoun in the above sentence?",
+      "options": [
+        "all of them",
+        "who all",
+        "they all",
+        "all of whom"
+      ],
+      "correctIndex": 3,
+      "explanation": "After a comma joining two clauses, a relative pronoun is needed: 'all of whom' (not 'all of them', which causes a comma splice).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q192"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q164",
+      "question": "Are you doing anything special ___ the weekend?",
+      "options": [
+        "in",
+        "for",
+        "on",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "British/BCS standard preposition: 'at the weekend'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q193"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q165",
+      "question": "People always remember patriots. Which of the following is the best passive form of the above sentence?",
+      "options": [
+        "The patriots will always be remembered by people",
+        "The patriots are always being remembered",
+        "People are always remembered by the patriots",
+        "The patriots are always remembered by the people"
+      ],
+      "correctIndex": 3,
+      "explanation": "Simple present passive: 'The patriots are always remembered (by the people).'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q194"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q166",
+      "question": "Which of the following is a correct sentence?",
+      "options": [
+        "He was too clever not to miss the point",
+        "He was so clever to miss the point",
+        "He was too clever to miss the point",
+        "He was too clever to grasp the point"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Too + adjective + to + V1' carries a negative meaning ('too clever to miss the point' = so clever that he didn't miss it).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q195"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q167",
+      "question": "The walls of our house have been painted ___ green.",
+      "options": [
+        "by",
+        "in",
+        "with",
+        "no preposition"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Paint + object + color' takes no preposition ('painted green').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q196"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q168",
+      "question": "How many eggs have your hens ___ this month?",
+      "options": [
+        "lain",
+        "laid",
+        "lay",
+        "lied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transitive 'lay' (to produce eggs / place) has past participle 'laid' (lay – laid – laid).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q197"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q169",
+      "question": "Can you tell me where ___?",
+      "options": [
+        "Does Mr. Ali live",
+        "Mr. Ali doesn't live",
+        "Mr. Ali lives",
+        "Lives Mr. Ali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Embedded question uses statement word order: 'where Mr. Ali lives'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q198"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q170",
+      "question": "We (not have) a holiday since the beginning of the year. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "did not have",
+        "have not had",
+        "are not having",
+        "had not had"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Since + starting point' requires Present Perfect ('have not had').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q199"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q171",
+      "question": "If I were you, I (handle) the situation more carefully. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "would handle",
+        "will handle",
+        "handled",
+        "would have handled"
+      ],
+      "correctIndex": 0,
+      "explanation": "2nd conditional: If + were, S + would + base verb ('would handle').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q200"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q172",
+      "question": "It's time (you, realize) your mistakes. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "you realized",
+        "that you realize",
+        "you would realize",
+        "you have realized"
+      ],
+      "correctIndex": 0,
+      "explanation": "'It's time / It's high time + subject + Simple Past' ('you realized').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q201"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q173",
+      "question": "We have recently entered ___ an agreement with Inland co-operative society. Which of the following fits best in the blank space?",
+      "options": [
+        "no preposition",
+        "upon",
+        "in",
+        "into"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enter into' is used for agreements, contracts, and discussions.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q203"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q174",
+      "question": "The boy from the village said, \"I ___ starve than beg.\"",
+      "options": [
+        "better",
+        "rather",
+        "would rather",
+        "would better"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Would rather + V1 + than + V1' expresses preference.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q204"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q175",
+      "question": "What is the noun of the word 'Waste'?",
+      "options": [
+        "Waste",
+        "Wasting",
+        "Wastage",
+        "Wasteful"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Wastage' is the derived noun form (alongside 'waste' itself; BCS keys 'Wastage').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q205"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q176",
+      "question": "What is the adjective of the word 'Heart'?",
+      "options": [
+        "Heart",
+        "Hearten",
+        "Heartening",
+        "Heartful"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Heartening' (encouraging) is an adjective derived from 'heart'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q206"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q177",
+      "question": "What is the verb of the word 'shortly'?",
+      "options": [
+        "Short",
+        "Shorter",
+        "Shorten",
+        "Shortness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Suffix '-en' forms the verb 'shorten'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q207"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q178",
+      "question": "Who, which, what are:",
+      "options": [
+        "Demonstrative pronoun",
+        "Relative pronoun",
+        "Reflexive pronoun",
+        "Indefinite pronoun"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Who', 'which', and 'what' function as relative (and interrogative) pronouns.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q208"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q179",
+      "question": "Fill in the blanks: What is the time ___ your watch?",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Standard idiom: 'by your watch'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q209"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q180",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Let he and you be witnesses.",
+        "Let you and him be witnesses.",
+        "Let you and he be witnesses.",
+        "Let you and he be witness."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Let' takes objective pronouns ('you and him') and plural complement ('witnesses').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q210"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q181",
+      "question": "He has been ill ___ Friday last.",
+      "options": [
+        "from",
+        "on",
+        "in",
+        "since"
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect + point in time takes 'since' (note: PDF had a red-underline typo on 'on'; 'since' is correct, matching Q137).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q211"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q182",
+      "question": "May Allah help you. What kind of sentence is this?",
+      "options": [
+        "Assertive",
+        "Imperative",
+        "Optative",
+        "Exclamatory"
+      ],
+      "correctIndex": 2,
+      "explanation": "A sentence expressing a wish or prayer ('May...') is an Optative sentence.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q212"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q183",
+      "question": "A rolling stone gathers no moss. What is 'rolling'?",
+      "options": [
+        "Gerund",
+        "Participle",
+        "Verbal noun",
+        "Adjective"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Rolling' is a present participle acting as an adjective modifying 'stone' (note: BCS 11th keyed Participle; both Participle & Adjective describe its role).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q213"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q184",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "He was hunged for murder",
+        "He has been hunged for murder",
+        "He was hanged for murder",
+        "He had been hunged for murder"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Hang' meaning execution has past/participle 'hanged' (for objects/pictures, 'hung').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q214"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q185",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "The rich is not always happy",
+        "Rich is not always happy",
+        "The rich is not happy always",
+        "The rich are not always happy"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The + adjective' ('The rich') refers to a plural class of people and takes a plural verb ('are').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q215"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q186",
+      "question": "Choose the correct alternative to complete the sentence: \"He ___ to see us if he had been able to.\"",
+      "options": [
+        "would come",
+        "would have come",
+        "may have come",
+        "had attack"
+      ],
+      "correctIndex": 1,
+      "explanation": "3rd conditional: 'would have come' + if + Past Perfect ('had been able to').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q216"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q187",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "A few of the three boys got a prize",
+        "Each of the three boys got a prize",
+        "Every of the three boys got a prize",
+        "All of the three boys got a prize"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Each of the + plural noun' is grammatically correct ('Every of' is always wrong).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q218"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q188",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The man that said that was a fool",
+        "The man who said that was a fool.",
+        "The man that said that was a fool.",
+        "The man which said that was a fool."
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'who' for people ('The man who said that was a fool.').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q219"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q189",
+      "question": "Choose the correct answer: \"How long did you wait?\"",
+      "options": [
+        "Till lunch time",
+        "Till he came",
+        "Until six o'clock",
+        "Since this morning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Past tense question ('did you wait') pairs naturally with past clause 'Till he came'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q220"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q190",
+      "question": "What kind of noun is \"Cattle\"?",
+      "options": [
+        "Proper",
+        "Collective",
+        "Common",
+        "Material"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cattle' is a Collective noun (always plural in verb agreement).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q221"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q191",
+      "question": "Which of the following sentences is the correct one?",
+      "options": [
+        "Paper is made of wood",
+        "Paper is made by wood",
+        "Paper is made from wood",
+        "Paper is made on wood"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'made from' when the raw material undergoes a chemical/physical transformation (wood -> paper).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q222"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q192",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The train is running in time.",
+        "The train is running on time.",
+        "The train is running with time.",
+        "The train is running to time."
+      ],
+      "correctIndex": 1,
+      "explanation": "'On time' = punctual / according to schedule; 'in time' = early enough.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q223"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q193",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "She had faith in and hopes for the future",
+        "She had faith in and hopes for he future",
+        "She had faith in and hopes in the future",
+        "She had faith in and hopes in future"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each noun keeps its own required preposition: 'faith in' and 'hopes for'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q224"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q194",
+      "question": "Which of the following sentence is a correct proverb?",
+      "options": [
+        "Fools rush in where angels fear to tread",
+        "Fools rush in were an angels fears to tread",
+        "A fool rushes in where an angels fear to tread",
+        "Fools rush in where the angels fear to tread"
+      ],
+      "correctIndex": 0,
+      "explanation": "Famous proverb (Alexander Pope): 'Fools rush in where angels fear to tread.'",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q225"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q195",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The matter was informed to the police.",
+        "The matter has informed to the police.",
+        "The police was informed of the matter.",
+        "The police were informed of the matter."
+      ],
+      "correctIndex": 3,
+      "explanation": "'Police' is always plural ('were') and 'inform' takes 'of' ('informed of the matter').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q226"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q196",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "The girl burst out tears.",
+        "The girl burst into tears.",
+        "The girl burst with tears.",
+        "The girl bursted out tears."
+      ],
+      "correctIndex": 1,
+      "explanation": "Idiom: 'burst into tears' (crying), 'burst out laughing'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q227"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q197",
+      "question": "Which one is a correct sentence?",
+      "options": [
+        "The doctor found my pulse.",
+        "The doctor took my pulse.",
+        "The doctor examined my pulse.",
+        "The doctor saw my pulse."
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard collocation is 'take someone's pulse' / 'feel someone's pulse' (note: BCS 10th/11th also keyed 'examined/felt'; 'took my pulse' is standard idiomatic English).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q228"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q198",
+      "question": "Choose the wrong sentence:",
+      "options": [
+        "He was always arguing with his brother.",
+        "His failure resulted for lack of attention.",
+        "When will you write to him about your plan?",
+        "Who was the boy you were all laughing at?"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Result' takes 'from' (cause) or 'in' (effect), never 'resulted for'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q230"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q199",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "Rahim ate almost the whole fish",
+        "Rahim almost ate the whole fish",
+        "Almost Rahim ate the whole fish",
+        "Rahim ate the whole fish almost"
+      ],
+      "correctIndex": 0,
+      "explanation": "Place the modifier 'almost' right before what it modifies ('almost the whole fish').",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q231"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q200",
+      "question": "All of the people at the NAME conference are ___.",
+      "options": [
+        "Mathematic teachers",
+        "Mathematics teachers",
+        "Mathematics teacher",
+        "Mathematic's teachers"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Mathematics' always ends in -s, and 'All of the people ... are' requires plural 'teachers'.",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q232"
+    },
+    {
+      "id": "english-bcs-prev-grammar-q201",
+      "question": "Which one is a correct sentence?",
+      "options": [
+        "paper is made of wood",
+        "paper is made from wood",
+        "paper is made by wood",
+        "paper is made on wood"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'made from' when the original material changes form (wood -> paper).",
+      "examTaker": "BPSC",
+      "topic": "BCS Grammar (10th–45th)",
+      "sourceTag": "10th–45th BCS • Q233"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "bcs-prev-fc1",
+      "front": "Passive prepositions: know, embody, inform",
+      "back": "known TO, embodied IN, informed OF (e.g., He is known to me; embodied in my teacher; police were informed of the matter)."
+    },
+    {
+      "id": "bcs-prev-fc2",
+      "front": "enter (room) vs enter (agreement)",
+      "back": "enter a room (NO preposition) vs enter INTO an agreement."
+    },
+    {
+      "id": "bcs-prev-fc3",
+      "front": "lie (recline) vs lay (eggs/place) vs hang (execute)",
+      "back": "lie–lay–lain (The boy lay on the floor); lay–laid–laid (hens have laid eggs); hang–hanged–hanged (hanged for murder)."
+    },
+    {
+      "id": "bcs-prev-fc4",
+      "front": "It's time / lest / had better / look forward to",
+      "back": "It's time + S + V2; lest + S + should + V1; had better + V1; look forward to + V-ing."
+    },
+    {
+      "id": "bcs-prev-fc5",
+      "front": "Paper is made ___ wood / burst ___ tears / time ___ watch",
+      "back": "made FROM wood (form changes); burst INTO tears; by your watch; at 40 miles an hour; detrimental TO."
+    }
+  ]
+}

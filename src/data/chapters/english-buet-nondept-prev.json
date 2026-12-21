@@ -1,0 +1,1179 @@
+{
+  "id": "english-buet-nondept-prev",
+  "subject": "english",
+  "partId": "buet-nondept-prev",
+  "title": "BUET Non-Dept Prev — English",
+  "subtitle": "BUET-held Engineering Job Exams Previous English Grammar, Vocabulary & Literature MCQs (73 MCQs)",
+  "examTakers": [
+    "BUET",
+    "GENERAL"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 44,
+  "tags": [
+    "BUET Non-Dept Prev",
+    "BUET",
+    "ENGLISH"
+  ],
+  "notesMarkdown": "## BUET Non-Dept Prev — English\n\n- **Total Verified MCQs:** 73\n- **Source:** `Buet-Non-Dept-Mcq.pdf` (BUET-held Engineering Job Non-Departmental Exams)\n- **Included Exams:** BADC SAE 2022, BAPEX SAE 2023 (BUET), BIWTA AE 2022 (BUET), BUET Non-Dept (Diagonal Set), CPGCBL AE 2022 (BUET), CPGCBL SAE (23-09-2022), DESCO AE (20-05-2023), EGCB SAE (20-01-2023), EGCB (2023), ERLB AE (02-12-2022), DPDC AE (02-12-2022), BPDB AE (24-02-2023), BPDB AE EEE (24-02-2023), RAJUK SAE (31-03-2023) ...\n\nUse **No-MCQ** to revise all 73 questions and answers directly, or click **MCQ** to practice.",
+  "mcqs": [
+    {
+      "id": "english-buet-nondept-prev-q1",
+      "question": "Who wrote \"Beauty is truth, truth is beauty\"?",
+      "options": [
+        "Shakespeare",
+        "Wordsworth",
+        "Keats",
+        "Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "John Keats wrote the famous line \"Beauty is truth, truth beauty\" in his poem 'Ode on a Grecian Urn'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BADC SAE 2022 • Q6"
+    },
+    {
+      "id": "english-buet-nondept-prev-q2",
+      "question": "Which one is always used as singular?",
+      "options": [
+        "Staff",
+        "Horse",
+        "Bread",
+        "Custom"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Bread' is an uncountable noun and is always used in the singular form.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BADC SAE 2022 • Q7"
+    },
+    {
+      "id": "english-buet-nondept-prev-q3",
+      "question": "Which is the superlative degree of 'bad'?",
+      "options": [
+        "Worst",
+        "bast",
+        "Worse",
+        "best"
+      ],
+      "correctIndex": 0,
+      "explanation": "The irregular comparison of 'bad' is bad (positive), worse (comparative), and worst (superlative).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BADC SAE 2022 • Q8"
+    },
+    {
+      "id": "english-buet-nondept-prev-q4",
+      "question": "Which one is not a flower?",
+      "options": [
+        "Magnolia",
+        "Cosmos",
+        "Lily",
+        "Cosmic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Magnolia, Cosmos, and Lily are flowers, whereas 'Cosmic' is an adjective relating to the universe.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BADC SAE 2022 • Q9"
+    },
+    {
+      "id": "english-buet-nondept-prev-q5",
+      "question": "The boy takes _____ his father.",
+      "options": [
+        "to",
+        "after",
+        "of",
+        "upon"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'take after' means to resemble a parent or ancestor.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q9"
+    },
+    {
+      "id": "english-buet-nondept-prev-q6",
+      "question": "He is poor _____ honest.",
+      "options": [
+        "or",
+        "but",
+        "and",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "'But' is used as a coordinating conjunction to join contrasting ideas (poor vs. honest).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q10"
+    },
+    {
+      "id": "english-buet-nondept-prev-q7",
+      "question": "Antonym of the 'amicable' is",
+      "options": [
+        "Friendly",
+        "intimate",
+        "hostile",
+        "close"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Amicable' means friendly and peaceful, so its antonym is 'hostile' (বৈরী, শত্রুভাবাপন্ন).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q11"
+    },
+    {
+      "id": "english-buet-nondept-prev-q8",
+      "question": "What is the synonym of 'panic'",
+      "options": [
+        "anxiety",
+        "clarity",
+        "Sadness",
+        "Joy"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Panic' refers to sudden uncontrollable fear or anxiety, making 'anxiety' the closest synonym.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q18"
+    },
+    {
+      "id": "english-buet-nondept-prev-q9",
+      "question": "Synonym of the 'amicable' is",
+      "options": [
+        "Friendly",
+        "Loving",
+        "Affectionate",
+        "Interesting"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Amicable' means characterized by friendliness and absence of discord, so 'Friendly' is its direct synonym.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q36"
+    },
+    {
+      "id": "english-buet-nondept-prev-q10",
+      "question": "Opposite word of sluggish",
+      "options": [
+        "Animated",
+        "Dull",
+        "Heavy",
+        "Slow"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Sluggish' means slow-moving or inactive, so its opposite is 'Animated' (lively and energetic).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q17"
+    },
+    {
+      "id": "english-buet-nondept-prev-q11",
+      "question": "The word 'officialese' means---",
+      "options": [
+        "plural number of official",
+        "language used in offices",
+        "plural number of office",
+        "vague expression"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Officialese' refers to the formal, often jargon-heavy language used in official documents and offices.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q23"
+    },
+    {
+      "id": "english-buet-nondept-prev-q12",
+      "question": "Words different in meaning but similar in sound",
+      "options": [
+        "Homonym",
+        "Synonym",
+        "Acronym",
+        "Antonym"
+      ],
+      "correctIndex": 0,
+      "explanation": "Homonyms (or homophones) are words that sound alike but have different meanings.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q18"
+    },
+    {
+      "id": "english-buet-nondept-prev-q13",
+      "question": "We look forward _____ a response from you.",
+      "options": [
+        "to receiving",
+        "to receive",
+        "in receiving",
+        "for receiving"
+      ],
+      "correctIndex": 0,
+      "explanation": "The phrase 'look forward to' is followed by a gerund (verb + -ing), so 'to receiving' is correct.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q19"
+    },
+    {
+      "id": "english-buet-nondept-prev-q14",
+      "question": "Identify the correct sentence-",
+      "options": [
+        "She had faith in and hopes for the future.",
+        "She had faith and hopes for the future.",
+        "She had faith and hopes in the future.",
+        "She had faith and hopes in future."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Faith' takes the preposition 'in' and 'hopes' takes 'for', so both prepositions must be stated.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q20"
+    },
+    {
+      "id": "english-buet-nondept-prev-q15",
+      "question": "A synonym for 'resentment' is -",
+      "options": [
+        "fear",
+        "anger",
+        "indignation",
+        "panic"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Resentment' means bitter indignation at having been treated unfairly, making 'indignation' the best synonym.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q21"
+    },
+    {
+      "id": "english-buet-nondept-prev-q16",
+      "question": "Maiden speech means -",
+      "options": [
+        "first speech",
+        "Last speech",
+        "Late speech",
+        "Early speech"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Maiden speech' is an idiom meaning the first public or parliamentary speech delivered by someone.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q22"
+    },
+    {
+      "id": "english-buet-nondept-prev-q17",
+      "question": "Which one is incorrect sentence?",
+      "options": [
+        "Mina is one of the tallest girls in the class.",
+        "Very few girls in the class are as tall as Mina.",
+        "Mina is one of the tall girls in the class.",
+        "Mina is taller than most other girls in the class"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One of the' requires a superlative adjective ('tallest'), not the positive degree ('tall').",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q4"
+    },
+    {
+      "id": "english-buet-nondept-prev-q18",
+      "question": "What is the meaning of 'Freelance'?",
+      "options": [
+        "Self-Betrayed",
+        "Self-Centred",
+        "Self-Employed",
+        "Self-Driven"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Freelance' means working independently as a self-employed person rather than for a single employer.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q7"
+    },
+    {
+      "id": "english-buet-nondept-prev-q19",
+      "question": "Antonym of PAUCITY",
+      "options": [
+        "surplus",
+        "scarcity",
+        "presence",
+        "richness"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Paucity' means scarcity or shortage, so its antonym is 'surplus'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q16"
+    },
+    {
+      "id": "english-buet-nondept-prev-q20",
+      "question": "Adjective form of 'people'",
+      "options": [
+        "popularity",
+        "popular",
+        "populous",
+        "popularies"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Populous' (having a large population) is the adjective form directly derived from 'people'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q17"
+    },
+    {
+      "id": "english-buet-nondept-prev-q21",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "questionnaire",
+        "questionaire",
+        "questionnare",
+        "questioneire"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Questionnaire' is correctly spelled with double 'n' and '-aire' at the end.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q18"
+    },
+    {
+      "id": "english-buet-nondept-prev-q22",
+      "question": "Man who has committed such an _____ crime must get the most severe punishment.",
+      "options": [
+        "injurious",
+        "uncharitable",
+        "unworthy",
+        "abominable"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Abominable' means detestable or atrocious, fitting a crime deserving the most severe punishment.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q38"
+    },
+    {
+      "id": "english-buet-nondept-prev-q23",
+      "question": "He took ___ boy by ___ ear?",
+      "options": [
+        "a, a",
+        "a, an",
+        "the, the",
+        "an, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "A specific person and body parts in prepositional phrases like 'by the ear' take the definite article 'the'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q25"
+    },
+    {
+      "id": "english-buet-nondept-prev-q24",
+      "question": "Antonym of 'GLOOMY'",
+      "options": [
+        "Discouraging",
+        "Disguising",
+        "Bright",
+        "Tragic"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Gloomy' means dark or dismal, so its antonym is 'Bright'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q26"
+    },
+    {
+      "id": "english-buet-nondept-prev-q25",
+      "question": "There were ______ guests than I expected.",
+      "options": [
+        "less",
+        "lesser",
+        "few",
+        "fewer"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Fewer' is the comparative form used before countable plural nouns like 'guests'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q27"
+    },
+    {
+      "id": "english-buet-nondept-prev-q26",
+      "question": "Which one is the correct sentence?",
+      "options": [
+        "I prefer read to write",
+        "I prefer reading than writing",
+        "I prefer more reading than writing",
+        "I prefer reading to writing"
+      ],
+      "correctIndex": 3,
+      "explanation": "The verb 'prefer' takes gerunds joined by the preposition 'to' ('prefer X to Y').",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q28"
+    },
+    {
+      "id": "english-buet-nondept-prev-q27",
+      "question": "He said \"would that I were rich!\"",
+      "options": [
+        "He wished he had been rich.",
+        "He said that he wanted to be rich.",
+        "He begged to be rich.",
+        "He told everyone that he wanted to be rich."
+      ],
+      "correctIndex": 0,
+      "explanation": "An exclamatory wish introduced by 'would that' converts to indirect speech with 'wished' and the past perfect tense.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q29"
+    },
+    {
+      "id": "english-buet-nondept-prev-q28",
+      "question": "The child cried for ....... mother.",
+      "options": [
+        "his",
+        "her",
+        "its",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "When the gender of a young child or baby is unspecified, 'its' is traditionally used.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q22"
+    },
+    {
+      "id": "english-buet-nondept-prev-q29",
+      "question": "The word 'nuptial' is related to ..... .",
+      "options": [
+        "night",
+        "love",
+        "marriage",
+        "sleep"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Nuptial' is an adjective relating to marriage or weddings.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q23"
+    },
+    {
+      "id": "english-buet-nondept-prev-q30",
+      "question": "\"Strike the iron while it is hot\" is an example of - .",
+      "options": [
+        "noun clause",
+        "adjective clause",
+        "adverbial clause",
+        "subordinate clause"
+      ],
+      "correctIndex": 2,
+      "explanation": "The clause 'while it is hot' modifies the verb 'strike' by expressing time, making it an adverbial clause.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q24"
+    },
+    {
+      "id": "english-buet-nondept-prev-q31",
+      "question": "Which word remains same in plural form?",
+      "options": [
+        "deer",
+        "horse",
+        "elephant",
+        "tiger"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Deer' is an irregular noun that has the same form in both singular and plural.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q25"
+    },
+    {
+      "id": "english-buet-nondept-prev-q32",
+      "question": "The phrase 'Dog days' means",
+      "options": [
+        "hot weather",
+        "cold shower",
+        "rain soaked streets",
+        "ice storm"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Dog days' refers to the hottest, most sultry period of summer.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q26"
+    },
+    {
+      "id": "english-buet-nondept-prev-q33",
+      "question": "What is the adjective form of the word 'People'?",
+      "options": [
+        "Populous",
+        "Popular",
+        "Popularity",
+        "Popularize"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Populous' (meaning densely populated) is the adjective form corresponding to 'people'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DESCO AE (20-05-2023) • Q27"
+    },
+    {
+      "id": "english-buet-nondept-prev-q34",
+      "question": "Which one is correct??",
+      "options": [
+        "Paper is made of wood.",
+        "Paper is made from wood.",
+        "Paper is made with wood.",
+        "Paper is made by wood."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Made from' is used when the original material undergoes a complete transformation into a new substance.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q19"
+    },
+    {
+      "id": "english-buet-nondept-prev-q35",
+      "question": "The correct passive form of \"you must shut these doors\"is---?",
+      "options": [
+        "These must be shut doors.",
+        "These must be shut doors.",
+        "Shut the doors you must.",
+        "These doors must be shut."
+      ],
+      "correctIndex": 3,
+      "explanation": "With a modal verb ('must'), the passive voice follows the pattern 'object + must be + past participle'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q34"
+    },
+    {
+      "id": "english-buet-nondept-prev-q36",
+      "question": "Select the antonym of the given word. ASSEMBLE",
+      "options": [
+        "disperse",
+        "gather",
+        "resemble",
+        "create"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Assemble' means to gather together, so its opposite is 'disperse' (to scatter).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q35"
+    },
+    {
+      "id": "english-buet-nondept-prev-q37",
+      "question": "Verb of 'Number' is-",
+      "options": [
+        "number",
+        "numbering",
+        "enumerate",
+        "numerical"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Enumerate' is the formal verb form meaning to count or list one by one, derived from the same root as 'number'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "EGCB (2023) • Q31"
+    },
+    {
+      "id": "english-buet-nondept-prev-q38",
+      "question": "He is good ___ math.",
+      "options": [
+        "from",
+        "at",
+        "about",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'good' takes the preposition 'at' when referring to skill or proficiency in a subject.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "EGCB (2023) • Q36"
+    },
+    {
+      "id": "english-buet-nondept-prev-q39",
+      "question": "Antonym of the word 'urbane'",
+      "options": [
+        "rural",
+        "shave",
+        "sophisticated",
+        "uncouth"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Urbane' means polite and refined in manner, so its antonym is 'uncouth' (lacking good manners or refinement).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q16"
+    },
+    {
+      "id": "english-buet-nondept-prev-q40",
+      "question": "The adjective for 'love' is -",
+      "options": [
+        "lovable",
+        "lovely",
+        "lovingly",
+        "loved"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lovely' is the standard adjective form derived from the noun 'love'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q17"
+    },
+    {
+      "id": "english-buet-nondept-prev-q41",
+      "question": "She is beautiful but she is ___ her mother.",
+      "options": [
+        "as beautiful",
+        "most beautiful",
+        "less beautiful",
+        "not so beautiful as"
+      ],
+      "correctIndex": 3,
+      "explanation": "In negative comparative degree, the structure 'not so + adjective + as' is used to compare two people.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q18"
+    },
+    {
+      "id": "english-buet-nondept-prev-q42",
+      "question": "Which of the following spelling is correct?",
+      "options": [
+        "abborigines",
+        "aborigene",
+        "aboregine",
+        "aborigines"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Aborigines' is the correctly spelled English word referring to indigenous inhabitants of a region.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q19"
+    },
+    {
+      "id": "english-buet-nondept-prev-q43",
+      "question": "\"Help! Help!\" shouted the boy. Change in indirect speech.",
+      "options": [
+        "The boy shouted help, help.",
+        "The boy told others help.",
+        "The boy shouted for help.",
+        "The boy told others shouting to help."
+      ],
+      "correctIndex": 2,
+      "explanation": "Exclamatory cries for assistance like 'Help! Help!' are converted in indirect speech to 'shouted for help'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "ERLB AE (02-12-2022) • Q20"
+    },
+    {
+      "id": "english-buet-nondept-prev-q44",
+      "question": "The plane ___ very soon.",
+      "options": [
+        "took away",
+        "took down",
+        "took off",
+        "look out"
+      ],
+      "correctIndex": 2,
+      "explanation": "The phrasal verb 'take off' (past tense 'took off') means to leave the ground and begin flying.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DPDC AE (02-12-2022) • Q6"
+    },
+    {
+      "id": "english-buet-nondept-prev-q45",
+      "question": "By the rule of thumb",
+      "options": [
+        "By the use of force",
+        "By the use of trickery",
+        "By cheating and deception",
+        "By practical experience which is rather rough"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Rule of thumb' is an idiom referring to a broadly accurate guide or principle based on practical experience rather than theory.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DPDC AE (02-12-2022) • Q7"
+    },
+    {
+      "id": "english-buet-nondept-prev-q46",
+      "question": "'Fear of heights' is termed as-",
+      "options": [
+        "Acrophobia",
+        "Anglophobia",
+        "Ergophobia",
+        "Agoraphobia"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Acrophobia' is the medical and English term for an extreme or irrational fear of heights.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "DPDC AE (02-12-2022) • Q12"
+    },
+    {
+      "id": "english-buet-nondept-prev-q47",
+      "question": "BPDB is looking ___ engineers for recruitment.",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "after"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'look for' means to search for or seek someone or something.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q2"
+    },
+    {
+      "id": "english-buet-nondept-prev-q48",
+      "question": "Choose the correct spelling?",
+      "options": [
+        "Extraterrestrial",
+        "Extraterrastrial",
+        "Extreterrestrial",
+        "Extratarrestrial"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Extraterrestrial' (extra + terrestrial) is the correct spelling meaning originating outside the Earth.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q7"
+    },
+    {
+      "id": "english-buet-nondept-prev-q49",
+      "question": "The idea of a balanced diet is very difficult to ___ to anyone who knows nothing about food values.",
+      "options": [
+        "make over",
+        "put across",
+        "take in",
+        "come across"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'put across' means to communicate or explain an idea effectively.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q16"
+    },
+    {
+      "id": "english-buet-nondept-prev-q50",
+      "question": "Antonym of 'stiff' is-",
+      "options": [
+        "rigid",
+        "strong",
+        "flexible",
+        "concrete"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Stiff' means not easily bent or rigid, so its direct antonym is 'flexible'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q17"
+    },
+    {
+      "id": "english-buet-nondept-prev-q51",
+      "question": "In the word omnipotent the prefix, omni, refers to-",
+      "options": [
+        "opposite",
+        "single",
+        "all",
+        "none"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Latin prefix 'omni-' means 'all' or 'every', so 'omnipotent' means all-powerful.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q18"
+    },
+    {
+      "id": "english-buet-nondept-prev-q52",
+      "question": "The clerk of office is out and ___ a loafer.",
+      "options": [
+        "on",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Out and out' is an idiom meaning completely or thoroughly.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q34"
+    },
+    {
+      "id": "english-buet-nondept-prev-q53",
+      "question": "I dislike him because he is lazy. Which clause is present here?",
+      "options": [
+        "noun clause",
+        "adjective clause",
+        "adverbial clause",
+        "none"
+      ],
+      "correctIndex": 1,
+      "explanation": "As printed in the exam key, option খ (adjective clause) is given as the answer (though grammatically 'because he is lazy' functions as an adverbial clause of reason).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q38"
+    },
+    {
+      "id": "english-buet-nondept-prev-q54",
+      "question": "I would ___ left the job than quite a job.",
+      "options": [
+        "rather",
+        "to",
+        "went",
+        "but"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correlative construction 'would rather ... than' expresses preference.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE (24-02-2023) • Q40"
+    },
+    {
+      "id": "english-buet-nondept-prev-q55",
+      "question": "What is the synonym of 'Illuminating'?",
+      "options": [
+        "impractical",
+        "enlightening",
+        "useless",
+        "unusable"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Illuminating' means helping to clarify or explain, which is synonymous with 'enlightening'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q15"
+    },
+    {
+      "id": "english-buet-nondept-prev-q56",
+      "question": "I always look ___ you as my own brother.",
+      "options": [
+        "on",
+        "after",
+        "at",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Look after' means to take care of someone (printed key gives option খ 'after').",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q23"
+    },
+    {
+      "id": "english-buet-nondept-prev-q57",
+      "question": "The boy is fond ___ milk.",
+      "options": [
+        "to",
+        "of",
+        "by",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'fond' always takes the preposition 'of'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q24"
+    },
+    {
+      "id": "english-buet-nondept-prev-q58",
+      "question": "The police enquire ___ the case.",
+      "options": [
+        "about",
+        "of",
+        "with",
+        "into"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enquire into' means to investigate a matter or case formally.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q25"
+    },
+    {
+      "id": "english-buet-nondept-prev-q59",
+      "question": "What is the time ___ your watch?",
+      "options": [
+        "on",
+        "by",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "The idiomatic preposition used with 'watch' when asking for the time is 'by' ('by your watch').",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q22"
+    },
+    {
+      "id": "english-buet-nondept-prev-q60",
+      "question": "\"Such claim needs to be tested empirically\" suggests that -",
+      "options": [
+        "The test should be based on assumption",
+        "The test should be based on idea",
+        "The test should be based on experience",
+        "The test should be based on calculation"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Empirically' means by means of observation or practical experience rather than pure theory.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q34"
+    },
+    {
+      "id": "english-buet-nondept-prev-q61",
+      "question": "Synonym of preserve is",
+      "options": [
+        "conserve",
+        "destroy",
+        "ignore",
+        "neglect"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Preserve' means to protect or maintain in its original state, synonymous with 'conserve'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q36"
+    },
+    {
+      "id": "english-buet-nondept-prev-q62",
+      "question": "Opposite word of 'sluggish'",
+      "options": [
+        "Animated",
+        "Dull",
+        "Heavy",
+        "Slow"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Sluggish' means slow-moving or inactive, so its opposite is 'Animated' (lively and energetic).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RAJUK SAE (31-03-2023) • Q9"
+    },
+    {
+      "id": "english-buet-nondept-prev-q63",
+      "question": "What is the Past Participle form of the word 'sink'?",
+      "options": [
+        "sink",
+        "sank",
+        "sunk",
+        "none"
+      ],
+      "correctIndex": 2,
+      "explanation": "The principal parts of the irregular verb 'sink' are sink (present), sank (past), and sunk (past participle).",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q6"
+    },
+    {
+      "id": "english-buet-nondept-prev-q64",
+      "question": "Make the negative sentence assertive: 'Always speak the truth'",
+      "options": [
+        "Never speak a lie.",
+        "Never speak the truth.",
+        "Never tell a lie.",
+        "Never tell the lie."
+      ],
+      "correctIndex": 2,
+      "explanation": "The negative transformation of the imperative 'Always speak the truth' without changing meaning is 'Never tell a lie.'",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q7"
+    },
+    {
+      "id": "english-buet-nondept-prev-q65",
+      "question": "Which one is not written by William Shakespeare?",
+      "options": [
+        "Macbeth",
+        "Othello",
+        "Hamlet",
+        "Paradise Lost"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Paradise Lost' is an epic poem written by John Milton, whereas Macbeth, Othello, and Hamlet are tragedies by Shakespeare.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q8"
+    },
+    {
+      "id": "english-buet-nondept-prev-q66",
+      "question": "Which one is not Antonyms of the word 'Plenty'",
+      "options": [
+        "Abundance",
+        "Few",
+        "Lack",
+        "insufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Abundance' is a synonym of 'Plenty', whereas 'Few', 'Lack', and 'insufficient' are antonyms.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q9"
+    },
+    {
+      "id": "english-buet-nondept-prev-q67",
+      "question": "Choose the right one for blank \"I saw ___ beggar\"",
+      "options": [
+        "an one-eyed",
+        "an one-eye",
+        "a one-eye",
+        "a one-eyed"
+      ],
+      "correctIndex": 3,
+      "explanation": "'One' begins with a consonant /w/ sound, so it takes 'a', and the compound adjective is 'one-eyed'.",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "BREB SAE (26-05-2023) • Q10"
+    },
+    {
+      "id": "english-buet-nondept-prev-q68",
+      "question": "Paper is made ____ wood.",
+      "options": [
+        "of",
+        "by",
+        "from",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো বস্তু তৈরির পর মূল উপাদানের রূপ সম্পূর্ণ পরিবর্তিত হয়ে গেলে 'made from' ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q13"
+    },
+    {
+      "id": "english-buet-nondept-prev-q69",
+      "question": "Which sentence is correct?",
+      "options": [
+        "This is an unique case",
+        "This is a unique case",
+        "This is a very unique case",
+        "This is the most unique case"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Unique'-এর উচ্চারণ 'ইউ' (yu) হওয়ায় এর পূর্বে article 'a' বসে এবং এটি absolute adjective হওয়ায় 'very' বা 'most' ব্যবহৃত হয় না।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q9"
+    },
+    {
+      "id": "english-buet-nondept-prev-q70",
+      "question": "Many men, many ____.",
+      "options": [
+        "faces",
+        "lives",
+        "minds",
+        "thoughts"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Many men, many minds' একটি প্রচলিত ইংরেজি প্রবাদ, যার বাংলা অর্থ 'নানা মুনির নানা মত'।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q10"
+    },
+    {
+      "id": "english-buet-nondept-prev-q71",
+      "question": "তুমি আসলে আমি যাব।",
+      "options": [
+        "If you come, I go.",
+        "If you will come, I will go.",
+        "If you come, I will go.",
+        "If you came, I would go."
+      ],
+      "correctIndex": 2,
+      "explanation": "First conditional-এর নিয়ম অনুযায়ী If-clause টি present indefinite এবং main clause টি future indefinite হয়: 'If you come, I will go.'।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q11"
+    },
+    {
+      "id": "english-buet-nondept-prev-q72",
+      "question": "He is going away ____ a week.",
+      "options": [
+        "for",
+        "in",
+        "on",
+        "since"
+      ],
+      "correctIndex": 0,
+      "explanation": "নির্দিষ্ট সময়কাল (period of time) বোঝাতে 'for' preposition ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q12"
+    },
+    {
+      "id": "english-buet-nondept-prev-q73",
+      "question": "Would like _____ to drink?",
+      "options": [
+        "something",
+        "anything",
+        "some",
+        "many"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভদ্রভাবে কিছু অফার বা প্রস্তাব করার ক্ষেত্রে প্রশ্নবোধক বাক্যেও 'anything'-এর পরিবর্তে 'something' ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "topic": "BUET Non-Dept (ENGLISH)",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q36"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-buet-nondept-prev-fc1",
+      "front": "Who wrote \"Beauty is truth, truth is beauty\"?",
+      "back": "Ans: Keats — John Keats wrote the famous line \"Beauty is truth, truth beauty\" in his poem 'Ode on a Grecian Urn'."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc2",
+      "front": "Which one is always used as singular?",
+      "back": "Ans: Bread — 'Bread' is an uncountable noun and is always used in the singular form."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc3",
+      "front": "Which is the superlative degree of 'bad'?",
+      "back": "Ans: Worst — The irregular comparison of 'bad' is bad (positive), worse (comparative), and worst (superlative)."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc4",
+      "front": "Which one is not a flower?",
+      "back": "Ans: Cosmic — Magnolia, Cosmos, and Lily are flowers, whereas 'Cosmic' is an adjective relating to the universe."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc5",
+      "front": "The boy takes _____ his father.",
+      "back": "Ans: after — The phrasal verb 'take after' means to resemble a parent or ancestor."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc6",
+      "front": "He is poor _____ honest.",
+      "back": "Ans: but — 'But' is used as a coordinating conjunction to join contrasting ideas (poor vs. honest)."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc7",
+      "front": "Antonym of the 'amicable' is",
+      "back": "Ans: hostile — 'Amicable' means friendly and peaceful, so its antonym is 'hostile' (বৈরী, শত্রুভাবাপন্ন)."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc8",
+      "front": "What is the synonym of 'panic'",
+      "back": "Ans: anxiety — 'Panic' refers to sudden uncontrollable fear or anxiety, making 'anxiety' the closest synonym."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc9",
+      "front": "Synonym of the 'amicable' is",
+      "back": "Ans: Friendly — 'Amicable' means characterized by friendliness and absence of discord, so 'Friendly' is its direct synonym."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc10",
+      "front": "Opposite word of sluggish",
+      "back": "Ans: Animated — 'Sluggish' means slow-moving or inactive, so its opposite is 'Animated' (lively and energetic)."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc11",
+      "front": "The word 'officialese' means---",
+      "back": "Ans: language used in offices — 'Officialese' refers to the formal, often jargon-heavy language used in official documents and offices."
+    },
+    {
+      "id": "english-buet-nondept-prev-fc12",
+      "front": "Words different in meaning but similar in sound",
+      "back": "Ans: Homonym — Homonyms (or homophones) are words that sound alike but have different meanings."
+    }
+  ]
+}

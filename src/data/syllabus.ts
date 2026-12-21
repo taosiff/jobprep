@@ -1,0 +1,544 @@
+import { SubjectId } from '../types';
+
+export interface ChapterSlot {
+  id: string;
+  title: string;
+  group?: string;
+  topics: string[];
+  resources: string[];
+}
+
+export interface SubjectPart {
+  id: string;
+  label: string;
+  description?: string;
+  banglaLabel?: string;
+  chapters: ChapterSlot[];
+}
+
+export const SUBJECT_ORDER: SubjectId[] = ['english', 'bangla', 'math', 'gk', 'cse'];
+
+const PHENOM_ENG = 'resource/iba based/Phenoms-IBA-JS-English.pdf';
+const PHENOM_BAN = 'resource/iba based/Phenoms-IBA-JS-Bangla.pdf';
+const BMA_GK = 'resource/army/bma_gk.pdf';
+const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
+const BUET_NONDEPT = 'resource/buet based/Buet-Non-Dept-Mcq.pdf';
+const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.pdf';
+const WS_SET1 = 'resource/iba based/vocab/Word_Smart_1_Set01_Words_01_10.pdf';
+const WS_BOOK = 'resource/iba based/ENGLISH/Word_Smart_1_COMPLETE_16_Parts_Master_Book.pdf';
+
+export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
+  english: [
+    {
+      id: 'cliffs-toefl',
+      label: 'Cliffs TOEFL',
+      description: 'Must-memorize grammar tables (p. 45 Non-Count Nouns, Subjunctive, Redundancy, Prepositions) & Official Practice Tests 1–6',
+      chapters: [
+        {
+          id: 'english-cliffs-01-nouns-determiners-sva',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Non-Count Nouns (p. 45), Determiners & SVA',
+          topics: ['Non-Count Nouns p.45', 'Count/Non-Count Determiners', 'Singular Words p.71', 'A/The Number Of'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-02-gerund-infinitive-need',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Infinitive, Gerund, Prep+Gerund & Need (pp. 83–91)',
+          topics: ['24 Infinitive Verbs', '21 Gerund Verbs', 'Prep + Gerund', 'Verb Need'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-03-conditionals-modals-comparisons',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Conditionals, Would Rather, Comparisons & Connectors',
+          topics: ['Unreal Conditionals', 'Would Rather', 'Multiple/Double Comparisons', 'No Sooner', 'Enough', 'So/Such'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-04-subjunctive-causatives-problem-verbs',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Subjunctive (p. 183), Causatives & Problem Verbs',
+          topics: ['17 Subjunctive Verbs', '11 Subjunctive Adj', 'Have/Get/Make/Let', 'Rise/Raise, Lie/Lay, Sit/Set'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-05-style-parallel-dangling-redundancy',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Style — Redundancy, Dangling Modifiers, Parallelism & Inversion',
+          topics: ['Redundancy Blacklist p.219', 'Dangling Modifiers', 'Parallelism', 'Inversion', 'Say/Tell'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-06-problem-vocab-prepositions',
+          group: 'Grammar Notes & Must-Memorize Tables',
+          title: 'Problem Vocabulary, Prepositions & Mini-Test 6',
+          topics: ['Noun/Verb/Adj + Prepositions', 'Confusing Words', 'Mini-Test 6'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-01',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 1 — Structure (Part A: Q1–15)',
+          topics: ['Word Order', 'Subjunctive', 'Dangling Modifiers', 'Embedded Questions'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-02',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 2 — Structure (Part A: Q1–15)',
+          topics: ['Non-Count Nouns', 'Parallelism', 'Equal Comparisons', 'Adverbs'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-03',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 3 — Structure (Part A: Q1–15)',
+          topics: ['Past Conditionals', 'Inversion', 'Still/Yet/Already', 'Know How'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-04',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 4 — Structure (Part A: Q1–15)',
+          topics: ['Would Rather', 'Multiple Comparisons', 'Hyphenated Adj', 'Subjunctive'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-05',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 5 — Structure (Part A: Q1–15)',
+          topics: ['Not Only...But Also', 'Indirect Commands', 'Causatives', 'Inversion'],
+          resources: [CLIFFS_TOEFL],
+        },
+        {
+          id: 'english-cliffs-pt-06',
+          group: 'Official Practice Tests (Tests 1–6)',
+          title: 'Practice Test 6 — Structure (Part A: Q1–15)',
+          topics: ['Double Comparatives', 'It Was Not Until', 'Parallelism', 'Conciseness'],
+          resources: [CLIFFS_TOEFL],
+        },
+      ],
+    },
+    {
+      id: 'phenoms-iba',
+      label: "Phenom's IBA JS English",
+      description: 'All 282 IBA Bank & Govt Job English questions cleanly merged into Grammar, Vocabulary & Usage, and Comprehension & Literature',
+      chapters: [
+        {
+          id: 'english-phenoms-grammar-complete',
+          title: 'Grammar — Complete (All 12 Topics Merged)',
+          topics: ['Article', 'Noun', 'Pronoun', 'SVA', 'Verb', 'Adj/Adv', 'Preposition', 'Conjunction', 'Tense', 'Modals', 'Voice & Correction'],
+          resources: [PHENOM_ENG],
+        },
+        {
+          id: 'english-phenoms-vocabulary-complete',
+          title: 'Vocabulary & Usage — Complete (All 9 Topics Merged)',
+          topics: ['Synonyms & Antonyms', 'Fill in the Gap', 'Missing Word', 'Analogy', 'One-Word', 'Idioms', 'Spelling'],
+          resources: [PHENOM_ENG],
+        },
+        {
+          id: 'english-phenoms-comprehension-literature',
+          title: 'Reading Comprehension & English Literature',
+          topics: ['Passage Inference', 'Shakespeare', 'Marlowe', 'Dickens', 'Shaw', 'Tahmima Anam'],
+          resources: [PHENOM_ENG],
+        },
+      ],
+    },
+    {
+      id: 'bcs-prev-english',
+      label: 'Prev BCS English Questions',
+      description: '10th–45th BCS Previous English Grammar Question Bank with verified answers & grammar rules',
+      chapters: [
+        {
+          id: 'english-bcs-prev-grammar',
+          title: '10th–45th BCS English Grammar — Complete (201 MCQs)',
+          topics: ['Parts of Speech', 'Voice', 'Narration', 'Preposition', 'Conditionals', 'Tense', 'Correction'],
+          resources: [],
+        },
+      ],
+    },
+    {
+      id: 'petrobangla-prev',
+      label: 'Petrobangla Prev (Eminent)',
+      description: '31 Petrobangla, BAPEX, Titas, GTCL, PGCL, BREB, DESCO & NESCO previous English MCQs (347 MCQs)',
+      chapters: [
+        {
+          id: 'english-petrobangla-prev',
+          title: 'Petrobangla Prev — English (347 MCQs)',
+          topics: ['Vocabulary', 'Preposition', 'Grammar', 'Voice', 'Narration', 'Correction'],
+          resources: [PETRO_EMINENT],
+        },
+      ],
+    },
+    {
+      id: 'buet-nondept-prev',
+      label: 'BUET Based Non-Dept Prev',
+      description: '17 BUET-held engineering job exams previous English MCQs (73 MCQs)',
+      chapters: [
+        {
+          id: 'english-buet-nondept-prev',
+          title: 'BUET Non-Dept Prev — English (73 MCQs)',
+          topics: ['Grammar', 'Synonyms & Antonyms', 'Preposition', 'Literature'],
+          resources: [BUET_NONDEPT],
+        },
+      ],
+    },
+    {
+      id: 'wordsmart',
+      label: 'Word Smart Vocabulary',
+      description: 'Word Smart 1 Illustrated Master Series — Sets 01–13 (Words 01–130) with visual mnemonics, flashcards & 10-day revision',
+      chapters: [
+        {
+          id: 'english-wordsmart-1-10',
+          group: 'Sets 01–05 (Words 01–50)',
+          title: 'Set 01: Words 01–10 (Abash → Absolute)',
+          topics: ['Abash', 'Abate', 'Abdicate', 'Aberration', 'Abhor', 'Abject', 'Abnegate', 'Abortive', 'Abridge', 'Absolute'],
+          resources: [WS_SET1, WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-11-20',
+          group: 'Sets 01–05 (Words 01–50)',
+          title: 'Set 02: Words 11–20 (Absolve → Acrid)',
+          topics: ['Absolve', 'Abstinent', 'Abstract', 'Abstruse', 'Abysmal', 'Accolade', 'Accost', 'Acerbic', 'Acquiesce', 'Acrid'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set02_Words_11_20.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-21-30',
+          group: 'Sets 01–05 (Words 01–50)',
+          title: 'Set 03: Words 21–30 (Acrimonious → Adulterate)',
+          topics: ['Acrimonious', 'Acumen', 'Acute', 'Adamant', 'Address', 'Adherent', 'Admonish', 'Adroit', 'Adulation', 'Adulterate'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set03_Words_21_30.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-31-40',
+          group: 'Sets 01–05 (Words 01–50)',
+          title: 'Set 04: Words 31–40 (Adverse → Agnostic)',
+          topics: ['Adverse', 'Aesthetic', 'Affable', 'Affectation', 'Affinity', 'Affluent', 'Agenda', 'Agrarian', 'Aggregate', 'Agnostic'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set04_Words_31_40.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-41-50',
+          group: 'Sets 01–05 (Words 01–50)',
+          title: 'Set 05: Words 41–50 (Alacrity → Ambiguous)',
+          topics: ['Alacrity', 'Allegory', 'Alleviate', 'Allocate', 'Alloy', 'Allusion', 'Aloof', 'Altruism', 'Ambiance', 'Ambiguous'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set05_Words_41_50.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-51-60',
+          group: 'Sets 06–10 (Words 51–100)',
+          title: 'Set 06: Words 51–60 (Ambivalent → Anachronism)',
+          topics: ['Ambivalent', 'Ameliorate', 'Amenable', 'Amenity', 'Amiable', 'Amnesty', 'Amoral', 'Amorous', 'Amorphous', 'Anachronism'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set06_Words_51_60.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-61-70',
+          group: 'Sets 06–10 (Words 51–100)',
+          title: 'Set 07: Words 61–70 (Analogy → Apathy)',
+          topics: ['Analogy', 'Anarchy', 'Anecdote', 'Anguish', 'Animosity', 'Anomaly', 'Antecedent', 'Antipathy', 'Antithesis', 'Apathy'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set07_Words_61_70.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-71-80',
+          group: 'Sets 06–10 (Words 51–100)',
+          title: 'Set 08: Words 71–80 (Aphorism → Arbiter)',
+          topics: ['Aphorism', 'Apocalypse', 'Apocryphal', 'Apotheosis', 'Appease', 'Appreciate', 'Apprehensive', 'Approbation', 'Appropriate', 'Arbiter'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set08_Words_71_80.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-81-90',
+          group: 'Sets 06–10 (Words 51–100)',
+          title: 'Set 09: Words 81–90 (Arbitrary → Ascendancy)',
+          topics: ['Arbitrary', 'Arcane', 'Archaic', 'Archetype', 'Ardent', 'Arduous', 'Aristocratic', 'Artful', 'Artifice', 'Ascendancy'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set09_Words_81_90.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-91-100',
+          group: 'Sets 06–10 (Words 51–100)',
+          title: 'Set 10: Words 91–100 (Ascetic → Austere)',
+          topics: ['Ascetic', 'Assiduous', 'Assimilate', 'Assuage', 'Astute', 'Attrition', 'Audacity', 'Augment', 'Auspicious', 'Austere'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set10_Words_91_100.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-101-110',
+          group: 'Sets 11–13 (Words 101–130)',
+          title: 'Set 11: Words 101–110 (Autocratic → Bastion)',
+          topics: ['Autocratic', 'Autonomous', 'Avarice', 'Avow', 'Avuncular', 'Awry', 'Axiom', 'Banal', 'Bane', 'Bastion'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set11_Words_101_110.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-111-120',
+          group: 'Sets 11–13 (Words 101–130)',
+          title: 'Set 12: Words 111–120 (Beget → Benign)',
+          topics: ['Beget', 'Belabor', 'Beleaguer', 'Belie', 'Belittle', 'Belligerent', 'Bemused', 'Benefactor', 'Benevolent', 'Benign'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set12_Words_111_120.pdf', WS_BOOK],
+        },
+        {
+          id: 'english-wordsmart-121-130',
+          group: 'Sets 11–13 (Words 101–130)',
+          title: 'Set 13: Words 121–130 (Bequest → Brevity)',
+          topics: ['Bequest', 'Bereaved', 'Beset', 'Blasphemy', 'Blatant', 'Blight', 'Blithe', 'Bourgeois', 'Bovine', 'Brevity'],
+          resources: ['resource/iba based/vocab/Word_Smart_1_Set13_Words_121_130.pdf', WS_BOOK],
+        },
+      ],
+    },
+  ],
+  bangla: [
+    {
+      id: 'phenoms-iba-bangla',
+      label: "Phenom's IBA JS Bangla",
+      banglaLabel: 'সূচিপত্র অনুযায়ী ২৯ অধ্যায়',
+      description: 'বাংলা সাহিত্য (প্রাচীন, মধ্য, আধুনিক যুগ ও বিবিধ) এবং বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯) — ব্যাখ্যাসহ ৬৪৭টি MCQ',
+      chapters: [
+        { id: 'bangla-phenoms-01-prachin-jug', group: 'বাংলা সাহিত্য (অধ্যায় ০১–০৪)', title: 'প্রাচীন যুগ (৬৫০–১২০০)', topics: ['চর্যাপদ', 'আদি নিদর্শন', 'বৌদ্ধগান ও দোহা'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-02-moddho-jug', group: 'বাংলা সাহিত্য (অধ্যায় ০১–০৪)', title: 'মধ্যযুগ (১২০১–১৮০০)', topics: ['অন্ধকার যুগ', 'শ্রীকৃষ্ণকীর্তন', 'মঙ্গলকাব্য', 'বৈষ্ণব পদাবলি'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-03-adhunik-jug', group: 'বাংলা সাহিত্য (অধ্যায় ০১–০৪)', title: 'আধুনিক যুগ (১৮০১–বর্তমান)', topics: ['ফোর্ট উইলিয়াম কলেজ', 'মধুসূদন', 'বঙ্কিম', 'রবীন্দ্রনাথ', 'নজরুল', 'সমকালীন'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-04-bibidh-sahitya', group: 'বাংলা সাহিত্য (অধ্যায় ০১–০৪)', title: 'বিবিধ (বাংলা সাহিত্য)', topics: ['পত্রপত্রিকা', 'ছদ্মনাম', 'উপাধি', 'মুক্তিযুদ্ধভিত্তিক সাহিত্য'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-05-somarthok', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'সমার্থক শব্দ', topics: ['প্রতিশব্দ', 'উচ্চ-সম্ভাবনাময় সমার্থক শব্দ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-06-biporitarthok', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বিপরীতার্থক শব্দ', topics: ['বিপরীত শব্দ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-07-paribhashik', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'পারিভাষিক শব্দ', topics: ['প্রশাসনিক ও দাপ্তরিক পরিভাষা'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-08-shobder-srenibibhag', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'শব্দের শ্রেণিবিভাগ', topics: ['তৎসম', 'তদ্ভব', 'দেশি', 'বিদেশি', 'যৌগিক', 'রূঢ়ি', 'যোগরূঢ়'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-09-banan-shuddhikoron', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বানান ও বাক্য শুদ্ধিকরণ', topics: ['প্রমিত বাংলা বানান', 'বাক্য শুদ্ধি'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-10-bhasha-byakoron', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'ভাষা ও ব্যাকরণ', topics: ['সাধু ও চলিত রীতি', 'ব্যাকরণের আলোচ্য বিষয়'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-11-dhwoni-poriborton', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'ধ্বনি ও ধ্বনির পরিবর্তন', topics: ['স্বরধ্বনি', 'ব্যঞ্জনধ্বনি', 'যুক্তবর্ণ', 'ধ্বনি পরিবর্তন'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-12-notto-shotto', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'ণ-ত্ব ও ষ-ত্ব বিধান', topics: ['ণ-ত্ব বিধান', 'ষ-ত্ব বিধান'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-13-sondhi', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'সন্ধি', topics: ['স্বরসন্ধি', 'ব্যঞ্জনসন্ধি', 'বিসর্গ সন্ধি'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-14-lingo', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'নরবাচক ও নারীবাচক শব্দ', topics: ['লিঙ্গান্তর', 'নিত্য স্ত্রী/পুরুষবাচক'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-15-dwirukto', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'দ্বিরুক্ত শব্দ', topics: ['শব্দদ্বৈত', 'ধ্বন্যাত্মক দ্বিরুক্তি'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-16-songkhyabachok', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'সংখ্যাবাচক শব্দ', topics: ['ক্রমবাচক', 'তারিখবাচক', 'পরিমাণবাচক'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-17-bochon', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বচন', topics: ['একবচন', 'বহুবচন'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-18-somas', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'সমাস', topics: ['দ্বন্দ্ব', 'কর্মধারয়', 'তৎপুরুষ', 'বহুব্রীহি', 'দ্বিগু', 'অব্যয়ীভাব'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-19-uposorgo', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'উপসর্গ', topics: ['খাঁটি বাংলা', 'তৎসম', 'বিদেশি উপসর্গ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-20-prokriti-prottoy', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'প্রকৃতি ও প্রত্যয় (কৃৎ ও তদ্ধিত)', topics: ['কৃৎ প্রত্যয়', 'তদ্ধিত প্রত্যয়'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-21-pod-prokoron', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'পদ প্রকরণ', topics: ['বিশেষ্য', 'বিশেষণ', 'সর্বনাম', 'অব্যয়', 'ক্রিয়া'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-22-karok-bibhokti', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'কারক ও বিভক্তি', topics: ['কর্তৃ', 'কর্ম', 'করণ', 'অপাদান', 'অধিকরণ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-23-onusorgo', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'অনুসর্গ', topics: ['অনুসর্গের ব্যবহার'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-24-bakko-prokoron', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বাক্য প্রকরণ', topics: ['সরল', 'জটিল', 'যৌগিক', 'বাক্যের গুণ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-25-joti-chinho', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'যতি চিহ্ন', topics: ['বিরাম চিহ্ন ও বিরতিকাল'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-26-bagdhara', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বাগধারা', topics: ['বাগধারা ও বিশিষ্টার্থক প্রয়োগ'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-27-ek-kothay-prokash', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'এক কথায় প্রকাশ', topics: ['বাক্য সংকোচন'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-28-probad-bakko', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'ইংরেজী প্রবাদ বাক্য', topics: ['বঙ্গানুবাদ ও প্রবাদ-প্রবচন'], resources: [PHENOM_BAN] },
+        { id: 'bangla-phenoms-29-bibidh-byakoron', group: 'বাংলা ব্যাকরণ (অধ্যায় ০৫–২৯)', title: 'বিবিধ (ব্যাকরণ)', topics: ['ব্যাকরণের বিবিধ প্রশ্ন'], resources: [PHENOM_BAN] },
+      ],
+    },
+    {
+      id: 'petrobangla-prev',
+      label: 'Petrobangla Prev (Eminent)',
+      banglaLabel: 'পেট্রোবাংলা বিগত প্রশ্ন (৩০৮ MCQ)',
+      description: 'BAPEX, Titas, GTCL, PGCL, BREB, DESCO ও NESCO বিগত সালের বাংলা প্রশ্ন (৩০৮টি MCQ)',
+      chapters: [
+        {
+          id: 'bangla-petrobangla-prev',
+          title: 'Petrobangla Prev — Bangla (308 MCQs)',
+          topics: ['বানান শুদ্ধি', 'সমার্থক ও বিপরীত', 'বাগধারা', 'সমাস ও সন্ধি', 'সাহিত্য'],
+          resources: [PETRO_EMINENT],
+        },
+      ],
+    },
+    {
+      id: 'buet-nondept-prev',
+      label: 'BUET Based Non-Dept Prev',
+      banglaLabel: 'বুয়েট নন-ডিপার্টমেন্ট বাংলা (৯১ MCQ)',
+      description: 'BUET-held engineering job exams previous Bangla MCQs (91 MCQs)',
+      chapters: [
+        {
+          id: 'bangla-buet-nondept-prev',
+          title: 'BUET Non-Dept Prev — Bangla (91 MCQs)',
+          topics: ['বানান', 'সমাস', 'সন্ধি', 'বাগধারা', 'সাহিত্য'],
+          resources: [BUET_NONDEPT],
+        },
+      ],
+    },
+  ],
+  math: [
+    {
+      id: 'petrobangla-prev',
+      label: 'Petrobangla Prev (Eminent)',
+      description: '29 Petrobangla, BAPEX, Titas, GTCL, PGCL, BREB, DESCO & NESCO previous Math & Analytical MCQs with solutions',
+      chapters: [
+        {
+          id: 'math-petrobangla-prev',
+          title: 'Petrobangla Prev — Math & Analytical (283 MCQs)',
+          topics: ['Arithmetic', 'Percentage & Profit-Loss', 'Algebra', 'Geometry', 'Time & Work', 'Ratio'],
+          resources: [PETRO_EMINENT],
+        },
+      ],
+    },
+    {
+      id: 'buet-nondept-prev',
+      label: 'BUET Based Non-Dept Prev',
+      description: '18 BUET-held engineering job exams previous Math & Analytical MCQs (86 MCQs)',
+      chapters: [
+        {
+          id: 'math-buet-nondept-prev',
+          title: 'BUET Non-Dept Prev — Math & Analytical (86 MCQs)',
+          topics: ['Algebra', 'Arithmetic', 'Percentage', 'Probability', 'Geometry'],
+          resources: [BUET_NONDEPT],
+        },
+      ],
+    },
+  ],
+  gk: [
+    {
+      id: 'bma-gk',
+      label: '95 BMA Special GK Note',
+      banglaLabel: 'Set 01–31 (20 MCQs/Set)',
+      description: 'Bangladesh & International Affairs — 610 GK questions organized into 31 practice sets (20 MCQs per set)',
+      chapters: [
+        { id: 'gk-bma-set-01', group: 'Sets 01–10', title: 'Set 01 (20 MCQs)', topics: ['Bangladesh Affairs', 'Current Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-02', group: 'Sets 01–10', title: 'Set 02 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-03', group: 'Sets 01–10', title: 'Set 03 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-04', group: 'Sets 01–10', title: 'Set 04 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-05', group: 'Sets 01–10', title: 'Set 05 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-06', group: 'Sets 01–10', title: 'Set 06 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-07', group: 'Sets 01–10', title: 'Set 07 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-08', group: 'Sets 01–10', title: 'Set 08 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-09', group: 'Sets 01–10', title: 'Set 09 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-10', group: 'Sets 01–10', title: 'Set 10 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-11', group: 'Sets 11–20', title: 'Set 11 (20 MCQs)', topics: ['Bangladesh & International GK'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-12', group: 'Sets 11–20', title: 'Set 12 (20 MCQs)', topics: ['Bangladesh & International GK'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-13', group: 'Sets 11–20', title: 'Set 13 (20 MCQs)', topics: ['Bangladesh & International GK'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-14', group: 'Sets 11–20', title: 'Set 14 (20 MCQs)', topics: ['Bangladesh & International GK'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-15', group: 'Sets 11–20', title: 'Set 15 (20 MCQs)', topics: ['Bangladesh & International GK'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-16', group: 'Sets 11–20', title: 'Set 16 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-17', group: 'Sets 11–20', title: 'Set 17 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-18', group: 'Sets 11–20', title: 'Set 18 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-19', group: 'Sets 11–20', title: 'Set 19 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-20', group: 'Sets 11–20', title: 'Set 20 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-21', group: 'Sets 21–31', title: 'Set 21 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-22', group: 'Sets 21–31', title: 'Set 22 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-23', group: 'Sets 21–31', title: 'Set 23 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-24', group: 'Sets 21–31', title: 'Set 24 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-25', group: 'Sets 21–31', title: 'Set 25 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-26', group: 'Sets 21–31', title: 'Set 26 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-27', group: 'Sets 21–31', title: 'Set 27 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-28', group: 'Sets 21–31', title: 'Set 28 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-29', group: 'Sets 21–31', title: 'Set 29 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-30', group: 'Sets 21–31', title: 'Set 30 (20 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+        { id: 'gk-bma-set-31', group: 'Sets 21–31', title: 'Set 31 (10 MCQs)', topics: ['International Affairs'], resources: [BMA_GK] },
+      ],
+    },
+    {
+      id: 'petrobangla-prev',
+      label: 'Petrobangla Prev (Eminent)',
+      description: '34 Petrobangla & Power Sector previous Bangladesh Affairs, International Affairs & General Science MCQs (451 MCQs)',
+      chapters: [
+        {
+          id: 'gk-petrobangla-prev',
+          title: 'Petrobangla Prev — GK & General Science (451 MCQs)',
+          topics: ['Bangladesh Affairs', 'International Affairs', 'Energy & Power Sector', 'General Science'],
+          resources: [PETRO_EMINENT],
+        },
+      ],
+    },
+    {
+      id: 'buet-nondept-prev',
+      label: 'BUET Based Non-Dept Prev',
+      description: '18 BUET-held engineering job exams previous GK & Science MCQs (264 MCQs)',
+      chapters: [
+        {
+          id: 'gk-buet-nondept-prev',
+          title: 'BUET Non-Dept Prev — GK & General Science (264 MCQs)',
+          topics: ['Bangladesh Affairs', 'International Affairs', 'Energy & Power', 'General Science'],
+          resources: [BUET_NONDEPT],
+        },
+      ],
+    },
+  ],
+  cse: [
+    {
+      id: 'software-engineering',
+      label: 'Software Engineering',
+      description: '150 Exam-Grade MCQs (SDLC, Agile/Scrum, SRS, Cohesion/Coupling, UML, GoF Patterns, Testing, Cyclomatic Complexity, CMMI, COCOMO, PERT, Git & REST)',
+      chapters: [
+        {
+          id: 'cse-se-part-a-sdlc-agile',
+          title: 'Part A: SDLC, Models, Agile & Scrum (Q1–Q30)',
+          topics: ['Pressman', 'Brooks Law', 'TELOS', 'Waterfall', 'V-Model', 'Spiral', 'Scrum', 'XP', 'Kanban', 'RUP'],
+          resources: [],
+        },
+        {
+          id: 'cse-se-part-b-requirements-srs',
+          title: 'Part B: Requirements Engineering & SRS (Q31–Q50)',
+          topics: ['IEEE 830', 'Functional vs NFR', 'Ethnography', 'JAD', 'RTM', 'MoSCoW'],
+          resources: [],
+        },
+        {
+          id: 'cse-se-part-c-design-uml-patterns',
+          title: 'Part C: Design, Cohesion, Coupling, UML & GoF Patterns (Q51–Q85)',
+          topics: ['Cohesion', 'Coupling', 'SOLID', 'MVC', 'DFD', 'UML 2.0', 'GoF Patterns', 'Microservices'],
+          resources: [],
+        },
+        {
+          id: 'cse-se-part-d-testing-sqa-cmmi',
+          title: 'Part D: Testing, Cyclomatic Complexity, SQA & CMMI (Q86–Q120)',
+          topics: ['V&V', 'Stubs & Drivers', 'BVA 4n+1', 'McCabe V(G)', 'Coverage', 'SQA/SQC', 'CMMI', 'ISO 25010'],
+          resources: [],
+        },
+        {
+          id: 'cse-se-part-e-metrics-cocomo-git',
+          title: 'Part E: Metrics, COCOMO, FP, PERT, Git, Maintenance & APIs (Q121–Q150)',
+          topics: ['Function Points', 'COCOMO', 'PERT/CPM', 'RMMM', 'Git', 'Maintenance', 'Availability', 'REST & CI/CD'],
+          resources: [],
+        },
+      ],
+    },
+    {
+      id: 'petrobangla-prev',
+      label: 'Petrobangla Prev (Eminent)',
+      description: '19 Petrobangla & Power Sector previous Computer & ICT MCQs (86 MCQs)',
+      chapters: [
+        {
+          id: 'cse-petrobangla-prev',
+          title: 'Petrobangla Prev — Computer & ICT (86 MCQs)',
+          topics: ['Computer Fundamentals', 'Networking', 'OS & DBMS', 'Cybersecurity', 'ICT'],
+          resources: [PETRO_EMINENT],
+        },
+      ],
+    },
+    {
+      id: 'buet-nondept-prev',
+      label: 'BUET Based Non-Dept Prev',
+      description: 'BUET-held engineering job exams previous Computer & ICT MCQs (4 MCQs)',
+      chapters: [
+        {
+          id: 'cse-buet-nondept-prev',
+          title: 'BUET Non-Dept Prev — Computer & ICT (4 MCQs)',
+          topics: ['Computer & ICT'],
+          resources: [BUET_NONDEPT],
+        },
+      ],
+    },
+  ],
+};
+
+export const PREVIOUS_PAPER_RESOURCES: { label: string; path: string }[] = [
+  { label: 'BUET Based Non-Dept MCQ (Full PDF)', path: BUET_NONDEPT },
+  { label: 'Petrobangla Eminent Publication (Full Job Solution PDF)', path: PETRO_EMINENT },
+  { label: '95 BMA Special GK Note (Full PDF)', path: BMA_GK },
+  { label: "Phenom's IBA JS Bangla (Full Book PDF)", path: PHENOM_BAN },
+  { label: 'Cliffs TOEFL Preparation Guide (Full Book PDF)', path: CLIFFS_TOEFL },
+  { label: "Phenom's IBA JS English (Full Book PDF)", path: PHENOM_ENG },
+  { label: 'Word Smart 1 — Set 01 (Words 01–10)', path: WS_SET1 },
+  { label: 'Word Smart 1 — Complete 16 Parts Master Book', path: WS_BOOK },
+  { label: 'Petrobangla AM (CSE/IT) 2024 — BUET', path: 'resource/petrobangla/petrobangla2024.pdf' },
+  { label: 'PGCB AE (CSE) 2024 — BUET', path: 'resource/buet based/powergrip_buet_2024.pdf' },
+  { label: 'TGTDCL AE (CSE) 2024 — BUET', path: 'resource/buet based/TGTDCL_buet_2024.pdf' },
+  { label: 'BTCL JAM 2024 — BUET', path: 'resource/buet based/btcl_2024_buet.pdf' },
+  { label: 'Bank IT Exams 2020–2026 (BIBM)', path: 'resource/bankspecific/bank_it_exam_2020_2026.pdf' },
+];
+
+export function resourceUrl(path: string): string {
+  return '/' + path.split('/').map(encodeURIComponent).join('/');
+}
+
+export function slotOrderIndex(subject: SubjectId, chapterId: string): number {
+  let i = 0;
+  for (const part of SYLLABUS[subject]) {
+    for (const c of part.chapters) {
+      if (c.id === chapterId) return i;
+      i++;
+    }
+  }
+  return 999;
+}

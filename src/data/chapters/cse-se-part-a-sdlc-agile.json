@@ -1,0 +1,506 @@
+{
+  "id": "cse-se-part-a-sdlc-agile",
+  "subject": "cse",
+  "partId": "software-engineering",
+  "title": "Part A: SDLC, Models, Agile & Scrum (Q1–Q30)",
+  "subtitle": "Pressman Layers, Brooks's Law, TELOS, Waterfall, V-Model, Spiral, RAD, Scrum, XP, Kanban & RUP (30 MCQs)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "IBA",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Software Engineering",
+    "CSE Technical",
+    "BD Govt IT & Bank Jobs"
+  ],
+  "notesMarkdown": "## Part A: SDLC, Models, Agile & Scrum (Q1–Q30)\n\nPressman Layers, Brooks's Law, TELOS, Waterfall, V-Model, Spiral, RAD, Scrum, XP, Kanban & RUP\n\n- **Q1.** Software consists of: → **`Program + Data + Documentation`** (Software = executable programs + associated data structures + documentation.)\n- **Q2.** Unlike hardware, software does NOT wear out physically; instead it: → **`Deteriorates due to changes`** (Software does not wear out physically, but repeated changes introduce defects and cause deterioration.)\n- **Q3.** Which is the bedrock (bottom-most) layer of Software Engineering according to Pressman? → **`Quality Focus`** (Pressman's 4 layered architecture from bottom to top: Quality Focus -> Process -> Methods -> Tools.)\n- **Q4.** “Adding manpower to a late software project makes it later” is known as: → **`Brooks's Law`** (Brooks's Law (Fred Brooks, The Mythical Man-Month): adding people to a late project increases ramp-up and communication overhead.)\n- **Q5.** Which phase of the SDLC consumes the highest percentage (60%–80%) of total lifecycle cost? → **`Maintenance`** (Maintenance accounts for 60%–80% of total software lifecycle cost.)\n- **Q6.** In which SDLC phase is the Feasibility Study conducted? → **`Planning / Requirement Analysis`** (Feasibility study is conducted during Planning / Requirement Analysis before committing major resources.)\n- **Q7.** In TELOS feasibility analysis, what does \"O\" stand for? → **`Operational`** (TELOS = Technical, Economic, Legal, Operational, Schedule.)\n- **Q8.** Who originally proposed the classic Waterfall model (1970)? → **`Winston Royce`** (Winston Royce published the paper describing the sequential Waterfall model in 1970.)\n- **Q9.** The Waterfall model is MOST suitable when: → **`Requirements are clear, fixed, and well-understood`** (Waterfall works best when requirements are stable, clear, and well-understood upfront.)\n- **Q10.** Which SDLC model pairs every development phase directly with a corresponding testing phase? → **`V-Model`** (The V-Model (Verification & Validation) maps each development stage directly to a matching test stage.)\n- **Q11.** Which SDLC model explicitly incorporates Risk Analysis in every iteration? → **`Spiral`** (Barry Boehm's Spiral model includes explicit Risk Analysis in every cycle.)\n- **Q12.** In Barry Boehm's Spiral model, the radius of the spiral represents: → **`Cumulative Cost`** (In the Spiral model, the radial dimension (radius) represents cumulative cost.)\n- **Q13.** In the Spiral model, the angular dimension represents: → **`Progress made in completing each cycle`** (In the Spiral model, the angular dimension represents progress made in completing each cycle.)\n- **Q14.** Which model is best when the customer has only a vague idea of requirements? → **`Prototyping`** (Prototyping helps clarify vague requirements early through interactive mockups.)\n- **Q15.** What is the typical time frame for the RAD (Rapid Application Development) model? → **`60–90 days`** (RAD typically targets rapid delivery within 60–90 days using component reuse and parallel teams.)\n- **Q16.** Which model delivers the core working product first and adds features in subsequent releases? → **`Incremental`** (The Incremental model delivers a core working product first and adds features in successive increments.)\n- **Q17.** Which is NOT one of the 4 Agile Manifesto values? → **`Processes and tools over individuals`** (The Agile Manifesto values 'Individuals and interactions over processes and tools' — option (c) reverses it.)\n- **Q18.** In Scrum, who is responsible for prioritizing the Product Backlog? → **`Product Owner`** (The Product Owner owns and prioritizes the Product Backlog to maximize business value.)\n- **Q19.** What is the primary role of the Scrum Master? → **`Remove impediments and coach the team on Scrum`** (The Scrum Master is a servant-leader who removes impediments and coaches the team on Scrum practices.)\n- **Q20.** Typical duration of a Scrum Sprint is: → **`1–4 weeks`** (A Scrum Sprint is time-boxed to 1–4 weeks (most commonly 2 weeks).)\n- **Q21.** How long should a Daily Scrum (Stand-up) meeting last? → **`15 minutes`** (The Daily Scrum is strictly time-boxed to 15 minutes.)\n- **Q22.** Which Scrum ceremony focuses on improving the team's internal process after a Sprint? → **`Sprint Retrospective`** (Sprint Retrospective inspects how the team worked and identifies process improvements for the next Sprint.)\n- **Q23.** Which Agile methodology strongly emphasizes Pair Programming and TDD? → **`Extreme Programming (XP)`** (Extreme Programming (XP) emphasizes Pair Programming, Test-Driven Development (TDD), and Continuous Integration.)\n- **Q24.** Which Agile method uses visual boards with WIP (Work In Progress) limits and no fixed Sprints? → **`Kanban`** (Kanban uses a visual workflow board with explicit WIP limits and continuous flow without fixed Sprints.)\n- **Q25.** Which deployment strategy runs the old and new systems simultaneously to reduce risk? → **`Parallel Deployment`** (Parallel deployment runs legacy and new systems side-by-side until the new system is verified.)\n- **Q26.** Firmware is typically stored in: → **`ROM / Flash memory`** (Firmware is low-level software stored in non-volatile ROM or Flash memory.)\n- **Q27.** Java is considered platform-independent primarily because of: → **`JVM executing bytecode`** (Java compiles to platform-neutral bytecode executed by the Java Virtual Machine (JVM) on any OS.)\n- **Q28.** Which of the following is System Software? → **`Linux Kernel`** (The Linux Kernel is core system software; Excel, T24, and Photoshop are application software.)\n- **Q29.** In Rational Unified Process (RUP), the four phases in order are: → **`Inception, Elaboration, Construction, Transition`** (RUP phases in order: Inception -> Elaboration -> Construction -> Transition (I-E-C-T).)\n- **Q30.** Cleanroom Software Engineering relies heavily on: → **`Formal mathematical verification and statistical quality control`** (Cleanroom SE uses formal mathematical verification (correctness proofs) and statistical quality control.)",
+  "mcqs": [
+    {
+      "id": "cse-se-part-a-sdlc-agile-q1",
+      "question": "Software consists of:",
+      "options": [
+        "Program + Hardware",
+        "Program + Data + Documentation",
+        "Only executable code",
+        "Only source code"
+      ],
+      "correctIndex": 1,
+      "explanation": "Software = executable programs + associated data structures + documentation.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q1"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q2",
+      "question": "Unlike hardware, software does NOT wear out physically; instead it:",
+      "options": [
+        "Rusts",
+        "Deteriorates due to changes",
+        "Never fails",
+        "Stops after 5 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "Software does not wear out physically, but repeated changes introduce defects and cause deterioration.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q2"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q3",
+      "question": "Which is the bedrock (bottom-most) layer of Software Engineering according to Pressman?",
+      "options": [
+        "Tools",
+        "Methods",
+        "Process",
+        "Quality Focus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pressman's 4 layered architecture from bottom to top: Quality Focus -> Process -> Methods -> Tools.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q3"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q4",
+      "question": "“Adding manpower to a late software project makes it later” is known as:",
+      "options": [
+        "Moore's Law",
+        "Brooks's Law",
+        "Lehman's Law",
+        "Conway's Law"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brooks's Law (Fred Brooks, The Mythical Man-Month): adding people to a late project increases ramp-up and communication overhead.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q4"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q5",
+      "question": "Which phase of the SDLC consumes the highest percentage (60%–80%) of total lifecycle cost?",
+      "options": [
+        "Design",
+        "Coding",
+        "Testing",
+        "Maintenance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Maintenance accounts for 60%–80% of total software lifecycle cost.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q5"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q6",
+      "question": "In which SDLC phase is the Feasibility Study conducted?",
+      "options": [
+        "Planning / Requirement Analysis",
+        "Design",
+        "Implementation",
+        "Deployment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Feasibility study is conducted during Planning / Requirement Analysis before committing major resources.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q6"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q7",
+      "question": "In TELOS feasibility analysis, what does \"O\" stand for?",
+      "options": [
+        "Object-Oriented",
+        "Operational",
+        "Optimization",
+        "Organizational"
+      ],
+      "correctIndex": 1,
+      "explanation": "TELOS = Technical, Economic, Legal, Operational, Schedule.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q7"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q8",
+      "question": "Who originally proposed the classic Waterfall model (1970)?",
+      "options": [
+        "Barry Boehm",
+        "Winston Royce",
+        "Edsger Dijkstra",
+        "Alan Turing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Winston Royce published the paper describing the sequential Waterfall model in 1970.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q8"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q9",
+      "question": "The Waterfall model is MOST suitable when:",
+      "options": [
+        "Requirements change frequently",
+        "Requirements are clear, fixed, and well-understood",
+        "Risk is very high",
+        "Customer wants rapid prototypes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Waterfall works best when requirements are stable, clear, and well-understood upfront.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q9"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q10",
+      "question": "Which SDLC model pairs every development phase directly with a corresponding testing phase?",
+      "options": [
+        "Waterfall",
+        "RAD",
+        "V-Model",
+        "Spiral"
+      ],
+      "correctIndex": 2,
+      "explanation": "The V-Model (Verification & Validation) maps each development stage directly to a matching test stage.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q10"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q11",
+      "question": "Which SDLC model explicitly incorporates Risk Analysis in every iteration?",
+      "options": [
+        "Waterfall",
+        "Spiral",
+        "Incremental",
+        "RAD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Barry Boehm's Spiral model includes explicit Risk Analysis in every cycle.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q11"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q12",
+      "question": "In Barry Boehm's Spiral model, the radius of the spiral represents:",
+      "options": [
+        "Progress",
+        "Cumulative Cost",
+        "Number of Developers",
+        "Bug Count"
+      ],
+      "correctIndex": 1,
+      "explanation": "In the Spiral model, the radial dimension (radius) represents cumulative cost.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q12"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q13",
+      "question": "In the Spiral model, the angular dimension represents:",
+      "options": [
+        "Cumulative Cost",
+        "Risk",
+        "Progress made in completing each cycle",
+        "LOC"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the Spiral model, the angular dimension represents progress made in completing each cycle.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q13"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q14",
+      "question": "Which model is best when the customer has only a vague idea of requirements?",
+      "options": [
+        "Waterfall",
+        "Prototyping",
+        "V-Model",
+        "Cleanroom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prototyping helps clarify vague requirements early through interactive mockups.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q14"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q15",
+      "question": "What is the typical time frame for the RAD (Rapid Application Development) model?",
+      "options": [
+        "1–2 weeks",
+        "60–90 days",
+        "2–3 years",
+        "5 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "RAD typically targets rapid delivery within 60–90 days using component reuse and parallel teams.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q15"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q16",
+      "question": "Which model delivers the core working product first and adds features in subsequent releases?",
+      "options": [
+        "Waterfall",
+        "Incremental",
+        "Big Bang",
+        "V-Model"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Incremental model delivers a core working product first and adds features in successive increments.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q16"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q17",
+      "question": "Which is NOT one of the 4 Agile Manifesto values?",
+      "options": [
+        "Working software over comprehensive documentation",
+        "Responding to change over following a plan",
+        "Processes and tools over individuals",
+        "Customer collaboration over contract negotiation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Agile Manifesto values 'Individuals and interactions over processes and tools' — option (c) reverses it.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q17"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q18",
+      "question": "In Scrum, who is responsible for prioritizing the Product Backlog?",
+      "options": [
+        "Scrum Master",
+        "Product Owner",
+        "QA Lead",
+        "CEO"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Product Owner owns and prioritizes the Product Backlog to maximize business value.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q18"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q19",
+      "question": "What is the primary role of the Scrum Master?",
+      "options": [
+        "Write all code",
+        "Assign tasks like a boss",
+        "Remove impediments and coach the team on Scrum",
+        "Approve budget"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Scrum Master is a servant-leader who removes impediments and coaches the team on Scrum practices.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q19"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q20",
+      "question": "Typical duration of a Scrum Sprint is:",
+      "options": [
+        "1–4 weeks",
+        "6 months",
+        "1 day",
+        "1 year"
+      ],
+      "correctIndex": 0,
+      "explanation": "A Scrum Sprint is time-boxed to 1–4 weeks (most commonly 2 weeks).",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q20"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q21",
+      "question": "How long should a Daily Scrum (Stand-up) meeting last?",
+      "options": [
+        "1 hour",
+        "15 minutes",
+        "45 minutes",
+        "2 hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Daily Scrum is strictly time-boxed to 15 minutes.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q21"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q22",
+      "question": "Which Scrum ceremony focuses on improving the team's internal process after a Sprint?",
+      "options": [
+        "Sprint Planning",
+        "Sprint Review",
+        "Sprint Retrospective",
+        "Daily Scrum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sprint Retrospective inspects how the team worked and identifies process improvements for the next Sprint.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q22"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q23",
+      "question": "Which Agile methodology strongly emphasizes Pair Programming and TDD?",
+      "options": [
+        "Kanban",
+        "Extreme Programming (XP)",
+        "Waterfall",
+        "RUP"
+      ],
+      "correctIndex": 1,
+      "explanation": "Extreme Programming (XP) emphasizes Pair Programming, Test-Driven Development (TDD), and Continuous Integration.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q23"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q24",
+      "question": "Which Agile method uses visual boards with WIP (Work In Progress) limits and no fixed Sprints?",
+      "options": [
+        "Scrum",
+        "Kanban",
+        "Spiral",
+        "V-Model"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kanban uses a visual workflow board with explicit WIP limits and continuous flow without fixed Sprints.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q24"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q25",
+      "question": "Which deployment strategy runs the old and new systems simultaneously to reduce risk?",
+      "options": [
+        "Direct Cutover",
+        "Parallel Deployment",
+        "Big Bang",
+        "Phased"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel deployment runs legacy and new systems side-by-side until the new system is verified.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q25"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q26",
+      "question": "Firmware is typically stored in:",
+      "options": [
+        "RAM",
+        "CPU Registers",
+        "ROM / Flash memory",
+        "Cache"
+      ],
+      "correctIndex": 2,
+      "explanation": "Firmware is low-level software stored in non-volatile ROM or Flash memory.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q26"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q27",
+      "question": "Java is considered platform-independent primarily because of:",
+      "options": [
+        "C compiler",
+        "JVM executing bytecode",
+        "Direct assembly",
+        "Windows API"
+      ],
+      "correctIndex": 1,
+      "explanation": "Java compiles to platform-neutral bytecode executed by the Java Virtual Machine (JVM) on any OS.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q27"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q28",
+      "question": "Which of the following is System Software?",
+      "options": [
+        "MS Excel",
+        "Temenos T24",
+        "Linux Kernel",
+        "Photoshop"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Linux Kernel is core system software; Excel, T24, and Photoshop are application software.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q28"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q29",
+      "question": "In Rational Unified Process (RUP), the four phases in order are:",
+      "options": [
+        "Inception, Elaboration, Construction, Transition",
+        "Plan, Do, Check, Act",
+        "Analysis, Design, Code, Test",
+        "Init, Build, Ship, Close"
+      ],
+      "correctIndex": 0,
+      "explanation": "RUP phases in order: Inception -> Elaboration -> Construction -> Transition (I-E-C-T).",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q29"
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-q30",
+      "question": "Cleanroom Software Engineering relies heavily on:",
+      "options": [
+        "Pair programming",
+        "Formal mathematical verification and statistical quality control",
+        "Throwaway UI prototypes",
+        "Ad-hoc coding"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cleanroom SE uses formal mathematical verification (correctness proofs) and statistical quality control.",
+      "examTaker": "BIBM",
+      "topic": "Part A",
+      "sourceTag": "Software Engineering Master Book • Q30"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc1",
+      "front": "Software consists of:",
+      "back": "Program + Data + Documentation — Software = executable programs + associated data structures + documentation."
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc2",
+      "front": "Unlike hardware, software does NOT wear out physically; instead it:",
+      "back": "Deteriorates due to changes — Software does not wear out physically, but repeated changes introduce defects and cause deterioration."
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc3",
+      "front": "Which is the bedrock (bottom-most) layer of Software Engineering according to Pressman?",
+      "back": "Quality Focus — Pressman's 4 layered architecture from bottom to top: Quality Focus -> Process -> Methods -> Tools."
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc4",
+      "front": "“Adding manpower to a late software project makes it later” is known as:",
+      "back": "Brooks's Law — Brooks's Law (Fred Brooks, The Mythical Man-Month): adding people to a late project increases ramp-up and communication overhead."
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc5",
+      "front": "Which phase of the SDLC consumes the highest percentage (60%–80%) of total lifecycle cost?",
+      "back": "Maintenance — Maintenance accounts for 60%–80% of total software lifecycle cost."
+    },
+    {
+      "id": "cse-se-part-a-sdlc-agile-fc6",
+      "front": "In which SDLC phase is the Feasibility Study conducted?",
+      "back": "Planning / Requirement Analysis — Feasibility study is conducted during Planning / Requirement Analysis before committing major resources."
+    }
+  ]
+}

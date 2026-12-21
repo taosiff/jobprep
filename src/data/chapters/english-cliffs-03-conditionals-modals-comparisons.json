@@ -1,0 +1,162 @@
+{
+  "id": "english-cliffs-03-conditionals-modals-comparisons",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Cliffs 03: Conditionals, Would Rather, Comparisons & Connectors",
+  "subtitle": "Unreal Conditionals, Used To, Would Rather That, Multiple/Double Comparatives & So/Such (pp. 114–166)",
+  "examTakers": ["IBA", "BIBM", "BPSC"],
+  "targetOrgs": ["bangladesh-bank-ad", "bangladesh-bank-it", "nsi-ad", "petrobangla-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-19",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Items 15–20 (pp. 114–166) + Mini-Test 2",
+  "summaryPoints": [
+    "MUST MEMORIZE — Unreal Conditionals (p. 117): Present Unreal = 'If + S + V2 (ALWAYS were, never was!), S + would/could + V1'. Past Unreal = 'If + S + had V3, S + would/could have + V3'. Inverted (no 'if'): 'Had we known, we would have gone.'",
+    "MUST MEMORIZE — As If / As Though & Wish (pp. 119–120): Always indicate contrary-to-fact → shift tense back (present unreal = V2 / 'were'; past unreal = 'had + V3').",
+    "MUST MEMORIZE — Used To vs Be/Get Used To (p. 123): 'S + used to + V1' (past discontinued habit) vs 'S + be/get used to + V-ing' (accustomed to).",
+    "MUST MEMORIZE — Would Rather (p. 125–127): Same subject = 'would rather + V1' (past: 'would rather have + V3'). Different subject (contrary to fact) = 'S1 + would rather that + S2 + V2 (present) / had V3 (past)'! Present subjunctive = 'would rather that + S2 + V1'.",
+    "MUST MEMORIZE — Multiple Number Comparatives (p. 145): 'half / twice / three times + AS + much/many + (noun) + AS' — NEVER say 'twice more than'!",
+    "MUST MEMORIZE — Double Comparatives (p. 146): 'The + comparative + S + V, the + comparative + S + V' ('The hotter it is, the more miserable I feel').",
+    "MUST MEMORIZE — No Sooner (p. 146): 'No sooner + had + S + V3 + THAN + S + V2' (NEVER 'when'!).",
+    "MUST MEMORIZE — Enough (p. 152): 'adjective/adverb + ENOUGH' ('old enough') vs 'ENOUGH + noun' ('enough money').",
+    "MUST MEMORIZE — Cause Connectors (pp. 153–158): 'Because + S + V' vs 'Because of + Noun Phrase'; 'so + adj/adv + that' vs 'such + a/an + adj + singular count noun + that' (OR 'so + adj + a + singular noun + that')."
+  ],
+  "quickFormulasOrRules": [
+    "Multiple Comparison: twice AS much AS (✗ twice more than!)",
+    "No sooner HAD + S + V3 + THAN + S + V2  ||  Adj + ENOUGH vs ENOUGH + Noun",
+    "Because + Clause (S+V)  ||  Because of / Due to + Noun Phrase",
+    "Linking Verbs + ADJECTIVE (not adverb!): be, become, remain, stay, appear, feel, look, seem, smell, sound, taste"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl03-01",
+      "front": "Cliffs p. 145: Why is 'This encyclopedia costs twice more than the other one' WRONG?",
+      "back": "Multiple number comparatives (half, twice, three times) MUST use 'as...as', NEVER 'more...than'! Correct: 'costs twice as much as the other one'.",
+      "mnemonic": "Twice AS MUCH AS — never twice more than!",
+      "tag": "Cliffs p. 145"
+    },
+    {
+      "id": "fc-cl03-02",
+      "front": "Cliffs p. 136: List the Linking (Copulative) Verbs that take an ADJECTIVE instead of an adverb!",
+      "back": "be, become, remain, stay, appear, feel, look, seem, smell, sound, taste. ('Mary feels BAD about the test', NOT 'badly'!).",
+      "mnemonic": "5 Senses (feel/look/smell/sound/taste) + seem/appear/become/remain → ADJECTIVE!",
+      "tag": "Cliffs p. 136"
+    },
+    {
+      "id": "fc-cl03-03",
+      "front": "Cliffs p. 152: Where does 'enough' go with an adjective vs with a noun?",
+      "back": "AFTER an adjective/adverb ('tall enough', 'fast enough') and BEFORE a noun ('enough time', 'enough money').",
+      "mnemonic": "Adj + ENOUGH + Noun",
+      "tag": "Cliffs p. 152"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-cl03-01",
+      "question": "This reference manual costs _____ the paperback edition.",
+      "options": [
+        "twice more than",
+        "twice as much as",
+        "two times more than",
+        "twice as many as"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiple number comparatives use 'twice + as + much/many + as' (Cliffs p. 145). Price/cost is non-count → 'twice as much as'.",
+      "mnemonic": "Twice AS MUCH AS.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 145"
+    },
+    {
+      "id": "mcq-cl03-02",
+      "question": "No sooner _____ the office than the power outage struck the entire building.",
+      "options": [
+        "had she left",
+        "she had left",
+        "did she left",
+        "she left"
+      ],
+      "correctIndex": 0,
+      "explanation": "'No sooner' at the start of a sentence triggers auxiliary inversion (Cliffs p. 146): 'No sooner had she left ... than ...'.",
+      "mnemonic": "No sooner + HAD + Subject + V3 + THAN.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 146"
+    },
+    {
+      "id": "mcq-cl03-03",
+      "question": "The climate of Dhaka is much more humid than _____.",
+      "options": [
+        "Kathmandu",
+        "that of Kathmandu",
+        "those of Kathmandu",
+        "Kathmandu's one"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avoid illogical comparisons (Cliffs p. 142): compare 'the climate' (singular) with 'that of Kathmandu', not with the city itself!",
+      "mnemonic": "Singular compared noun → 'that of'; Plural → 'those of'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 142"
+    },
+    {
+      "id": "mcq-cl03-04",
+      "question": "Henry is not _____ to apply for the senior director position, nor does he have _____.",
+      "options": [
+        "enough experienced, experience enough",
+        "experienced enough, enough experience",
+        "enough experienced, enough experience",
+        "experienced enough, experience enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Enough' follows adjectives ('experienced enough') and precedes nouns ('enough experience') (Cliffs p. 152).",
+      "mnemonic": "Adjective + ENOUGH | ENOUGH + Noun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 152"
+    },
+    {
+      "id": "mcq-cl03-05",
+      "question": "Mary feels _____ about the outcome of the test, even though the soup she cooked tastes _____.",
+      "options": ["badly, deliciously", "bad, delicious", "badly, delicious", "bad, deliciously"],
+      "correctIndex": 1,
+      "explanation": "Both 'feel' and 'taste' are linking (copulative) verbs and take ADJECTIVES, not adverbs (Cliffs p. 136).",
+      "mnemonic": "Linking verb + Adjective ('feel bad', 'taste delicious').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 136"
+    },
+    {
+      "id": "mcq-cl03-06",
+      "question": "_____ we known about the rescheduled exam date, we would have arrived an hour earlier.",
+      "options": ["If", "Were", "Had", "Should"],
+      "correctIndex": 2,
+      "explanation": "Inverted past unreal conditional omits 'if' and fronts 'Had' (Cliffs p. 118): 'Had we known..., we would have arrived...'.",
+      "mnemonic": "Had + S + V3 = If + S + had + V3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Cliffs TOEFL p. 118"
+    },
+    {
+      "id": "mcq-cl03-07",
+      "question": "The flight was delayed for three hours _____ the dense winter fog.",
+      "options": ["because", "because of", "since", "although"],
+      "correctIndex": 1,
+      "explanation": "'The dense winter fog' is a noun phrase (no verb), so it requires the preposition 'because of' (Cliffs p. 153).",
+      "mnemonic": "Because + S + V; Because of + Noun Phrase.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 153"
+    },
+    {
+      "id": "mcq-cl03-08",
+      "question": "It was _____ interesting lecture that nobody noticed the time passing.",
+      "options": ["so", "such", "such an", "so an"],
+      "correctIndex": 2,
+      "explanation": "With a singular countable noun ('lecture'), use 'such + a/an + adjective + noun + that' (Cliffs p. 156): 'such an interesting lecture that'.",
+      "mnemonic": "Such + a/an + adj + singular noun + that.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Cliffs TOEFL p. 156"
+    }
+  ],
+  "written": []
+}
