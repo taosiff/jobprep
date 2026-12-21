@@ -23,6 +23,7 @@ export interface ActiveMcqPreset {
   title: string;
   chapterIds: string[];
   onlyQuestionIds?: string[];
+  progressKey?: string;
   initialNegativeMark?: number;
   customQuestions?: { question: McqQuestion; chapterId: string; chapterTitle: string; subject: SubjectId }[];
 }
@@ -147,12 +148,14 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
     let wrongCount = 0;
     const correctIds: string[] = [];
     const wrongIds: string[] = [];
-    const touchedIds = Array.from(
-      new Set([
-        ...activePool.map((q) => q.chapterId),
-        ...(preset?.chapterIds ?? []),
-      ])
-    );
+    const touchedIds = preset?.progressKey
+      ? [preset.progressKey]
+      : Array.from(
+          new Set([
+            ...activePool.map((q) => q.chapterId),
+            ...(preset?.chapterIds ?? []),
+          ])
+        );
 
     for (const q of activePool) {
       const chosen = answers[q.id];

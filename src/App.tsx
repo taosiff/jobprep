@@ -542,6 +542,7 @@ export const App: React.FC = () => {
               selectedSubject={selectedSubject}
               onSelectSubject={setSelectedSubject}
               statuses={revisionStatuses}
+              progressMap={studyState.chapterProgress}
               overdueTotalCount={overdueTotalCount}
               reminderThresholdDays={studyState.reminderThresholdDays}
               onOpenRevisionQueue={() => setActiveTab('revision')}
@@ -569,12 +570,13 @@ export const App: React.FC = () => {
                 });
                 setActiveTab('mcq');
               }}
-              onStartCustomMcqSet={(title, chapterIds, onlyQuestionIds) => {
+              onStartCustomMcqSet={(title, chapterIds, onlyQuestionIds, progressKey) => {
                 setMcqPreset({
                   mode: 'mcq',
                   title,
                   chapterIds,
                   onlyQuestionIds,
+                  progressKey,
                 });
                 setActiveTab('mcq');
               }}

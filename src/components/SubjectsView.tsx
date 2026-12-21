@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { SUBJECT_ORDER, SYLLABUS, resourceUrl } from '../data/syllabus';
-import { StudyChapter, SubjectId } from '../types';
+import { ChapterProgress, StudyChapter, SubjectId } from '../types';
 import {
   ChapterRevisionStatus,
   buildIcsReminderFile,
@@ -26,6 +26,7 @@ interface SubjectsViewProps {
   selectedSubject: SubjectId | null;
   onSelectSubject: (subject: SubjectId | null) => void;
   statuses: ChapterRevisionStatus[];
+  progressMap: Record<string, ChapterProgress>;
   overdueTotalCount: number;
   reminderThresholdDays: number;
   onOpenRevisionQueue: () => void;
@@ -33,16 +34,81 @@ interface SubjectsViewProps {
   onOpenRevisionSheet: (title: string, subtitle: string, chapters: StudyChapter[]) => void;
   onStartAllSubjectMcq: (subject: SubjectId, chapters: StudyChapter[]) => void;
   onStartChapterMcq: (chapter: StudyChapter) => void;
-  onStartCustomMcqSet: (title: string, chapterIds: string[], onlyQuestionIds: string[]) => void;
+  onStartCustomMcqSet: (
+    title: string,
+    chapterIds: string[],
+    onlyQuestionIds: string[],
+    progressKey?: string
+  ) => void;
   onStartChapterWritten: (chapter: StudyChapter) => void;
   onMarkLearnedDate: (chapterId: string, isoDate: string) => void;
   onOpenStudio: () => void;
 }
 
+function getCompletionStyle(practiceCount: number) {
+  if (practiceCount >= 3) {
+    return {
+      rowClass: 'bg-emerald-50/75 border-l-4 border-l-emerald-500 hover:bg-emerald-50',
+      pillClass:
+        'border-emerald-300 bg-emerald-100 text-emerald-900 font-semibold hover:bg-emerald-200/70',
+      badgeText: `${practiceCount}× Mastered`,
+      badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-200',
+    };
+  }
+  if (practiceCount === 2) {
+    return {
+      rowClass: 'bg-violet-50/75 border-l-4 border-l-violet-500 hover:bg-violet-50',
+      pillClass:
+        'border-violet-300 bg-violet-100 text-violet-900 font-semibold hover:bg-violet-200/70',
+      badgeText: '2× Done',
+      badgeClass: 'bg-violet-100 text-violet-800 border border-violet-200',
+    };
+  }
+  if (practiceCount === 1) {
+    return {
+      rowClass: 'bg-sky-50/75 border-l-4 border-l-sky-500 hover:bg-sky-50',
+      pillClass:
+        'border-sky-300 bg-sky-100 text-sky-900 font-semibold hover:bg-sky-200/70',
+      badgeText: '1× Done',
+      badgeClass: 'bg-sky-100 text-sky-800 border border-sky-200',
+    };
+  }
+  return {
+    rowClass: 'bg-white hover:bg-slate-50/70',
+    pillClass:
+      'border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-800',
+    badgeText: null as string | null,
+    badgeClass: '',
+  };
+}
+
+const CompletionLegend: React.FC = () => (
+  <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-500">
+    <span className="font-medium text-slate-600">Completion Color:</span>
+    <span className="inline-flex items-center gap-1.5">
+      <span className="h-2.5 w-2.5 rounded-full border border-slate-300 bg-white" />
+      New (0×)
+    </span>
+    <span className="inline-flex items-center gap-1.5 text-sky-800 font-medium">
+      <span className="h-2.5 w-2.5 rounded-full bg-sky-500" />
+      1st Submit (1×)
+    </span>
+    <span className="inline-flex items-center gap-1.5 text-violet-800 font-medium">
+      <span className="h-2.5 w-2.5 rounded-full bg-violet-500" />
+      2nd Submit (2×)
+    </span>
+    <span className="inline-flex items-center gap-1.5 text-emerald-800 font-medium">
+      <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
+      3rd+ Mastered (3×+)
+    </span>
+  </div>
+);
+
 export const SubjectsView: React.FC<SubjectsViewProps> = ({
   selectedSubject,
   onSelectSubject,
   statuses,
+  progressMap,
   overdueTotalCount,
   reminderThresholdDays,
   onOpenRevisionQueue,
@@ -96,7 +162,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           const startIdx = i * setSize;
           const endIdx = Math.min(startIdx + setSize, chapter.mcqs.length);
           const sliceIds = chapter.mcqs.slice(startIdx, endIdx).map((q) => q.id);
-          const setLabel = `Set ${String(i + 1).padStart(2, '0')}`;
+          const setNumStr = String(i + 1).padStart(2, '0');
+          const setLabel = `Set ${setNumStr}`;
+          const pKey = `${chapter.id}::set-${setNumStr}`;
+          const count = progressMap[pKey]?.practiceCount ?? 0;
+          const style = getCompletionStyle(count);
           return (
             <button
               key={setLabel}
@@ -104,12 +174,13 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                 onStartCustomMcqSet(
                   `${chapter.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
                   [chapter.id],
-                  sliceIds
+                  sliceIds,
+                  pKey
                 )
               }
-              className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-800 transition cursor-pointer"
+              className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${style.pillClass}`}
             >
-              {setLabel} ({startIdx + 1}–{endIdx})
+              {setLabel} ({startIdx + 1}–{endIdx}){count > 0 ? ` • ${count}×` : ''}
             </button>
           );
         })}
@@ -196,12 +267,15 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           </div>
         </div>
 
+        <CompletionLegend />
+
         <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white divide-y divide-slate-100">
           {orderedHub.map((item, idx) => {
             const { chapter, progress, status, daysSincePractice } = item;
             const sMeta = SUBJECT_META[chapter.subject];
+            const cStyle = getCompletionStyle(progress?.practiceCount ?? 0);
             return (
-              <div key={chapter.id} className="px-5 py-4 transition hover:bg-slate-50/70">
+              <div key={chapter.id} className={`px-5 py-4 transition ${cStyle.rowClass}`}>
                 <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
                   <div className="min-w-0 space-y-1">
                     <div className="flex flex-wrap items-center gap-2.5">
@@ -743,6 +817,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
         </div>
       </div>
 
+      <CompletionLegend />
+
       {/* Grouped Chapter List */}
       {(activePart.id === 'petrobangla-prev' || activePart.id === 'buet-nondept-prev') &&
       partBuiltChapters.length === 1 &&
@@ -777,7 +853,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   const endIdx = Math.min(startIdx + setSize, ch.mcqs.length);
                   const sliceMcqs = ch.mcqs.slice(startIdx, endIdx);
                   const sliceIds = sliceMcqs.map((m) => m.id);
-                  const setLabel = `Set ${String(i + 1).padStart(2, '0')}`;
+                  const setNumStr = String(i + 1).padStart(2, '0');
+                  const setLabel = `Set ${setNumStr}`;
+                  const pKey = `${ch.id}::set-${setNumStr}`;
+                  const setProg = progressMap[pKey];
+                  const cStyle = getCompletionStyle(setProg?.practiceCount ?? 0);
                   const virtualSliceChapter: StudyChapter = {
                     ...ch,
                     title: `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
@@ -786,18 +866,26 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   return (
                     <div
                       key={setLabel}
-                      className="flex flex-col gap-3 px-5 py-3.5 sm:flex-row sm:items-center sm:justify-between transition hover:bg-slate-50/70"
+                      className={`flex flex-col gap-3 px-5 py-3.5 sm:flex-row sm:items-center sm:justify-between transition ${cStyle.rowClass}`}
                     >
                       <div className="flex items-center gap-3 min-w-0">
                         <span className="text-xs font-mono text-slate-400 w-5">
-                          {String(i + 1).padStart(2, '0')}
+                          {setNumStr}
                         </span>
                         <div>
-                          <p className="text-sm font-semibold text-slate-900">
-                            {setLabel} (Questions {startIdx + 1}–{endIdx})
-                          </p>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <p className="text-sm font-semibold text-slate-900">
+                              {setLabel} (Questions {startIdx + 1}–{endIdx})
+                            </p>
+                            {cStyle.badgeText && (
+                              <span className={`inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold ${cStyle.badgeClass}`}>
+                                {cStyle.badgeText}
+                              </span>
+                            )}
+                          </div>
                           <p className="text-xs text-slate-500">
                             {sliceMcqs.length} MCQs • {activePart.label}
+                            {setProg && setProg.bestMcqAccuracy > 0 ? ` • Best: ${setProg.bestMcqAccuracy}%` : ''}
                           </p>
                         </div>
                       </div>
@@ -819,7 +907,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                             onStartCustomMcqSet(
                               `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
                               [ch.id],
-                              sliceIds
+                              sliceIds,
+                              pKey
                             )
                           }
                           className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
@@ -922,9 +1011,10 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   }
 
                   const { chapter, progress, status, daysSincePractice } = item;
+                  const cStyle = getCompletionStyle(progress?.practiceCount ?? 0);
 
                   return (
-                    <div key={chapter.id} className="px-5 py-4 transition hover:bg-slate-50/70">
+                    <div key={chapter.id} className={`px-5 py-4 transition ${cStyle.rowClass}`}>
                       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
                         <div className="min-w-0 space-y-1">
                           <div className="flex flex-wrap items-center gap-2.5">
@@ -937,6 +1027,12 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                             >
                               {slot.title}
                             </button>
+
+                            {cStyle.badgeText && (
+                              <span className={`inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold ${cStyle.badgeClass}`}>
+                                {cStyle.badgeText}
+                              </span>
+                            )}
 
                             {status === 'OVERDUE' && (
                               <span className="inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
