@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-58",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 58 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 58 (pp. 38–41)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 58",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 58 (International Affairs • pp. 38–41)\n\n1. **What is the name of India's historic 2023 lunar landing mission?** → `Chandrayaan-3`\n2. **What are the coastal lagoons and backwaters of India's Malabar Coast called locally?** → `Kayal`\n3. **In which year was the police verification system introduced in the Indian subcontinent?** → `1861`\n4. **Which mountain did New Zealand recognize as a legal person in 2025?** → `Mount Taranaki`\n5. **Which U.S. technology company announced 'Project Waterworth', the world's longest subsea cable project?** → `Meta`\n6. **USAID is the international development and foreign aid agency of which country?** → `United States`\n7. **Who is the founder of the Chinese artificial intelligence company DeepSeek?** → `Liang Wenfeng`\n8. **Which country has historically been the world's largest single foreign aid donor?** → `United States`\n9. **Which organization created ChatGPT?** → `OpenAI`\n10. **Who was the first Bangladeshi President of the United Nations General Assembly?** → `Humayun Rasheed Choudhury`\n11. **What is the name of the instrument used to measure ocean depth?** → `Fathometer`\n12. **Which company unveiled the world's first rollable-screen laptop (ThinkBook Plus Gen 6)?** → `Lenovo`\n13. **In which country is the famous tourist island of Santorini located?** → `Greece`\n14. **Which European country introduced innovative climate-friendly residential apartments?** → `Switzerland`\n15. **Which country in Oceania passed a law imposing mandatory jail time for performing a Nazi salute?** → `Australia`\n16. **Which country developed a laser-imaging spy camera capable of millimeter-level detail from orbit?** → `China`\n17. **Which Middle Eastern country made Arabic language education mandatory in all private schools?** → `United Arab Emirates`\n18. **Who is known as the father of fascism?** → `Benito Mussolini`\n19. **When is National Textiles Day observed in Bangladesh?** → `4 December`\n20. **The Line of Control (LoC) marks the military boundary between which two countries?** → `India and Pakistan`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-58-q1",
+      "question": "What is the name of India's historic 2023 lunar landing mission?",
+      "options": [
+        "Gaganyaan",
+        "Aditya-L1",
+        "Chandrayaan-3",
+        "Mangalyaan"
+      ],
+      "correctIndex": 2,
+      "explanation": "ISRO's Chandrayaan-3 made India the first country to land a spacecraft near the lunar south pole in August 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 58 Q1"
+    },
+    {
+      "id": "gk-bma-set-58-q2",
+      "question": "What are the coastal lagoons and backwaters of India's Malabar Coast called locally?",
+      "options": [
+        "Kayal",
+        "Haor",
+        "Atoll",
+        "Doab"
+      ],
+      "correctIndex": 0,
+      "explanation": "The interconnected brackish lagoons and lakes along Kerala's Malabar Coast are locally known as 'Kayals'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 58 Q2"
+    },
+    {
+      "id": "gk-bma-set-58-q3",
+      "question": "In which year was the police verification system introduced in the Indian subcontinent?",
+      "options": [
+        "1905",
+        "1861",
+        "1872",
+        "1857"
+      ],
+      "correctIndex": 1,
+      "explanation": "The modern police administration and verification system in British India was institutionalized under the Police Act of 1861.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q3"
+    },
+    {
+      "id": "gk-bma-set-58-q4",
+      "question": "Which mountain did New Zealand recognize as a legal person in 2025?",
+      "options": [
+        "Mount Cook",
+        "Mount Ruapehu",
+        "Mount Taranaki",
+        "Mount Aspiring"
+      ],
+      "correctIndex": 2,
+      "explanation": "In January 2025, New Zealand passed legislation granting legal personhood to Mount Taranaki (Taranaki Maunga).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q4"
+    },
+    {
+      "id": "gk-bma-set-58-q5",
+      "question": "Which U.S. technology company announced 'Project Waterworth', the world's longest subsea cable project?",
+      "options": [
+        "Google",
+        "Meta",
+        "Amazon",
+        "Microsoft"
+      ],
+      "correctIndex": 1,
+      "explanation": "Meta unveiled Project Waterworth in February 2025, a 50,000-kilometer subsea cable linking five continents.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q5"
+    },
+    {
+      "id": "gk-bma-set-58-q6",
+      "question": "USAID is the international development and foreign aid agency of which country?",
+      "options": [
+        "Australia",
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "explanation": "The United States Agency for International Development (USAID) is the U.S. government's primary civilian foreign aid agency.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q6"
+    },
+    {
+      "id": "gk-bma-set-58-q7",
+      "question": "Who is the founder of the Chinese artificial intelligence company DeepSeek?",
+      "options": [
+        "Liang Wenfeng",
+        "Jensen Huang",
+        "Sam Altman",
+        "Robin Li"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quantitative hedge fund manager Liang Wenfeng founded the Chinese AI lab DeepSeek in 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q7"
+    },
+    {
+      "id": "gk-bma-set-58-q8",
+      "question": "Which country has historically been the world's largest single foreign aid donor?",
+      "options": [
+        "Germany",
+        "United States",
+        "United Kingdom",
+        "Japan"
+      ],
+      "correctIndex": 1,
+      "explanation": "The United States has long been the world's largest bilateral provider of official development and humanitarian aid.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q8"
+    },
+    {
+      "id": "gk-bma-set-58-q9",
+      "question": "Which organization created ChatGPT?",
+      "options": [
+        "Meta",
+        "Anthropic",
+        "Google DeepMind",
+        "OpenAI"
+      ],
+      "correctIndex": 3,
+      "explanation": "San Francisco-based AI research organization OpenAI launched ChatGPT in November 2022.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q9"
+    },
+    {
+      "id": "gk-bma-set-58-q10",
+      "question": "Who was the first Bangladeshi President of the United Nations General Assembly?",
+      "options": [
+        "Humayun Rasheed Choudhury",
+        "Muhammad Yunus",
+        "A. K. Abdul Momen",
+        "Abu Sayeed Chowdhury"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bangladeshi diplomat Humayun Rasheed Choudhury served as President of the 41st UN General Assembly in 1986–1987.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q10"
+    },
+    {
+      "id": "gk-bma-set-58-q11",
+      "question": "What is the name of the instrument used to measure ocean depth?",
+      "options": [
+        "Hygrometer",
+        "Anemometer",
+        "Fathometer",
+        "Barometer"
+      ],
+      "correctIndex": 2,
+      "explanation": "A fathometer uses sonar sound waves to measure the depth of water in oceans and seas.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.40) • Set 58 Q11"
+    },
+    {
+      "id": "gk-bma-set-58-q12",
+      "question": "Which company unveiled the world's first rollable-screen laptop (ThinkBook Plus Gen 6)?",
+      "options": [
+        "HP",
+        "Asus",
+        "Dell",
+        "Lenovo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lenovo showcased the ThinkBook Plus Gen 6 Rollable, the world's first commercial rollable-display laptop, at CES 2025.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q12"
+    },
+    {
+      "id": "gk-bma-set-58-q13",
+      "question": "In which country is the famous tourist island of Santorini located?",
+      "options": [
+        "Italy",
+        "Spain",
+        "Croatia",
+        "Greece"
+      ],
+      "correctIndex": 3,
+      "explanation": "Santorini is a volcanic island in the Aegean Sea belonging to Greece.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q13"
+    },
+    {
+      "id": "gk-bma-set-58-q14",
+      "question": "Which European country introduced innovative climate-friendly residential apartments?",
+      "options": [
+        "Hungary",
+        "Portugal",
+        "Switzerland",
+        "Poland"
+      ],
+      "correctIndex": 2,
+      "explanation": "Switzerland has pioneered net-zero, climate-friendly residential apartment complexes using passive solar and geothermal tech.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q14"
+    },
+    {
+      "id": "gk-bma-set-58-q15",
+      "question": "Which country in Oceania passed a law imposing mandatory jail time for performing a Nazi salute?",
+      "options": [
+        "Papua New Guinea",
+        "Fiji",
+        "New Zealand",
+        "Australia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Australia enacted federal hate-crime legislation in February 2025 introducing mandatory prison sentences for public Nazi salutes.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q15"
+    },
+    {
+      "id": "gk-bma-set-58-q16",
+      "question": "Which country developed a laser-imaging spy camera capable of millimeter-level detail from orbit?",
+      "options": [
+        "Russia",
+        "United States",
+        "Israel",
+        "China"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chinese researchers unveiled a synthetic aperture lidar spy camera capable of capturing ultra-fine details from over 100 km away.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q16"
+    },
+    {
+      "id": "gk-bma-set-58-q17",
+      "question": "Which Middle Eastern country made Arabic language education mandatory in all private schools?",
+      "options": [
+        "United Arab Emirates",
+        "Oman",
+        "Jordan",
+        "Qatar"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United Arab Emirates mandated Arabic language instruction across private schools and early childhood centers.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q17"
+    },
+    {
+      "id": "gk-bma-set-58-q18",
+      "question": "Who is known as the father of fascism?",
+      "options": [
+        "Benito Mussolini",
+        "Francisco Franco",
+        "Adolf Hitler",
+        "Joseph Stalin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Italian dictator Benito Mussolini founded the National Fascist Party and formulated the ideology of fascism.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q18"
+    },
+    {
+      "id": "gk-bma-set-58-q19",
+      "question": "When is National Textiles Day observed in Bangladesh?",
+      "options": [
+        "4 December",
+        "26 March",
+        "1 May",
+        "16 December"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bangladesh observes National Textiles Day annually on December 4 to celebrate its textile and garment heritage.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q19"
+    },
+    {
+      "id": "gk-bma-set-58-q20",
+      "question": "The Line of Control (LoC) marks the military boundary between which two countries?",
+      "options": [
+        "India and Bangladesh",
+        "India and Pakistan",
+        "India and China",
+        "China and Pakistan"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Line of Control divides the disputed Kashmir region between India and Pakistan.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.41) • Set 58 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-58-fc1",
+      "front": "What is the name of India's historic 2023 lunar landing mission?",
+      "back": "Chandrayaan-3 — ISRO's Chandrayaan-3 made India the first country to land a spacecraft near the lunar south pole in August 2023."
+    },
+    {
+      "id": "gk-bma-set-58-fc2",
+      "front": "What are the coastal lagoons and backwaters of India's Malabar Coast called locally?",
+      "back": "Kayal — The interconnected brackish lagoons and lakes along Kerala's Malabar Coast are locally known as 'Kayals'."
+    },
+    {
+      "id": "gk-bma-set-58-fc3",
+      "front": "In which year was the police verification system introduced in the Indian subcontinent?",
+      "back": "1861 — The modern police administration and verification system in British India was institutionalized under the Police Act of 1861."
+    },
+    {
+      "id": "gk-bma-set-58-fc4",
+      "front": "Which mountain did New Zealand recognize as a legal person in 2025?",
+      "back": "Mount Taranaki — In January 2025, New Zealand passed legislation granting legal personhood to Mount Taranaki (Taranaki Maunga)."
+    },
+    {
+      "id": "gk-bma-set-58-fc5",
+      "front": "Which U.S. technology company announced 'Project Waterworth', the world's longest subsea cable project?",
+      "back": "Meta — Meta unveiled Project Waterworth in February 2025, a 50,000-kilometer subsea cable linking five continents."
+    }
+  ]
+}

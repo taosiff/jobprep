@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-34",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 34 (20 MCQs • Bangladesh Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 34 (pp. 21–22)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 34",
+    "Bangladesh Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 34 (Bangladesh Affairs • pp. 21–22)\n\n1. **What is the length-to-width ratio of the National Flag of Bangladesh?** → `10 : 6`\n2. **Which is referred to as the 'Fifth Estate' of the state in contemporary civic discourse?** → `Mass media / Civil society`\n3. **Which is the oldest known Janapada (ancient region) of Bengal?** → `Pundra`\n4. **The rule of which dynasty is often called the 'Dark Age' of Bengali literature?** → `Turkish rule`\n5. **Into how many sectors was Bangladesh divided during the 1971 Liberation War?** → `11`\n6. **In which year did the Nachole Peasant Uprising take place in Chapainawabganj?** → `1950`\n7. **What is the electricity generation capacity of the Matarbari Thermal Power Plant?** → `1,200 MW`\n8. **Where is the largest wind power plant in Bangladesh located?** → `Cox's Bazar`\n9. **Where is the 1971: Genocide-Torture Archive & Museum located (originally Khulna, with Dhaka branch)?** → `Dhaka`\n10. **Where was the first Export Processing Zone (EPZ) of Bangladesh established?** → `Chattogram`\n11. **In which year was the e-TIN (Electronic Taxpayer's Identification Number) system launched in Bangladesh?** → `2013`\n12. **Which international organization declared 21 February as International Mother Language Day?** → `UNESCO`\n13. **Which European group first arrived in Bengal for trade?** → `Portuguese`\n14. **In which district is the ancient archaeological site of Wari-Bateshwar located?** → `Narsingdi`\n15. **On the banks of which river is the Buckland Bund embankment located?** → `Buriganga`\n16. **Which journal initiated the 'Buddhir Mukti' (Emancipation of Intellect) movement in Dhaka?** → `Shikha`\n17. **On which date is National Children's Day observed in Bangladesh (historically)?** → `17 March`\n18. **What is traditionally called the 'Fourth Estate' of the state?** → `The Press (Newspapers)`\n19. **In which year was the journal 'Shikha' first published?** → `1927`\n20. **Which Bangladeshi organization conducts space research and remote sensing?** → `SPARRSO`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-34-q1",
+      "question": "What is the length-to-width ratio of the National Flag of Bangladesh?",
+      "options": [
+        "4 : 3",
+        "10 : 6",
+        "3 : 2",
+        "2 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "The official proportion of Bangladesh's national flag is 10:6 (equivalent to 5:3).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q1"
+    },
+    {
+      "id": "gk-bma-set-34-q2",
+      "question": "Which is referred to as the 'Fifth Estate' of the state in contemporary civic discourse?",
+      "options": [
+        "Judiciary",
+        "Legislature",
+        "Executive",
+        "Mass media / Civil society"
+      ],
+      "correctIndex": 3,
+      "explanation": "While the press is traditionally the Fourth Estate, modern media and civil society are often called the Fifth Estate.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q2"
+    },
+    {
+      "id": "gk-bma-set-34-q3",
+      "question": "Which is the oldest known Janapada (ancient region) of Bengal?",
+      "options": [
+        "Vanga",
+        "Gauda",
+        "Pundra",
+        "Samatata"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pundra (centered at Pundranagara in Bogura) is the oldest recorded ancient Janapada of Bengal.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q3"
+    },
+    {
+      "id": "gk-bma-set-34-q4",
+      "question": "The rule of which dynasty is often called the 'Dark Age' of Bengali literature?",
+      "options": [
+        "Pala rule",
+        "Sena rule",
+        "Mughal rule",
+        "Turkish rule"
+      ],
+      "correctIndex": 3,
+      "explanation": "The period from 1201 to 1350 CE during early Turkish rule is traditionally termed the Dark Age of Bengali literature.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q4"
+    },
+    {
+      "id": "gk-bma-set-34-q5",
+      "question": "Into how many sectors was Bangladesh divided during the 1971 Liberation War?",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bangladesh was divided into 11 operational sectors during the 1971 War of Liberation.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q5"
+    },
+    {
+      "id": "gk-bma-set-34-q6",
+      "question": "In which year did the Nachole Peasant Uprising take place in Chapainawabganj?",
+      "options": [
+        "1948",
+        "1950",
+        "1946",
+        "1952"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Nachole Peasant Uprising, led by Ila Mitra, occurred in 1950 in Chapainawabganj.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 34 Q6"
+    },
+    {
+      "id": "gk-bma-set-34-q7",
+      "question": "What is the electricity generation capacity of the Matarbari Thermal Power Plant?",
+      "options": [
+        "2,400 MW",
+        "1,200 MW",
+        "1,320 MW",
+        "600 MW"
+      ],
+      "correctIndex": 1,
+      "explanation": "The coal-fired Matarbari Ultra-Supercritical Power Plant in Cox's Bazar has a capacity of 1,200 MW.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q7"
+    },
+    {
+      "id": "gk-bma-set-34-q8",
+      "question": "Where is the largest wind power plant in Bangladesh located?",
+      "options": [
+        "Cox's Bazar",
+        "Mongla",
+        "Kuakata",
+        "Feni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bangladesh's largest 60 MW wind power plant is located in Khurushkul, Cox's Bazar.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q8"
+    },
+    {
+      "id": "gk-bma-set-34-q9",
+      "question": "Where is the 1971: Genocide-Torture Archive & Museum located (originally Khulna, with Dhaka branch)?",
+      "options": [
+        "Dhaka",
+        "Rajshahi",
+        "Barishal",
+        "Sylhet"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 1971: Genocide-Torture Archive & Museum preserves historical records of the 1971 atrocities.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q9"
+    },
+    {
+      "id": "gk-bma-set-34-q10",
+      "question": "Where was the first Export Processing Zone (EPZ) of Bangladesh established?",
+      "options": [
+        "Dhaka",
+        "Chattogram",
+        "Cumilla",
+        "Mongla"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chattogram EPZ, established in 1983, was the first Export Processing Zone in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q10"
+    },
+    {
+      "id": "gk-bma-set-34-q11",
+      "question": "In which year was the e-TIN (Electronic Taxpayer's Identification Number) system launched in Bangladesh?",
+      "options": [
+        "2015",
+        "2013",
+        "2018",
+        "2010"
+      ],
+      "correctIndex": 1,
+      "explanation": "The National Board of Revenue introduced the online e-TIN registration system in July 2013.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q11"
+    },
+    {
+      "id": "gk-bma-set-34-q12",
+      "question": "Which international organization declared 21 February as International Mother Language Day?",
+      "options": [
+        "UNESCO",
+        "WHO",
+        "UNHCR",
+        "UNICEF"
+      ],
+      "correctIndex": 0,
+      "explanation": "UNESCO proclaimed 21 February as International Mother Language Day on 17 November 1999.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q12"
+    },
+    {
+      "id": "gk-bma-set-34-q13",
+      "question": "Which European group first arrived in Bengal for trade?",
+      "options": [
+        "Portuguese",
+        "British",
+        "French",
+        "Dutch"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Portuguese were the first Europeans to arrive in Bengal for maritime trade in the early 16th century.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q13"
+    },
+    {
+      "id": "gk-bma-set-34-q14",
+      "question": "In which district is the ancient archaeological site of Wari-Bateshwar located?",
+      "options": [
+        "Bogura",
+        "Cumilla",
+        "Munshiganj",
+        "Narsingdi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wari-Bateshwar, a 2,500-year-old fortified urban center, is located in Belabo upazila of Narsingdi district.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q14"
+    },
+    {
+      "id": "gk-bma-set-34-q15",
+      "question": "On the banks of which river is the Buckland Bund embankment located?",
+      "options": [
+        "Turag",
+        "Shitalakshya",
+        "Buriganga",
+        "Dhaleshwari"
+      ],
+      "correctIndex": 2,
+      "explanation": "Buckland Bund was constructed in 1864 along the northern bank of the Buriganga River in Old Dhaka.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q15"
+    },
+    {
+      "id": "gk-bma-set-34-q16",
+      "question": "Which journal initiated the 'Buddhir Mukti' (Emancipation of Intellect) movement in Dhaka?",
+      "options": [
+        "Shikha",
+        "Kallol",
+        "Sabuj Patra",
+        "Saogat"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Muslim Sahitya Samaj published the annual journal 'Shikha' in 1927 to spearhead the Buddhir Mukti movement.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q16"
+    },
+    {
+      "id": "gk-bma-set-34-q17",
+      "question": "On which date is National Children's Day observed in Bangladesh (historically)?",
+      "options": [
+        "14 November",
+        "17 March",
+        "1 June",
+        "20 November"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bangladesh historically observed National Children's Day on 17 March.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q17"
+    },
+    {
+      "id": "gk-bma-set-34-q18",
+      "question": "What is traditionally called the 'Fourth Estate' of the state?",
+      "options": [
+        "The Civil Service",
+        "The Judiciary",
+        "The Military",
+        "The Press (Newspapers)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The press and news media are widely referred to as the Fourth Estate of a democratic state.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q18"
+    },
+    {
+      "id": "gk-bma-set-34-q19",
+      "question": "In which year was the journal 'Shikha' first published?",
+      "options": [
+        "1921",
+        "1930",
+        "1927",
+        "1918"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first issue of 'Shikha', the mouthpiece of the Buddhir Mukti movement, was published in 1927.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q19"
+    },
+    {
+      "id": "gk-bma-set-34-q20",
+      "question": "Which Bangladeshi organization conducts space research and remote sensing?",
+      "options": [
+        "BAEC",
+        "SPARRSO",
+        "BCSIR",
+        "BMD"
+      ],
+      "correctIndex": 1,
+      "explanation": "SPARRSO (Space Research and Remote Sensing Organization) is Bangladesh's national space agency.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 34 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-34-fc1",
+      "front": "What is the length-to-width ratio of the National Flag of Bangladesh?",
+      "back": "10 : 6 — The official proportion of Bangladesh's national flag is 10:6 (equivalent to 5:3)."
+    },
+    {
+      "id": "gk-bma-set-34-fc2",
+      "front": "Which is referred to as the 'Fifth Estate' of the state in contemporary civic discourse?",
+      "back": "Mass media / Civil society — While the press is traditionally the Fourth Estate, modern media and civil society are often called the Fifth Estate."
+    },
+    {
+      "id": "gk-bma-set-34-fc3",
+      "front": "Which is the oldest known Janapada (ancient region) of Bengal?",
+      "back": "Pundra — Pundra (centered at Pundranagara in Bogura) is the oldest recorded ancient Janapada of Bengal."
+    },
+    {
+      "id": "gk-bma-set-34-fc4",
+      "front": "The rule of which dynasty is often called the 'Dark Age' of Bengali literature?",
+      "back": "Turkish rule — The period from 1201 to 1350 CE during early Turkish rule is traditionally termed the Dark Age of Bengali literature."
+    },
+    {
+      "id": "gk-bma-set-34-fc5",
+      "front": "Into how many sectors was Bangladesh divided during the 1971 Liberation War?",
+      "back": "11 — Bangladesh was divided into 11 operational sectors during the 1971 War of Liberation."
+    }
+  ]
+}

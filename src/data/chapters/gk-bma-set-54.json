@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-54",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 54 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 54 (pp. 35–36)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 54",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 54 (International Affairs • pp. 35–36)\n\n1. **Who was the ruler of Sindh during the Arab invasion led by Muhammad bin Qasim?** → `Raja Dahir`\n2. **Where is the headquarters of the African Union located?** → `Addis Ababa, Ethiopia`\n3. **What is the largest beel (wetland) in Bangladesh?** → `Chalan Beel`\n4. **What is the longest river in the world?** → `Nile`\n5. **Which island in Bangladesh is famous for its historic lighthouse?** → `Kutubdia`\n6. **In which country is the SAARC Secretariat (overseeing the SAARC Food Bank) located?** → `Nepal`\n7. **Which strait separates North America from Asia?** → `Bering Strait`\n8. **Who was defeated in the Second Battle of Tarain in 1192?** → `Prithviraj Chauhan`\n9. **What is the name of Japan's national parliament?** → `Diet`\n10. **Which country was the first to officially register a COVID-19 vaccine?** → `Russia`\n11. **What is the second-largest continent in the world by area?** → `Africa`\n12. **Which sovereign country has the highest population density in the world?** → `Monaco`\n13. **What is the highest uninterrupted waterfall in the world?** → `Angel Falls`\n14. **Where is the famous cold desert of India located?** → `Ladakh`\n15. **Where is the headquarters of the Economic Cooperation Organization (ECO) located?** → `Tehran`\n16. **Where is the headquarters of the United Nations Environment Programme (UNEP) located?** → `Nairobi`\n17. **In which city was SAARC founded in 1985?** → `Dhaka`\n18. **Which country ranked as the top global adopter of cryptocurrency in recent global indices?** → `India`\n19. **Where is the headquarters of the New Development Bank (BRICS Bank) located?** → `Shanghai`\n20. **On the recommendation of which UN organ are new member states admitted to the United Nations?** → `Security Council`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-54-q1",
+      "question": "Who was the ruler of Sindh during the Arab invasion led by Muhammad bin Qasim?",
+      "options": [
+        "Harshavardhana",
+        "Raja Dahir",
+        "Lakshmana Sena",
+        "Prithviraj Chauhan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raja Dahir was the last Hindu ruler of Sindh, defeated by Umayyad general Muhammad bin Qasim in 712 CE.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q1"
+    },
+    {
+      "id": "gk-bma-set-54-q2",
+      "question": "Where is the headquarters of the African Union located?",
+      "options": [
+        "Cairo, Egypt",
+        "Pretoria, South Africa",
+        "Nairobi, Kenya",
+        "Addis Ababa, Ethiopia"
+      ],
+      "correctIndex": 3,
+      "explanation": "The African Union (AU) Commission is headquartered in Addis Ababa, Ethiopia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q2"
+    },
+    {
+      "id": "gk-bma-set-54-q3",
+      "question": "What is the largest beel (wetland) in Bangladesh?",
+      "options": [
+        "Hakaluki Haor",
+        "Arial Beel",
+        "Tanguar Haor",
+        "Chalan Beel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chalan Beel, spanning across Natore, Sirajganj, and Pabna districts, is the largest beel in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q3"
+    },
+    {
+      "id": "gk-bma-set-54-q4",
+      "question": "What is the longest river in the world?",
+      "options": [
+        "Yangtze",
+        "Amazon",
+        "Mississippi",
+        "Nile"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Nile River in northeastern Africa, stretching about 6,650 kilometers, is traditionally recognized as the world's longest river.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q4"
+    },
+    {
+      "id": "gk-bma-set-54-q5",
+      "question": "Which island in Bangladesh is famous for its historic lighthouse?",
+      "options": [
+        "Sandwip",
+        "Kutubdia",
+        "Saint Martin's Island",
+        "Maheshkhali"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kutubdia Island in Cox's Bazar district is famously known for its historic lighthouse built during the British era.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q5"
+    },
+    {
+      "id": "gk-bma-set-54-q6",
+      "question": "In which country is the SAARC Secretariat (overseeing the SAARC Food Bank) located?",
+      "options": [
+        "Bangladesh",
+        "Nepal",
+        "India",
+        "Sri Lanka"
+      ],
+      "correctIndex": 1,
+      "explanation": "The SAARC Secretariat is located in Kathmandu, Nepal.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 54 Q6"
+    },
+    {
+      "id": "gk-bma-set-54-q7",
+      "question": "Which strait separates North America from Asia?",
+      "options": [
+        "Strait of Malacca",
+        "Strait of Gibraltar",
+        "Strait of Hormuz",
+        "Bering Strait"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Bering Strait separates Russia (Asia) from Alaska, USA (North America) by about 85 kilometers.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q7"
+    },
+    {
+      "id": "gk-bma-set-54-q8",
+      "question": "Who was defeated in the Second Battle of Tarain in 1192?",
+      "options": [
+        "Ibrahim Lodi",
+        "Raja Dahir",
+        "Prithviraj Chauhan",
+        "Rana Sanga"
+      ],
+      "correctIndex": 2,
+      "explanation": "Muhammad of Ghor defeated Rajput ruler Prithviraj Chauhan in the Second Battle of Tarain in 1192.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q8"
+    },
+    {
+      "id": "gk-bma-set-54-q9",
+      "question": "What is the name of Japan's national parliament?",
+      "options": [
+        "Duma",
+        "Knesset",
+        "Bundestag",
+        "Diet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Japan's bicameral national legislature is officially called the National Diet.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q9"
+    },
+    {
+      "id": "gk-bma-set-54-q10",
+      "question": "Which country was the first to officially register a COVID-19 vaccine?",
+      "options": [
+        "United States",
+        "Russia",
+        "China",
+        "United Kingdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Russia became the first country to grant regulatory approval to a COVID-19 vaccine, Sputnik V, in August 2020.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q10"
+    },
+    {
+      "id": "gk-bma-set-54-q11",
+      "question": "What is the second-largest continent in the world by area?",
+      "options": [
+        "South America",
+        "Europe",
+        "North America",
+        "Africa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Africa is the world's second-largest and second-most populous continent, after Asia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q11"
+    },
+    {
+      "id": "gk-bma-set-54-q12",
+      "question": "Which sovereign country has the highest population density in the world?",
+      "options": [
+        "Monaco",
+        "Bangladesh",
+        "Bahrain",
+        "Singapore"
+      ],
+      "correctIndex": 0,
+      "explanation": "Monaco is the most densely populated sovereign country in the world, with over 18,000 people per square kilometer.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q12"
+    },
+    {
+      "id": "gk-bma-set-54-q13",
+      "question": "What is the highest uninterrupted waterfall in the world?",
+      "options": [
+        "Niagara Falls",
+        "Victoria Falls",
+        "Iguazu Falls",
+        "Angel Falls"
+      ],
+      "correctIndex": 3,
+      "explanation": "Angel Falls in Venezuela is the world's highest uninterrupted waterfall, dropping 979 meters.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q13"
+    },
+    {
+      "id": "gk-bma-set-54-q14",
+      "question": "Where is the famous cold desert of India located?",
+      "options": [
+        "Rajasthan",
+        "Sikkim",
+        "Ladakh",
+        "Gujarat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ladakh in northern India is a high-altitude cold desert lying in the rain shadow of the Himalayas.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q14"
+    },
+    {
+      "id": "gk-bma-set-54-q15",
+      "question": "Where is the headquarters of the Economic Cooperation Organization (ECO) located?",
+      "options": [
+        "Baku",
+        "Tehran",
+        "Islamabad",
+        "Ankara"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Economic Cooperation Organization (ECO) has its headquarters in Tehran, Iran.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q15"
+    },
+    {
+      "id": "gk-bma-set-54-q16",
+      "question": "Where is the headquarters of the United Nations Environment Programme (UNEP) located?",
+      "options": [
+        "Nairobi",
+        "Vienna",
+        "Geneva",
+        "New York"
+      ],
+      "correctIndex": 0,
+      "explanation": "UNEP is headquartered in Nairobi, Kenya, making it one of the few UN agencies based in the developing world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q16"
+    },
+    {
+      "id": "gk-bma-set-54-q17",
+      "question": "In which city was SAARC founded in 1985?",
+      "options": [
+        "Colombo",
+        "New Delhi",
+        "Dhaka",
+        "Islamabad"
+      ],
+      "correctIndex": 2,
+      "explanation": "The South Asian Association for Regional Cooperation (SAARC) was founded in Dhaka, Bangladesh, on December 8, 1985.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q17"
+    },
+    {
+      "id": "gk-bma-set-54-q18",
+      "question": "Which country ranked as the top global adopter of cryptocurrency in recent global indices?",
+      "options": [
+        "Nigeria",
+        "El Salvador",
+        "India",
+        "United States"
+      ],
+      "correctIndex": 2,
+      "explanation": "India topped Chainalysis's Global Crypto Adoption Index in both 2023 and 2024.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q18"
+    },
+    {
+      "id": "gk-bma-set-54-q19",
+      "question": "Where is the headquarters of the New Development Bank (BRICS Bank) located?",
+      "options": [
+        "Beijing",
+        "Mumbai",
+        "Shanghai",
+        "Moscow"
+      ],
+      "correctIndex": 2,
+      "explanation": "The New Development Bank (NDB), established by the BRICS nations, is headquartered in Shanghai, China.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q19"
+    },
+    {
+      "id": "gk-bma-set-54-q20",
+      "question": "On the recommendation of which UN organ are new member states admitted to the United Nations?",
+      "options": [
+        "International Court of Justice",
+        "Trusteeship Council",
+        "Economic and Social Council",
+        "Security Council"
+      ],
+      "correctIndex": 3,
+      "explanation": "New members are admitted to the UN by the General Assembly upon the recommendation of the Security Council.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 54 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-54-fc1",
+      "front": "Who was the ruler of Sindh during the Arab invasion led by Muhammad bin Qasim?",
+      "back": "Raja Dahir — Raja Dahir was the last Hindu ruler of Sindh, defeated by Umayyad general Muhammad bin Qasim in 712 CE."
+    },
+    {
+      "id": "gk-bma-set-54-fc2",
+      "front": "Where is the headquarters of the African Union located?",
+      "back": "Addis Ababa, Ethiopia — The African Union (AU) Commission is headquartered in Addis Ababa, Ethiopia."
+    },
+    {
+      "id": "gk-bma-set-54-fc3",
+      "front": "What is the largest beel (wetland) in Bangladesh?",
+      "back": "Chalan Beel — Chalan Beel, spanning across Natore, Sirajganj, and Pabna districts, is the largest beel in Bangladesh."
+    },
+    {
+      "id": "gk-bma-set-54-fc4",
+      "front": "What is the longest river in the world?",
+      "back": "Nile — The Nile River in northeastern Africa, stretching about 6,650 kilometers, is traditionally recognized as the world's longest river."
+    },
+    {
+      "id": "gk-bma-set-54-fc5",
+      "front": "Which island in Bangladesh is famous for its historic lighthouse?",
+      "back": "Kutubdia — Kutubdia Island in Cox's Bazar district is famously known for its historic lighthouse built during the British era."
+    }
+  ]
+}

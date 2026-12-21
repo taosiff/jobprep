@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-45",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 45 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 45 (pp. 30–31)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 45",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 45 (International Affairs • pp. 30–31)\n\n1. **What is the current name of the former World Trade Center site in New York?** → `Ground Zero`\n2. **When did the China-India war take place?** → `1962`\n3. **Constantinople is the former name of which city?** → `Istanbul`\n4. **What is considered the most powerful unelected institution in Iran?** → `Guardian Council`\n5. **Which country has the highest-valued currency in the world?** → `Kuwait`\n6. **How many judges serve on the International Court of Justice?** → `15`\n7. **For how many years is a judge of the International Court of Justice elected?** → `9 years`\n8. **'The Madonna and Child' is a painting by which Renaissance artist?** → `Leonardo da Vinci`\n9. **When is the International Day of UN Peacekeepers observed?** → `29 May`\n10. **In which continent is the South American Lungfish found?** → `South America`\n11. **Eritrea gained independence from which country?** → `Ethiopia`\n12. **When is International Day of Zero Waste observed?** → `March 30`\n13. **Which mineral is most abundant in Antarctica?** → `Coal`\n14. **Which language is the native tongue of the most people globally?** → `Mandarin`\n15. **Where is the Mount of Olives located?** → `Jerusalem`\n16. **Which U.S. state has a notable modern independence movement ('Calexit')?** → `California`\n17. **Which U.S. state was purchased from France in 1803?** → `Louisiana`\n18. **What is the Ku Klux Klan in the United States?** → `A racist group`\n19. **In which year was the World Bank established?** → `1944`\n20. **How many Mahajanapadas were there in ancient India?** → `16`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-45-q1",
+      "question": "What is the current name of the former World Trade Center site in New York?",
+      "options": [
+        "Memorial Park",
+        "Ground Zero",
+        "Liberty Plaza",
+        "Freedom Square"
+      ],
+      "correctIndex": 1,
+      "explanation": "The site of the former World Trade Center twin towers in Lower Manhattan became known as Ground Zero after September 11, 2001.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q1"
+    },
+    {
+      "id": "gk-bma-set-45-q2",
+      "question": "When did the China-India war take place?",
+      "options": [
+        "1965",
+        "1958",
+        "1962",
+        "1971"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Sino-Indian War was fought between China and India along their disputed Himalayan border in October–November 1962.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q2"
+    },
+    {
+      "id": "gk-bma-set-45-q3",
+      "question": "Constantinople is the former name of which city?",
+      "options": [
+        "Izmir",
+        "Ankara",
+        "Istanbul",
+        "Athens"
+      ],
+      "correctIndex": 2,
+      "explanation": "Constantinople, the historic capital of the Byzantine and Ottoman empires, was officially renamed Istanbul in 1930.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q3"
+    },
+    {
+      "id": "gk-bma-set-45-q4",
+      "question": "What is considered the most powerful unelected institution in Iran?",
+      "options": [
+        "Supreme Court",
+        "Guardian Council",
+        "Expediency Council",
+        "Majlis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iran's Guardian Council wields immense power by vetting election candidates and reviewing legislation passed by parliament.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q4"
+    },
+    {
+      "id": "gk-bma-set-45-q5",
+      "question": "Which country has the highest-valued currency in the world?",
+      "options": [
+        "Kuwait",
+        "United Kingdom",
+        "Switzerland",
+        "Bahrain"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Kuwaiti Dinar (KWD) is the highest-valued currency unit in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q5"
+    },
+    {
+      "id": "gk-bma-set-45-q6",
+      "question": "How many judges serve on the International Court of Justice?",
+      "options": [
+        "9",
+        "18",
+        "12",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "The International Court of Justice (ICJ) is composed of 15 judges elected by the UN General Assembly and Security Council.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q6"
+    },
+    {
+      "id": "gk-bma-set-45-q7",
+      "question": "For how many years is a judge of the International Court of Justice elected?",
+      "options": [
+        "5 years",
+        "10 years",
+        "6 years",
+        "9 years"
+      ],
+      "correctIndex": 3,
+      "explanation": "Judges of the International Court of Justice are elected for nine-year terms and may be re-elected.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q7"
+    },
+    {
+      "id": "gk-bma-set-45-q8",
+      "question": "'The Madonna and Child' is a painting by which Renaissance artist?",
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Donatello",
+        "Raphael"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leonardo da Vinci painted several celebrated works depicting the Madonna and Child during the Italian Renaissance.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q8"
+    },
+    {
+      "id": "gk-bma-set-45-q9",
+      "question": "When is the International Day of UN Peacekeepers observed?",
+      "options": [
+        "10 December",
+        "29 May",
+        "24 October",
+        "11 November"
+      ],
+      "correctIndex": 1,
+      "explanation": "The UN observes the International Day of United Nations Peacekeepers on May 29 each year.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 45 Q9"
+    },
+    {
+      "id": "gk-bma-set-45-q10",
+      "question": "In which continent is the South American Lungfish found?",
+      "options": [
+        "South America",
+        "Europe",
+        "North America",
+        "Antarctica"
+      ],
+      "correctIndex": 0,
+      "explanation": "The lungfish species Lepidosiren paradoxa is native to the swamps and slow-moving waters of South America.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q10"
+    },
+    {
+      "id": "gk-bma-set-45-q11",
+      "question": "Eritrea gained independence from which country?",
+      "options": [
+        "Somalia",
+        "Sudan",
+        "Ethiopia",
+        "Kenya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eritrea formally gained independence from Ethiopia in May 1993 after a long liberation struggle and referendum.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q11"
+    },
+    {
+      "id": "gk-bma-set-45-q12",
+      "question": "When is International Day of Zero Waste observed?",
+      "options": [
+        "March 30",
+        "June 5",
+        "September 16",
+        "April 22"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United Nations designated March 30 as the International Day of Zero Waste to promote sustainable waste management.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q12"
+    },
+    {
+      "id": "gk-bma-set-45-q13",
+      "question": "Which mineral is most abundant in Antarctica?",
+      "options": [
+        "Uranium",
+        "Gold",
+        "Coal",
+        "Diamond"
+      ],
+      "correctIndex": 2,
+      "explanation": "Large deposits of coal have been discovered in the Transantarctic Mountains and Prince Charles Mountains of Antarctica.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q13"
+    },
+    {
+      "id": "gk-bma-set-45-q14",
+      "question": "Which language is the native tongue of the most people globally?",
+      "options": [
+        "Spanish",
+        "English",
+        "Mandarin",
+        "Hindi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mandarin Chinese has the largest number of native speakers of any language in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q14"
+    },
+    {
+      "id": "gk-bma-set-45-q15",
+      "question": "Where is the Mount of Olives located?",
+      "options": [
+        "Amman",
+        "Nazareth",
+        "Bethlehem",
+        "Jerusalem"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Mount of Olives is a mountain ridge east of and adjacent to Jerusalem's Old City.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q15"
+    },
+    {
+      "id": "gk-bma-set-45-q16",
+      "question": "Which U.S. state has a notable modern independence movement ('Calexit')?",
+      "options": [
+        "Ohio",
+        "Florida",
+        "New York",
+        "California"
+      ],
+      "correctIndex": 3,
+      "explanation": "California has periodically seen grassroots campaigns advocating for its secession from the United States.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q16"
+    },
+    {
+      "id": "gk-bma-set-45-q17",
+      "question": "Which U.S. state was purchased from France in 1803?",
+      "options": [
+        "Texas",
+        "Florida",
+        "Louisiana",
+        "Alaska"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United States acquired the Louisiana Territory from France in 1803 in the historic Louisiana Purchase.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q17"
+    },
+    {
+      "id": "gk-bma-set-45-q18",
+      "question": "What is the Ku Klux Klan in the United States?",
+      "options": [
+        "A racist group",
+        "A civil rights coalition",
+        "A political party",
+        "A labor union"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Ku Klux Klan (KKK) is a white supremacist hate and racist extremist group founded in the United States.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q18"
+    },
+    {
+      "id": "gk-bma-set-45-q19",
+      "question": "In which year was the World Bank established?",
+      "options": [
+        "1944",
+        "1945",
+        "1950",
+        "1947"
+      ],
+      "correctIndex": 0,
+      "explanation": "The World Bank was established in July 1944 at the Bretton Woods Conference in New Hampshire, USA.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q19"
+    },
+    {
+      "id": "gk-bma-set-45-q20",
+      "question": "How many Mahajanapadas were there in ancient India?",
+      "options": [
+        "12",
+        "18",
+        "16",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ancient Buddhist and Jain texts describe 16 great kingdoms or oligarchic republics known as the Mahajanapadas.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 45 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-45-fc1",
+      "front": "What is the current name of the former World Trade Center site in New York?",
+      "back": "Ground Zero — The site of the former World Trade Center twin towers in Lower Manhattan became known as Ground Zero after September 11, 2001."
+    },
+    {
+      "id": "gk-bma-set-45-fc2",
+      "front": "When did the China-India war take place?",
+      "back": "1962 — The Sino-Indian War was fought between China and India along their disputed Himalayan border in October–November 1962."
+    },
+    {
+      "id": "gk-bma-set-45-fc3",
+      "front": "Constantinople is the former name of which city?",
+      "back": "Istanbul — Constantinople, the historic capital of the Byzantine and Ottoman empires, was officially renamed Istanbul in 1930."
+    },
+    {
+      "id": "gk-bma-set-45-fc4",
+      "front": "What is considered the most powerful unelected institution in Iran?",
+      "back": "Guardian Council — Iran's Guardian Council wields immense power by vetting election candidates and reviewing legislation passed by parliament."
+    },
+    {
+      "id": "gk-bma-set-45-fc5",
+      "front": "Which country has the highest-valued currency in the world?",
+      "back": "Kuwait — The Kuwaiti Dinar (KWD) is the highest-valued currency unit in the world."
+    }
+  ]
+}

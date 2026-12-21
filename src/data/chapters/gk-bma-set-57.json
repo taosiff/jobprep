@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-57",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 57 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 57 (pp. 37–38)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 57",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 57 (International Affairs • pp. 37–38)\n\n1. **What is the official language of the Maldives?** → `Dhivehi`\n2. **In which year was Berlin physically divided into East and West by the Berlin Wall?** → `1961`\n3. **How many member countries belong to the International Development Association (IDA)?** → `174`\n4. **How many member countries are in Interpol?** → `196`\n5. **Which country is known as the 'Land of the Midnight Sun'?** → `Norway`\n6. **In which country is the Tora Bora mountain complex located?** → `Afghanistan`\n7. **Brussels is the capital of which country?** → `Belgium`\n8. **What is the widest river in the world?** → `Amazon`\n9. **What is the largest island in Japan?** → `Honshu`\n10. **When is World Autism Awareness Day observed?** → `April 2`\n11. **Which of the following South Asian countries is landlocked with no sea border?** → `Nepal`\n12. **Which country is globally renowned for having the best-quality primary education system?** → `Finland`\n13. **How many member states are currently in the European Union?** → `27`\n14. **How many years were set to achieve the UN's Sustainable Development Goals (SDGs)?** → `15`\n15. **Where is the International Court of Justice (ICJ) located?** → `The Hague`\n16. **Where is Scotland Yard located?** → `London`\n17. **What is the longest river in Asia?** → `Yangtze River`\n18. **Which country elected the world's first female Prime Minister?** → `Sri Lanka`\n19. **When is World Environment Day observed?** → `June 5`\n20. **During whose tenure as Viceroy did India gain independence in 1947?** → `Lord Mountbatten`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-57-q1",
+      "question": "What is the official language of the Maldives?",
+      "options": [
+        "Tamil",
+        "Sinhala",
+        "Dhivehi",
+        "Malay"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dhivehi (Maldivian), an Indo-Aryan language, is the official and national language of the Maldives.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 57 Q1"
+    },
+    {
+      "id": "gk-bma-set-57-q2",
+      "question": "In which year was Berlin physically divided into East and West by the Berlin Wall?",
+      "options": [
+        "1961",
+        "1945",
+        "1972",
+        "1953"
+      ],
+      "correctIndex": 0,
+      "explanation": "East Germany erected the Berlin Wall in August 1961, cementing the division between East and West Berlin.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 57 Q2"
+    },
+    {
+      "id": "gk-bma-set-57-q3",
+      "question": "How many member countries belong to the International Development Association (IDA)?",
+      "options": [
+        "150",
+        "165",
+        "189",
+        "174"
+      ],
+      "correctIndex": 3,
+      "explanation": "The International Development Association (IDA), part of the World Bank Group, has 174 member countries.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q3"
+    },
+    {
+      "id": "gk-bma-set-57-q4",
+      "question": "How many member countries are in Interpol?",
+      "options": [
+        "180",
+        "190",
+        "196",
+        "193"
+      ],
+      "correctIndex": 2,
+      "explanation": "Interpol has 196 member countries, making it the world's largest international police organization.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q4"
+    },
+    {
+      "id": "gk-bma-set-57-q5",
+      "question": "Which country is known as the 'Land of the Midnight Sun'?",
+      "options": [
+        "Switzerland",
+        "Norway",
+        "Iceland",
+        "Denmark"
+      ],
+      "correctIndex": 1,
+      "explanation": "Norway is nicknamed the Land of the Midnight Sun because the sun remains visible at midnight during summer in its Arctic regions.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q5"
+    },
+    {
+      "id": "gk-bma-set-57-q6",
+      "question": "In which country is the Tora Bora mountain complex located?",
+      "options": [
+        "Tajikistan",
+        "Pakistan",
+        "Iran",
+        "Afghanistan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tora Bora is a cave complex situated in the White Mountains (Spin Ghar) of eastern Afghanistan.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q6"
+    },
+    {
+      "id": "gk-bma-set-57-q7",
+      "question": "Brussels is the capital of which country?",
+      "options": [
+        "Belgium",
+        "Netherlands",
+        "Luxembourg",
+        "Switzerland"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brussels is the capital and largest urban region of Belgium.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q7"
+    },
+    {
+      "id": "gk-bma-set-57-q8",
+      "question": "What is the widest river in the world?",
+      "options": [
+        "Brahmaputra",
+        "Nile",
+        "Congo",
+        "Amazon"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Amazon River in South America is the widest and largest river in the world by water discharge.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q8"
+    },
+    {
+      "id": "gk-bma-set-57-q9",
+      "question": "What is the largest island in Japan?",
+      "options": [
+        "Shikoku",
+        "Honshu",
+        "Kyushu",
+        "Hokkaido"
+      ],
+      "correctIndex": 1,
+      "explanation": "Honshu is the largest and most populous of Japan's four main islands, home to Tokyo and Kyoto.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q9"
+    },
+    {
+      "id": "gk-bma-set-57-q10",
+      "question": "When is World Autism Awareness Day observed?",
+      "options": [
+        "April 7",
+        "March 21",
+        "May 15",
+        "April 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "The United Nations designated April 2 as World Autism Awareness Day to promote inclusion and understanding.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q10"
+    },
+    {
+      "id": "gk-bma-set-57-q11",
+      "question": "Which of the following South Asian countries is landlocked with no sea border?",
+      "options": [
+        "Bangladesh",
+        "Pakistan",
+        "Sri Lanka",
+        "Nepal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nepal is a landlocked Himalayan country bordered by China and India, with no access to the sea.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q11"
+    },
+    {
+      "id": "gk-bma-set-57-q12",
+      "question": "Which country is globally renowned for having the best-quality primary education system?",
+      "options": [
+        "Finland",
+        "United States",
+        "Russia",
+        "Brazil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finland's equitable, teacher-led primary education system is widely ranked among the best in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q12"
+    },
+    {
+      "id": "gk-bma-set-57-q13",
+      "question": "How many member states are currently in the European Union?",
+      "options": [
+        "25",
+        "28",
+        "30",
+        "27"
+      ],
+      "correctIndex": 3,
+      "explanation": "Following Brexit in 2020, the European Union consists of 27 member states.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q13"
+    },
+    {
+      "id": "gk-bma-set-57-q14",
+      "question": "How many years were set to achieve the UN's Sustainable Development Goals (SDGs)?",
+      "options": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 17 Sustainable Development Goals were adopted in 2015 with a 15-year target period ending in 2030.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q14"
+    },
+    {
+      "id": "gk-bma-set-57-q15",
+      "question": "Where is the International Court of Justice (ICJ) located?",
+      "options": [
+        "Strasbourg",
+        "New York",
+        "The Hague",
+        "Geneva"
+      ],
+      "correctIndex": 2,
+      "explanation": "The International Court of Justice sits at the Peace Palace in The Hague, Netherlands.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q15"
+    },
+    {
+      "id": "gk-bma-set-57-q16",
+      "question": "Where is Scotland Yard located?",
+      "options": [
+        "Edinburgh",
+        "Glasgow",
+        "London",
+        "Manchester"
+      ],
+      "correctIndex": 2,
+      "explanation": "New Scotland Yard is the headquarters of the Metropolitan Police Service in London, United Kingdom.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q16"
+    },
+    {
+      "id": "gk-bma-set-57-q17",
+      "question": "What is the longest river in Asia?",
+      "options": [
+        "Yellow River",
+        "Yangtze River",
+        "Ganges River",
+        "Mekong River"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Yangtze River in China is the longest river in Asia and the third-longest in the world at about 6,300 kilometers.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q17"
+    },
+    {
+      "id": "gk-bma-set-57-q18",
+      "question": "Which country elected the world's first female Prime Minister?",
+      "options": [
+        "United Kingdom",
+        "Sri Lanka",
+        "India",
+        "Israel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sri Lanka elected Sirimavo Bandaranaike in 1960, making her the world's first female Prime Minister.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q18"
+    },
+    {
+      "id": "gk-bma-set-57-q19",
+      "question": "When is World Environment Day observed?",
+      "options": [
+        "September 16",
+        "June 5",
+        "April 22",
+        "March 22"
+      ],
+      "correctIndex": 1,
+      "explanation": "World Environment Day is celebrated annually on June 5 under the leadership of the UN Environment Programme.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q19"
+    },
+    {
+      "id": "gk-bma-set-57-q20",
+      "question": "During whose tenure as Viceroy did India gain independence in 1947?",
+      "options": [
+        "Lord Mountbatten",
+        "Lord Wavell",
+        "Lord Curzon",
+        "Lord Linlithgow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lord Louis Mountbatten served as the last Viceroy of British India and oversaw the 1947 partition and independence.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.38) • Set 57 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-57-fc1",
+      "front": "What is the official language of the Maldives?",
+      "back": "Dhivehi — Dhivehi (Maldivian), an Indo-Aryan language, is the official and national language of the Maldives."
+    },
+    {
+      "id": "gk-bma-set-57-fc2",
+      "front": "In which year was Berlin physically divided into East and West by the Berlin Wall?",
+      "back": "1961 — East Germany erected the Berlin Wall in August 1961, cementing the division between East and West Berlin."
+    },
+    {
+      "id": "gk-bma-set-57-fc3",
+      "front": "How many member countries belong to the International Development Association (IDA)?",
+      "back": "174 — The International Development Association (IDA), part of the World Bank Group, has 174 member countries."
+    },
+    {
+      "id": "gk-bma-set-57-fc4",
+      "front": "How many member countries are in Interpol?",
+      "back": "196 — Interpol has 196 member countries, making it the world's largest international police organization."
+    },
+    {
+      "id": "gk-bma-set-57-fc5",
+      "front": "Which country is known as the 'Land of the Midnight Sun'?",
+      "back": "Norway — Norway is nicknamed the Land of the Midnight Sun because the sun remains visible at midnight during summer in its Arctic regions."
+    }
+  ]
+}

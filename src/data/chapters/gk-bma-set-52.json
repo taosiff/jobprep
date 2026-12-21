@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-52",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 52 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 52 (pp. 34–35)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 52",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 52 (International Affairs • pp. 34–35)\n\n1. **Who was the first President of the United States?** → `George Washington`\n2. **Which city is nicknamed the 'City of Gold'?** → `Johannesburg`\n3. **Which historic city is called the 'City of Seven Hills'?** → `Rome`\n4. **Who was the first female Speaker of a parliament in the Muslim world?** → `Fahmida Mirza`\n5. **Where is Hambantota Port located?** → `Sri Lanka`\n6. **Where was one of the world's largest inland floating solar power plants opened in 2021?** → `Singapore`\n7. **In which year was the International Labour Organization (ILO) founded?** → `1919`\n8. **Which country is the top gold producer in the world?** → `China`\n9. **In which year did Bangladesh become a member of the Non-Aligned Movement (NAM)?** → `1973`\n10. **How many Indian enclaves were located inside Bangladesh before the 2015 Land Boundary Agreement?** → `111`\n11. **Which canal connects North and South America's maritime trade between the Atlantic and Pacific?** → `Panama Canal`\n12. **Which ancient Semitic language is often cited in GK exams as one of the world's oldest surviving languages?** → `Hebrew`\n13. **When is Safe Motherhood Day observed in Bangladesh?** → `28 May`\n14. **Where is the famous financial district Wall Street located?** → `New York`\n15. **Which is the smallest independent country in the world by area?** → `Vatican City`\n16. **Where is the Patagonian Plateau primarily located?** → `Argentina`\n17. **In which country is the Suez Canal located?** → `Egypt`\n18. **Where is Tiananmen Square located?** → `Beijing`\n19. **Who was the first Nobel laureate in science from the Indian subcontinent?** → `C. V. Raman`\n20. **What does GMT stand for?** → `Greenwich Mean Time`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-52-q1",
+      "question": "Who was the first President of the United States?",
+      "options": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Abraham Lincoln",
+        "George Washington"
+      ],
+      "correctIndex": 3,
+      "explanation": "George Washington was inaugurated as the first President of the United States in 1789.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q1"
+    },
+    {
+      "id": "gk-bma-set-52-q2",
+      "question": "Which city is nicknamed the 'City of Gold'?",
+      "options": [
+        "Cape Town",
+        "San Francisco",
+        "Johannesburg",
+        "Dubai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Johannesburg, South Africa, is called the City of Gold (Egoli) because it grew out of the 1886 Witwatersrand Gold Rush.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q2"
+    },
+    {
+      "id": "gk-bma-set-52-q3",
+      "question": "Which historic city is called the 'City of Seven Hills'?",
+      "options": [
+        "Athens",
+        "Rome",
+        "Istanbul",
+        "Lisbon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ancient Rome was famously built across seven hills east of the Tiber River.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q3"
+    },
+    {
+      "id": "gk-bma-set-52-q4",
+      "question": "Who was the first female Speaker of a parliament in the Muslim world?",
+      "options": [
+        "Shirin Sharmin Chaudhury",
+        "Fahmida Mirza",
+        "Hina Rabbani Khar",
+        "Benazir Bhutto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dr. Fahmida Mirza became Speaker of Pakistan's National Assembly in 2008, the first female Speaker in the Muslim world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q4"
+    },
+    {
+      "id": "gk-bma-set-52-q5",
+      "question": "Where is Hambantota Port located?",
+      "options": [
+        "Sri Lanka",
+        "Maldives",
+        "Myanmar",
+        "India"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hambantota International Port is a deep-water seaport located on the southern coast of Sri Lanka.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q5"
+    },
+    {
+      "id": "gk-bma-set-52-q6",
+      "question": "Where was one of the world's largest inland floating solar power plants opened in 2021?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "Singapore",
+        "Malaysia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Singapore opened the 60-megawatt Tengeh Reservoir floating solar farm, one of the largest inland floating solar plants.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q6"
+    },
+    {
+      "id": "gk-bma-set-52-q7",
+      "question": "In which year was the International Labour Organization (ILO) founded?",
+      "options": [
+        "1925",
+        "1948",
+        "1945",
+        "1919"
+      ],
+      "correctIndex": 3,
+      "explanation": "The International Labour Organization was founded in 1919 under the Treaty of Versailles as part of the League of Nations.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q7"
+    },
+    {
+      "id": "gk-bma-set-52-q8",
+      "question": "Which country is the top gold producer in the world?",
+      "options": [
+        "China",
+        "Russia",
+        "Australia",
+        "South Africa"
+      ],
+      "correctIndex": 0,
+      "explanation": "China is the world's largest gold-producing nation, mining over 370 metric tons annually.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q8"
+    },
+    {
+      "id": "gk-bma-set-52-q9",
+      "question": "In which year did Bangladesh become a member of the Non-Aligned Movement (NAM)?",
+      "options": [
+        "1973",
+        "1974",
+        "1975",
+        "1972"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bangladesh joined the Non-Aligned Movement (NAM) at the 4th NAM Summit held in Algiers in September 1973.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q9"
+    },
+    {
+      "id": "gk-bma-set-52-q10",
+      "question": "How many Indian enclaves were located inside Bangladesh before the 2015 Land Boundary Agreement?",
+      "options": [
+        "92",
+        "111",
+        "162",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "Before the 2015 enclave exchange, there were 111 Indian enclaves inside Bangladesh and 51 Bangladeshi enclaves inside India.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q10"
+    },
+    {
+      "id": "gk-bma-set-52-q11",
+      "question": "Which canal connects North and South America's maritime trade between the Atlantic and Pacific?",
+      "options": [
+        "Kiel Canal",
+        "Erie Canal",
+        "Panama Canal",
+        "Suez Canal"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Panama Canal cuts across the Isthmus of Panama between North and South America, linking the Atlantic and Pacific oceans.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q11"
+    },
+    {
+      "id": "gk-bma-set-52-q12",
+      "question": "Which ancient Semitic language is often cited in GK exams as one of the world's oldest surviving languages?",
+      "options": [
+        "English",
+        "Spanish",
+        "Hebrew",
+        "French"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hebrew is one of the world's oldest continuously documented languages, with inscriptions dating back over 3,000 years.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q12"
+    },
+    {
+      "id": "gk-bma-set-52-q13",
+      "question": "When is Safe Motherhood Day observed in Bangladesh?",
+      "options": [
+        "7 April",
+        "8 March",
+        "11 July",
+        "28 May"
+      ],
+      "correctIndex": 3,
+      "explanation": "Safe Motherhood Day is observed annually on May 28 to promote maternal health and reduce maternal mortality.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 52 Q13"
+    },
+    {
+      "id": "gk-bma-set-52-q14",
+      "question": "Where is the famous financial district Wall Street located?",
+      "options": [
+        "Chicago",
+        "New York",
+        "San Francisco",
+        "London"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wall Street is located in Lower Manhattan, New York City, and houses the New York Stock Exchange.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q14"
+    },
+    {
+      "id": "gk-bma-set-52-q15",
+      "question": "Which is the smallest independent country in the world by area?",
+      "options": [
+        "Vatican City",
+        "Monaco",
+        "Nauru",
+        "San Marino"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vatican City covers just 0.49 square kilometers, making it the smallest sovereign state in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q15"
+    },
+    {
+      "id": "gk-bma-set-52-q16",
+      "question": "Where is the Patagonian Plateau primarily located?",
+      "options": [
+        "Peru",
+        "Argentina",
+        "Colombia",
+        "Brazil"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Patagonian Plateau (Patagonian Steppe) occupies most of southern Argentina.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q16"
+    },
+    {
+      "id": "gk-bma-set-52-q17",
+      "question": "In which country is the Suez Canal located?",
+      "options": [
+        "Saudi Arabia",
+        "Egypt",
+        "Jordan",
+        "Sudan"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Suez Canal is an artificial sea-level waterway in Egypt connecting the Mediterranean Sea to the Red Sea.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q17"
+    },
+    {
+      "id": "gk-bma-set-52-q18",
+      "question": "Where is Tiananmen Square located?",
+      "options": [
+        "Guangzhou",
+        "Beijing",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tiananmen Square is a vast historic city square in the center of Beijing, China.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q18"
+    },
+    {
+      "id": "gk-bma-set-52-q19",
+      "question": "Who was the first Nobel laureate in science from the Indian subcontinent?",
+      "options": [
+        "Rabindranath Tagore",
+        "Subrahmanyan Chandrasekhar",
+        "Hargobind Khorana",
+        "C. V. Raman"
+      ],
+      "correctIndex": 3,
+      "explanation": "Physicist Sir C. V. Raman won the 1930 Nobel Prize in Physics for discovering the Raman effect.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q19"
+    },
+    {
+      "id": "gk-bma-set-52-q20",
+      "question": "What does GMT stand for?",
+      "options": [
+        "Greenwich Mean Time",
+        "Geographic Mean Time",
+        "Global Meridian Time",
+        "General Military Time"
+      ],
+      "correctIndex": 0,
+      "explanation": "GMT stands for Greenwich Mean Time, the mean solar time at the Royal Observatory in Greenwich, London.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 52 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-52-fc1",
+      "front": "Who was the first President of the United States?",
+      "back": "George Washington — George Washington was inaugurated as the first President of the United States in 1789."
+    },
+    {
+      "id": "gk-bma-set-52-fc2",
+      "front": "Which city is nicknamed the 'City of Gold'?",
+      "back": "Johannesburg — Johannesburg, South Africa, is called the City of Gold (Egoli) because it grew out of the 1886 Witwatersrand Gold Rush."
+    },
+    {
+      "id": "gk-bma-set-52-fc3",
+      "front": "Which historic city is called the 'City of Seven Hills'?",
+      "back": "Rome — Ancient Rome was famously built across seven hills east of the Tiber River."
+    },
+    {
+      "id": "gk-bma-set-52-fc4",
+      "front": "Who was the first female Speaker of a parliament in the Muslim world?",
+      "back": "Fahmida Mirza — Dr. Fahmida Mirza became Speaker of Pakistan's National Assembly in 2008, the first female Speaker in the Muslim world."
+    },
+    {
+      "id": "gk-bma-set-52-fc5",
+      "front": "Where is Hambantota Port located?",
+      "back": "Sri Lanka — Hambantota International Port is a deep-water seaport located on the southern coast of Sri Lanka."
+    }
+  ]
+}

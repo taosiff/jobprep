@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-32",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 32 (20 MCQs • Bangladesh Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 32 (pp. 20–21)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 32",
+    "Bangladesh Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 32 (Bangladesh Affairs • pp. 20–21)\n\n1. **What does GMT (Greenwich Mean Time) represent?** → `Mean solar time at the Prime Meridian (0° longitude)`\n2. **What is the literal meaning of the Latin word 'Veto'?** → `I forbid (I do not accept)`\n3. **Who is the main architect of the Central Shaheed Minar in Dhaka?** → `Hamidur Rahman`\n4. **What is the capital city of Nicaragua?** → `Managua`\n5. **What is the name of the lower house of the Parliament of the United Kingdom?** → `House of Commons`\n6. **What is the name of the lower house of the United States Congress?** → `House of Representatives`\n7. **Who is the Supreme Commander of the Bangladesh Armed Forces?** → `The President`\n8. **Which of the following was a primary goal of the Millennium Development Goals (MDGs)?** → `Eradicating extreme poverty and hunger`\n9. **In which district of Bangladesh is the Oraon ethnic population highest?** → `Naogaon`\n10. **How many small ethnic groups are officially recognized in Bangladesh?** → `50`\n11. **Who was appointed as the first female Vice-Chancellor of Jagannath University?** → `Dr. Sadeka Halim`\n12. **Which Bangladeshi cultural tradition was inscribed by UNESCO as Intangible Cultural Heritage on 6 December 2023?** → `Rickshaws and rickshaw painting in Dhaka`\n13. **Which Bangladeshi tradition was first recognized by UNESCO as Intangible Cultural Heritage?** → `Baul songs`\n14. **Which international organization declared the Sundarbans a World Heritage Site?** → `UNESCO`\n15. **What program did the Anti-Discrimination Student Movement observe on 5 September 2024?** → `Shahidi March`\n16. **Who was appointed as the first female Vice-Chancellor of the University of Barishal?** → `Prof. Dr. Shuchita Sharmin`\n17. **Who was famously known by the title 'Chhatrapati'?** → `Shivaji`\n18. **Which famous traveler described Bengal as a 'hell full of good things (wealth)'?** → `Ibn Battuta`\n19. **Where did the largest single-day massacre of the 1971 Bangladesh Liberation War take place?** → `Chuknagar`\n20. **At which session of the UN General Assembly were the Sustainable Development Goals (SDGs) adopted?** → `70th`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-32-q1",
+      "question": "What does GMT (Greenwich Mean Time) represent?",
+      "options": [
+        "International Date Line time",
+        "Equatorial solar time",
+        "Local time of New York",
+        "Mean solar time at the Prime Meridian (0° longitude)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Greenwich Mean Time (GMT) is the mean solar time at the Royal Observatory in Greenwich, London (0° longitude).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q1"
+    },
+    {
+      "id": "gk-bma-set-32-q2",
+      "question": "What is the literal meaning of the Latin word 'Veto'?",
+      "options": [
+        "I postpone",
+        "I forbid (I do not accept)",
+        "I agree",
+        "I amend"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Latin word 'veto' literally translates to 'I forbid'.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q2"
+    },
+    {
+      "id": "gk-bma-set-32-q3",
+      "question": "Who is the main architect of the Central Shaheed Minar in Dhaka?",
+      "options": [
+        "Hamidur Rahman",
+        "Muzharul Islam",
+        "Syed Mainul Hossain",
+        "Novera Ahmed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Artist Hamidur Rahman, assisted by sculptor Novera Ahmed, designed the Central Shaheed Minar.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q3"
+    },
+    {
+      "id": "gk-bma-set-32-q4",
+      "question": "What is the capital city of Nicaragua?",
+      "options": [
+        "Tegucigalpa",
+        "Panama City",
+        "Managua",
+        "San Jose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Managua is the capital and largest city of Nicaragua in Central America.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q4"
+    },
+    {
+      "id": "gk-bma-set-32-q5",
+      "question": "What is the name of the lower house of the Parliament of the United Kingdom?",
+      "options": [
+        "House of Commons",
+        "National Assembly",
+        "House of Representatives",
+        "House of Lords"
+      ],
+      "correctIndex": 0,
+      "explanation": "The House of Commons is the elected lower house of the British Parliament.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q5"
+    },
+    {
+      "id": "gk-bma-set-32-q6",
+      "question": "What is the name of the lower house of the United States Congress?",
+      "options": [
+        "House of Representatives",
+        "House of Commons",
+        "Senate",
+        "Bundestag"
+      ],
+      "correctIndex": 0,
+      "explanation": "The House of Representatives is the lower chamber of the bicameral US Congress.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q6"
+    },
+    {
+      "id": "gk-bma-set-32-q7",
+      "question": "Who is the Supreme Commander of the Bangladesh Armed Forces?",
+      "options": [
+        "The Defence Minister",
+        "The President",
+        "The Chief of Army Staff",
+        "The Prime Minister"
+      ],
+      "correctIndex": 1,
+      "explanation": "Under Article 61 of the Constitution, the supreme command of the defence services vests in the President.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q7"
+    },
+    {
+      "id": "gk-bma-set-32-q8",
+      "question": "Which of the following was a primary goal of the Millennium Development Goals (MDGs)?",
+      "options": [
+        "Eliminating all tariffs",
+        "Eradicating extreme poverty and hunger",
+        "Colonizing Mars",
+        "Building nuclear power plants"
+      ],
+      "correctIndex": 1,
+      "explanation": "MDG Goal 1 focused on eradicating extreme poverty and hunger worldwide.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q8"
+    },
+    {
+      "id": "gk-bma-set-32-q9",
+      "question": "In which district of Bangladesh is the Oraon ethnic population highest?",
+      "options": [
+        "Sylhet",
+        "Bandarban",
+        "Patuakhali",
+        "Naogaon"
+      ],
+      "correctIndex": 3,
+      "explanation": "Naogaon district has one of the largest concentrations of the Oraon ethnic community in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q9"
+    },
+    {
+      "id": "gk-bma-set-32-q10",
+      "question": "How many small ethnic groups are officially recognized in Bangladesh?",
+      "options": [
+        "64",
+        "45",
+        "50",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "According to the 2019 gazette of the Ministry of Cultural Affairs, Bangladesh officially recognizes 50 small ethnic groups.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q10"
+    },
+    {
+      "id": "gk-bma-set-32-q11",
+      "question": "Who was appointed as the first female Vice-Chancellor of Jagannath University?",
+      "options": [
+        "Dr. Sadeka Halim",
+        "Dr. Farzana Islam",
+        "Dr. Shuchita Sharmin",
+        "Dr. Nazma Shaheen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sociologist Professor Dr. Sadeka Halim became the first female Vice-Chancellor of Jagannath University in November 2023.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q11"
+    },
+    {
+      "id": "gk-bma-set-32-q12",
+      "question": "Which Bangladeshi cultural tradition was inscribed by UNESCO as Intangible Cultural Heritage on 6 December 2023?",
+      "options": [
+        "Jamdani weaving",
+        "Rickshaws and rickshaw painting in Dhaka",
+        "Baul songs",
+        "Shital Pati weaving"
+      ],
+      "correctIndex": 1,
+      "explanation": "UNESCO inscribed 'Rickshaws and rickshaw painting in Dhaka' on its Intangible Cultural Heritage list on 6 December 2023.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q12"
+    },
+    {
+      "id": "gk-bma-set-32-q13",
+      "question": "Which Bangladeshi tradition was first recognized by UNESCO as Intangible Cultural Heritage?",
+      "options": [
+        "Mangal Shobhajatra",
+        "Baul songs",
+        "Jamdani weaving",
+        "Rickshaw painting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Baul songs were Bangladesh's first element inscribed by UNESCO as Intangible Cultural Heritage (proclaimed 2005, inscribed 2008).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q13"
+    },
+    {
+      "id": "gk-bma-set-32-q14",
+      "question": "Which international organization declared the Sundarbans a World Heritage Site?",
+      "options": [
+        "UNEP",
+        "UNDP",
+        "UNESCO",
+        "IUCN"
+      ],
+      "correctIndex": 2,
+      "explanation": "UNESCO (United Nations Educational, Scientific and Cultural Organization) declared the Sundarbans a World Heritage Site in 1997.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 32 Q14"
+    },
+    {
+      "id": "gk-bma-set-32-q15",
+      "question": "What program did the Anti-Discrimination Student Movement observe on 5 September 2024?",
+      "options": [
+        "Long March to Dhaka",
+        "Bangla Blockade",
+        "Shahidi March",
+        "Complete Shutdown"
+      ],
+      "correctIndex": 2,
+      "explanation": "On 5 September 2024, one month after the fall of the government, the movement held the 'Shahidi March' to honor the martyrs.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q15"
+    },
+    {
+      "id": "gk-bma-set-32-q16",
+      "question": "Who was appointed as the first female Vice-Chancellor of the University of Barishal?",
+      "options": [
+        "Prof. Dr. Niaz Ahmed Khan",
+        "Prof. Dr. Sadeka Halim",
+        "Prof. Dr. Farzana Islam",
+        "Prof. Dr. Shuchita Sharmin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Professor Dr. Shuchita Sharmin became the first female Vice-Chancellor of the University of Barishal in September 2024.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q16"
+    },
+    {
+      "id": "gk-bma-set-32-q17",
+      "question": "Who was famously known by the title 'Chhatrapati'?",
+      "options": [
+        "Tipu Sultan",
+        "Akbar",
+        "Aurangzeb",
+        "Shivaji"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shivaji Bhonsale, founder of the Maratha Empire, was crowned with the title 'Chhatrapati' in 1674.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q17"
+    },
+    {
+      "id": "gk-bma-set-32-q18",
+      "question": "Which famous traveler described Bengal as a 'hell full of good things (wealth)'?",
+      "options": [
+        "Fa-Hien",
+        "Ibn Battuta",
+        "Hiuen Tsang",
+        "Marco Polo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ibn Battuta remarked that Bengal was a 'hell full of blessings' because goods were abundant and cheap while the climate was humid.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q18"
+    },
+    {
+      "id": "gk-bma-set-32-q19",
+      "question": "Where did the largest single-day massacre of the 1971 Bangladesh Liberation War take place?",
+      "options": [
+        "Chuknagar",
+        "Rayerbazar",
+        "Jalladkhana",
+        "Sohagpur"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Chuknagar massacre in Dumuria, Khulna, on 20 May 1971 was the largest single-day mass killing of the Liberation War.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q19"
+    },
+    {
+      "id": "gk-bma-set-32-q20",
+      "question": "At which session of the UN General Assembly were the Sustainable Development Goals (SDGs) adopted?",
+      "options": [
+        "70th",
+        "65th",
+        "75th",
+        "72nd"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 2030 Agenda for Sustainable Development (SDGs) was adopted at the 70th UN General Assembly session in September 2015.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.21) • Set 32 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-32-fc1",
+      "front": "What does GMT (Greenwich Mean Time) represent?",
+      "back": "Mean solar time at the Prime Meridian (0° longitude) — Greenwich Mean Time (GMT) is the mean solar time at the Royal Observatory in Greenwich, London (0° longitude)."
+    },
+    {
+      "id": "gk-bma-set-32-fc2",
+      "front": "What is the literal meaning of the Latin word 'Veto'?",
+      "back": "I forbid (I do not accept) — The Latin word 'veto' literally translates to 'I forbid'."
+    },
+    {
+      "id": "gk-bma-set-32-fc3",
+      "front": "Who is the main architect of the Central Shaheed Minar in Dhaka?",
+      "back": "Hamidur Rahman — Artist Hamidur Rahman, assisted by sculptor Novera Ahmed, designed the Central Shaheed Minar."
+    },
+    {
+      "id": "gk-bma-set-32-fc4",
+      "front": "What is the capital city of Nicaragua?",
+      "back": "Managua — Managua is the capital and largest city of Nicaragua in Central America."
+    },
+    {
+      "id": "gk-bma-set-32-fc5",
+      "front": "What is the name of the lower house of the Parliament of the United Kingdom?",
+      "back": "House of Commons — The House of Commons is the elected lower house of the British Parliament."
+    }
+  ]
+}

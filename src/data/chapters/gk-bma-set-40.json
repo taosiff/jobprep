@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-40",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 40 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 40 (pp. 28–28)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 40",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 40 (International Affairs • pp. 28–28)\n\n1. **USAID is a foreign aid agency of which country?** → `United States`\n2. **Who is the founder of the AI company DeepSeek?** → `Liang Wenfeng`\n3. **In which country is the famous tourist destination Santorini located?** → `Greece`\n4. **Which European country introduced climate-friendly apartments to combat urban heat and emissions?** → `Switzerland`\n5. **In which country was the world's first skin bank established?** → `United States`\n6. **In which country in Oceania is giving the Nazi salute a jailable offense by law?** → `Australia`\n7. **Which country developed the world's most powerful laser-imaging spy camera?** → `China`\n8. **In which Middle Eastern country was Arabic language education made mandatory in all private schools?** → `United Arab Emirates`\n9. **What is the name of Iran's first drone carrier warship?** → `Shahid Bahman Bagheri`\n10. **Who is considered the father of fascism?** → `Benito Mussolini`\n11. **Which country hosted the 51st G7 Summit in 2025?** → `Canada`\n12. **What is the name of the world's first AI child created in China?** → `Tong Tong`\n13. **Who was the first Acting Secretary-General of the United Nations?** → `Gladwyn Jebb`\n14. **Who was the first elected Secretary-General of the United Nations?** → `Trygve Lie`\n15. **Who was the first Bangladeshi President of the UN General Assembly?** → `Humayun Rasheed Choudhury`\n16. **In which country was the world's first AI hospital launched?** → `China`\n17. **What is the full form of PPP in economics and infrastructure?** → `Public-Private Partnership`\n18. **The term 'Five S' (or Hockey 5s) is associated with which sport?** → `Hockey`\n19. **What is the instrument used to measure sea depth called?** → `Fathometer`\n20. **Which is the largest planet in the solar system?** → `Jupiter`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-40-q1",
+      "question": "USAID is a foreign aid agency of which country?",
+      "options": [
+        "Australia",
+        "United States",
+        "Canada",
+        "United Kingdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "The United States Agency for International Development (USAID) is the US government's civilian foreign aid agency.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q1"
+    },
+    {
+      "id": "gk-bma-set-40-q2",
+      "question": "Who is the founder of the AI company DeepSeek?",
+      "options": [
+        "Dario Amodei",
+        "Liang Wenfeng",
+        "Jensen Huang",
+        "Sam Altman"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chinese hedge fund manager and entrepreneur Liang Wenfeng founded the AI lab DeepSeek in 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q2"
+    },
+    {
+      "id": "gk-bma-set-40-q3",
+      "question": "In which country is the famous tourist destination Santorini located?",
+      "options": [
+        "Italy",
+        "Spain",
+        "Greece",
+        "Croatia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Santorini is a volcanic island in the Aegean Sea belonging to Greece.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q3"
+    },
+    {
+      "id": "gk-bma-set-40-q4",
+      "question": "Which European country introduced climate-friendly apartments to combat urban heat and emissions?",
+      "options": [
+        "Switzerland",
+        "Denmark",
+        "Austria",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Switzerland has pioneered innovative low-carbon, climate-friendly residential apartment designs.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q4"
+    },
+    {
+      "id": "gk-bma-set-40-q5",
+      "question": "In which country was the world's first skin bank established?",
+      "options": [
+        "United States",
+        "Japan",
+        "United Kingdom",
+        "Germany"
+      ],
+      "correctIndex": 0,
+      "explanation": "The world's first skin bank was established in the United States (US Navy Tissue Bank in 1949).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q5"
+    },
+    {
+      "id": "gk-bma-set-40-q6",
+      "question": "In which country in Oceania is giving the Nazi salute a jailable offense by law?",
+      "options": [
+        "Fiji",
+        "New Zealand",
+        "Australia",
+        "Papua New Guinea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Australia enacted federal legislation criminalizing the public display of the Nazi salute with mandatory prison sentences.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q6"
+    },
+    {
+      "id": "gk-bma-set-40-q7",
+      "question": "Which country developed the world's most powerful laser-imaging spy camera?",
+      "options": [
+        "Israel",
+        "Russia",
+        "China",
+        "United States"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chinese researchers unveiled a synthetic aperture lidar spy camera capable of millimeter-level resolution from over 100 km away.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q7"
+    },
+    {
+      "id": "gk-bma-set-40-q8",
+      "question": "In which Middle Eastern country was Arabic language education made mandatory in all private schools?",
+      "options": [
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Qatar",
+        "Oman"
+      ],
+      "correctIndex": 1,
+      "explanation": "The United Arab Emirates mandated Arabic language instruction across all private schools, including early childhood levels.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q8"
+    },
+    {
+      "id": "gk-bma-set-40-q9",
+      "question": "What is the name of Iran's first drone carrier warship?",
+      "options": [
+        "IRIS Dena",
+        "Shahid Bahman Bagheri",
+        "IRIS Jamaran",
+        "IRIS Makran"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iran commissioned the 'Shahid Bahman Bagheri' in February 2025 as its first dedicated drone-carrier warship.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q9"
+    },
+    {
+      "id": "gk-bma-set-40-q10",
+      "question": "Who is considered the father of fascism?",
+      "options": [
+        "Adolf Hitler",
+        "Joseph Stalin",
+        "Benito Mussolini",
+        "Francisco Franco"
+      ],
+      "correctIndex": 2,
+      "explanation": "Italian dictator Benito Mussolini founded the National Fascist Party and is regarded as the father of fascism.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q10"
+    },
+    {
+      "id": "gk-bma-set-40-q11",
+      "question": "Which country hosted the 51st G7 Summit in 2025?",
+      "options": [
+        "Canada",
+        "France",
+        "Japan",
+        "Italy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Canada hosted the 51st G7 Summit in Kananaskis, Alberta, in June 2025.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q11"
+    },
+    {
+      "id": "gk-bma-set-40-q12",
+      "question": "What is the name of the world's first AI child created in China?",
+      "options": [
+        "Tong Tong",
+        "Sophia",
+        "Aiko",
+        "Ameca"
+      ],
+      "correctIndex": 0,
+      "explanation": "Researchers at the Beijing Institute for General Artificial Intelligence unveiled 'Tong Tong' ('Little Girl'), the world's first virtual AI child.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q12"
+    },
+    {
+      "id": "gk-bma-set-40-q13",
+      "question": "Who was the first Acting Secretary-General of the United Nations?",
+      "options": [
+        "Dag Hammarskjold",
+        "Gladwyn Jebb",
+        "U Thant",
+        "Trygve Lie"
+      ],
+      "correctIndex": 1,
+      "explanation": "British diplomat Gladwyn Jebb served as the first Acting Secretary-General of the UN from October 1945 to February 1946.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q13"
+    },
+    {
+      "id": "gk-bma-set-40-q14",
+      "question": "Who was the first elected Secretary-General of the United Nations?",
+      "options": [
+        "Dag Hammarskjold",
+        "Trygve Lie",
+        "Kofi Annan",
+        "Gladwyn Jebb"
+      ],
+      "correctIndex": 1,
+      "explanation": "Norwegian politician Trygve Lie was elected as the first Secretary-General of the United Nations in 1946.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q14"
+    },
+    {
+      "id": "gk-bma-set-40-q15",
+      "question": "Who was the first Bangladeshi President of the UN General Assembly?",
+      "options": [
+        "Kamal Hossain",
+        "Humayun Rasheed Choudhury",
+        "A. K. Abdul Momen",
+        "Justice Abu Sayeed Chowdhury"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diplomat Humayun Rasheed Choudhury served as President of the 41st session of the UN General Assembly (1986–1987).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q15"
+    },
+    {
+      "id": "gk-bma-set-40-q16",
+      "question": "In which country was the world's first AI hospital launched?",
+      "options": [
+        "United States",
+        "South Korea",
+        "Japan",
+        "China"
+      ],
+      "correctIndex": 3,
+      "explanation": "Researchers at Tsinghua University in China launched 'Agent Hospital', the world's first AI-powered virtual hospital.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q16"
+    },
+    {
+      "id": "gk-bma-set-40-q17",
+      "question": "What is the full form of PPP in economics and infrastructure?",
+      "options": [
+        "Public-Private Partnership",
+        "Purchasing Power Parity Policy",
+        "Private Production Plan",
+        "Public Policy Program"
+      ],
+      "correctIndex": 0,
+      "explanation": "PPP stands for Public-Private Partnership, a collaborative funding and operating model between government and private entities.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q17"
+    },
+    {
+      "id": "gk-bma-set-40-q18",
+      "question": "The term 'Five S' (or Hockey 5s) is associated with which sport?",
+      "options": [
+        "Basketball",
+        "Football",
+        "Cricket",
+        "Hockey"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hockey 5s is a fast-paced five-a-side format of field hockey promoted by the International Hockey Federation (FIH).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q18"
+    },
+    {
+      "id": "gk-bma-set-40-q19",
+      "question": "What is the instrument used to measure sea depth called?",
+      "options": [
+        "Hygrometer",
+        "Barometer",
+        "Altimeter",
+        "Fathometer"
+      ],
+      "correctIndex": 3,
+      "explanation": "A fathometer uses sonar sound waves to measure the depth of water in oceans and seas.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q19"
+    },
+    {
+      "id": "gk-bma-set-40-q20",
+      "question": "Which is the largest planet in the solar system?",
+      "options": [
+        "Uranus",
+        "Saturn",
+        "Neptune",
+        "Jupiter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jupiter is the largest planet in our solar system by both mass and volume.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 40 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-40-fc1",
+      "front": "USAID is a foreign aid agency of which country?",
+      "back": "United States — The United States Agency for International Development (USAID) is the US government's civilian foreign aid agency."
+    },
+    {
+      "id": "gk-bma-set-40-fc2",
+      "front": "Who is the founder of the AI company DeepSeek?",
+      "back": "Liang Wenfeng — Chinese hedge fund manager and entrepreneur Liang Wenfeng founded the AI lab DeepSeek in 2023."
+    },
+    {
+      "id": "gk-bma-set-40-fc3",
+      "front": "In which country is the famous tourist destination Santorini located?",
+      "back": "Greece — Santorini is a volcanic island in the Aegean Sea belonging to Greece."
+    },
+    {
+      "id": "gk-bma-set-40-fc4",
+      "front": "Which European country introduced climate-friendly apartments to combat urban heat and emissions?",
+      "back": "Switzerland — Switzerland has pioneered innovative low-carbon, climate-friendly residential apartment designs."
+    },
+    {
+      "id": "gk-bma-set-40-fc5",
+      "front": "In which country was the world's first skin bank established?",
+      "back": "United States — The world's first skin bank was established in the United States (US Navy Tissue Bank in 1949)."
+    }
+  ]
+}

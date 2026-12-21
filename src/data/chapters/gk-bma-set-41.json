@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-41",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 41 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 41 (pp. 28–29)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 41",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 41 (International Affairs • pp. 28–29)\n\n1. **Which country has the highest number of living languages in the world?** → `Papua New Guinea`\n2. **Which of the following is cited in GK exams as one of the world's oldest surviving languages?** → `Hebrew`\n3. **The 'Line of Control' (LoC) is the military control line between which two countries?** → `India and Pakistan`\n4. **In which country is the NATO headquarters located?** → `Belgium`\n5. **Where is Guantanamo Bay located?** → `Cuba`\n6. **Which waterway connects the Atlantic and Pacific Oceans between North and South America?** → `Panama Canal`\n7. **In which continent is the Caspian Sea primarily located?** → `Asia`\n8. **In which year was the International Labour Organization (ILO) established?** → `1919`\n9. **Who was the President of the United States during World War I?** → `Woodrow Wilson`\n10. **In which district of Bangladesh was Begum Rokeya born?** → `Rangpur`\n11. **Who was the first Chinese Buddhist traveler to visit India?** → `Fa-Hien (Faxian)`\n12. **Which country is the world's top gold producer?** → `China`\n13. **In which country did the Arab Spring first start?** → `Tunisia`\n14. **Where is the headquarters of the Organisation of Islamic Cooperation (OIC) located?** → `Jeddah`\n15. **Where is Tahrir Square located?** → `Cairo, Egypt`\n16. **Which country is known as the 'Land of a Thousand Lakes'?** → `Finland`\n17. **New UN member states are admitted by the General Assembly upon the recommendation of which council?** → `Security Council`\n18. **Where is the headquarters of the Islamic Development Bank located?** → `Jeddah`\n19. **Where is the main office of the Asian Development Bank located?** → `Manila`\n20. **Where is South Asian University (SAARC University) located?** → `New Delhi`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-41-q1",
+      "question": "Which country has the highest number of living languages in the world?",
+      "options": [
+        "Indonesia",
+        "Papua New Guinea",
+        "India",
+        "Nigeria"
+      ],
+      "correctIndex": 1,
+      "explanation": "Papua New Guinea is the most linguistically diverse country in the world, with over 840 living languages.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q1"
+    },
+    {
+      "id": "gk-bma-set-41-q2",
+      "question": "Which of the following is cited in GK exams as one of the world's oldest surviving languages?",
+      "options": [
+        "Hebrew",
+        "English",
+        "French",
+        "Spanish"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hebrew is one of the world's oldest continuously recorded Semitic languages, revived as a modern spoken language.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q2"
+    },
+    {
+      "id": "gk-bma-set-41-q3",
+      "question": "The 'Line of Control' (LoC) is the military control line between which two countries?",
+      "options": [
+        "India and Pakistan",
+        "Israel and Syria",
+        "India and China",
+        "North Korea and South Korea"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Line of Control (LoC) divides the Indian- and Pakistani-administered parts of Jammu and Kashmir.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q3"
+    },
+    {
+      "id": "gk-bma-set-41-q4",
+      "question": "In which country is the NATO headquarters located?",
+      "options": [
+        "France",
+        "Belgium",
+        "Germany",
+        "Netherlands"
+      ],
+      "correctIndex": 1,
+      "explanation": "The headquarters of the North Atlantic Treaty Organization (NATO) is located in Brussels, Belgium.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q4"
+    },
+    {
+      "id": "gk-bma-set-41-q5",
+      "question": "Where is Guantanamo Bay located?",
+      "options": [
+        "Haiti",
+        "Puerto Rico",
+        "Jamaica",
+        "Cuba"
+      ],
+      "correctIndex": 3,
+      "explanation": "Guantanamo Bay is located at the southeastern tip of Cuba.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q5"
+    },
+    {
+      "id": "gk-bma-set-41-q6",
+      "question": "Which waterway connects the Atlantic and Pacific Oceans between North and South America?",
+      "options": [
+        "Panama Canal",
+        "Strait of Magellan",
+        "Suez Canal",
+        "Kiel Canal"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Panama Canal cuts across the Isthmus of Panama, connecting the Atlantic and Pacific Oceans between North and South America.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q6"
+    },
+    {
+      "id": "gk-bma-set-41-q7",
+      "question": "In which continent is the Caspian Sea primarily located?",
+      "options": [
+        "Australia",
+        "Africa",
+        "South America",
+        "Asia"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Caspian Sea, the world's largest inland body of water, lies at the junction of Asia and Europe, predominantly in Asia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q7"
+    },
+    {
+      "id": "gk-bma-set-41-q8",
+      "question": "In which year was the International Labour Organization (ILO) established?",
+      "options": [
+        "1919",
+        "1945",
+        "1920",
+        "1948"
+      ],
+      "correctIndex": 0,
+      "explanation": "The International Labour Organization (ILO) was founded in 1919 under the Treaty of Versailles.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q8"
+    },
+    {
+      "id": "gk-bma-set-41-q9",
+      "question": "Who was the President of the United States during World War I?",
+      "options": [
+        "Harry S. Truman",
+        "Theodore Roosevelt",
+        "Woodrow Wilson",
+        "Franklin D. Roosevelt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Woodrow Wilson served as the 28th US President from 1913 to 1921, leading the United States through World War I.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q9"
+    },
+    {
+      "id": "gk-bma-set-41-q10",
+      "question": "In which district of Bangladesh was Begum Rokeya born?",
+      "options": [
+        "Rajshahi",
+        "Rangpur",
+        "Dinajpur",
+        "Bogura"
+      ],
+      "correctIndex": 1,
+      "explanation": "Begum Rokeya Sakhawat Hossain was born in Pairaband village of Mithapukur upazila, Rangpur district, in 1880.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q10"
+    },
+    {
+      "id": "gk-bma-set-41-q11",
+      "question": "Who was the first Chinese Buddhist traveler to visit India?",
+      "options": [
+        "I-Tsing",
+        "Marco Polo",
+        "Hiuen Tsang (Xuanzang)",
+        "Fa-Hien (Faxian)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chinese monk Fa-Hien traveled to India during the reign of Chandragupta II (399–412 CE).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q11"
+    },
+    {
+      "id": "gk-bma-set-41-q12",
+      "question": "Which country is the world's top gold producer?",
+      "options": [
+        "Russia",
+        "Australia",
+        "China",
+        "South Africa"
+      ],
+      "correctIndex": 2,
+      "explanation": "China has been the world's largest gold-producing country for over a decade.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q12"
+    },
+    {
+      "id": "gk-bma-set-41-q13",
+      "question": "In which country did the Arab Spring first start?",
+      "options": [
+        "Tunisia",
+        "Egypt",
+        "Syria",
+        "Libya"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Arab Spring began in Tunisia in December 2010 following the self-immolation of Mohamed Bouazizi.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q13"
+    },
+    {
+      "id": "gk-bma-set-41-q14",
+      "question": "Where is the headquarters of the Organisation of Islamic Cooperation (OIC) located?",
+      "options": [
+        "Riyadh",
+        "Jeddah",
+        "Istanbul",
+        "Cairo"
+      ],
+      "correctIndex": 1,
+      "explanation": "The permanent headquarters of the OIC General Secretariat is in Jeddah, Saudi Arabia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q14"
+    },
+    {
+      "id": "gk-bma-set-41-q15",
+      "question": "Where is Tahrir Square located?",
+      "options": [
+        "Tunis, Tunisia",
+        "Cairo, Egypt",
+        "Beirut, Lebanon",
+        "Damascus, Syria"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tahrir Square is a major public plaza in downtown Cairo, Egypt, famous for the 2011 Egyptian Revolution.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q15"
+    },
+    {
+      "id": "gk-bma-set-41-q16",
+      "question": "Which country is known as the 'Land of a Thousand Lakes'?",
+      "options": [
+        "Finland",
+        "Canada",
+        "Norway",
+        "Sweden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finland is famously called the 'Land of a Thousand Lakes', boasting over 180,000 lakes.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q16"
+    },
+    {
+      "id": "gk-bma-set-41-q17",
+      "question": "New UN member states are admitted by the General Assembly upon the recommendation of which council?",
+      "options": [
+        "Trusteeship Council",
+        "Economic and Social Council",
+        "Human Rights Council",
+        "Security Council"
+      ],
+      "correctIndex": 3,
+      "explanation": "Under Article 4 of the UN Charter, admission of new UN member states requires a recommendation from the UN Security Council.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 41 Q17"
+    },
+    {
+      "id": "gk-bma-set-41-q18",
+      "question": "Where is the headquarters of the Islamic Development Bank located?",
+      "options": [
+        "Cairo",
+        "Riyadh",
+        "Dubai",
+        "Jeddah"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Islamic Development Bank (IsDB) is headquartered in Jeddah, Saudi Arabia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 41 Q18"
+    },
+    {
+      "id": "gk-bma-set-41-q19",
+      "question": "Where is the main office of the Asian Development Bank located?",
+      "options": [
+        "Manila",
+        "Bangkok",
+        "Singapore",
+        "Tokyo"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Asian Development Bank (ADB) has its headquarters in Mandaluyong, Metro Manila, Philippines.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 41 Q19"
+    },
+    {
+      "id": "gk-bma-set-41-q20",
+      "question": "Where is South Asian University (SAARC University) located?",
+      "options": [
+        "Kathmandu",
+        "Dhaka",
+        "New Delhi",
+        "Colombo"
+      ],
+      "correctIndex": 2,
+      "explanation": "South Asian University, established by the SAARC member nations, is located in New Delhi, India.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 41 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-41-fc1",
+      "front": "Which country has the highest number of living languages in the world?",
+      "back": "Papua New Guinea — Papua New Guinea is the most linguistically diverse country in the world, with over 840 living languages."
+    },
+    {
+      "id": "gk-bma-set-41-fc2",
+      "front": "Which of the following is cited in GK exams as one of the world's oldest surviving languages?",
+      "back": "Hebrew — Hebrew is one of the world's oldest continuously recorded Semitic languages, revived as a modern spoken language."
+    },
+    {
+      "id": "gk-bma-set-41-fc3",
+      "front": "The 'Line of Control' (LoC) is the military control line between which two countries?",
+      "back": "India and Pakistan — The Line of Control (LoC) divides the Indian- and Pakistani-administered parts of Jammu and Kashmir."
+    },
+    {
+      "id": "gk-bma-set-41-fc4",
+      "front": "In which country is the NATO headquarters located?",
+      "back": "Belgium — The headquarters of the North Atlantic Treaty Organization (NATO) is located in Brussels, Belgium."
+    },
+    {
+      "id": "gk-bma-set-41-fc5",
+      "front": "Where is Guantanamo Bay located?",
+      "back": "Cuba — Guantanamo Bay is located at the southeastern tip of Cuba."
+    }
+  ]
+}

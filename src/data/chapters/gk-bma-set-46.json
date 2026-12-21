@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-46",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 46 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 46 (pp. 31–31)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 46",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 46 (International Affairs • pp. 31–31)\n\n1. **Which country shares land borders with the most neighboring countries?** → `China`\n2. **Who is credited with reforming and establishing the ancient Persian calendar?** → `Darius`\n3. **How many member countries are in the Economic Cooperation Organization (ECO)?** → `10`\n4. **Which country has the exact same name as its capital city?** → `Djibouti`\n5. **How many member countries are in the World Bank?** → `189`\n6. **How many members are in the ASEAN Regional Forum (ARF)?** → `27`\n7. **What is the Cartagena Protocol?** → `A UN treaty on biosafety`\n8. **Which French philosopher famously rejected the Nobel Prize in Literature?** → `Jean-Paul Sartre`\n9. **In which country was Gautama Buddha born?** → `Nepal`\n10. **In which year did the Bolshevik Revolution occur in Russia?** → `1917`\n11. **Which painting is widely regarded as the world's greatest mural?** → `The Last Supper`\n12. **Which American city is known as the 'Windy City'?** → `Chicago`\n13. **Who invented the computer mouse?** → `Douglas Engelbart`\n14. **When is International Migrants Day observed?** → `18 December`\n15. **What is the name of the ancient script of Egyptian civilization?** → `Hieroglyphic`\n16. **When was the Dayton Peace Agreement signed?** → `1995`\n17. **What is the largest military base in the Middle East?** → `Al Udeid Air Base`\n18. **What was the former colonial name of Ghana?** → `Gold Coast`\n19. **Where is one of the world's largest oil reserves located?** → `Orinoco Belt`\n20. **Which country introduced gold coins in 2022 to control hyperinflation?** → `Zimbabwe`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-46-q1",
+      "question": "Which country shares land borders with the most neighboring countries?",
+      "options": [
+        "China",
+        "Brazil",
+        "India",
+        "Germany"
+      ],
+      "correctIndex": 0,
+      "explanation": "China shares land borders with 14 sovereign nations, tied with Russia for the most neighboring countries in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q1"
+    },
+    {
+      "id": "gk-bma-set-46-q2",
+      "question": "Who is credited with reforming and establishing the ancient Persian calendar?",
+      "options": [
+        "Xerxes",
+        "Alexander the Great",
+        "Cyrus the Great",
+        "Darius"
+      ],
+      "correctIndex": 3,
+      "explanation": "Emperor Darius I introduced administrative and calendrical reforms across the Achaemenid Persian Empire.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q2"
+    },
+    {
+      "id": "gk-bma-set-46-q3",
+      "question": "How many member countries are in the Economic Cooperation Organization (ECO)?",
+      "options": [
+        "12",
+        "8",
+        "15",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Economic Cooperation Organization (ECO) comprises 10 member states across Central, South, and West Asia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q3"
+    },
+    {
+      "id": "gk-bma-set-46-q4",
+      "question": "Which country has the exact same name as its capital city?",
+      "options": [
+        "Oman",
+        "Djibouti",
+        "Qatar",
+        "Bahrain"
+      ],
+      "correctIndex": 1,
+      "explanation": "The East African nation of Djibouti shares its exact name with its capital city, Djibouti.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q4"
+    },
+    {
+      "id": "gk-bma-set-46-q5",
+      "question": "How many member countries are in the World Bank?",
+      "options": [
+        "175",
+        "193",
+        "185",
+        "189"
+      ],
+      "correctIndex": 3,
+      "explanation": "The International Bank for Reconstruction and Development (World Bank) has 189 member countries.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q5"
+    },
+    {
+      "id": "gk-bma-set-46-q6",
+      "question": "How many members are in the ASEAN Regional Forum (ARF)?",
+      "options": [
+        "10",
+        "27",
+        "21",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ASEAN Regional Forum (ARF) brings together 27 members, including the 10 ASEAN states and major Asia-Pacific partners.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q6"
+    },
+    {
+      "id": "gk-bma-set-46-q7",
+      "question": "What is the Cartagena Protocol?",
+      "options": [
+        "A convention on maritime law",
+        "A trade agreement on tariffs",
+        "A treaty on nuclear disarmament",
+        "A UN treaty on biosafety"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Cartagena Protocol on Biosafety is an international UN treaty governing the safe movement of living modified organisms.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q7"
+    },
+    {
+      "id": "gk-bma-set-46-q8",
+      "question": "Which French philosopher famously rejected the Nobel Prize in Literature?",
+      "options": [
+        "Michel Foucault",
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Voltaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Existentialist philosopher Jean-Paul Sartre declined the 1964 Nobel Prize in Literature on principle.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q8"
+    },
+    {
+      "id": "gk-bma-set-46-q9",
+      "question": "In which country was Gautama Buddha born?",
+      "options": [
+        "India",
+        "Sri Lanka",
+        "Bhutan",
+        "Nepal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Siddhartha Gautama (Buddha) was born in Lumbini, which is located in present-day Nepal.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q9"
+    },
+    {
+      "id": "gk-bma-set-46-q10",
+      "question": "In which year did the Bolshevik Revolution occur in Russia?",
+      "options": [
+        "1917",
+        "1922",
+        "1914",
+        "1905"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Bolshevik Revolution (October Revolution) took place in Russia in 1917, leading to the rise of the Soviet Union.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q10"
+    },
+    {
+      "id": "gk-bma-set-46-q11",
+      "question": "Which painting is widely regarded as the world's greatest mural?",
+      "options": [
+        "Starry Night",
+        "Mona Lisa",
+        "The Last Supper",
+        "The Scream"
+      ],
+      "correctIndex": 2,
+      "explanation": "Leonardo da Vinci's 'The Last Supper' in Milan is celebrated as one of the greatest mural paintings in art history.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q11"
+    },
+    {
+      "id": "gk-bma-set-46-q12",
+      "question": "Which American city is known as the 'Windy City'?",
+      "options": [
+        "Boston",
+        "Denver",
+        "Seattle",
+        "Chicago"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chicago, Illinois, is famously nicknamed the 'Windy City'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q12"
+    },
+    {
+      "id": "gk-bma-set-46-q13",
+      "question": "Who invented the computer mouse?",
+      "options": [
+        "Douglas Engelbart",
+        "Steve Wozniak",
+        "Tim Berners-Lee",
+        "Alan Turing"
+      ],
+      "correctIndex": 0,
+      "explanation": "American engineer Douglas Engelbart invented the computer mouse in the 1960s at Stanford Research Institute.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q13"
+    },
+    {
+      "id": "gk-bma-set-46-q14",
+      "question": "When is International Migrants Day observed?",
+      "options": [
+        "10 December",
+        "20 June",
+        "18 December",
+        "24 October"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United Nations observes International Migrants Day every year on December 18.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q14"
+    },
+    {
+      "id": "gk-bma-set-46-q15",
+      "question": "What is the name of the ancient script of Egyptian civilization?",
+      "options": [
+        "Brahmi",
+        "Hieroglyphic",
+        "Cuneiform",
+        "Runic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ancient Egyptians used the hieroglyphic writing system, combining logographic, syllabic, and alphabetic elements.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q15"
+    },
+    {
+      "id": "gk-bma-set-46-q16",
+      "question": "When was the Dayton Peace Agreement signed?",
+      "options": [
+        "1995",
+        "1993",
+        "1991",
+        "1999"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Dayton Agreement was signed in 1995 to end the three-and-a-half-year Bosnian War.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q16"
+    },
+    {
+      "id": "gk-bma-set-46-q17",
+      "question": "What is the largest military base in the Middle East?",
+      "options": [
+        "Ramstein Air Base",
+        "Al Udeid Air Base",
+        "Incirlik Air Base",
+        "Camp Lemonnier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al Udeid Air Base in Qatar is the largest U.S. and coalition military installation in the Middle East.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q17"
+    },
+    {
+      "id": "gk-bma-set-46-q18",
+      "question": "What was the former colonial name of Ghana?",
+      "options": [
+        "Nyasaland",
+        "Ivory Coast",
+        "Gold Coast",
+        "Rhodesia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Before gaining independence in 1957, Ghana was known as the British colony of the Gold Coast.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q18"
+    },
+    {
+      "id": "gk-bma-set-46-q19",
+      "question": "Where is one of the world's largest oil reserves located?",
+      "options": [
+        "North Sea Basin",
+        "Permian Basin",
+        "Orinoco Belt",
+        "Siberian Basin"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Orinoco Belt in Venezuela holds one of the largest deposits of extra-heavy crude oil in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q19"
+    },
+    {
+      "id": "gk-bma-set-46-q20",
+      "question": "Which country introduced gold coins in 2022 to control hyperinflation?",
+      "options": [
+        "Venezuela",
+        "Argentina",
+        "Zimbabwe",
+        "Turkey"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zimbabwe's central bank introduced Mosi-oa-Tunya gold coins in 2022 as a store of value to curb soaring inflation.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 46 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-46-fc1",
+      "front": "Which country shares land borders with the most neighboring countries?",
+      "back": "China — China shares land borders with 14 sovereign nations, tied with Russia for the most neighboring countries in the world."
+    },
+    {
+      "id": "gk-bma-set-46-fc2",
+      "front": "Who is credited with reforming and establishing the ancient Persian calendar?",
+      "back": "Darius — Emperor Darius I introduced administrative and calendrical reforms across the Achaemenid Persian Empire."
+    },
+    {
+      "id": "gk-bma-set-46-fc3",
+      "front": "How many member countries are in the Economic Cooperation Organization (ECO)?",
+      "back": "10 — The Economic Cooperation Organization (ECO) comprises 10 member states across Central, South, and West Asia."
+    },
+    {
+      "id": "gk-bma-set-46-fc4",
+      "front": "Which country has the exact same name as its capital city?",
+      "back": "Djibouti — The East African nation of Djibouti shares its exact name with its capital city, Djibouti."
+    },
+    {
+      "id": "gk-bma-set-46-fc5",
+      "front": "How many member countries are in the World Bank?",
+      "back": "189 — The International Bank for Reconstruction and Development (World Bank) has 189 member countries."
+    }
+  ]
+}

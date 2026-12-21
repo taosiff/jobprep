@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-42",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 42 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 42 (pp. 29–29)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 42",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 42 (International Affairs • pp. 29–29)\n\n1. **Where is the headquarters of Interpol currently located?** → `Lyon, France`\n2. **How many member countries does NATO currently have?** → `32`\n3. **Who abolished slavery in the United States?** → `Abraham Lincoln`\n4. **Where will the 2034 FIFA World Cup be held?** → `Saudi Arabia`\n5. **Who was the first Secretary-General of the United Nations?** → `Trygve Lie`\n6. **The Victoria Cross is the highest military honor of which country?** → `United Kingdom`\n7. **In which year did the Falklands War occur between England and Argentina?** → `1982`\n8. **Where is the Royal Observatory, Greenwich located?** → `United Kingdom`\n9. **When did Japan attack Pearl Harbor?** → `December 7, 1941`\n10. **Where is the Statue of Peace located?** → `Nagasaki, Japan`\n11. **Which region does the 'Golden Triangle' refer to?** → `Myanmar, Thailand, and Laos`\n12. **When is World Human Rights Day observed?** → `December 10`\n13. **In which year was the Suez Canal nationalized by Egypt?** → `1956`\n14. **Reuters is a news agency of which country?** → `United Kingdom`\n15. **In which year did the Six-Day Arab-Israeli War occur?** → `1967`\n16. **Harappa and Mohenjo-Daro belong to which ancient civilization?** → `Indus Valley Civilization`\n17. **What is the name of the UN convention against corruption?** → `UNCAC`\n18. **Which currency is commonly called 'Green Money'?** → `Dollar`\n19. **Who is the author of 'The Politics'?** → `Aristotle`\n20. **What is considered the brain of a computer?** → `Microprocessor`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-42-q1",
+      "question": "Where is the headquarters of Interpol currently located?",
+      "options": [
+        "Lyon, France",
+        "Vienna, Austria",
+        "Geneva, Switzerland",
+        "Brussels, Belgium"
+      ],
+      "correctIndex": 0,
+      "explanation": "The International Criminal Police Organization (Interpol) is headquartered in Lyon, France.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q1"
+    },
+    {
+      "id": "gk-bma-set-42-q2",
+      "question": "How many member countries does NATO currently have?",
+      "options": [
+        "28",
+        "32",
+        "34",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "NATO expanded to 32 member states after Finland joined in 2023 and Sweden joined in 2024.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q2"
+    },
+    {
+      "id": "gk-bma-set-42-q3",
+      "question": "Who abolished slavery in the United States?",
+      "options": [
+        "Theodore Roosevelt",
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson"
+      ],
+      "correctIndex": 2,
+      "explanation": "President Abraham Lincoln issued the Emancipation Proclamation in 1863 and championed the 13th Amendment abolishing slavery.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q3"
+    },
+    {
+      "id": "gk-bma-set-42-q4",
+      "question": "Where will the 2034 FIFA World Cup be held?",
+      "options": [
+        "Morocco",
+        "Qatar",
+        "Saudi Arabia",
+        "Australia"
+      ],
+      "correctIndex": 2,
+      "explanation": "FIFA officially confirmed Saudi Arabia as the host nation for the 2034 FIFA World Cup.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q4"
+    },
+    {
+      "id": "gk-bma-set-42-q5",
+      "question": "Who was the first Secretary-General of the United Nations?",
+      "options": [
+        "Trygve Lie",
+        "U Thant",
+        "Dag Hammarskjöld",
+        "Kofi Annan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Norwegian diplomat Trygve Lie served as the first Secretary-General of the United Nations from 1946 to 1952.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q5"
+    },
+    {
+      "id": "gk-bma-set-42-q6",
+      "question": "The Victoria Cross is the highest military honor of which country?",
+      "options": [
+        "United States",
+        "United Kingdom",
+        "France",
+        "Germany"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Victoria Cross is the highest and most prestigious military decoration for valor in the United Kingdom and Commonwealth.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q6"
+    },
+    {
+      "id": "gk-bma-set-42-q7",
+      "question": "In which year did the Falklands War occur between England and Argentina?",
+      "options": [
+        "1982",
+        "1978",
+        "1985",
+        "1990"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Falklands War was a ten-week undeclared war fought between Argentina and the United Kingdom in 1982.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q7"
+    },
+    {
+      "id": "gk-bma-set-42-q8",
+      "question": "Where is the Royal Observatory, Greenwich located?",
+      "options": [
+        "United Kingdom",
+        "France",
+        "Germany",
+        "Netherlands"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Royal Observatory is located in Greenwich, London, in the United Kingdom, marking the Prime Meridian.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q8"
+    },
+    {
+      "id": "gk-bma-set-42-q9",
+      "question": "When did Japan attack Pearl Harbor?",
+      "options": [
+        "June 6, 1944",
+        "September 1, 1939",
+        "August 6, 1945",
+        "December 7, 1941"
+      ],
+      "correctIndex": 3,
+      "explanation": "Imperial Japan launched a surprise military strike against the U.S. naval base at Pearl Harbor on December 7, 1941.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q9"
+    },
+    {
+      "id": "gk-bma-set-42-q10",
+      "question": "Where is the Statue of Peace located?",
+      "options": [
+        "Kyoto, Japan",
+        "Tokyo, Japan",
+        "Nagasaki, Japan",
+        "Hiroshima, Japan"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Nagasaki Peace Statue stands in Peace Park in Nagasaki, Japan, commemorating the 1945 atomic bombing.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q10"
+    },
+    {
+      "id": "gk-bma-set-42-q11",
+      "question": "Which region does the 'Golden Triangle' refer to?",
+      "options": [
+        "Myanmar, Thailand, and Laos",
+        "India, Nepal, and Bhutan",
+        "Afghanistan, Pakistan, and Iran",
+        "Vietnam, Cambodia, and Laos"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Golden Triangle is the mountainous border region where Myanmar, Thailand, and Laos meet along the Mekong River.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q11"
+    },
+    {
+      "id": "gk-bma-set-42-q12",
+      "question": "When is World Human Rights Day observed?",
+      "options": [
+        "March 8",
+        "October 24",
+        "June 5",
+        "December 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Human Rights Day is observed annually on December 10 to mark the UN's adoption of the Universal Declaration of Human Rights in 1948.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q12"
+    },
+    {
+      "id": "gk-bma-set-42-q13",
+      "question": "In which year was the Suez Canal nationalized by Egypt?",
+      "options": [
+        "1962",
+        "1948",
+        "1956",
+        "1967"
+      ],
+      "correctIndex": 2,
+      "explanation": "Egyptian President Gamal Abdel Nasser nationalized the Suez Canal on July 26, 1956, triggering the Suez Crisis.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q13"
+    },
+    {
+      "id": "gk-bma-set-42-q14",
+      "question": "Reuters is a news agency of which country?",
+      "options": [
+        "United States",
+        "France",
+        "United Kingdom",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reuters is an international news agency founded in London in 1851 and based in the United Kingdom.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q14"
+    },
+    {
+      "id": "gk-bma-set-42-q15",
+      "question": "In which year did the Six-Day Arab-Israeli War occur?",
+      "options": [
+        "1973",
+        "1948",
+        "1967",
+        "1956"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Six-Day Arab-Israeli War was fought between Israel and neighboring Arab states in June 1967.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q15"
+    },
+    {
+      "id": "gk-bma-set-42-q16",
+      "question": "Harappa and Mohenjo-Daro belong to which ancient civilization?",
+      "options": [
+        "Mesopotamian Civilization",
+        "Minoan Civilization",
+        "Egyptian Civilization",
+        "Indus Valley Civilization"
+      ],
+      "correctIndex": 3,
+      "explanation": "Harappa and Mohenjo-Daro were the two major urban centers of the Bronze Age Indus Valley Civilization.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q16"
+    },
+    {
+      "id": "gk-bma-set-42-q17",
+      "question": "What is the name of the UN convention against corruption?",
+      "options": [
+        "UNCAC",
+        "UNCITRAL",
+        "UNFCCC",
+        "UNCLOS"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United Nations Convention against Corruption (UNCAC) is the only legally binding universal anti-corruption instrument.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q17"
+    },
+    {
+      "id": "gk-bma-set-42-q18",
+      "question": "Which currency is commonly called 'Green Money'?",
+      "options": [
+        "Dollar",
+        "Euro",
+        "Yen",
+        "Pound Sterling"
+      ],
+      "correctIndex": 0,
+      "explanation": "The U.S. Dollar is nicknamed 'Green Money' or 'Greenback' due to the green ink traditionally used on its banknotes.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q18"
+    },
+    {
+      "id": "gk-bma-set-42-q19",
+      "question": "Who is the author of 'The Politics'?",
+      "options": [
+        "Socrates",
+        "Niccolò Machiavelli",
+        "Plato",
+        "Aristotle"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ancient Greek philosopher Aristotle wrote 'The Politics', a foundational work of political philosophy.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q19"
+    },
+    {
+      "id": "gk-bma-set-42-q20",
+      "question": "What is considered the brain of a computer?",
+      "options": [
+        "Motherboard",
+        "Hard Disk",
+        "Microprocessor",
+        "Random Access Memory"
+      ],
+      "correctIndex": 2,
+      "explanation": "The microprocessor (CPU) executes instructions and processes data, functioning as the brain of a computer.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.29) • Set 42 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-42-fc1",
+      "front": "Where is the headquarters of Interpol currently located?",
+      "back": "Lyon, France — The International Criminal Police Organization (Interpol) is headquartered in Lyon, France."
+    },
+    {
+      "id": "gk-bma-set-42-fc2",
+      "front": "How many member countries does NATO currently have?",
+      "back": "32 — NATO expanded to 32 member states after Finland joined in 2023 and Sweden joined in 2024."
+    },
+    {
+      "id": "gk-bma-set-42-fc3",
+      "front": "Who abolished slavery in the United States?",
+      "back": "Abraham Lincoln — President Abraham Lincoln issued the Emancipation Proclamation in 1863 and championed the 13th Amendment abolishing slavery."
+    },
+    {
+      "id": "gk-bma-set-42-fc4",
+      "front": "Where will the 2034 FIFA World Cup be held?",
+      "back": "Saudi Arabia — FIFA officially confirmed Saudi Arabia as the host nation for the 2034 FIFA World Cup."
+    },
+    {
+      "id": "gk-bma-set-42-fc5",
+      "front": "Who was the first Secretary-General of the United Nations?",
+      "back": "Trygve Lie — Norwegian diplomat Trygve Lie served as the first Secretary-General of the United Nations from 1946 to 1952."
+    }
+  ]
+}

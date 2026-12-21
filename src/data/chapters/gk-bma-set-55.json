@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-55",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 55 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 55 (pp. 36–37)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 55",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 55 (International Affairs • pp. 36–37)\n\n1. **In which year did the French Revolution begin?** → `1789`\n2. **In which country is NATO's headquarters located?** → `Belgium`\n3. **In which country was the world's first AI hospital town launched?** → `China`\n4. **In which year was the International Committee of the Red Cross established?** → `1863`\n5. **What was the name of the wall that divided Germany during the Cold War?** → `Berlin Wall`\n6. **Which country is called the 'Land of Marble'?** → `Italy`\n7. **What was the ancient native name of Greece?** → `Hellas`\n8. **In which century did the Industrial Revolution begin in Europe?** → `18th century`\n9. **Which country is called the 'Great Britain of the East'?** → `Japan`\n10. **Which country is called the 'Cockpit of Europe'?** → `Belgium`\n11. **Where is the Louvre Museum located?** → `Paris`\n12. **Which country receives the highest amount of international remittances?** → `India`\n13. **Which strait separates India and Sri Lanka?** → `Palk Strait`\n14. **Where in India was a major record-breaking glass skywalk project initiated?** → `Maharashtra, India`\n15. **Who is traditionally called the 'Father of Western Philosophy and Knowledge'?** → `Socrates`\n16. **In which year did the Russian Revolution take place?** → `1917`\n17. **Which city is the most populous metropolitan area in the world?** → `Tokyo`\n18. **Which country's national flag is never flown at half-mast?** → `Saudi Arabia`\n19. **What is the largest land animal in the world?** → `African Elephant`\n20. **Which country is the world's largest producer of barley?** → `Russia`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-55-q1",
+      "question": "In which year did the French Revolution begin?",
+      "options": [
+        "1776",
+        "1789",
+        "1799",
+        "1815"
+      ],
+      "correctIndex": 1,
+      "explanation": "The French Revolution began in 1789 with the storming of the Bastille on July 14.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q1"
+    },
+    {
+      "id": "gk-bma-set-55-q2",
+      "question": "In which country is NATO's headquarters located?",
+      "options": [
+        "Belgium",
+        "Netherlands",
+        "France",
+        "Germany"
+      ],
+      "correctIndex": 0,
+      "explanation": "NATO's political and administrative headquarters is located in Brussels, Belgium.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q2"
+    },
+    {
+      "id": "gk-bma-set-55-q3",
+      "question": "In which country was the world's first AI hospital town launched?",
+      "options": [
+        "China",
+        "Japan",
+        "United States",
+        "South Korea"
+      ],
+      "correctIndex": 0,
+      "explanation": "Researchers at Tsinghua University in China launched 'Agent Hospital', the world's first virtual AI hospital, in 2024.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q3"
+    },
+    {
+      "id": "gk-bma-set-55-q4",
+      "question": "In which year was the International Committee of the Red Cross established?",
+      "options": [
+        "1875",
+        "1863",
+        "1901",
+        "1859"
+      ],
+      "correctIndex": 1,
+      "explanation": "Henry Dunant and four Swiss citizens founded the International Committee of the Red Cross in Geneva in 1863.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q4"
+    },
+    {
+      "id": "gk-bma-set-55-q5",
+      "question": "What was the name of the wall that divided Germany during the Cold War?",
+      "options": [
+        "Berlin Wall",
+        "Western Wall",
+        "Siegfried Line",
+        "Hadrian's Wall"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Berlin Wall (1961–1989) physically and ideologically divided West Berlin from East Berlin and East Germany.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q5"
+    },
+    {
+      "id": "gk-bma-set-55-q6",
+      "question": "Which country is called the 'Land of Marble'?",
+      "options": [
+        "Spain",
+        "Turkey",
+        "Italy",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Italy is famous worldwide for its Carrara marble quarries and is often called the Land of Marble.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q6"
+    },
+    {
+      "id": "gk-bma-set-55-q7",
+      "question": "What was the ancient native name of Greece?",
+      "options": [
+        "Iberia",
+        "Hellas",
+        "Gaul",
+        "Caledonia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Greece's historical and official native name is Hellas (the Hellenic Republic).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q7"
+    },
+    {
+      "id": "gk-bma-set-55-q8",
+      "question": "In which century did the Industrial Revolution begin in Europe?",
+      "options": [
+        "17th century",
+        "18th century",
+        "19th century",
+        "16th century"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Industrial Revolution began in Great Britain in the second half of the 18th century (around 1760).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q8"
+    },
+    {
+      "id": "gk-bma-set-55-q9",
+      "question": "Which country is called the 'Great Britain of the East'?",
+      "options": [
+        "Sri Lanka",
+        "Indonesia",
+        "Philippines",
+        "Japan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Japan is nicknamed the 'Great Britain of the East' due to its island geography and rapid industrial development.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q9"
+    },
+    {
+      "id": "gk-bma-set-55-q10",
+      "question": "Which country is called the 'Cockpit of Europe'?",
+      "options": [
+        "Austria",
+        "Switzerland",
+        "Poland",
+        "Belgium"
+      ],
+      "correctIndex": 3,
+      "explanation": "Belgium earned the nickname 'Cockpit of Europe' because so many major European battles, including Waterloo, were fought on its soil.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q10"
+    },
+    {
+      "id": "gk-bma-set-55-q11",
+      "question": "Where is the Louvre Museum located?",
+      "options": [
+        "Rome",
+        "Madrid",
+        "Paris",
+        "London"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Louvre, the world's most visited art museum, is located in Paris, France.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.36) • Set 55 Q11"
+    },
+    {
+      "id": "gk-bma-set-55-q12",
+      "question": "Which country receives the highest amount of international remittances?",
+      "options": [
+        "Mexico",
+        "Philippines",
+        "India",
+        "China"
+      ],
+      "correctIndex": 2,
+      "explanation": "India is the world's largest recipient of remittances, receiving over $120 billion annually from its global diaspora.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q12"
+    },
+    {
+      "id": "gk-bma-set-55-q13",
+      "question": "Which strait separates India and Sri Lanka?",
+      "options": [
+        "Bering Strait",
+        "Palk Strait",
+        "Strait of Malacca",
+        "Strait of Hormuz"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Palk Strait is a narrow waterway between the Indian state of Tamil Nadu and the Jaffna District of Sri Lanka.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q13"
+    },
+    {
+      "id": "gk-bma-set-55-q14",
+      "question": "Where in India was a major record-breaking glass skywalk project initiated?",
+      "options": [
+        "Kerala, India",
+        "Maharashtra, India",
+        "Assam, India",
+        "Gujarat, India"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maharashtra announced plans to build one of the longest glass skywalks in India at scenic hill and coastal sites.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q14"
+    },
+    {
+      "id": "gk-bma-set-55-q15",
+      "question": "Who is traditionally called the 'Father of Western Philosophy and Knowledge'?",
+      "options": [
+        "Pythagoras",
+        "Plato",
+        "Aristotle",
+        "Socrates"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ancient Greek philosopher Socrates is revered as a founder of Western philosophy and the Socratic method of inquiry.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q15"
+    },
+    {
+      "id": "gk-bma-set-55-q16",
+      "question": "In which year did the Russian Revolution take place?",
+      "options": [
+        "1917",
+        "1920",
+        "1905",
+        "1914"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Russian Revolution of 1917 overthrew the Tsarist autocracy and led to the establishment of the Soviet Union.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q16"
+    },
+    {
+      "id": "gk-bma-set-55-q17",
+      "question": "Which city is the most populous metropolitan area in the world?",
+      "options": [
+        "Shanghai",
+        "New York",
+        "London",
+        "Tokyo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Greater Tokyo in Japan is the world's most populous metropolitan area, with over 37 million residents.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q17"
+    },
+    {
+      "id": "gk-bma-set-55-q18",
+      "question": "Which country's national flag is never flown at half-mast?",
+      "options": [
+        "Turkey",
+        "Pakistan",
+        "Iran",
+        "Saudi Arabia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saudi Arabia's flag bears the Islamic creed (Shahada) and is therefore never lowered to half-mast, even in mourning.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q18"
+    },
+    {
+      "id": "gk-bma-set-55-q19",
+      "question": "What is the largest land animal in the world?",
+      "options": [
+        "African Elephant",
+        "White Rhinoceros",
+        "Giraffe",
+        "Hippopotamus"
+      ],
+      "correctIndex": 0,
+      "explanation": "The African bush elephant is the largest living terrestrial animal, weighing up to 6 metric tons.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q19"
+    },
+    {
+      "id": "gk-bma-set-55-q20",
+      "question": "Which country is the world's largest producer of barley?",
+      "options": [
+        "Australia",
+        "Canada",
+        "Russia",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "explanation": "Russia consistently ranks as the world's top producer of barley.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.37) • Set 55 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-55-fc1",
+      "front": "In which year did the French Revolution begin?",
+      "back": "1789 — The French Revolution began in 1789 with the storming of the Bastille on July 14."
+    },
+    {
+      "id": "gk-bma-set-55-fc2",
+      "front": "In which country is NATO's headquarters located?",
+      "back": "Belgium — NATO's political and administrative headquarters is located in Brussels, Belgium."
+    },
+    {
+      "id": "gk-bma-set-55-fc3",
+      "front": "In which country was the world's first AI hospital town launched?",
+      "back": "China — Researchers at Tsinghua University in China launched 'Agent Hospital', the world's first virtual AI hospital, in 2024."
+    },
+    {
+      "id": "gk-bma-set-55-fc4",
+      "front": "In which year was the International Committee of the Red Cross established?",
+      "back": "1863 — Henry Dunant and four Swiss citizens founded the International Committee of the Red Cross in Geneva in 1863."
+    },
+    {
+      "id": "gk-bma-set-55-fc5",
+      "front": "What was the name of the wall that divided Germany during the Cold War?",
+      "back": "Berlin Wall — The Berlin Wall (1961–1989) physically and ideologically divided West Berlin from East Berlin and East Germany."
+    }
+  ]
+}

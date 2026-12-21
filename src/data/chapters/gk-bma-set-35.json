@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-35",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 35 (20 MCQs • Bangladesh Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 35 (pp. 22–22)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 35",
+    "Bangladesh Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 35 (Bangladesh Affairs • pp. 22–22)\n\n1. **Which historic document is known as the 'Magna Carta of Bengal' (Charter of Freedom)?** → `Six-Point Program`\n2. **What is a 50th anniversary celebration called?** → `Golden Jubilee`\n3. **Where is Bangladesh's agro-based Export Processing Zone (Uttara EPZ) located?** → `Nilphamari`\n4. **Hilsa fish measuring less than how many centimeters are classified as 'Jatka'?** → `25 cm`\n5. **In which district is the famous tourist destination Sajek Valley located?** → `Rangamati`\n6. **In which district of Bangladesh are major limestone deposits found?** → `Sylhet`\n7. **How many days of paid maternity leave are female workers entitled to under Bangladesh Labour Law?** → `120 days`\n8. **Who is the first female tea auctioneer in Bangladesh?** → `Mayeesha Rahman`\n9. **Which is the highest waterfall in Bangladesh during the monsoon season?** → `Langlok Waterfall`\n10. **When did commercial passenger train services officially begin across the Padma Bridge?** → `1 November 2023`\n11. **Who was the first person in Bangladesh to officially avail paternity leave?** → `Maruf Hasan`\n12. **What was the official observance period for the Golden Jubilee of Bangladesh's Independence?** → `March 2021 – March 2022`\n13. **In which district was the Sheikh Russel Rural Development Academy planned to be established?** → `Rangpur`\n14. **On the campus of which institute was the Bangabandhu–Pierre Trudeau Agricultural Technology Centre established?** → `Bangladesh Rice Research Institute (BRRI)`\n15. **On the banks of which river is the Kaptai Hydroelectric Power Plant located?** → `Karnaphuli`\n16. **Which of the following subjects was NOT included in the historic Six-Point Demand of 1966?** → `Judicial system`\n17. **Which Article of the Constitution of Bangladesh guarantees freedom of profession or occupation?** → `Article 40`\n18. **In which year was the first national population census of Bangladesh conducted?** → `1974`\n19. **On what date was Bangladesh's first currency (Taka) officially introduced?** → `4 March 1972`\n20. **Who is known as the Father of Bengali Typography (printing type)?** → `Charles Wilkins`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-35-q1",
+      "question": "Which historic document is known as the 'Magna Carta of Bengal' (Charter of Freedom)?",
+      "options": [
+        "Lahore Resolution",
+        "Proclamation of Independence",
+        "Eleven-Point Program",
+        "Six-Point Program"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Six-Point Demand announced in 1966 is widely known as the Magna Carta of the Bengali people.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q1"
+    },
+    {
+      "id": "gk-bma-set-35-q2",
+      "question": "What is a 50th anniversary celebration called?",
+      "options": [
+        "Silver Jubilee",
+        "Diamond Jubilee",
+        "Golden Jubilee",
+        "Platinum Jubilee"
+      ],
+      "correctIndex": 2,
+      "explanation": "The completion of 50 years is celebrated as a Golden Jubilee (Subarna Jayanti).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q2"
+    },
+    {
+      "id": "gk-bma-set-35-q3",
+      "question": "Where is Bangladesh's agro-based Export Processing Zone (Uttara EPZ) located?",
+      "options": [
+        "Dinajpur",
+        "Nilphamari",
+        "Rangpur",
+        "Bogura"
+      ],
+      "correctIndex": 1,
+      "explanation": "Uttara EPZ, established as an agro-based EPZ, is located in Nilphamari district.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q3"
+    },
+    {
+      "id": "gk-bma-set-35-q4",
+      "question": "Hilsa fish measuring less than how many centimeters are classified as 'Jatka'?",
+      "options": [
+        "20 cm",
+        "15 cm",
+        "25 cm",
+        "30 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under Bangladesh fisheries regulations, juvenile Hilsa smaller than 25 cm (10 inches) are protected as Jatka.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q4"
+    },
+    {
+      "id": "gk-bma-set-35-q5",
+      "question": "In which district is the famous tourist destination Sajek Valley located?",
+      "options": [
+        "Khagrachari",
+        "Rangamati",
+        "Bandarban",
+        "Sylhet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sajek Valley is situated in Baghaichhari upazila of Rangamati district.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q5"
+    },
+    {
+      "id": "gk-bma-set-35-q6",
+      "question": "In which district of Bangladesh are major limestone deposits found?",
+      "options": [
+        "Jashore",
+        "Barishal",
+        "Sylhet",
+        "Khulna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Limestone reserves in Bangladesh are primarily found in the Sylhet (Takerghat) and Joypurhat regions.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q6"
+    },
+    {
+      "id": "gk-bma-set-35-q7",
+      "question": "How many days of paid maternity leave are female workers entitled to under Bangladesh Labour Law?",
+      "options": [
+        "90 days",
+        "180 days",
+        "120 days",
+        "60 days"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under the amended Bangladesh Labour Act, female workers receive 120 days (previously 112 days) of maternity leave.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q7"
+    },
+    {
+      "id": "gk-bma-set-35-q8",
+      "question": "Who is the first female tea auctioneer in Bangladesh?",
+      "options": [
+        "Mayeesha Rahman",
+        "Sadia Afrin",
+        "Nishat Mazumder",
+        "Mariam Afiza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mayeesha Rahman made history as Bangladesh's first female tea auctioneer at the Chattogram Tea Auction.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q8"
+    },
+    {
+      "id": "gk-bma-set-35-q9",
+      "question": "Which is the highest waterfall in Bangladesh during the monsoon season?",
+      "options": [
+        "Amiakhum",
+        "Langlok Waterfall",
+        "Nafa-khum",
+        "Madhabkunda Waterfall"
+      ],
+      "correctIndex": 1,
+      "explanation": "Langlok Waterfall in Thanchi, Bandarban, is cited as one of the tallest monsoon waterfalls in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q9"
+    },
+    {
+      "id": "gk-bma-set-35-q10",
+      "question": "When did commercial passenger train services officially begin across the Padma Bridge?",
+      "options": [
+        "16 December 2023",
+        "10 October 2023",
+        "25 June 2022",
+        "1 November 2023"
+      ],
+      "correctIndex": 3,
+      "explanation": "Commercial passenger trains began crossing the Padma Bridge on 1 November 2023.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q10"
+    },
+    {
+      "id": "gk-bma-set-35-q11",
+      "question": "Who was the first person in Bangladesh to officially avail paternity leave?",
+      "options": [
+        "Rashedul Islam",
+        "Maruf Hasan",
+        "Tanvir Ahmed",
+        "Sadat Rahman"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maruf Hasan is cited in Bangladesh GK records as the first employee to formally receive paternity leave.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q11"
+    },
+    {
+      "id": "gk-bma-set-35-q12",
+      "question": "What was the official observance period for the Golden Jubilee of Bangladesh's Independence?",
+      "options": [
+        "March 2021 – March 2022",
+        "March 2020 – March 2021",
+        "January 2021 – December 2021",
+        "December 2021 – December 2022"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bangladesh celebrated the Golden Jubilee of Independence from 26 March 2021 to 26 March 2022.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q12"
+    },
+    {
+      "id": "gk-bma-set-35-q13",
+      "question": "In which district was the Sheikh Russel Rural Development Academy planned to be established?",
+      "options": [
+        "Jamalpur",
+        "Cumilla",
+        "Bogura",
+        "Rangpur"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rural development academy in northern Bangladesh was planned in Taraganj, Rangpur.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q13"
+    },
+    {
+      "id": "gk-bma-set-35-q14",
+      "question": "On the campus of which institute was the Bangabandhu–Pierre Trudeau Agricultural Technology Centre established?",
+      "options": [
+        "Bangladesh Rice Research Institute (BRRI)",
+        "Bangladesh Agricultural University (BAU)",
+        "Bangladesh Agricultural Research Institute (BARI)",
+        "Bangladesh Jute Research Institute (BJRI)"
+      ],
+      "correctIndex": 0,
+      "explanation": "The joint Bangladesh–Canada agricultural technology center was established on the BRRI campus in Gazipur.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q14"
+    },
+    {
+      "id": "gk-bma-set-35-q15",
+      "question": "On the banks of which river is the Kaptai Hydroelectric Power Plant located?",
+      "options": [
+        "Karnaphuli",
+        "Sangu",
+        "Matamuhuri",
+        "Halda"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Kaptai Hydroelectric Power Station is built on the Karnaphuli River in Rangamati.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q15"
+    },
+    {
+      "id": "gk-bma-set-35-q16",
+      "question": "Which of the following subjects was NOT included in the historic Six-Point Demand of 1966?",
+      "options": [
+        "Judicial system",
+        "Provincial taxation",
+        "Paramilitary force for East Pakistan",
+        "Separate currencies"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 1966 Six-Point Program addressed federalism, currency, taxation, foreign trade, and paramilitary defense, but not the judiciary.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q16"
+    },
+    {
+      "id": "gk-bma-set-35-q17",
+      "question": "Which Article of the Constitution of Bangladesh guarantees freedom of profession or occupation?",
+      "options": [
+        "Article 39",
+        "Article 38",
+        "Article 40",
+        "Article 41"
+      ],
+      "correctIndex": 2,
+      "explanation": "Article 40 of Bangladesh's Constitution guarantees every citizen the right to enter upon any lawful profession or occupation.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q17"
+    },
+    {
+      "id": "gk-bma-set-35-q18",
+      "question": "In which year was the first national population census of Bangladesh conducted?",
+      "options": [
+        "1972",
+        "1981",
+        "1975",
+        "1974"
+      ],
+      "correctIndex": 3,
+      "explanation": "Independent Bangladesh conducted its first national census in 1974.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q18"
+    },
+    {
+      "id": "gk-bma-set-35-q19",
+      "question": "On what date was Bangladesh's first currency (Taka) officially introduced?",
+      "options": [
+        "1 January 1972",
+        "16 December 1971",
+        "4 March 1972",
+        "26 March 1972"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first Bangladeshi Taka banknotes were issued on 4 March 1972.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q19"
+    },
+    {
+      "id": "gk-bma-set-35-q20",
+      "question": "Who is known as the Father of Bengali Typography (printing type)?",
+      "options": [
+        "Charles Wilkins",
+        "William Carey",
+        "Panchanan Karmakar",
+        "Nathaniel Brassey Halhed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sir Charles Wilkins, assisted by Panchanan Karmakar, created the first movable Bengali printing type in 1778.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 35 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-35-fc1",
+      "front": "Which historic document is known as the 'Magna Carta of Bengal' (Charter of Freedom)?",
+      "back": "Six-Point Program — The Six-Point Demand announced in 1966 is widely known as the Magna Carta of the Bengali people."
+    },
+    {
+      "id": "gk-bma-set-35-fc2",
+      "front": "What is a 50th anniversary celebration called?",
+      "back": "Golden Jubilee — The completion of 50 years is celebrated as a Golden Jubilee (Subarna Jayanti)."
+    },
+    {
+      "id": "gk-bma-set-35-fc3",
+      "front": "Where is Bangladesh's agro-based Export Processing Zone (Uttara EPZ) located?",
+      "back": "Nilphamari — Uttara EPZ, established as an agro-based EPZ, is located in Nilphamari district."
+    },
+    {
+      "id": "gk-bma-set-35-fc4",
+      "front": "Hilsa fish measuring less than how many centimeters are classified as 'Jatka'?",
+      "back": "25 cm — Under Bangladesh fisheries regulations, juvenile Hilsa smaller than 25 cm (10 inches) are protected as Jatka."
+    },
+    {
+      "id": "gk-bma-set-35-fc5",
+      "front": "In which district is the famous tourist destination Sajek Valley located?",
+      "back": "Rangamati — Sajek Valley is situated in Baghaichhari upazila of Rangamati district."
+    }
+  ]
+}

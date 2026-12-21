@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-47",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 47 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 47 (pp. 31–32)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 47",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 47 (International Affairs • pp. 31–32)\n\n1. **Between which two countries is Greenland geographically located?** → `Canada and Iceland`\n2. **Where is the Permanent Court of Arbitration located?** → `The Hague`\n3. **What is the world's largest forest biome?** → `Taiga`\n4. **What is the deepest lake in the world?** → `Lake Baikal`\n5. **How many principal organs does the United Nations have?** → `6`\n6. **For how many years is a non-permanent member of the UN Security Council elected?** → `2 years`\n7. **In which country is the port city of Izmir located?** → `Turkey`\n8. **In which country did the Protestant Reformation Movement begin?** → `Germany`\n9. **Which country is known as the Sports Capital of Europe?** → `Switzerland`\n10. **Which UN Secretary-General was the first to visit Bangladesh?** → `Kurt Waldheim`\n11. **What is the name of Russia's flag carrier airline?** → `Aeroflot`\n12. **Which country has sovereignty over Greenland?** → `Denmark`\n13. **Which country developed the CR450 high-speed train?** → `China`\n14. **What is the name of Iran's first dedicated intelligence ship?** → `Zagros`\n15. **What was the name of Hamas's October 7, 2023 operation against Israel?** → `Operation Al-Aqsa Flood`\n16. **Who famously declared, 'I am the state' (L'État, c'est moi)?** → `Louis XIV`\n17. **Who became the fourth female Chief Minister of Delhi, India?** → `Rekha Gupta`\n18. **Who coined the name 'United Nations'?** → `Franklin D. Roosevelt`\n19. **In which country is Ha Long Bay located?** → `Vietnam`\n20. **Where is the 'Red Corridor' region located?** → `India`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-47-q1",
+      "question": "Between which two countries is Greenland geographically located?",
+      "options": [
+        "Norway and Russia",
+        "United States and United Kingdom",
+        "Sweden and Finland",
+        "Canada and Iceland"
+      ],
+      "correctIndex": 3,
+      "explanation": "Greenland lies in the North Atlantic and Arctic oceans directly between Canada to the west and Iceland to the east.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q1"
+    },
+    {
+      "id": "gk-bma-set-47-q2",
+      "question": "Where is the Permanent Court of Arbitration located?",
+      "options": [
+        "Paris",
+        "Vienna",
+        "Geneva",
+        "The Hague"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Permanent Court of Arbitration (International Court of Arbitration) is based at the Peace Palace in The Hague, Netherlands.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q2"
+    },
+    {
+      "id": "gk-bma-set-47-q3",
+      "question": "What is the world's largest forest biome?",
+      "options": [
+        "Amazon Rainforest",
+        "Sundarbans",
+        "Taiga",
+        "Congo Rainforest"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Taiga (boreal forest) stretching across Eurasia and North America is the largest land biome and forest on Earth.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q3"
+    },
+    {
+      "id": "gk-bma-set-47-q4",
+      "question": "What is the deepest lake in the world?",
+      "options": [
+        "Lake Superior",
+        "Caspian Sea",
+        "Lake Baikal",
+        "Lake Tanganyika"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lake Baikal in Siberia, Russia, is the world's deepest freshwater lake at 1,642 meters.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q4"
+    },
+    {
+      "id": "gk-bma-set-47-q5",
+      "question": "How many principal organs does the United Nations have?",
+      "options": [
+        "8",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "The UN has six principal organs: the General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ, and Secretariat.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q5"
+    },
+    {
+      "id": "gk-bma-set-47-q6",
+      "question": "For how many years is a non-permanent member of the UN Security Council elected?",
+      "options": [
+        "2 years",
+        "5 years",
+        "3 years",
+        "4 years"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 10 non-permanent members of the UN Security Council are elected by the General Assembly for two-year terms.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q6"
+    },
+    {
+      "id": "gk-bma-set-47-q7",
+      "question": "In which country is the port city of Izmir located?",
+      "options": [
+        "Lebanon",
+        "Greece",
+        "Cyprus",
+        "Turkey"
+      ],
+      "correctIndex": 3,
+      "explanation": "Izmir is a major metropolitan city on Turkey's Aegean coast.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q7"
+    },
+    {
+      "id": "gk-bma-set-47-q8",
+      "question": "In which country did the Protestant Reformation Movement begin?",
+      "options": [
+        "France",
+        "Germany",
+        "Italy",
+        "England"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Reformation began in Germany in 1517 when Martin Luther published his Ninety-five Theses in Wittenberg.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q8"
+    },
+    {
+      "id": "gk-bma-set-47-q9",
+      "question": "Which country is known as the Sports Capital of Europe?",
+      "options": [
+        "United Kingdom",
+        "Switzerland",
+        "France",
+        "Germany"
+      ],
+      "correctIndex": 1,
+      "explanation": "Switzerland, home to the IOC in Lausanne and FIFA in Zurich, is widely regarded as the administrative sports capital of Europe.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q9"
+    },
+    {
+      "id": "gk-bma-set-47-q10",
+      "question": "Which UN Secretary-General was the first to visit Bangladesh?",
+      "options": [
+        "Kurt Waldheim",
+        "Javier Pérez de Cuéllar",
+        "Kofi Annan",
+        "U Thant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Austrian diplomat Kurt Waldheim became the first UN Secretary-General to visit independent Bangladesh in 1973.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q10"
+    },
+    {
+      "id": "gk-bma-set-47-q11",
+      "question": "What is the name of Russia's flag carrier airline?",
+      "options": [
+        "Lufthansa",
+        "Aeroflot",
+        "Air France",
+        "LOT Polish Airlines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aeroflot is the flag carrier and largest airline of the Russian Federation.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q11"
+    },
+    {
+      "id": "gk-bma-set-47-q12",
+      "question": "Which country has sovereignty over Greenland?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "Iceland",
+        "Canada"
+      ],
+      "correctIndex": 0,
+      "explanation": "Greenland is an autonomous territory within the Kingdom of Denmark.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q12"
+    },
+    {
+      "id": "gk-bma-set-47-q13",
+      "question": "Which country developed the CR450 high-speed train?",
+      "options": [
+        "Japan",
+        "France",
+        "Germany",
+        "China"
+      ],
+      "correctIndex": 3,
+      "explanation": "China unveiled the CR450 high-speed bullet train prototype designed to operate at speeds up to 400–450 km/h.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q13"
+    },
+    {
+      "id": "gk-bma-set-47-q14",
+      "question": "What is the name of Iran's first dedicated intelligence ship?",
+      "options": [
+        "Sahand",
+        "Zagros",
+        "Damavand",
+        "Jamaran"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iran commissioned its first signals intelligence warship named 'Zagros' into its naval fleet in January 2025.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q14"
+    },
+    {
+      "id": "gk-bma-set-47-q15",
+      "question": "What was the name of Hamas's October 7, 2023 operation against Israel?",
+      "options": [
+        "Operation Desert Storm",
+        "Operation True Promise",
+        "Operation Al-Aqsa Flood",
+        "Operation Iron Swords"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hamas named its October 7, 2023 military attack against Israel 'Operation Al-Aqsa Flood'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q15"
+    },
+    {
+      "id": "gk-bma-set-47-q16",
+      "question": "Who famously declared, 'I am the state' (L'État, c'est moi)?",
+      "options": [
+        "Peter the Great",
+        "Henry VIII",
+        "Napoleon Bonaparte",
+        "Louis XIV"
+      ],
+      "correctIndex": 3,
+      "explanation": "French King Louis XIV, the 'Sun King', is famously attributed with the absolutist phrase 'I am the state'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.31) • Set 47 Q16"
+    },
+    {
+      "id": "gk-bma-set-47-q17",
+      "question": "Who became the fourth female Chief Minister of Delhi, India?",
+      "options": [
+        "Atishi Marlena",
+        "Sushma Swaraj",
+        "Rekha Gupta",
+        "Sheila Dikshit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rekha Gupta took office in February 2025 as the fourth female Chief Minister of Delhi, India.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 47 Q17"
+    },
+    {
+      "id": "gk-bma-set-47-q18",
+      "question": "Who coined the name 'United Nations'?",
+      "options": [
+        "Franklin D. Roosevelt",
+        "Woodrow Wilson",
+        "Harry S. Truman",
+        "Winston Churchill"
+      ],
+      "correctIndex": 0,
+      "explanation": "U.S. President Franklin D. Roosevelt coined the name 'United Nations', first used in the 1942 Declaration by United Nations.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 47 Q18"
+    },
+    {
+      "id": "gk-bma-set-47-q19",
+      "question": "In which country is Ha Long Bay located?",
+      "options": [
+        "Indonesia",
+        "Vietnam",
+        "Philippines",
+        "Thailand"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ha Long Bay, a UNESCO World Heritage Site famous for its limestone karsts, is located in northern Vietnam.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 47 Q19"
+    },
+    {
+      "id": "gk-bma-set-47-q20",
+      "question": "Where is the 'Red Corridor' region located?",
+      "options": [
+        "India",
+        "Nepal",
+        "Russia",
+        "China"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Red Corridor refers to a region in eastern, central, and southern India historically affected by Naxalite-Maoist insurgency.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 47 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-47-fc1",
+      "front": "Between which two countries is Greenland geographically located?",
+      "back": "Canada and Iceland — Greenland lies in the North Atlantic and Arctic oceans directly between Canada to the west and Iceland to the east."
+    },
+    {
+      "id": "gk-bma-set-47-fc2",
+      "front": "Where is the Permanent Court of Arbitration located?",
+      "back": "The Hague — The Permanent Court of Arbitration (International Court of Arbitration) is based at the Peace Palace in The Hague, Netherlands."
+    },
+    {
+      "id": "gk-bma-set-47-fc3",
+      "front": "What is the world's largest forest biome?",
+      "back": "Taiga — The Taiga (boreal forest) stretching across Eurasia and North America is the largest land biome and forest on Earth."
+    },
+    {
+      "id": "gk-bma-set-47-fc4",
+      "front": "What is the deepest lake in the world?",
+      "back": "Lake Baikal — Lake Baikal in Siberia, Russia, is the world's deepest freshwater lake at 1,642 meters."
+    },
+    {
+      "id": "gk-bma-set-47-fc5",
+      "front": "How many principal organs does the United Nations have?",
+      "back": "6 — The UN has six principal organs: the General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ, and Secretariat."
+    }
+  ]
+}

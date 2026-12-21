@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-53",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 53 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 53 (pp. 35–35)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 53",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 53 (International Affairs • pp. 35–35)\n\n1. **What does the Latin word 'Veto' literally mean?** → `I forbid / I do not accept it`\n2. **Between which two countries was the Hundred Years' War fought?** → `France and England`\n3. **Which country has the largest Muslim population in the world?** → `Indonesia`\n4. **What is the name of the longest railway line in the world?** → `Trans-Siberian Railway`\n5. **What was Goal 1 of the UN Millennium Development Goals (MDGs)?** → `Eradicating extreme poverty and hunger`\n6. **Where is the headquarters of the D-8 Organization located?** → `Istanbul`\n7. **Where is the European Union headquartered?** → `Brussels`\n8. **On 28 November 2023, which country became the 196th member of INTERPOL?** → `Palau`\n9. **How many member countries does the East African Community (EAC) currently have?** → `8`\n10. **Which novel won the 2023 Booker Prize?** → `Prophet Song`\n11. **On 24 October 2023, which country became the 180th member of the Inter-Parliamentary Union (IPU)?** → `Bahamas`\n12. **How many member parliaments did the Inter-Parliamentary Union (IPU) reach after the Bahamas joined?** → `180`\n13. **In which country was the world's first fully robotic heart transplant performed?** → `Saudi Arabia`\n14. **On 16 November 2023, which country became the 99th member of the International Hydrographic Organization (IHO)?** → `Cape Verde`\n15. **On 15 December 2023, which country formally became the 8th member of the East African Community (EAC)?** → `Somalia`\n16. **Who won the 2023 Booker Prize?** → `Paul Lynch`\n17. **What is the renamed capital of India's Andaman and Nicobar Islands?** → `Shri Vijaypuram`\n18. **When is World Population Day observed?** → `11 July`\n19. **When is International Women's Day observed?** → `8 March`\n20. **In which modern-day country was Mother Teresa born?** → `North Macedonia`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-53-q1",
+      "question": "What does the Latin word 'Veto' literally mean?",
+      "options": [
+        "I forbid / I do not accept it",
+        "I propose",
+        "I postpone",
+        "I agree"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Latin word 'veto' literally means 'I forbid' or 'I do not accept it', used to block a legislative or UN decision.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q1"
+    },
+    {
+      "id": "gk-bma-set-53-q2",
+      "question": "Between which two countries was the Hundred Years' War fought?",
+      "options": [
+        "France and England",
+        "Austria and Prussia",
+        "Spain and Portugal",
+        "Germany and Russia"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Hundred Years' War (1337–1453) was a series of conflicts fought between the kingdoms of England and France.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q2"
+    },
+    {
+      "id": "gk-bma-set-53-q3",
+      "question": "Which country has the largest Muslim population in the world?",
+      "options": [
+        "Indonesia",
+        "India",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indonesia is the world's most populous Muslim-majority country, with over 230 million Muslims.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q3"
+    },
+    {
+      "id": "gk-bma-set-53-q4",
+      "question": "What is the name of the longest railway line in the world?",
+      "options": [
+        "Orient Express",
+        "Trans-Canadian Railway",
+        "Trans-Siberian Railway",
+        "Qinghai-Tibet Railway"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Trans-Siberian Railway spans 9,289 kilometers across Russia from Moscow to Vladivostok.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q4"
+    },
+    {
+      "id": "gk-bma-set-53-q5",
+      "question": "What was Goal 1 of the UN Millennium Development Goals (MDGs)?",
+      "options": [
+        "Eradicating extreme poverty and hunger",
+        "Eliminating all nuclear weapons",
+        "Establishing a single global currency",
+        "Achieving universal space exploration"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first of the eight UN Millennium Development Goals (2000–2015) was to eradicate extreme poverty and hunger.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q5"
+    },
+    {
+      "id": "gk-bma-set-53-q6",
+      "question": "Where is the headquarters of the D-8 Organization located?",
+      "options": [
+        "Dhaka",
+        "Ankara",
+        "Cairo",
+        "Istanbul"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Secretariat of the D-8 Organization for Economic Cooperation is headquartered in Istanbul, Turkey.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q6"
+    },
+    {
+      "id": "gk-bma-set-53-q7",
+      "question": "Where is the European Union headquartered?",
+      "options": [
+        "Berlin",
+        "Luxembourg",
+        "Brussels",
+        "Paris"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brussels, Belgium, serves as the de facto capital and main headquarters of the European Union.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q7"
+    },
+    {
+      "id": "gk-bma-set-53-q8",
+      "question": "On 28 November 2023, which country became the 196th member of INTERPOL?",
+      "options": [
+        "Nauru",
+        "Tuvalu",
+        "Palau",
+        "Micronesia"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Pacific island nation of Palau joined INTERPOL as its 196th member country in November 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q8"
+    },
+    {
+      "id": "gk-bma-set-53-q9",
+      "question": "How many member countries does the East African Community (EAC) currently have?",
+      "options": [
+        "8",
+        "6",
+        "5",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "The East African Community expanded to 8 member states after Somalia joined in late 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q9"
+    },
+    {
+      "id": "gk-bma-set-53-q10",
+      "question": "Which novel won the 2023 Booker Prize?",
+      "options": [
+        "Prophet Song",
+        "Shuggie Bain",
+        "The Seven Moons of Maali Almeida",
+        "Orbital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Irish author Paul Lynch's dystopian novel 'Prophet Song' won the 2023 Booker Prize.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q10"
+    },
+    {
+      "id": "gk-bma-set-53-q11",
+      "question": "On 24 October 2023, which country became the 180th member of the Inter-Parliamentary Union (IPU)?",
+      "options": [
+        "Bahamas",
+        "Barbados",
+        "Jamaica",
+        "Belize"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Bahamas joined the Inter-Parliamentary Union (IPU) as its 180th member parliament in October 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q11"
+    },
+    {
+      "id": "gk-bma-set-53-q12",
+      "question": "How many member parliaments did the Inter-Parliamentary Union (IPU) reach after the Bahamas joined?",
+      "options": [
+        "165",
+        "180",
+        "193",
+        "175"
+      ],
+      "correctIndex": 1,
+      "explanation": "With the admission of the Bahamas in October 2023, the Inter-Parliamentary Union reached 180 member parliaments.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q12"
+    },
+    {
+      "id": "gk-bma-set-53-q13",
+      "question": "In which country was the world's first fully robotic heart transplant performed?",
+      "options": [
+        "United States",
+        "Japan",
+        "Germany",
+        "Saudi Arabia"
+      ],
+      "correctIndex": 3,
+      "explanation": "King Faisal Specialist Hospital in Riyadh, Saudi Arabia, performed the world's first fully robotic heart transplant in 2024.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q13"
+    },
+    {
+      "id": "gk-bma-set-53-q14",
+      "question": "On 16 November 2023, which country became the 99th member of the International Hydrographic Organization (IHO)?",
+      "options": [
+        "Seychelles",
+        "Senegal",
+        "Mauritius",
+        "Cape Verde"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cape Verde (Cabo Verde) became the 99th member state of the International Hydrographic Organization in November 2023.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q14"
+    },
+    {
+      "id": "gk-bma-set-53-q15",
+      "question": "On 15 December 2023, which country formally became the 8th member of the East African Community (EAC)?",
+      "options": [
+        "Djibouti",
+        "Ethiopia",
+        "Somalia",
+        "Eritrea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Somalia signed the Treaty of Accession on December 15, 2023, becoming the 8th member of the East African Community.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q15"
+    },
+    {
+      "id": "gk-bma-set-53-q16",
+      "question": "Who won the 2023 Booker Prize?",
+      "options": [
+        "Damon Galgut",
+        "Shehan Karunatilaka",
+        "Samantha Harvey",
+        "Paul Lynch"
+      ],
+      "correctIndex": 3,
+      "explanation": "Irish novelist Paul Lynch won the 2023 Booker Prize for his fifth novel, 'Prophet Song'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q16"
+    },
+    {
+      "id": "gk-bma-set-53-q17",
+      "question": "What is the renamed capital of India's Andaman and Nicobar Islands?",
+      "options": [
+        "Port Blair",
+        "Swaraj Dweep",
+        "Shaheed Dweep",
+        "Shri Vijaypuram"
+      ],
+      "correctIndex": 3,
+      "explanation": "In September 2024, India renamed Port Blair, the capital of the Andaman and Nicobar Islands, to Sri Vijaya Puram (Shri Vijaypuram).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q17"
+    },
+    {
+      "id": "gk-bma-set-53-q18",
+      "question": "When is World Population Day observed?",
+      "options": [
+        "11 July",
+        "8 March",
+        "16 October",
+        "5 June"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United Nations observes World Population Day every year on July 11 to raise awareness of global population issues.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q18"
+    },
+    {
+      "id": "gk-bma-set-53-q19",
+      "question": "When is International Women's Day observed?",
+      "options": [
+        "10 December",
+        "28 May",
+        "8 March",
+        "24 October"
+      ],
+      "correctIndex": 2,
+      "explanation": "International Women's Day is celebrated globally every year on March 8.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q19"
+    },
+    {
+      "id": "gk-bma-set-53-q20",
+      "question": "In which modern-day country was Mother Teresa born?",
+      "options": [
+        "Croatia",
+        "Albania",
+        "North Macedonia",
+        "India"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mother Teresa was born in 1910 in Skopje, which is now the capital of North Macedonia.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.35) • Set 53 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-53-fc1",
+      "front": "What does the Latin word 'Veto' literally mean?",
+      "back": "I forbid / I do not accept it — The Latin word 'veto' literally means 'I forbid' or 'I do not accept it', used to block a legislative or UN decision."
+    },
+    {
+      "id": "gk-bma-set-53-fc2",
+      "front": "Between which two countries was the Hundred Years' War fought?",
+      "back": "France and England — The Hundred Years' War (1337–1453) was a series of conflicts fought between the kingdoms of England and France."
+    },
+    {
+      "id": "gk-bma-set-53-fc3",
+      "front": "Which country has the largest Muslim population in the world?",
+      "back": "Indonesia — Indonesia is the world's most populous Muslim-majority country, with over 230 million Muslims."
+    },
+    {
+      "id": "gk-bma-set-53-fc4",
+      "front": "What is the name of the longest railway line in the world?",
+      "back": "Trans-Siberian Railway — The Trans-Siberian Railway spans 9,289 kilometers across Russia from Moscow to Vladivostok."
+    },
+    {
+      "id": "gk-bma-set-53-fc5",
+      "front": "What was Goal 1 of the UN Millennium Development Goals (MDGs)?",
+      "back": "Eradicating extreme poverty and hunger — The first of the eight UN Millennium Development Goals (2000–2015) was to eradicate extreme poverty and hunger."
+    }
+  ]
+}

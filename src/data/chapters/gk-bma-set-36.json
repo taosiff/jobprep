@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-36",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 36 (20 MCQs • Bangladesh Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 36 (pp. 22–23)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 36",
+    "Bangladesh Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 36 (Bangladesh Affairs • pp. 22–23)\n\n1. **Who designed the first national flag of Bangladesh (with the map inside the red circle)?** → `Shib Narayan Das`\n2. **Which two women were awarded the 'Bir Protik' gallantry title for their role in the 1971 Liberation War?** → `Taramon Bibi and Captain Sitara Begum`\n3. **Under which ministry does the Dhaka Metro Rail operate?** → `Ministry of Road Transport and Bridges`\n4. **Which is the 6th City Development Authority established in Bangladesh?** → `Gazipur Development Authority`\n5. **Who became the first posthumous (cadaveric) kidney donor in Bangladesh?** → `Sarah Islam`\n6. **How many City Development Authorities currently operate in Bangladesh?** → `6`\n7. **Which present-day districts of Bangladesh formed the ancient Samatata region?** → `Cumilla and Noakhali`\n8. **What is the extent of Bangladesh's territorial sea limit?** → `12 nautical miles`\n9. **Probe News Agency (PNA) is a news agency of which country?** → `Bangladesh`\n10. **Which area was declared as 'Ruposhi Bangladesh' by the government?** → `Sonargaon Museum area`\n11. **On the banks of which river is Mahasthangarh located?** → `Karatoa`\n12. **Which country is assisting Bangladesh in building the Rooppur Nuclear Power Plant?** → `Russia`\n13. **What is the name of the monthly literary magazine published by Bangla Academy?** → `Uttaradhikar`\n14. **Which international magazine referred to former Prime Minister Sheikh Hasina as the 'Iron Lady of Asia'?** → `The Economist`\n15. **Which is the largest deltaic island district of Bangladesh?** → `Bhola`\n16. **What is the length of the main Karnaphuli Tunnel (formerly Bangabandhu Tunnel) in Chattogram?** → `3.32 km`\n17. **What is Bangladesh's rank in the world by land area?** → `90th`\n18. **In which district do the Bangali and Jamuna rivers meet?** → `Bogura`\n19. **According to UN rankings cited in GK notes, what is Dhaka's rank among the world's largest megacities?** → `11th`\n20. **Which is the largest district of Bangladesh by area?** → `Rangamati`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-36-q1",
+      "question": "Who designed the first national flag of Bangladesh (with the map inside the red circle)?",
+      "options": [
+        "Quamrul Hassan",
+        "A. S. M. Abdur Rab",
+        "Shib Narayan Das",
+        "Shahjahan Siraj"
+      ],
+      "correctIndex": 2,
+      "explanation": "Student leader Shib Narayan Das designed the original 1971 flag of Bangladesh bearing the golden map.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 36 Q1"
+    },
+    {
+      "id": "gk-bma-set-36-q2",
+      "question": "Which two women were awarded the 'Bir Protik' gallantry title for their role in the 1971 Liberation War?",
+      "options": [
+        "Ferdousi Priyabhashini and Jahanara Imam",
+        "Taramon Bibi and Captain Sitara Begum",
+        "Pritilata Waddedar and Matangini Hazra",
+        "Sufia Kamal and Kakon Bibi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taramon Bibi and Dr. Captain Sitara Begum were the two female freedom fighters awarded the Bir Protik title.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.22) • Set 36 Q2"
+    },
+    {
+      "id": "gk-bma-set-36-q3",
+      "question": "Under which ministry does the Dhaka Metro Rail operate?",
+      "options": [
+        "Ministry of Road Transport and Bridges",
+        "Ministry of Housing and Public Works",
+        "Ministry of Local Government",
+        "Ministry of Railways"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dhaka Mass Transit Company Limited (DMTCL) operates the Metro Rail under the Ministry of Road Transport and Bridges.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q3"
+    },
+    {
+      "id": "gk-bma-set-36-q4",
+      "question": "Which is the 6th City Development Authority established in Bangladesh?",
+      "options": [
+        "Khulna Development Authority",
+        "Rajshahi Development Authority",
+        "Cox's Bazar Development Authority",
+        "Gazipur Development Authority"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Gazipur Development Authority became Bangladesh's sixth urban development authority.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q4"
+    },
+    {
+      "id": "gk-bma-set-36-q5",
+      "question": "Who became the first posthumous (cadaveric) kidney donor in Bangladesh?",
+      "options": [
+        "Nusrat Jahan",
+        "Sabina Yasmin",
+        "Sarah Islam",
+        "Tasnuba Anan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Twenty-year-old Sarah Islam became Bangladesh's first posthumous organ donor in January 2023.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q5"
+    },
+    {
+      "id": "gk-bma-set-36-q6",
+      "question": "How many City Development Authorities currently operate in Bangladesh?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bangladesh has 6 urban development authorities (RAJUK, CDA, KDA, RDA, CoxDA, and GDA).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q6"
+    },
+    {
+      "id": "gk-bma-set-36-q7",
+      "question": "Which present-day districts of Bangladesh formed the ancient Samatata region?",
+      "options": [
+        "Dhaka and Tangail",
+        "Sylhet and Habiganj",
+        "Cumilla and Noakhali",
+        "Bogura and Rajshahi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ancient Samatata encompassed the modern-day Cumilla and Noakhali regions.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q7"
+    },
+    {
+      "id": "gk-bma-set-36-q8",
+      "question": "What is the extent of Bangladesh's territorial sea limit?",
+      "options": [
+        "12 nautical miles",
+        "354 nautical miles",
+        "24 nautical miles",
+        "200 nautical miles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Under UNCLOS, a coastal state's territorial sea extends 12 nautical miles from its baseline.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q8"
+    },
+    {
+      "id": "gk-bma-set-36-q9",
+      "question": "Probe News Agency (PNA) is a news agency of which country?",
+      "options": [
+        "United Kingdom",
+        "Pakistan",
+        "India",
+        "Bangladesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Probe News Agency (PNA) is an independent news agency based in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q9"
+    },
+    {
+      "id": "gk-bma-set-36-q10",
+      "question": "Which area was declared as 'Ruposhi Bangladesh' by the government?",
+      "options": [
+        "Kuakata",
+        "Sundarbans",
+        "Sajek Valley",
+        "Sonargaon Museum area"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Bangladesh Folk Arts and Crafts Foundation (Sonargaon Museum) area was designated as 'Ruposhi Bangladesh'.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q10"
+    },
+    {
+      "id": "gk-bma-set-36-q11",
+      "question": "On the banks of which river is Mahasthangarh located?",
+      "options": [
+        "Atrai",
+        "Teesta",
+        "Karatoa",
+        "Jamuna"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ancient fortress city of Mahasthangarh stands on the western bank of the Karatoa River in Bogura.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q11"
+    },
+    {
+      "id": "gk-bma-set-36-q12",
+      "question": "Which country is assisting Bangladesh in building the Rooppur Nuclear Power Plant?",
+      "options": [
+        "China",
+        "France",
+        "Japan",
+        "Russia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Russia's state nuclear corporation Rosatom is constructing the Rooppur Nuclear Power Plant in Pabna.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q12"
+    },
+    {
+      "id": "gk-bma-set-36-q13",
+      "question": "What is the name of the monthly literary magazine published by Bangla Academy?",
+      "options": [
+        "Kali O Kalam",
+        "Uttaradhikar",
+        "Samakal",
+        "Shikha"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Uttaradhikar' is the flagship monthly literary periodical published by Bangla Academy.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q13"
+    },
+    {
+      "id": "gk-bma-set-36-q14",
+      "question": "Which international magazine referred to former Prime Minister Sheikh Hasina as the 'Iron Lady of Asia'?",
+      "options": [
+        "The Economist",
+        "Newsweek",
+        "Forbes",
+        "Time"
+      ],
+      "correctIndex": 0,
+      "explanation": "The British weekly 'The Economist' featured an article describing Sheikh Hasina as Asia's Iron Lady.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q14"
+    },
+    {
+      "id": "gk-bma-set-36-q15",
+      "question": "Which is the largest deltaic island district of Bangladesh?",
+      "options": [
+        "Bhola",
+        "Noakhali",
+        "Patuakhali",
+        "Khulna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bhola is the largest deltaic island district in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q15"
+    },
+    {
+      "id": "gk-bma-set-36-q16",
+      "question": "What is the length of the main Karnaphuli Tunnel (formerly Bangabandhu Tunnel) in Chattogram?",
+      "options": [
+        "3.32 km",
+        "2.50 km",
+        "4.80 km",
+        "6.15 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "The underwater main tube of the Karnaphuli Tunnel measures 3.32 kilometers in length.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q16"
+    },
+    {
+      "id": "gk-bma-set-36-q17",
+      "question": "What is Bangladesh's rank in the world by land area?",
+      "options": [
+        "94th",
+        "102nd",
+        "85th",
+        "90th"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bangladesh ranks around 90th (often cited as 90th–92nd) globally by total area.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q17"
+    },
+    {
+      "id": "gk-bma-set-36-q18",
+      "question": "In which district do the Bangali and Jamuna rivers meet?",
+      "options": [
+        "Gaibandha",
+        "Pabna",
+        "Bogura",
+        "Sirajganj"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Bangali River joins the Jamuna River in Sariakandi/Dhunat in Bogura district.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q18"
+    },
+    {
+      "id": "gk-bma-set-36-q19",
+      "question": "According to UN rankings cited in GK notes, what is Dhaka's rank among the world's largest megacities?",
+      "options": [
+        "20th",
+        "11th",
+        "15th",
+        "5th"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dhaka has been ranked among the world's largest megacities (11th in earlier UN urban agglomeration tables).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q19"
+    },
+    {
+      "id": "gk-bma-set-36-q20",
+      "question": "Which is the largest district of Bangladesh by area?",
+      "options": [
+        "Khulna",
+        "Rangamati",
+        "Bandarban",
+        "Chattogram"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rangamati is the largest district in Bangladesh by area, covering 6,116 square kilometers.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.23) • Set 36 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-36-fc1",
+      "front": "Who designed the first national flag of Bangladesh (with the map inside the red circle)?",
+      "back": "Shib Narayan Das — Student leader Shib Narayan Das designed the original 1971 flag of Bangladesh bearing the golden map."
+    },
+    {
+      "id": "gk-bma-set-36-fc2",
+      "front": "Which two women were awarded the 'Bir Protik' gallantry title for their role in the 1971 Liberation War?",
+      "back": "Taramon Bibi and Captain Sitara Begum — Taramon Bibi and Dr. Captain Sitara Begum were the two female freedom fighters awarded the Bir Protik title."
+    },
+    {
+      "id": "gk-bma-set-36-fc3",
+      "front": "Under which ministry does the Dhaka Metro Rail operate?",
+      "back": "Ministry of Road Transport and Bridges — Dhaka Mass Transit Company Limited (DMTCL) operates the Metro Rail under the Ministry of Road Transport and Bridges."
+    },
+    {
+      "id": "gk-bma-set-36-fc4",
+      "front": "Which is the 6th City Development Authority established in Bangladesh?",
+      "back": "Gazipur Development Authority — The Gazipur Development Authority became Bangladesh's sixth urban development authority."
+    },
+    {
+      "id": "gk-bma-set-36-fc5",
+      "front": "Who became the first posthumous (cadaveric) kidney donor in Bangladesh?",
+      "back": "Sarah Islam — Twenty-year-old Sarah Islam became Bangladesh's first posthumous organ donor in January 2023."
+    }
+  ]
+}

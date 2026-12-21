@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-44",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 44 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 44 (pp. 30–30)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 44",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 44 (International Affairs • pp. 30–30)\n\n1. **Between which two countries were the Siegfried Line and Maginot Line located?** → `Germany and France`\n2. **Where is the headquarters of the Asian Clearing Union located?** → `Tehran, Iran`\n3. **Which country passed a law banning the entry of Israeli citizens?** → `Maldives`\n4. **Which city is called the 'Capital of the World'?** → `New York`\n5. **Odessa seaport lies on the basin of which sea?** → `Black Sea`\n6. **Which country mediated the Camp David Accords between Egypt and Israel?** → `United States`\n7. **The Camp David Accords were signed between which two countries?** → `Egypt and Israel`\n8. **Which country's astronaut, Joseph M. Acaba, visited Bangladesh?** → `United States`\n9. **How many countries were the original signatories to the UN Charter?** → `51`\n10. **Which type of railway track is the widest?** → `Broad Gauge`\n11. **What are the 'Seven Sisters'?** → `Seven northeastern states of India`\n12. **Marble is abundantly found in which country?** → `Greece`\n13. **What was Nalanda Mahavihara?** → `An ancient educational institution or university`\n14. **Which city is known as the 'Big Apple'?** → `New York`\n15. **In which year did Myanmar separate from British India?** → `1937`\n16. **The deepest part of the Earth is located in which ocean?** → `Pacific Ocean`\n17. **Which is the largest sea in the world?** → `South China Sea`\n18. **TASS is a news agency of which country?** → `Russia`\n19. **What is the Oscar Award given for?** → `A film award`\n20. **In which ocean is the Maldives located?** → `Indian Ocean`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-44-q1",
+      "question": "Between which two countries were the Siegfried Line and Maginot Line located?",
+      "options": [
+        "Germany and France",
+        "Russia and Finland",
+        "France and Italy",
+        "Germany and Poland"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Maginot Line (French) and Siegfried Line (German) were parallel defensive fortifications built along the Franco-German border.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q1"
+    },
+    {
+      "id": "gk-bma-set-44-q2",
+      "question": "Where is the headquarters of the Asian Clearing Union located?",
+      "options": [
+        "Colombo, Sri Lanka",
+        "Tehran, Iran",
+        "Dhaka, Bangladesh",
+        "New Delhi, India"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Asian Clearing Union (ACU), a payment arrangement among Asian central banks, is headquartered in Tehran, Iran.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q2"
+    },
+    {
+      "id": "gk-bma-set-44-q3",
+      "question": "Which country passed a law banning the entry of Israeli citizens?",
+      "options": [
+        "Indonesia",
+        "Malaysia",
+        "Brunei",
+        "Maldives"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Maldives enacted a ban on Israeli passport holders entering the country in response to the Gaza conflict.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q3"
+    },
+    {
+      "id": "gk-bma-set-44-q4",
+      "question": "Which city is called the 'Capital of the World'?",
+      "options": [
+        "Tokyo",
+        "Paris",
+        "New York",
+        "London"
+      ],
+      "correctIndex": 2,
+      "explanation": "New York City is often called the Capital of the World due to its global influence in finance, diplomacy, and the UN.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q4"
+    },
+    {
+      "id": "gk-bma-set-44-q5",
+      "question": "Odessa seaport lies on the basin of which sea?",
+      "options": [
+        "Black Sea",
+        "Mediterranean Sea",
+        "Baltic Sea",
+        "Caspian Sea"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Port of Odessa, Ukraine's largest seaport, is situated on the northwestern coast of the Black Sea.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q5"
+    },
+    {
+      "id": "gk-bma-set-44-q6",
+      "question": "Which country mediated the Camp David Accords between Egypt and Israel?",
+      "options": [
+        "Norway",
+        "United States",
+        "France",
+        "United Kingdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "U.S. President Jimmy Carter mediated the 1978 Camp David Accords between Egypt and Israel.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q6"
+    },
+    {
+      "id": "gk-bma-set-44-q7",
+      "question": "The Camp David Accords were signed between which two countries?",
+      "options": [
+        "Syria and Israel",
+        "Jordan and Israel",
+        "Lebanon and Israel",
+        "Egypt and Israel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin signed the Camp David Accords in 1978.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q7"
+    },
+    {
+      "id": "gk-bma-set-44-q8",
+      "question": "Which country's astronaut, Joseph M. Acaba, visited Bangladesh?",
+      "options": [
+        "Russia",
+        "Canada",
+        "United States",
+        "Japan"
+      ],
+      "correctIndex": 2,
+      "explanation": "NASA Chief Astronaut Joseph M. Acaba of the United States visited Bangladesh to engage with students and space enthusiasts.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q8"
+    },
+    {
+      "id": "gk-bma-set-44-q9",
+      "question": "How many countries were the original signatories to the UN Charter?",
+      "options": [
+        "45",
+        "50",
+        "51",
+        "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United Nations was founded in 1945 with 51 original member states signing the UN Charter.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q9"
+    },
+    {
+      "id": "gk-bma-set-44-q10",
+      "question": "Which type of railway track is the widest?",
+      "options": [
+        "Standard Gauge",
+        "Broad Gauge",
+        "Narrow Gauge",
+        "Meter Gauge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Broad gauge tracks have a wider spacing between rails than standard, meter, or narrow gauge railways.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q10"
+    },
+    {
+      "id": "gk-bma-set-44-q11",
+      "question": "What are the 'Seven Sisters'?",
+      "options": [
+        "Seven islands of Japan",
+        "Seven rivers of Europe",
+        "Seven deserts of Africa",
+        "Seven northeastern states of India"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Seven Sisters refer to the seven contiguous northeastern states of India: Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, and Tripura.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q11"
+    },
+    {
+      "id": "gk-bma-set-44-q12",
+      "question": "Marble is abundantly found in which country?",
+      "options": [
+        "Norway",
+        "Japan",
+        "Argentina",
+        "Greece"
+      ],
+      "correctIndex": 3,
+      "explanation": "Greece is renowned for its abundant, high-quality marble deposits, famously used in ancient temples like the Parthenon.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q12"
+    },
+    {
+      "id": "gk-bma-set-44-q13",
+      "question": "What was Nalanda Mahavihara?",
+      "options": [
+        "An ancient educational institution or university",
+        "A maritime trading port",
+        "A medieval fortress",
+        "An ancient royal palace"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nalanda Mahavihara in Bihar, India, was a renowned ancient Buddhist monastic university operating from the 5th to 12th centuries.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q13"
+    },
+    {
+      "id": "gk-bma-set-44-q14",
+      "question": "Which city is known as the 'Big Apple'?",
+      "options": [
+        "Los Angeles",
+        "Chicago",
+        "New York",
+        "Boston"
+      ],
+      "correctIndex": 2,
+      "explanation": "New York City has been famously nicknamed the 'Big Apple' since the 1920s.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q14"
+    },
+    {
+      "id": "gk-bma-set-44-q15",
+      "question": "In which year did Myanmar separate from British India?",
+      "options": [
+        "1948",
+        "1942",
+        "1937",
+        "1935"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under the Government of India Act 1935, Burma (Myanmar) was formally separated from British India on April 1, 1937.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q15"
+    },
+    {
+      "id": "gk-bma-set-44-q16",
+      "question": "The deepest part of the Earth is located in which ocean?",
+      "options": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Southern Ocean"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Challenger Deep in the Mariana Trench, the deepest known point on Earth, lies in the western Pacific Ocean.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q16"
+    },
+    {
+      "id": "gk-bma-set-44-q17",
+      "question": "Which is the largest sea in the world?",
+      "options": [
+        "Arabian Sea",
+        "Caribbean Sea",
+        "Mediterranean Sea",
+        "South China Sea"
+      ],
+      "correctIndex": 3,
+      "explanation": "The South China Sea is widely recognized in general knowledge as one of the largest marginal seas in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q17"
+    },
+    {
+      "id": "gk-bma-set-44-q18",
+      "question": "TASS is a news agency of which country?",
+      "options": [
+        "Poland",
+        "Germany",
+        "Ukraine",
+        "Russia"
+      ],
+      "correctIndex": 3,
+      "explanation": "TASS (Russian News Agency) is the major state-owned news agency of Russia, founded in 1904.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q18"
+    },
+    {
+      "id": "gk-bma-set-44-q19",
+      "question": "What is the Oscar Award given for?",
+      "options": [
+        "A film award",
+        "A peace award",
+        "A journalism award",
+        "A literature award"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Oscars (Academy Awards) are annual awards honoring artistic and technical excellence in the film industry.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q19"
+    },
+    {
+      "id": "gk-bma-set-44-q20",
+      "question": "In which ocean is the Maldives located?",
+      "options": [
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Maldives is an archipelagic island nation situated in the north-central Indian Ocean.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.30) • Set 44 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-44-fc1",
+      "front": "Between which two countries were the Siegfried Line and Maginot Line located?",
+      "back": "Germany and France — The Maginot Line (French) and Siegfried Line (German) were parallel defensive fortifications built along the Franco-German border."
+    },
+    {
+      "id": "gk-bma-set-44-fc2",
+      "front": "Where is the headquarters of the Asian Clearing Union located?",
+      "back": "Tehran, Iran — The Asian Clearing Union (ACU), a payment arrangement among Asian central banks, is headquartered in Tehran, Iran."
+    },
+    {
+      "id": "gk-bma-set-44-fc3",
+      "front": "Which country passed a law banning the entry of Israeli citizens?",
+      "back": "Maldives — The Maldives enacted a ban on Israeli passport holders entering the country in response to the Gaza conflict."
+    },
+    {
+      "id": "gk-bma-set-44-fc4",
+      "front": "Which city is called the 'Capital of the World'?",
+      "back": "New York — New York City is often called the Capital of the World due to its global influence in finance, diplomacy, and the UN."
+    },
+    {
+      "id": "gk-bma-set-44-fc5",
+      "front": "Odessa seaport lies on the basin of which sea?",
+      "back": "Black Sea — The Port of Odessa, Ukraine's largest seaport, is situated on the northwestern coast of the Black Sea."
+    }
+  ]
+}

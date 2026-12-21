@@ -2,8 +2,8 @@
   "id": "gk-bma-set-31",
   "subject": "gk",
   "partId": "bma-gk",
-  "title": "Set 31 (10 MCQs • pp. 38–38)",
-  "subtitle": "95 BMA Special GK Note — Set 31 (10 MCQs)",
+  "title": "Set 31 (20 MCQs • Bangladesh Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 31 (pp. 19–20)",
   "examTakers": [
     "GENERAL",
     "IBA",
@@ -15,187 +15,337 @@
   "tags": [
     "BMA GK",
     "Set 31",
-    "Bangladesh & International Affairs"
+    "Bangladesh Affairs"
   ],
-  "notesMarkdown": "## BMA GK — Set 31 (Pages 38–38)\n\n1. **Which country has no border?** → `Nepal`\n2. **Which cotmtry has the best quahty primary education in the worl&?** → `Finland`\n3. **How many member countries are thcrc in thc European Union?** → `27`\n4. **How many years are set to achieve the UN's Sustamahle Development Goals (SDGS)?** → `15 92 BMA IJC a a`\n5. **In which country is the Tora Bora mountain?** → `Afghu•istan`\n6. **Brussels is the ofwhich country?** → `Belgium`\n7. **Where is Scotlarul Yard located?** → `London`\n8. **What is the longest river in Asia?** → `Yangtze River`\n9. **Which country had minister?** → `Sri Lanka`\n10. **When is World?** → `June 5`",
+  "notesMarkdown": "## BMA GK — Set 31 (Bangladesh Affairs • pp. 19–20)\n\n1. **Which is the largest country in the world by land area?** → `Russia`\n2. **In which district is the Bhomra Land Port located?** → `Satkhira`\n3. **Who drew the first accurate map of Bengal (Bangladesh)?** → `James Rennell`\n4. **How many agro-meteorological forecasting centers are there in Bangladesh?** → `12`\n5. **How many main meteorological (weather) centers are there in Bangladesh?** → `4`\n6. **Which place in Bangladesh receives the lowest annual rainfall?** → `Lalpur (Natore)`\n7. **Which place in Bangladesh receives the highest annual rainfall?** → `Lalakhal (Sylhet)`\n8. **Where do the 90° East longitude and the Tropic of Cancer intersect in Bangladesh?** → `Bhanga, Faridpur`\n9. **How many districts of Bangladesh share a border with India?** → `30`\n10. **What is the name of the largest island in Bangladesh?** → `Bhola`\n11. **How many total border districts does Bangladesh have?** → `32`\n12. **What is the approximate length of the Bangladesh–Myanmar border?** → `271 km`\n13. **What is the length of the Bangladesh–India international border?** → `4,156 km`\n14. **What is the total length of Bangladesh's land border?** → `4,427 km`\n15. **In which year did Dhaka first become the capital of Bengal?** → `1610`\n16. **In which district is Madhabkunda Waterfall located?** → `Moulvibazar`\n17. **Which place is known as the hottest spot in Bangladesh?** → `Lalpur, Natore`\n18. **Which river is the largest natural fish spawning ground in Bangladesh?** → `Halda River`\n19. **Who finalized the design of the present National Flag of Bangladesh?** → `Quamrul Hassan`\n20. **On which date did the Constitution of Bangladesh come into effect?** → `16 December 1972`",
   "mcqs": [
     {
       "id": "gk-bma-set-31-q1",
-      "question": "Which country has no border?",
+      "question": "Which is the largest country in the world by land area?",
       "options": [
-        "India",
-        "Iran",
-        "Sri Lanka",
-        "Nepal"
+        "China",
+        "United States",
+        "Canada",
+        "Russia"
       ],
       "correctIndex": 3,
-      "explanation": "Official BMA GK Answer: Nepal",
+      "explanation": "Russia is the world's largest country by area, covering over 17 million square kilometers.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q1"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.19) • Set 31 Q1"
     },
     {
       "id": "gk-bma-set-31-q2",
-      "question": "Which cotmtry has the best quahty primary education in the worl&?",
+      "question": "In which district is the Bhomra Land Port located?",
       "options": [
-        "Kuwait",
-        "Egypt",
-        "Finland",
-        "Bangladesh"
+        "Khulna",
+        "Satkhira",
+        "Jashore",
+        "Chuadanga"
       ],
-      "correctIndex": 2,
-      "explanation": "Official BMA GK Answer: Finland",
+      "correctIndex": 1,
+      "explanation": "Bhomra Land Port is located in Satkhira district along the West Bengal border.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q2"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.19) • Set 31 Q2"
     },
     {
       "id": "gk-bma-set-31-q3",
-      "question": "How many member countries are thcrc in thc European Union?",
+      "question": "Who drew the first accurate map of Bengal (Bangladesh)?",
       "options": [
-        "162",
-        "111",
-        "57",
-        "27"
+        "James Rennell",
+        "Lord Cornwallis",
+        "William Jones",
+        "Vasco da Gama"
       ],
-      "correctIndex": 3,
-      "explanation": "Official BMA GK Answer: 27",
+      "correctIndex": 0,
+      "explanation": "British geographer Major James Rennell published the first detailed Bengal Atlas in 1779.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q3"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q3"
     },
     {
       "id": "gk-bma-set-31-q4",
-      "question": "How many years are set to achieve the UN's Sustamahle Development Goals (SDGS)?",
+      "question": "How many agro-meteorological forecasting centers are there in Bangladesh?",
       "options": [
-        "15 92 BMA IJC a a",
-        "n;mk",
-        "Chakma 9: W'ho was the first female Vice-Chmcellor of",
-        "Dr. Muhammad Shahidullah ( efé"
+        "8",
+        "16",
+        "4",
+        "12"
       ],
-      "correctIndex": 0,
-      "explanation": "Official BMA GK Answer: 15 92 BMA IJC a a",
+      "correctIndex": 3,
+      "explanation": "Bangladesh operates 12 agro-meteorological forecasting stations to assist farmers with weather advisories.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q4"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q4"
     },
     {
       "id": "gk-bma-set-31-q5",
-      "question": "In which country is the Tora Bora mountain?",
+      "question": "How many main meteorological (weather) centers are there in Bangladesh?",
       "options": [
-        "Afghu•istan",
-        "Lyon, Frmce",
-        "Dr. Maqsudul Alam",
-        "Dravidian"
+        "2",
+        "8",
+        "6",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Official BMA GK Answer: Afghu•istan",
+      "correctIndex": 3,
+      "explanation": "Bangladesh has 4 primary regional weather centers (Dhaka, Chattogram, Cox's Bazar, and Patenga/Khepupara radar network).",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q5"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q5"
     },
     {
       "id": "gk-bma-set-31-q6",
-      "question": "Brussels is the ofwhich country?",
+      "question": "Which place in Bangladesh receives the lowest annual rainfall?",
       "options": [
-        "OpenAi",
-        "UNCAC",
-        "Belgium",
-        "Honshu"
+        "Sreemangal (Moulvibazar)",
+        "Lalakhal (Sylhet)",
+        "Teknaf (Cox's Bazar)",
+        "Lalpur (Natore)"
       ],
-      "correctIndex": 2,
-      "explanation": "Official BMA GK Answer: Belgium",
+      "correctIndex": 3,
+      "explanation": "Lalpur in Natore district records the lowest annual rainfall and highest summer temperatures in Bangladesh.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q6"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q6"
     },
     {
       "id": "gk-bma-set-31-q7",
-      "question": "Where is Scotlarul Yard located?",
+      "question": "Which place in Bangladesh receives the highest annual rainfall?",
       "options": [
-        "5,138",
-        "London",
-        "Venezuela",
-        "Khan Ali"
+        "Lalakhal (Sylhet)",
+        "Rajshahi",
+        "Dinajpur",
+        "Lalpur (Natore)"
       ],
-      "correctIndex": 1,
-      "explanation": "Official BMA GK Answer: London",
+      "correctIndex": 0,
+      "explanation": "Lalakhal in Jaintiapur, Sylhet, receives the highest rainfall in Bangladesh.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q7"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q7"
     },
     {
       "id": "gk-bma-set-31-q8",
-      "question": "What is the longest river in Asia?",
+      "question": "Where do the 90° East longitude and the Tropic of Cancer intersect in Bangladesh?",
       "options": [
-        "Yangtze River",
-        "Bay Of Bengal",
-        "Jamuna",
-        "Benng Strait"
+        "Bhanga, Faridpur",
+        "Goalundo, Rajbari",
+        "Savar, Dhaka",
+        "Ishwardi, Pabna"
       ],
       "correctIndex": 0,
-      "explanation": "Official BMA GK Answer: Yangtze River",
+      "explanation": "The 90°E meridian and the Tropic of Cancer (23.5°N) intersect at Bhanga upazila in Faridpur district.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q8"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q8"
     },
     {
       "id": "gk-bma-set-31-q9",
-      "question": "Which country had minister?",
+      "question": "How many districts of Bangladesh share a border with India?",
       "options": [
-        "Qatar",
-        "Israel",
-        "Sri Lanka",
-        "Kuwait"
+        "28",
+        "30",
+        "25",
+        "32"
       ],
-      "correctIndex": 2,
-      "explanation": "Official BMA GK Answer: Sri Lanka",
+      "correctIndex": 1,
+      "explanation": "Thirty districts of Bangladesh share a land border with India.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q9"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q9"
     },
     {
       "id": "gk-bma-set-31-q10",
-      "question": "When is World?",
+      "question": "What is the name of the largest island in Bangladesh?",
       "options": [
-        "17 March",
-        "March 1971",
-        "June 5",
-        "March 14. 2012"
+        "Sandwip",
+        "Hatiya",
+        "Bhola",
+        "Maheshkhali"
       ],
       "correctIndex": 2,
-      "explanation": "Official BMA GK Answer: June 5",
+      "explanation": "Bhola is the largest island and the only island district of Bangladesh.",
       "examTaker": "GENERAL",
-      "topic": "BMA GK Set 31",
-      "sourceTag": "BMA GK (p.38) • Set 31 Q10"
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q10"
+    },
+    {
+      "id": "gk-bma-set-31-q11",
+      "question": "How many total border districts does Bangladesh have?",
+      "options": [
+        "33",
+        "30",
+        "28",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bangladesh has 32 border districts in total (Rangamati borders both India and Myanmar).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q11"
+    },
+    {
+      "id": "gk-bma-set-31-q12",
+      "question": "What is the approximate length of the Bangladesh–Myanmar border?",
+      "options": [
+        "415 km",
+        "271 km",
+        "150 km",
+        "520 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "The international border between Bangladesh and Myanmar is approximately 271 km (sometimes cited as 283 km including riverine segments).",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q12"
+    },
+    {
+      "id": "gk-bma-set-31-q13",
+      "question": "What is the length of the Bangladesh–India international border?",
+      "options": [
+        "5,138 km",
+        "3,200 km",
+        "4,156 km",
+        "4,427 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "The land border between Bangladesh and India measures 4,156 km, making it the fifth-longest land border in the world.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q13"
+    },
+    {
+      "id": "gk-bma-set-31-q14",
+      "question": "What is the total length of Bangladesh's land border?",
+      "options": [
+        "5,138 km",
+        "3,980 km",
+        "4,427 km",
+        "4,156 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bangladesh's total land boundary with India and Myanmar is 4,427 km.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q14"
+    },
+    {
+      "id": "gk-bma-set-31-q15",
+      "question": "In which year did Dhaka first become the capital of Bengal?",
+      "options": [
+        "1610",
+        "1608",
+        "1757",
+        "1905"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mughal Subahdar Islam Khan made Dhaka (Jahangirnagar) the capital of Bengal Subah in 1610.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q15"
+    },
+    {
+      "id": "gk-bma-set-31-q16",
+      "question": "In which district is Madhabkunda Waterfall located?",
+      "options": [
+        "Habiganj",
+        "Bandarban",
+        "Sylhet",
+        "Moulvibazar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Madhabkunda Waterfall is located in Barlekha upazila of Moulvibazar district.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q16"
+    },
+    {
+      "id": "gk-bma-set-31-q17",
+      "question": "Which place is known as the hottest spot in Bangladesh?",
+      "options": [
+        "Tetulia, Panchagarh",
+        "Sreemangal, Moulvibazar",
+        "Lalpur, Natore",
+        "Cox's Bazar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lalpur in Natore consistently records the highest summer temperatures in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q17"
+    },
+    {
+      "id": "gk-bma-set-31-q18",
+      "question": "Which river is the largest natural fish spawning ground in Bangladesh?",
+      "options": [
+        "Surma River",
+        "Padma River",
+        "Karnaphuli River",
+        "Halda River"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Halda River in Chattogram is the largest natural carp breeding and spawning ground in Bangladesh.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q18"
+    },
+    {
+      "id": "gk-bma-set-31-q19",
+      "question": "Who finalized the design of the present National Flag of Bangladesh?",
+      "options": [
+        "SM Sultan",
+        "Zainul Abedin",
+        "Quamrul Hassan",
+        "Mustafa Monwar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Artist Quamrul Hassan finalized the official design of Bangladesh's national flag in January 1972.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q19"
+    },
+    {
+      "id": "gk-bma-set-31-q20",
+      "question": "On which date did the Constitution of Bangladesh come into effect?",
+      "options": [
+        "10 January 1972",
+        "4 November 1972",
+        "16 December 1972",
+        "26 March 1972"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Constitution of Bangladesh was adopted on 4 November 1972 and took effect on 16 December 1972.",
+      "examTaker": "GENERAL",
+      "topic": "Bangladesh Affairs",
+      "sourceTag": "BMA GK (p.20) • Set 31 Q20"
     }
   ],
   "written": [],
   "flashcards": [
     {
       "id": "gk-bma-set-31-fc1",
-      "front": "Which country has no border?",
-      "back": "Nepal"
+      "front": "Which is the largest country in the world by land area?",
+      "back": "Russia — Russia is the world's largest country by area, covering over 17 million square kilometers."
     },
     {
       "id": "gk-bma-set-31-fc2",
-      "front": "Which cotmtry has the best quahty primary education in the worl&?",
-      "back": "Finland"
+      "front": "In which district is the Bhomra Land Port located?",
+      "back": "Satkhira — Bhomra Land Port is located in Satkhira district along the West Bengal border."
     },
     {
       "id": "gk-bma-set-31-fc3",
-      "front": "How many member countries are thcrc in thc European Union?",
-      "back": "27"
+      "front": "Who drew the first accurate map of Bengal (Bangladesh)?",
+      "back": "James Rennell — British geographer Major James Rennell published the first detailed Bengal Atlas in 1779."
     },
     {
       "id": "gk-bma-set-31-fc4",
-      "front": "How many years are set to achieve the UN's Sustamahle Development Goals (SDGS)?",
-      "back": "15 92 BMA IJC a a"
+      "front": "How many agro-meteorological forecasting centers are there in Bangladesh?",
+      "back": "12 — Bangladesh operates 12 agro-meteorological forecasting stations to assist farmers with weather advisories."
     },
     {
       "id": "gk-bma-set-31-fc5",
-      "front": "In which country is the Tora Bora mountain?",
-      "back": "Afghu•istan"
+      "front": "How many main meteorological (weather) centers are there in Bangladesh?",
+      "back": "4 — Bangladesh has 4 primary regional weather centers (Dhaka, Chattogram, Cox's Bazar, and Patenga/Khepupara radar network)."
     }
   ]
 }

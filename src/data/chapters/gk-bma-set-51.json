@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-51",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 51 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 51 (pp. 33–34)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 51",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 51 (International Affairs • pp. 33–34)\n\n1. **When is World Food Day observed?** → `16 October`\n2. **When is World Teachers' Day observed?** → `5 October`\n3. **Which country is known as the 'Daughter of the Himalayas'?** → `Nepal`\n4. **In which year was the Berlin Wall built?** → `1961`\n5. **Which country is known as the 'Pearl of the Antilles'?** → `Cuba`\n6. **In which ocean is Sakhalin Island located?** → `Pacific Ocean`\n7. **Which organization publishes the annual World Development Report?** → `World Bank`\n8. **In which year was Yahoo Mail launched?** → `1997`\n9. **When is World Health Day observed?** → `7 April`\n10. **When is World Rural Development Day observed?** → `6 July`\n11. **In which country did the Industrial Revolution begin?** → `England`\n12. **In which year did World War II begin?** → `1939`\n13. **Which country is known as the 'Land of the Rising Sun'?** → `Japan`\n14. **Which country built the world's first wooden satellite?** → `Japan`\n15. **Which regional union banned human reproductive cloning in its Charter of Fundamental Rights?** → `EU`\n16. **How many economists received the Nobel Memorial Prize in Economic Sciences in 2024?** → `3`\n17. **For approximately how many years was Hong Kong under British rule?** → `156 years`\n18. **In which year did the Soviet Union formally collapse?** → `1991`\n19. **In which year was the first commercial public motion picture screened?** → `1895`\n20. **Who painted the 'Mona Lisa'?** → `Leonardo da Vinci`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-51-q1",
+      "question": "When is World Food Day observed?",
+      "options": [
+        "11 July",
+        "16 October",
+        "5 October",
+        "7 April"
+      ],
+      "correctIndex": 1,
+      "explanation": "World Food Day is observed every year on October 16 to commemorate the founding of the FAO in 1945.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q1"
+    },
+    {
+      "id": "gk-bma-set-51-q2",
+      "question": "When is World Teachers' Day observed?",
+      "options": [
+        "8 March",
+        "5 October",
+        "21 February",
+        "16 October"
+      ],
+      "correctIndex": 1,
+      "explanation": "UNESCO established World Teachers' Day on October 5 to celebrate educators worldwide.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q2"
+    },
+    {
+      "id": "gk-bma-set-51-q3",
+      "question": "Which country is known as the 'Daughter of the Himalayas'?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "India",
+        "China"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nepal, home to Mount Everest and much of the Himalayan range, is poetically known as the Daughter of the Himalayas.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q3"
+    },
+    {
+      "id": "gk-bma-set-51-q4",
+      "question": "In which year was the Berlin Wall built?",
+      "options": [
+        "1961",
+        "1956",
+        "1989",
+        "1949"
+      ],
+      "correctIndex": 0,
+      "explanation": "East Germany began constructing the Berlin Wall on August 13, 1961, dividing East and West Berlin.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q4"
+    },
+    {
+      "id": "gk-bma-set-51-q5",
+      "question": "Which country is known as the 'Pearl of the Antilles'?",
+      "options": [
+        "Bahamas",
+        "Haiti",
+        "Cuba",
+        "Jamaica"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cuba is the largest island in the Caribbean and is famously nicknamed the 'Pearl of the Antilles'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q5"
+    },
+    {
+      "id": "gk-bma-set-51-q6",
+      "question": "In which ocean is Sakhalin Island located?",
+      "options": [
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean",
+        "Atlantic Ocean"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sakhalin is Russia's largest island, situated in the North Pacific Ocean between the Sea of Okhotsk and the Sea of Japan.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q6"
+    },
+    {
+      "id": "gk-bma-set-51-q7",
+      "question": "Which organization publishes the annual World Development Report?",
+      "options": [
+        "United Nations Development Programme",
+        "International Monetary Fund",
+        "World Trade Organization",
+        "World Bank"
+      ],
+      "correctIndex": 3,
+      "explanation": "The World Bank has published the flagship World Development Report annually since 1978.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q7"
+    },
+    {
+      "id": "gk-bma-set-51-q8",
+      "question": "In which year was Yahoo Mail launched?",
+      "options": [
+        "1995",
+        "2000",
+        "2004",
+        "1997"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yahoo Mail was officially launched in October 1997 as one of the earliest major webmail services.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q8"
+    },
+    {
+      "id": "gk-bma-set-51-q9",
+      "question": "When is World Health Day observed?",
+      "options": [
+        "16 October",
+        "7 April",
+        "5 June",
+        "1 December"
+      ],
+      "correctIndex": 1,
+      "explanation": "World Health Day is celebrated annually on April 7 to mark the founding of the World Health Organization in 1948.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q9"
+    },
+    {
+      "id": "gk-bma-set-51-q10",
+      "question": "When is World Rural Development Day observed?",
+      "options": [
+        "6 July",
+        "15 October",
+        "22 March",
+        "11 July"
+      ],
+      "correctIndex": 0,
+      "explanation": "The UN General Assembly proclaimed July 6 as World Rural Development Day to spotlight rural communities.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q10"
+    },
+    {
+      "id": "gk-bma-set-51-q11",
+      "question": "In which country did the Industrial Revolution begin?",
+      "options": [
+        "France",
+        "United States",
+        "England",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Industrial Revolution began in Great Britain (England) in the mid-18th century with mechanized textile production.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q11"
+    },
+    {
+      "id": "gk-bma-set-51-q12",
+      "question": "In which year did World War II begin?",
+      "options": [
+        "1939",
+        "1941",
+        "1937",
+        "1945"
+      ],
+      "correctIndex": 0,
+      "explanation": "World War II began on September 1, 1939, when Germany invaded Poland.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q12"
+    },
+    {
+      "id": "gk-bma-set-51-q13",
+      "question": "Which country is known as the 'Land of the Rising Sun'?",
+      "options": [
+        "Japan",
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Japan's name, Nihon or Nippon, translates to 'origin of the sun', earning it the nickname Land of the Rising Sun.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q13"
+    },
+    {
+      "id": "gk-bma-set-51-q14",
+      "question": "Which country built the world's first wooden satellite?",
+      "options": [
+        "United States",
+        "China",
+        "Japan",
+        "Germany"
+      ],
+      "correctIndex": 2,
+      "explanation": "Japanese researchers at Kyoto University and Sumitomo Forestry built LignoSat, the world's first wooden satellite.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 51 Q14"
+    },
+    {
+      "id": "gk-bma-set-51-q15",
+      "question": "Which regional union banned human reproductive cloning in its Charter of Fundamental Rights?",
+      "options": [
+        "EU",
+        "ASEAN",
+        "OIC",
+        "African Union"
+      ],
+      "correctIndex": 0,
+      "explanation": "The European Union explicitly prohibits reproductive cloning of human beings under its Charter of Fundamental Rights.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q15"
+    },
+    {
+      "id": "gk-bma-set-51-q16",
+      "question": "How many economists received the Nobel Memorial Prize in Economic Sciences in 2024?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three economists—Daron Acemoglu, Simon Johnson, and James A. Robinson—shared the 2024 Nobel Prize in Economics.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q16"
+    },
+    {
+      "id": "gk-bma-set-51-q17",
+      "question": "For approximately how many years was Hong Kong under British rule?",
+      "options": [
+        "99 years",
+        "200 years",
+        "156 years",
+        "120 years"
+      ],
+      "correctIndex": 2,
+      "explanation": "British rule over Hong Kong lasted 156 years, from 1841 until its handover to China on July 1, 1997.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q17"
+    },
+    {
+      "id": "gk-bma-set-51-q18",
+      "question": "In which year did the Soviet Union formally collapse?",
+      "options": [
+        "1991",
+        "1989",
+        "1990",
+        "1993"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Soviet Union officially dissolved on December 26, 1991, ending the Cold War.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q18"
+    },
+    {
+      "id": "gk-bma-set-51-q19",
+      "question": "In which year was the first commercial public motion picture screened?",
+      "options": [
+        "1902",
+        "1895",
+        "1888",
+        "1911"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Lumière brothers held the first commercial public film screening in Paris in December 1895.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q19"
+    },
+    {
+      "id": "gk-bma-set-51-q20",
+      "question": "Who painted the 'Mona Lisa'?",
+      "options": [
+        "Michelangelo",
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Leonardo da Vinci"
+      ],
+      "correctIndex": 3,
+      "explanation": "Italian Renaissance polymath Leonardo da Vinci painted the 'Mona Lisa' in the early 16th century.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.34) • Set 51 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-51-fc1",
+      "front": "When is World Food Day observed?",
+      "back": "16 October — World Food Day is observed every year on October 16 to commemorate the founding of the FAO in 1945."
+    },
+    {
+      "id": "gk-bma-set-51-fc2",
+      "front": "When is World Teachers' Day observed?",
+      "back": "5 October — UNESCO established World Teachers' Day on October 5 to celebrate educators worldwide."
+    },
+    {
+      "id": "gk-bma-set-51-fc3",
+      "front": "Which country is known as the 'Daughter of the Himalayas'?",
+      "back": "Nepal — Nepal, home to Mount Everest and much of the Himalayan range, is poetically known as the Daughter of the Himalayas."
+    },
+    {
+      "id": "gk-bma-set-51-fc4",
+      "front": "In which year was the Berlin Wall built?",
+      "back": "1961 — East Germany began constructing the Berlin Wall on August 13, 1961, dividing East and West Berlin."
+    },
+    {
+      "id": "gk-bma-set-51-fc5",
+      "front": "Which country is known as the 'Pearl of the Antilles'?",
+      "back": "Cuba — Cuba is the largest island in the Caribbean and is famously nicknamed the 'Pearl of the Antilles'."
+    }
+  ]
+}

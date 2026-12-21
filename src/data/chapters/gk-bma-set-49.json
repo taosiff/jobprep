@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-49",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 49 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 49 (pp. 32–33)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 49",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 49 (International Affairs • pp. 32–33)\n\n1. **Who became France's youngest Prime Minister in modern history?** → `Gabriel Attal`\n2. **What is the largest Nordic country by area?** → `Sweden`\n3. **The Muslim Brotherhood originated as a political and religious movement in which country?** → `Egypt`\n4. **In which sea is the island nation of Cyprus located?** → `Mediterranean Sea`\n5. **In which year was the Bangladesh Environment Conservation Act passed?** → `1995`\n6. **When is the International Day of the World's Indigenous Peoples observed?** → `9 August`\n7. **Al-Shabaab is a militant group based in which country?** → `Somalia`\n8. **Who is known as the father of modern macroeconomics?** → `J. M. Keynes`\n9. **Which country is called the 'Island of Fire'?** → `Iceland`\n10. **The Nile River famously flows through which two major northeastern African countries?** → `Egypt and Sudan`\n11. **Into which sea does the Nile River empty?** → `Mediterranean Sea`\n12. **On which date is the Nobel Prize awarded each year?** → `10 December`\n13. **Who was the first woman to win a Nobel Prize?** → `Marie Curie`\n14. **Which country is hosting the 17th BRICS Summit in 2025?** → `Brazil`\n15. **Who became NASA's first acting female administrator in 2025?** → `Janet Petro`\n16. **What is the world's oldest news agency?** → `AFP`\n17. **Which country was the chief initiator of OPEC?** → `Venezuela`\n18. **Which country is known as the 'Pearl of Africa'?** → `Uganda`\n19. **Where is the United Nations University headquartered?** → `Tokyo`\n20. **What is the official surveyed length of the Ming-era Great Wall of China?** → `8,851.8 km`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-49-q1",
+      "question": "Who became France's youngest Prime Minister in modern history?",
+      "options": [
+        "Emmanuel Macron",
+        "Gabriel Attal",
+        "Édouard Philippe",
+        "Jean Castex"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gabriel Attal was appointed Prime Minister of France in January 2024 at age 34, becoming the youngest in the Fifth Republic.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q1"
+    },
+    {
+      "id": "gk-bma-set-49-q2",
+      "question": "What is the largest Nordic country by area?",
+      "options": [
+        "Norway",
+        "Finland",
+        "Sweden",
+        "Iceland"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sweden is the largest of the Nordic countries in mainland area, covering about 450,295 square kilometers.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q2"
+    },
+    {
+      "id": "gk-bma-set-49-q3",
+      "question": "The Muslim Brotherhood originated as a political and religious movement in which country?",
+      "options": [
+        "Tunisia",
+        "Jordan",
+        "Morocco",
+        "Egypt"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Muslim Brotherhood was founded in Egypt in 1928 by Hassan al-Banna.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q3"
+    },
+    {
+      "id": "gk-bma-set-49-q4",
+      "question": "In which sea is the island nation of Cyprus located?",
+      "options": [
+        "Arabian Sea",
+        "Red Sea",
+        "Mediterranean Sea",
+        "Black Sea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cyprus is the third-largest island in the Mediterranean Sea, located south of Turkey.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q4"
+    },
+    {
+      "id": "gk-bma-set-49-q5",
+      "question": "In which year was the Bangladesh Environment Conservation Act passed?",
+      "options": [
+        "2000",
+        "1988",
+        "1995",
+        "1992"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Bangladesh Environment Conservation Act was enacted in 1995 to protect the environment and control pollution.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q5"
+    },
+    {
+      "id": "gk-bma-set-49-q6",
+      "question": "When is the International Day of the World's Indigenous Peoples observed?",
+      "options": [
+        "9 August",
+        "21 September",
+        "10 December",
+        "15 July"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United Nations observes the International Day of the World's Indigenous Peoples annually on August 9.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q6"
+    },
+    {
+      "id": "gk-bma-set-49-q7",
+      "question": "Al-Shabaab is a militant group based in which country?",
+      "options": [
+        "Yemen",
+        "Afghanistan",
+        "Somalia",
+        "Nigeria"
+      ],
+      "correctIndex": 2,
+      "explanation": "Al-Shabaab is an Islamist insurgent group operating primarily in Somalia and neighboring East African regions.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q7"
+    },
+    {
+      "id": "gk-bma-set-49-q8",
+      "question": "Who is known as the father of modern macroeconomics?",
+      "options": [
+        "Karl Marx",
+        "Adam Smith",
+        "J. M. Keynes",
+        "Milton Friedman"
+      ],
+      "correctIndex": 2,
+      "explanation": "British economist John Maynard Keynes laid the foundations of modern macroeconomics with his 1936 General Theory.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q8"
+    },
+    {
+      "id": "gk-bma-set-49-q9",
+      "question": "Which country is called the 'Island of Fire'?",
+      "options": [
+        "New Zealand",
+        "Iceland",
+        "Japan",
+        "Indonesia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iceland is nicknamed the Island of Fire (and Ice) due to its intense volcanic and geothermal activity.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q9"
+    },
+    {
+      "id": "gk-bma-set-49-q10",
+      "question": "The Nile River famously flows through which two major northeastern African countries?",
+      "options": [
+        "Morocco and Algeria",
+        "Nigeria and Niger",
+        "Kenya and Somalia",
+        "Egypt and Sudan"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Nile flows northward through Sudan and Egypt before emptying into the Mediterranean Sea.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q10"
+    },
+    {
+      "id": "gk-bma-set-49-q11",
+      "question": "Into which sea does the Nile River empty?",
+      "options": [
+        "Red Sea",
+        "Arabian Sea",
+        "Black Sea",
+        "Mediterranean Sea"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Nile River forms a vast delta in northern Egypt and flows into the Mediterranean Sea.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q11"
+    },
+    {
+      "id": "gk-bma-set-49-q12",
+      "question": "On which date is the Nobel Prize awarded each year?",
+      "options": [
+        "1 January",
+        "24 October",
+        "15 November",
+        "10 December"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Nobel Prize award ceremonies take place annually on December 10, the anniversary of Alfred Nobel's death.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q12"
+    },
+    {
+      "id": "gk-bma-set-49-q13",
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "options": [
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Dorothy Hodgkin",
+        "Ada Lovelace"
+      ],
+      "correctIndex": 0,
+      "explanation": "Physicist and chemist Marie Curie became the first woman to win a Nobel Prize in 1903 (Physics) and later won Chemistry in 1911.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q13"
+    },
+    {
+      "id": "gk-bma-set-49-q14",
+      "question": "Which country is hosting the 17th BRICS Summit in 2025?",
+      "options": [
+        "India",
+        "South Africa",
+        "Brazil",
+        "Russia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brazil assumed the 2025 BRICS presidency and was designated to host the 17th BRICS Summit.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q14"
+    },
+    {
+      "id": "gk-bma-set-49-q15",
+      "question": "Who became NASA's first acting female administrator in 2025?",
+      "options": [
+        "Sunita Williams",
+        "Janet Petro",
+        "Pam Melroy",
+        "Peggy Whitson"
+      ],
+      "correctIndex": 1,
+      "explanation": "Janet Petro was appointed NASA's first female acting administrator in January 2025.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q15"
+    },
+    {
+      "id": "gk-bma-set-49-q16",
+      "question": "What is the world's oldest news agency?",
+      "options": [
+        "AFP",
+        "Associated Press",
+        "TASS",
+        "Reuters"
+      ],
+      "correctIndex": 0,
+      "explanation": "Agence France-Presse (AFP), founded in Paris in 1835 as Agence Havas, is the world's oldest news agency.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.32) • Set 49 Q16"
+    },
+    {
+      "id": "gk-bma-set-49-q17",
+      "question": "Which country was the chief initiator of OPEC?",
+      "options": [
+        "Saudi Arabia",
+        "Venezuela",
+        "Iran",
+        "Iraq"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venezuela played a leading role in initiating the creation of OPEC alongside Iran, Iraq, Kuwait, and Saudi Arabia in 1960.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 49 Q17"
+    },
+    {
+      "id": "gk-bma-set-49-q18",
+      "question": "Which country is known as the 'Pearl of Africa'?",
+      "options": [
+        "Tanzania",
+        "Rwanda",
+        "Uganda",
+        "Kenya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Winston Churchill famously described Uganda as the 'Pearl of Africa' for its lush scenery and biodiversity.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 49 Q18"
+    },
+    {
+      "id": "gk-bma-set-49-q19",
+      "question": "Where is the United Nations University headquartered?",
+      "options": [
+        "New York",
+        "Geneva",
+        "Tokyo",
+        "London"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United Nations University (UNU), the academic arm of the UN, is headquartered in Tokyo, Japan.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 49 Q19"
+    },
+    {
+      "id": "gk-bma-set-49-q20",
+      "question": "What is the official surveyed length of the Ming-era Great Wall of China?",
+      "options": [
+        "4,500 km",
+        "8,851.8 km",
+        "6,250 km",
+        "12,400 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 2009 Chinese archaeological survey measured the Ming Dynasty section of the Great Wall at 8,851.8 kilometers.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.33) • Set 49 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-49-fc1",
+      "front": "Who became France's youngest Prime Minister in modern history?",
+      "back": "Gabriel Attal — Gabriel Attal was appointed Prime Minister of France in January 2024 at age 34, becoming the youngest in the Fifth Republic."
+    },
+    {
+      "id": "gk-bma-set-49-fc2",
+      "front": "What is the largest Nordic country by area?",
+      "back": "Sweden — Sweden is the largest of the Nordic countries in mainland area, covering about 450,295 square kilometers."
+    },
+    {
+      "id": "gk-bma-set-49-fc3",
+      "front": "The Muslim Brotherhood originated as a political and religious movement in which country?",
+      "back": "Egypt — The Muslim Brotherhood was founded in Egypt in 1928 by Hassan al-Banna."
+    },
+    {
+      "id": "gk-bma-set-49-fc4",
+      "front": "In which sea is the island nation of Cyprus located?",
+      "back": "Mediterranean Sea — Cyprus is the third-largest island in the Mediterranean Sea, located south of Turkey."
+    },
+    {
+      "id": "gk-bma-set-49-fc5",
+      "front": "In which year was the Bangladesh Environment Conservation Act passed?",
+      "back": "1995 — The Bangladesh Environment Conservation Act was enacted in 1995 to protect the environment and control pollution."
+    }
+  ]
+}

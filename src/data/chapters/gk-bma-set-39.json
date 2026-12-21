@@ -1,0 +1,351 @@
+{
+  "id": "gk-bma-set-39",
+  "subject": "gk",
+  "partId": "bma-gk",
+  "title": "Set 39 (20 MCQs • International Affairs)",
+  "subtitle": "95 BMA Special GK Note — Set 39 (pp. 25–28)",
+  "examTakers": [
+    "GENERAL",
+    "IBA",
+    "BPSC",
+    "BUET"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 12,
+  "tags": [
+    "BMA GK",
+    "Set 39",
+    "International Affairs"
+  ],
+  "notesMarkdown": "## BMA GK — Set 39 (International Affairs • pp. 25–28)\n\n1. **Which country has the longest written constitution in the world?** → `India`\n2. **What is another traditional name for Saint Martin's Island?** → `Narikel Jinjira`\n3. **In which year was Bangla Academy established?** → `1955`\n4. **Who is the author of the book 'Making of a Nation, Bangladesh'?** → `Nurul Islam`\n5. **What is the target timeframe of the Bangladesh Delta Plan 2100?** → `2100`\n6. **In which year was the University of Dhaka established?** → `1921`\n7. **Who is the architect of Terminal 3 of Hazrat Shahjalal International Airport?** → `Rohani Baharin`\n8. **Who played the decisive role in enacting the Hindu Widows' Remarriage Act of 1856?** → `Ishwar Chandra Vidyasagar`\n9. **Who wrote the famous Bengali humanist line 'Shobar Upore Manush Shotyo, Tahar Upore Nai' (Above all is humanity, nothing is above it)?** → `Chandidas`\n10. **In which year did the French Revolution take place?** → `1789`\n11. **Where is Shalban Vihara located?** → `Mainamati, Cumilla`\n12. **Which is the most spoken native language in the world?** → `Mandarin`\n13. **In which year did the police verification system start in the Indian subcontinent?** → `1861`\n14. **Which country announced it will formally exit the Paris Climate Agreement on January 27, 2026?** → `United States`\n15. **Which country has historically been the world's largest foreign aid donor?** → `United States`\n16. **Which company created ChatGPT?** → `OpenAI`\n17. **Which company unveiled the world's first rollable laptop?** → `Lenovo`\n18. **Which country was the first to legally recognize nature (a river/park) as a legal person?** → `New Zealand`\n19. **Which mountain did New Zealand legally recognize as a person in 2025?** → `Mount Taranaki`\n20. **Which US tech company announced plans to build the world's longest undersea cable project named 'Project Waterworth'?** → `Meta`",
+  "mcqs": [
+    {
+      "id": "gk-bma-set-39-q1",
+      "question": "Which country has the longest written constitution in the world?",
+      "options": [
+        "United States",
+        "Brazil",
+        "Bangladesh",
+        "India"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Constitution of India is the longest written national constitution in the world.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q1"
+    },
+    {
+      "id": "gk-bma-set-39-q2",
+      "question": "What is another traditional name for Saint Martin's Island?",
+      "options": [
+        "Sonadia",
+        "Dublar Char",
+        "Narikel Jinjira",
+        "Nijhum Dwip"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saint Martin's Island is locally known as Narikel Jinjira (Coconut Island).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q2"
+    },
+    {
+      "id": "gk-bma-set-39-q3",
+      "question": "In which year was Bangla Academy established?",
+      "options": [
+        "1972",
+        "1952",
+        "1955",
+        "1960"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bangla Academy was formally established on 3 December 1955 at Bardhaman House in Dhaka.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q3"
+    },
+    {
+      "id": "gk-bma-set-39-q4",
+      "question": "Who is the author of the book 'Making of a Nation, Bangladesh'?",
+      "options": [
+        "Rehman Sobhan",
+        "Nurul Islam",
+        "Rounaq Jahan",
+        "Akbar Ali Khan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Economist Dr. Nurul Islam wrote 'Making of a Nation, Bangladesh: An Economist's Tale'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q4"
+    },
+    {
+      "id": "gk-bma-set-39-q5",
+      "question": "What is the target timeframe of the Bangladesh Delta Plan 2100?",
+      "options": [
+        "2100",
+        "2050",
+        "2030",
+        "2041"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Bangladesh Delta Plan 2100 is a 100-year strategic plan for sustainable water and climate management through the year 2100.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q5"
+    },
+    {
+      "id": "gk-bma-set-39-q6",
+      "question": "In which year was the University of Dhaka established?",
+      "options": [
+        "1905",
+        "1911",
+        "1947",
+        "1921"
+      ],
+      "correctIndex": 3,
+      "explanation": "The University of Dhaka opened its doors on 1 July 1921.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q6"
+    },
+    {
+      "id": "gk-bma-set-39-q7",
+      "question": "Who is the architect of Terminal 3 of Hazrat Shahjalal International Airport?",
+      "options": [
+        "Muzharul Islam",
+        "Rohani Baharin",
+        "Norman Foster",
+        "Louis I. Kahn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Singaporean architect Rohani Baharin of CPG Corporation designed the lotus-inspired Terminal 3 of Dhaka's international airport.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q7"
+    },
+    {
+      "id": "gk-bma-set-39-q8",
+      "question": "Who played the decisive role in enacting the Hindu Widows' Remarriage Act of 1856?",
+      "options": [
+        "Raja Ram Mohan Roy",
+        "Bankim Chandra Chattopadhyay",
+        "Ishwar Chandra Vidyasagar",
+        "Swami Vivekananda"
+      ],
+      "correctIndex": 2,
+      "explanation": "Social reformer Ishwar Chandra Vidyasagar campaigned tirelessly for the passage of the Hindu Widows' Remarriage Act in 1856.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q8"
+    },
+    {
+      "id": "gk-bma-set-39-q9",
+      "question": "Who wrote the famous Bengali humanist line 'Shobar Upore Manush Shotyo, Tahar Upore Nai' (Above all is humanity, nothing is above it)?",
+      "options": [
+        "Chandidas",
+        "Rabindranath Tagore",
+        "Lalon Fakir",
+        "Kazi Nazrul Islam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Medieval Vaishnava poet Chandidas authored the timeless humanist verse 'Shobar Upore Manush Shotyo, Tahar Upore Nai'.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q9"
+    },
+    {
+      "id": "gk-bma-set-39-q10",
+      "question": "In which year did the French Revolution take place?",
+      "options": [
+        "1815",
+        "1776",
+        "1848",
+        "1789"
+      ],
+      "correctIndex": 3,
+      "explanation": "The French Revolution began in 1789 with the storming of the Bastille on 14 July.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q10"
+    },
+    {
+      "id": "gk-bma-set-39-q11",
+      "question": "Where is Shalban Vihara located?",
+      "options": [
+        "Mainamati, Cumilla",
+        "Mahasthangarh, Bogura",
+        "Paharpur, Naogaon",
+        "Wari-Bateshwar, Narsingdi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shalban Vihara is an 8th-century Buddhist monastery located in Mainamati, Cumilla.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.25) • Set 39 Q11"
+    },
+    {
+      "id": "gk-bma-set-39-q12",
+      "question": "Which is the most spoken native language in the world?",
+      "options": [
+        "Spanish",
+        "Hindi",
+        "English",
+        "Mandarin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mandarin Chinese has the largest number of native speakers in the world, exceeding 900 million.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q12"
+    },
+    {
+      "id": "gk-bma-set-39-q13",
+      "question": "In which year did the police verification system start in the Indian subcontinent?",
+      "options": [
+        "1872",
+        "1861",
+        "1857",
+        "1905"
+      ],
+      "correctIndex": 1,
+      "explanation": "The modern police administration and verification system in the Indian subcontinent began under the Police Act of 1861.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q13"
+    },
+    {
+      "id": "gk-bma-set-39-q14",
+      "question": "Which country announced it will formally exit the Paris Climate Agreement on January 27, 2026?",
+      "options": [
+        "Brazil",
+        "United States",
+        "Russia",
+        "Australia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Following its January 2025 notification to the UN, the United States scheduled its formal withdrawal from the Paris Agreement for January 2026.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q14"
+    },
+    {
+      "id": "gk-bma-set-39-q15",
+      "question": "Which country has historically been the world's largest foreign aid donor?",
+      "options": [
+        "United States",
+        "Germany",
+        "United Kingdom",
+        "Japan"
+      ],
+      "correctIndex": 0,
+      "explanation": "The United States has been the world's largest single donor of official development and humanitarian aid.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q15"
+    },
+    {
+      "id": "gk-bma-set-39-q16",
+      "question": "Which company created ChatGPT?",
+      "options": [
+        "Anthropic",
+        "OpenAI",
+        "Google DeepMind",
+        "Meta"
+      ],
+      "correctIndex": 1,
+      "explanation": "OpenAI launched ChatGPT in November 2022 as a conversational generative AI model.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q16"
+    },
+    {
+      "id": "gk-bma-set-39-q17",
+      "question": "Which company unveiled the world's first rollable laptop?",
+      "options": [
+        "Dell",
+        "HP",
+        "Apple",
+        "Lenovo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lenovo unveiled the ThinkBook Plus Gen 6 Rollable, the world's first commercially available rollable-display laptop, at CES 2025.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.27) • Set 39 Q17"
+    },
+    {
+      "id": "gk-bma-set-39-q18",
+      "question": "Which country was the first to legally recognize nature (a river/park) as a legal person?",
+      "options": [
+        "Canada",
+        "Ecuador",
+        "Norway",
+        "New Zealand"
+      ],
+      "correctIndex": 3,
+      "explanation": "New Zealand pioneered legal personhood for natural features, including Te Urewera (2014) and the Whanganui River (2017).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 39 Q18"
+    },
+    {
+      "id": "gk-bma-set-39-q19",
+      "question": "Which mountain did New Zealand legally recognize as a person in 2025?",
+      "options": [
+        "Mount Aspiring",
+        "Mount Taranaki",
+        "Mount Cook",
+        "Mount Ruapehu"
+      ],
+      "correctIndex": 1,
+      "explanation": "In January 2025, New Zealand passed legislation granting legal personhood to Mount Taranaki (Taranaki Maunga).",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 39 Q19"
+    },
+    {
+      "id": "gk-bma-set-39-q20",
+      "question": "Which US tech company announced plans to build the world's longest undersea cable project named 'Project Waterworth'?",
+      "options": [
+        "Google",
+        "Microsoft",
+        "Meta",
+        "Amazon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Meta unveiled Project Waterworth in February 2025, a 50,000-km subsea internet cable spanning five continents.",
+      "examTaker": "GENERAL",
+      "topic": "International Affairs",
+      "sourceTag": "BMA GK (p.28) • Set 39 Q20"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "gk-bma-set-39-fc1",
+      "front": "Which country has the longest written constitution in the world?",
+      "back": "India — The Constitution of India is the longest written national constitution in the world."
+    },
+    {
+      "id": "gk-bma-set-39-fc2",
+      "front": "What is another traditional name for Saint Martin's Island?",
+      "back": "Narikel Jinjira — Saint Martin's Island is locally known as Narikel Jinjira (Coconut Island)."
+    },
+    {
+      "id": "gk-bma-set-39-fc3",
+      "front": "In which year was Bangla Academy established?",
+      "back": "1955 — Bangla Academy was formally established on 3 December 1955 at Bardhaman House in Dhaka."
+    },
+    {
+      "id": "gk-bma-set-39-fc4",
+      "front": "Who is the author of the book 'Making of a Nation, Bangladesh'?",
+      "back": "Nurul Islam — Economist Dr. Nurul Islam wrote 'Making of a Nation, Bangladesh: An Economist's Tale'."
+    },
+    {
+      "id": "gk-bma-set-39-fc5",
+      "front": "What is the target timeframe of the Bangladesh Delta Plan 2100?",
+      "back": "2100 — The Bangladesh Delta Plan 2100 is a 100-year strategic plan for sustainable water and climate management through the year 2100."
+    }
+  ]
+}
