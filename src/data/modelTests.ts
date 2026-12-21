@@ -15,6 +15,18 @@ export interface ModelTestBlueprint {
 
 export const MODEL_TEST_PAPERS: ModelTestBlueprint[] = [
   {
+    id: 'mt-mp3-intl-bcs-prelim',
+    title: 'MP3 International — BCS Preliminary International Affairs (318 MCQs)',
+    subtitle: 'All extracted BCS Preliminary International Affairs MCQs from George\'s MP3 International',
+    examTaker: 'BPSC',
+    negativeMark: 0.5,
+    durationMinutes: 120,
+    badge: 'MP3 Intl BCS • 318 MCQs',
+    chapterIds: ['gk-mp3-intl-19-bcs-preliminary'],
+    subjects: ['gk'],
+    sourcePapers: ['mp3international.pdf (pp. 433–453)'],
+  },
+  {
     id: 'mt-cse-software-engineering-150',
     title: 'CSE Technical — Software Engineering Complete Mock (150 MCQs)',
     subtitle: 'All 5 parts: SDLC & Agile (30), Requirements & SRS (20), Design/UML/Patterns (35), Testing/V(G)/CMMI (35), COCOMO/FP/PERT/Git/APIs (30)',

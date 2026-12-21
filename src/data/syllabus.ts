@@ -21,6 +21,7 @@ export const SUBJECT_ORDER: SubjectId[] = ['english', 'bangla', 'math', 'gk', 'c
 const PHENOM_ENG = 'resource/iba based/Phenoms-IBA-JS-English.pdf';
 const PHENOM_BAN = 'resource/iba based/Phenoms-IBA-JS-Bangla.pdf';
 const BMA_GK = 'resource/army/bma_gk.pdf';
+const MP3_INTL = 'resource/mp3international.pdf';
 const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
 const BUET_NONDEPT = 'resource/buet based/Buet-Non-Dept-Mcq.pdf';
 const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.pdf';
@@ -380,6 +381,23 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   ],
   gk: [
     {
+      id: 'mp3-international',
+      label: 'MP3 International',
+      banglaLabel: 'জর্জের MP3 আন্তর্জাতিক বিষয়াবলি',
+      description: 'সূচিপত্র অনুযায়ী ৯টি পূর্ণাঙ্গ অধ্যায় (পৃ. ২৩৬–৪৫৩) — ব্যাখ্যাসহ ২,৬৫৮টি যাচাইকৃত MCQ (প্রতিটি অধ্যায়ে ৩০-MCQ সেটসহ)',
+      chapters: [
+        { id: 'gk-mp3-intl-11-culture-literature', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'সংস্কৃতি, শিল্পকলা, স্থাপত্য, বিশ্ব ঐতিহ্য, সাহিত্য ও দর্শন', topics: ['শিল্পকলা', 'স্থাপত্য', 'বিশ্ব ঐতিহ্য', 'সাহিত্য', 'দর্শন'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-12-religion-media-sports', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'ধর্ম, গণমাধ্যম, সামাজিক বিচ্যুতি ও খেলাধুলা', topics: ['বিশ্ব ধর্ম', 'গণমাধ্যম', 'ক্রিকেট', 'ফুটবল', 'অলিম্পিক'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-13-state-govt-constitution', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'রাষ্ট্র, নাগরিকত্ব, সরকার ব্যবস্থা, আইন, সংবিধান ও সংসদ', topics: ['রাষ্ট্রবিজ্ঞান', 'সরকার', 'সংবিধান', 'আইনসভা', 'জাতীয় প্রতীক'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-14-environment-climate', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'আন্তর্জাতিক পরিবেশগত ইস্যু, জলবায়ু সম্মেলন ও পরিবেশ সংস্থা', topics: ['বৈশ্বিক জলবায়ু', 'COP', 'Kyoto Protocol', 'UNEP', 'IUCN'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-15-international-orgs', group: 'সংগঠন, অর্থনীতি, পুরস্কার, মহাবিশ্ব ও বিসিএস', title: 'আন্তর্জাতিক সংগঠনসমূহ (OIC, EU, ASEAN, SAARC, G7/G20, BRICS ও NGO)', topics: ['OIC', 'EU', 'ASEAN', 'SAARC', 'G7/G20', 'BRICS'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-16-economy-banking-trade', group: 'সংগঠন, অর্থনীতি, পুরস্কার, মহাবিশ্ব ও বিসিএস', title: 'অর্থনীতি, ব্যাংক, মুদ্রা, বাণিজ্যিক ব্লক, সম্পদ ও যোগাযোগ', topics: ['ব্যাংক', 'মুদ্রা', 'বাণিজ্যিক ব্লক', 'খনিজ সম্পদ', 'যোগাযোগ'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-17-days-awards', group: 'সংগঠন, অর্থনীতি, পুরস্কার, মহাবিশ্ব ও বিসিএস', title: 'দিবস, বর্ষ-দশক ও আন্তর্জাতিক পুরস্কার (নোবেল, ম্যাগসেসে, বুকার)', topics: ['আন্তর্জাতিক দিবস', 'নোবেল পুরস্কার', 'ম্যাগসেসে', 'বুকার', 'পুলিৎজার'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-18-universe-space', group: 'সংগঠন, অর্থনীতি, পুরস্কার, মহাবিশ্ব ও বিসিএস', title: 'মহাবিশ্ব, সৌরজগৎ, সূর্যগ্রহণ-চন্দ্রগ্রহণ ও মহাকাশ অভিযান', topics: ['সৌরজগৎ', 'গ্রহ-উপগ্রহ', 'সূর্যগ্রহণ', 'মহাকাশ অভিযান'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-19-bcs-preliminary', group: 'সংগঠন, অর্থনীতি, পুরস্কার, মহাবিশ্ব ও বিসিএস', title: 'বিসিএস প্রিলিমিনারি প্রশ্নোত্তর (আন্তর্জাতিক বিষয়াবলি)', topics: ['বিসিএস প্রিলিমিনারি', 'আন্তর্জাতিক বিষয়াবলি'], resources: [MP3_INTL] },
+      ],
+    },
+    {
       id: 'bma-gk',
       label: '95 BMA Special GK Note',
       banglaLabel: 'Set 01–78 (20 MCQs/Set)',
@@ -560,6 +578,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
 };
 
 export const PREVIOUS_PAPER_RESOURCES: { label: string; path: string }[] = [
+  { label: "George's MP3 International Affairs (PDF)", path: MP3_INTL },
   { label: 'BUET Based Non-Dept MCQ (Full PDF)', path: BUET_NONDEPT },
   { label: 'Petrobangla Eminent Publication (Full Job Solution PDF)', path: PETRO_EMINENT },
   { label: '95 BMA Special GK Note (Full PDF)', path: BMA_GK },
