@@ -33,6 +33,7 @@ interface SubjectsViewProps {
   onOpenRevisionSheet: (title: string, subtitle: string, chapters: StudyChapter[]) => void;
   onStartAllSubjectMcq: (subject: SubjectId, chapters: StudyChapter[]) => void;
   onStartChapterMcq: (chapter: StudyChapter) => void;
+  onStartCustomMcqSet: (title: string, chapterIds: string[], onlyQuestionIds: string[]) => void;
   onStartChapterWritten: (chapter: StudyChapter) => void;
   onMarkLearnedDate: (chapterId: string, isoDate: string) => void;
   onOpenStudio: () => void;
@@ -49,6 +50,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   onOpenRevisionSheet,
   onStartAllSubjectMcq,
   onStartChapterMcq,
+  onStartCustomMcqSet,
   onStartChapterWritten,
   onMarkLearnedDate,
   onOpenStudio,
@@ -79,6 +81,40 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
     a.download = `revision-10d-${item.chapter.id}.ics`;
     a.click();
     URL.revokeObjectURL(url);
+  };
+
+  const renderSetsOf30 = (chapter: StudyChapter) => {
+    const isPrevBank =
+      chapter.partId === 'petrobangla-prev' || chapter.partId === 'buet-nondept-prev';
+    if (!isPrevBank || chapter.mcqs.length <= 30) return null;
+    const setSize = 30;
+    const setCount = Math.ceil(chapter.mcqs.length / setSize);
+    return (
+      <div className="mt-3 pl-7 flex flex-wrap items-center gap-1.5">
+        <span className="text-[11px] font-medium text-slate-400 mr-1">30-MCQ Sets:</span>
+        {Array.from({ length: setCount }, (_, i) => {
+          const startIdx = i * setSize;
+          const endIdx = Math.min(startIdx + setSize, chapter.mcqs.length);
+          const sliceIds = chapter.mcqs.slice(startIdx, endIdx).map((q) => q.id);
+          const setLabel = `Set ${String(i + 1).padStart(2, '0')}`;
+          return (
+            <button
+              key={setLabel}
+              onClick={() =>
+                onStartCustomMcqSet(
+                  `${chapter.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                  [chapter.id],
+                  sliceIds
+                )
+              }
+              className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-800 transition cursor-pointer"
+            >
+              {setLabel} ({startIdx + 1}–{endIdx})
+            </button>
+          );
+        })}
+      </div>
+    );
   };
 
   // DEDICATED EXAM-BANK HUBS (Petrobangla Prev & BUET Based Non-Dept Prev — Subject-Wise View)
@@ -205,17 +241,18 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       onClick={() => onOpenRevisionSheet(chapter.title, chapter.subtitle, [chapter])}
                       className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
                     >
-                      No-MCQ
+                      Read All (No-MCQ)
                     </button>
                     <button
                       onClick={() => onStartChapterMcq(chapter)}
                       className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
                     >
                       <Play className="h-3.5 w-3.5" />
-                      MCQ ({chapter.mcqs.length})
+                      All MCQ ({chapter.mcqs.length})
                     </button>
                   </div>
                 </div>
+                {renderSetsOf30(chapter)}
               </div>
             );
           })}
@@ -902,6 +939,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                           )}
                         </div>
                       </div>
+                      {renderSetsOf30(chapter)}
 
                       {editingDateId === chapter.id && (
                         <div className="mt-3 ml-7 flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs">

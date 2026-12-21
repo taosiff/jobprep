@@ -569,6 +569,15 @@ export const App: React.FC = () => {
                 });
                 setActiveTab('mcq');
               }}
+              onStartCustomMcqSet={(title, chapterIds, onlyQuestionIds) => {
+                setMcqPreset({
+                  mode: 'mcq',
+                  title,
+                  chapterIds,
+                  onlyQuestionIds,
+                });
+                setActiveTab('mcq');
+              }}
               onStartChapterWritten={(ch) => {
                 setWrittenChapterFilter(ch.id);
                 setActiveTab('written');
