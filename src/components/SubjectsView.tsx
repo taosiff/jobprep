@@ -503,6 +503,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               const partChapters = partBuilt.map((s) => s.chapter);
               const partMcqs = partChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
               const partCards = partChapters.reduce((sum, c) => sum + c.flashcards.length, 0);
+              const isSliced30 =
+                (part.id === 'petrobangla-prev' || part.id === 'buet-nondept-prev') &&
+                partChapters.length === 1 &&
+                partMcqs > 30;
+              const displaySetCount = isSliced30 ? Math.ceil(partMcqs / 30) : partChapters.length;
               const overdueCount = partBuilt.filter((s) => s.status === 'OVERDUE').length;
               const groups = Array.from(
                 new Set(part.chapters.map((c) => c.group).filter(Boolean) as string[])
@@ -532,7 +537,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-lg bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-800">
                         <BookMarked className="h-3.5 w-3.5" />
-                        {partChapters.length} {partChapters.length === 1 ? 'Set' : 'Sets'} • {partMcqs} MCQs
+                        {displaySetCount} {displaySetCount === 1 ? 'Set' : 'Sets'} • {partMcqs} MCQs
                       </span>
                       {overdueCount > 0 ? (
                         <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
@@ -739,6 +744,98 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       </div>
 
       {/* Grouped Chapter List */}
+      {(activePart.id === 'petrobangla-prev' || activePart.id === 'buet-nondept-prev') &&
+      partBuiltChapters.length === 1 &&
+      partBuiltChapters[0].mcqs.length > 30 ? (
+        (() => {
+          const ch = partBuiltChapters[0];
+          const setSize = 30;
+          const setCount = Math.ceil(ch.mcqs.length / setSize);
+          return (
+            <section className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2.5">
+                  <h2 className="text-sm font-semibold text-slate-800">
+                    Practice Sets (30 MCQs per Set)
+                  </h2>
+                  <span className="text-xs text-slate-400">
+                    {setCount} sets • {ch.mcqs.length} MCQs total
+                  </span>
+                </div>
+                <button
+                  onClick={() => onOpenChapterReader(ch)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                >
+                  <BookOpen className="h-3 w-3 text-slate-500" />
+                  Study Overview &amp; Flashcards ({ch.flashcards.length})
+                </button>
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white divide-y divide-slate-100">
+                {Array.from({ length: setCount }, (_, i) => {
+                  const startIdx = i * setSize;
+                  const endIdx = Math.min(startIdx + setSize, ch.mcqs.length);
+                  const sliceMcqs = ch.mcqs.slice(startIdx, endIdx);
+                  const sliceIds = sliceMcqs.map((m) => m.id);
+                  const setLabel = `Set ${String(i + 1).padStart(2, '0')}`;
+                  const virtualSliceChapter: StudyChapter = {
+                    ...ch,
+                    title: `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                    mcqs: sliceMcqs,
+                  };
+                  return (
+                    <div
+                      key={setLabel}
+                      className="flex flex-col gap-3 px-5 py-3.5 sm:flex-row sm:items-center sm:justify-between transition hover:bg-slate-50/70"
+                    >
+                      <div className="flex items-center gap-3 min-w-0">
+                        <span className="text-xs font-mono text-slate-400 w-5">
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        <div>
+                          <p className="text-sm font-semibold text-slate-900">
+                            {setLabel} (Questions {startIdx + 1}–{endIdx})
+                          </p>
+                          <p className="text-xs text-slate-500">
+                            {sliceMcqs.length} MCQs • {activePart.label}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="pl-8 sm:pl-0 flex items-center gap-2 shrink-0">
+                        <button
+                          onClick={() =>
+                            onOpenRevisionSheet(
+                              `${activePart.label} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                              'Direct Q&A and explanations (No MCQ)',
+                              [virtualSliceChapter]
+                            )
+                          }
+                          className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                        >
+                          Read (No-MCQ)
+                        </button>
+                        <button
+                          onClick={() =>
+                            onStartCustomMcqSet(
+                              `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                              [ch.id],
+                              sliceIds
+                            )
+                          }
+                          className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
+                        >
+                          <Play className="h-3.5 w-3.5" />
+                          MCQ ({sliceMcqs.length})
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })()
+      ) : (
       <div className="space-y-8">
         {visibleGroups.map((groupLabel) => {
           const groupSlots = activePart.chapters.filter(
@@ -975,6 +1072,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           );
         })}
       </div>
+      )}
     </div>
   );
 };
