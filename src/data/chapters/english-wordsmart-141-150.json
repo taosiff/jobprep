@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-141-150",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 15: Words 141–150 (Capitalism → Caustic)",
+  "subtitle": "Set 15 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 15 (Words 141–150)",
+  "summaryPoints": [
+    "141. Capitalism (noun) — An economic system in which businesses, fac- [Free Market Engine]",
+    "142. Capitulate (verb) — To surrender formally or give up resistance, es- [White Flag Surrender]",
+    "143. Capricious (adj.) — Prone to sudden, unpredictable changes of [Wild Mood Swings]",
+    "144. Caricature (noun / verb) — A comic drawing, description, or imitation [Exaggerated Sketch]",
+    "145. Castigate (verb) — To criticize, scold, or reprimand someone [Harsh Roast Mode]",
+    "146. Catalyst (noun) — A person, event, or substance that triggers or dramatically speeds up a major change, reaction, or breakthrough— often without getting used up itself [Game-Changer Spark]",
+    "147. Categorical (adj.) — Absolute, unconditional, and completely [Zero Exceptions]",
+    "148. Catharsis (noun) — Word Smart 1 vocabulary word #148 [Pure Emotional Relief]",
+    "149. Catholic (adj.) — Universal, broad-minded, and all-inclusive— [Universal & Broad]",
+    "150. Caustic (adj.) — Literally able to burn or corrode tissue like [Savage Acid Wit]"
+  ],
+  "quickFormulasOrRules": [
+    "Capitalism (Free Market Engine) vs Capitulate (White Flag Surrender)",
+    "Capricious (Wild Mood Swings) vs Caricature (Exaggerated Sketch)",
+    "Catharsis (Pure Emotional Relief) vs Caustic (Savage Acid Wit)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws15-141",
+      "front": "Capitalism (noun)",
+      "back": "An economic system in which businesses, fac-",
+      "mnemonic": "Free Market Engine — Latin \"CAPUT\" (head/wealth)",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-142",
+      "front": "Capitulate (verb)",
+      "back": "To surrender formally or give up resistance, es-",
+      "mnemonic": "White Flag Surrender — Latin \"CAPITULUM\" (head-",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-143",
+      "front": "Capricious (adj.)",
+      "back": "Prone to sudden, unpredictable changes of",
+      "mnemonic": "Wild Mood Swings — Italian \"CAPRICCIO\" (sudden jump like a goat's leap) →Mood leaping around like a wild goat! Picture a forecast flipping \"MOOD: SUN →STORM\" with \"Pizza! No, sushi! No!\" under \"RANDOM MOOD SWINGS!\"",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-144",
+      "front": "Caricature (noun / verb)",
+      "back": "A comic drawing, description, or imitation",
+      "mnemonic": "Exaggerated Sketch — Italian \"CARICARE\" (to load-",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-145",
+      "front": "Castigate (verb)",
+      "back": "To criticize, scold, or reprimand someone",
+      "mnemonic": "Harsh Roast Mode — Latin \"CASTUS\" (pure) +",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-146",
+      "front": "Catalyst (noun)",
+      "back": "A person, event, or substance that triggers or dramatically speeds up a major change, reaction, or breakthrough— often without getting used up itself.",
+      "mnemonic": "Game-Changer Spark — ",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-147",
+      "front": "Categorical (adj.)",
+      "back": "Absolute, unconditional, and completely",
+      "mnemonic": "Zero Exceptions — Think \"put it in ONE clear CATE-",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-148",
+      "front": "Catharsis (noun)",
+      "back": "Word Smart 1 vocabulary word #148.",
+      "mnemonic": "Pure Emotional Relief — From Greek katharsis (purification/-",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-149",
+      "front": "Catholic (adj.)",
+      "back": "Universal, broad-minded, and all-inclusive—",
+      "mnemonic": "Universal & Broad — From Greek katholikos (kata-",
+      "tag": "Word Smart 141–150"
+    },
+    {
+      "id": "fc-ws15-150",
+      "front": "Caustic (adj.)",
+      "back": "Literally able to burn or corrode tissue like",
+      "mnemonic": "Savage Acid Wit — From Greek kaustikos (burning,",
+      "tag": "Word Smart 141–150"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws15-01",
+      "question": "Economists frequently debate how governments should regulate _____ so that market innovation thrives while consumers and workers remain fairly protected.",
+      "options": [
+        "caricature",
+        "catharsis",
+        "catalyst",
+        "capitalism"
+      ],
+      "correctIndex": 3,
+      "explanation": "Capitalism (noun) means An economic system in which businesses, fac-",
+      "mnemonic": "Free Market Engine = Capitalism.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#141)"
+    },
+    {
+      "id": "mcq-ws15-02",
+      "question": "Following weeks of public protests and declining subscriptions, the streaming platform _____ and reversed its unpopular account-sharing fee.",
+      "options": [
+        "caricature",
+        "capitulated",
+        "catalyst",
+        "castigate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Capitulate (verb) means To surrender formally or give up resistance, es-",
+      "mnemonic": "White Flag Surrender = Capitulate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#142)"
+    },
+    {
+      "id": "mcq-ws15-03",
+      "question": "Farmers rely on satellite forecasting models to protect seasonal harvests from increasingly _____ monsoon rainfall patterns.",
+      "options": [
+        "caustic",
+        "catholic",
+        "categorical",
+        "capricious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Capricious (adj.) means Prone to sudden, unpredictable changes of",
+      "mnemonic": "Wild Mood Swings = Capricious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#143)"
+    },
+    {
+      "id": "mcq-ws15-04",
+      "question": "Political columnists often use sharp _____ to spotlight contradictions in public policy without writing a thousand-word essay.",
+      "options": [
+        "caricature",
+        "catalyst",
+        "capitalism",
+        "catharsis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Caricature (noun / verb) means A comic drawing, description, or imitation",
+      "mnemonic": "Exaggerated Sketch = Caricature.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#144)"
+    },
+    {
+      "id": "mcq-ws15-05",
+      "question": "Choose the closest SYNONYM of 'CASTIGATE':",
+      "options": [
+        "Fickle",
+        "Parody",
+        "Unconditional",
+        "Reprimand"
+      ],
+      "correctIndex": 3,
+      "explanation": "Castigate (verb) means to criticize, scold, or reprimand someone. Synonyms: reprimand, scold, rebuke, lambaste.",
+      "mnemonic": "Harsh Roast Mode = Castigate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#145)"
+    },
+    {
+      "id": "mcq-ws15-06",
+      "question": "Affordable solar microgrids have served as a powerful _____ for rural entrepreneurship across remote coastal villages.",
+      "options": [
+        "capitalism",
+        "catharsis",
+        "catalyst",
+        "caricature"
+      ],
+      "correctIndex": 2,
+      "explanation": "Catalyst (noun) means A person, event, or substance that triggers or dramatically speeds up a major change, reaction, or breakthrough— often without getting used up itself.",
+      "mnemonic": "Game-Changer Spark = Catalyst.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 141–150 (#146)"
+    },
+    {
+      "id": "mcq-ws15-07",
+      "question": "Aviation safety protocols enforce a _____ rule that no aircraft may take off until every pre-flight checklist item is verified green.",
+      "options": [
+        "caustic",
+        "categorical",
+        "capricious",
+        "catholic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Categorical (adj.) means Absolute, unconditional, and completely",
+      "mnemonic": "Zero Exceptions = Categorical.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 141–150 (#147)"
+    },
+    {
+      "id": "mcq-ws15-08",
+      "question": "Many musicians say composing songs after heartbreak offers a creative _____ that turns private grief into healing art.",
+      "options": [
+        "caricature",
+        "catharsis",
+        "capitalism",
+        "catalyst"
+      ],
+      "correctIndex": 1,
+      "explanation": "Catharsis (noun) means Word Smart 1 vocabulary word #148.",
+      "mnemonic": "Pure Emotional Relief = Catharsis.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#148)"
+    },
+    {
+      "id": "mcq-ws15-09",
+      "question": "Choose the closest ANTONYM of 'CATHOLIC':",
+      "options": [
+        "Release",
+        "Surrender",
+        "Narrow",
+        "Biting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Catholic (adj.) means universal, broad-minded, and all-inclusive—; its direct antonym is narrow (antonyms: narrow, parochial, provincial, exclusive).",
+      "mnemonic": "Universal & Broad = Catholic (opposite = Narrow).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#149)"
+    },
+    {
+      "id": "mcq-ws15-10",
+      "question": "Lab technicians wear heavy nitrile gloves and goggles whenever handling _____ industrial cleaners that can severely burn bare skin.",
+      "options": [
+        "catholic",
+        "caustic",
+        "categorical",
+        "capricious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Caustic (adj.) means Literally able to burn or corrode tissue like",
+      "mnemonic": "Savage Acid Wit = Caustic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 141–150 (#150)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-841-850",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 85: Words 841–850 (Uncanny → Vigilant)",
+  "subtitle": "Set 85 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 85 (Words 841–850)",
+  "summaryPoints": [
+    "841. Uncanny (adj.) — So astonishingly accurate, eerie, or spot-on [Soulmate-Sync Aura +1450]",
+    "842. Unanimous (adj.) — 100% in complete agreement – every single [Couple-Agreement Aura]",
+    "843. Unprecedented (adj.) — Never seen, felt, or experienced before in his- [Legendary Moment +1400]",
+    "844. Unscrupulous (adj.) — Dishonest, shady, and willing to cheat or cut [Sharp / Principled]",
+    "845. Valiant (adj.) — Heroically brave, noble, and giving a bold, [Chivalrous Aura]",
+    "846. Vanguard (noun) — The bold front line of leaders, innovators, and [Trendsetter Aura +1400]",
+    "847. Veneer (noun) — A thin, shiny outer layer that hides what's [Deep Insight Aura]",
+    "848. Veritable (adj.) — Genuine, authentic, and \"a true / literal\" (used [Classy Emphasis Aura]",
+    "849. Verve (noun) — Sparkling energy, passion, flair, and lively [Electric Charisma +1450]",
+    "850. Vigilant (adj.) — Sharply alert, watchful, and always looking [Protective BF Aura +1400]"
+  ],
+  "quickFormulasOrRules": [
+    "Uncanny (Soulmate-Sync Aura +1450) vs Unanimous (Couple-Agreement Aura)",
+    "Unprecedented (Legendary Moment +1400) vs Unscrupulous (Sharp / Principled)",
+    "Veritable (Classy Emphasis Aura) vs Vigilant (Protective BF Aura +1400)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws85-841",
+      "front": "Uncanny (adj.)",
+      "back": "So astonishingly accurate, eerie, or spot-on",
+      "mnemonic": "Soulmate-Sync Aura +1450 — UN + CANNY (beyond ordinary",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-842",
+      "front": "Unanimous (adj.)",
+      "back": "100% in complete agreement – every single",
+      "mnemonic": "Couple-Agreement Aura — UNI (one) + ANIM (mind/soul)",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-843",
+      "front": "Unprecedented (adj.)",
+      "back": "Never seen, felt, or experienced before in his-",
+      "mnemonic": "Legendary Moment +1400 — UN + PRECEDENT (no earlier",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-844",
+      "front": "Unscrupulous (adj.)",
+      "back": "Dishonest, shady, and willing to cheat or cut",
+      "mnemonic": "Sharp / Principled — UN + SCRUPLES (moral prin-",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-845",
+      "front": "Valiant (adj.)",
+      "back": "Heroically brave, noble, and giving a bold,",
+      "mnemonic": "Chivalrous Aura — VAL (strength/worth, like valor)",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-846",
+      "front": "Vanguard (noun)",
+      "back": "The bold front line of leaders, innovators, and",
+      "mnemonic": "Trendsetter Aura +1400 — AVANT-GARDE →VAN-",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-847",
+      "front": "Veneer (noun)",
+      "back": "A thin, shiny outer layer that hides what's",
+      "mnemonic": "Deep Insight Aura — In woodworking, a veneer is a thin",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-848",
+      "front": "Veritable (adj.)",
+      "back": "Genuine, authentic, and \"a true / literal\" (used",
+      "mnemonic": "Classy Emphasis Aura — VER (truth, like verify) →A true,",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-849",
+      "front": "Verve (noun)",
+      "back": "Sparkling energy, passion, flair, and lively",
+      "mnemonic": "Electric Charisma +1450 — VERVE = VIBE + NERVE →",
+      "tag": "Word Smart 841–850"
+    },
+    {
+      "id": "fc-ws85-850",
+      "front": "Vigilant (adj.)",
+      "back": "Sharply alert, watchful, and always looking",
+      "mnemonic": "Protective BF Aura +1400 — VIGIL (staying awake on watch)",
+      "tag": "Word Smart 841–850"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws85-01",
+      "question": "You have an _____ ability to know I'm stressed before I even say a word.",
+      "options": [
+        "vigilant",
+        "valiant",
+        "unscrupulous",
+        "uncanny"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uncanny (adj.) means So astonishingly accurate, eerie, or spot-on",
+      "mnemonic": "Soulmate-Sync Aura +1450 = Uncanny.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#841)"
+    },
+    {
+      "id": "mcq-ws85-02",
+      "question": "Sushi for dinner and a late-night drive after? Motion passed – _____ decision!",
+      "options": [
+        "vigilant",
+        "unanimous",
+        "unprecedented",
+        "veritable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unanimous (adj.) means 100% in complete agreement – every single",
+      "mnemonic": "Couple-Agreement Aura = Unanimous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#842)"
+    },
+    {
+      "id": "mcq-ws85-03",
+      "question": "You got ready ten minutes early today? That is genuinely _____!",
+      "options": [
+        "unprecedented",
+        "unanimous",
+        "valiant",
+        "vigilant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unprecedented (adj.) means Never seen, felt, or experienced before in his-",
+      "mnemonic": "Legendary Moment +1400 = Unprecedented.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#843)"
+    },
+    {
+      "id": "mcq-ws85-04",
+      "question": "Hiding the Uno Draw-4 cards under your pillow? Deeply _____ gameplay!",
+      "options": [
+        "vigilant",
+        "unscrupulous",
+        "veritable",
+        "valiant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unscrupulous (adj.) means Dishonest, shady, and willing to cheat or cut",
+      "mnemonic": "Sharp / Principled = Unscrupulous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#844)"
+    },
+    {
+      "id": "mcq-ws85-05",
+      "question": "Choose the closest SYNONYM of 'VALIANT':",
+      "options": [
+        "Eerie",
+        "Forefront",
+        "Brave",
+        "United"
+      ],
+      "correctIndex": 2,
+      "explanation": "Valiant (adj.) means heroically brave, noble, and giving a bold,. Synonyms: brave, courageous, gallant | Antonym: cowardly, timid.",
+      "mnemonic": "Chivalrous Aura = Valiant.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#845)"
+    },
+    {
+      "id": "mcq-ws85-06",
+      "question": "Your fashion sense is always in the _____ – everyone copies your outfits two months later!",
+      "options": [
+        "vanguard",
+        "verve",
+        "veneer",
+        "unscrupulous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vanguard (noun) means The bold front line of leaders, innovators, and",
+      "mnemonic": "Trendsetter Aura +1400 = Vanguard.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 841–850 (#846)"
+    },
+    {
+      "id": "mcq-ws85-07",
+      "question": "With you, I never have to put on a tough _____ – I can just be completely real.",
+      "options": [
+        "vanguard",
+        "verve",
+        "vigilant",
+        "veneer"
+      ],
+      "correctIndex": 3,
+      "explanation": "Veneer (noun) means A thin, shiny outer layer that hides what's",
+      "mnemonic": "Deep Insight Aura = Veneer.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 841–850 (#847)"
+    },
+    {
+      "id": "mcq-ws85-08",
+      "question": "Your mom laid out a _____ royal feast for dinner – I'm never leaving!",
+      "options": [
+        "valiant",
+        "veritable",
+        "unanimous",
+        "unprecedented"
+      ],
+      "correctIndex": 1,
+      "explanation": "Veritable (adj.) means Genuine, authentic, and \"a true / literal\" (used",
+      "mnemonic": "Classy Emphasis Aura = Veritable.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#848)"
+    },
+    {
+      "id": "mcq-ws85-09",
+      "question": "I fell for your _____ – you bring life and color into every single room.",
+      "options": [
+        "vanguard",
+        "valiant",
+        "verve",
+        "veneer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Verve (noun) means Sparkling energy, passion, flair, and lively",
+      "mnemonic": "Electric Charisma +1450 = Verve.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#849)"
+    },
+    {
+      "id": "mcq-ws85-10",
+      "question": "Text me when you get home – I'm staying _____ until I know you're safe inside.",
+      "options": [
+        "vigilant",
+        "uncanny",
+        "unanimous",
+        "valiant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vigilant (adj.) means Sharply alert, watchful, and always looking",
+      "mnemonic": "Protective BF Aura +1400 = Vigilant.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 841–850 (#850)"
+    }
+  ],
+  "written": []
+}

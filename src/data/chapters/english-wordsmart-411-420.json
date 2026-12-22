@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-411-420",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 42: Words 411–420 (Impugn → Incongruous)",
+  "subtitle": "Set 42 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 42 (Words 411–420)",
+  "summaryPoints": [
+    "411. Impugn (verb) — To attack, question, or cast doubt on some- [Sharp Defender]",
+    "412. Inane (adj.) — Silly, empty-headed, and totally pointless – [Dry-Wit Word]",
+    "413. Inaugurate (verb) — To officially kick off, launch, or mark the [Milestone Aura]",
+    "414. Incandescent (adj.) — 1) Glowing brightly with brilliant warm light [Glowing Romance +1450]",
+    "415. Incantation (noun) — A magical chant, rhythmic spell, or repeated [Magical / Playful]",
+    "416. Incense (verb) — Verb (in-SENS): To make someone furi- [Fiery / Dramatic]",
+    "417. Incessant (adj.) — Nonstop, endless, and continuing without a [Expressive Everyday +1]",
+    "418. Incipient (adj.) — Just beginning to form or show up – in its [Smart / Perceptive]",
+    "419. Incisive (adj.) — Laser-sharp, clear, perceptive, and cutting [Razor-Sharp Intellect]",
+    "420. Incongruous (adj.) — Hilariously out of place, mismatched, or clash- [Witty Observer +1300]"
+  ],
+  "quickFormulasOrRules": [
+    "Impugn (Sharp Defender) vs Inane (Dry-Wit Word)",
+    "Inaugurate (Milestone Aura) vs Incandescent (Glowing Romance +1450)",
+    "Incipient (Smart / Perceptive) vs Incongruous (Witty Observer +1300)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws42-411",
+      "front": "Impugn (verb)",
+      "back": "To attack, question, or cast doubt on some-",
+      "mnemonic": "Sharp Defender — IM + PUGN (fight/punch, like",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-412",
+      "front": "Inane (adj.)",
+      "back": "Silly, empty-headed, and totally pointless –",
+      "mnemonic": "Dry-Wit Word — INANE ≈INSANE-ly pointless",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-413",
+      "front": "Inaugurate (verb)",
+      "back": "To officially kick off, launch, or mark the",
+      "mnemonic": "Milestone Aura — Think of a grand inauguration",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-414",
+      "front": "Incandescent (adj.)",
+      "back": "1) Glowing brightly with brilliant warm light.",
+      "mnemonic": "Glowing Romance +1450 — IN + CANDLE (glowing) →Shin-",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-415",
+      "front": "Incantation (noun)",
+      "back": "A magical chant, rhythmic spell, or repeated",
+      "mnemonic": "Magical / Playful — IN + CHANT-ATION →Chanting",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-416",
+      "front": "Incense (verb)",
+      "back": "Verb (in-SENS): To make someone furi-",
+      "mnemonic": "Fiery / Dramatic — IN + CENSE (burn/fire) →Firing",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-417",
+      "front": "Incessant (adj.)",
+      "back": "Nonstop, endless, and continuing without a",
+      "mnemonic": "Expressive Everyday +1 — IN (not) + CEASE (stop) →Never",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-418",
+      "front": "Incipient (adj.)",
+      "back": "Just beginning to form or show up – in its",
+      "mnemonic": "Smart / Perceptive — INCIPIENT ≈INCEPTION (be-",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-419",
+      "front": "Incisive (adj.)",
+      "back": "Laser-sharp, clear, perceptive, and cutting",
+      "mnemonic": "Razor-Sharp Intellect — INCISION (surgeon's clean cut)",
+      "tag": "Word Smart 411–420"
+    },
+    {
+      "id": "fc-ws42-420",
+      "front": "Incongruous (adj.)",
+      "back": "Hilariously out of place, mismatched, or clash-",
+      "mnemonic": "Witty Observer +1300 — IN (not) + CONGRUENT",
+      "tag": "Word Smart 411–420"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws42-01",
+      "question": "Are you seriously trying to _____ my legendary navigation skills just because we missed ONE turn?",
+      "options": [
+        "inane",
+        "incense",
+        "inaugurate",
+        "impugn"
+      ],
+      "correctIndex": 3,
+      "explanation": "Impugn (verb) means To attack, question, or cast doubt on some-",
+      "mnemonic": "Sharp Defender = Impugn.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#411)"
+    },
+    {
+      "id": "mcq-ws42-02",
+      "question": "Even our most _____ 2 AM conversations about whether cereal is a soup somehow make my night.",
+      "options": [
+        "incisive",
+        "incandescent",
+        "incongruous",
+        "inane"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inane (adj.) means Silly, empty-headed, and totally pointless –",
+      "mnemonic": "Dry-Wit Word = Inane.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#412)"
+    },
+    {
+      "id": "mcq-ws42-03",
+      "question": "Let's _____ the start of winter properly with hot street-side tea and a long drive!",
+      "options": [
+        "inaugurate",
+        "incense",
+        "impugn",
+        "incipient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inaugurate (verb) means To officially kick off, launch, or mark the",
+      "mnemonic": "Milestone Aura = Inaugurate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#413)"
+    },
+    {
+      "id": "mcq-ws42-04",
+      "question": "When you talk about the things you love, your whole face turns _____.",
+      "options": [
+        "incongruous",
+        "incisive",
+        "incandescent",
+        "incessant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Incandescent (adj.) means 1) Glowing brightly with brilliant warm light.",
+      "mnemonic": "Glowing Romance +1450 = Incandescent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#414)"
+    },
+    {
+      "id": "mcq-ws42-05",
+      "question": "Choose the closest SYNONYM of 'INCANTATION':",
+      "options": [
+        "Nonstop",
+        "Infuriate",
+        "Silly",
+        "Spell"
+      ],
+      "correctIndex": 3,
+      "explanation": "Incantation (noun) means a magical chant, rhythmic spell, or repeated. Synonyms: spell, chant, charm.",
+      "mnemonic": "Magical / Playful = Incantation.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#415)"
+    },
+    {
+      "id": "mcq-ws42-06",
+      "question": "It genuinely _____ me when people talk down to you – you deserve nothing but respect.",
+      "options": [
+        "impugn",
+        "inaugurate",
+        "incenses",
+        "incongruous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Incense (verb) means Verb (in-SENS): To make someone furi-",
+      "mnemonic": "Fiery / Dramatic = Incense.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 411–420 (#416)"
+    },
+    {
+      "id": "mcq-ws42-07",
+      "question": "Despite the _____ rain all afternoon, I'm still picking you up – bring an umbrella!",
+      "options": [
+        "incessant",
+        "incongruous",
+        "incandescent",
+        "incisive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Incessant (adj.) means Nonstop, endless, and continuing without a",
+      "mnemonic": "Expressive Everyday +1 = Incessant.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 411–420 (#417)"
+    },
+    {
+      "id": "mcq-ws42-08",
+      "question": "I can hear an _____ cold in your voice – ginger tea and rest tonight, no excuses!",
+      "options": [
+        "incisive",
+        "incessant",
+        "incipient",
+        "incandescent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Incipient (adj.) means Just beginning to form or show up – in its",
+      "mnemonic": "Smart / Perceptive = Incipient.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#418)"
+    },
+    {
+      "id": "mcq-ws42-09",
+      "question": "That was such an _____ point – you saw the real issue in ten seconds while everyone else was guessing.",
+      "options": [
+        "incessant",
+        "incandescent",
+        "incisive",
+        "inane"
+      ],
+      "correctIndex": 2,
+      "explanation": "Incisive (adj.) means Laser-sharp, clear, perceptive, and cutting",
+      "mnemonic": "Razor-Sharp Intellect = Incisive.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#419)"
+    },
+    {
+      "id": "mcq-ws42-10",
+      "question": "Eating spicy street fuska while dressed up in fancy formal outfits felt delightfully _____!",
+      "options": [
+        "incessant",
+        "incongruous",
+        "incandescent",
+        "inane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Incongruous (adj.) means Hilariously out of place, mismatched, or clash-",
+      "mnemonic": "Witty Observer +1300 = Incongruous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 411–420 (#420)"
+    }
+  ],
+  "written": []
+}

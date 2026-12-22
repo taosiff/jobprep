@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-391-400",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 40: Words 391–400 (Homily → Ignominy)",
+  "subtitle": "Set 40 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 40 (Words 391–400)",
+  "summaryPoints": [
+    "391. Homily (noun) — A short religious sermon, speech, or moral- [Moral Lesson!]",
+    "392. Homogeneous (adj.) — Uniform throughout [100% All the Same!]",
+    "393. Husbandry (noun) — Careful, thrifty management and stewardship [Smart Care & Stewardship!]",
+    "394. Hyperbole (noun) — A dramatic, obvious exaggeration used for em- [1000X Exaggeration!]",
+    "395. Hypothetical (adj.) — Based on an imagined assumption, theory, or [What If...?]",
+    "396. Iconoclast (noun) — A person who attacks, challenges, or overturns [Shatters The Norm!]",
+    "397. Ideology (noun) — A system of core ideas, values, and beliefs that [Guiding Worldview!]",
+    "398. Idiosyncrasy (noun) — A distinctive, peculiar, or unusual habit, man- [One-Of-A-Kind Quirk!]",
+    "399. Idyllic (adj.) — Charmingly peaceful, picturesque, happy, and [Dream-Date Paradise!]",
+    "400. Ignominy (noun) — Deep public shame, humiliation, dishonor, or [Public Disgrace!]"
+  ],
+  "quickFormulasOrRules": [
+    "Homily (Moral Lesson!) vs Homogeneous (100% All the Same!)",
+    "Husbandry (Smart Care & Stewardship!) vs Hyperbole (1000X Exaggeration!)",
+    "Idiosyncrasy (One-Of-A-Kind Quirk!) vs Ignominy (Public Disgrace!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws40-391",
+      "front": "Homily (noun)",
+      "back": "A short religious sermon, speech, or moral-",
+      "mnemonic": "Moral Lesson! — Greek \"HOMILIA\" (conversation,",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-392",
+      "front": "Homogeneous (adj.)",
+      "back": "Uniform throughout; made up of parts, ele-",
+      "mnemonic": "100% All the Same! — Greek \"HOMOS\" (same) +",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-393",
+      "front": "Husbandry (noun)",
+      "back": "Careful, thrifty management and stewardship",
+      "mnemonic": "Smart Care & Stewardship! — Old English \"HUSBONDA\" (mas-",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-394",
+      "front": "Hyperbole (noun)",
+      "back": "A dramatic, obvious exaggeration used for em-",
+      "mnemonic": "1000X Exaggeration! — Greek \"HYPERBOLE\" (throw-",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-395",
+      "front": "Hypothetical (adj.)",
+      "back": "Based on an imagined assumption, theory, or",
+      "mnemonic": "What If...? — Greek \"HYPOTHESIS\" (foun-",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-396",
+      "front": "Iconoclast (noun)",
+      "back": "A person who attacks, challenges, or overturns",
+      "mnemonic": "Shatters The Norm! — Greek \"EIKON\" (image/idol) +",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-397",
+      "front": "Ideology (noun)",
+      "back": "A system of core ideas, values, and beliefs that",
+      "mnemonic": "Guiding Worldview! — Greek \"IDEA\" (thought/form) +",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-398",
+      "front": "Idiosyncrasy (noun)",
+      "back": "A distinctive, peculiar, or unusual habit, man-",
+      "mnemonic": "One-Of-A-Kind Quirk! — Greek \"IDIOS\" (one's own) +",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-399",
+      "front": "Idyllic (adj.)",
+      "back": "Charmingly peaceful, picturesque, happy, and",
+      "mnemonic": "Dream-Date Paradise! — Greek \"EIDYLLION\" (little",
+      "tag": "Word Smart 391–400"
+    },
+    {
+      "id": "fc-ws40-400",
+      "front": "Ignominy (noun)",
+      "back": "Deep public shame, humiliation, dishonor, or",
+      "mnemonic": "Public Disgrace! — Latin \"IN-\" (not/without) +",
+      "tag": "Word Smart 391–400"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws40-01",
+      "question": "Sunday services frequently close with a brief _____ that connects an ancient verse to everyday kindness and civic duty.",
+      "options": [
+        "hyperbole",
+        "ideology",
+        "homily",
+        "idiosyncrasy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Homily (noun) means A short religious sermon, speech, or moral-",
+      "mnemonic": "Moral Lesson! = Homily.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#391)"
+    },
+    {
+      "id": "mcq-ws40-02",
+      "question": "Dairy factories homogenize milk so fat globules disperse evenly, creating a _____ texture that does not separate in the carton.",
+      "options": [
+        "idiosyncrasy",
+        "homogeneous",
+        "idyllic",
+        "hypothetical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Homogeneous (adj.) means Uniform throughout; made up of parts, ele-",
+      "mnemonic": "100% All the Same! = Homogeneous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#392)"
+    },
+    {
+      "id": "mcq-ws40-03",
+      "question": "Sustainable animal _____ focuses on clean pastures, balanced feed, and humane veterinary care to protect both livestock and soil health.",
+      "options": [
+        "idiosyncrasy",
+        "husbandry",
+        "hyperbole",
+        "ignominy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Husbandry (noun) means Careful, thrifty management and stewardship",
+      "mnemonic": "Smart Care & Stewardship! = Husbandry.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#393)"
+    },
+    {
+      "id": "mcq-ws40-04",
+      "question": "Advertising headlines lean heavily on _____, promising \"life-changing\" shoes or \"instant\" fixes that real products rarely match.",
+      "options": [
+        "ideology",
+        "iconoclast",
+        "hyperbole",
+        "ignominy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hyperbole (noun) means A dramatic, obvious exaggeration used for em-",
+      "mnemonic": "1000X Exaggeration! = Hyperbole.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#394)"
+    },
+    {
+      "id": "mcq-ws40-05",
+      "question": "Choose the closest SYNONYM of 'HYPOTHETICAL':",
+      "options": [
+        "Stewardship",
+        "Disgrace",
+        "Theoretical",
+        "Sermon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hypothetical (adj.) means based on an imagined assumption, theory, or. Synonyms: theoretical, imagined, assumed, speculative.",
+      "mnemonic": "What If...? = Hypothetical.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#395)"
+    },
+    {
+      "id": "mcq-ws40-06",
+      "question": "History remembers Galileo as a scientific _____ whose telescope observations challenged centuries of accepted astronomical dogma.",
+      "options": [
+        "husbandry",
+        "iconoclast",
+        "idiosyncrasy",
+        "hyperbole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iconoclast (noun) means A person who attacks, challenges, or overturns",
+      "mnemonic": "Shatters The Norm! = Iconoclast.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 391–400 (#396)"
+    },
+    {
+      "id": "mcq-ws40-07",
+      "question": "Open-source software grew out of a collaborative _____ arguing that transparent code improves faster when anyone can inspect and contribute.",
+      "options": [
+        "ideology",
+        "idiosyncrasy",
+        "hyperbole",
+        "husbandry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ideology (noun) means A system of core ideas, values, and beliefs that",
+      "mnemonic": "Guiding Worldview! = Ideology.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 391–400 (#397)"
+    },
+    {
+      "id": "mcq-ws40-08",
+      "question": "Every regional dialect carries a beloved _____ in pronunciation or rhythm that immediately tells locals which neighborhood you grew up in.",
+      "options": [
+        "ideology",
+        "hyperbole",
+        "homily",
+        "idiosyncrasy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Idiosyncrasy (noun) means A distinctive, peculiar, or unusual habit, man-",
+      "mnemonic": "One-Of-A-Kind Quirk! = Idiosyncrasy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#398)"
+    },
+    {
+      "id": "mcq-ws40-09",
+      "question": "Choose the closest ANTONYM of 'IDYLLIC':",
+      "options": [
+        "Theoretical",
+        "Chaotic",
+        "Rebel",
+        "Stewardship"
+      ],
+      "correctIndex": 1,
+      "explanation": "Idyllic (adj.) means charmingly peaceful, picturesque, happy, and; its direct antonym is chaotic (antonyms: chaotic, hectic, gritty, miserable).",
+      "mnemonic": "Dream-Date Paradise! = Idyllic (opposite = Chaotic).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#399)"
+    },
+    {
+      "id": "mcq-ws40-10",
+      "question": "After the fabricated test data leaked to reporters, the disgraced executive stepped down in total _____, erasing decades of hard-won credibility.",
+      "options": [
+        "iconoclast",
+        "ignominy",
+        "idiosyncrasy",
+        "homily"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ignominy (noun) means Deep public shame, humiliation, dishonor, or",
+      "mnemonic": "Public Disgrace! = Ignominy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 391–400 (#400)"
+    }
+  ],
+  "written": []
+}

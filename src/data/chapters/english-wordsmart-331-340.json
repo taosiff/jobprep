@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-331-340",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 34: Words 331–340 (Expedite → Fatalist)",
+  "subtitle": "Set 34 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 34 (Words 331–340)",
+  "summaryPoints": [
+    "331. Expedite (verb) — To make an action, process, delivery, or ap- [Turbo Fast-Forward!]",
+    "332. Explicit (adj.) — Stated clearly, openly, and in complete detail, [100% Clear, No Hints!]",
+    "333. Extol (verb) — To praise enthusiastically, publicly, and highly [Praise to the Skies!]",
+    "334. Extraneous (adj.) — Irrelevant, unrelated, or unnecessary to the [Extra Unrelated Fluff!]",
+    "335. Extrapolate (verb) — To estimate, infer, or project a future outcome [Project the Trend Ahead!]",
+    "336. Extricate (verb) — To free or release someone or something from [Free at Last!]",
+    "337. Faction (noun) — A small, organized, often rival group or clique [Team A vs Team B!]",
+    "338. Farcical (adj.) — Absurdly ridiculous, chaotic, and laughably [Total Clown Show!]",
+    "339. Fastidious (adj.) — Extremely careful, picky, and hard to please about tiny details, cleanliness, or accuracy [100% Spotless!]",
+    "340. Fatalist (noun) — A person who believes all events are predeter- [It's All Fate!]"
+  ],
+  "quickFormulasOrRules": [
+    "Expedite (Turbo Fast-Forward!) vs Explicit (100% Clear, No Hints!)",
+    "Extol (Praise to the Skies!) vs Extraneous (Extra Unrelated Fluff!)",
+    "Farcical (Total Clown Show!) vs Fatalist (It's All Fate!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws34-331",
+      "front": "Expedite (verb)",
+      "back": "To make an action, process, delivery, or ap-",
+      "mnemonic": "Turbo Fast-Forward! — Latin \"EX-\" (out of) + \"PES/-",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-332",
+      "front": "Explicit (adj.)",
+      "back": "Stated clearly, openly, and in complete detail,",
+      "mnemonic": "100% Clear, No Hints! — Latin \"EX-\" (out) + \"PLICARE\"",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-333",
+      "front": "Extol (verb)",
+      "back": "To praise enthusiastically, publicly, and highly; to celebrate someone or something with glowing admiration.",
+      "mnemonic": "Praise to the Skies! — ",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-334",
+      "front": "Extraneous (adj.)",
+      "back": "Irrelevant, unrelated, or unnecessary to the",
+      "mnemonic": "Extra Unrelated Fluff! — Latin \"EXTRA\" (outside/be-",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-335",
+      "front": "Extrapolate (verb)",
+      "back": "To estimate, infer, or project a future outcome",
+      "mnemonic": "Project the Trend Ahead! — Latin \"EXTRA\" (outside) +",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-336",
+      "front": "Extricate (verb)",
+      "back": "To free or release someone or something from",
+      "mnemonic": "Free at Last! — Latin \"EX-\" (out of) + \"TRI-",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-337",
+      "front": "Faction (noun)",
+      "back": "A small, organized, often rival group or clique",
+      "mnemonic": "Team A vs Team B! — Latin \"FACERE\" (to do/make)",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-338",
+      "front": "Farcical (adj.)",
+      "back": "Absurdly ridiculous, chaotic, and laughably",
+      "mnemonic": "Total Clown Show! — Latin \"FARCERE\" (to stuff) →",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-339",
+      "front": "Fastidious (adj.)",
+      "back": "Extremely careful, picky, and hard to please about tiny details, cleanliness, or accuracy; overly meticulous (noun: fastidiousness).",
+      "mnemonic": "100% Spotless! — ",
+      "tag": "Word Smart 331–340"
+    },
+    {
+      "id": "fc-ws34-340",
+      "front": "Fatalist (noun)",
+      "back": "A person who believes all events are predeter-",
+      "mnemonic": "It's All Fate! — Latin \"FATUM\" (that which is spoken/destiny) →Believes the script is already written! Picture a glowing purple crystal ball boldly reading \"FATE!\"",
+      "tag": "Word Smart 331–340"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws34-01",
+      "question": "Automated barcode scanners and digital customs forms help ports _____ cargo clearance and prevent shipping bottlenecks.",
+      "options": [
+        "extol",
+        "expedite",
+        "extricate",
+        "extrapolate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Expedite (verb) means To make an action, process, delivery, or ap-",
+      "mnemonic": "Turbo Fast-Forward! = Expedite.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#331)"
+    },
+    {
+      "id": "mcq-ws34-02",
+      "question": "Aviation checklists rely on _____, step-by-step phrasing so flight crews never misread critical safety procedures during emergencies.",
+      "options": [
+        "fastidious",
+        "explicit",
+        "extraneous",
+        "farcical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Explicit (adj.) means Stated clearly, openly, and in complete detail,",
+      "mnemonic": "100% Clear, No Hints! = Explicit.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#332)"
+    },
+    {
+      "id": "mcq-ws34-03",
+      "question": "Urban planners frequently _____ the long-term benefits of shaded cycling lanes for reducing both traffic congestion and heat islands.",
+      "options": [
+        "extrapolate",
+        "expedite",
+        "extol",
+        "extricate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Extol (verb) means To praise enthusiastically, publicly, and highly; to celebrate someone or something with glowing admiration.",
+      "mnemonic": "Praise to the Skies! = Extol.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#333)"
+    },
+    {
+      "id": "mcq-ws34-04",
+      "question": "Good user interfaces hide _____ settings behind advanced menus so everyday users see only the controls they actually need.",
+      "options": [
+        "extraneous",
+        "explicit",
+        "farcical",
+        "fastidious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Extraneous (adj.) means Irrelevant, unrelated, or unnecessary to the",
+      "mnemonic": "Extra Unrelated Fluff! = Extraneous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#334)"
+    },
+    {
+      "id": "mcq-ws34-05",
+      "question": "Climate scientists _____ decades of ocean-temperature records to model future coastal sea-level rise and storm intensity.",
+      "options": [
+        "expedite",
+        "extol",
+        "extricate",
+        "extrapolate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Extrapolate (verb) means To estimate, infer, or project a future outcome",
+      "mnemonic": "Project the Trend Ahead! = Extrapolate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#335)"
+    },
+    {
+      "id": "mcq-ws34-06",
+      "question": "Rescue teams worked carefully with hydraulic cutters to _____ the driver trapped inside the overturned delivery van.",
+      "options": [
+        "extrapolate",
+        "extol",
+        "expedite",
+        "extricate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Extricate (verb) means To free or release someone or something from",
+      "mnemonic": "Free at Last! = Extricate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 331–340 (#336)"
+    },
+    {
+      "id": "mcq-ws34-07",
+      "question": "Rival _____ inside the city council stalled the transit bill for months until a compromise funding plan emerged.",
+      "options": [
+        "factions",
+        "farcical",
+        "extricate",
+        "fatalist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Faction (noun) means A small, organized, often rival group or clique",
+      "mnemonic": "Team A vs Team B! = Faction.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 331–340 (#337)"
+    },
+    {
+      "id": "mcq-ws34-08",
+      "question": "Auditors dismissed the company's safety report as _____ after discovering half the inspection dates were copied from last year.",
+      "options": [
+        "explicit",
+        "farcical",
+        "extraneous",
+        "fastidious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Farcical (adj.) means Absurdly ridiculous, chaotic, and laughably",
+      "mnemonic": "Total Clown Show! = Farcical.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#338)"
+    },
+    {
+      "id": "mcq-ws34-09",
+      "question": "Choose the closest ANTONYM of 'FASTIDIOUS':",
+      "options": [
+        "Sloppy",
+        "Irrelevant",
+        "Praise",
+        "Absurd"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fastidious (adj.) means extremely careful, picky, and hard to please about tiny details, cleanliness, or accuracy; its direct antonym is sloppy (antonyms: sloppy, careless, messy, negligent).",
+      "mnemonic": "100% Spotless! = Fastidious (opposite = Sloppy).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#339)"
+    },
+    {
+      "id": "mcq-ws34-10",
+      "question": "A _____ attitude toward cybersecurity—assuming breaches are unavoidable anyway—discourages teams from fixing obvious vulnerabilities.",
+      "options": [
+        "extricate",
+        "extraneous",
+        "fatalist",
+        "faction"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fatalist (noun) means A person who believes all events are predeter-",
+      "mnemonic": "It's All Fate! = Fatalist.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 331–340 (#340)"
+    }
+  ],
+  "written": []
+}

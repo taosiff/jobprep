@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-471-480",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 48: Words 471–480 (Juncture → Latent)",
+  "subtitle": "Set 48 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 48 (Words 471–480)",
+  "summaryPoints": [
+    "471. Juncture (noun) — A critical turning point, crossroads, or exact [Pivotal Moment]",
+    "472. Juxtapose (verb) — To place two contrasting things side by side [Aesthetic / Smart +1400]",
+    "473. Kinetic (adj.) — Bursting with live motion, dynamic energy, [Electric Vibe +1450]",
+    "474. Labyrinth (noun) — A twisting, complex maze of paths (or a super [Cinematic Imagery +1350]",
+    "475. Laconic (adj.) — Using super few words – crisp, brief, cool, and [Cool Minimalist +1400]",
+    "476. Lament (verb) — To express deep sorrow, regret, or playfully [Dramatic / Poetic]",
+    "477. Lampoon (verb) — To roast or mock something hilariously with [Witty Satire]",
+    "478. Languish (verb) — To droop, lose energy, or waste away slowly in [Dramatic Texting]",
+    "479. Largess (noun) — Generous, open-hearted gift-giving or shower- [Generous Aura]",
+    "480. Latent (adj.) — Hidden beneath the surface right now, waiting [Hidden Talent Aura +1300]"
+  ],
+  "quickFormulasOrRules": [
+    "Juncture (Pivotal Moment) vs Juxtapose (Aesthetic / Smart +1400)",
+    "Kinetic (Electric Vibe +1450) vs Labyrinth (Cinematic Imagery +1350)",
+    "Languish (Dramatic Texting) vs Latent (Hidden Talent Aura +1300)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws48-471",
+      "front": "Juncture (noun)",
+      "back": "A critical turning point, crossroads, or exact",
+      "mnemonic": "Pivotal Moment — JUNCTION (where roads meet!)",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-472",
+      "front": "Juxtapose (verb)",
+      "back": "To place two contrasting things side by side",
+      "mnemonic": "Aesthetic / Smart +1400 — JUXTA (next to) + POSE (place)",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-473",
+      "front": "Kinetic (adj.)",
+      "back": "Bursting with live motion, dynamic energy,",
+      "mnemonic": "Electric Vibe +1450 — KINETIC ENERGY (physics",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-474",
+      "front": "Labyrinth (noun)",
+      "back": "A twisting, complex maze of paths (or a super",
+      "mnemonic": "Cinematic Imagery +1350 — Greek myth of the Minotaur's",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-475",
+      "front": "Laconic (adj.)",
+      "back": "Using super few words – crisp, brief, cool, and",
+      "mnemonic": "Cool Minimalist +1400 — Spartans of LACONIA were famous",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-476",
+      "front": "Lament (verb)",
+      "back": "To express deep sorrow, regret, or playfully",
+      "mnemonic": "Dramatic / Poetic — LA-MENT →Feeling a sad mental",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-477",
+      "front": "Lampoon (verb)",
+      "back": "To roast or mock something hilariously with",
+      "mnemonic": "Witty Satire — LAUGH + CARTOON →Turning",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-478",
+      "front": "Languish (verb)",
+      "back": "To droop, lose energy, or waste away slowly in",
+      "mnemonic": "Dramatic Texting — LANGUID (droopy) + WISH →",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-479",
+      "front": "Largess (noun)",
+      "back": "Generous, open-hearted gift-giving or shower-",
+      "mnemonic": "Generous Aura — LARGE + GENEROSITY →Hav-",
+      "tag": "Word Smart 471–480"
+    },
+    {
+      "id": "fc-ws48-480",
+      "front": "Latent (adj.)",
+      "back": "Hidden beneath the surface right now, waiting",
+      "mnemonic": "Hidden Talent Aura +1300 — LATE + ENT →Waiting late to",
+      "tag": "Word Smart 471–480"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws48-01",
+      "question": "At this _____, I think dessert isn't optional – it's a medical necessity.",
+      "options": [
+        "largess",
+        "juncture",
+        "languish",
+        "labyrinth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Juncture (noun) means A critical turning point, crossroads, or exact",
+      "mnemonic": "Pivotal Moment = Juncture.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#471)"
+    },
+    {
+      "id": "mcq-ws48-02",
+      "question": "I love how this rooftop cafe _____ cozy fairy lights with the chaotic city skyline.",
+      "options": [
+        "lament",
+        "lampoon",
+        "juxtaposes",
+        "languish"
+      ],
+      "correctIndex": 2,
+      "explanation": "Juxtapose (verb) means To place two contrasting things side by side",
+      "mnemonic": "Aesthetic / Smart +1400 = Juxtapose.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#472)"
+    },
+    {
+      "id": "mcq-ws48-03",
+      "question": "You bring this _____ energy into every room – the whole vibe wakes up when you arrive.",
+      "options": [
+        "latent",
+        "laconic",
+        "kinetic",
+        "juxtapose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kinetic (adj.) means Bursting with live motion, dynamic energy,",
+      "mnemonic": "Electric Vibe +1450 = Kinetic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#473)"
+    },
+    {
+      "id": "mcq-ws48-04",
+      "question": "Navigating IKEA with you is a _____, yet somehow we always end up with five scented candles!",
+      "options": [
+        "languish",
+        "juncture",
+        "labyrinth",
+        "largess"
+      ],
+      "correctIndex": 2,
+      "explanation": "Labyrinth (noun) means A twisting, complex maze of paths (or a super",
+      "mnemonic": "Cinematic Imagery +1350 = Labyrinth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#474)"
+    },
+    {
+      "id": "mcq-ws48-05",
+      "question": "Choose the closest SYNONYM of 'LACONIC':",
+      "options": [
+        "Generosity",
+        "Droop",
+        "Concise",
+        "Mourn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Laconic (adj.) means using super few words – crisp, brief, cool, and. Synonyms: concise, terse, brief, crisp | Antonym: verbose.",
+      "mnemonic": "Cool Minimalist +1400 = Laconic.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#475)"
+    },
+    {
+      "id": "mcq-ws48-06",
+      "question": "Every Sunday night we _____ how fast the weekend vanished.",
+      "options": [
+        "juxtapose",
+        "languish",
+        "lampoon",
+        "lament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lament (verb) means To express deep sorrow, regret, or playfully",
+      "mnemonic": "Dramatic / Poetic = Lament.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 471–480 (#476)"
+    },
+    {
+      "id": "mcq-ws48-07",
+      "question": "That comedy special brilliantly _____ how couples argue over what to watch on Netflix.",
+      "options": [
+        "lampooned",
+        "languish",
+        "juxtapose",
+        "lament"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lampoon (verb) means To roast or mock something hilariously with",
+      "mnemonic": "Witty Satire = Lampoon.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 471–480 (#477)"
+    },
+    {
+      "id": "mcq-ws48-08",
+      "question": "I'm _____ in this 3-hour lecture – send a cute photo to revive me immediately!",
+      "options": [
+        "languishing",
+        "lampoon",
+        "juxtapose",
+        "lament"
+      ],
+      "correctIndex": 0,
+      "explanation": "Languish (verb) means To droop, lose energy, or waste away slowly in",
+      "mnemonic": "Dramatic Texting = Languish.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#478)"
+    },
+    {
+      "id": "mcq-ws48-09",
+      "question": "Thanks for your _____ with the fries tonight – sharing the crispy ones is true love!",
+      "options": [
+        "labyrinth",
+        "lament",
+        "largess",
+        "juncture"
+      ],
+      "correctIndex": 2,
+      "explanation": "Largess (noun) means Generous, open-hearted gift-giving or shower-",
+      "mnemonic": "Generous Aura = Largess.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#479)"
+    },
+    {
+      "id": "mcq-ws48-10",
+      "question": "You unlocked a _____ romantic poet in me I didn't even know existed!",
+      "options": [
+        "latent",
+        "kinetic",
+        "laconic",
+        "juncture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latent (adj.) means Hidden beneath the surface right now, waiting",
+      "mnemonic": "Hidden Talent Aura +1300 = Latent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 471–480 (#480)"
+    }
+  ],
+  "written": []
+}

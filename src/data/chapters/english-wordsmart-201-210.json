@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-201-210",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 21: Words 201–210 (Consensus → Conventional)",
+  "subtitle": "Set 21 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 21 (Words 201–210)",
+  "summaryPoints": [
+    "201. Consensus (noun) — General or widespread agreement reached by a [All-Hands Yes]",
+    "202. Consonant (adj.) — Harmonious, consistent, and in full agreement [In Perfect Sync]",
+    "203. Construe (verb) — To interpret, analyze, or explain the mean- [Hidden Meaning Decoder]",
+    "204. Consummate (adj.) — Showing supreme skill, mastery, and com- [Flawless Master]",
+    "205. Contentious (adj.) — Causing or likely to cause heated argument [Instant Debate]",
+    "206. Contiguous (adj.) — Sharing a common border or touching directly [Side-by-Side, Zero Gap]",
+    "207. Contingent (adj.) — Dependent on a specific condition, event, or [Depends on Condition]",
+    "208. Contrite (adj.) — Deeply and genuinely sorry for having done [Deeply Remorseful]",
+    "209. Contrived (adj.) — Obviously planned, artificial, or forced rather [Forced & Staged]",
+    "210. Conventional (adj.) — Following traditional, standard, or widely ac- [Classic By-the-Book]"
+  ],
+  "quickFormulasOrRules": [
+    "Consensus (All-Hands Yes) vs Consonant (In Perfect Sync)",
+    "Construe (Hidden Meaning Decoder) vs Consummate (Flawless Master)",
+    "Contrite (Deeply Remorseful) vs Conventional (Classic By-the-Book)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws21-201",
+      "front": "Consensus (noun)",
+      "back": "General or widespread agreement reached by a",
+      "mnemonic": "All-Hands Yes — Latin \"CON-\" (together) + \"SEN-",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-202",
+      "front": "Consonant (adj.)",
+      "back": "Harmonious, consistent, and in full agreement",
+      "mnemonic": "In Perfect Sync — Latin \"CON-\" (together) +",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-203",
+      "front": "Construe (verb)",
+      "back": "To interpret, analyze, or explain the mean-",
+      "mnemonic": "Hidden Meaning Decoder — Latin \"CON-\" (together) +",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-204",
+      "front": "Consummate (adj.)",
+      "back": "Showing supreme skill, mastery, and com-",
+      "mnemonic": "Flawless Master — Latin \"CON-\" (completely) +",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-205",
+      "front": "Contentious (adj.)",
+      "back": "Causing or likely to cause heated argument",
+      "mnemonic": "Instant Debate — Latin \"CON-\" (together/against)",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-206",
+      "front": "Contiguous (adj.)",
+      "back": "Sharing a common border or touching directly",
+      "mnemonic": "Side-by-Side, Zero Gap — From Latin con- (together) +",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-207",
+      "front": "Contingent (adj.)",
+      "back": "Dependent on a specific condition, event, or",
+      "mnemonic": "Depends on Condition — From Latin con- (together) + tan-",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-208",
+      "front": "Contrite (adj.)",
+      "back": "Deeply and genuinely sorry for having done",
+      "mnemonic": "Deeply Remorseful — From Latin conterere (to crush",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-209",
+      "front": "Contrived (adj.)",
+      "back": "Obviously planned, artificial, or forced rather",
+      "mnemonic": "Forced & Staged — From Old French controver (to in-",
+      "tag": "Word Smart 201–210"
+    },
+    {
+      "id": "fc-ws21-210",
+      "front": "Conventional (adj.)",
+      "back": "Following traditional, standard, or widely ac-",
+      "mnemonic": "Classic By-the-Book — From Latin convenire (to come",
+      "tag": "Word Smart 201–210"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws21-01",
+      "question": "There is a strong scientific _____ that early flood-warning sensors and resilient drainage save thousands of lives during monsoon surges.",
+      "options": [
+        "contingent",
+        "consensus",
+        "conventional",
+        "consummate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consensus (noun) means General or widespread agreement reached by a",
+      "mnemonic": "All-Hands Yes = Consensus.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#201)"
+    },
+    {
+      "id": "mcq-ws21-02",
+      "question": "A judge's sentencing must remain strictly _____ with both constitutional precedent and the evidence presented in court.",
+      "options": [
+        "contrite",
+        "contiguous",
+        "contrived",
+        "consonant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Consonant (adj.) means Harmonious, consistent, and in full agreement",
+      "mnemonic": "In Perfect Sync = Consonant.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#202)"
+    },
+    {
+      "id": "mcq-ws21-03",
+      "question": "Courts carefully _____ ambiguous clauses in commercial contracts to reflect the original intent of both signing parties.",
+      "options": [
+        "conventional",
+        "consummate",
+        "construe",
+        "contiguous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Construe (verb) means To interpret, analyze, or explain the mean-",
+      "mnemonic": "Hidden Meaning Decoder = Construe.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#203)"
+    },
+    {
+      "id": "mcq-ws21-04",
+      "question": "A _____ negotiator knows how to listen patiently, lower tensions, and craft terms that protect every stakeholder's core interests.",
+      "options": [
+        "consummate",
+        "conventional",
+        "contrite",
+        "contrived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Consummate (adj.) means Showing supreme skill, mastery, and com-",
+      "mnemonic": "Flawless Master = Consummate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#204)"
+    },
+    {
+      "id": "mcq-ws21-05",
+      "question": "Choose the closest SYNONYM of 'CONTENTIOUS':",
+      "options": [
+        "Masterful",
+        "Harmonious",
+        "Interpret",
+        "Controversial"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contentious (adj.) means causing or likely to cause heated argument. Synonyms: controversial, argumentative, quarrelsome, combative.",
+      "mnemonic": "Instant Debate = Contentious.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#205)"
+    },
+    {
+      "id": "mcq-ws21-06",
+      "question": "The wildlife conservation trust purchased three _____ forest parcels so endangered elephants could migrate safely without crossing highways.",
+      "options": [
+        "conventional",
+        "consonant",
+        "contrite",
+        "contiguous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contiguous (adj.) means Sharing a common border or touching directly",
+      "mnemonic": "Side-by-Side, Zero Gap = Contiguous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 201–210 (#206)"
+    },
+    {
+      "id": "mcq-ws21-07",
+      "question": "The university's merit scholarship remains _____ on students maintaining a 3.5 GPA and completing twenty hours of community service each semester.",
+      "options": [
+        "contrite",
+        "contiguous",
+        "contingent",
+        "conventional"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contingent (adj.) means Dependent on a specific condition, event, or",
+      "mnemonic": "Depends on Condition = Contingent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 201–210 (#207)"
+    },
+    {
+      "id": "mcq-ws21-08",
+      "question": "Following the service outage, the CEO published a _____ letter taking full responsibility and issuing automatic credits to every affected customer.",
+      "options": [
+        "consonant",
+        "consummate",
+        "conventional",
+        "contrite"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contrite (adj.) means Deeply and genuinely sorry for having done",
+      "mnemonic": "Deeply Remorseful = Contrite.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#208)"
+    },
+    {
+      "id": "mcq-ws21-09",
+      "question": "Choose the closest ANTONYM of 'CONTRIVED':",
+      "options": [
+        "Conditional",
+        "Natural",
+        "Traditional",
+        "Controversial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrived (adj.) means obviously planned, artificial, or forced rather; its direct antonym is natural (antonyms: natural, spontaneous, authentic, genuine).",
+      "mnemonic": "Forced & Staged = Contrived (opposite = Natural).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#209)"
+    },
+    {
+      "id": "mcq-ws21-10",
+      "question": "Modern hybrid vehicles cut urban fuel consumption sharply compared with _____ gasoline-only engines.",
+      "options": [
+        "conventional",
+        "contrived",
+        "contingent",
+        "consonant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conventional (adj.) means Following traditional, standard, or widely ac-",
+      "mnemonic": "Classic By-the-Book = Conventional.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 201–210 (#210)"
+    }
+  ],
+  "written": []
+}

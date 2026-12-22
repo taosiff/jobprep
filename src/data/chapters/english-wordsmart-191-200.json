@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-191-200",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 20: Words 191–200 (Concurrent → Consecrate)",
+  "subtitle": "Set 20 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 20 (Words 191–200)",
+  "summaryPoints": [
+    "191. Concurrent (adj.) — Happening, existing, or operating at the ex- [Parallel Rockets]",
+    "192. Condescend (verb) — To talk down to someone with a smug, patron- [High-Horse Talk]",
+    "193. Condone (verb) — To overlook, excuse, or silently accept wrong, [Silent Pass]",
+    "194. Conducive (adj.) — Helping to bring about, encourage, or make a [Perfect Setup]",
+    "195. Confluence (noun) — A flowing or coming together of two or more [River Merge]",
+    "196. Congenial (adj.) — Warm, friendly, pleasant, and effortlessly easy [Instant Good Vibes]",
+    "197. Conjecture (noun / verb) — (n.) An opinion, theory, or guess formed from [Educated Guesswork]",
+    "198. Conjure (verb) — To summon, create, or make appear as if by [Summon Like Magic]",
+    "199. Connoisseur (noun) — An expert with refined, deeply trained taste [Elite Taste Expert]",
+    "200. Consecrate (verb) — To declare or make something sacred, holy, [Make Sacred & Dedicated]"
+  ],
+  "quickFormulasOrRules": [
+    "Concurrent (Parallel Rockets) vs Condescend (High-Horse Talk)",
+    "Condone (Silent Pass) vs Conducive (Perfect Setup)",
+    "Conjure (Summon Like Magic) vs Consecrate (Make Sacred & Dedicated)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws20-191",
+      "front": "Concurrent (adj.)",
+      "back": "Happening, existing, or operating at the ex-",
+      "mnemonic": "Parallel Rockets — Latin \"CON-\" (together) +",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-192",
+      "front": "Condescend (verb)",
+      "back": "To talk down to someone with a smug, patron-",
+      "mnemonic": "High-Horse Talk — Latin \"CON-\" (together) + \"DE-",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-193",
+      "front": "Condone (verb)",
+      "back": "To overlook, excuse, or silently accept wrong,",
+      "mnemonic": "Silent Pass — Latin \"CON-\" (completely) +",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-194",
+      "front": "Conducive (adj.)",
+      "back": "Helping to bring about, encourage, or make a",
+      "mnemonic": "Perfect Setup — Latin \"CON-\" (together) +",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-195",
+      "front": "Confluence (noun)",
+      "back": "A flowing or coming together of two or more",
+      "mnemonic": "River Merge — Latin \"CON-\" (together) +",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-196",
+      "front": "Congenial (adj.)",
+      "back": "Warm, friendly, pleasant, and effortlessly easy",
+      "mnemonic": "Instant Good Vibes — From Latin con- (together) + ge-",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-197",
+      "front": "Conjecture (noun / verb)",
+      "back": "(n.) An opinion, theory, or guess formed from",
+      "mnemonic": "Educated Guesswork — From Latin con- (together) +",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-198",
+      "front": "Conjure (verb)",
+      "back": "To summon, create, or make appear as if by",
+      "mnemonic": "Summon Like Magic — From Latin con- (together) + jurare (to swear an oath—originally calling spirits with a sacred spell). Think \"CONJURE = Magician pulling a rabbit out of thin air!\" Picture a glowing magic wand pulling a cute white rabbit and golden sparkles right out of a magician's top hat!",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-199",
+      "front": "Connoisseur (noun)",
+      "back": "An expert with refined, deeply trained taste",
+      "mnemonic": "Elite Taste Expert — From French connaître (to know",
+      "tag": "Word Smart 191–200"
+    },
+    {
+      "id": "fc-ws20-200",
+      "front": "Consecrate (verb)",
+      "back": "To declare or make something sacred, holy,",
+      "mnemonic": "Make Sacred & Dedicated — From Latin con- (completely) +",
+      "tag": "Word Smart 191–200"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws20-01",
+      "question": "The court sentenced the offender to two _____ five-year prison terms, meaning both sentences will be served at the same time rather than back-to-back.",
+      "options": [
+        "congenial",
+        "conducive",
+        "concurrent",
+        "consecrate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Concurrent (adj.) means Happening, existing, or operating at the ex-",
+      "mnemonic": "Parallel Rockets = Concurrent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#191)"
+    },
+    {
+      "id": "mcq-ws20-02",
+      "question": "Great teachers explain complex scientific principles clearly to beginners without ever seeming to _____ to their students' level of experience.",
+      "options": [
+        "consecrate",
+        "condone",
+        "condescend",
+        "conjure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Condescend (verb) means To talk down to someone with a smug, patron-",
+      "mnemonic": "High-Horse Talk = Condescend.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#192)"
+    },
+    {
+      "id": "mcq-ws20-03",
+      "question": "The university's updated academic integrity charter makes clear that faculty will neither ignore nor _____ plagiarism in any form.",
+      "options": [
+        "condone",
+        "consecrate",
+        "condescend",
+        "conjure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Condone (verb) means To overlook, excuse, or silently accept wrong,",
+      "mnemonic": "Silent Pass = Condone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#193)"
+    },
+    {
+      "id": "mcq-ws20-04",
+      "question": "Regular morning exercise, balanced hydration, and consistent sleep schedules are strongly _____ to sharper memory and long-term cardiovascular health.",
+      "options": [
+        "conjecture",
+        "concurrent",
+        "congenial",
+        "conducive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Conducive (adj.) means Helping to bring about, encourage, or make a",
+      "mnemonic": "Perfect Setup = Conducive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#194)"
+    },
+    {
+      "id": "mcq-ws20-05",
+      "question": "Choose the closest SYNONYM of 'CONFLUENCE':",
+      "options": [
+        "Summon",
+        "Sanctify",
+        "Convergence",
+        "Speculation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Confluence (noun) means a flowing or coming together of two or more. Synonyms: convergence, junction, merging, meeting.",
+      "mnemonic": "River Merge = Confluence.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#195)"
+    },
+    {
+      "id": "mcq-ws20-06",
+      "question": "A _____ neighborhood bookstore where the owner remembers every regular's favorite genre quickly becomes a community anchor.",
+      "options": [
+        "conducive",
+        "consecrate",
+        "congenial",
+        "concurrent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Congenial (adj.) means Warm, friendly, pleasant, and effortlessly easy",
+      "mnemonic": "Instant Good Vibes = Congenial.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 191–200 (#196)"
+    },
+    {
+      "id": "mcq-ws20-07",
+      "question": "In mathematics, a famous _____ can inspire centuries of research until a rigorous proof finally turns it into a theorem.",
+      "options": [
+        "confluence",
+        "conjecture",
+        "connoisseur",
+        "congenial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conjecture (noun / verb) means (n.) An opinion, theory, or guess formed from",
+      "mnemonic": "Educated Guesswork = Conjecture.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 191–200 (#197)"
+    },
+    {
+      "id": "mcq-ws20-08",
+      "question": "Skilled novelists need only three crisp sensory details to _____ an entire bustling harbor in the reader's imagination.",
+      "options": [
+        "consecrate",
+        "condescend",
+        "conjure",
+        "condone"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conjure (verb) means To summon, create, or make appear as if by",
+      "mnemonic": "Summon Like Magic = Conjure.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#198)"
+    },
+    {
+      "id": "mcq-ws20-09",
+      "question": "Choose the closest ANTONYM of 'CONNOISSEUR':",
+      "options": [
+        "Patronize",
+        "Speculation",
+        "Amateur",
+        "Sanctify"
+      ],
+      "correctIndex": 2,
+      "explanation": "Connoisseur (noun) means an expert with refined, deeply trained taste; its direct antonym is amateur (antonyms: amateur, novice, philistine, beginner).",
+      "mnemonic": "Elite Taste Expert = Connoisseur (opposite = Amateur).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#199)"
+    },
+    {
+      "id": "mcq-ws20-10",
+      "question": "In his famous Gettysburg Address, Abraham Lincoln declared that the bravery of the fallen soldiers had already _____ the battlefield far beyond any human speech.",
+      "options": [
+        "condone",
+        "condescend",
+        "conjure",
+        "consecrated"
+      ],
+      "correctIndex": 3,
+      "explanation": "Consecrate (verb) means To declare or make something sacred, holy,",
+      "mnemonic": "Make Sacred & Dedicated = Consecrate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 191–200 (#200)"
+    }
+  ],
+  "written": []
+}

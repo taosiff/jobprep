@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-491-500",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 50: Words 491–500 (Luminous → Manifest)",
+  "subtitle": "Set 50 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 50 (Words 491–500)",
+  "summaryPoints": [
+    "491. Luminous (adj.) — Glowing with warm light, radiant, and bright [Radiant Romantic Aura]",
+    "492. Machination (noun) — A sneaky, elaborate behind-the-scenes scheme [Thriller / Playful Plot]",
+    "493. Magnanimous (adj.) — Generous in spirit, big-hearted, and gracefully [Big-Hearted Gentleman]",
+    "494. Magnate (Business & Mood Pair) — Magnate (n.): A super powerful, rich business [Smart Fluency]",
+    "495. Malaise (Business & Mood Pair) — Magnate (n.): A super powerful, rich business [Smart Fluency]",
+    "496. Malfeasance (Law & Playful Pair) — Malfeasance (n.): Official wrongdoing or [Witty & Sharp]",
+    "497. Malinger (Law & Playful Pair) — Malfeasance (n.): Official wrongdoing or [Witty & Sharp]",
+    "498. Malleable (adj.) — Easily shaped, adaptable, and flexible (like [Flexible / Adaptable +]",
+    "499. Mandate (noun) — An official order, command, or strong permis- [Executive / Playful Rule]",
+    "500. Manifest (adj.) — 1) (adj.) Completely clear and obvious to see [Modern Trend + Classic]"
+  ],
+  "quickFormulasOrRules": [
+    "Luminous (Radiant Romantic Aura) vs Machination (Thriller / Playful Plot)",
+    "Magnanimous (Big-Hearted Gentleman) vs Magnate (Smart Fluency)",
+    "Malleable (Flexible / Adaptable +) vs Manifest (Modern Trend + Classic)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws50-491",
+      "front": "Luminous (adj.)",
+      "back": "Glowing with warm light, radiant, and bright",
+      "mnemonic": "Radiant Romantic Aura — LUM = LIGHT (like illuminate and",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-492",
+      "front": "Machination (noun)",
+      "back": "A sneaky, elaborate behind-the-scenes scheme",
+      "mnemonic": "Thriller / Playful Plot — MACHINE + NATION →Plotting",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-493",
+      "front": "Magnanimous (adj.)",
+      "back": "Generous in spirit, big-hearted, and gracefully",
+      "mnemonic": "Big-Hearted Gentleman — MAGNA (big) + ANIM (soul/-",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-494",
+      "front": "Magnate (Business & Mood Pair)",
+      "back": "Magnate (n.): A super powerful, rich business",
+      "mnemonic": "Smart Fluency — MAGNA (big) tycoon! MAL (bad)",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-495",
+      "front": "Malaise (Business & Mood Pair)",
+      "back": "Magnate (n.): A super powerful, rich business",
+      "mnemonic": "Smart Fluency — MAGNA (big) tycoon! MAL (bad)",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-496",
+      "front": "Malfeasance (Law & Playful Pair)",
+      "back": "Malfeasance (n.): Official wrongdoing or",
+      "mnemonic": "Witty & Sharp — MAL (bad) + FEAS (do) = wrong-",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-497",
+      "front": "Malinger (Law & Playful Pair)",
+      "back": "Malfeasance (n.): Official wrongdoing or",
+      "mnemonic": "Witty & Sharp — MAL (bad) + FEAS (do) = wrong-",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-498",
+      "front": "Malleable (adj.)",
+      "back": "Easily shaped, adaptable, and flexible (like",
+      "mnemonic": "Flexible / Adaptable + — MALLET (hammer) →Metal that",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-499",
+      "front": "Mandate (noun)",
+      "back": "An official order, command, or strong permis-",
+      "mnemonic": "Executive / Playful Rule — MAN + DATE →Literally an official",
+      "tag": "Word Smart 491–500"
+    },
+    {
+      "id": "fc-ws50-500",
+      "front": "Manifest (adj.)",
+      "back": "1) (adj.) Completely clear and obvious to see.",
+      "mnemonic": "Modern Trend + Classic — Already huge in modern culture (\"man-",
+      "tag": "Word Smart 491–500"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws50-01",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "malleable",
+        "luminous",
+        "magnanimous",
+        "manifest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luminous (adj.) means Glowing with warm light, radiant, and bright",
+      "mnemonic": "Radiant Romantic Aura = Luminous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#491)"
+    },
+    {
+      "id": "mcq-ws50-02",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "mandate",
+        "magnanimous",
+        "malinger",
+        "machination"
+      ],
+      "correctIndex": 3,
+      "explanation": "Machination (noun) means A sneaky, elaborate behind-the-scenes scheme",
+      "mnemonic": "Thriller / Playful Plot = Machination.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#492)"
+    },
+    {
+      "id": "mcq-ws50-03",
+      "question": "Since I'm feeling _____ today, I'll let you have the last piece of garlic bread!",
+      "options": [
+        "manifest",
+        "malleable",
+        "magnanimous",
+        "luminous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Magnanimous (adj.) means Generous in spirit, big-hearted, and gracefully",
+      "mnemonic": "Big-Hearted Gentleman = Magnanimous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#493)"
+    },
+    {
+      "id": "mcq-ws50-04",
+      "question": "Watch out – my girlfriend is basically a future tech _____!",
+      "options": [
+        "magnate",
+        "malaise",
+        "malinger",
+        "magnanimous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Magnate (Business & Mood Pair) means Magnate (n.): A super powerful, rich business",
+      "mnemonic": "Smart Fluency = Magnate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#494)"
+    },
+    {
+      "id": "mcq-ws50-05",
+      "question": "Let's go for a sunset drive to shake off this rainy-week _____.",
+      "options": [
+        "malleable",
+        "magnate",
+        "luminous",
+        "malaise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Malaise (Business & Mood Pair) means Magnate (n.): A super powerful, rich business",
+      "mnemonic": "Smart Fluency = Malaise.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#495)"
+    },
+    {
+      "id": "mcq-ws50-06",
+      "question": "The audit uncovered serious financial _____.",
+      "options": [
+        "malinger",
+        "malfeasance",
+        "mandate",
+        "magnanimous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malfeasance (Law & Playful Pair) means Malfeasance (n.): Official wrongdoing or",
+      "mnemonic": "Witty & Sharp = Malfeasance.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 491–500 (#496)"
+    },
+    {
+      "id": "mcq-ws50-07",
+      "question": "Fake-coughing on Monday morning? Classic _____, babe!",
+      "options": [
+        "malfeasance",
+        "machination",
+        "malleable",
+        "malingering"
+      ],
+      "correctIndex": 3,
+      "explanation": "Malinger (Law & Playful Pair) means Malfeasance (n.): Official wrongdoing or",
+      "mnemonic": "Witty & Sharp = Malinger.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 491–500 (#497)"
+    },
+    {
+      "id": "mcq-ws50-08",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "malleable",
+        "manifest",
+        "luminous",
+        "magnanimous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Malleable (adj.) means Easily shaped, adaptable, and flexible (like",
+      "mnemonic": "Flexible / Adaptable + = Malleable.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#498)"
+    },
+    {
+      "id": "mcq-ws50-09",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 6",
+      "options": [
+        "machination",
+        "mandate",
+        "manifest",
+        "malfeasance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mandate (noun) means An official order, command, or strong permis-",
+      "mnemonic": "Executive / Playful Rule = Mandate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#499)"
+    },
+    {
+      "id": "mcq-ws50-10",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 7",
+      "options": [
+        "magnanimous",
+        "luminous",
+        "manifest",
+        "malleable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Manifest (adj.) means 1) (adj.) Completely clear and obvious to see.",
+      "mnemonic": "Modern Trend + Classic = Manifest.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 491–500 (#500)"
+    }
+  ],
+  "written": []
+}

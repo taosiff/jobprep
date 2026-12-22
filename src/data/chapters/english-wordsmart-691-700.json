@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-691-700",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 70: Words 691–700 (Resolute → Ruminate)",
+  "subtitle": "Set 70 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 70 (Words 691–700)",
+  "summaryPoints": [
+    "691. Resolute (adj.) — Rock-solid, fiercely determined, and unwaver- [Loyal Rock Aura +1450]",
+    "692. Respite (noun) — A peaceful, much-needed pause or breather [Safe-Haven Aura +1450]",
+    "693. Reticent (adj.) — Quiet, reserved, and reluctant to open up or [Mysterious / Shy Aura]",
+    "694. Revere (verb) — To deeply admire, respect, and honor someone [Deep Admiration +1450]",
+    "695. Rhetoric (noun) — 1) The art of persuasive, eloquent speaking or [Smooth-Talker Aura +1350]",
+    "696. Rigorous (adj.) — Super strict, thorough, intense, and demand- [Disciplined / High-Sta]",
+    "697. Robust (adj.) — Strong, healthy, lively, and full of rich flavor [Vibrant & Strong +1350]",
+    "698. Rogue (noun) — 1) A charming, mischievous rascal! [Playful Rebel Aura]",
+    "699. Rudimentary (adj.) — Super basic, beginner-level, or bare-minimum [Humble / Funny Aura]",
+    "700. Ruminate (verb) — To think deeply, slowly, and thoughtfully over [Deep Thinker Aura +1400]"
+  ],
+  "quickFormulasOrRules": [
+    "Resolute (Loyal Rock Aura +1450) vs Respite (Safe-Haven Aura +1450)",
+    "Reticent (Mysterious / Shy Aura) vs Revere (Deep Admiration +1450)",
+    "Rogue (Playful Rebel Aura) vs Ruminate (Deep Thinker Aura +1400)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws70-691",
+      "front": "Resolute (adj.)",
+      "back": "Rock-solid, fiercely determined, and unwaver-",
+      "mnemonic": "Loyal Rock Aura +1450 — RESOLUTE ≈RESOLUTION →",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-692",
+      "front": "Respite (noun)",
+      "back": "A peaceful, much-needed pause or breather",
+      "mnemonic": "Safe-Haven Aura +1450 — RESPITE ≈REST-BIT →Taking a",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-693",
+      "front": "Reticent (adj.)",
+      "back": "Quiet, reserved, and reluctant to open up or",
+      "mnemonic": "Mysterious / Shy Aura — RE-TI-CENT ≈SILENT →Keep-",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-694",
+      "front": "Revere (verb)",
+      "back": "To deeply admire, respect, and honor someone",
+      "mnemonic": "Deep Admiration +1450 — REVERE ≈REVERENCE →",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-695",
+      "front": "Rhetoric (noun)",
+      "back": "1) The art of persuasive, eloquent speaking or",
+      "mnemonic": "Smooth-Talker Aura +1350 — Think rhetorical question – crafted",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-696",
+      "front": "Rigorous (adj.)",
+      "back": "Super strict, thorough, intense, and demand-",
+      "mnemonic": "Disciplined / High-Sta — RIGOR ≈RIGID →A strict, dis-",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-697",
+      "front": "Robust (adj.)",
+      "back": "Strong, healthy, lively, and full of rich flavor",
+      "mnemonic": "Vibrant & Strong +1350 — ROBUST ≈ROBOT-STRONG",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-698",
+      "front": "Rogue (noun)",
+      "back": "1) A charming, mischievous rascal!",
+      "mnemonic": "Playful Rebel Aura — GO ROGUE →Breaking away from",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-699",
+      "front": "Rudimentary (adj.)",
+      "back": "Super basic, beginner-level, or bare-minimum",
+      "mnemonic": "Humble / Funny Aura — RUDIMENTARY ≈ELEMEN-",
+      "tag": "Word Smart 691–700"
+    },
+    {
+      "id": "fc-ws70-700",
+      "front": "Ruminate (verb)",
+      "back": "To think deeply, slowly, and thoughtfully over",
+      "mnemonic": "Deep Thinker Aura +1400 — Cows ruminate by chewing food",
+      "tag": "Word Smart 691–700"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws70-01",
+      "question": "No matter how busy life gets, I'm _____ about always making time for us.",
+      "options": [
+        "resolute",
+        "robust",
+        "rudimentary",
+        "reticent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resolute (adj.) means Rock-solid, fiercely determined, and unwaver-",
+      "mnemonic": "Loyal Rock Aura +1450 = Resolute.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#691)"
+    },
+    {
+      "id": "mcq-ws70-02",
+      "question": "Talking to you at the end of a long day is my favorite _____ from the world.",
+      "options": [
+        "rhetoric",
+        "respite",
+        "rigorous",
+        "rogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Respite (noun) means A peaceful, much-needed pause or breather",
+      "mnemonic": "Safe-Haven Aura +1450 = Respite.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#692)"
+    },
+    {
+      "id": "mcq-ws70-03",
+      "question": "I'm usually pretty _____ around new people, so it's crazy how easily I open up to you.",
+      "options": [
+        "reticent",
+        "rigorous",
+        "robust",
+        "resolute"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reticent (adj.) means Quiet, reserved, and reluctant to open up or",
+      "mnemonic": "Mysterious / Shy Aura = Reticent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#693)"
+    },
+    {
+      "id": "mcq-ws70-04",
+      "question": "I don't just love you – I genuinely _____ your kindness and the way you treat people.",
+      "options": [
+        "revere",
+        "robust",
+        "ruminate",
+        "rhetoric"
+      ],
+      "correctIndex": 0,
+      "explanation": "Revere (verb) means To deeply admire, respect, and honor someone",
+      "mnemonic": "Deep Admiration +1450 = Revere.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#694)"
+    },
+    {
+      "id": "mcq-ws70-05",
+      "question": "Choose the closest SYNONYM of 'RHETORIC':",
+      "options": [
+        "Break",
+        "Eloquence",
+        "Reserved",
+        "Basic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rhetoric (noun) means 1) the art of persuasive, eloquent speaking or. Synonyms: eloquence, persuasion, oratory, plain truth.",
+      "mnemonic": "Smooth-Talker Aura +1350 = Rhetoric.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#695)"
+    },
+    {
+      "id": "mcq-ws70-06",
+      "question": "Choosing a movie together requires a _____ 45-minute debate before we just rewatch The Office.",
+      "options": [
+        "resolute",
+        "rigorous",
+        "rudimentary",
+        "reticent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rigorous (adj.) means Super strict, thorough, intense, and demand-",
+      "mnemonic": "Disciplined / High-Sta = Rigorous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 691–700 (#696)"
+    },
+    {
+      "id": "mcq-ws70-07",
+      "question": "This place makes the most _____ espresso in town – one sip and you're awake!",
+      "options": [
+        "rudimentary",
+        "robust",
+        "rigorous",
+        "resolute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Robust (adj.) means Strong, healthy, lively, and full of rich flavor",
+      "mnemonic": "Vibrant & Strong +1350 = Robust.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 691–700 (#697)"
+    },
+    {
+      "id": "mcq-ws70-08",
+      "question": "Forget the dinner reservation – let's go _____ and grab street tacos by the lake!",
+      "options": [
+        "revere",
+        "rhetoric",
+        "rogue",
+        "respite"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rogue (noun) means 1) A charming, mischievous rascal!",
+      "mnemonic": "Playful Rebel Aura = Rogue.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#698)"
+    },
+    {
+      "id": "mcq-ws70-09",
+      "question": "My cooking skills are pretty _____, so you're either getting gourmet pasta or toast!",
+      "options": [
+        "robust",
+        "reticent",
+        "rudimentary",
+        "rigorous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rudimentary (adj.) means Super basic, beginner-level, or bare-minimum",
+      "mnemonic": "Humble / Funny Aura = Rudimentary.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#699)"
+    },
+    {
+      "id": "mcq-ws70-10",
+      "question": "Stop _____ over that tiny awkward moment – literally nobody noticed except you!",
+      "options": [
+        "reticent",
+        "ruminating",
+        "revere",
+        "respite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ruminate (verb) means To think deeply, slowly, and thoughtfully over",
+      "mnemonic": "Deep Thinker Aura +1400 = Ruminate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 691–700 (#700)"
+    }
+  ],
+  "written": []
+}

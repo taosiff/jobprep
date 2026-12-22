@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-291-300",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 30: Words 291–300 (Egocentric → Encroach)",
+  "subtitle": "Set 30 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 30 (Words 291–300)",
+  "summaryPoints": [
+    "291. Egocentric (adj.) — Thinking only of oneself, without regard for [Me First!]",
+    "292. Egregious (adj.) — Outstandingly bad, shocking, or flagrant [Beyond Unacceptable!]",
+    "293. Elicit (verb) — To draw out, evoke, or extract a response, an- [Draws Out a Response!]",
+    "294. Elliptical (adj.) — Having a part or words deliberately omitted, [Words Left Out!]",
+    "295. Elusive (adj.) — Difficult to catch, find, define, pin down, or [Too Fast to Catch!]",
+    "296. Emigrate (verb) — To leave one's own country permanently in [E = Exit Country!]",
+    "297. Eminent (adj.) — Famous, distinguished, and widely respected [Top Respected Icon!]",
+    "298. Empirical (adj.) — Based on real-world observation, measurable [Proven By Real Tests!]",
+    "299. Emulate (verb) — To imitate or strive to match—and often equal [Match The Legend!]",
+    "300. Encroach (verb) — To intrude gradually, unfairly, or unlawfully [Crossed The Line!]"
+  ],
+  "quickFormulasOrRules": [
+    "Egocentric (Me First!) vs Egregious (Beyond Unacceptable!)",
+    "Elicit (Draws Out a Response!) vs Elliptical (Words Left Out!)",
+    "Empirical (Proven By Real Tests!) vs Encroach (Crossed The Line!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws30-291",
+      "front": "Egocentric (adj.)",
+      "back": "Thinking only of oneself, without regard for",
+      "mnemonic": "Me First! — Latin \"EGO\" (I / self) + Greek",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-292",
+      "front": "Egregious (adj.)",
+      "back": "Outstandingly bad, shocking, or flagrant; so",
+      "mnemonic": "Beyond Unacceptable! — Latin \"EX-\" (out of) + \"GREX/-",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-293",
+      "front": "Elicit (verb)",
+      "back": "To draw out, evoke, or extract a response, an-",
+      "mnemonic": "Draws Out a Response! — Latin \"EX-\" (out) + \"LACERE\"",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-294",
+      "front": "Elliptical (adj.)",
+      "back": "Having a part or words deliberately omitted,",
+      "mnemonic": "Words Left Out! — Greek \"ELLEIPEIN\" (to leave",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-295",
+      "front": "Elusive (adj.)",
+      "back": "Difficult to catch, find, define, pin down, or",
+      "mnemonic": "Too Fast to Catch! — Latin \"EX-\" (away) + \"LUD-",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-296",
+      "front": "Emigrate (verb)",
+      "back": "To leave one's own country permanently in",
+      "mnemonic": "E = Exit Country! — Latin \"E-\" (out/exit) + \"MI-",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-297",
+      "front": "Eminent (adj.)",
+      "back": "Famous, distinguished, and widely respected",
+      "mnemonic": "Top Respected Icon! — Latin \"E-\" (out/above) +",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-298",
+      "front": "Empirical (adj.)",
+      "back": "Based on real-world observation, measurable",
+      "mnemonic": "Proven By Real Tests! — Greek \"EMPEIRIA\" (experience",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-299",
+      "front": "Emulate (verb)",
+      "back": "To imitate or strive to match—and often equal",
+      "mnemonic": "Match The Legend! — Latin \"AEMULARI\" (to rival",
+      "tag": "Word Smart 291–300"
+    },
+    {
+      "id": "fc-ws30-300",
+      "front": "Encroach (verb)",
+      "back": "To intrude gradually, unfairly, or unlawfully",
+      "mnemonic": "Crossed The Line! — Old French \"EN-\" (in) + \"CROC\"",
+      "tag": "Word Smart 291–300"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws30-01",
+      "question": "Effective team leaders avoid _____ decision-making by actively listening to junior engineers and sharing credit publicly.",
+      "options": [
+        "empirical",
+        "egocentric",
+        "elusive",
+        "eminent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Egocentric (adj.) means Thinking only of oneself, without regard for",
+      "mnemonic": "Me First! = Egocentric.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#291)"
+    },
+    {
+      "id": "mcq-ws30-02",
+      "question": "Hardcoding plaintext administrator passwords inside a public GitHub repository is an _____ cybersecurity mistake.",
+      "options": [
+        "egregious",
+        "elliptical",
+        "eminent",
+        "egocentric"
+      ],
+      "correctIndex": 0,
+      "explanation": "Egregious (adj.) means Outstandingly bad, shocking, or flagrant; so",
+      "mnemonic": "Beyond Unacceptable! = Egregious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#292)"
+    },
+    {
+      "id": "mcq-ws30-03",
+      "question": "Skilled journalists phrase open-ended questions carefully to _____ candid, detailed explanations rather than simple yes-or-no replies.",
+      "options": [
+        "emigrate",
+        "elicit",
+        "emulate",
+        "encroach"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elicit (verb) means To draw out, evoke, or extract a response, an-",
+      "mnemonic": "Draws Out a Response! = Elicit.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#293)"
+    },
+    {
+      "id": "mcq-ws30-04",
+      "question": "Planetary orbits follow _____ paths rather than perfect circles, while poetry often relies on elliptical phrasing to evoke mood with fewer words.",
+      "options": [
+        "elusive",
+        "egregious",
+        "egocentric",
+        "elliptical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Elliptical (adj.) means Having a part or words deliberately omitted,",
+      "mnemonic": "Words Left Out! = Elliptical.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#294)"
+    },
+    {
+      "id": "mcq-ws30-05",
+      "question": "Choose the closest SYNONYM of 'ELUSIVE':",
+      "options": [
+        "Cryptic",
+        "Relocate",
+        "Flagrant",
+        "Evasive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Elusive (adj.) means difficult to catch, find, define, pin down, or. Synonyms: evasive, fleeting, slippery, intangible.",
+      "mnemonic": "Too Fast to Catch! = Elusive.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#295)"
+    },
+    {
+      "id": "mcq-ws30-06",
+      "question": "Many families _____ in search of stronger educational opportunities, political stability, or specialized career paths.",
+      "options": [
+        "elicit",
+        "encroach",
+        "emulate",
+        "emigrate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Emigrate (verb) means To leave one's own country permanently in",
+      "mnemonic": "E = Exit Country! = Emigrate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 291–300 (#296)"
+    },
+    {
+      "id": "mcq-ws30-07",
+      "question": "International conferences invite _____ researchers to deliver opening keynotes and set the direction for future standards.",
+      "options": [
+        "egocentric",
+        "empirical",
+        "eminent",
+        "egregious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eminent (adj.) means Famous, distinguished, and widely respected",
+      "mnemonic": "Top Respected Icon! = Eminent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 291–300 (#297)"
+    },
+    {
+      "id": "mcq-ws30-08",
+      "question": "Before approving a new vaccine, regulators demand _____ clinical trial data across thousands of diverse volunteers.",
+      "options": [
+        "empirical",
+        "egocentric",
+        "egregious",
+        "elusive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Empirical (adj.) means Based on real-world observation, measurable",
+      "mnemonic": "Proven By Real Tests! = Empirical.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#298)"
+    },
+    {
+      "id": "mcq-ws30-09",
+      "question": "Choose the closest ANTONYM of 'EMULATE':",
+      "options": [
+        "Self-Centered",
+        "Neglect",
+        "Experimental",
+        "Relocate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emulate (verb) means to imitate or strive to match—and often equal; its direct antonym is neglect (antonyms: neglect, shun, defy, diverge from).",
+      "mnemonic": "Match The Legend! = Emulate (opposite = Neglect).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#299)"
+    },
+    {
+      "id": "mcq-ws30-10",
+      "question": "Urban planners pass strict zoning laws to stop new commercial construction from _____ on protected wetlands and public parks.",
+      "options": [
+        "elicit",
+        "emulate",
+        "emigrate",
+        "encroaching"
+      ],
+      "correctIndex": 3,
+      "explanation": "Encroach (verb) means To intrude gradually, unfairly, or unlawfully",
+      "mnemonic": "Crossed The Line! = Encroach.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 291–300 (#300)"
+    }
+  ],
+  "written": []
+}

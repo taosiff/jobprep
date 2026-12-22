@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-341-350",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 35: Words 341–350 (Fatuous → Flagrant)",
+  "subtitle": "Set 35 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 35 (Words 341–350)",
+  "summaryPoints": [
+    "341. Fatuous (adj.) — Foolish, silly, and empty of intelligence, yet [Cluelessly Silly!]",
+    "342. Fauna (noun) — All of the animal life living naturally in a par- [All the Animals Here!]",
+    "343. Fecund (adj.) — Extremely fertile, lush, and capable of produc- [Overflowing With Life!]",
+    "344. Felicity (noun) — Intense, serene happiness and pure bliss [Pure 10/10 Bliss!]",
+    "345. Fervor (noun) — Intense, blazing passion, enthusiasm, or burn- [On Fire With Passion!]",
+    "346. Fetter (verb / noun) — As a verb, to restrain, restrict, or hold someone [Held Back in Chains!]",
+    "347. Fidelity (noun) — Faithfulness, loyalty, and steadfast devotion [100% Loyal & True!]",
+    "348. Figurative (adj.) — Based on figures of speech, metaphors, or symbols rather than the exact, literal dictionary meaning of words (noun: figure of speech [Symbolic Meaning!]",
+    "349. Finesse (noun / verb) — As a noun, refined skill, delicate grace, and [Smooth Operator!]",
+    "350. Flagrant (adj.) — Shockingly obvious, blatant, and openly outrageous—impossible to miss, hide, or excuse (adverb: flagrantly [Red Card Foul!!]"
+  ],
+  "quickFormulasOrRules": [
+    "Fatuous (Cluelessly Silly!) vs Fauna (All the Animals Here!)",
+    "Fecund (Overflowing With Life!) vs Felicity (Pure 10/10 Bliss!)",
+    "Figurative (Symbolic Meaning!) vs Flagrant (Red Card Foul!!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws35-341",
+      "front": "Fatuous (adj.)",
+      "back": "Foolish, silly, and empty of intelligence, yet",
+      "mnemonic": "Cluelessly Silly! — Latin \"FATUUS\" (foolish, silly,",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-342",
+      "front": "Fauna (noun)",
+      "back": "All of the animal life living naturally in a par-",
+      "mnemonic": "All the Animals Here! — Latin \"FAUNUS\" (Roman forest",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-343",
+      "front": "Fecund (adj.)",
+      "back": "Extremely fertile, lush, and capable of produc-",
+      "mnemonic": "Overflowing With Life! — Latin \"FECUNDUS\" (fruitful,",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-344",
+      "front": "Felicity (noun)",
+      "back": "Intense, serene happiness and pure bliss; also,",
+      "mnemonic": "Pure 10/10 Bliss! — Latin \"FELIX/FELICIS\" (happy,",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-345",
+      "front": "Fervor (noun)",
+      "back": "Intense, blazing passion, enthusiasm, or burn-",
+      "mnemonic": "On Fire With Passion! — Latin \"FERVERE\" (to boil, to",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-346",
+      "front": "Fetter (verb / noun)",
+      "back": "As a verb, to restrain, restrict, or hold someone",
+      "mnemonic": "Held Back in Chains! — Old English \"FETOR\" (shack-",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-347",
+      "front": "Fidelity (noun)",
+      "back": "Faithfulness, loyalty, and steadfast devotion",
+      "mnemonic": "100% Loyal & True! — Latin \"FIDELIS\" (faithful/trustworthy) from \"FIDES\" (faith) →Same root as confide, bona fide, and Wi-Fi (wireless fidelity)! Picture a gleaming golden diamond ring stamped \"100% LOYAL & TRUE!\"",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-348",
+      "front": "Figurative (adj.)",
+      "back": "Based on figures of speech, metaphors, or symbols rather than the exact, literal dictionary meaning of words (noun: figure of speech; opposite: literal).",
+      "mnemonic": "Symbolic Meaning! — ",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-349",
+      "front": "Finesse (noun / verb)",
+      "back": "As a noun, refined skill, delicate grace, and",
+      "mnemonic": "Smooth Operator! — French \"FINESSE\" (delicacy/-",
+      "tag": "Word Smart 341–350"
+    },
+    {
+      "id": "fc-ws35-350",
+      "front": "Flagrant (adj.)",
+      "back": "Shockingly obvious, blatant, and openly outrageous—impossible to miss, hide, or excuse (adverb: flagrantly; noun: flagrancy).",
+      "mnemonic": "Red Card Foul!! — ",
+      "tag": "Word Smart 341–350"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws35-01",
+      "question": "Late-night talk shows often poke fun at _____ celebrity quotes that sound profound for half a second before falling apart.",
+      "options": [
+        "fecund",
+        "figurative",
+        "flagrant",
+        "fatuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fatuous (adj.) means Foolish, silly, and empty of intelligence, yet",
+      "mnemonic": "Cluelessly Silly! = Fatuous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#341)"
+    },
+    {
+      "id": "mcq-ws35-02",
+      "question": "Environmental impact studies catalog native _____ before highways are built so migration corridors can be preserved safely.",
+      "options": [
+        "finesse",
+        "fidelity",
+        "fervor",
+        "fauna"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fauna (noun) means All of the animal life living naturally in a par-",
+      "mnemonic": "All the Animals Here! = Fauna.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#342)"
+    },
+    {
+      "id": "mcq-ws35-03",
+      "question": "River deltas remain some of the most _____ agricultural zones on Earth, feeding 2",
+      "options": [
+        "flagrant",
+        "fecund",
+        "figurative",
+        "fatuous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fecund (adj.) means Extremely fertile, lush, and capable of produc-",
+      "mnemonic": "Overflowing With Life! = Fecund.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#343)"
+    },
+    {
+      "id": "mcq-ws35-04",
+      "question": "Poets and musicians have spent centuries trying to capture the quiet _____ of returning home after a long journey.",
+      "options": [
+        "fauna",
+        "felicity",
+        "finesse",
+        "fidelity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Felicity (noun) means Intense, serene happiness and pure bliss; also,",
+      "mnemonic": "Pure 10/10 Bliss! = Felicity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#344)"
+    },
+    {
+      "id": "mcq-ws35-05",
+      "question": "Choose the closest SYNONYM of 'FERVOR':",
+      "options": [
+        "Wildlife",
+        "Blatant",
+        "Passion",
+        "Fertile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fervor (noun) means intense, blazing passion, enthusiasm, or burn-. Synonyms: passion, zeal, ardor, enthusiasm.",
+      "mnemonic": "On Fire With Passion! = Fervor.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#345)"
+    },
+    {
+      "id": "mcq-ws35-06",
+      "question": "Excessive bureaucracy can _____ small startups, slowing down approvals that should take only a few days.",
+      "options": [
+        "fecund",
+        "fetter",
+        "fatuous",
+        "felicity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fetter (verb / noun) means As a verb, to restrain, restrict, or hold someone",
+      "mnemonic": "Held Back in Chains! = Fetter.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 341–350 (#346)"
+    },
+    {
+      "id": "mcq-ws35-07",
+      "question": "Archivists digitized the fragile cassette recordings with extraordinary _____ so historians could hear every word without static.",
+      "options": [
+        "felicity",
+        "fervor",
+        "fidelity",
+        "finesse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fidelity (noun) means Faithfulness, loyalty, and steadfast devotion",
+      "mnemonic": "100% Loyal & True! = Fidelity.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 341–350 (#347)"
+    },
+    {
+      "id": "mcq-ws35-08",
+      "question": "Skilled journalists blend clear facts with occasional _____ language so dense policy stories stay vivid and memorable.",
+      "options": [
+        "fecund",
+        "flagrant",
+        "fatuous",
+        "figurative"
+      ],
+      "correctIndex": 3,
+      "explanation": "Figurative (adj.) means Based on figures of speech, metaphors, or symbols rather than the exact, literal dictionary meaning of words (noun: figure of speech; opposite: literal).",
+      "mnemonic": "Symbolic Meaning! = Figurative.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#348)"
+    },
+    {
+      "id": "mcq-ws35-09",
+      "question": "Choose the closest ANTONYM of 'FINESSE':",
+      "options": [
+        "Metaphorical",
+        "Wildlife",
+        "Blatant",
+        "Clumsiness"
+      ],
+      "correctIndex": 3,
+      "explanation": "Finesse (noun / verb) means as a noun, refined skill, delicate grace, and; its direct antonym is clumsiness (antonyms: clumsiness, awkwardness, tactlessness, ineptitude).",
+      "mnemonic": "Smooth Operator! = Finesse (opposite = Clumsiness).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#349)"
+    },
+    {
+      "id": "mcq-ws35-10",
+      "question": "Regulators fined the factory heavily for its _____ disregard of wastewater safety limits over three consecutive quarters.",
+      "options": [
+        "fecund",
+        "figurative",
+        "flagrant",
+        "fatuous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Flagrant (adj.) means Shockingly obvious, blatant, and openly outrageous—impossible to miss, hide, or excuse (adverb: flagrantly; noun: flagrancy).",
+      "mnemonic": "Red Card Foul!! = Flagrant.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 341–350 (#350)"
+    }
+  ],
+  "written": []
+}

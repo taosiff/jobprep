@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-631-640",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 64: Words 631–640 (Prevail → Profound)",
+  "subtitle": "Set 64 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 64 (Words 631–640)",
+  "summaryPoints": [
+    "631. Prevail (Victory & Pure Pair +1400) — Prevail (v.): To win out, triumph, or prove [Clean Class Aura]",
+    "632. Pristine (Victory & Pure Pair +1400) — Prevail (v.): To win out, triumph, or prove [Clean Class Aura]",
+    "633. Prodigal (PRO-Triplet +1400) — Prodigal (adj.): Recklessly extravagant or [Genius Aura]",
+    "634. Prodigious (PRO-Triplet +1400) — Prodigal (adj.): Recklessly extravagant or [Genius Aura]",
+    "635. Prodigy (PRO-Triplet +1400) — Prodigal (adj.): Recklessly extravagant or [Genius Aura]",
+    "636. Profane (PRO-Verb) — Profane (adj.): Disrespectful to sacred things, [Sharp & Skilled]",
+    "637. Profess (Adj Trio) — Profane (adj.): Disrespectful to sacred things, [Sharp & Skilled]",
+    "638. Proficient (PRO-Verb) — Profane (adj.): Disrespectful to sacred things, [Sharp & Skilled]",
+    "639. Profligate (adj.) — Wildly wasteful, reckless with money, or living [Wild Spender Alert]",
+    "640. Profound (Deep & Overflowing Pair +1450) — Profound (adj.): Deeply meaningful, intense, [Soulmate Aura]"
+  ],
+  "quickFormulasOrRules": [
+    "Prevail (Clean Class Aura) vs Pristine (Clean Class Aura)",
+    "Prodigal (Genius Aura) vs Prodigious (Genius Aura)",
+    "Proficient (Sharp & Skilled) vs Profound (Soulmate Aura)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws64-631",
+      "front": "Prevail (Victory & Pure Pair +1400)",
+      "back": "Prevail (v.): To win out, triumph, or prove",
+      "mnemonic": "Clean Class Aura — PRE-VAIL = value/victory wins!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-632",
+      "front": "Pristine (Victory & Pure Pair +1400)",
+      "back": "Prevail (v.): To win out, triumph, or prove",
+      "mnemonic": "Clean Class Aura — PRE-VAIL = value/victory wins!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-633",
+      "front": "Prodigal (PRO-Triplet +1400)",
+      "back": "Prodigal (adj.): Recklessly extravagant or",
+      "mnemonic": "Genius Aura — Prodig-AL = spends all money!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-634",
+      "front": "Prodigious (PRO-Triplet +1400)",
+      "back": "Prodigal (adj.): Recklessly extravagant or",
+      "mnemonic": "Genius Aura — Prodig-AL = spends all money!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-635",
+      "front": "Prodigy (PRO-Triplet +1400)",
+      "back": "Prodigal (adj.): Recklessly extravagant or",
+      "mnemonic": "Genius Aura — Prodig-AL = spends all money!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-636",
+      "front": "Profane (PRO-Verb)",
+      "back": "Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled — PROFANE = profanity (cursing)!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-637",
+      "front": "Profess (Adj Trio)",
+      "back": "Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled — PROFANE = profanity (cursing)!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-638",
+      "front": "Proficient (PRO-Verb)",
+      "back": "Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled — PROFANE = profanity (cursing)!",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-639",
+      "front": "Profligate (adj.)",
+      "back": "Wildly wasteful, reckless with money, or living",
+      "mnemonic": "Wild Spender Alert — PRO-FLIGHT →Letting your",
+      "tag": "Word Smart 631–640"
+    },
+    {
+      "id": "fc-ws64-640",
+      "front": "Profound (Deep & Overflowing Pair +1450)",
+      "back": "Profound (adj.): Deeply meaningful, intense,",
+      "mnemonic": "Soulmate Aura — Pro-FOUND = deeply found wisdom!",
+      "tag": "Word Smart 631–640"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws64-01",
+      "question": "Good communication and a little patience always _____ over silly misunderstandings.",
+      "options": [
+        "proficient",
+        "pristine",
+        "profess",
+        "prevail"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prevail (Victory & Pure Pair +1400) means Prevail (v.): To win out, triumph, or prove",
+      "mnemonic": "Clean Class Aura = Prevail.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#631)"
+    },
+    {
+      "id": "mcq-ws64-02",
+      "question": "I actually cleaned my entire car until it was _____ before picking you up!",
+      "options": [
+        "prevail",
+        "pristine",
+        "prodigal",
+        "prodigy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pristine (Victory & Pure Pair +1400) means Prevail (v.): To win out, triumph, or prove",
+      "mnemonic": "Clean Class Aura = Pristine.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#632)"
+    },
+    {
+      "id": "mcq-ws64-03",
+      "question": "I'm normally careful with my budget, except I get a little _____ when spoiling you!",
+      "options": [
+        "proficient",
+        "prodigal",
+        "prodigy",
+        "prodigious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prodigal (PRO-Triplet +1400) means Prodigal (adj.): Recklessly extravagant or",
+      "mnemonic": "Genius Aura = Prodigal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#633)"
+    },
+    {
+      "id": "mcq-ws64-04",
+      "question": "You have a _____ memory for birthdays – honestly, you're a social prodigy!",
+      "options": [
+        "proficient",
+        "prodigy",
+        "profane",
+        "prodigious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prodigious (PRO-Triplet +1400) means Prodigal (adj.): Recklessly extravagant or",
+      "mnemonic": "Genius Aura = Prodigious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#634)"
+    },
+    {
+      "id": "mcq-ws64-05",
+      "question": "Choose the closest SYNONYM of 'PRODIGY':",
+      "options": [
+        "Deep",
+        "Extravagant",
+        "Wasteful / Immense",
+        "Triumph"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prodigy (PRO-Triplet +1400) means prodigal (adj.): recklessly extravagant or. Synonyms: wasteful / immense, huge / wunderkind, genius.",
+      "mnemonic": "Genius Aura = Prodigy.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#635)"
+    },
+    {
+      "id": "mcq-ws64-06",
+      "question": "In an IBA/Bank exam context, which word best expresses \"profane (adj.): disrespectful to sacred things,\"? _____",
+      "options": [
+        "proficient",
+        "profane",
+        "prodigy",
+        "prodigal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profane (PRO-Verb) means Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled = Profane.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 631–640 (#636)"
+    },
+    {
+      "id": "mcq-ws64-07",
+      "question": "I'll happily _____ my love for you in front of the whole cafe.",
+      "options": [
+        "pristine",
+        "profane",
+        "profess",
+        "profligate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Profess (Adj Trio) means Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled = Profess.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 631–640 (#637)"
+    },
+    {
+      "id": "mcq-ws64-08",
+      "question": "After six months of dating you, I'm finally _____ at taking your Instagram photos!",
+      "options": [
+        "prodigious",
+        "proficient",
+        "prodigy",
+        "prodigal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proficient (PRO-Verb) means Profane (adj.): Disrespectful to sacred things,",
+      "mnemonic": "Sharp & Skilled = Proficient.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#638)"
+    },
+    {
+      "id": "mcq-ws64-09",
+      "question": "Ordering four appetizers for two people was gloriously _____ – zero regrets!",
+      "options": [
+        "proficient",
+        "profane",
+        "profligate",
+        "profess"
+      ],
+      "correctIndex": 2,
+      "explanation": "Profligate (adj.) means Wildly wasteful, reckless with money, or living",
+      "mnemonic": "Wild Spender Alert = Profligate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#639)"
+    },
+    {
+      "id": "mcq-ws64-10",
+      "question": "Meeting you had a _____ impact on how happy I feel every single day.",
+      "options": [
+        "profound",
+        "profligate",
+        "profess",
+        "prodigious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Profound (Deep & Overflowing Pair +1450) means Profound (adj.): Deeply meaningful, intense,",
+      "mnemonic": "Soulmate Aura = Profound.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 631–640 (#640)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-671-680",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 68: Words 671–680 (Redolent → Renounce)",
+  "subtitle": "Set 68 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 68 (Words 671–680)",
+  "summaryPoints": [
+    "671. Redolent (adj.) — 1) Filled with a rich, unforgettable scent [Sensory Romance +1400]",
+    "672. Redundant (adj.) — Unnecessarily repeated or extra because it's [Crisp / Witty Aura +1350]",
+    "673. Refute (verb) — To decisively prove a claim or accusation com- [Confident Logic +1350]",
+    "674. Reiterate (verb) — To say or emphasize something again clearly [Reassuring BF Aura +1350]",
+    "675. Relegate (verb) — To downgrade or push someone/something [Witty / Playful Aura]",
+    "676. Relentless (adj.) — Unstoppable, never slowing down, never giving [Unstoppable Aura +1400]",
+    "677. Relinquish (verb) — To willingly let go of, hand over, or give up [Smooth / Generous Aura]",
+    "678. Remonstrate (verb) — To protest, object, or argue earnestly against [Dramatic / Expressive]",
+    "679. Renaissance (noun) — A dazzling rebirth, comeback, or golden-age [Glow-Up Aura +1400]",
+    "680. Renounce (verb) — To formally and completely give up a habit, [Bold / Decisive Aura]"
+  ],
+  "quickFormulasOrRules": [
+    "Redolent (Sensory Romance +1400) vs Redundant (Crisp / Witty Aura +1350)",
+    "Refute (Confident Logic +1350) vs Reiterate (Reassuring BF Aura +1350)",
+    "Remonstrate (Dramatic / Expressive) vs Renounce (Bold / Decisive Aura)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws68-671",
+      "front": "Redolent (adj.)",
+      "back": "1) Filled with a rich, unforgettable scent.",
+      "mnemonic": "Sensory Romance +1400 — RED + ODOR-lent →Overflowing",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-672",
+      "front": "Redundant (adj.)",
+      "back": "Unnecessarily repeated or extra because it's",
+      "mnemonic": "Crisp / Witty Aura +1350 — RE (again) + UND (wave) →",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-673",
+      "front": "Refute (verb)",
+      "back": "To decisively prove a claim or accusation com-",
+      "mnemonic": "Confident Logic +1350 — REFUTE = RE-PROOF →",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-674",
+      "front": "Reiterate (verb)",
+      "back": "To say or emphasize something again clearly",
+      "mnemonic": "Reassuring BF Aura +1350 — RE (again) + ITERATE (repeat)",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-675",
+      "front": "Relegate (verb)",
+      "back": "To downgrade or push someone/something",
+      "mnemonic": "Witty / Playful Aura — RELEGATE in football/soccer",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-676",
+      "front": "Relentless (adj.)",
+      "back": "Unstoppable, never slowing down, never giving",
+      "mnemonic": "Unstoppable Aura +1400 — RELENT (soften/quit) + LESS",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-677",
+      "front": "Relinquish (verb)",
+      "back": "To willingly let go of, hand over, or give up",
+      "mnemonic": "Smooth / Generous Aura — RE + LEAVE →Opening your hand",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-678",
+      "front": "Remonstrate (verb)",
+      "back": "To protest, object, or argue earnestly against",
+      "mnemonic": "Dramatic / Expressive — RE + DEMONSTRATE → Protesting loudly like a street demonstration = remonstrate!",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-679",
+      "front": "Renaissance (noun)",
+      "back": "A dazzling rebirth, comeback, or golden-age",
+      "mnemonic": "Glow-Up Aura +1400 — RE (again) + NAISSANCE",
+      "tag": "Word Smart 671–680"
+    },
+    {
+      "id": "fc-ws68-680",
+      "front": "Renounce (verb)",
+      "back": "To formally and completely give up a habit,",
+      "mnemonic": "Bold / Decisive Aura — RE (back) + ANNOUNCE →",
+      "tag": "Word Smart 671–680"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws68-01",
+      "question": "Your hoodie is still _____ of your vanilla perfume – best pillow ever.",
+      "options": [
+        "refute",
+        "redolent",
+        "redundant",
+        "relentless"
+      ],
+      "correctIndex": 1,
+      "explanation": "Redolent (adj.) means 1) Filled with a rich, unforgettable scent.",
+      "mnemonic": "Sensory Romance +1400 = Redolent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#671)"
+    },
+    {
+      "id": "mcq-ws68-02",
+      "question": "Asking if I miss you is completely _____ – the answer is always yes.",
+      "options": [
+        "redolent",
+        "redundant",
+        "remonstrate",
+        "relentless"
+      ],
+      "correctIndex": 1,
+      "explanation": "Redundant (adj.) means Unnecessarily repeated or extra because it's",
+      "mnemonic": "Crisp / Witty Aura +1350 = Redundant.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#672)"
+    },
+    {
+      "id": "mcq-ws68-03",
+      "question": "I can easily _____ your claim that I'm bad at taking photos – look at your profile pic!",
+      "options": [
+        "refute",
+        "relegate",
+        "relinquish",
+        "renounce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Refute (verb) means To decisively prove a claim or accusation com-",
+      "mnemonic": "Confident Logic +1350 = Refute.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#673)"
+    },
+    {
+      "id": "mcq-ws68-04",
+      "question": "Just to _____ in case you forgot today: you're my favorite person on earth.",
+      "options": [
+        "reiterate",
+        "renounce",
+        "refute",
+        "remonstrate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reiterate (verb) means To say or emphasize something again clearly",
+      "mnemonic": "Reassuring BF Aura +1350 = Reiterate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#674)"
+    },
+    {
+      "id": "mcq-ws68-05",
+      "question": "Choose the closest SYNONYM of 'RELEGATE':",
+      "options": [
+        "Repetitive",
+        "Disprove",
+        "Demote",
+        "Repeat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relegate (verb) means to downgrade or push someone/something. Synonyms: demote, downgrade, banish, consign | Antonym: promote.",
+      "mnemonic": "Witty / Playful Aura = Relegate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#675)"
+    },
+    {
+      "id": "mcq-ws68-06",
+      "question": "I'm _____ when it comes to cheering you up – bad moods don't stand a chance.",
+      "options": [
+        "redundant",
+        "relegate",
+        "relentless",
+        "redolent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relentless (adj.) means Unstoppable, never slowing down, never giving",
+      "mnemonic": "Unstoppable Aura +1400 = Relentless.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 671–680 (#676)"
+    },
+    {
+      "id": "mcq-ws68-07",
+      "question": "I hereby _____ full control of the car aux cord to you for this road trip.",
+      "options": [
+        "relinquish",
+        "relegate",
+        "renounce",
+        "refute"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relinquish (verb) means To willingly let go of, hand over, or give up",
+      "mnemonic": "Smooth / Generous Aura = Relinquish.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 671–680 (#677)"
+    },
+    {
+      "id": "mcq-ws68-08",
+      "question": "I gently _____ when she tried to pay the whole dinner bill behind my back.",
+      "options": [
+        "remonstrated",
+        "reiterate",
+        "refute",
+        "renounce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Remonstrate (verb) means To protest, object, or argue earnestly against",
+      "mnemonic": "Dramatic / Expressive = Remonstrate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#678)"
+    },
+    {
+      "id": "mcq-ws68-09",
+      "question": "Meeting you sparked a total _____ in my life – everything just feels brighter.",
+      "options": [
+        "relegate",
+        "renaissance",
+        "redolent",
+        "redundant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Renaissance (noun) means A dazzling rebirth, comeback, or golden-age",
+      "mnemonic": "Glow-Up Aura +1400 = Renaissance.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#679)"
+    },
+    {
+      "id": "mcq-ws68-10",
+      "question": "I officially _____ my night-owl ways – unless you want to talk till 2 AM.",
+      "options": [
+        "relegate",
+        "remonstrate",
+        "renounce",
+        "relinquish"
+      ],
+      "correctIndex": 2,
+      "explanation": "Renounce (verb) means To formally and completely give up a habit,",
+      "mnemonic": "Bold / Decisive Aura = Renounce.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 671–680 (#680)"
+    }
+  ],
+  "written": []
+}

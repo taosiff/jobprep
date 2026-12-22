@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-351-360",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 36: Words 351–360 (Flaunt → Founder)",
+  "subtitle": "Set 36 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 36 (Words 351–360)",
+  "summaryPoints": [
+    "351. Flaunt (verb) — To display something (wealth, talent, posses- [Show Off Loudly!]",
+    "352. Flora (noun) — The plants, trees, flowers, and vegetation na- [All the Plants There!]",
+    "353. Flout (verb) — To openly disregard, disobey, or mock a rule, [Openly Break the Rules!]",
+    "354. Foible (noun) — A minor weakness, quirk, eccentricity, or [Cute Little Flaw!]",
+    "355. Foment (verb) — To instigate, provoke, or actively stir up un- [Stir Up Trouble!]",
+    "356. Forbear (verb) — To politely or patiently refrain from doing or [Hold Back Calmly!]",
+    "357. Forgo (verb) — To willingly give up, pass on, or do without [Skip It by Choice!]",
+    "358. Forsake (verb) — To abandon, desert, or permanently leave be- [Walk Away Forever!]",
+    "359. Fortuitous (adj.) — Happening purely by chance or accident rather than by plan—and usually turning out surprisingly lucky or fortunate (noun: fortuity) [Lucky Accident!]",
+    "360. Founder (verb) — Verb meaning: to fill with water and sink (of a [Sink or Fail Completely!]"
+  ],
+  "quickFormulasOrRules": [
+    "Flaunt (Show Off Loudly!) vs Flora (All the Plants There!)",
+    "Flout (Openly Break the Rules!) vs Foible (Cute Little Flaw!)",
+    "Forsake (Walk Away Forever!) vs Founder (Sink or Fail Completely!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws36-351",
+      "front": "Flaunt (verb)",
+      "back": "To display something (wealth, talent, posses-",
+      "mnemonic": "Show Off Loudly! — Memory Hook:",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-352",
+      "front": "Flora (noun)",
+      "back": "The plants, trees, flowers, and vegetation na-",
+      "mnemonic": "All the Plants There! — Latin \"FLORA\" (goddess of flow-",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-353",
+      "front": "Flout (verb)",
+      "back": "To openly disregard, disobey, or mock a rule,",
+      "mnemonic": "Openly Break the Rules! — Memory Hook: \"FLOUT\" has",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-354",
+      "front": "Foible (noun)",
+      "back": "A minor weakness, quirk, eccentricity, or",
+      "mnemonic": "Cute Little Flaw! — Old French \"FOIBLE\" (weak/fee-",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-355",
+      "front": "Foment (verb)",
+      "back": "To instigate, provoke, or actively stir up un-",
+      "mnemonic": "Stir Up Trouble! — Latin \"FOMENTUM\" (warm",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-356",
+      "front": "Forbear (verb)",
+      "back": "To politely or patiently refrain from doing or",
+      "mnemonic": "Hold Back Calmly! — Old English \"FOR-\" (away/a-",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-357",
+      "front": "Forgo (verb)",
+      "back": "To willingly give up, pass on, or do without",
+      "mnemonic": "Skip It by Choice! — Old English \"FOR-\" (complete-",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-358",
+      "front": "Forsake (verb)",
+      "back": "To abandon, desert, or permanently leave be-",
+      "mnemonic": "Walk Away Forever! — Old English \"FORSACAN\" (to",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-359",
+      "front": "Fortuitous (adj.)",
+      "back": "Happening purely by chance or accident rather than by plan—and usually turning out surprisingly lucky or fortunate (noun: fortuity).",
+      "mnemonic": "Lucky Accident! — ",
+      "tag": "Word Smart 351–360"
+    },
+    {
+      "id": "fc-ws36-360",
+      "front": "Founder (verb)",
+      "back": "Verb meaning: to fill with water and sink (of a",
+      "mnemonic": "Sink or Fail Completely! — Latin \"FUNDUS\" (bottom) →",
+      "tag": "Word Smart 351–360"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws36-01",
+      "question": "Tech companies love to _____ slim bezels and flashy benchmark charts during keynote launches even when real-world battery life barely changes.",
+      "options": [
+        "flaunt",
+        "flout",
+        "forbear",
+        "foment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Flaunt (verb) means To display something (wealth, talent, posses-",
+      "mnemonic": "Show Off Loudly! = Flaunt.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#351)"
+    },
+    {
+      "id": "mcq-ws36-02",
+      "question": "Botanists catalog high-altitude _____ carefully because warming climates often push fragile alpine plants toward extinction.",
+      "options": [
+        "forgo",
+        "foible",
+        "flora",
+        "forbear"
+      ],
+      "correctIndex": 2,
+      "explanation": "Flora (noun) means The plants, trees, flowers, and vegetation na-",
+      "mnemonic": "All the Plants There! = Flora.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#352)"
+    },
+    {
+      "id": "mcq-ws36-03",
+      "question": "Regulators hit factories with steep fines when they deliberately _____ emissions 2",
+      "options": [
+        "forbear",
+        "forgo",
+        "forsake",
+        "flout"
+      ],
+      "correctIndex": 3,
+      "explanation": "Flout (verb) means To openly disregard, disobey, or mock a rule,",
+      "mnemonic": "Openly Break the Rules! = Flout.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#353)"
+    },
+    {
+      "id": "mcq-ws36-04",
+      "question": "Great novelists give their heroes relatable _____ so readers feel attached to them rather than intimidated by perfection.",
+      "options": [
+        "foibles",
+        "forgo",
+        "flora",
+        "forbear"
+      ],
+      "correctIndex": 0,
+      "explanation": "Foible (noun) means A minor weakness, quirk, eccentricity, or",
+      "mnemonic": "Cute Little Flaw! = Foible.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#354)"
+    },
+    {
+      "id": "mcq-ws36-05",
+      "question": "Automated bot networks frequently amplify sensational headlines online to _____ polarization before major elections.",
+      "options": [
+        "forsake",
+        "founder",
+        "foment",
+        "forbear"
+      ],
+      "correctIndex": 2,
+      "explanation": "Foment (verb) means To instigate, provoke, or actively stir up un-",
+      "mnemonic": "Stir Up Trouble! = Foment.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#355)"
+    },
+    {
+      "id": "mcq-ws36-06",
+      "question": "Experienced mediators often _____ from interrupting frustrated speakers so that both sides feel genuinely heard before solutions are proposed.",
+      "options": [
+        "founder",
+        "flaunt",
+        "forbear",
+        "forgo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Forbear (verb) means To politely or patiently refrain from doing or",
+      "mnemonic": "Hold Back Calmly! = Forbear.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 351–360 (#356)"
+    },
+    {
+      "id": "mcq-ws36-07",
+      "question": "Many startups _____ flashy offices in their first year so they can invest every spare dollar into product reliability and engineering talent.",
+      "options": [
+        "forgo",
+        "founder",
+        "flout",
+        "forbear"
+      ],
+      "correctIndex": 0,
+      "explanation": "Forgo (verb) means To willingly give up, pass on, or do without",
+      "mnemonic": "Skip It by Choice! = Forgo.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 351–360 (#357)"
+    },
+    {
+      "id": "mcq-ws36-08",
+      "question": "After the factory shut down, young workers began to _____ the small valley town in search of steady careers in the capital.",
+      "options": [
+        "forsake",
+        "forbear",
+        "flout",
+        "forgo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Forsake (verb) means To abandon, desert, or permanently leave be-",
+      "mnemonic": "Walk Away Forever! = Forsake.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#358)"
+    },
+    {
+      "id": "mcq-ws36-09",
+      "question": "Choose the closest ANTONYM of 'FORTUITOUS':",
+      "options": [
+        "Refrain",
+        "Planned",
+        "Sink",
+        "Skip"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fortuitous (adj.) means happening purely by chance or accident rather than by plan—and usually turning out surprisingly lucky or fortunate (noun: fortuity); its direct antonym is planned (antonyms: planned, deliberate, intentional, calculated).",
+      "mnemonic": "Lucky Accident! = Fortuitous (opposite = Planned).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#359)"
+    },
+    {
+      "id": "mcq-ws36-10",
+      "question": "Caught in towering Atlantic waves, the overloaded cargo vessel began to take on water and _____ miles from the nearest harbor.",
+      "options": [
+        "forsake",
+        "forgo",
+        "founder",
+        "forbear"
+      ],
+      "correctIndex": 2,
+      "explanation": "Founder (verb) means Verb meaning: to fill with water and sink (of a",
+      "mnemonic": "Sink or Fail Completely! = Founder.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 351–360 (#360)"
+    }
+  ],
+  "written": []
+}

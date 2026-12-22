@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-261-270",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 27: Words 261–270 (Diffident → Disparage)",
+  "subtitle": "Set 27 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 27 (Words 261–270)",
+  "summaryPoints": [
+    "261. Diffident (adj.) — Lacking self-confidence [Shy & Hesitant]",
+    "262. Digress (verb) — To stray or wander away from the main subject [Off-Track Detour]",
+    "263. Dilettante (noun) — A person who cultivates an area of interest— [Casual Dabbler]",
+    "264. Discern (verb) — To perceive, recognize, or distinguish something clearly using sharp sight, careful thought, or good judgment (adjective: discerning [Sharp Insight!]",
+    "265. Discreet (adj.) — Careful and tactful in speech or actions to keep [Secret Is Safe!]",
+    "266. Discrete (adj.) — Word Smart 1 vocabulary word #266 [Separate & Distinct!]",
+    "267. Discriminate (verb) — To clearly recognize the difference between two [Tell Apart Clearly!]",
+    "268. Disdain (noun / verb) — A feeling of haughty, arrogant scorn—treating [Scornful Contempt!]",
+    "269. Disinterested (adj.) — Completely impartial, neutral, and free from [Fair & Unbiased!]",
+    "270. Disparage (verb) — To belittle, criticize, or speak dismissively [Belittle / Put Down!]"
+  ],
+  "quickFormulasOrRules": [
+    "Diffident (Shy & Hesitant) vs Digress (Off-Track Detour)",
+    "Dilettante (Casual Dabbler) vs Discern (Sharp Insight!)",
+    "Disdain (Scornful Contempt!) vs Disparage (Belittle / Put Down!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws27-261",
+      "front": "Diffident (adj.)",
+      "back": "Lacking self-confidence; shy, timid, and hes-",
+      "mnemonic": "Shy & Hesitant — Latin \"DIS-\" (not/away) +",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-262",
+      "front": "Digress (verb)",
+      "back": "To stray or wander away from the main subject",
+      "mnemonic": "Off-Track Detour — Latin \"DI-\" (aside/away) +",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-263",
+      "front": "Dilettante (noun)",
+      "back": "A person who cultivates an area of interest—",
+      "mnemonic": "Casual Dabbler — Italian \"DILETTARE\" (to de-",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-264",
+      "front": "Discern (verb)",
+      "back": "To perceive, recognize, or distinguish something clearly using sharp sight, careful thought, or good judgment (adjective: discerning; noun: discernment).",
+      "mnemonic": "Sharp Insight! — ",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-265",
+      "front": "Discreet (adj.)",
+      "back": "Careful and tactful in speech or actions to keep",
+      "mnemonic": "Secret Is Safe! — Latin \"DISCRETUS\" (separat-",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-266",
+      "front": "Discrete (adj.)",
+      "back": "Word Smart 1 vocabulary word #266.",
+      "mnemonic": "Separate & Distinct! — From Latin discretus (\"separated, set",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-267",
+      "front": "Discriminate (verb)",
+      "back": "To clearly recognize the difference between two",
+      "mnemonic": "Tell Apart Clearly! — From Latin discriminare (\"to di-",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-268",
+      "front": "Disdain (noun / verb)",
+      "back": "A feeling of haughty, arrogant scorn—treating",
+      "mnemonic": "Scornful Contempt! — From Old French desdegner (des-",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-269",
+      "front": "Disinterested (adj.)",
+      "back": "Completely impartial, neutral, and free from",
+      "mnemonic": "Fair & Unbiased! — Think of a \"D-istanced\" judge with",
+      "tag": "Word Smart 261–270"
+    },
+    {
+      "id": "fc-ws27-270",
+      "front": "Disparage (verb)",
+      "back": "To belittle, criticize, or speak dismissively",
+      "mnemonic": "Belittle / Put Down! — From Old French desparagier (\"to",
+      "tag": "Word Smart 261–270"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws27-01",
+      "question": "A _____ newcomer at the gym often sticks to the corner treadmill for weeks before feeling comfortable asking how a machine works.",
+      "options": [
+        "discreet",
+        "discrete",
+        "diffident",
+        "disinterested"
+      ],
+      "correctIndex": 2,
+      "explanation": "Diffident (adj.) means Lacking self-confidence; shy, timid, and hes-",
+      "mnemonic": "Shy & Hesitant = Diffident.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#261)"
+    },
+    {
+      "id": "mcq-ws27-02",
+      "question": "A skilled podcast host lets guests share fun anecdotes without allowing the interview to _____ so far that listeners forget the main topic.",
+      "options": [
+        "digress",
+        "disparage",
+        "discern",
+        "discriminate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Digress (verb) means To stray or wander away from the main subject",
+      "mnemonic": "Off-Track Detour = Digress.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#262)"
+    },
+    {
+      "id": "mcq-ws27-03",
+      "question": "Because modern tools are so accessible, it's easy to be a _____ in photo editing without ever studying real color theory or composition.",
+      "options": [
+        "dilettante",
+        "disinterested",
+        "disparage",
+        "disdain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dilettante (noun) means A person who cultivates an area of interest—",
+      "mnemonic": "Casual Dabbler = Dilettante.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#263)"
+    },
+    {
+      "id": "mcq-ws27-04",
+      "question": "Experienced doctors can often _____ subtle warning signs in a patient's symptoms long before advanced lab results return.",
+      "options": [
+        "disparage",
+        "discriminate",
+        "digress",
+        "discern"
+      ],
+      "correctIndex": 3,
+      "explanation": "Discern (verb) means To perceive, recognize, or distinguish something clearly using sharp sight, careful thought, or good judgment (adjective: discerning; noun: discernment).",
+      "mnemonic": "Sharp Insight! = Discern.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#264)"
+    },
+    {
+      "id": "mcq-ws27-05",
+      "question": "Choose the closest SYNONYM of 'DISCREET':",
+      "options": [
+        "Belittle",
+        "Contempt",
+        "Tactful",
+        "Impartial"
+      ],
+      "correctIndex": 2,
+      "explanation": "Discreet (adj.) means careful and tactful in speech or actions to keep. Synonyms: tactful, cautious, prudent, circumspect.",
+      "mnemonic": "Secret Is Safe! = Discreet.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#265)"
+    },
+    {
+      "id": "mcq-ws27-06",
+      "question": "Modern packet-switched networks slice a single video call into thousands of _____ packets that travel independently and reassemble at your screen.",
+      "options": [
+        "disinterested",
+        "diffident",
+        "discrete",
+        "discreet"
+      ],
+      "correctIndex": 2,
+      "explanation": "Discrete (adj.) means Word Smart 1 vocabulary word #266.",
+      "mnemonic": "Separate & Distinct! = Discrete.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 261–270 (#266)"
+    },
+    {
+      "id": "mcq-ws27-07",
+      "question": "Fair hiring policies prohibit employers from letting personal bias _____ against qualified candidates from any background.",
+      "options": [
+        "discern",
+        "discriminate",
+        "disparage",
+        "digress"
+      ],
+      "correctIndex": 1,
+      "explanation": "Discriminate (verb) means To clearly recognize the difference between two",
+      "mnemonic": "Tell Apart Clearly! = Discriminate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 261–270 (#267)"
+    },
+    {
+      "id": "mcq-ws27-08",
+      "question": "Good leaders listen to frontline feedback respectfully instead of dismissing minor complaints with _____.",
+      "options": [
+        "dilettante",
+        "discern",
+        "digress",
+        "disdain"
+      ],
+      "correctIndex": 3,
+      "explanation": "Disdain (noun / verb) means A feeling of haughty, arrogant scorn—treating",
+      "mnemonic": "Scornful Contempt! = Disdain.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#268)"
+    },
+    {
+      "id": "mcq-ws27-09",
+      "question": "Choose the closest ANTONYM of 'DISINTERESTED':",
+      "options": [
+        "Biased",
+        "Detect",
+        "Ramble",
+        "Belittle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Disinterested (adj.) means completely impartial, neutral, and free from; its direct antonym is biased (antonyms: biased, partial, prejudiced, partisan).",
+      "mnemonic": "Fair & Unbiased! = Disinterested (opposite = Biased).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#269)"
+    },
+    {
+      "id": "mcq-ws27-10",
+      "question": "Experienced mentors challenge flawed assumptions directly without stooping to _____ the character or potential of young learners.",
+      "options": [
+        "disparage",
+        "discriminate",
+        "discern",
+        "digress"
+      ],
+      "correctIndex": 0,
+      "explanation": "Disparage (verb) means To belittle, criticize, or speak dismissively",
+      "mnemonic": "Belittle / Put Down! = Disparage.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 261–270 (#270)"
+    }
+  ],
+  "written": []
+}

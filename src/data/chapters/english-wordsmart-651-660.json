@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-651-660",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 66: Words 651–660 (Provisional → Ramification)",
+  "subtitle": "Set 66 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 66 (Words 651–660)",
+  "summaryPoints": [
+    "651. Provisional (PRO-Location Trio) — Provincial (adj.): Narrow-minded or small- [Close-Up Vibe]",
+    "652. Proximity (PRO-Location Trio) — Provincial (adj.): Narrow-minded or small- [Close-Up Vibe]",
+    "653. Prudent (Wise & Supposed Trio +1400) — Prudent (adj.): Wise, careful, and using [600-Word Milestone!]",
+    "654. Purported (Wise & Supposed Trio +1400) — Prudent (adj.): Wise, careful, and using [600-Word Milestone!]",
+    "655. Putative (Wise & Supposed Trio +1400) — Prudent (adj.): Wise, careful, and using [600-Word Milestone!]",
+    "656. Qualify (verb) — To modify, soften, or add a small condition to a [Precision / Fair Aura]",
+    "657. Qualitative (adj.) — About the quality, depth, or feeling of some- [Deep / Thoughtful Aura]",
+    "658. Querulous (adj.) — Constantly complaining, whiny, or grumpy [Playful / Witty Aura]",
+    "659. Quixotic (adj.) — Wildly romantic, dreamy, and idealistic – [Hopeless Romantic +1400]",
+    "660. Ramification (noun) — A ripple effect, hidden consequence, or unex- [Sharp Strategist +1300]"
+  ],
+  "quickFormulasOrRules": [
+    "Provisional (Close-Up Vibe) vs Proximity (Close-Up Vibe)",
+    "Prudent (600-Word Milestone!) vs Purported (600-Word Milestone!)",
+    "Querulous (Playful / Witty Aura) vs Ramification (Sharp Strategist +1300)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws66-651",
+      "front": "Provisional (PRO-Location Trio)",
+      "back": "Provincial (adj.): Narrow-minded or small-",
+      "mnemonic": "Close-Up Vibe — PROVINCE = small-town mindset!",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-652",
+      "front": "Proximity (PRO-Location Trio)",
+      "back": "Provincial (adj.): Narrow-minded or small-",
+      "mnemonic": "Close-Up Vibe — PROVINCE = small-town mindset!",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-653",
+      "front": "Prudent (Wise & Supposed Trio +1400)",
+      "back": "Prudent (adj.): Wise, careful, and using",
+      "mnemonic": "600-Word Milestone! — PRUDENT = wise & careful! PUR-",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-654",
+      "front": "Purported (Wise & Supposed Trio +1400)",
+      "back": "Prudent (adj.): Wise, careful, and using",
+      "mnemonic": "600-Word Milestone! — PRUDENT = wise & careful! PUR-",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-655",
+      "front": "Putative (Wise & Supposed Trio +1400)",
+      "back": "Prudent (adj.): Wise, careful, and using",
+      "mnemonic": "600-Word Milestone! — PRUDENT = wise & careful! PUR-",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-656",
+      "front": "Qualify (verb)",
+      "back": "To modify, soften, or add a small condition to a",
+      "mnemonic": "Precision / Fair Aura — QUALIFY a claim = add a \"well,",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-657",
+      "front": "Qualitative (adj.)",
+      "back": "About the quality, depth, or feeling of some-",
+      "mnemonic": "Deep / Thoughtful Aura — QUALITative = QUALITY (how",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-658",
+      "front": "Querulous (adj.)",
+      "back": "Constantly complaining, whiny, or grumpy",
+      "mnemonic": "Playful / Witty Aura — QUERULOUS ≈QUARREL-ous",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-659",
+      "front": "Quixotic (adj.)",
+      "back": "Wildly romantic, dreamy, and idealistic –",
+      "mnemonic": "Hopeless Romantic +1400 — Named after Don Quixote, the fa-",
+      "tag": "Word Smart 651–660"
+    },
+    {
+      "id": "fc-ws66-660",
+      "front": "Ramification (noun)",
+      "back": "A ripple effect, hidden consequence, or unex-",
+      "mnemonic": "Sharp Strategist +1300 — RAMUS (Latin = branch) →",
+      "tag": "Word Smart 651–660"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws66-01",
+      "question": "Let's lock in a _____ dinner plan for Saturday – no provincial fast-food excuses!",
+      "options": [
+        "purported",
+        "qualitative",
+        "provisional",
+        "proximity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Provisional (PRO-Location Trio) means Provincial (adj.): Narrow-minded or small-",
+      "mnemonic": "Close-Up Vibe = Provisional.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#651)"
+    },
+    {
+      "id": "mcq-ws66-02",
+      "question": "Honestly, my whole mood improves just being in close _____ to you.",
+      "options": [
+        "prudent",
+        "proximity",
+        "qualify",
+        "provisional"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proximity (PRO-Location Trio) means Provincial (adj.): Narrow-minded or small-",
+      "mnemonic": "Close-Up Vibe = Proximity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#652)"
+    },
+    {
+      "id": "mcq-ws66-03",
+      "question": "Asking you before ordering spicy food was definitely the _____ move!",
+      "options": [
+        "purported",
+        "provisional",
+        "prudent",
+        "putative"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prudent (Wise & Supposed Trio +1400) means Prudent (adj.): Wise, careful, and using",
+      "mnemonic": "600-Word Milestone! = Prudent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#653)"
+    },
+    {
+      "id": "mcq-ws66-04",
+      "question": "We tested the _____ 'best biryani in Dhaka' – its putative #1 status actually held up!",
+      "options": [
+        "purported",
+        "ramification",
+        "putative",
+        "prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Purported (Wise & Supposed Trio +1400) means Prudent (adj.): Wise, careful, and using",
+      "mnemonic": "600-Word Milestone! = Purported.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#654)"
+    },
+    {
+      "id": "mcq-ws66-05",
+      "question": "Choose the closest SYNONYM of 'PUTATIVE':",
+      "options": [
+        "Limit",
+        "Consequence",
+        "Narrowminded / Temporary",
+        "Wise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Putative (Wise & Supposed Trio +1400) means prudent (adj.): wise, careful, and using. Synonyms: wise, sensible / alleged, claimed / supposed, presumed.",
+      "mnemonic": "600-Word Milestone! = Putative.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#655)"
+    },
+    {
+      "id": "mcq-ws66-06",
+      "question": "I said I hate surprises, but let me _____ that – I love surprises from you.",
+      "options": [
+        "qualify",
+        "purported",
+        "proximity",
+        "provisional"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qualify (verb) means To modify, soften, or add a small condition to a",
+      "mnemonic": "Precision / Fair Aura = Qualify.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 651–660 (#656)"
+    },
+    {
+      "id": "mcq-ws66-07",
+      "question": "Our relationship isn't about expensive gifts – it's about the _____ magic of how safe we feel together.",
+      "options": [
+        "ramification",
+        "qualitative",
+        "querulous",
+        "quixotic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qualitative (adj.) means About the quality, depth, or feeling of some-",
+      "mnemonic": "Deep / Thoughtful Aura = Qualitative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 651–660 (#657)"
+    },
+    {
+      "id": "mcq-ws66-08",
+      "question": "I get super _____ when I'm hangry – feed me one samosa and I'm an angel again.",
+      "options": [
+        "prudent",
+        "qualitative",
+        "querulous",
+        "quixotic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Querulous (adj.) means Constantly complaining, whiny, or grumpy",
+      "mnemonic": "Playful / Witty Aura = Querulous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#658)"
+    },
+    {
+      "id": "mcq-ws66-09",
+      "question": "Call me _____, but I still believe in writing actual handwritten love letters.",
+      "options": [
+        "proximity",
+        "quixotic",
+        "qualitative",
+        "querulous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quixotic (adj.) means Wildly romantic, dreamy, and idealistic –",
+      "mnemonic": "Hopeless Romantic +1400 = Quixotic.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#659)"
+    },
+    {
+      "id": "mcq-ws66-10",
+      "question": "Did you consider the _____ of stealing my last French fry?",
+      "options": [
+        "prudent",
+        "quixotic",
+        "ramifications",
+        "provisional"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ramification (noun) means A ripple effect, hidden consequence, or unex-",
+      "mnemonic": "Sharp Strategist +1300 = Ramification.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 651–660 (#660)"
+    }
+  ],
+  "written": []
+}

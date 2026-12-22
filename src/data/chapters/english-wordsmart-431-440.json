@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-431-440",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 44: Words 431–440 (Inert → Innate)",
+  "subtitle": "Set 44 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 44 (Words 431–440)",
+  "summaryPoints": [
+    "431. Inert (adj.) — Completely still, inactive, or unable to move [Lazy Sunday Vibe]",
+    "432. Inexorable (adj.) — Unstoppable, relentless, impossible to stop or [Unstoppable Aura +1400]",
+    "433. Infamous (adj.) — Famous for the WRONG reasons – notorious [Teasing / Storytelling]",
+    "434. Infatuated (adj.) — Completely swept away, intensely smitten, and [Head-Over-Heels +1500]",
+    "435. Infer (verb) — To read between the lines and figure out a [Sharp Listener Aura]",
+    "436. Infinitesimal (adj.) — Unimaginably tiny, microscopic – basically a [Witty Exaggeration]",
+    "437. Ingenuous (adj.) — Sweetly honest, innocent, open, and totally [Pure-Heart Aura +1350]",
+    "438. Inherent (adj.) — Built right into something's core nature – an [Deep Insight Aura]",
+    "439. Injunction (noun) — An official command or court order strictly [Playful Authority]",
+    "440. Innate (adj.) — Born with it! Natural, inborn talent or charm [Natural Charm +1400]"
+  ],
+  "quickFormulasOrRules": [
+    "Inert (Lazy Sunday Vibe) vs Inexorable (Unstoppable Aura +1400)",
+    "Infamous (Teasing / Storytelling) vs Infatuated (Head-Over-Heels +1500)",
+    "Inherent (Deep Insight Aura) vs Innate (Natural Charm +1400)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws44-431",
+      "front": "Inert (adj.)",
+      "back": "Completely still, inactive, or unable to move",
+      "mnemonic": "Lazy Sunday Vibe — INERTIA (physics!) →Staying",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-432",
+      "front": "Inexorable (adj.)",
+      "back": "Unstoppable, relentless, impossible to stop or",
+      "mnemonic": "Unstoppable Aura +1400 — IN (not) + EX-OR (pray/beg",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-433",
+      "front": "Infamous (adj.)",
+      "back": "Famous for the WRONG reasons – notorious",
+      "mnemonic": "Teasing / Storytelling — IN (not good) + FAMOUS →Not",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-434",
+      "front": "Infatuated (adj.)",
+      "back": "Completely swept away, intensely smitten, and",
+      "mnemonic": "Head-Over-Heels +1500 — IN + FATUOUS (foolish) →Love-",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-435",
+      "front": "Infer (verb)",
+      "back": "To read between the lines and figure out a",
+      "mnemonic": "Sharp Listener Aura — Speaker IMPLIES →Listener",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-436",
+      "front": "Infinitesimal (adj.)",
+      "back": "Unimaginably tiny, microscopic – basically a",
+      "mnemonic": "Witty Exaggeration — INFINITE + DECIMAL →Di-",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-437",
+      "front": "Ingenuous (adj.)",
+      "back": "Sweetly honest, innocent, open, and totally",
+      "mnemonic": "Pure-Heart Aura +1350 — Don't mix up ingenious (genius!)",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-438",
+      "front": "Inherent (adj.)",
+      "back": "Built right into something's core nature – an",
+      "mnemonic": "Deep Insight Aura — IN + HERE (stuck inside) →Built",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-439",
+      "front": "Injunction (noun)",
+      "back": "An official command or court order strictly",
+      "mnemonic": "Playful Authority — IN + JUNCTION (stop sign!) →",
+      "tag": "Word Smart 431–440"
+    },
+    {
+      "id": "fc-ws44-440",
+      "front": "Innate (adj.)",
+      "back": "Born with it! Natural, inborn talent or charm",
+      "mnemonic": "Natural Charm +1400 — IN + NATAL (birth) →Inside you",
+      "tag": "Word Smart 431–440"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws44-01",
+      "question": "After that massive biryani lunch, I'm officially _____ on the couch – send help.",
+      "options": [
+        "inexorable",
+        "inert",
+        "infamous",
+        "infinitesimal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inert (adj.) means Completely still, inactive, or unable to move",
+      "mnemonic": "Lazy Sunday Vibe = Inert.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#431)"
+    },
+    {
+      "id": "mcq-ws44-02",
+      "question": "Falling for you felt completely _____ – I didn't stand a chance from day one.",
+      "options": [
+        "ingenuous",
+        "inherent",
+        "infatuated",
+        "inexorable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inexorable (adj.) means Unstoppable, relentless, impossible to stop or",
+      "mnemonic": "Unstoppable Aura +1400 = Inexorable.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#432)"
+    },
+    {
+      "id": "mcq-ws44-03",
+      "question": "You're _____ among our friends for saying 'I'm not hungry' and eating half my fries!",
+      "options": [
+        "ingenuous",
+        "innate",
+        "inexorable",
+        "infamous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Infamous (adj.) means Famous for the WRONG reasons – notorious",
+      "mnemonic": "Teasing / Storytelling = Infamous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#433)"
+    },
+    {
+      "id": "mcq-ws44-04",
+      "question": "Months later and I'm still ridiculously _____ with that little laugh of yours.",
+      "options": [
+        "infatuated",
+        "ingenuous",
+        "inherent",
+        "infamous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Infatuated (adj.) means Completely swept away, intensely smitten, and",
+      "mnemonic": "Head-Over-Heels +1500 = Infatuated.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#434)"
+    },
+    {
+      "id": "mcq-ws44-05",
+      "question": "Choose the closest SYNONYM of 'INFER':",
+      "options": [
+        "Deduce",
+        "Notorious",
+        "Sincere",
+        "Unstoppable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Infer (verb) means to read between the lines and figure out a. Synonyms: deduce, gather.",
+      "mnemonic": "Sharp Listener Aura = Infer.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#435)"
+    },
+    {
+      "id": "mcq-ws44-06",
+      "question": "My chances of winning an argument when you give me puppy eyes are _____.",
+      "options": [
+        "infatuated",
+        "infinitesimal",
+        "innate",
+        "inexorable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Infinitesimal (adj.) means Unimaginably tiny, microscopic – basically a",
+      "mnemonic": "Witty Exaggeration = Infinitesimal.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 431–440 (#436)"
+    },
+    {
+      "id": "mcq-ws44-07",
+      "question": "What I love most about you is how _____ your smile is – zero fake energy.",
+      "options": [
+        "inexorable",
+        "infatuated",
+        "infamous",
+        "ingenuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ingenuous (adj.) means Sweetly honest, innocent, open, and totally",
+      "mnemonic": "Pure-Heart Aura +1350 = Ingenuous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 431–440 (#437)"
+    },
+    {
+      "id": "mcq-ws44-08",
+      "question": "There's an _____ warmth in the way you treat waitstaff and strangers – it says everything about you.",
+      "options": [
+        "ingenuous",
+        "infamous",
+        "inherent",
+        "inexorable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inherent (adj.) means Built right into something's core nature – an",
+      "mnemonic": "Deep Insight Aura = Inherent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#438)"
+    },
+    {
+      "id": "mcq-ws44-09",
+      "question": "I'm filing a formal _____ against you watching our show without me!",
+      "options": [
+        "infinitesimal",
+        "injunction",
+        "infamous",
+        "inert"
+      ],
+      "correctIndex": 1,
+      "explanation": "Injunction (noun) means An official command or court order strictly",
+      "mnemonic": "Playful Authority = Injunction.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#439)"
+    },
+    {
+      "id": "mcq-ws44-10",
+      "question": "You have this _____ ability to make everyone around you feel instantly comfortable.",
+      "options": [
+        "ingenuous",
+        "innate",
+        "inexorable",
+        "infamous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Innate (adj.) means Born with it! Natural, inborn talent or charm",
+      "mnemonic": "Natural Charm +1400 = Innate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 431–440 (#440)"
+    }
+  ],
+  "written": []
+}

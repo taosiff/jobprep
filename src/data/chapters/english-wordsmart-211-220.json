@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-211-220",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 22: Words 211–220 (Convivial → Covet)",
+  "subtitle": "Set 22 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 22 (Words 211–220)",
+  "summaryPoints": [
+    "211. Convivial (adj.) — Fond of feasting, drinking, and merry com- [Cheers & Good Times]",
+    "212. Copious (adj.) — Abundant, plentiful, and overflowing in supply [Overflowing Supply]",
+    "213. Corollary (noun) — A natural consequence, direct logical result, or [Automatic Follow-Up]",
+    "214. Corroborate (verb) — To confirm, back up, or give independent sup- [Verified Proof]",
+    "215. Cosmopolitan (adj.) — At home in many parts of the world [Global Citizen]",
+    "216. Countenance (noun / verb) — (n.) A person's face or facial expression, espe- [Calm Expression]",
+    "217. Coup (noun) — A brilliant, unexpected triumph or master- [Masterstroke!]",
+    "218. Covenant (noun) — A solemn, deeply binding agreement, pact, or [Sacred Pact]",
+    "219. Covert (adj.) — Secret, hidden, disguised, or carried out under [Top Secret Ops]",
+    "220. Covet (verb) — To intensely desire, crave, or envy something— [I Want Theirs!!]"
+  ],
+  "quickFormulasOrRules": [
+    "Convivial (Cheers & Good Times) vs Copious (Overflowing Supply)",
+    "Corollary (Automatic Follow-Up) vs Corroborate (Verified Proof)",
+    "Covenant (Sacred Pact) vs Covet (I Want Theirs!!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws22-211",
+      "front": "Convivial (adj.)",
+      "back": "Fond of feasting, drinking, and merry com-",
+      "mnemonic": "Cheers & Good Times — Latin \"CON-\" (together) + \"VI-",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-212",
+      "front": "Copious (adj.)",
+      "back": "Abundant, plentiful, and overflowing in supply",
+      "mnemonic": "Overflowing Supply — Latin \"COPIA\" (plenty/abun-",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-213",
+      "front": "Corollary (noun)",
+      "back": "A natural consequence, direct logical result, or",
+      "mnemonic": "Automatic Follow-Up — Latin \"COROLLARIUM\" (a little",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-214",
+      "front": "Corroborate (verb)",
+      "back": "To confirm, back up, or give independent sup-",
+      "mnemonic": "Verified Proof — Latin \"COR-\" (completely)",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-215",
+      "front": "Cosmopolitan (adj.)",
+      "back": "At home in many parts of the world; worldly,",
+      "mnemonic": "Global Citizen — Greek \"KOSMOS\" (world/uni-",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-216",
+      "front": "Countenance (noun / verb)",
+      "back": "(n.) A person's face or facial expression, espe-",
+      "mnemonic": "Calm Expression — From Latin continentia (self-restraint,",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-217",
+      "front": "Coup (noun)",
+      "back": "A brilliant, unexpected triumph or master-",
+      "mnemonic": "Masterstroke! — From French coup (a sudden blow or",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-218",
+      "front": "Covenant (noun)",
+      "back": "A solemn, deeply binding agreement, pact, or",
+      "mnemonic": "Sacred Pact — From Latin convenire (to come to-",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-219",
+      "front": "Covert (adj.)",
+      "back": "Secret, hidden, disguised, or carried out under",
+      "mnemonic": "Top Secret Ops — From Old French covrir (to cover—",
+      "tag": "Word Smart 211–220"
+    },
+    {
+      "id": "fc-ws22-220",
+      "front": "Covet (verb)",
+      "back": "To intensely desire, crave, or envy something—",
+      "mnemonic": "I Want Theirs!! — From Latin cupere (to desire",
+      "tag": "Word Smart 211–220"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws22-01",
+      "question": "Neighborhood tea stalls across Dhaka remain _____ gathering spots where students, elders, and shopkeepers debate cricket and politics over steaming cups.",
+      "options": [
+        "cosmopolitan",
+        "copious",
+        "covert",
+        "convivial"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convivial (adj.) means Fond of feasting, drinking, and merry com-",
+      "mnemonic": "Cheers & Good Times = Convivial.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#211)"
+    },
+    {
+      "id": "mcq-ws22-02",
+      "question": "Monsoon clouds brought _____ rainfall to the northern river basins, replenishing reservoirs ahead of the dry winter harvest.",
+      "options": [
+        "covert",
+        "convivial",
+        "copious",
+        "cosmopolitan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Copious (adj.) means Abundant, plentiful, and overflowing in supply",
+      "mnemonic": "Overflowing Supply = Copious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#212)"
+    },
+    {
+      "id": "mcq-ws22-03",
+      "question": "Rapid urbanization has brought faster economic growth, with higher housing demand and heavier transit congestion as its immediate _____.",
+      "options": [
+        "covenant",
+        "corollaries",
+        "coup",
+        "countenance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corollary (noun) means A natural consequence, direct logical result, or",
+      "mnemonic": "Automatic Follow-Up = Corollary.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#213)"
+    },
+    {
+      "id": "mcq-ws22-04",
+      "question": "Ice-core samples drilled in Antarctica _____ satellite temperature records showing a steady rise in atmospheric carbon levels.",
+      "options": [
+        "covet",
+        "corroborate",
+        "corollary",
+        "covenant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corroborate (verb) means To confirm, back up, or give independent sup-",
+      "mnemonic": "Verified Proof = Corroborate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#214)"
+    },
+    {
+      "id": "mcq-ws22-05",
+      "question": "Choose the closest SYNONYM of 'COSMOPOLITAN':",
+      "options": [
+        "Festive",
+        "Consequence",
+        "Worldly",
+        "Secret"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cosmopolitan (adj.) means at home in many parts of the world. Synonyms: worldly, international, multicultural, sophisticated.",
+      "mnemonic": "Global Citizen = Cosmopolitan.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#215)"
+    },
+    {
+      "id": "mcq-ws22-06",
+      "question": "A seasoned airline captain projects a calm _____ during heavy turbulence so nervous passengers stay reassured.",
+      "options": [
+        "covenant",
+        "countenance",
+        "coup",
+        "corollary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Countenance (noun / verb) means (n.) A person's face or facial expression, espe-",
+      "mnemonic": "Calm Expression = Countenance.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 211–220 (#216)"
+    },
+    {
+      "id": "mcq-ws22-07",
+      "question": "Securing the Olympic broadcasting rights ahead of three rival networks was hailed as a major strategic _____ for the streaming platform.",
+      "options": [
+        "covenant",
+        "countenance",
+        "coup",
+        "corollary"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coup (noun) means A brilliant, unexpected triumph or master-",
+      "mnemonic": "Masterstroke! = Coup.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 211–220 (#217)"
+    },
+    {
+      "id": "mcq-ws22-08",
+      "question": "International climate treaties function as a shared _____ binding nations to measurable carbon-reduction targets.",
+      "options": [
+        "countenance",
+        "covenant",
+        "coup",
+        "corollary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Covenant (noun) means A solemn, deeply binding agreement, pact, or",
+      "mnemonic": "Sacred Pact = Covenant.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#218)"
+    },
+    {
+      "id": "mcq-ws22-09",
+      "question": "Choose the closest ANTONYM of 'COVERT':",
+      "options": [
+        "Worldly",
+        "Overt",
+        "Festive",
+        "Masterstroke"
+      ],
+      "correctIndex": 1,
+      "explanation": "Covert (adj.) means secret, hidden, disguised, or carried out under; its direct antonym is overt (antonyms: overt, open, blatant, public).",
+      "mnemonic": "Top Secret Ops = Covert (opposite = Overt).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#219)"
+    },
+    {
+      "id": "mcq-ws22-10",
+      "question": "Tech companies fiercely _____ top cybersecurity engineers, offering signing bonuses and remote flexibility to attract them.",
+      "options": [
+        "corroborate",
+        "covenant",
+        "corollary",
+        "covet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Covet (verb) means To intensely desire, crave, or envy something—",
+      "mnemonic": "I Want Theirs!! = Covet.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 211–220 (#220)"
+    }
+  ],
+  "written": []
+}

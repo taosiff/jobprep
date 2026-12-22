@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-151-160",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 16: Words 151–160 (Celibacy → Choleric)",
+  "subtitle": "Set 16 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 16 (Words 151–160)",
+  "summaryPoints": [
+    "151. Celibacy (noun) — The state of abstaining from marriage and [Solo Monk Vow]",
+    "152. Censure (verb / noun) — To express severe, formal disapproval of some- [Official Rebuke]",
+    "153. Cerebral (adj.) — Intellectual, analytical, and brainy [Big-Brain Mode]",
+    "154. Chagrin (noun) — A sharp feeling of embarrassment, annoyance, [Oof Cringe Pain]",
+    "155. Charisma (noun) — A compelling personal magnetism and charm [Magnetic Aura]",
+    "156. Charlatan (noun) — A fake expert, con artist, or phony guru who [Fake Guru / Fraud]",
+    "157. Chasm (noun) — A huge, deep crack or gorge in the earth— [Giant Deep Divide]",
+    "158. Chicanery (noun) — Sneaky, underhanded trickery—especially us- [Shady Trickery]",
+    "159. Chimerical (adj.) — Wildly unrealistic, imaginary, or impossible [Impossible Fantasy]",
+    "160. Choleric (adj.) — Hot-tempered, quick to explode into anger, [Hot-Headed Volcano]"
+  ],
+  "quickFormulasOrRules": [
+    "Celibacy (Solo Monk Vow) vs Censure (Official Rebuke)",
+    "Cerebral (Big-Brain Mode) vs Chagrin (Oof Cringe Pain)",
+    "Chicanery (Shady Trickery) vs Choleric (Hot-Headed Volcano)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws16-151",
+      "front": "Celibacy (noun)",
+      "back": "The state of abstaining from marriage and",
+      "mnemonic": "Solo Monk Vow — Latin \"CAELEBS\" (unmarried",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-152",
+      "front": "Censure (verb / noun)",
+      "back": "To express severe, formal disapproval of some-",
+      "mnemonic": "Official Rebuke — Latin \"CENSURA\" (formal judg-",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-153",
+      "front": "Cerebral (adj.)",
+      "back": "Intellectual, analytical, and brainy; appeal-",
+      "mnemonic": "Big-Brain Mode — Latin \"CEREBRUM\" (the brain)",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-154",
+      "front": "Chagrin (noun)",
+      "back": "A sharp feeling of embarrassment, annoyance,",
+      "mnemonic": "Oof Cringe Pain — French \"CHAGRIN\" (vexation",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-155",
+      "front": "Charisma (noun)",
+      "back": "A compelling personal magnetism and charm",
+      "mnemonic": "Magnetic Aura — Greek \"KHARISMA\" (divine fa-",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-156",
+      "front": "Charlatan (noun)",
+      "back": "A fake expert, con artist, or phony guru who",
+      "mnemonic": "Fake Guru / Fraud — From Italian ciarlatano (a loud street",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-157",
+      "front": "Chasm (noun)",
+      "back": "A huge, deep crack or gorge in the earth—",
+      "mnemonic": "Giant Deep Divide — From Greek khasma (a gaping hollow",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-158",
+      "front": "Chicanery (noun)",
+      "back": "Sneaky, underhanded trickery—especially us-",
+      "mnemonic": "Shady Trickery — From French chicanerie (petty le-",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-159",
+      "front": "Chimerical (adj.)",
+      "back": "Wildly unrealistic, imaginary, or impossible",
+      "mnemonic": "Impossible Fantasy — Named after the Greek Chimera,",
+      "tag": "Word Smart 151–160"
+    },
+    {
+      "id": "fc-ws16-160",
+      "front": "Choleric (adj.)",
+      "back": "Hot-tempered, quick to explode into anger,",
+      "mnemonic": "Hot-Headed Volcano — From ancient Greek medicine's \"yellow",
+      "tag": "Word Smart 151–160"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws16-01",
+      "question": "Many traditional religious orders across the world view _____ as a path to undivided spiritual service and community devotion.",
+      "options": [
+        "charlatan",
+        "celibacy",
+        "chagrin",
+        "chasm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Celibacy (noun) means The state of abstaining from marriage and",
+      "mnemonic": "Solo Monk Vow = Celibacy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#151)"
+    },
+    {
+      "id": "mcq-ws16-02",
+      "question": "International watchdog agencies issued a sharp _____ of the chemical firm after discovering untreated waste had been dumped near the river.",
+      "options": [
+        "cerebral",
+        "charisma",
+        "celibacy",
+        "censure"
+      ],
+      "correctIndex": 3,
+      "explanation": "Censure (verb / noun) means To express severe, formal disapproval of some-",
+      "mnemonic": "Official Rebuke = Censure.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#152)"
+    },
+    {
+      "id": "mcq-ws16-03",
+      "question": "Critics praised the novelist's latest work as a _____ yet deeply human exploration of how artificial intelligence reshapes memory.",
+      "options": [
+        "cerebral",
+        "chagrin",
+        "chimerical",
+        "choleric"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cerebral (adj.) means Intellectual, analytical, and brainy; appeal-",
+      "mnemonic": "Big-Brain Mode = Cerebral.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#153)"
+    },
+    {
+      "id": "mcq-ws16-04",
+      "question": "Much to the _____ of local commuters, the newly paved overpass had to be closed again two days later to fix a misaligned drainage grate.",
+      "options": [
+        "charlatan",
+        "charisma",
+        "chagrin",
+        "chasm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chagrin (noun) means A sharp feeling of embarrassment, annoyance,",
+      "mnemonic": "Oof Cringe Pain = Chagrin.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#154)"
+    },
+    {
+      "id": "mcq-ws16-05",
+      "question": "Choose the closest SYNONYM of 'CHARISMA':",
+      "options": [
+        "Abstinence",
+        "Magnetism",
+        "Fraud",
+        "Intellectual"
+      ],
+      "correctIndex": 1,
+      "explanation": "Charisma (noun) means a compelling personal magnetism and charm. Synonyms: magnetism, charm, allure, presence.",
+      "mnemonic": "Magnetic Aura = Charisma.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#155)"
+    },
+    {
+      "id": "mcq-ws16-06",
+      "question": "Consumer protection agencies shut down an unlicensed wellness _____ who had been selling colored sugar water as an immunity booster.",
+      "options": [
+        "chicanery",
+        "charlatan",
+        "chasm",
+        "charisma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Charlatan (noun) means A fake expert, con artist, or phony guru who",
+      "mnemonic": "Fake Guru / Fraud = Charlatan.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 151–160 (#156)"
+    },
+    {
+      "id": "mcq-ws16-07",
+      "question": "Hikers paused at the steel suspension bridge to look down into the misty mountain _____ hundreds of feet below.",
+      "options": [
+        "celibacy",
+        "chagrin",
+        "charlatan",
+        "chasm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chasm (noun) means A huge, deep crack or gorge in the earth—",
+      "mnemonic": "Giant Deep Divide = Chasm.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 151–160 (#157)"
+    },
+    {
+      "id": "mcq-ws16-08",
+      "question": "Investigative auditors exposed the accounting _____ that had disguised millions in overdue debt as recurring revenue.",
+      "options": [
+        "chicanery",
+        "charlatan",
+        "chasm",
+        "chagrin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chicanery (noun) means Sneaky, underhanded trickery—especially us-",
+      "mnemonic": "Shady Trickery = Chicanery.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#158)"
+    },
+    {
+      "id": "mcq-ws16-09",
+      "question": "Choose the closest ANTONYM of 'CHIMERICAL':",
+      "options": [
+        "Trickery",
+        "Condemn",
+        "Realistic",
+        "Abstinence"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chimerical (adj.) means wildly unrealistic, imaginary, or impossible; its direct antonym is realistic (antonyms: realistic, practical, feasible, achievable).",
+      "mnemonic": "Impossible Fantasy = Chimerical (opposite = Realistic).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#159)"
+    },
+    {
+      "id": "mcq-ws16-10",
+      "question": "The referee issued a red card immediately after the _____ midfielder kicked the ball into the stands in fury.",
+      "options": [
+        "cerebral",
+        "chasm",
+        "choleric",
+        "chimerical"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choleric (adj.) means Hot-tempered, quick to explode into anger,",
+      "mnemonic": "Hot-Headed Volcano = Choleric.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 151–160 (#160)"
+    }
+  ],
+  "written": []
+}

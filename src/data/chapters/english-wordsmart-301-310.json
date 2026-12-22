@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-301-310",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 31: Words 301–310 (Endemic → Equanimity)",
+  "subtitle": "Set 31 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 31 (Words 301–310)",
+  "summaryPoints": [
+    "301. Endemic (adj.) — Native to, regularly found in, or strictly re- [Local to This Area!]",
+    "302. Enervate (verb) — To drain of energy, vitality, strength, or nerve [Not Energize! Drains!]",
+    "303. Enfranchise (verb) — To grant a person or group the legal right to [Right to Vote!]",
+    "304. Engender (verb) — To cause, produce, generate, or give rise to a particular feeling, situation, atmosphere, or outcome [Spark Into Life!]",
+    "305. Enigma (noun) — A person, thing, event, or situation that is [Total Mystery!]",
+    "306. Enormity (noun) — Extreme wickedness, evil, or outrageousness [Shocking Wickedness!]",
+    "307. Ephemeral (adj.) — Lasting for a very short time [Gone in 1 Second!]",
+    "308. Epigram (noun) — A brief, clever, witty saying or short poem that packs a sharp, memorable punch or ironic twist (adj.: epigrammatic) [Witty 1-Liner Gold!]",
+    "309. Epitome (noun) — The absolute best or most typical example of [Perfect 10/10 Example]",
+    "310. Equanimity (noun) — Calmness, composure, and steady emotional [Inner Peace: 100%]"
+  ],
+  "quickFormulasOrRules": [
+    "Endemic (Local to This Area!) vs Enervate (Not Energize! Drains!)",
+    "Enfranchise (Right to Vote!) vs Engender (Spark Into Life!)",
+    "Epigram (Witty 1-Liner Gold!) vs Equanimity (Inner Peace: 100%)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws31-301",
+      "front": "Endemic (adj.)",
+      "back": "Native to, regularly found in, or strictly re-",
+      "mnemonic": "Local to This Area! — Greek \"EN-\" (in/within) +",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-302",
+      "front": "Enervate (verb)",
+      "back": "To drain of energy, vitality, strength, or nerve;",
+      "mnemonic": "Not Energize! Drains! — CLASSIC EXAM TRAP! Looks",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-303",
+      "front": "Enfranchise (verb)",
+      "back": "To grant a person or group the legal right to",
+      "mnemonic": "Right to Vote! — Old French \"EN-\" (make/put",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-304",
+      "front": "Engender (verb)",
+      "back": "To cause, produce, generate, or give rise to a particular feeling, situation, atmosphere, or outcome.",
+      "mnemonic": "Spark Into Life! — ",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-305",
+      "front": "Enigma (noun)",
+      "back": "A person, thing, event, or situation that is",
+      "mnemonic": "Total Mystery! — Greek \"AINIGMA\" (a riddle/-",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-306",
+      "front": "Enormity (noun)",
+      "back": "Extreme wickedness, evil, or outrageousness;",
+      "mnemonic": "Shocking Wickedness! — Latin \"E-\" (out of) + \"NORMA\"",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-307",
+      "front": "Ephemeral (adj.)",
+      "back": "Lasting for a very short time; fleeting, brief, and disappearing almost as soon as it appears (noun: ephemera; adv.: ephemerally).",
+      "mnemonic": "Gone in 1 Second! — ",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-308",
+      "front": "Epigram (noun)",
+      "back": "A brief, clever, witty saying or short poem that packs a sharp, memorable punch or ironic twist (adj.: epigrammatic).",
+      "mnemonic": "Witty 1-Liner Gold! — ",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-309",
+      "front": "Epitome (noun)",
+      "back": "The absolute best or most typical example of",
+      "mnemonic": "Perfect 10/10 Example — Greek \"EPI-\" (upon) + \"TEM-",
+      "tag": "Word Smart 301–310"
+    },
+    {
+      "id": "fc-ws31-310",
+      "front": "Equanimity (noun)",
+      "back": "Calmness, composure, and steady emotional",
+      "mnemonic": "Inner Peace: 100% — Latin \"AEQUUS\" (equal/even)",
+      "tag": "Word Smart 301–310"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws31-01",
+      "question": "Public health teams monitor malaria and dengue carefully in tropical belts where both mosquito-borne illnesses remain _____.",
+      "options": [
+        "ephemeral",
+        "endemic",
+        "epigram",
+        "epitome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Endemic (adj.) means Native to, regularly found in, or strictly re-",
+      "mnemonic": "Local to This Area! = Endemic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#301)"
+    },
+    {
+      "id": "mcq-ws31-02",
+      "question": "Chronic sleep deprivation and prolonged humidity can quickly _____ outdoor workers, slowing both reaction speed and concentration.",
+      "options": [
+        "enigma",
+        "enfranchise",
+        "engender",
+        "enervate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Enervate (verb) means To drain of energy, vitality, strength, or nerve;",
+      "mnemonic": "Not Energize! Drains! = Enervate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#302)"
+    },
+    {
+      "id": "mcq-ws31-03",
+      "question": "Constitutional reforms in the twentieth century _____ women and underrepresented communities across dozens of nations worldwide.",
+      "options": [
+        "enervate",
+        "engender",
+        "enfranchised",
+        "enigma"
+      ],
+      "correctIndex": 2,
+      "explanation": "Enfranchise (verb) means To grant a person or group the legal right to",
+      "mnemonic": "Right to Vote! = Enfranchise.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#303)"
+    },
+    {
+      "id": "mcq-ws31-04",
+      "question": "Clear, consistent public communication during a crisis helps _____ confidence 3",
+      "options": [
+        "engender",
+        "equanimity",
+        "enfranchise",
+        "enervate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engender (verb) means To cause, produce, generate, or give rise to a particular feeling, situation, atmosphere, or outcome.",
+      "mnemonic": "Spark Into Life! = Engender.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#304)"
+    },
+    {
+      "id": "mcq-ws31-05",
+      "question": "Choose the closest SYNONYM of 'ENIGMA':",
+      "options": [
+        "Witticism",
+        "Mystery",
+        "Generate",
+        "Atrocity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Enigma (noun) means a person, thing, event, or situation that is. Synonyms: mystery, puzzle, riddle, paradox.",
+      "mnemonic": "Total Mystery! = Enigma.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#305)"
+    },
+    {
+      "id": "mcq-ws31-06",
+      "question": "Auditors worked through the night to uncover the full _____ of the embezzlement scheme hidden inside fake vendor invoices.",
+      "options": [
+        "enormity",
+        "epitome",
+        "enigma",
+        "equanimity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Enormity (noun) means Extreme wickedness, evil, or outrageousness;",
+      "mnemonic": "Shocking Wickedness! = Enormity.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 301–310 (#306)"
+    },
+    {
+      "id": "mcq-ws31-07",
+      "question": "Modern security systems issue _____ session keys that expire within minutes so intercepted packets quickly become useless.",
+      "options": [
+        "endemic",
+        "enervate",
+        "engender",
+        "ephemeral"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ephemeral (adj.) means Lasting for a very short time; fleeting, brief, and disappearing almost as soon as it appears (noun: ephemera; adv.: ephemerally).",
+      "mnemonic": "Gone in 1 Second! = Ephemeral.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 301–310 (#307)"
+    },
+    {
+      "id": "mcq-ws31-08",
+      "question": "Speechwriters often open keynote talks with a sharp _____ to hook the audience within the first ten seconds.",
+      "options": [
+        "equanimity",
+        "enigma",
+        "epigram",
+        "enormity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Epigram (noun) means A brief, clever, witty saying or short poem that packs a sharp, memorable punch or ironic twist (adj.: epigrammatic).",
+      "mnemonic": "Witty 1-Liner Gold! = Epigram.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#308)"
+    },
+    {
+      "id": "mcq-ws31-09",
+      "question": "Choose the closest ANTONYM of 'EPITOME':",
+      "options": [
+        "Anomaly",
+        "Witticism",
+        "Mystery",
+        "Composure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Epitome (noun) means the absolute best or most typical example of; its direct antonym is anomaly (antonyms: anomaly, exception, opposite, antithesis).",
+      "mnemonic": "Perfect 10/10 Example = Epitome (opposite = Anomaly).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#309)"
+    },
+    {
+      "id": "mcq-ws31-10",
+      "question": "Emergency room surgeons rely on trained _____ to make split-second lifesaving decisions without letting emotion cloud precision.",
+      "options": [
+        "enigma",
+        "equanimity",
+        "enormity",
+        "epitome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equanimity (noun) means Calmness, composure, and steady emotional",
+      "mnemonic": "Inner Peace: 100% = Equanimity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 301–310 (#310)"
+    }
+  ],
+  "written": []
+}

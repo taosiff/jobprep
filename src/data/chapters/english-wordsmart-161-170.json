@@ -1,0 +1,248 @@
+{
+  "id": "english-wordsmart-161-170",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 17: Words 161–170 (Chronic → Clemency)",
+  "subtitle": "Set 17 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 17 (Words 161–170)",
+  "summaryPoints": [
+    "161. Chronic (adj.) — Persisting for a long time or constantly recur- [Non-Stop Loop]",
+    "162. Chronicle (noun / verb) — A factual, continuous written account of im- [History Logbook]",
+    "163. Circuitous (adj.) — Longer than the most direct way [Roundabout Route]",
+    "164. Circumlocution (noun) — The use of many unnecessary words where [Wordy Loop]",
+    "165. Circumscribe (verb) — To restrict something within strict limits or [Strict Boundary]",
+    "166. Circumspect (adj.) — Careful, cautious, and unwilling to take reck- [360-Degree Caution]",
+    "167. Circumvent (verb) — To find a clever way around an obstacle, rule, [Clever Bypass]",
+    "168. Civil (adj.) — Polite, courteous, and respectful in behavior or [Pure Politeness]",
+    "169. Clemency (noun) — Mercy, forgiveness, or leniency shown by some- [Mercy Granted]"
+  ],
+  "quickFormulasOrRules": [
+    "Chronic (Non-Stop Loop) vs Chronicle (History Logbook)",
+    "Circuitous (Roundabout Route) vs Circumlocution (Wordy Loop)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws17-161",
+      "front": "Chronic (adj.)",
+      "back": "Persisting for a long time or constantly recur-",
+      "mnemonic": "Non-Stop Loop — Greek \"KHRONOS\" (time) →",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-162",
+      "front": "Chronicle (noun / verb)",
+      "back": "A factual, continuous written account of im-",
+      "mnemonic": "History Logbook — Greek \"KHRONIKA\" (annals",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-163",
+      "front": "Circuitous (adj.)",
+      "back": "Longer than the most direct way; winding,",
+      "mnemonic": "Roundabout Route — Latin \"CIRCUITUS\" (a going",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-164",
+      "front": "Circumlocution (noun)",
+      "back": "The use of many unnecessary words where",
+      "mnemonic": "Wordy Loop — Latin \"CIRCUM\" (around) +",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-165",
+      "front": "Circumscribe (verb)",
+      "back": "To restrict something within strict limits or",
+      "mnemonic": "Strict Boundary — Latin \"CIRCUM\" (around) +",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-166",
+      "front": "Circumspect (adj.)",
+      "back": "Careful, cautious, and unwilling to take reck-",
+      "mnemonic": "360-Degree Caution — Latin circum (around) + spect (look,",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-167",
+      "front": "Circumvent (verb)",
+      "back": "To find a clever way around an obstacle, rule,",
+      "mnemonic": "Clever Bypass — Latin circum (around) + venire (to",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-168",
+      "front": "Civil (adj.)",
+      "back": "Polite, courteous, and respectful in behavior or",
+      "mnemonic": "Pure Politeness — From Latin civilis (fitting for a well-",
+      "tag": "Word Smart 161–170"
+    },
+    {
+      "id": "fc-ws17-169",
+      "front": "Clemency (noun)",
+      "back": "Mercy, forgiveness, or leniency shown by some-",
+      "mnemonic": "Mercy Granted — Think of inclement weather (harsh,",
+      "tag": "Word Smart 161–170"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws17-01",
+      "question": "Urban planners warned that _____ traffic congestion around the main intersection will not improve until the new commuter rail line opens.",
+      "options": [
+        "circuitous",
+        "civil",
+        "circumspect",
+        "chronic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chronic (adj.) means Persisting for a long time or constantly recur-",
+      "mnemonic": "Non-Stop Loop = Chronic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#161)"
+    },
+    {
+      "id": "mcq-ws17-02",
+      "question": "The museum exhibit preserves a rare sixteenth-century _____ detailing river trade routes, monsoon floods, and royal decrees across Bengal.",
+      "options": [
+        "circumlocution",
+        "chronicle",
+        "clemency",
+        "circumspect"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chronicle (noun / verb) means A factual, continuous written account of im-",
+      "mnemonic": "History Logbook = Chronicle.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#162)"
+    },
+    {
+      "id": "mcq-ws17-03",
+      "question": "Investigative reporters uncovered a _____ trail of shell companies designed to hide the true source of the campaign donations.",
+      "options": [
+        "civil",
+        "chronic",
+        "circuitous",
+        "circumspect"
+      ],
+      "correctIndex": 2,
+      "explanation": "Circuitous (adj.) means Longer than the most direct way; winding,",
+      "mnemonic": "Roundabout Route = Circuitous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#163)"
+    },
+    {
+      "id": "mcq-ws17-04",
+      "question": "Plain-language legal reforms aim to replace dense _____ in consumer contracts with clear, readable terms everyone can understand.",
+      "options": [
+        "chronicle",
+        "clemency",
+        "circumvent",
+        "circumlocution"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circumlocution (noun) means The use of many unnecessary words where",
+      "mnemonic": "Wordy Loop = Circumlocution.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#164)"
+    },
+    {
+      "id": "mcq-ws17-05",
+      "question": "Strict privacy regulations _____ how financial apps can collect, store, and share sensitive customer location data.",
+      "options": [
+        "circumspect",
+        "circumlocution",
+        "circumvent",
+        "circumscribe"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circumscribe (verb) means To restrict something within strict limits or",
+      "mnemonic": "Strict Boundary = Circumscribe.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#165)"
+    },
+    {
+      "id": "mcq-ws17-06",
+      "question": "Experienced journalists remain _____ about viral breaking rumors until at least two independent sources verify the facts.",
+      "options": [
+        "circuitous",
+        "chronic",
+        "circumspect",
+        "civil"
+      ],
+      "correctIndex": 2,
+      "explanation": "Circumspect (adj.) means Careful, cautious, and unwilling to take reck-",
+      "mnemonic": "360-Degree Caution = Circumspect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 161–170 (#166)"
+    },
+    {
+      "id": "mcq-ws17-07",
+      "question": "Security engineers constantly patch login workflows so attackers cannot _____ two-factor authentication through leaked session cookies.",
+      "options": [
+        "civil",
+        "circumlocution",
+        "circumvent",
+        "circumscribe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Circumvent (verb) means To find a clever way around an obstacle, rule,",
+      "mnemonic": "Clever Bypass = Circumvent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 161–170 (#167)"
+    },
+    {
+      "id": "mcq-ws17-08",
+      "question": "The moderator reminded both candidates that a healthy democracy depends on _____ discourse rather than shouting matches.",
+      "options": [
+        "circuitous",
+        "chronic",
+        "civil",
+        "circumspect"
+      ],
+      "correctIndex": 2,
+      "explanation": "Civil (adj.) means Polite, courteous, and respectful in behavior or",
+      "mnemonic": "Pure Politeness = Civil.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#168)"
+    },
+    {
+      "id": "mcq-ws17-09",
+      "question": "Choose the closest ANTONYM of 'CLEMENCY':",
+      "options": [
+        "Bypass",
+        "Verbosity",
+        "Harshness",
+        "Persistent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Clemency (noun) means mercy, forgiveness, or leniency shown by some-; its direct antonym is harshness (antonyms: harshness, severity, cruelty, ruthlessness).",
+      "mnemonic": "Mercy Granted = Clemency (opposite = Harshness).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 161–170 (#169)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-801-810",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 81: Words 801–810 (Unwitting → Venerate)",
+  "subtitle": "Set 81 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 81 (Words 801–810)",
+  "summaryPoints": [
+    "801. Unwitting (adj.) — Done completely by accident – unaware, un- [Funny-Story Aura +1300]",
+    "802. Urbane (adj.) — Effortlessly smooth, polished, cultured, and [James-Bond Gentleman A]",
+    "803. Usurp (verb) — To boldly seize or take over someone's power, [Playful Throne-Stealer]",
+    "804. Utilitarian (adj.) — Designed purely for practical usefulness rather [Practical vs. Aesthetic]",
+    "805. Utopia (noun) — An imagined paradise – a perfect, blissful [Dreamy Romance Aura +1]",
+    "806. Vacillate (verb) — To keep swinging back and forth between two [Playful Dinner-Date Au]",
+    "807. Vapid (adj.) — Bland, shallow, lifeless, and totally lacking [Sharp-Taste Aura]",
+    "808. Vehement (adj.) — Showing fierce, fiery, intense passion and [Passionate Defender Au]",
+    "809. Venal (adj.) — Corrupt and willing to sell out your loyalty or [No-Sellout Aura]",
+    "810. Venerate (verb) — To deeply respect, admire, and honor someone [Deep-Respect Aura +1350]"
+  ],
+  "quickFormulasOrRules": [
+    "Unwitting (Funny-Story Aura +1300) vs Urbane (James-Bond Gentleman A)",
+    "Usurp (Playful Throne-Stealer) vs Utilitarian (Practical vs. Aesthetic)",
+    "Vehement (Passionate Defender Au) vs Venerate (Deep-Respect Aura +1350)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws81-801",
+      "front": "Unwitting (adj.)",
+      "back": "Done completely by accident – unaware, un-",
+      "mnemonic": "Funny-Story Aura +1300 — UN (not) + WIT (knowing) →",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-802",
+      "front": "Urbane (adj.)",
+      "back": "Effortlessly smooth, polished, cultured, and",
+      "mnemonic": "James-Bond Gentleman A — URBAN + ELEGANT →Polished",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-803",
+      "front": "Usurp (verb)",
+      "back": "To boldly seize or take over someone's power,",
+      "mnemonic": "Playful Throne-Stealer — YOU + SLURP (grab) →Snatching",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-804",
+      "front": "Utilitarian (adj.)",
+      "back": "Designed purely for practical usefulness rather",
+      "mnemonic": "Practical vs. Aesthetic — UTILITY (usefulness) →Built for",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-805",
+      "front": "Utopia (noun)",
+      "back": "An imagined paradise – a perfect, blissful",
+      "mnemonic": "Dreamy Romance Aura +1 — Greek OU (no) + TOPOS (place)",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-806",
+      "front": "Vacillate (verb)",
+      "back": "To keep swinging back and forth between two",
+      "mnemonic": "Playful Dinner-Date Au — OSCILLATE (swing back & forth)",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-807",
+      "front": "Vapid (adj.)",
+      "back": "Bland, shallow, lifeless, and totally lacking",
+      "mnemonic": "Sharp-Taste Aura — VAPOR / FLAT SODA →All the",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-808",
+      "front": "Vehement (adj.)",
+      "back": "Showing fierce, fiery, intense passion and",
+      "mnemonic": "Passionate Defender Au — VEHEMENT ≈VERY HEATED",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-809",
+      "front": "Venal (adj.)",
+      "back": "Corrupt and willing to sell out your loyalty or",
+      "mnemonic": "No-Sellout Aura — VEND / VENDING MACHINE",
+      "tag": "Word Smart 801–810"
+    },
+    {
+      "id": "fc-ws81-810",
+      "front": "Venerate (verb)",
+      "back": "To deeply respect, admire, and honor someone",
+      "mnemonic": "Deep-Respect Aura +1350 — VENUS (goddess) + RATE",
+      "tag": "Word Smart 801–810"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws81-01",
+      "question": "Your little brother was my _____ accomplice – he accidentally told me which perfume you wanted!",
+      "options": [
+        "vehement",
+        "unwitting",
+        "utilitarian",
+        "vapid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unwitting (adj.) means Done completely by accident – unaware, un-",
+      "mnemonic": "Funny-Story Aura +1300 = Unwitting.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#801)"
+    },
+    {
+      "id": "mcq-ws81-02",
+      "question": "Look at you in that black blazer – dangerously _____ tonight!",
+      "options": [
+        "utilitarian",
+        "urbane",
+        "venal",
+        "vapid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Urbane (adj.) means Effortlessly smooth, polished, cultured, and",
+      "mnemonic": "James-Bond Gentleman A = Urbane.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#802)"
+    },
+    {
+      "id": "mcq-ws81-03",
+      "question": "I left the couch for 30 seconds and you already _____ my spot AND my blanket!",
+      "options": [
+        "vacillate",
+        "venerate",
+        "usurped",
+        "unwitting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Usurp (verb) means To boldly seize or take over someone's power,",
+      "mnemonic": "Playful Throne-Stealer = Usurp.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#803)"
+    },
+    {
+      "id": "mcq-ws81-04",
+      "question": "My backpack is super _____, whereas your tote bag is pure aesthetic art.",
+      "options": [
+        "venal",
+        "urbane",
+        "unwitting",
+        "utilitarian"
+      ],
+      "correctIndex": 3,
+      "explanation": "Utilitarian (adj.) means Designed purely for practical usefulness rather",
+      "mnemonic": "Practical vs. Aesthetic = Utilitarian.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#804)"
+    },
+    {
+      "id": "mcq-ws81-05",
+      "question": "Choose the closest SYNONYM of 'UTOPIA':",
+      "options": [
+        "Passionate",
+        "Revere",
+        "Bland",
+        "Paradise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Utopia (noun) means an imagined paradise – a perfect, blissful. Synonyms: paradise, heaven on earth, Shangri-La, bliss | Antonym: dystopia.",
+      "mnemonic": "Dreamy Romance Aura +1 = Utopia.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#805)"
+    },
+    {
+      "id": "mcq-ws81-06",
+      "question": "Stop _____ between Thai and Italian – let's get Italian tonight and Thai on Friday!",
+      "options": [
+        "vacillating",
+        "usurp",
+        "venerate",
+        "urbane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vacillate (verb) means To keep swinging back and forth between two",
+      "mnemonic": "Playful Dinner-Date Au = Vacillate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 801–810 (#806)"
+    },
+    {
+      "id": "mcq-ws81-07",
+      "question": "Small talk usually feels so _____, which is why talking to you feels like fresh air.",
+      "options": [
+        "vapid",
+        "venal",
+        "urbane",
+        "unwitting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vapid (adj.) means Bland, shallow, lifeless, and totally lacking",
+      "mnemonic": "Sharp-Taste Aura = Vapid.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 801–810 (#807)"
+    },
+    {
+      "id": "mcq-ws81-08",
+      "question": "I've never seen anyone so _____ defend mint-chocolate ice cream!",
+      "options": [
+        "utilitarian",
+        "urbane",
+        "vehemently",
+        "vapid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vehement (adj.) means Showing fierce, fiery, intense passion and",
+      "mnemonic": "Passionate Defender Au = Vehement.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#808)"
+    },
+    {
+      "id": "mcq-ws81-09",
+      "question": "My loyalty isn't _____... okay fine, one iced matcha and I'm on your side!",
+      "options": [
+        "unwitting",
+        "vapid",
+        "urbane",
+        "venal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Venal (adj.) means Corrupt and willing to sell out your loyalty or",
+      "mnemonic": "No-Sellout Aura = Venal.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#809)"
+    },
+    {
+      "id": "mcq-ws81-10",
+      "question": "I love how deeply you _____ your grandmother – her stories are pure gold.",
+      "options": [
+        "vacillate",
+        "usurp",
+        "utopia",
+        "venerate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Venerate (verb) means To deeply respect, admire, and honor someone",
+      "mnemonic": "Deep-Respect Aura +1350 = Venerate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 801–810 (#810)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-851-860",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 86: Words 851–860 (Vigor → Wry)",
+  "subtitle": "Set 86 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 86 (Words 851–860)",
+  "summaryPoints": [
+    "851. Vigor (noun) — Strong physical or mental energy, vitality, and [Vibrant Strength Aura]",
+    "852. Visceral (adj.) — Felt deep in your gut and heart – raw, instinc- [Deep-Soul Aura +1500]",
+    "853. Vivacious (adj.) — Sparkling, lively, bubbly, and irresistibly full [Ultimate GF Compliment]",
+    "854. Voracious (adj.) — Having a huge, unstoppable appetite – whether [Playful / Hungry Aura]",
+    "855. Wary (adj.) — Cautious, alert, and keeping a smart eye out [Street-Smart Aura]",
+    "856. Watershed (noun) — A huge, unforgettable turning point in life – [Milestone Aura +1450]",
+    "857. Whimsical (adj.) — Playfully dreamy, quirky, fairytale-like, and [Dreamy Aesthetic +1450]",
+    "858. Wily (adj.) — Slyly clever, crafty, and smooth at outsmarting [Clever Banter Aura]",
+    "859. Winsome (adj.) — Sweetly, effortlessly charming and endearing [Old-Money Romance +1500]",
+    "860. Wry (adj.) — Cleverly dry, understated, and playfully ironic [Dry-Humor Charm +1450]"
+  ],
+  "quickFormulasOrRules": [
+    "Vigor (Vibrant Strength Aura) vs Visceral (Deep-Soul Aura +1500)",
+    "Vivacious (Ultimate GF Compliment) vs Voracious (Playful / Hungry Aura)",
+    "Wily (Clever Banter Aura) vs Wry (Dry-Humor Charm +1450)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws86-851",
+      "front": "Vigor (noun)",
+      "back": "Strong physical or mental energy, vitality, and",
+      "mnemonic": "Vibrant Strength Aura — VIGOR →VIGOROUS – Full of",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-852",
+      "front": "Visceral (adj.)",
+      "back": "Felt deep in your gut and heart – raw, instinc-",
+      "mnemonic": "Deep-Soul Aura +1500 — VISCERA (deep gut/organs) →",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-853",
+      "front": "Vivacious (adj.)",
+      "back": "Sparkling, lively, bubbly, and irresistibly full",
+      "mnemonic": "Ultimate GF Compliment — VIV (life, like vivid/viva!)",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-854",
+      "front": "Voracious (adj.)",
+      "back": "Having a huge, unstoppable appetite – whether",
+      "mnemonic": "Playful / Hungry Aura — VOR (devour, like carnivore) →",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-855",
+      "front": "Wary (adj.)",
+      "back": "Cautious, alert, and keeping a smart eye out",
+      "mnemonic": "Street-Smart Aura — WARY ≈BEWARE →Staying",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-856",
+      "front": "Watershed (noun)",
+      "back": "A huge, unforgettable turning point in life –",
+      "mnemonic": "Milestone Aura +1450 — In geography, a watershed divides",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-857",
+      "front": "Whimsical (adj.)",
+      "back": "Playfully dreamy, quirky, fairytale-like, and",
+      "mnemonic": "Dreamy Aesthetic +1450 — WHIM (playful fancy) →Like a",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-858",
+      "front": "Wily (adj.)",
+      "back": "Slyly clever, crafty, and smooth at outsmarting",
+      "mnemonic": "Clever Banter Aura — WILY = WILE E. COYOTE →",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-859",
+      "front": "Winsome (adj.)",
+      "back": "Sweetly, effortlessly charming and endearing",
+      "mnemonic": "Old-Money Romance +1500 — WIN + SOME →Naturally winning",
+      "tag": "Word Smart 851–860"
+    },
+    {
+      "id": "fc-ws86-860",
+      "front": "Wry (adj.)",
+      "back": "Cleverly dry, understated, and playfully ironic",
+      "mnemonic": "Dry-Humor Charm +1450 — WRY = DRY WIT + TWISTED",
+      "tag": "Word Smart 851–860"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws86-01",
+      "question": "One cup of hot ginger cha and I'm back to full _____!",
+      "options": [
+        "whimsical",
+        "vigor",
+        "watershed",
+        "wary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vigor (noun) means Strong physical or mental energy, vitality, and",
+      "mnemonic": "Vibrant Strength Aura = Vigor.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#851)"
+    },
+    {
+      "id": "mcq-ws86-02",
+      "question": "Seeing you walk toward me at the airport gave me this _____ wave of pure relief.",
+      "options": [
+        "voracious",
+        "whimsical",
+        "visceral",
+        "wily"
+      ],
+      "correctIndex": 2,
+      "explanation": "Visceral (adj.) means Felt deep in your gut and heart – raw, instinc-",
+      "mnemonic": "Deep-Soul Aura +1500 = Visceral.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#852)"
+    },
+    {
+      "id": "mcq-ws86-03",
+      "question": "Your _____ laugh is honestly my favorite sound on earth.",
+      "options": [
+        "voracious",
+        "vivacious",
+        "whimsical",
+        "wily"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vivacious (adj.) means Sparkling, lively, bubbly, and irresistibly full",
+      "mnemonic": "Ultimate GF Compliment = Vivacious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#853)"
+    },
+    {
+      "id": "mcq-ws86-04",
+      "question": "After that hike, I have a _____ appetite – let's order extra appetizers!",
+      "options": [
+        "vivacious",
+        "wily",
+        "wary",
+        "voracious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Voracious (adj.) means Having a huge, unstoppable appetite – whether",
+      "mnemonic": "Playful / Hungry Aura = Voracious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#854)"
+    },
+    {
+      "id": "mcq-ws86-05",
+      "question": "Choose the closest SYNONYM of 'WARY':",
+      "options": [
+        "Cautious",
+        "Gut-Level",
+        "Vitality",
+        "Turning Point"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wary (adj.) means cautious, alert, and keeping a smart eye out. Synonyms: cautious, guarded, watchful | Antonym: gullible, reckless.",
+      "mnemonic": "Street-Smart Aura = Wary.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#855)"
+    },
+    {
+      "id": "mcq-ws86-06",
+      "question": "Meeting you that October evening was a _____ moment in my whole life.",
+      "options": [
+        "vigor",
+        "wry",
+        "watershed",
+        "wily"
+      ],
+      "correctIndex": 2,
+      "explanation": "Watershed (noun) means A huge, unforgettable turning point in life –",
+      "mnemonic": "Milestone Aura +1450 = Watershed.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 851–860 (#856)"
+    },
+    {
+      "id": "mcq-ws86-07",
+      "question": "This rooftop café with fairy lights and vinyl records is so _____ – you're gonna love it!",
+      "options": [
+        "wry",
+        "voracious",
+        "whimsical",
+        "visceral"
+      ],
+      "correctIndex": 2,
+      "explanation": "Whimsical (adj.) means Playfully dreamy, quirky, fairytale-like, and",
+      "mnemonic": "Dreamy Aesthetic +1450 = Whimsical.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 851–860 (#857)"
+    },
+    {
+      "id": "mcq-ws86-08",
+      "question": "You're way too _____ at Monopoly – you just traded me two utilities for Boardwalk!",
+      "options": [
+        "wry",
+        "winsome",
+        "wily",
+        "wary"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wily (adj.) means Slyly clever, crafty, and smooth at outsmarting",
+      "mnemonic": "Clever Banter Aura = Wily.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#858)"
+    },
+    {
+      "id": "mcq-ws86-09",
+      "question": "How am I supposed to stay mad when you give me that _____ little smile?",
+      "options": [
+        "wary",
+        "winsome",
+        "wry",
+        "whimsical"
+      ],
+      "correctIndex": 1,
+      "explanation": "Winsome (adj.) means Sweetly, effortlessly charming and endearing",
+      "mnemonic": "Old-Money Romance +1500 = Winsome.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#859)"
+    },
+    {
+      "id": "mcq-ws86-10",
+      "question": "Your _____ sense of humor is half the reason I can never keep a straight face around you.",
+      "options": [
+        "voracious",
+        "wry",
+        "wary",
+        "winsome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wry (adj.) means Cleverly dry, understated, and playfully ironic",
+      "mnemonic": "Dry-Humor Charm +1450 = Wry.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 851–860 (#860)"
+    }
+  ],
+  "written": []
+}

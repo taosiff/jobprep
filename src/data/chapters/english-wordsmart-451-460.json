@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-451-460",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 46: Words 451–460 (Integral → Irascible)",
+  "subtitle": "Set 46 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 46 (Words 451–460)",
+  "summaryPoints": [
+    "451. Integral (adj.) — Absolutely essential, vital, and impossible to [Heartfelt Aura +1450]",
+    "452. Integrate (verb) — To blend separate pieces smoothly together [Smooth Harmony]",
+    "453. Intractable (adj.) — Stubbornly hard to manage, fix, or control – [Stubborn Chaos]",
+    "454. Intransigent (adj.) — Totally refusing to compromise, bend, or meet [Zero-Compromise]",
+    "455. Intrinsic (adj.) — Belonging to the true, core essence of some- [Deep Compliment +1400]",
+    "456. Introspective (adj.) — Thoughtfully looking inward – reflecting qui- [2 AM Deep-Talk +1400]",
+    "457. Inundate (verb) — To flood or overwhelm someone with a huge [Playful Flood +1350]",
+    "458. Invective (noun) — Bitter, harsh, abusive verbal attacks or angry [Fiery Vocabulary]",
+    "459. Inveterate (adj.) — Deeply habitual and practically incurable – [Playful Tease]",
+    "460. Irascible (adj.) — Easily annoyed, quick-tempered, and prone to [Hangry-Mode Tease]"
+  ],
+  "quickFormulasOrRules": [
+    "Integral (Heartfelt Aura +1450) vs Integrate (Smooth Harmony)",
+    "Intractable (Stubborn Chaos) vs Intransigent (Zero-Compromise)",
+    "Invective (Fiery Vocabulary) vs Irascible (Hangry-Mode Tease)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws46-451",
+      "front": "Integral (adj.)",
+      "back": "Absolutely essential, vital, and impossible to",
+      "mnemonic": "Heartfelt Aura +1450 — INTEGER (a whole number) →",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-452",
+      "front": "Integrate (verb)",
+      "back": "To blend separate pieces smoothly together",
+      "mnemonic": "Smooth Harmony — INTEGR- (make whole) →Merging",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-453",
+      "front": "Intractable (adj.)",
+      "back": "Stubbornly hard to manage, fix, or control –",
+      "mnemonic": "Stubborn Chaos — IN (not) + TRACTOR (pull) →",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-454",
+      "front": "Intransigent (adj.)",
+      "back": "Totally refusing to compromise, bend, or meet",
+      "mnemonic": "Zero-Compromise — IN (no) + TRANSACT (make a",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-455",
+      "front": "Intrinsic (adj.)",
+      "back": "Belonging to the true, core essence of some-",
+      "mnemonic": "Deep Compliment +1400 — IN-TRIN-SIC ≈IN-SIDE →Value",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-456",
+      "front": "Introspective (adj.)",
+      "back": "Thoughtfully looking inward – reflecting qui-",
+      "mnemonic": "2 AM Deep-Talk +1400 — INTRO (inside) + SPECT (look)",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-457",
+      "front": "Inundate (verb)",
+      "back": "To flood or overwhelm someone with a huge",
+      "mnemonic": "Playful Flood +1350 — IN + UNDA (wave) →Buried",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-458",
+      "front": "Invective (noun)",
+      "back": "Bitter, harsh, abusive verbal attacks or angry",
+      "mnemonic": "Fiery Vocabulary — IN + VEX (anger) →Spewing",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-459",
+      "front": "Inveterate (adj.)",
+      "back": "Deeply habitual and practically incurable –",
+      "mnemonic": "Playful Tease — IN + VETERAN →A lifelong",
+      "tag": "Word Smart 451–460"
+    },
+    {
+      "id": "fc-ws46-460",
+      "front": "Irascible (adj.)",
+      "back": "Easily annoyed, quick-tempered, and prone to",
+      "mnemonic": "Hangry-Mode Tease — IRATE (angry) + RASCAL →",
+      "tag": "Word Smart 451–460"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws46-01",
+      "question": "Our evening phone calls have become an _____ part of my day – I can't wind down without them.",
+      "options": [
+        "intractable",
+        "integral",
+        "irascible",
+        "intransigent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Integral (adj.) means Absolutely essential, vital, and impossible to",
+      "mnemonic": "Heartfelt Aura +1450 = Integral.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#451)"
+    },
+    {
+      "id": "mcq-ws46-02",
+      "question": "I love how effortlessly you _____ into my friend group – they like you more than me now!",
+      "options": [
+        "invective",
+        "integral",
+        "integrated",
+        "inundate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Integrate (verb) means To blend separate pieces smoothly together",
+      "mnemonic": "Smooth Harmony = Integrate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#452)"
+    },
+    {
+      "id": "mcq-ws46-03",
+      "question": "Our 'where should we eat tonight?' debate is the most _____ mystery in modern history.",
+      "options": [
+        "intractable",
+        "intrinsic",
+        "irascible",
+        "introspective"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intractable (adj.) means Stubbornly hard to manage, fix, or control –",
+      "mnemonic": "Stubborn Chaos = Intractable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#453)"
+    },
+    {
+      "id": "mcq-ws46-04",
+      "question": "I'm chill about everything except pineapple on pizza – on that, I remain _____!",
+      "options": [
+        "intransigent",
+        "intractable",
+        "intrinsic",
+        "introspective"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intransigent (adj.) means Totally refusing to compromise, bend, or meet",
+      "mnemonic": "Zero-Compromise = Intransigent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#454)"
+    },
+    {
+      "id": "mcq-ws46-05",
+      "question": "Choose the closest SYNONYM of 'INTRINSIC':",
+      "options": [
+        "Verbal Abuse",
+        "Reflective",
+        "Blend",
+        "Inherent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Intrinsic (adj.) means belonging to the true, core essence of some-. Synonyms: inherent, innate, core, essential | Antonym: extrinsic.",
+      "mnemonic": "Deep Compliment +1400 = Intrinsic.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#455)"
+    },
+    {
+      "id": "mcq-ws46-06",
+      "question": "Feeling a little _____ tonight – wanna go for a quiet drive and talk?",
+      "options": [
+        "intractable",
+        "introspective",
+        "intransigent",
+        "inveterate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Introspective (adj.) means Thoughtfully looking inward – reflecting qui-",
+      "mnemonic": "2 AM Deep-Talk +1400 = Introspective.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 451–460 (#456)"
+    },
+    {
+      "id": "mcq-ws46-07",
+      "question": "Sorry I missed your call – work _____ me today, so let me make it up to you tonight!",
+      "options": [
+        "intransigent",
+        "inundated",
+        "integrate",
+        "intractable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inundate (verb) means To flood or overwhelm someone with a huge",
+      "mnemonic": "Playful Flood +1350 = Inundate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 451–460 (#457)"
+    },
+    {
+      "id": "mcq-ws46-08",
+      "question": "That sports commentator threw pure _____ at the referee for ten straight minutes.",
+      "options": [
+        "integral",
+        "integrate",
+        "invective",
+        "introspective"
+      ],
+      "correctIndex": 2,
+      "explanation": "Invective (noun) means Bitter, harsh, abusive verbal attacks or angry",
+      "mnemonic": "Fiery Vocabulary = Invective.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#458)"
+    },
+    {
+      "id": "mcq-ws46-09",
+      "question": "Fair warning: I'm an _____ romantic – expect random flowers on regular Tuesdays.",
+      "options": [
+        "inveterate",
+        "irascible",
+        "intransigent",
+        "intractable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inveterate (adj.) means Deeply habitual and practically incurable –",
+      "mnemonic": "Playful Tease = Inveterate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#459)"
+    },
+    {
+      "id": "mcq-ws46-10",
+      "question": "Don't talk to me before morning coffee – I get mildly _____, and snacks are the only cure!",
+      "options": [
+        "introspective",
+        "integral",
+        "intrinsic",
+        "irascible"
+      ],
+      "correctIndex": 3,
+      "explanation": "Irascible (adj.) means Easily annoyed, quick-tempered, and prone to",
+      "mnemonic": "Hangry-Mode Tease = Irascible.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 451–460 (#460)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-571-580",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 58: Words 571–580 (Parody → Paucity)",
+  "subtitle": "Set 58 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 58 (Words 571–580)",
+  "summaryPoints": [
+    "571. Parody (noun) — A hilarious, exaggerated spoof or playful imi- [Comedy / Banter Aura]",
+    "572. Parsimonious (adj.) — Painfully stingy, ultra-cheap, and clutching [Generous BF Contrast]",
+    "573. Partisan (noun) — A fiercely loyal, one-sided supporter of a per- [Loyal Team Aura]",
+    "574. Patent (adj.) — As an adjective: blatantly obvious, unmistak- [Clear & Obvious]",
+    "575. Paternal (adj.) — Fatherly, protective, and caring in the way a [Warm Family Aura]",
+    "576. Pathology (noun) — The study of diseases – or any deeply un- [Smart / Analytical]",
+    "577. Patriarch (noun) — The respected male head, elder, or founding [Respectful Family Aura]",
+    "578. Patrician (noun) — Aristocratic, noble, refined, and effortlessly [Old-Money Class Aura]",
+    "579. Patronize (verb) — 1) To talk down to someone like they're a [Equal-Partner Aura +1450]",
+    "580. Paucity (noun) — A tiny scarcity, shortage, or frustratingly small [Witty / Expressive]"
+  ],
+  "quickFormulasOrRules": [
+    "Parody (Comedy / Banter Aura) vs Parsimonious (Generous BF Contrast)",
+    "Partisan (Loyal Team Aura) vs Patent (Clear & Obvious)",
+    "Patrician (Old-Money Class Aura) vs Paucity (Witty / Expressive)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws58-571",
+      "front": "Parody (noun)",
+      "back": "A hilarious, exaggerated spoof or playful imi-",
+      "mnemonic": "Comedy / Banter Aura — Think of a funny parody video or your",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-572",
+      "front": "Parsimonious (adj.)",
+      "back": "Painfully stingy, ultra-cheap, and clutching",
+      "mnemonic": "Generous BF Contrast — PARSIMONIOUS ≈PURSE-",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-573",
+      "front": "Partisan (noun)",
+      "back": "A fiercely loyal, one-sided supporter of a per-",
+      "mnemonic": "Loyal Team Aura — PART-isan = taking ONE",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-574",
+      "front": "Patent (adj.)",
+      "back": "As an adjective: blatantly obvious, unmistak-",
+      "mnemonic": "Clear & Obvious — Why is an invention patent public?",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-575",
+      "front": "Paternal (adj.)",
+      "back": "Fatherly, protective, and caring in the way a",
+      "mnemonic": "Warm Family Aura — PATER = FATHER (Latin pater,",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-576",
+      "front": "Pathology (noun)",
+      "back": "The study of diseases – or any deeply un-",
+      "mnemonic": "Smart / Analytical — PATHOS (disease/suffering) +",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-577",
+      "front": "Patriarch (noun)",
+      "back": "The respected male head, elder, or founding",
+      "mnemonic": "Respectful Family Aura — PATER (father) + ARCH",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-578",
+      "front": "Patrician (noun)",
+      "back": "Aristocratic, noble, refined, and effortlessly",
+      "mnemonic": "Old-Money Class Aura — Ancient Roman nobles were called",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-579",
+      "front": "Patronize (verb)",
+      "back": "1) To talk down to someone like they're a",
+      "mnemonic": "Equal-Partner Aura +1450 — PATRON (boss/supporter) →",
+      "tag": "Word Smart 571–580"
+    },
+    {
+      "id": "fc-ws58-580",
+      "front": "Paucity (noun)",
+      "back": "A tiny scarcity, shortage, or frustratingly small",
+      "mnemonic": "Witty / Expressive — PAUCITY ≈PAW-CITY (tiny",
+      "tag": "Word Smart 571–580"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws58-01",
+      "question": "Your _____ of how I panic before flights was way too accurate!",
+      "options": [
+        "partisan",
+        "paucity",
+        "pathology",
+        "parody"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parody (noun) means A hilarious, exaggerated spoof or playful imi-",
+      "mnemonic": "Comedy / Banter Aura = Parody.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#571)"
+    },
+    {
+      "id": "mcq-ws58-02",
+      "question": "Smart budgeting is cool, but being _____ on your anniversary dinner is a crime!",
+      "options": [
+        "parsimonious",
+        "paternal",
+        "patent",
+        "paucity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parsimonious (adj.) means Painfully stingy, ultra-cheap, and clutching",
+      "mnemonic": "Generous BF Contrast = Parsimonious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#572)"
+    },
+    {
+      "id": "mcq-ws58-03",
+      "question": "When it comes to defending your cooking, I'm proudly 100% _____!",
+      "options": [
+        "pathology",
+        "patrician",
+        "partisan",
+        "patriarch"
+      ],
+      "correctIndex": 2,
+      "explanation": "Partisan (noun) means A fiercely loyal, one-sided supporter of a per-",
+      "mnemonic": "Loyal Team Aura = Partisan.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#573)"
+    },
+    {
+      "id": "mcq-ws58-04",
+      "question": "Claiming you don't love surprises is _____ nonsense – your face lit up instantly!",
+      "options": [
+        "paternal",
+        "parsimonious",
+        "patriarch",
+        "patent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Patent (adj.) means As an adjective: blatantly obvious, unmistak-",
+      "mnemonic": "Clear & Obvious = Patent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#574)"
+    },
+    {
+      "id": "mcq-ws58-05",
+      "question": "Choose the closest SYNONYM of 'PATERNAL':",
+      "options": [
+        "Disease Study",
+        "Fatherly",
+        "Spoof",
+        "Elder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paternal (adj.) means fatherly, protective, and caring in the way a. Synonyms: fatherly, protective.",
+      "mnemonic": "Warm Family Aura = Paternal.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#575)"
+    },
+    {
+      "id": "mcq-ws58-06",
+      "question": "She's fascinated by medical _____ and loves solving diagnostic mysteries.",
+      "options": [
+        "pathology",
+        "partisan",
+        "paucity",
+        "patrician"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pathology (noun) means The study of diseases – or any deeply un-",
+      "mnemonic": "Smart / Analytical = Pathology.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 571–580 (#576)"
+    },
+    {
+      "id": "mcq-ws58-07",
+      "question": "Her grandfather is the warm, storytelling _____ who brings the whole family together.",
+      "options": [
+        "patrician",
+        "patriarch",
+        "parody",
+        "paucity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Patriarch (noun) means The respected male head, elder, or founding",
+      "mnemonic": "Respectful Family Aura = Patriarch.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 571–580 (#577)"
+    },
+    {
+      "id": "mcq-ws58-08",
+      "question": "In that ivory dress, you've got effortless _____ elegance!",
+      "options": [
+        "parody",
+        "patriarch",
+        "partisan",
+        "patrician"
+      ],
+      "correctIndex": 3,
+      "explanation": "Patrician (noun) means Aristocratic, noble, refined, and effortlessly",
+      "mnemonic": "Old-Money Class Aura = Patrician.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#578)"
+    },
+    {
+      "id": "mcq-ws58-09",
+      "question": "I never want to _____ you – if I accidentally sound mansplainy, call me out!",
+      "options": [
+        "patronize",
+        "patriarch",
+        "paucity",
+        "pathology"
+      ],
+      "correctIndex": 0,
+      "explanation": "Patronize (verb) means 1) To talk down to someone like they're a",
+      "mnemonic": "Equal-Partner Aura +1450 = Patronize.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#579)"
+    },
+    {
+      "id": "mcq-ws58-10",
+      "question": "There's an alarming _____ of hugs in my schedule this week – let's fix that!",
+      "options": [
+        "patriarch",
+        "paucity",
+        "patrician",
+        "parody"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paucity (noun) means A tiny scarcity, shortage, or frustratingly small",
+      "mnemonic": "Witty / Expressive = Paucity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 571–580 (#580)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-701-710",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 71: Words 701–710 (Rustic → Sage)",
+  "subtitle": "Set 71 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 71 (Words 701–710)",
+  "summaryPoints": [
+    "701. Rustic (adj.) — Charmingly countryside, woodsy, cozy, and [Aesthetic Date Aura +1]",
+    "702. Quagmire (noun) — A messy, sticky, tricky situation that's hard [Witty / Storytelling Gem]",
+    "703. Quell (verb) — To calm down, soothe, or put an end to anxi- [Calm-Protector Gem]",
+    "704. Quintessential (adj.) — The purest, ultimate, textbook-perfect exam- [Ultimate-Vibe Gem +1500]",
+    "705. Rapport (noun) — Effortless, warm connection and natural chem- [Instant Chemistry +1500]",
+    "706. Saccharine (adj.) — Sickeningly, overly, fake-sweet – like cheesy [Witty / Playful]",
+    "707. Sacrilege (noun) — Disrespecting or ruining something sacred – [Dramatic / Funny]",
+    "708. Sacrosanct (adj.) — So sacred, special, or off-limits that nobody is [Sweet / Loyal]",
+    "709. Sagacious (adj.) — Deeply wise, sharp-minded, and showing awe- [Wise BF Aura +1400]",
+    "710. Sage (noun) — As a noun: a deeply wise mentor or thinker [Chill Wisdom]"
+  ],
+  "quickFormulasOrRules": [
+    "Rustic (Aesthetic Date Aura +1) vs Quagmire (Witty / Storytelling Gem)",
+    "Quell (Calm-Protector Gem) vs Quintessential (Ultimate-Vibe Gem +1500)",
+    "Sacrosanct (Sweet / Loyal) vs Sage (Chill Wisdom)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws71-701",
+      "front": "Rustic (adj.)",
+      "back": "Charmingly countryside, woodsy, cozy, and",
+      "mnemonic": "Aesthetic Date Aura +1 — RUSTIC ≈RUST + WOOD →",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-702",
+      "front": "Quagmire (noun)",
+      "back": "A messy, sticky, tricky situation that's hard",
+      "mnemonic": "Witty / Storytelling Gem — QUAG + MIRE (mud) →Stuck",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-703",
+      "front": "Quell (verb)",
+      "back": "To calm down, soothe, or put an end to anxi-",
+      "mnemonic": "Calm-Protector Gem — QUELL ≈QUIET + CHILL →",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-704",
+      "front": "Quintessential (adj.)",
+      "back": "The purest, ultimate, textbook-perfect exam-",
+      "mnemonic": "Ultimate-Vibe Gem +1500 — QUINT (5th) + ESSENCE →An-",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-705",
+      "front": "Rapport (noun)",
+      "back": "Effortless, warm connection and natural chem-",
+      "mnemonic": "Instant Chemistry +1500 — Silent T at the end (ra-POR)! Think",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-706",
+      "front": "Saccharine (adj.)",
+      "back": "Sickeningly, overly, fake-sweet – like cheesy",
+      "mnemonic": "Witty / Playful — SACCHARIN is literally an artificial",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-707",
+      "front": "Sacrilege (noun)",
+      "back": "Disrespecting or ruining something sacred –",
+      "mnemonic": "Dramatic / Funny — SACRED + VIOLATE →Breaking",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-708",
+      "front": "Sacrosanct (adj.)",
+      "back": "So sacred, special, or off-limits that nobody is",
+      "mnemonic": "Sweet / Loyal — SACRED + SANCTUARY →",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-709",
+      "front": "Sagacious (adj.)",
+      "back": "Deeply wise, sharp-minded, and showing awe-",
+      "mnemonic": "Wise BF Aura +1400 — SAGE (wise master) + SHARP",
+      "tag": "Word Smart 701–710"
+    },
+    {
+      "id": "fc-ws71-710",
+      "front": "Sage (noun)",
+      "back": "As a noun: a deeply wise mentor or thinker.",
+      "mnemonic": "Chill Wisdom — Think of a calm mountain sage (also",
+      "tag": "Word Smart 701–710"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws71-01",
+      "question": "I found this gorgeous _____ little bakery with brick walls and fresh croissants – Saturday?",
+      "options": [
+        "saccharine",
+        "rustic",
+        "sagacious",
+        "quintessential"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rustic (adj.) means Charmingly countryside, woodsy, cozy, and",
+      "mnemonic": "Aesthetic Date Aura +1 = Rustic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#701)"
+    },
+    {
+      "id": "mcq-ws71-02",
+      "question": "Trying to coordinate a dinner time in our 12-person group chat turned into a total _____.",
+      "options": [
+        "sage",
+        "sacrilege",
+        "rapport",
+        "quagmire"
+      ],
+      "correctIndex": 3,
+      "explanation": "Quagmire (noun) means A messy, sticky, tricky situation that's hard",
+      "mnemonic": "Witty / Storytelling Gem = Quagmire.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#702)"
+    },
+    {
+      "id": "mcq-ws71-03",
+      "question": "Just hearing your voice on the phone immediately _____ all my pre-exam nerves.",
+      "options": [
+        "saccharine",
+        "quelled",
+        "quintessential",
+        "quagmire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quell (verb) means To calm down, soothe, or put an end to anxi-",
+      "mnemonic": "Calm-Protector Gem = Quell.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#703)"
+    },
+    {
+      "id": "mcq-ws71-04",
+      "question": "Hot chocolate, fairy lights, and your laugh – this is the _____ winter evening.",
+      "options": [
+        "sagacious",
+        "quintessential",
+        "saccharine",
+        "rustic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quintessential (adj.) means The purest, ultimate, textbook-perfect exam-",
+      "mnemonic": "Ultimate-Vibe Gem +1500 = Quintessential.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#704)"
+    },
+    {
+      "id": "mcq-ws71-05",
+      "question": "Choose the closest SYNONYM of 'RAPPORT':",
+      "options": [
+        "Blasphemy",
+        "Wise",
+        "Chemistry",
+        "Wise Person"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rapport (noun) means effortless, warm connection and natural chem-. Synonyms: chemistry, harmony, connection, affinity | Antonym: awkwardness.",
+      "mnemonic": "Instant Chemistry +1500 = Rapport.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#705)"
+    },
+    {
+      "id": "mcq-ws71-06",
+      "question": "I'm not gonna feed you _____ pickup lines – I genuinely just love being around you.",
+      "options": [
+        "sacrosanct",
+        "sagacious",
+        "saccharine",
+        "rustic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saccharine (adj.) means Sickeningly, overly, fake-sweet – like cheesy",
+      "mnemonic": "Witty / Playful = Saccharine.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 701–710 (#706)"
+    },
+    {
+      "id": "mcq-ws71-07",
+      "question": "Eating cold pizza without reheating it? Honestly, that's pure _____!",
+      "options": [
+        "quagmire",
+        "sacrilege",
+        "rapport",
+        "sage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sacrilege (noun) means Disrespecting or ruining something sacred –",
+      "mnemonic": "Dramatic / Funny = Sacrilege.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 701–710 (#707)"
+    },
+    {
+      "id": "mcq-ws71-08",
+      "question": "Our Friday night date is _____ – phones on silent, zero work calls.",
+      "options": [
+        "rustic",
+        "sacrosanct",
+        "sagacious",
+        "quintessential"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sacrosanct (adj.) means So sacred, special, or off-limits that nobody is",
+      "mnemonic": "Sweet / Loyal = Sacrosanct.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#708)"
+    },
+    {
+      "id": "mcq-ws71-09",
+      "question": "Okay, that was actually super _____ advice – remind me to always listen to you.",
+      "options": [
+        "sacrosanct",
+        "sagacious",
+        "rustic",
+        "saccharine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sagacious (adj.) means Deeply wise, sharp-minded, and showing awe-",
+      "mnemonic": "Wise BF Aura +1400 = Sagacious.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#709)"
+    },
+    {
+      "id": "mcq-ws71-10",
+      "question": "Your mom gave me some _____ advice: always keep emergency snacks in the car for you.",
+      "options": [
+        "rapport",
+        "sage",
+        "quagmire",
+        "sacrilege"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sage (noun) means As a noun: a deeply wise mentor or thinker.",
+      "mnemonic": "Chill Wisdom = Sage.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 701–710 (#710)"
+    }
+  ],
+  "written": []
+}

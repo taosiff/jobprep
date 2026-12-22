@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-791-800",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 80: Words 791–800 (Transcend → Unremitting)",
+  "subtitle": "Set 80 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 80 (Words 791–800)",
+  "summaryPoints": [
+    "791. Transcend (verb) — To rise far above ordinary limits – going be- [Poetic Romance Aura +1]",
+    "792. Transgress (verb) — To cross a line, break a rule, or step over a [Playful Rule-Breaker]",
+    "793. Transient (adj.) — Temporary, brief, and passing quickly – here [Poetic Perspective Aur]",
+    "794. Trepidation (noun) — Nervous butterflies, anxious hesitation, or mild [Relatable / Honest]",
+    "795. Turpitude (noun) — Deep moral wickedness, shameless sleaziness, [High-Standards Aura]",
+    "796. Ubiquitous (adj.) — Seeming to be literally EVERYWHERE at [Observant Everyday Aur]",
+    "797. Unconscionable (adj.) — Shockingly unfair, outrageous, or completely [Bold / Dramatic]",
+    "798. Unctuous (adj.) — Fake-sweet, overly oily, and insincerely flat- [BS-Detector Aura]",
+    "799. Uniform (adj.) — Consistent, even, and the same all the way [Clean / Consistent]",
+    "800. Unremitting (adj.) — Never stopping, never slowing down, and re- [Intense / Relentless]"
+  ],
+  "quickFormulasOrRules": [
+    "Transcend (Poetic Romance Aura +1) vs Transgress (Playful Rule-Breaker)",
+    "Transient (Poetic Perspective Aur) vs Trepidation (Relatable / Honest)",
+    "Unctuous (BS-Detector Aura) vs Unremitting (Intense / Relentless)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws80-791",
+      "front": "Transcend (verb)",
+      "back": "To rise far above ordinary limits – going be-",
+      "mnemonic": "Poetic Romance Aura +1 — TRANS (across/beyond) + AS-",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-792",
+      "front": "Transgress (verb)",
+      "back": "To cross a line, break a rule, or step over a",
+      "mnemonic": "Playful Rule-Breaker — TRANS (across) + GRESS (step)",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-793",
+      "front": "Transient (adj.)",
+      "back": "Temporary, brief, and passing quickly – here",
+      "mnemonic": "Poetic Perspective Aur — TRANSIT →Like a traveler in tran-",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-794",
+      "front": "Trepidation (noun)",
+      "back": "Nervous butterflies, anxious hesitation, or mild",
+      "mnemonic": "Relatable / Honest — TREPID ≈TREMBLING →Heart",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-795",
+      "front": "Turpitude (noun)",
+      "back": "Deep moral wickedness, shameless sleaziness,",
+      "mnemonic": "High-Standards Aura — TURPITUDE ≈TERRIBLE AT-",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-796",
+      "front": "Ubiquitous (adj.)",
+      "back": "Seeming to be literally EVERYWHERE at",
+      "mnemonic": "Observant Everyday Aur — Latin UBIQUE = everywhere →",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-797",
+      "front": "Unconscionable (adj.)",
+      "back": "Shockingly unfair, outrageous, or completely",
+      "mnemonic": "Bold / Dramatic — UN + CONSCIENCE →So wrong",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-798",
+      "front": "Unctuous (adj.)",
+      "back": "Fake-sweet, overly oily, and insincerely flat-",
+      "mnemonic": "BS-Detector Aura — OINTMENT / OIL →Greasy,",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-799",
+      "front": "Uniform (adj.)",
+      "back": "Consistent, even, and the same all the way",
+      "mnemonic": "Clean / Consistent — UNI (one) + FORM (shape) →",
+      "tag": "Word Smart 791–800"
+    },
+    {
+      "id": "fc-ws80-800",
+      "front": "Unremitting (adj.)",
+      "back": "Never stopping, never slowing down, and re-",
+      "mnemonic": "Intense / Relentless — UN (not) + REMIT (ease up/let",
+      "tag": "Word Smart 791–800"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws80-01",
+      "question": "What we have _____ all the little daily stresses – one call with you resets my whole world.",
+      "options": [
+        "transgress",
+        "transcends",
+        "turpitude",
+        "unctuous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transcend (verb) means To rise far above ordinary limits – going be-",
+      "mnemonic": "Poetic Romance Aura +1 = Transcend.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#791)"
+    },
+    {
+      "id": "mcq-ws80-02",
+      "question": "Real respect means knowing each other's boundaries and never _____ them.",
+      "options": [
+        "transgressing",
+        "turpitude",
+        "transient",
+        "transcend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transgress (verb) means To cross a line, break a rule, or step over a",
+      "mnemonic": "Playful Rule-Breaker = Transgress.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#792)"
+    },
+    {
+      "id": "mcq-ws80-03",
+      "question": "Bad weeks are _____, okay? We'll get through this together and look back smiling.",
+      "options": [
+        "ubiquitous",
+        "unremitting",
+        "transient",
+        "uniform"
+      ],
+      "correctIndex": 2,
+      "explanation": "Transient (adj.) means Temporary, brief, and passing quickly – here",
+      "mnemonic": "Poetic Perspective Aur = Transient.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#793)"
+    },
+    {
+      "id": "mcq-ws80-04",
+      "question": "I walked up to you on our first date with total _____, trying to act cool!",
+      "options": [
+        "turpitude",
+        "trepidation",
+        "unctuous",
+        "transcend"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trepidation (noun) means Nervous butterflies, anxious hesitation, or mild",
+      "mnemonic": "Relatable / Honest = Trepidation.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#794)"
+    },
+    {
+      "id": "mcq-ws80-05",
+      "question": "Choose the closest SYNONYM of 'TURPITUDE':",
+      "options": [
+        "Depravity",
+        "Temporary",
+        "Consistent",
+        "Nervousness"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turpitude (noun) means deep moral wickedness, shameless sleaziness,. Synonyms: depravity, corruption, wickedness, baseness | Antonym: virtue.",
+      "mnemonic": "High-Standards Aura = Turpitude.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#795)"
+    },
+    {
+      "id": "mcq-ws80-06",
+      "question": "Fairy-light rooftop cafes have become totally _____ in this neighborhood!",
+      "options": [
+        "transient",
+        "ubiquitous",
+        "unremitting",
+        "unconscionable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ubiquitous (adj.) means Seeming to be literally EVERYWHERE at",
+      "mnemonic": "Observant Everyday Aur = Ubiquitous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 791–800 (#796)"
+    },
+    {
+      "id": "mcq-ws80-07",
+      "question": "Charging $9 for a tiny scoop of ice cream is genuinely _____!",
+      "options": [
+        "unremitting",
+        "unconscionable",
+        "unctuous",
+        "transient"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unconscionable (adj.) means Shockingly unfair, outrageous, or completely",
+      "mnemonic": "Bold / Dramatic = Unconscionable.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 791–800 (#797)"
+    },
+    {
+      "id": "mcq-ws80-08",
+      "question": "I hate _____ flattery – when I compliment you, I mean every single word.",
+      "options": [
+        "transient",
+        "unremitting",
+        "ubiquitous",
+        "unctuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Unctuous (adj.) means Fake-sweet, overly oily, and insincerely flat-",
+      "mnemonic": "BS-Detector Aura = Unctuous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#798)"
+    },
+    {
+      "id": "mcq-ws80-09",
+      "question": "One thing I adore about you is your _____ kindness – you're warm to literally everyone.",
+      "options": [
+        "transient",
+        "unctuous",
+        "uniform",
+        "unconscionable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uniform (adj.) means Consistent, even, and the same all the way",
+      "mnemonic": "Clean / Consistent = Uniform.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#799)"
+    },
+    {
+      "id": "mcq-ws80-10",
+      "question": "After a week of _____ exams and rain, we seriously deserve a cozy date night.",
+      "options": [
+        "transient",
+        "unremitting",
+        "unctuous",
+        "uniform"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unremitting (adj.) means Never stopping, never slowing down, and re-",
+      "mnemonic": "Intense / Relentless = Unremitting.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 791–800 (#800)"
+    }
+  ],
+  "written": []
+}

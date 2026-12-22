@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-181-190",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 19: Words 181–190 (Compelling → Concord)",
+  "subtitle": "Set 19 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 19 (Words 181–190)",
+  "summaryPoints": [
+    "181. Compelling (adj.) — Forceful, convincing, and irresistibly capti- [Magnetic Hook]",
+    "182. Compendium (noun) — A concise yet comprehensive collection, com- [Master Collection]",
+    "183. Complacent (adj.) — Smugly self-satisfied and uncritically content [Too Comfy Trap]",
+    "184. Complement (noun / verb) — Something that completes, balances, or en- [Perfect Match]",
+    "185. Complicity (noun) — Involvement or partnership with others in [Partner in Crime]",
+    "186. Comprehensive (adj.) — Covering everything completely from start to [100% All-Inclusive]",
+    "187. Comprise (verb) — To consist of, include, or be made up of [Whole Contains Parts]",
+    "188. Conciliatory (adj.) — Intended to calm someone down, end an argument, or win back goodwill [Peacemaker Mode]",
+    "189. Concise (adj.) — Brief, clear, and straight to the point—packing [Short & Sharp]",
+    "190. Concord (noun) — A state of total harmony, agreement, and [Pure Harmony]"
+  ],
+  "quickFormulasOrRules": [
+    "Compelling (Magnetic Hook) vs Compendium (Master Collection)",
+    "Complacent (Too Comfy Trap) vs Complement (Perfect Match)",
+    "Conciliatory (Peacemaker Mode) vs Concord (Pure Harmony)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws19-181",
+      "front": "Compelling (adj.)",
+      "back": "Forceful, convincing, and irresistibly capti-",
+      "mnemonic": "Magnetic Hook — Latin \"COM-\" (together) +",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-182",
+      "front": "Compendium (noun)",
+      "back": "A concise yet comprehensive collection, com-",
+      "mnemonic": "Master Collection — Latin \"COM-\" (together) +",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-183",
+      "front": "Complacent (adj.)",
+      "back": "Smugly self-satisfied and uncritically content",
+      "mnemonic": "Too Comfy Trap — Latin \"COM-\" (completely) +",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-184",
+      "front": "Complement (noun / verb)",
+      "back": "Something that completes, balances, or en-",
+      "mnemonic": "Perfect Match — Latin \"COMPLERE\" (to fill up /",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-185",
+      "front": "Complicity (noun)",
+      "back": "Involvement or partnership with others in",
+      "mnemonic": "Partner in Crime — Latin \"COM-\" (together) + \"PLI-",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-186",
+      "front": "Comprehensive (adj.)",
+      "back": "Covering everything completely from start to",
+      "mnemonic": "100% All-Inclusive — From Latin com- (together) + pre-",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-187",
+      "front": "Comprise (verb)",
+      "back": "To consist of, include, or be made up of.",
+      "mnemonic": "Whole Contains Parts — From Latin com- (together) + pre-",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-188",
+      "front": "Conciliatory (adj.)",
+      "back": "Intended to calm someone down, end an argument, or win back goodwill; making a warm peace offering to soothe anger or distrust.",
+      "mnemonic": "Peacemaker Mode — ",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-189",
+      "front": "Concise (adj.)",
+      "back": "Brief, clear, and straight to the point—packing",
+      "mnemonic": "Short & Sharp — From Latin con- (completely) +",
+      "tag": "Word Smart 181–190"
+    },
+    {
+      "id": "fc-ws19-190",
+      "front": "Concord (noun)",
+      "back": "A state of total harmony, agreement, and",
+      "mnemonic": "Pure Harmony — From Latin con- (together) + cor/-",
+      "tag": "Word Smart 181–190"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws19-01",
+      "question": "Researchers presented _____ satellite evidence showing how coastal mangrove restoration dramatically reduces cyclone surge damage.",
+      "options": [
+        "complacent",
+        "compelling",
+        "conciliatory",
+        "comprehensive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Compelling (adj.) means Forceful, convincing, and irresistibly capti-",
+      "mnemonic": "Magnetic Hook = Compelling.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#181)"
+    },
+    {
+      "id": "mcq-ws19-02",
+      "question": "The World Health Organization publishes an annual _____ of clinical guidelines to help hospitals standardize emergency care worldwide.",
+      "options": [
+        "complicity",
+        "compendium",
+        "concord",
+        "complement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Compendium (noun) means A concise yet comprehensive collection, com-",
+      "mnemonic": "Master Collection = Compendium.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#182)"
+    },
+    {
+      "id": "mcq-ws19-03",
+      "question": "Cybersecurity audits exist specifically to prevent engineering teams from growing _____ about routine software patches and access controls.",
+      "options": [
+        "complacent",
+        "conciliatory",
+        "comprehensive",
+        "compelling"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complacent (adj.) means Smugly self-satisfied and uncritically content",
+      "mnemonic": "Too Comfy Trap = Complacent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#183)"
+    },
+    {
+      "id": "mcq-ws19-04",
+      "question": "Modern solar grids use battery storage systems to _____ daytime panels and keep electricity steady after sunset.",
+      "options": [
+        "concord",
+        "complicity",
+        "complement",
+        "compendium"
+      ],
+      "correctIndex": 2,
+      "explanation": "Complement (noun / verb) means Something that completes, balances, or en-",
+      "mnemonic": "Perfect Match = Complement.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#184)"
+    },
+    {
+      "id": "mcq-ws19-05",
+      "question": "Investigative journalists uncovered the logistics firm's _____ in smuggling counterfeit electronics past customs checkpoints.",
+      "options": [
+        "complement",
+        "compendium",
+        "complicity",
+        "concord"
+      ],
+      "correctIndex": 2,
+      "explanation": "Complicity (noun) means Involvement or partnership with others in",
+      "mnemonic": "Partner in Crime = Complicity.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#185)"
+    },
+    {
+      "id": "mcq-ws19-06",
+      "question": "The university released a _____ handbook detailing scholarship rules, lab safety protocols, and graduation requirements in one place.",
+      "options": [
+        "conciliatory",
+        "comprehensive",
+        "compelling",
+        "complacent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comprehensive (adj.) means Covering everything completely from start to",
+      "mnemonic": "100% All-Inclusive = Comprehensive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 181–190 (#186)"
+    },
+    {
+      "id": "mcq-ws19-07",
+      "question": "The new metropolitan transit hub _____ an underground metro platform, an express bus terminal, and a solar-powered pedestrian plaza.",
+      "options": [
+        "conciliatory",
+        "comprises",
+        "comprehensive",
+        "compelling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comprise (verb) means To consist of, include, or be made up of.",
+      "mnemonic": "Whole Contains Parts = Comprise.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 181–190 (#187)"
+    },
+    {
+      "id": "mcq-ws19-08",
+      "question": "After a tense week of strikes, management issued a _____ statement inviting 7",
+      "options": [
+        "concise",
+        "comprehensive",
+        "complacent",
+        "conciliatory"
+      ],
+      "correctIndex": 3,
+      "explanation": "Conciliatory (adj.) means Intended to calm someone down, end an argument, or win back goodwill; making a warm peace offering to soothe anger or distrust.",
+      "mnemonic": "Peacemaker Mode = Conciliatory.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#188)"
+    },
+    {
+      "id": "mcq-ws19-09",
+      "question": "Choose the closest ANTONYM of 'CONCISE':",
+      "options": [
+        "Appeasing",
+        "Smug",
+        "Harmony",
+        "Verbose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Concise (adj.) means brief, clear, and straight to the point—packing; its direct antonym is verbose (antonyms: verbose, wordy, rambling, long-winded).",
+      "mnemonic": "Short & Sharp = Concise (opposite = Verbose).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#189)"
+    },
+    {
+      "id": "mcq-ws19-10",
+      "question": "Centuries-old neighborhoods where temples, mosques, and churches share the same street stand as living symbols of civic _____.",
+      "options": [
+        "complicity",
+        "complement",
+        "concord",
+        "compendium"
+      ],
+      "correctIndex": 2,
+      "explanation": "Concord (noun) means A state of total harmony, agreement, and",
+      "mnemonic": "Pure Harmony = Concord.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 181–190 (#190)"
+    }
+  ],
+  "written": []
+}

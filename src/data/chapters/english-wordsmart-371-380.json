@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-371-380",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 38: Words 371–380 (Genteel → Hackneyed)",
+  "subtitle": "Set 38 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 38 (Words 371–380)",
+  "summaryPoints": [
+    "371. Genteel (adj.) — Polite, refined, graceful, and stylish in manners [Pinky Up, So Classy!]",
+    "372. Gesticulate (verb) — To move your hands, arms, or head expres- [Hands Everywhere!!]",
+    "373. Glut (noun / verb) — As a noun: an excessive, overwhelming over- [Massive Oversupply!]",
+    "374. Grandiloquent (adj.) — Using overly fancy, dramatic, pompous, or [100 Fancy Words!]",
+    "375. Grandiose (adj.) — Impressive, magnificent, or epic in scale— [1000X Huge!]",
+    "376. Gratuitous (adj.) — Uncalled for, unnecessary, unjustified, or done [Unnecessary & Uncalled For!]",
+    "377. Gravity (noun) — Extreme seriousness, importance, or solemnity [Serious Weight!]",
+    "378. Gregarious (adj.) — Sociable, outgoing, and fond of the company [Life of the Party!]",
+    "379. Guile (noun) — Sly, cunning, or deceitful cleverness used to [Sly Fox Trickery!]",
+    "380. Hackneyed (adj.) — Overused, worn-out, stale, and lacking any [Stale & Overused!]"
+  ],
+  "quickFormulasOrRules": [
+    "Genteel (Pinky Up, So Classy!) vs Gesticulate (Hands Everywhere!!)",
+    "Glut (Massive Oversupply!) vs Grandiloquent (100 Fancy Words!)",
+    "Gregarious (Life of the Party!) vs Hackneyed (Stale & Overused!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws38-371",
+      "front": "Genteel (adj.)",
+      "back": "Polite, refined, graceful, and stylish in manners",
+      "mnemonic": "Pinky Up, So Classy! — French \"GENTIL\" (noble, well-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-372",
+      "front": "Gesticulate (verb)",
+      "back": "To move your hands, arms, or head expres-",
+      "mnemonic": "Hands Everywhere!! — Latin \"GESTICULARI\" (to make",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-373",
+      "front": "Glut (noun / verb)",
+      "back": "As a noun: an excessive, overwhelming over-",
+      "mnemonic": "Massive Oversupply! — Latin \"GLUTTIRE\" (to swallow,",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-374",
+      "front": "Grandiloquent (adj.)",
+      "back": "Using overly fancy, dramatic, pompous, or",
+      "mnemonic": "100 Fancy Words! — Latin \"GRANDIS\" (big) + \"LO-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-375",
+      "front": "Grandiose (adj.)",
+      "back": "Impressive, magnificent, or epic in scale—",
+      "mnemonic": "1000X Huge! — Italian \"GRANDIOSO\" (magnif-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-376",
+      "front": "Gratuitous (adj.)",
+      "back": "Uncalled for, unnecessary, unjustified, or done",
+      "mnemonic": "Unnecessary & Uncalled For! — Latin \"GRATUITUS\" (free/un-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-377",
+      "front": "Gravity (noun)",
+      "back": "Extreme seriousness, importance, or solemnity",
+      "mnemonic": "Serious Weight! — Latin \"GRAVIS\" (heavy/serious)",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-378",
+      "front": "Gregarious (adj.)",
+      "back": "Sociable, outgoing, and fond of the company",
+      "mnemonic": "Life of the Party! — Latin \"GREX / GREGIS\" (flock-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-379",
+      "front": "Guile (noun)",
+      "back": "Sly, cunning, or deceitful cleverness used to",
+      "mnemonic": "Sly Fox Trickery! — Old French \"GUILE\" (de-",
+      "tag": "Word Smart 371–380"
+    },
+    {
+      "id": "fc-ws38-380",
+      "front": "Hackneyed (adj.)",
+      "back": "Overused, worn-out, stale, and lacking any",
+      "mnemonic": "Stale & Overused! — Old English \"HACKNEY\" (a",
+      "tag": "Word Smart 371–380"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws38-01",
+      "question": "Classic period dramas often contrast the _____ parlor conversations of wealthy estates with the blunt humor happening downstairs in the kitchens.",
+      "options": [
+        "genteel",
+        "hackneyed",
+        "grandiose",
+        "gratuitous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Genteel (adj.) means Polite, refined, graceful, and stylish in manners",
+      "mnemonic": "Pinky Up, So Classy! = Genteel.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#371)"
+    },
+    {
+      "id": "mcq-ws38-02",
+      "question": "Coaches on crowded stadium sidelines often _____ dramatically so players can read new formations even when roaring crowds drown out verbal calls.",
+      "options": [
+        "gesticulate",
+        "grandiloquent",
+        "glut",
+        "gratuitous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gesticulate (verb) means To move your hands, arms, or head expres-",
+      "mnemonic": "Hands Everywhere!! = Gesticulate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#372)"
+    },
+    {
+      "id": "mcq-ws38-03",
+      "question": "When factories _____ the market with identical smartphones at once, retailers slash prices sharply to clear stagnant warehouse stock.",
+      "options": [
+        "gesticulate",
+        "guile",
+        "glut",
+        "gravity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Glut (noun / verb) means As a noun: an excessive, overwhelming over-",
+      "mnemonic": "Massive Oversupply! = Glut.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#373)"
+    },
+    {
+      "id": "mcq-ws38-04",
+      "question": "Campaign ads frequently hide weak policy details behind _____ slogans promising \"a radiant new epoch of boundless prosperity.",
+      "options": [
+        "genteel",
+        "grandiloquent",
+        "hackneyed",
+        "gregarious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grandiloquent (adj.) means Using overly fancy, dramatic, pompous, or",
+      "mnemonic": "100 Fancy Words! = Grandiloquent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#374)"
+    },
+    {
+      "id": "mcq-ws38-05",
+      "question": "Choose the closest SYNONYM of 'GRANDIOSE':",
+      "options": [
+        "Gesture",
+        "Cunning",
+        "Extravagant",
+        "Pompous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Grandiose (adj.) means impressive, magnificent, or epic in scale—. Synonyms: extravagant, magnificent, ambitious, imposing.",
+      "mnemonic": "1000X Huge! = Grandiose.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#375)"
+    },
+    {
+      "id": "mcq-ws38-06",
+      "question": "Many readers criticized the article for including _____ sensational details that added nothing to the verified facts of the report.",
+      "options": [
+        "gratuitous",
+        "hackneyed",
+        "grandiose",
+        "gregarious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gratuitous (adj.) means Uncalled for, unnecessary, unjustified, or done",
+      "mnemonic": "Unnecessary & Uncalled For! = Gratuitous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 371–380 (#376)"
+    },
+    {
+      "id": "mcq-ws38-07",
+      "question": "Emergency responders emphasized the _____ of the approaching cyclone and 5",
+      "options": [
+        "guile",
+        "glut",
+        "gesticulate",
+        "gravity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gravity (noun) means Extreme seriousness, importance, or solemnity",
+      "mnemonic": "Serious Weight! = Gravity.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 371–380 (#377)"
+    },
+    {
+      "id": "mcq-ws38-08",
+      "question": "Dolphins are remarkably _____ mammals that travel, hunt, and communicate in tight-knit social pods across open oceans.",
+      "options": [
+        "genteel",
+        "grandiloquent",
+        "grandiose",
+        "gregarious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gregarious (adj.) means Sociable, outgoing, and fond of the company",
+      "mnemonic": "Life of the Party! = Gregarious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#378)"
+    },
+    {
+      "id": "mcq-ws38-09",
+      "question": "Choose the closest ANTONYM of 'GUILE':",
+      "options": [
+        "Unnecessary",
+        "Honesty",
+        "Extravagant",
+        "Clichéd"
+      ],
+      "correctIndex": 1,
+      "explanation": "Guile (noun) means sly, cunning, or deceitful cleverness used to; its direct antonym is honesty (antonyms: honesty, candor, frankness, sincerity).",
+      "mnemonic": "Sly Fox Trickery! = Guile (opposite = Honesty).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#379)"
+    },
+    {
+      "id": "mcq-ws38-10",
+      "question": "Modern product ads avoid _____ buzzwords like \"game-changing synergy\" and instead highlight measurable specs that buyers actually trust.",
+      "options": [
+        "gregarious",
+        "gratuitous",
+        "genteel",
+        "hackneyed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hackneyed (adj.) means Overused, worn-out, stale, and lacking any",
+      "mnemonic": "Stale & Overused! = Hackneyed.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 371–380 (#380)"
+    }
+  ],
+  "written": []
+}

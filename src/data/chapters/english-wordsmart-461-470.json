@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-461-470",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 47: Words 461–470 (Ironic → Judicious)",
+  "subtitle": "Set 47 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 47 (Words 461–470)",
+  "summaryPoints": [
+    "461. Ironic (adj.) — Amusingly or sharply opposite to what you'd [Witty Storytelling +1400]",
+    "462. Irrevocable (adj.) — Final, permanent, and impossible to undo or [All-In Commitment +1450]",
+    "463. Itinerant (adj.) — Wandering from place to place with no per- [Travel / Wanderlust]",
+    "464. Jargon (noun) — Specialized insider lingo or technical buz- [Self-Aware Nerd]",
+    "465. Jaundiced (adj.) — Bitter, cynical, or prejudiced – viewing every- [Sharp Perception]",
+    "466. Jaunty (adj.) — Breezy, stylish, cheerful, and brimming with [Main-Character Swag +1]",
+    "467. Jettison (verb) — To toss overboard and ditch something useless, [Stress-Free Aura +1400]",
+    "468. Jingoism (noun) — Loud, aggressive, chest-thumping extreme pa- [Worldly Awareness]",
+    "469. Jocular (adj.) — Playful, joking, lighthearted, and always ready [Warm Humor Aura +1350]",
+    "470. Judicious (adj.) — Smart, level-headed, showing sharp good judg- [Wise Gentleman +1400]"
+  ],
+  "quickFormulasOrRules": [
+    "Ironic (Witty Storytelling +1400) vs Irrevocable (All-In Commitment +1450)",
+    "Itinerant (Travel / Wanderlust) vs Jargon (Self-Aware Nerd)",
+    "Jingoism (Worldly Awareness) vs Judicious (Wise Gentleman +1400)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws47-461",
+      "front": "Ironic (adj.)",
+      "back": "Amusingly or sharply opposite to what you'd",
+      "mnemonic": "Witty Storytelling +1400 — IRON-IC →A sharp, witty twist",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-462",
+      "front": "Irrevocable (adj.)",
+      "back": "Final, permanent, and impossible to undo or",
+      "mnemonic": "All-In Commitment +1450 — IR (not) + REVOKE (take back)",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-463",
+      "front": "Itinerant (adj.)",
+      "back": "Wandering from place to place with no per-",
+      "mnemonic": "Travel / Wanderlust — ITINERARY (travel plan) →Al-",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-464",
+      "front": "Jargon (noun)",
+      "back": "Specialized insider lingo or technical buz-",
+      "mnemonic": "Self-Aware Nerd — JAR-GONE →Weird tech/work",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-465",
+      "front": "Jaundiced (adj.)",
+      "back": "Bitter, cynical, or prejudiced – viewing every-",
+      "mnemonic": "Sharp Perception — JAUNDICE (yellow tint!) →Look-",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-466",
+      "front": "Jaunty (adj.)",
+      "back": "Breezy, stylish, cheerful, and brimming with",
+      "mnemonic": "Main-Character Swag +1 — JAUNT (a fun little outing) →",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-467",
+      "front": "Jettison (verb)",
+      "back": "To toss overboard and ditch something useless,",
+      "mnemonic": "Stress-Free Aura +1400 — JET + TOSS OUT →Dropping",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-468",
+      "front": "Jingoism (noun)",
+      "back": "Loud, aggressive, chest-thumping extreme pa-",
+      "mnemonic": "Worldly Awareness — JINGLE + BOASTING →Loud,",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-469",
+      "front": "Jocular (adj.)",
+      "back": "Playful, joking, lighthearted, and always ready",
+      "mnemonic": "Warm Humor Aura +1350 — JOKE-ULAR →Literally full of",
+      "tag": "Word Smart 461–470"
+    },
+    {
+      "id": "fc-ws47-470",
+      "front": "Judicious (adj.)",
+      "back": "Smart, level-headed, showing sharp good judg-",
+      "mnemonic": "Wise Gentleman +1400 — JUDGE + WISE →Making a",
+      "tag": "Word Smart 461–470"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws47-01",
+      "question": "Isn't it _____ that I used to hate texting, and now I check my phone every five seconds for you?",
+      "options": [
+        "jocular",
+        "judicious",
+        "jaundiced",
+        "ironic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ironic (adj.) means Amusingly or sharply opposite to what you'd",
+      "mnemonic": "Witty Storytelling +1400 = Ironic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#461)"
+    },
+    {
+      "id": "mcq-ws47-02",
+      "question": "No take-backs – you're officially stuck with me, it's an _____ contract!",
+      "options": [
+        "itinerant",
+        "ironic",
+        "irrevocable",
+        "jocular"
+      ],
+      "correctIndex": 2,
+      "explanation": "Irrevocable (adj.) means Final, permanent, and impossible to undo or",
+      "mnemonic": "All-In Commitment +1450 = Irrevocable.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#462)"
+    },
+    {
+      "id": "mcq-ws47-03",
+      "question": "We've turned into _____ cafe-hoppers – three coffee shops in one weekend!",
+      "options": [
+        "itinerant",
+        "judicious",
+        "jaundiced",
+        "jocular"
+      ],
+      "correctIndex": 0,
+      "explanation": "Itinerant (adj.) means Wandering from place to place with no per-",
+      "mnemonic": "Travel / Wanderlust = Itinerant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#463)"
+    },
+    {
+      "id": "mcq-ws47-04",
+      "question": "Sorry for slipping into engineering _____ – in plain English, the code finally works!",
+      "options": [
+        "jargon",
+        "itinerant",
+        "jingoism",
+        "jettison"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jargon (noun) means Specialized insider lingo or technical buz-",
+      "mnemonic": "Self-Aware Nerd = Jargon.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#464)"
+    },
+    {
+      "id": "mcq-ws47-05",
+      "question": "Choose the closest SYNONYM of 'JAUNDICED':",
+      "options": [
+        "Paradoxical",
+        "Permanent",
+        "Nomadic",
+        "Cynical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jaundiced (adj.) means bitter, cynical, or prejudiced – viewing every-. Synonyms: cynical, biased, sour, jaded | Antonym: optimistic.",
+      "mnemonic": "Sharp Perception = Jaundiced.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#465)"
+    },
+    {
+      "id": "mcq-ws47-06",
+      "question": "Love the _____ little wave and that sunglasses tilt – total main-character energy!",
+      "options": [
+        "jaundiced",
+        "jaunty",
+        "itinerant",
+        "judicious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jaunty (adj.) means Breezy, stylish, cheerful, and brimming with",
+      "mnemonic": "Main-Character Swag +1 = Jaunty.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 461–470 (#466)"
+    },
+    {
+      "id": "mcq-ws47-07",
+      "question": "Let's _____ all the weekday stress, silence our phones, and just enjoy tonight.",
+      "options": [
+        "itinerant",
+        "jettison",
+        "jingoism",
+        "irrevocable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jettison (verb) means To toss overboard and ditch something useless,",
+      "mnemonic": "Stress-Free Aura +1400 = Jettison.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 461–470 (#467)"
+    },
+    {
+      "id": "mcq-ws47-08",
+      "question": "Thoughtful pride in your country is great, but loud _____ just fuels pointless hostility.",
+      "options": [
+        "jocular",
+        "jingoism",
+        "jargon",
+        "jettison"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jingoism (noun) means Loud, aggressive, chest-thumping extreme pa-",
+      "mnemonic": "Worldly Awareness = Jingoism.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#468)"
+    },
+    {
+      "id": "mcq-ws47-09",
+      "question": "Your dad was super _____ at dinner – I went from nervous to laughing in five minutes!",
+      "options": [
+        "itinerant",
+        "jocular",
+        "jaundiced",
+        "irrevocable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jocular (adj.) means Playful, joking, lighthearted, and always ready",
+      "mnemonic": "Warm Humor Aura +1350 = Jocular.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#469)"
+    },
+    {
+      "id": "mcq-ws47-10",
+      "question": "Ordering BOTH fries and onion rings? Honestly, the most _____ decision we've made all week.",
+      "options": [
+        "jaundiced",
+        "irrevocable",
+        "judicious",
+        "itinerant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Judicious (adj.) means Smart, level-headed, showing sharp good judg-",
+      "mnemonic": "Wise Gentleman +1400 = Judicious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 461–470 (#470)"
+    }
+  ],
+  "written": []
+}

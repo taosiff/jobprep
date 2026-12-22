@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-661-670",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 67: Words 661–670 (Rancor → Recrimination)",
+  "subtitle": "Set 67 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 67 (Words 661–670)",
+  "summaryPoints": [
+    "661. Rancor (noun) — Deep, bitter, long-lasting resentment or [Mature Calm Aura]",
+    "662. Rapacious (adj.) — Super greedy, ravenous, or aggressively grab- [Playful / Bold Aura]",
+    "663. Rebuke (verb) — To sharply scold, criticize, or call someone out [Assertive / Fair Aura]",
+    "664. Rebut (verb) — To argue back with sharp facts or proof to [Witty Debater Aura]",
+    "665. Recalcitrant (adj.) — Stubbornly rebellious and refusing to cooper- [Stubborn / Funny Aura]",
+    "666. Recant (verb) — To publicly take back something you previ- [Humble / Funny Aura]",
+    "667. Reciprocal (adj.) — Mutual, two-way, and given back equally – [Green-Flag Love +1450]",
+    "668. Reclusive (adj.) — Preferring privacy and staying tucked away [Cozy Introvert Aura]",
+    "669. Recondite (adj.) — Super obscure, deep, or hard for ordinary [Intellectual / Nerdy A]",
+    "670. Recrimination (noun) — Trading bitter accusations back and forth – [Mature Conflict Aura]"
+  ],
+  "quickFormulasOrRules": [
+    "Rancor (Mature Calm Aura) vs Rapacious (Playful / Bold Aura)",
+    "Rebuke (Assertive / Fair Aura) vs Rebut (Witty Debater Aura)",
+    "Reclusive (Cozy Introvert Aura) vs Recrimination (Mature Conflict Aura)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws67-661",
+      "front": "Rancor (noun)",
+      "back": "Deep, bitter, long-lasting resentment or",
+      "mnemonic": "Mature Calm Aura — RANCOR ≈RANCID →Rotten,",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-662",
+      "front": "Rapacious (adj.)",
+      "back": "Super greedy, ravenous, or aggressively grab-",
+      "mnemonic": "Playful / Bold Aura — RAPACIOUS ≈RAPTOR →A",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-663",
+      "front": "Rebuke (verb)",
+      "back": "To sharply scold, criticize, or call someone out",
+      "mnemonic": "Assertive / Fair Aura — RE + BARK →Giving a sharp,",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-664",
+      "front": "Rebut (verb)",
+      "back": "To argue back with sharp facts or proof to",
+      "mnemonic": "Witty Debater Aura — RE + \"BUT...!\" →Jumping in with",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-665",
+      "front": "Recalcitrant (adj.)",
+      "back": "Stubbornly rebellious and refusing to cooper-",
+      "mnemonic": "Stubborn / Funny Aura — RE + CALCITRATE (kick back",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-666",
+      "front": "Recant (verb)",
+      "back": "To publicly take back something you previ-",
+      "mnemonic": "Humble / Funny Aura — RE (back) + CANT (sing/say) →",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-667",
+      "front": "Reciprocal (adj.)",
+      "back": "Mutual, two-way, and given back equally –",
+      "mnemonic": "Green-Flag Love +1450 — RECI-PRO-CAL →Giving back",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-668",
+      "front": "Reclusive (adj.)",
+      "back": "Preferring privacy and staying tucked away",
+      "mnemonic": "Cozy Introvert Aura — RE + CLOSE →Closing the door",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-669",
+      "front": "Recondite (adj.)",
+      "back": "Super obscure, deep, or hard for ordinary",
+      "mnemonic": "Intellectual / Nerdy A — RE + CONCEALED →Hidden so",
+      "tag": "Word Smart 661–670"
+    },
+    {
+      "id": "fc-ws67-670",
+      "front": "Recrimination (noun)",
+      "back": "Trading bitter accusations back and forth –",
+      "mnemonic": "Mature Conflict Aura — RE (back) + CRIME →Throwing",
+      "tag": "Word Smart 661–670"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws67-01",
+      "question": "Even when we disagree, there's never any _____ between us – we fix it and hug it out.",
+      "options": [
+        "rapacious",
+        "rancor",
+        "recrimination",
+        "reclusive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rancor (noun) means Deep, bitter, long-lasting resentment or",
+      "mnemonic": "Mature Calm Aura = Rancor.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#661)"
+    },
+    {
+      "id": "mcq-ws67-02",
+      "question": "My _____ appetite kicked in the second the biryani platter hit the table.",
+      "options": [
+        "rapacious",
+        "reciprocal",
+        "reclusive",
+        "recalcitrant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rapacious (adj.) means Super greedy, ravenous, or aggressively grab-",
+      "mnemonic": "Playful / Bold Aura = Rapacious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#662)"
+    },
+    {
+      "id": "mcq-ws67-03",
+      "question": "She gave me a playful _____ for checking my phone during our movie.",
+      "options": [
+        "rebut",
+        "rebuke",
+        "recant",
+        "recalcitrant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rebuke (verb) means To sharply scold, criticize, or call someone out",
+      "mnemonic": "Assertive / Fair Aura = Rebuke.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#663)"
+    },
+    {
+      "id": "mcq-ws67-04",
+      "question": "In an IBA/Bank exam context, which word best expresses \"to argue back with sharp facts or proof to\"? _____",
+      "options": [
+        "rebut",
+        "recant",
+        "recrimination",
+        "rebuke"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rebut (verb) means To argue back with sharp facts or proof to",
+      "mnemonic": "Witty Debater Aura = Rebut.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#664)"
+    },
+    {
+      "id": "mcq-ws67-05",
+      "question": "Choose the closest SYNONYM of 'RECALCITRANT':",
+      "options": [
+        "Solitary",
+        "Stubborn",
+        "Scold",
+        "Counter-Accusation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Recalcitrant (adj.) means stubbornly rebellious and refusing to cooper-. Synonyms: stubborn, defiant, unruly, obstinate | Antonym: cooperative.",
+      "mnemonic": "Stubborn / Funny Aura = Recalcitrant.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#665)"
+    },
+    {
+      "id": "mcq-ws67-06",
+      "question": "I once said rom-coms are boring, and after watching one with you, I officially _____.",
+      "options": [
+        "rebut",
+        "rancor",
+        "rebuke",
+        "recant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Recant (verb) means To publicly take back something you previ-",
+      "mnemonic": "Humble / Funny Aura = Recant.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 661–670 (#666)"
+    },
+    {
+      "id": "mcq-ws67-07",
+      "question": "The best part about us is how _____ our effort is – nobody ever has to beg for attention.",
+      "options": [
+        "reclusive",
+        "rapacious",
+        "reciprocal",
+        "recondite"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reciprocal (adj.) means Mutual, two-way, and given back equally –",
+      "mnemonic": "Green-Flag Love +1450 = Reciprocal.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 661–670 (#667)"
+    },
+    {
+      "id": "mcq-ws67-08",
+      "question": "Let's go full _____ mode this weekend – phones off, blankets on, zero plans.",
+      "options": [
+        "recalcitrant",
+        "recondite",
+        "reclusive",
+        "reciprocal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reclusive (adj.) means Preferring privacy and staying tucked away",
+      "mnemonic": "Cozy Introvert Aura = Reclusive.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#668)"
+    },
+    {
+      "id": "mcq-ws67-09",
+      "question": "Sorry for going off on _____ coffee-roasting trivia – I just love watching you pretend to care!",
+      "options": [
+        "reciprocal",
+        "reclusive",
+        "recalcitrant",
+        "recondite"
+      ],
+      "correctIndex": 3,
+      "explanation": "Recondite (adj.) means Super obscure, deep, or hard for ordinary",
+      "mnemonic": "Intellectual / Nerdy A = Recondite.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#669)"
+    },
+    {
+      "id": "mcq-ws67-10",
+      "question": "Let's skip the _____ about who forgot the umbrella and just laugh in the rain.",
+      "options": [
+        "recriminations",
+        "reclusive",
+        "reciprocal",
+        "rancor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Recrimination (noun) means Trading bitter accusations back and forth –",
+      "mnemonic": "Mature Conflict Aura = Recrimination.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 661–670 (#670)"
+    }
+  ],
+  "written": []
+}

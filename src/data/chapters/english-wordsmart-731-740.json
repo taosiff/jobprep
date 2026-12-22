@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-731-740",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 74: Words 731–740 (Sloth → Spurious)",
+  "subtitle": "Set 74 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 74 (Words 731–740)",
+  "summaryPoints": [
+    "731. Sloth (Lifestyle Pair) — Sloth (n.): Total laziness and zero urge to [Funny / Grounded]",
+    "732. Sobriety (Lifestyle Pair) — Sloth (n.): Total laziness and zero urge to [Funny / Grounded]",
+    "733. Solicitous (adj.) — Warmly attentive, thoughtful, and genuinely [Caring BF Aura +1500]",
+    "734. Solvent (Everyday Pair) — Solvent (adj.): Having enough money to pay [Witty / Smart]",
+    "735. Soporific (Everyday Pair) — Solvent (adj.): Having enough money to pay [Witty / Smart]",
+    "736. Sordid (Action Pair) — Sordid (adj.): Dirty, sleazy, messy, or shady [Expressive]",
+    "737. Spawn (Action Pair) — Sordid (adj.): Dirty, sleazy, messy, or shady [Expressive]",
+    "738. Specious (adj.) — Sounds super smooth and logical on the sur- [Sharp-Minded Aura]",
+    "739. Sporadic (adj.) — Happening only once in a while, irregularly, [Smooth Texting +1300]",
+    "740. Spurious (adj.) — Fake, bogus, phony, or not authentic – com- [No-BS Aura]"
+  ],
+  "quickFormulasOrRules": [
+    "Sloth (Funny / Grounded) vs Sobriety (Funny / Grounded)",
+    "Solicitous (Caring BF Aura +1500) vs Solvent (Witty / Smart)",
+    "Specious (Sharp-Minded Aura) vs Spurious (No-BS Aura)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws74-731",
+      "front": "Sloth (Lifestyle Pair)",
+      "back": "Sloth (n.): Total laziness and zero urge to",
+      "mnemonic": "Funny / Grounded — SLOTH = the famously slow tree",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-732",
+      "front": "Sobriety (Lifestyle Pair)",
+      "back": "Sloth (n.): Total laziness and zero urge to",
+      "mnemonic": "Funny / Grounded — SLOTH = the famously slow tree",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-733",
+      "front": "Solicitous (adj.)",
+      "back": "Warmly attentive, thoughtful, and genuinely",
+      "mnemonic": "Caring BF Aura +1500 — SO-CARING + ATTENTIVE →",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-734",
+      "front": "Solvent (Everyday Pair)",
+      "back": "Solvent (adj.): Having enough money to pay",
+      "mnemonic": "Witty / Smart — SOLVENT = can SOLVE bills",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-735",
+      "front": "Soporific (Everyday Pair)",
+      "back": "Solvent (adj.): Having enough money to pay",
+      "mnemonic": "Witty / Smart — SOLVENT = can SOLVE bills",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-736",
+      "front": "Sordid (Action Pair)",
+      "back": "Sordid (adj.): Dirty, sleazy, messy, or shady.",
+      "mnemonic": "Expressive — SORDID = SOUR + DIRTY",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-737",
+      "front": "Spawn (Action Pair)",
+      "back": "Sordid (adj.): Dirty, sleazy, messy, or shady.",
+      "mnemonic": "Expressive — SORDID = SOUR + DIRTY",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-738",
+      "front": "Specious (adj.)",
+      "back": "Sounds super smooth and logical on the sur-",
+      "mnemonic": "Sharp-Minded Aura — SPECIOUS ≈SUSPICIOUS →A",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-739",
+      "front": "Sporadic (adj.)",
+      "back": "Happening only once in a while, irregularly,",
+      "mnemonic": "Smooth Texting +1300 — SPORADIC ≈SPARSE + ER-",
+      "tag": "Word Smart 731–740"
+    },
+    {
+      "id": "fc-ws74-740",
+      "front": "Spurious (adj.)",
+      "back": "Fake, bogus, phony, or not authentic – com-",
+      "mnemonic": "No-BS Aura — SPURIOUS ≈PHONY / SUS →",
+      "tag": "Word Smart 731–740"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws74-01",
+      "question": "Rainy Sunday rule: zero alarms, maximum blankets, and unapologetic _____.",
+      "options": [
+        "spurious",
+        "sloth",
+        "specious",
+        "sobriety"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sloth (Lifestyle Pair) means Sloth (n.): Total laziness and zero urge to",
+      "mnemonic": "Funny / Grounded = Sloth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#731)"
+    },
+    {
+      "id": "mcq-ws74-02",
+      "question": "I love how you handle serious decisions with total _____ and grace.",
+      "options": [
+        "solicitous",
+        "sordid",
+        "sloth",
+        "sobriety"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sobriety (Lifestyle Pair) means Sloth (n.): Total laziness and zero urge to",
+      "mnemonic": "Funny / Grounded = Sobriety.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#732)"
+    },
+    {
+      "id": "mcq-ws74-03",
+      "question": "He was so _____ when I had a fever – he literally showed up with hot soup and ginger tea.",
+      "options": [
+        "specious",
+        "sporadic",
+        "spurious",
+        "solicitous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solicitous (adj.) means Warmly attentive, thoughtful, and genuinely",
+      "mnemonic": "Caring BF Aura +1500 = Solicitous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#733)"
+    },
+    {
+      "id": "mcq-ws74-04",
+      "question": "Good news: payday hit, so I'm officially _____ enough to treat you to sushi!",
+      "options": [
+        "soporific",
+        "sporadic",
+        "solvent",
+        "specious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Solvent (Everyday Pair) means Solvent (adj.): Having enough money to pay",
+      "mnemonic": "Witty / Smart = Solvent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#734)"
+    },
+    {
+      "id": "mcq-ws74-05",
+      "question": "Choose the closest SYNONYM of 'SOPORIFIC':",
+      "options": [
+        "Occasional",
+        "Attentive",
+        "Sleazy",
+        "Financially Sound / Sleep-Inducing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Soporific (Everyday Pair) means solvent (adj.): having enough money to pay. Synonyms: financially sound / sleep-inducing.",
+      "mnemonic": "Witty / Smart = Soporific.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#735)"
+    },
+    {
+      "id": "mcq-ws74-06",
+      "question": "Skip the _____ reality-TV drama – let's watch a cozy travel vlog instead.",
+      "options": [
+        "sobriety",
+        "spurious",
+        "sordid",
+        "spawn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sordid (Action Pair) means Sordid (adj.): Dirty, sleazy, messy, or shady.",
+      "mnemonic": "Expressive = Sordid.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 731–740 (#736)"
+    },
+    {
+      "id": "mcq-ws74-07",
+      "question": "One random midnight text about waffles _____ our favorite weekend tradition.",
+      "options": [
+        "specious",
+        "sobriety",
+        "spawned",
+        "sordid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spawn (Action Pair) means Sordid (adj.): Dirty, sleazy, messy, or shady.",
+      "mnemonic": "Expressive = Spawn.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 731–740 (#737)"
+    },
+    {
+      "id": "mcq-ws74-08",
+      "question": "Saying 'ice cream has milk so it counts as breakfast' is a hilariously _____ argument!",
+      "options": [
+        "solicitous",
+        "spurious",
+        "specious",
+        "sporadic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Specious (adj.) means Sounds super smooth and logical on the sur-",
+      "mnemonic": "Sharp-Minded Aura = Specious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#738)"
+    },
+    {
+      "id": "mcq-ws74-09",
+      "question": "Sorry my replies are _____ today – signal in the hills is awful, calling you tonight!",
+      "options": [
+        "solicitous",
+        "spurious",
+        "sporadic",
+        "specious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sporadic (adj.) means Happening only once in a while, irregularly,",
+      "mnemonic": "Smooth Texting +1300 = Sporadic.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#739)"
+    },
+    {
+      "id": "mcq-ws74-10",
+      "question": "His _____ claim that he 'forgot his wallet' fooled absolutely nobody.",
+      "options": [
+        "specious",
+        "sporadic",
+        "spurious",
+        "solicitous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spurious (adj.) means Fake, bogus, phony, or not authentic – com-",
+      "mnemonic": "No-BS Aura = Spurious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 731–740 (#740)"
+    }
+  ],
+  "written": []
+}

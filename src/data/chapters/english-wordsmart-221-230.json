@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-221-230",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 23: Words 221–230 (Credulous → Dearth)",
+  "subtitle": "Set 23 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 23 (Words 221–230)",
+  "summaryPoints": [
+    "221. Credulous (adj.) — Too ready and eager to believe things without [Easily Fooled]",
+    "222. Criterion (noun) — A standard, rule, or test by which something [Judging Standard]",
+    "223. Cryptic (adj.) — Having a hidden, mysterious, or obscure mean- [Secret & Puzzling]",
+    "224. Culinary (adj.) — Relating to the kitchen, cooking, or the art [Kitchen & Cooking]",
+    "225. Culminate (verb) — To reach the highest point, climax, or final [Grand Finale Peak]",
+    "226. Culpable (adj.) — Deserving blame or censure [Caught Guilty!]",
+    "227. Cursory (adj.) — Hasty, brief, and superficial [0.5s Skim!]",
+    "228. Cynical (adj.) — Believing that people are motivated purely by [Zero Trust Mode!]",
+    "229. Daunt (verb) — To intimidate, discourage, or make someone [500-Page Syllabus!]",
+    "230. Dearth (noun) — A severe scarcity, shortage, or lack of some- [0% Left!]"
+  ],
+  "quickFormulasOrRules": [
+    "Credulous (Easily Fooled) vs Criterion (Judging Standard)",
+    "Cryptic (Secret & Puzzling) vs Culinary (Kitchen & Cooking)",
+    "Cynical (Zero Trust Mode!) vs Dearth (0% Left!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws23-221",
+      "front": "Credulous (adj.)",
+      "back": "Too ready and eager to believe things without",
+      "mnemonic": "Easily Fooled — Latin \"CREDERE\" (to believe)",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-222",
+      "front": "Criterion (noun)",
+      "back": "A standard, rule, or test by which something",
+      "mnemonic": "Judging Standard — Greek \"KRITERION\" (a means",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-223",
+      "front": "Cryptic (adj.)",
+      "back": "Having a hidden, mysterious, or obscure mean-",
+      "mnemonic": "Secret & Puzzling — Greek \"KRYPTOS\" (hidden/se-",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-224",
+      "front": "Culinary (adj.)",
+      "back": "Relating to the kitchen, cooking, or the art",
+      "mnemonic": "Kitchen & Cooking — Latin \"CULINA\" (kitchen) →Pure",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-225",
+      "front": "Culminate (verb)",
+      "back": "To reach the highest point, climax, or final",
+      "mnemonic": "Grand Finale Peak — Latin \"CULMEN\" (top/summit/-",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-226",
+      "front": "Culpable (adj.)",
+      "back": "Deserving blame or censure; guilty of a wrong,",
+      "mnemonic": "Caught Guilty! — From Latin culpa (fault, blame—think",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-227",
+      "front": "Cursory (adj.)",
+      "back": "Hasty, brief, and superficial; done quickly",
+      "mnemonic": "0.5s Skim! — From Latin cursor (runner—like a",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-228",
+      "front": "Cynical (adj.)",
+      "back": "Believing that people are motivated purely by",
+      "mnemonic": "Zero Trust Mode! — From Greek kynikos (dog-like, sneer-",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-229",
+      "front": "Daunt (verb)",
+      "back": "To intimidate, discourage, or make someone",
+      "mnemonic": "500-Page Syllabus! — From Latin domitare (to tame or",
+      "tag": "Word Smart 221–230"
+    },
+    {
+      "id": "fc-ws23-230",
+      "front": "Dearth (noun)",
+      "back": "A severe scarcity, shortage, or lack of some-",
+      "mnemonic": "0% Left! — Related to dear (rare, costly—when",
+      "tag": "Word Smart 221–230"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws23-01",
+      "question": "Phishing scammers routinely prey on _____ inbox users by disguising malicious links as urgent bank verification alerts or lottery windfalls.",
+      "options": [
+        "cryptic",
+        "culinary",
+        "cynical",
+        "credulous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Credulous (adj.) means Too ready and eager to believe things without",
+      "mnemonic": "Easily Fooled = Credulous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#221)"
+    },
+    {
+      "id": "mcq-ws23-02",
+      "question": "Compatibility in communication wasn't just a bonus for them; it was the deciding _____ that turned casual dinners into a serious relationship.",
+      "options": [
+        "culpable",
+        "criterion",
+        "dearth",
+        "cursory"
+      ],
+      "correctIndex": 1,
+      "explanation": "Criterion (noun) means A standard, rule, or test by which something",
+      "mnemonic": "Judging Standard = Criterion.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#222)"
+    },
+    {
+      "id": "mcq-ws23-03",
+      "question": "Historians still debate the meaning of _____ carvings found inside ancient temples, where short symbols may represent forgotten dates or royal decrees.",
+      "options": [
+        "culpable",
+        "cryptic",
+        "credulous",
+        "culinary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cryptic (adj.) means Having a hidden, mysterious, or obscure mean-",
+      "mnemonic": "Secret & Puzzling = Cryptic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#223)"
+    },
+    {
+      "id": "mcq-ws23-04",
+      "question": "Festivals across South Asia showcase centuries-old _____ traditions, passing signature sweets and slow-cooked dishes from grandparents to grandchildren.",
+      "options": [
+        "cynical",
+        "culinary",
+        "cryptic",
+        "culpable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Culinary (adj.) means Relating to the kitchen, cooking, or the art",
+      "mnemonic": "Kitchen & Cooking = Culinary.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#224)"
+    },
+    {
+      "id": "mcq-ws23-05",
+      "question": "Choose the closest SYNONYM of 'CULMINATE':",
+      "options": [
+        "Hasty",
+        "Peak",
+        "Mysterious",
+        "Guilty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Culminate (verb) means to reach the highest point, climax, or final. Synonyms: peak, climax, conclude, finish.",
+      "mnemonic": "Grand Finale Peak = Culminate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#225)"
+    },
+    {
+      "id": "mcq-ws23-06",
+      "question": "A driver who ignores a red light while texting is legally _____ for any collision that follows.",
+      "options": [
+        "cynical",
+        "culpable",
+        "cursory",
+        "credulous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Culpable (adj.) means Deserving blame or censure; guilty of a wrong,",
+      "mnemonic": "Caught Guilty! = Culpable.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 221–230 (#226)"
+    },
+    {
+      "id": "mcq-ws23-07",
+      "question": "A _____ inspection of a used laptop misses hidden battery wear and dead pixels that show up during stress tests.",
+      "options": [
+        "credulous",
+        "cursory",
+        "culpable",
+        "culinary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cursory (adj.) means Hasty, brief, and superficial; done quickly",
+      "mnemonic": "0.5s Skim! = Cursory.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 221–230 (#227)"
+    },
+    {
+      "id": "mcq-ws23-08",
+      "question": "Years of misleading ads can leave shoppers _____ about \"limited-time flash sales\" that mysteriously repeat every weekend.",
+      "options": [
+        "culpable",
+        "cryptic",
+        "credulous",
+        "cynical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cynical (adj.) means Believing that people are motivated purely by",
+      "mnemonic": "Zero Trust Mode! = Cynical.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#228)"
+    },
+    {
+      "id": "mcq-ws23-09",
+      "question": "Choose the closest ANTONYM of 'DAUNT':",
+      "options": [
+        "Peak",
+        "Encourage",
+        "Skeptical",
+        "Standard"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daunt (verb) means to intimidate, discourage, or make someone; its direct antonym is encourage (antonyms: encourage, embolden, hearten, inspire).",
+      "mnemonic": "500-Page Syllabus! = Daunt (opposite = Encourage).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#229)"
+    },
+    {
+      "id": "mcq-ws23-10",
+      "question": "A prolonged _____ of rainfall forces regional authorities to ration irrigation water and prioritize drinking supplies.",
+      "options": [
+        "criterion",
+        "culminate",
+        "dearth",
+        "credulous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dearth (noun) means A severe scarcity, shortage, or lack of some-",
+      "mnemonic": "0% Left! = Dearth.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 221–230 (#230)"
+    }
+  ],
+  "written": []
+}

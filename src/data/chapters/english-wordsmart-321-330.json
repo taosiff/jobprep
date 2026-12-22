@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-321-330",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 33: Words 321–330 (Exalt → Expedient)",
+  "subtitle": "Set 33 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 33 (Words 321–330)",
+  "summaryPoints": [
+    "321. Exalt (verb) — To praise, glorify, or honor someone or some- [High Praise!]",
+    "322. Exasperate (verb) — To annoy, irritate, or frustrate someone in- [Seriously?! Again?!]",
+    "323. Exemplify (verb) — To serve as a classic, typical, or ideal example [Textbook Example!]",
+    "324. Exhaustive (adj.) — Thorough, comprehensive, and complete [Covers Everything!]",
+    "325. Exhort (verb) — To strongly urge, encourage, or push someone [Go Now!!]",
+    "326. Exigency (noun) — An urgent need, pressing demand, or emer- [SOS! Urgent Crisis!]",
+    "327. Existential (adj.) — Relating to existence itself—especially deep [Why Are We Here?]",
+    "328. Exonerate (verb) — To completely free someone from blame, sus- [Cleared! 0% Guilt]",
+    "329. Expatriate (noun / verb) — (n.) A person living permanently or long- [Living Abroad!]",
+    "330. Expedient (adj.) — Convenient, practical, and useful for getting a [Fast Practical Fix!]"
+  ],
+  "quickFormulasOrRules": [
+    "Exalt (High Praise!) vs Exasperate (Seriously?! Again?!)",
+    "Exemplify (Textbook Example!) vs Exhaustive (Covers Everything!)",
+    "Exonerate (Cleared! 0% Guilt) vs Expedient (Fast Practical Fix!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws33-321",
+      "front": "Exalt (verb)",
+      "back": "To praise, glorify, or honor someone or some-",
+      "mnemonic": "High Praise! — Latin \"EX-\" (out/up) + \"ALTUS\"",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-322",
+      "front": "Exasperate (verb)",
+      "back": "To annoy, irritate, or frustrate someone in-",
+      "mnemonic": "Seriously?! Again?! — Latin \"EX-\" (thoroughly) + \"AS-",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-323",
+      "front": "Exemplify (verb)",
+      "back": "To serve as a classic, typical, or ideal example",
+      "mnemonic": "Textbook Example! — Latin \"EXEMPLUM\" (example/-",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-324",
+      "front": "Exhaustive (adj.)",
+      "back": "Thorough, comprehensive, and complete; cov-",
+      "mnemonic": "Covers Everything! — Latin \"EXHAURIRE\" (to draw",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-325",
+      "front": "Exhort (verb)",
+      "back": "To strongly urge, encourage, or push someone",
+      "mnemonic": "Go Now!! — Latin \"EX-\" (thoroughly) +",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-326",
+      "front": "Exigency (noun)",
+      "back": "An urgent need, pressing demand, or emer-",
+      "mnemonic": "SOS! Urgent Crisis! — Latin \"EX-\" (out) + \"AGERE\"",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-327",
+      "front": "Existential (adj.)",
+      "back": "Relating to existence itself—especially deep",
+      "mnemonic": "Why Are We Here? — Latin \"EX-\" (out) + \"SISTERE\"",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-328",
+      "front": "Exonerate (verb)",
+      "back": "To completely free someone from blame, sus-",
+      "mnemonic": "Cleared! 0% Guilt — Latin \"EX-\" (out of/off) +",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-329",
+      "front": "Expatriate (noun / verb)",
+      "back": "(n.) A person living permanently or long-",
+      "mnemonic": "Living Abroad! — Latin \"EX-\" (out of) + \"PA-",
+      "tag": "Word Smart 321–330"
+    },
+    {
+      "id": "fc-ws33-330",
+      "front": "Expedient (adj.)",
+      "back": "Convenient, practical, and useful for getting a",
+      "mnemonic": "Fast Practical Fix! — Latin \"EX-\" (out) + \"PES/-",
+      "tag": "Word Smart 321–330"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws33-01",
+      "question": "Public memorials across the country _____ the courage and sacrifice of citizens who served during moments of national crisis.",
+      "options": [
+        "exemplify",
+        "exalt",
+        "exhort",
+        "exasperate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exalt (verb) means To praise, glorify, or honor someone or some-",
+      "mnemonic": "High Praise! = Exalt.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#321)"
+    },
+    {
+      "id": "mcq-ws33-02",
+      "question": "Repeated flight delays with zero clear updates quickly _____ even the most patient travelers waiting at the gate.",
+      "options": [
+        "exonerate",
+        "exasperate",
+        "exhort",
+        "exalt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exasperate (verb) means To annoy, irritate, or frustrate someone in-",
+      "mnemonic": "Seriously?! Again?! = Exasperate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#322)"
+    },
+    {
+      "id": "mcq-ws33-03",
+      "question": "Modern solar microgrids in rural islands _____ how clean engineering can deliver reliable power without heavy fuel costs.",
+      "options": [
+        "exhort",
+        "exasperate",
+        "exemplify",
+        "exalt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exemplify (verb) means To serve as a classic, typical, or ideal example",
+      "mnemonic": "Textbook Example! = Exemplify.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#323)"
+    },
+    {
+      "id": "mcq-ws33-04",
+      "question": "Aviation regulators conduct an _____ safety inspection before clearing any new aircraft design for commercial passengers.",
+      "options": [
+        "exhaustive",
+        "existential",
+        "expedient",
+        "exhort"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exhaustive (adj.) means Thorough, comprehensive, and complete; cov-",
+      "mnemonic": "Covers Everything! = Exhaustive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#324)"
+    },
+    {
+      "id": "mcq-ws33-05",
+      "question": "Choose the closest SYNONYM of 'EXHORT':",
+      "options": [
+        "Emigrant",
+        "Practical",
+        "Urge",
+        "Illustrate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exhort (verb) means to strongly urge, encourage, or push someone. Synonyms: urge, encourage, implore, spur.",
+      "mnemonic": "Go Now!! = Exhort.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#325)"
+    },
+    {
+      "id": "mcq-ws33-06",
+      "question": "Hospital triage teams reorganize beds and staff within minutes to meet the shifting _____ of incoming trauma cases.",
+      "options": [
+        "exigencies",
+        "exasperate",
+        "expatriate",
+        "existential"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exigency (noun) means An urgent need, pressing demand, or emer-",
+      "mnemonic": "SOS! Urgent Crisis! = Exigency.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 321–330 (#326)"
+    },
+    {
+      "id": "mcq-ws33-07",
+      "question": "Rising sea levels represent an _____ challenge for low-lying coastal communities whose homes and livelihoods depend on the shoreline.",
+      "options": [
+        "existential",
+        "exonerate",
+        "expedient",
+        "exhaustive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Existential (adj.) means Relating to existence itself—especially deep",
+      "mnemonic": "Why Are We Here? = Existential.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 321–330 (#327)"
+    },
+    {
+      "id": "mcq-ws33-08",
+      "question": "Years after the wrongful conviction, newly analyzed DNA evidence finally _____ the man and led to his release.",
+      "options": [
+        "exemplify",
+        "exasperate",
+        "exalt",
+        "exonerated"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exonerate (verb) means To completely free someone from blame, sus-",
+      "mnemonic": "Cleared! 0% Guilt = Exonerate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#328)"
+    },
+    {
+      "id": "mcq-ws33-09",
+      "question": "Choose the closest ANTONYM of 'EXPATRIATE':",
+      "options": [
+        "Practical",
+        "Absolve",
+        "Native",
+        "Illustrate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expatriate (noun / verb) means (n.) a person living permanently or long-; its direct antonym is native (antonyms: native, citizen at home, local, resident).",
+      "mnemonic": "Living Abroad! = Expatriate (opposite = Native).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#329)"
+    },
+    {
+      "id": "mcq-ws33-10",
+      "question": "City officials sometimes adopt _____ temporary detours to keep traffic moving while permanent bridge repairs are underway.",
+      "options": [
+        "exasperate",
+        "existential",
+        "exhaustive",
+        "expedient"
+      ],
+      "correctIndex": 3,
+      "explanation": "Expedient (adj.) means Convenient, practical, and useful for getting a",
+      "mnemonic": "Fast Practical Fix! = Expedient.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 321–330 (#330)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-251-260",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 26: Words 251–260 (Derogatory → Didactic)",
+  "subtitle": "Set 26 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 26 (Words 251–260)",
+  "summaryPoints": [
+    "251. Derogatory (adj.) — Showing a critical, belittling, or disrespect- [Disrespectful Diss]",
+    "252. Desiccate (verb) — To dry out completely by removing every [Bone-Dry Roast]",
+    "253. Despondent (adj.) — Deeply discouraged, downhearted, and los- [Raincloud Mood]",
+    "254. Despot (noun) — A ruler, leader, or authority figure who holds [Iron-Fist Boss]",
+    "255. Destitute (adj.) — Extremely poor and lacking the basic necessi- [Zero-Balance Broke]",
+    "256. Desultory (adj.) — Lacking a clear plan, focus, or purpose [Randomly Jumping!]",
+    "257. Dexterous (adj.) — Showing remarkable skill, speed, and grace— [Smooth Pro Hands!]",
+    "258. Dialectical (adj.) — Relating to the logical discussion and clash [Ideas Merged Into Truth!]",
+    "259. Dictum (noun) — An authoritative, formal pronouncement, de- [Golden Rule / Decree!]",
+    "260. Didactic (adj.) — Intended to teach or instruct—often carrying [Preachy / Teaching!]"
+  ],
+  "quickFormulasOrRules": [
+    "Derogatory (Disrespectful Diss) vs Desiccate (Bone-Dry Roast)",
+    "Despondent (Raincloud Mood) vs Despot (Iron-Fist Boss)",
+    "Dialectical (Ideas Merged Into Truth!) vs Didactic (Preachy / Teaching!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws26-251",
+      "front": "Derogatory (adj.)",
+      "back": "Showing a critical, belittling, or disrespect-",
+      "mnemonic": "Disrespectful Diss — Latin \"DE-\" (down/away) +",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-252",
+      "front": "Desiccate (verb)",
+      "back": "To dry out completely by removing every",
+      "mnemonic": "Bone-Dry Roast — Latin \"DE-\" (thoroughly) + \"SIC-",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-253",
+      "front": "Despondent (adj.)",
+      "back": "Deeply discouraged, downhearted, and los-",
+      "mnemonic": "Raincloud Mood — Latin \"DE-\" (away/down) +",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-254",
+      "front": "Despot (noun)",
+      "back": "A ruler, leader, or authority figure who holds",
+      "mnemonic": "Iron-Fist Boss — Greek \"DESPOTES\" (absolute",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-255",
+      "front": "Destitute (adj.)",
+      "back": "Extremely poor and lacking the basic necessi-",
+      "mnemonic": "Zero-Balance Broke — Latin \"DE-\" (away) + \"STAT-",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-256",
+      "front": "Desultory (adj.)",
+      "back": "Lacking a clear plan, focus, or purpose; jump-",
+      "mnemonic": "Randomly Jumping! — From Latin desultor (a circus rider",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-257",
+      "front": "Dexterous (adj.)",
+      "back": "Showing remarkable skill, speed, and grace—",
+      "mnemonic": "Smooth Pro Hands! — From Latin dexter (right-handed,",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-258",
+      "front": "Dialectical (adj.)",
+      "back": "Relating to the logical discussion and clash",
+      "mnemonic": "Ideas Merged Into Truth! — From Greek dialektikos (skilled in",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-259",
+      "front": "Dictum (noun)",
+      "back": "An authoritative, formal pronouncement, de-",
+      "mnemonic": "Golden Rule / Decree! — From Latin dictum (something said—",
+      "tag": "Word Smart 251–260"
+    },
+    {
+      "id": "fc-ws26-260",
+      "front": "Didactic (adj.)",
+      "back": "Intended to teach or instruct—often carrying",
+      "mnemonic": "Preachy / Teaching! — From Greek didaktikos (apt at teach-",
+      "tag": "Word Smart 251–260"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws26-01",
+      "question": "Modern workplace policies strictly ban _____ language about race, gender, or background to keep teams safe and productive.",
+      "options": [
+        "desultory",
+        "didactic",
+        "derogatory",
+        "destitute"
+      ],
+      "correctIndex": 2,
+      "explanation": "Derogatory (adj.) means Showing a critical, belittling, or disrespect-",
+      "mnemonic": "Disrespectful Diss = Derogatory.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#251)"
+    },
+    {
+      "id": "mcq-ws26-02",
+      "question": "Weeks of scorching drought and hot winds can _____ farmland, turning fertile clay into deep cracked soil.",
+      "options": [
+        "despondent",
+        "desiccate",
+        "destitute",
+        "dictum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Desiccate (verb) means To dry out completely by removing every",
+      "mnemonic": "Bone-Dry Roast = Desiccate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#252)"
+    },
+    {
+      "id": "mcq-ws26-03",
+      "question": "After months of fruitless job applications, even resilient graduates can grow _____ without steady encouragement and mentorship.",
+      "options": [
+        "didactic",
+        "destitute",
+        "despondent",
+        "dialectical"
+      ],
+      "correctIndex": 2,
+      "explanation": "Despondent (adj.) means Deeply discouraged, downhearted, and los-",
+      "mnemonic": "Raincloud Mood = Despondent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#253)"
+    },
+    {
+      "id": "mcq-ws26-04",
+      "question": "History shows that a _____ who silences courts, journalists, and voters eventually sparks resistance from the very people he controls.",
+      "options": [
+        "dexterous",
+        "desiccate",
+        "despot",
+        "dictum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Despot (noun) means A ruler, leader, or authority figure who holds",
+      "mnemonic": "Iron-Fist Boss = Despot.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#254)"
+    },
+    {
+      "id": "mcq-ws26-05",
+      "question": "Choose the closest SYNONYM of 'DESTITUTE':",
+      "options": [
+        "Impoverished",
+        "Instructional",
+        "Deft",
+        "Analytical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Destitute (adj.) means extremely poor and lacking the basic necessi-. Synonyms: impoverished, penniless, broke, bankrupt.",
+      "mnemonic": "Zero-Balance Broke = Destitute.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#255)"
+    },
+    {
+      "id": "mcq-ws26-06",
+      "question": "A _____ troubleshooting approach wastes hours changing random config flags instead of reading the actual error log first.",
+      "options": [
+        "didactic",
+        "desultory",
+        "destitute",
+        "dexterous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Desultory (adj.) means Lacking a clear plan, focus, or purpose; jump-",
+      "mnemonic": "Randomly Jumping! = Desultory.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 251–260 (#256)"
+    },
+    {
+      "id": "mcq-ws26-07",
+      "question": "Modern robotic arms assist surgeons in performing remarkably _____ keyhole procedures with minimal recovery time.",
+      "options": [
+        "dexterous",
+        "dialectical",
+        "destitute",
+        "derogatory"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dexterous (adj.) means Showing remarkable skill, speed, and grace—",
+      "mnemonic": "Smooth Pro Hands! = Dexterous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 251–260 (#257)"
+    },
+    {
+      "id": "mcq-ws26-08",
+      "question": "Scientific progress thrives on _____ tension, where competing theories are challenged by evidence until a stronger model emerges.",
+      "options": [
+        "dexterous",
+        "dialectical",
+        "desultory",
+        "destitute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dialectical (adj.) means Relating to the logical discussion and clash",
+      "mnemonic": "Ideas Merged Into Truth! = Dialectical.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#258)"
+    },
+    {
+      "id": "mcq-ws26-09",
+      "question": "Choose the closest ANTONYM of 'DICTUM':",
+      "options": [
+        "Deft",
+        "Analytical",
+        "Rumor",
+        "Tyrant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dictum (noun) means an authoritative, formal pronouncement, de-; its direct antonym is rumor (antonyms: rumor, suggestion, whim, guess).",
+      "mnemonic": "Golden Rule / Decree! = Dictum (opposite = Rumor).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#259)"
+    },
+    {
+      "id": "mcq-ws26-10",
+      "question": "Classic fables like The Tortoise and the Hare are intentionally _____, wrapping a clear life lesson inside a short story.",
+      "options": [
+        "dialectical",
+        "desultory",
+        "didactic",
+        "derogatory"
+      ],
+      "correctIndex": 2,
+      "explanation": "Didactic (adj.) means Intended to teach or instruct—often carrying",
+      "mnemonic": "Preachy / Teaching! = Didactic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 251–260 (#260)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-171-180",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 18: Words 171–180 (Clique → Commensurate)",
+  "subtitle": "Set 18 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 18 (Words 171–180)",
+  "summaryPoints": [
+    "171. Clique (noun) — A small, tight-knit, exclusive group of peo- [VIP Squad Only]",
+    "172. Coalesce (verb) — To come together, merge, or blend into a sin- [Fuse Into One]",
+    "173. Coerce (verb) — To force or pressure someone into doing some- [Forced by Pressure]",
+    "174. Cogent (adj.) — Clear, sharply logical, and deeply convincing [Mic-Drop Logic]",
+    "175. Cognitive (adj.) — Relating to the mental processes of thinking, [Brain CPU 100%]",
+    "176. Cognizant (adj.) — Fully aware, mindful, and conscious of a fact, risk, or situation—especially in a sharp, professional way (almost always paired with \"of\": cognizant of the risks) [100% Aware & Alert]",
+    "177. Coherent (adj.) — Clear, logical, well-organized, and easy to [Clear & Logical]",
+    "178. Colloquial (adj.) — Informal, conversational, and relaxed in [Casual Daily Talk]",
+    "179. Collusion (noun) — A secret, illegal, or deceitful agreement be- [Shady Secret Deal]",
+    "180. Commensurate (adj.) — Equal in size, degree, value, or importance [Fairly Matched]"
+  ],
+  "quickFormulasOrRules": [
+    "Clique (VIP Squad Only) vs Coalesce (Fuse Into One)",
+    "Coerce (Forced by Pressure) vs Cogent (Mic-Drop Logic)",
+    "Colloquial (Casual Daily Talk) vs Commensurate (Fairly Matched)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws18-171",
+      "front": "Clique (noun)",
+      "back": "A small, tight-knit, exclusive group of peo-",
+      "mnemonic": "VIP Squad Only — French \"CLIQUE\" (a noisy, tight-",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-172",
+      "front": "Coalesce (verb)",
+      "back": "To come together, merge, or blend into a sin-",
+      "mnemonic": "Fuse Into One — Latin \"CO-\" (together) +",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-173",
+      "front": "Coerce (verb)",
+      "back": "To force or pressure someone into doing some-",
+      "mnemonic": "Forced by Pressure — Latin \"CO-\" (together) +",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-174",
+      "front": "Cogent (adj.)",
+      "back": "Clear, sharply logical, and deeply convincing;",
+      "mnemonic": "Mic-Drop Logic — Latin \"COGERE\" (to drive to-",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-175",
+      "front": "Cognitive (adj.)",
+      "back": "Relating to the mental processes of thinking,",
+      "mnemonic": "Brain CPU 100% — Latin \"COGNOSCERE\" (to get to",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-176",
+      "front": "Cognizant (adj.)",
+      "back": "Fully aware, mindful, and conscious of a fact, risk, or situation—especially in a sharp, professional way (almost always paired with \"of\": cognizant of the risks).",
+      "mnemonic": "100% Aware & Alert — ",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-177",
+      "front": "Coherent (adj.)",
+      "back": "Clear, logical, well-organized, and easy to",
+      "mnemonic": "Clear & Logical — From Latin co- (together) + haerere",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-178",
+      "front": "Colloquial (adj.)",
+      "back": "Informal, conversational, and relaxed in",
+      "mnemonic": "Casual Daily Talk — From Latin col- (together) +",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-179",
+      "front": "Collusion (noun)",
+      "back": "A secret, illegal, or deceitful agreement be-",
+      "mnemonic": "Shady Secret Deal — From Latin col- (together) + lud-",
+      "tag": "Word Smart 171–180"
+    },
+    {
+      "id": "fc-ws18-180",
+      "front": "Commensurate (adj.)",
+      "back": "Equal in size, degree, value, or importance;",
+      "mnemonic": "Fairly Matched — From Latin com- (together) +",
+      "tag": "Word Smart 171–180"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws18-01",
+      "question": "Strong school leaders actively break down rigid social _____ by mixing students across clubs, sports, and community projects.",
+      "options": [
+        "cogent",
+        "cognizant",
+        "collusion",
+        "cliques"
+      ],
+      "correctIndex": 3,
+      "explanation": "Clique (noun) means A small, tight-knit, exclusive group of peo-",
+      "mnemonic": "VIP Squad Only = Clique.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#171)"
+    },
+    {
+      "id": "mcq-ws18-02",
+      "question": "In meteorology, tiny water droplets inside storm clouds collide and _____ until they grow heavy enough to fall as rain.",
+      "options": [
+        "collusion",
+        "colloquial",
+        "coalesce",
+        "coerce"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coalesce (verb) means To come together, merge, or blend into a sin-",
+      "mnemonic": "Fuse Into One = Coalesce.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#172)"
+    },
+    {
+      "id": "mcq-ws18-03",
+      "question": "Consumer protection laws strictly prohibit telemarketers from using deceptive tactics to _____ elderly citizens into hasty purchases.",
+      "options": [
+        "cognitive",
+        "coherent",
+        "coalesce",
+        "coerce"
+      ],
+      "correctIndex": 3,
+      "explanation": "Coerce (verb) means To force or pressure someone into doing some-",
+      "mnemonic": "Forced by Pressure = Coerce.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#173)"
+    },
+    {
+      "id": "mcq-ws18-04",
+      "question": "A _____ medical summary helps patients weigh treatment risks and benefits without drowning in confusing technical jargon.",
+      "options": [
+        "cognizant",
+        "cogent",
+        "commensurate",
+        "coherent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cogent (adj.) means Clear, sharply logical, and deeply convincing;",
+      "mnemonic": "Mic-Drop Logic = Cogent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#174)"
+    },
+    {
+      "id": "mcq-ws18-05",
+      "question": "Choose the closest SYNONYM of 'COGNITIVE':",
+      "options": [
+        "Mental",
+        "Logical",
+        "Conspiracy",
+        "Convincing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cognitive (adj.) means relating to the mental processes of thinking,. Synonyms: mental, intellectual, cerebral, perceptual.",
+      "mnemonic": "Brain CPU 100% = Cognitive.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#175)"
+    },
+    {
+      "id": "mcq-ws18-06",
+      "question": "Experienced mountain drivers stay _____ of sudden fog banks and black ice even when the morning sky looks clear.",
+      "options": [
+        "cogent",
+        "coherent",
+        "colloquial",
+        "cognizant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cognizant (adj.) means Fully aware, mindful, and conscious of a fact, risk, or situation—especially in a sharp, professional way (almost always paired with \"of\": cognizant of the risks).",
+      "mnemonic": "100% Aware & Alert = Cognizant.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 171–180 (#176)"
+    },
+    {
+      "id": "mcq-ws18-07",
+      "question": "Emergency responders rely on a single _____ command plan so medical, fire, and traffic teams never work against one another.",
+      "options": [
+        "cogent",
+        "coherent",
+        "cognizant",
+        "colloquial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coherent (adj.) means Clear, logical, well-organized, and easy to",
+      "mnemonic": "Clear & Logical = Coherent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 171–180 (#177)"
+    },
+    {
+      "id": "mcq-ws18-08",
+      "question": "Travelers quickly discover that _____ expressions used at local street markets rarely appear in standard phrasebooks.",
+      "options": [
+        "coherent",
+        "colloquial",
+        "cognitive",
+        "commensurate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Colloquial (adj.) means Informal, conversational, and relaxed in",
+      "mnemonic": "Casual Daily Talk = Colloquial.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#178)"
+    },
+    {
+      "id": "mcq-ws18-09",
+      "question": "Choose the closest ANTONYM of 'COLLUSION':",
+      "options": [
+        "Mental",
+        "Merge",
+        "Transparency",
+        "Convincing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Collusion (noun) means a secret, illegal, or deceitful agreement be-; its direct antonym is transparency (antonyms: transparency, honesty, fair competition, openness).",
+      "mnemonic": "Shady Secret Deal = Collusion (opposite = Transparency).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#179)"
+    },
+    {
+      "id": "mcq-ws18-10",
+      "question": "Judges aim to issue penalties that are _____ with the severity of the offense rather than overly harsh or lenient.",
+      "options": [
+        "colloquial",
+        "cognizant",
+        "commensurate",
+        "cogent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Commensurate (adj.) means Equal in size, degree, value, or importance;",
+      "mnemonic": "Fairly Matched = Commensurate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 171–180 (#180)"
+    }
+  ],
+  "written": []
+}

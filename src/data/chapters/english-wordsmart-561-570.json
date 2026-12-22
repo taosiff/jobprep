@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-561-570",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 57: Words 561–570 (Ostentatious → Parochial)",
+  "subtitle": "Set 57 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 57 (Words 561–570)",
+  "summaryPoints": [
+    "561. Ostentatious (adj.) — Loudly show-offy, flashy, and trying way too [Quiet-Luxury Aura +1400]",
+    "562. Pacify (verb) — To calm someone down, soothe anger, and [Calm Peacemaker +1450]",
+    "563. Painstaking (adj.) — Done with extreme care, patience, and thor- [Thoughtful Effort Aura]",
+    "564. Palliate (verb) — To ease or relieve pain, stress, or a bad situa- [Caring / Gentle Aura]",
+    "565. Palpable (adj.) — So strong, intense, and real that you can prac- [Electric Chemistry +1500]",
+    "566. Paltry (adj.) — Pathetically small, measly, or ridiculously tiny [Witty / Playful]",
+    "567. Panacea (noun) — A magical \"cure-all\" solution that supposedly [Warm Wisdom +1400]",
+    "568. Paradigm (noun) — 1) A shining role model or gold-standard ex- [Visionary Aura +1450]",
+    "569. Paradox (noun) — A mind-bending statement that sounds self- [Clever Charm +1400]",
+    "570. Parochial (adj.) — Narrow-minded, small-town in outlook, and [Worldly / Open-Minded]"
+  ],
+  "quickFormulasOrRules": [
+    "Ostentatious (Quiet-Luxury Aura +1400) vs Pacify (Calm Peacemaker +1450)",
+    "Painstaking (Thoughtful Effort Aura) vs Palliate (Caring / Gentle Aura)",
+    "Paradigm (Visionary Aura +1450) vs Parochial (Worldly / Open-Minded)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws57-561",
+      "front": "Ostentatious (adj.)",
+      "back": "Loudly show-offy, flashy, and trying way too",
+      "mnemonic": "Quiet-Luxury Aura +1400 — OSTENTATIOUS ≈\"OH, STARE",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-562",
+      "front": "Pacify (verb)",
+      "back": "To calm someone down, soothe anger, and",
+      "mnemonic": "Calm Peacemaker +1450 — PACI = PEACE (like Pacific Ocean",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-563",
+      "front": "Painstaking (adj.)",
+      "back": "Done with extreme care, patience, and thor-",
+      "mnemonic": "Thoughtful Effort Aura — TAKING PAINS →Taking extra",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-564",
+      "front": "Palliate (verb)",
+      "back": "To ease or relieve pain, stress, or a bad situa-",
+      "mnemonic": "Caring / Gentle Aura — PALLIATE ≈PILLOW →A soft",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-565",
+      "front": "Palpable (adj.)",
+      "back": "So strong, intense, and real that you can prac-",
+      "mnemonic": "Electric Chemistry +1500 — PALP = TOUCH/FEEL (like heart",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-566",
+      "front": "Paltry (adj.)",
+      "back": "Pathetically small, measly, or ridiculously tiny",
+      "mnemonic": "Witty / Playful — PALTRY ≈POULTRY (tiny",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-567",
+      "front": "Panacea (noun)",
+      "back": "A magical \"cure-all\" solution that supposedly",
+      "mnemonic": "Warm Wisdom +1400 — PAN (all) + AKEIA (cure) →A",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-568",
+      "front": "Paradigm (noun)",
+      "back": "1) A shining role model or gold-standard ex-",
+      "mnemonic": "Visionary Aura +1450 — PARA (beside) + DIGM (show)",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-569",
+      "front": "Paradox (noun)",
+      "back": "A mind-bending statement that sounds self-",
+      "mnemonic": "Clever Charm +1400 — PARA (beyond) + DOX (ex-",
+      "tag": "Word Smart 561–570"
+    },
+    {
+      "id": "fc-ws57-570",
+      "front": "Parochial (adj.)",
+      "back": "Narrow-minded, small-town in outlook, and",
+      "mnemonic": "Worldly / Open-Minded — PARISH →PAROCHIAL →See-",
+      "tag": "Word Smart 561–570"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws57-01",
+      "question": "I love your style – always elegant, never loud or _____.",
+      "options": [
+        "painstaking",
+        "ostentatious",
+        "paltry",
+        "parochial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ostentatious (adj.) means Loudly show-offy, flashy, and trying way too",
+      "mnemonic": "Quiet-Luxury Aura +1400 = Ostentatious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#561)"
+    },
+    {
+      "id": "mcq-ws57-02",
+      "question": "One iced caramel latte is guaranteed to _____ your post-work crankiness!",
+      "options": [
+        "paltry",
+        "parochial",
+        "palliate",
+        "pacify"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pacify (verb) means To calm someone down, soothe anger, and",
+      "mnemonic": "Calm Peacemaker +1450 = Pacify.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#562)"
+    },
+    {
+      "id": "mcq-ws57-03",
+      "question": "Restoring that vintage watch took months of _____ work.",
+      "options": [
+        "palpable",
+        "parochial",
+        "paltry",
+        "painstaking"
+      ],
+      "correctIndex": 3,
+      "explanation": "Painstaking (adj.) means Done with extreme care, patience, and thor-",
+      "mnemonic": "Thoughtful Effort Aura = Painstaking.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#563)"
+    },
+    {
+      "id": "mcq-ws57-04",
+      "question": "I can't erase your exam stress, but let me at least _____ it with hot tea and a back rub.",
+      "options": [
+        "parochial",
+        "pacify",
+        "palliate",
+        "panacea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Palliate (verb) means To ease or relieve pain, stress, or a bad situa-",
+      "mnemonic": "Caring / Gentle Aura = Palliate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#564)"
+    },
+    {
+      "id": "mcq-ws57-05",
+      "question": "Choose the closest SYNONYM of 'PALPABLE':",
+      "options": [
+        "Measly",
+        "Tangible",
+        "Flashy",
+        "Cure-All"
+      ],
+      "correctIndex": 1,
+      "explanation": "Palpable (adj.) means so strong, intense, and real that you can prac-. Synonyms: tangible, unmistakable, intense, obvious | Antonym: faint.",
+      "mnemonic": "Electric Chemistry +1500 = Palpable.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#565)"
+    },
+    {
+      "id": "mcq-ws57-06",
+      "question": "A _____ ten-minute FaceTime after three days apart? We're doubling that tonight!",
+      "options": [
+        "paltry",
+        "parochial",
+        "painstaking",
+        "palpable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paltry (adj.) means Pathetically small, measly, or ridiculously tiny",
+      "mnemonic": "Witty / Playful = Paltry.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 561–570 (#566)"
+    },
+    {
+      "id": "mcq-ws57-07",
+      "question": "Your hugs aren't technically a medical _____, yet they fix 99% of my bad days.",
+      "options": [
+        "palliate",
+        "paradigm",
+        "panacea",
+        "paradox"
+      ],
+      "correctIndex": 2,
+      "explanation": "Panacea (noun) means A magical \"cure-all\" solution that supposedly",
+      "mnemonic": "Warm Wisdom +1400 = Panacea.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 561–570 (#567)"
+    },
+    {
+      "id": "mcq-ws57-08",
+      "question": "Healthy communication was a total _____ shift for how I look at relationships.",
+      "options": [
+        "paradox",
+        "paradigm",
+        "paltry",
+        "panacea"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paradigm (noun) means 1) A shining role model or gold-standard ex-",
+      "mnemonic": "Visionary Aura +1450 = Paradigm.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#568)"
+    },
+    {
+      "id": "mcq-ws57-09",
+      "question": "Here's a sweet _____: the longer I talk to you, the faster time disappears.",
+      "options": [
+        "palliate",
+        "paradox",
+        "paradigm",
+        "panacea"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paradox (noun) means A mind-bending statement that sounds self-",
+      "mnemonic": "Clever Charm +1400 = Paradox.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#569)"
+    },
+    {
+      "id": "mcq-ws57-10",
+      "question": "I love how curious and open-minded you are – zero _____ thinking.",
+      "options": [
+        "painstaking",
+        "parochial",
+        "palpable",
+        "paltry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parochial (adj.) means Narrow-minded, small-town in outlook, and",
+      "mnemonic": "Worldly / Open-Minded = Parochial.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 561–570 (#570)"
+    }
+  ],
+  "written": []
+}

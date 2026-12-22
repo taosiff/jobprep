@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-771-780",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 78: Words 771–780 (Systematic → Tenable)",
+  "subtitle": "Set 78 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 78 (Words 771–780)",
+  "summaryPoints": [
+    "771. Systematic (Card 700 Power Trio +1500) — Sycophant (n.): A fake flatterer / bootlicker [Mastery Milestone]",
+    "772. Tacit (adj.) — Understood or agreed upon silently without [Telepathic Couple Aura]",
+    "773. Taciturn (adj.) — Habitually quiet, reserved, and saying very [Mysterious / Quiet]",
+    "774. Tangential (adj.) — Only slightly related to the main topic – wan- [Playful Storytelling]",
+    "775. Tangible (adj.) — Real, solid, and able to be touched, felt, or [Real-Effort BF Aura +1]",
+    "776. Tantamount (adj.) — Practically equal to something in effect or [Sharp / Dramatic]",
+    "777. Tautological (adj.) — Needlessly repeating the exact same idea twice [Smart Banter]",
+    "778. Temerity (noun) — Shocking boldness, nerve, or audacity – daring [Bold / Cheeky]",
+    "779. Temperate (adj.) — Mild, balanced, self-controlled, and avoiding [Calm / Balanced]",
+    "780. Tenable (adj.) — Logical, defensible, and able to hold up under [Logical / Solid]"
+  ],
+  "quickFormulasOrRules": [
+    "Systematic (Mastery Milestone) vs Tacit (Telepathic Couple Aura)",
+    "Taciturn (Mysterious / Quiet) vs Tangential (Playful Storytelling)",
+    "Temerity (Bold / Cheeky) vs Tenable (Logical / Solid)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws78-771",
+      "front": "Systematic (Card 700 Power Trio +1500)",
+      "back": "Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone — SYCOPHANT = suck-up fake fan!",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-772",
+      "front": "Tacit (adj.)",
+      "back": "Understood or agreed upon silently without",
+      "mnemonic": "Telepathic Couple Aura — Latin TACERE = be silent →Silent",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-773",
+      "front": "Taciturn (adj.)",
+      "back": "Habitually quiet, reserved, and saying very",
+      "mnemonic": "Mysterious / Quiet — TACIT (silent) + TURN →Someone who turns silent and rarely talks = taciturn!",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-774",
+      "front": "Tangential (adj.)",
+      "back": "Only slightly related to the main topic – wan-",
+      "mnemonic": "Playful Storytelling — Geometry TANGENT line touches a",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-775",
+      "front": "Tangible (adj.)",
+      "back": "Real, solid, and able to be touched, felt, or",
+      "mnemonic": "Real-Effort BF Aura +1 — Latin TANGERE = touch →Some-",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-776",
+      "front": "Tantamount (adj.)",
+      "back": "Practically equal to something in effect or",
+      "mnemonic": "Sharp / Dramatic — TANT + AMOUNT →Equal to",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-777",
+      "front": "Tautological (adj.)",
+      "back": "Needlessly repeating the exact same idea twice",
+      "mnemonic": "Smart Banter — TAUTO (same) + LOGOS (word)",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-778",
+      "front": "Temerity (noun)",
+      "back": "Shocking boldness, nerve, or audacity – daring",
+      "mnemonic": "Bold / Cheeky — TEMERITY ≈\"THE NERVE OF",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-779",
+      "front": "Temperate (adj.)",
+      "back": "Mild, balanced, self-controlled, and avoiding",
+      "mnemonic": "Calm / Balanced — MODERATE TEMPER + TEM-",
+      "tag": "Word Smart 771–780"
+    },
+    {
+      "id": "fc-ws78-780",
+      "front": "Tenable (adj.)",
+      "back": "Logical, defensible, and able to hold up under",
+      "mnemonic": "Logical / Solid — Latin TENERE = hold →An excuse",
+      "tag": "Word Smart 771–780"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws78-01",
+      "question": "We took a _____ approach to finding the best biryani in town – five spots in two weeks!",
+      "options": [
+        "systematic",
+        "tautological",
+        "taciturn",
+        "tacit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Systematic (Card 700 Power Trio +1500) means Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone = Systematic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#771)"
+    },
+    {
+      "id": "mcq-ws78-02",
+      "question": "We have a _____ rule that whichever plate looks better gets split 50/50.",
+      "options": [
+        "tenable",
+        "tacit",
+        "tangential",
+        "temperate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tacit (adj.) means Understood or agreed upon silently without",
+      "mnemonic": "Telepathic Couple Aura = Tacit.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#772)"
+    },
+    {
+      "id": "mcq-ws78-03",
+      "question": "I'm pretty _____ around new people, so the fact that I talk to you for 3 hours straight says a lot.",
+      "options": [
+        "tangential",
+        "taciturn",
+        "tantamount",
+        "tangible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taciturn (adj.) means Habitually quiet, reserved, and saying very",
+      "mnemonic": "Mysterious / Quiet = Taciturn.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#773)"
+    },
+    {
+      "id": "mcq-ws78-04",
+      "question": "Okay, that story about my cousin's cat was totally _____ – back to your day!",
+      "options": [
+        "taciturn",
+        "tautological",
+        "tenable",
+        "tangential"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tangential (adj.) means Only slightly related to the main topic – wan-",
+      "mnemonic": "Playful Storytelling = Tangential.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#774)"
+    },
+    {
+      "id": "mcq-ws78-05",
+      "question": "Choose the closest SYNONYM of 'TANGIBLE':",
+      "options": [
+        "Untalkative",
+        "Concrete",
+        "Offtopic",
+        "Moderate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tangible (adj.) means real, solid, and able to be touched, felt, or. Synonyms: concrete, real, touchable, solid | Antonym: intangible.",
+      "mnemonic": "Real-Effort BF Aura +1 = Tangible.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#775)"
+    },
+    {
+      "id": "mcq-ws78-06",
+      "question": "Watching the next episode of our show without me is _____ to treason!",
+      "options": [
+        "tantamount",
+        "tangential",
+        "tangible",
+        "tacit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tantamount (adj.) means Practically equal to something in effect or",
+      "mnemonic": "Sharp / Dramatic = Tantamount.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 771–780 (#776)"
+    },
+    {
+      "id": "mcq-ws78-07",
+      "question": "Saying you're both gorgeous and stunning is a little _____, but I stand by it.",
+      "options": [
+        "tautological",
+        "temperate",
+        "tacit",
+        "taciturn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tautological (adj.) means Needlessly repeating the exact same idea twice",
+      "mnemonic": "Smart Banter = Tautological.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 771–780 (#777)"
+    },
+    {
+      "id": "mcq-ws78-08",
+      "question": "You stole my hoodie AND had the _____ to steal the last dumpling too?",
+      "options": [
+        "temerity",
+        "tantamount",
+        "temperate",
+        "tangible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temerity (noun) means Shocking boldness, nerve, or audacity – daring",
+      "mnemonic": "Bold / Cheeky = Temerity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#778)"
+    },
+    {
+      "id": "mcq-ws78-09",
+      "question": "Even when things get chaotic, I love how calm and _____ you stay.",
+      "options": [
+        "temperate",
+        "tangential",
+        "taciturn",
+        "tenable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temperate (adj.) means Mild, balanced, self-controlled, and avoiding",
+      "mnemonic": "Calm / Balanced = Temperate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#779)"
+    },
+    {
+      "id": "mcq-ws78-10",
+      "question": "Saying you 'accidentally' fell asleep at 9 PM is barely a _____ excuse!",
+      "options": [
+        "taciturn",
+        "tacit",
+        "tangible",
+        "tenable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tenable (adj.) means Logical, defensible, and able to hold up under",
+      "mnemonic": "Logical / Solid = Tenable.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 771–780 (#780)"
+    }
+  ],
+  "written": []
+}

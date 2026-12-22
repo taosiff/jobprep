@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-501-510",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 51: Words 501–510 (Manifesto → Mellifluous)",
+  "subtitle": "Set 51 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 51 (Words 501–510)",
+  "summaryPoints": [
+    "501. Manifesto (noun) — A bold public declaration of your core beliefs, [Bold Vision Aura]",
+    "502. Marshal (Military Power Pair) — Marshal (v.): To gather, organize, and rally [BMA Signals Essential]",
+    "503. Martial (Military Power Pair) — Marshal (v.): To gather, organize, and rally [BMA Signals Essential]",
+    "504. Martyr (noun) — 1) Someone who sacrifices their life for a noble [Dramatic / Historical]",
+    "505. Matriculate (verb) — To officially enroll and be admitted into a [Academic Aura]",
+    "506. Maudlin (adj.) — Overly tearful, cheesy, and melodramatically [Movie-Night Banter]",
+    "507. Maverick (noun) — A bold, independent thinker who breaks boring [Cool Rebel Aura +1500]",
+    "508. Maxim (noun) — A short, memorable rule of wise conduct [Wise / Crisp]",
+    "509. Mediate (verb) — To step smoothly into the middle of two ar- [Peacemaker Aura]",
+    "510. Mellifluous (adj.) — Sweet, smooth, honey-like, and heavenly to [Peak Poetic Compliment]"
+  ],
+  "quickFormulasOrRules": [
+    "Manifesto (Bold Vision Aura) vs Marshal (BMA Signals Essential)",
+    "Martial (BMA Signals Essential) vs Martyr (Dramatic / Historical)",
+    "Maxim (Wise / Crisp) vs Mellifluous (Peak Poetic Compliment)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws51-501",
+      "front": "Manifesto (noun)",
+      "back": "A bold public declaration of your core beliefs,",
+      "mnemonic": "Bold Vision Aura — MANIFEST + O →Making your",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-502",
+      "front": "Marshal (Military Power Pair)",
+      "back": "Marshal (v.): To gather, organize, and rally",
+      "mnemonic": "BMA Signals Essential — MARSHAL = rally & organize!",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-503",
+      "front": "Martial (Military Power Pair)",
+      "back": "Marshal (v.): To gather, organize, and rally",
+      "mnemonic": "BMA Signals Essential — MARSHAL = rally & organize!",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-504",
+      "front": "Martyr (noun)",
+      "back": "1) Someone who sacrifices their life for a noble",
+      "mnemonic": "Dramatic / Historical — Think of both noble national martyrs",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-505",
+      "front": "Matriculate (verb)",
+      "back": "To officially enroll and be admitted into a",
+      "mnemonic": "Academic Aura — MATRIC exam →MATRICU-",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-506",
+      "front": "Maudlin (adj.)",
+      "back": "Overly tearful, cheesy, and melodramatically",
+      "mnemonic": "Movie-Night Banter — CRYING + MAGDALENE →",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-507",
+      "front": "Maverick (noun)",
+      "back": "A bold, independent thinker who breaks boring",
+      "mnemonic": "Cool Rebel Aura +1500 — Instant movie anchor: Maverick =",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-508",
+      "front": "Maxim (noun)",
+      "back": "A short, memorable rule of wise conduct",
+      "mnemonic": "Wise / Crisp — MAX-WISDOM packed into 5 words",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-509",
+      "front": "Mediate (verb)",
+      "back": "To step smoothly into the middle of two ar-",
+      "mnemonic": "Peacemaker Aura — MED = MIDDLE →Standing in",
+      "tag": "Word Smart 501–510"
+    },
+    {
+      "id": "fc-ws51-510",
+      "front": "Mellifluous (adj.)",
+      "back": "Sweet, smooth, honey-like, and heavenly to",
+      "mnemonic": "Peak Poetic Compliment — MELL (honey) + FLU (flow) →",
+      "tag": "Word Smart 501–510"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws51-01",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "manifesto",
+        "martyr",
+        "maxim",
+        "maverick"
+      ],
+      "correctIndex": 0,
+      "explanation": "Manifesto (noun) means A bold public declaration of your core beliefs,",
+      "mnemonic": "Bold Vision Aura = Manifesto.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#501)"
+    },
+    {
+      "id": "mcq-ws51-02",
+      "question": "I had to _____ all my courage before asking you out the very first time!",
+      "options": [
+        "mediate",
+        "martyr",
+        "martial",
+        "marshal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Marshal (Military Power Pair) means Marshal (v.): To gather, organize, and rally",
+      "mnemonic": "BMA Signals Essential = Marshal.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#502)"
+    },
+    {
+      "id": "mcq-ws51-03",
+      "question": "He trained in _____ arts for five years before joining the academy.",
+      "options": [
+        "martial",
+        "marshal",
+        "matriculate",
+        "maverick"
+      ],
+      "correctIndex": 0,
+      "explanation": "Martial (Military Power Pair) means Marshal (v.): To gather, organize, and rally",
+      "mnemonic": "BMA Signals Essential = Martial.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#503)"
+    },
+    {
+      "id": "mcq-ws51-04",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "maverick",
+        "manifesto",
+        "martyr",
+        "maxim"
+      ],
+      "correctIndex": 2,
+      "explanation": "Martyr (noun) means 1) Someone who sacrifices their life for a noble",
+      "mnemonic": "Dramatic / Historical = Martyr.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#504)"
+    },
+    {
+      "id": "mcq-ws51-05",
+      "question": "Choose the closest SYNONYM of 'MATRICULATE':",
+      "options": [
+        "Declaration",
+        "Enroll",
+        "Proverb",
+        "Arbitrate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matriculate (verb) means to officially enroll and be admitted into a. Synonyms: enroll, register, drop out.",
+      "mnemonic": "Academic Aura = Matriculate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#505)"
+    },
+    {
+      "id": "mcq-ws51-06",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 4",
+      "options": [
+        "maverick",
+        "maudlin",
+        "mellifluous",
+        "manifesto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maudlin (adj.) means Overly tearful, cheesy, and melodramatically",
+      "mnemonic": "Movie-Night Banter = Maudlin.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 501–510 (#506)"
+    },
+    {
+      "id": "mcq-ws51-07",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "manifesto",
+        "maxim",
+        "martyr",
+        "maverick"
+      ],
+      "correctIndex": 3,
+      "explanation": "Maverick (noun) means A bold, independent thinker who breaks boring",
+      "mnemonic": "Cool Rebel Aura +1500 = Maverick.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 501–510 (#507)"
+    },
+    {
+      "id": "mcq-ws51-08",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "maverick",
+        "maxim",
+        "martyr",
+        "manifesto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maxim (noun) means A short, memorable rule of wise conduct",
+      "mnemonic": "Wise / Crisp = Maxim.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#508)"
+    },
+    {
+      "id": "mcq-ws51-09",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 6",
+      "options": [
+        "marshal",
+        "matriculate",
+        "mellifluous",
+        "mediate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mediate (verb) means To step smoothly into the middle of two ar-",
+      "mnemonic": "Peacemaker Aura = Mediate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#509)"
+    },
+    {
+      "id": "mcq-ws51-10",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 7",
+      "options": [
+        "maudlin",
+        "maxim",
+        "mellifluous",
+        "maverick"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mellifluous (adj.) means Sweet, smooth, honey-like, and heavenly to",
+      "mnemonic": "Peak Poetic Compliment = Mellifluous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 501–510 (#510)"
+    }
+  ],
+  "written": []
+}

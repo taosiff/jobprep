@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-241-250",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 25: Words 241–250 (Degenerate → Deride)",
+  "subtitle": "Set 25 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 25 (Words 241–250)",
+  "summaryPoints": [
+    "241. Degenerate (verb / adj.) — To break down, worsen, or decline steadily [Downhill Spiral]",
+    "242. Deleterious (adj.) — Causing harm, damage, or serious negative ef- [Harmful Effect!]",
+    "243. Delineate (verb) — To describe, explain, or portray something [Crystal-Clear Outline]",
+    "244. Delude (verb) — To deceive, fool, or mislead someone—often [Mirror Illusion]",
+    "245. Deluge (noun / verb) — As a noun, a massive flood, heavy downpour, [Tidal Wave Flood]",
+    "246. Demagogue (noun) — A manipulative political or public leader who [Crowd Manipulator!]",
+    "247. Denizen (noun) — An inhabitant, resident, or constant frequent [Local Regular!]",
+    "248. Depravity (noun) — Extreme moral corruption, wickedness, or [Moral Rock Bottom!]",
+    "249. Deprecate (verb) — (1) To express disapproval of or strongly urge [Phase Out / Disapprove!]",
+    "250. Deride (verb) — To laugh at, mock, or ridicule someone or [Harshly Mock!]"
+  ],
+  "quickFormulasOrRules": [
+    "Degenerate (Downhill Spiral) vs Deleterious (Harmful Effect!)",
+    "Delineate (Crystal-Clear Outline) vs Delude (Mirror Illusion)",
+    "Depravity (Moral Rock Bottom!) vs Deride (Harshly Mock!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws25-241",
+      "front": "Degenerate (verb / adj.)",
+      "back": "To break down, worsen, or decline steadily",
+      "mnemonic": "Downhill Spiral — Latin \"DE-\" (down/away) +",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-242",
+      "front": "Deleterious (adj.)",
+      "back": "Causing harm, damage, or serious negative ef-",
+      "mnemonic": "Harmful Effect! — Greek \"DELETERIOS\" (destruc-",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-243",
+      "front": "Delineate (verb)",
+      "back": "To describe, explain, or portray something",
+      "mnemonic": "Crystal-Clear Outline — Latin \"DE-\" (completely) + \"LIN-",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-244",
+      "front": "Delude (verb)",
+      "back": "To deceive, fool, or mislead someone—often",
+      "mnemonic": "Mirror Illusion — Latin \"DE-\" (away/down) +",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-245",
+      "front": "Deluge (noun / verb)",
+      "back": "As a noun, a massive flood, heavy downpour,",
+      "mnemonic": "Tidal Wave Flood — Latin \"DILUVIUM\" (great flood",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-246",
+      "front": "Demagogue (noun)",
+      "back": "A manipulative political or public leader who",
+      "mnemonic": "Crowd Manipulator! — From Greek demos (the people) +",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-247",
+      "front": "Denizen (noun)",
+      "back": "An inhabitant, resident, or constant frequent",
+      "mnemonic": "Local Regular! — From Old French deinz (within,",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-248",
+      "front": "Depravity (noun)",
+      "back": "Extreme moral corruption, wickedness, or",
+      "mnemonic": "Moral Rock Bottom! — From Latin depravare (de- \"com-",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-249",
+      "front": "Deprecate (verb)",
+      "back": "(1) To express disapproval of or strongly urge",
+      "mnemonic": "Phase Out / Disapprove! — From Latin deprecari (de- \"away\"",
+      "tag": "Word Smart 241–250"
+    },
+    {
+      "id": "fc-ws25-250",
+      "front": "Deride (verb)",
+      "back": "To laugh at, mock, or ridicule someone or",
+      "mnemonic": "Harshly Mock! — From Latin deridere (de- \"down\"",
+      "tag": "Word Smart 241–250"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws25-01",
+      "question": "Without routine maintenance, busy city roads quickly _____ into potholefilled stretches after a single heavy monsoon season.",
+      "options": [
+        "delude",
+        "deride",
+        "delineate",
+        "degenerate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Degenerate (verb / adj.) means To break down, worsen, or decline steadily",
+      "mnemonic": "Downhill Spiral = Degenerate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#241)"
+    },
+    {
+      "id": "mcq-ws25-02",
+      "question": "Unfiltered industrial runoff has a _____ effect on river ecosystems, wiping out fish populations and contaminating local drinking water.",
+      "options": [
+        "deleterious",
+        "deluge",
+        "deprecate",
+        "degenerate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deleterious (adj.) means Causing harm, damage, or serious negative ef-",
+      "mnemonic": "Harmful Effect! = Deleterious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#242)"
+    },
+    {
+      "id": "mcq-ws25-03",
+      "question": "City planners used satellite maps to _____ the new flood-protection zones before approving construction along the riverbank.",
+      "options": [
+        "delineate",
+        "degenerate",
+        "delude",
+        "deride"
+      ],
+      "correctIndex": 0,
+      "explanation": "Delineate (verb) means To describe, explain, or portray something",
+      "mnemonic": "Crystal-Clear Outline = Delineate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#243)"
+    },
+    {
+      "id": "mcq-ws25-04",
+      "question": "Scammers use flashy social-media screenshots to _____ impatient buyers into wiring money for fake get-rich-quick schemes.",
+      "options": [
+        "delude",
+        "delineate",
+        "degenerate",
+        "deride"
+      ],
+      "correctIndex": 0,
+      "explanation": "Delude (verb) means To deceive, fool, or mislead someone—often",
+      "mnemonic": "Mirror Illusion = Delude.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#244)"
+    },
+    {
+      "id": "mcq-ws25-05",
+      "question": "Choose the closest SYNONYM of 'DELUGE':",
+      "options": [
+        "Mock",
+        "Harmful",
+        "Deteriorate",
+        "Flood"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deluge (noun / verb) means as a noun, a massive flood, heavy downpour,. Synonyms: flood, torrent, inundation, downpour.",
+      "mnemonic": "Tidal Wave Flood = Deluge.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#245)"
+    },
+    {
+      "id": "mcq-ws25-06",
+      "question": "Independent journalists protect democracy by fact-checking any _____ who tries to turn neighbors against one another for cheap votes.",
+      "options": [
+        "denizen",
+        "deluge",
+        "depravity",
+        "demagogue"
+      ],
+      "correctIndex": 3,
+      "explanation": "Demagogue (noun) means A manipulative political or public leader who",
+      "mnemonic": "Crowd Manipulator! = Demagogue.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 241–250 (#246)"
+    },
+    {
+      "id": "mcq-ws25-07",
+      "question": "Marine biologists deployed deep-sea cameras to study bioluminescent _____ of the ocean floor that never see sunlight.",
+      "options": [
+        "deluge",
+        "denizens",
+        "depravity",
+        "demagogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Denizen (noun) means An inhabitant, resident, or constant frequent",
+      "mnemonic": "Local Regular! = Denizen.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 241–250 (#247)"
+    },
+    {
+      "id": "mcq-ws25-08",
+      "question": "Historians documented the _____ of wartime atrocities so future generations would recognize and prevent such cruelty.",
+      "options": [
+        "depravity",
+        "denizen",
+        "deluge",
+        "demagogue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depravity (noun) means Extreme moral corruption, wickedness, or",
+      "mnemonic": "Moral Rock Bottom! = Depravity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#248)"
+    },
+    {
+      "id": "mcq-ws25-09",
+      "question": "Choose the closest ANTONYM of 'DEPRECATE':",
+      "options": [
+        "Deteriorate",
+        "Outline",
+        "Mock",
+        "Endorse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deprecate (verb) means (1) to express disapproval of or strongly urge; its direct antonym is endorse (antonyms: endorse, approve, promote, champion).",
+      "mnemonic": "Phase Out / Disapprove! = Deprecate (opposite = Endorse).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#249)"
+    },
+    {
+      "id": "mcq-ws25-10",
+      "question": "Early skeptics used to _____ reusable rockets as an impossible fantasy before vertical landings reshaped spaceflight.",
+      "options": [
+        "deride",
+        "delineate",
+        "degenerate",
+        "deprecate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deride (verb) means To laugh at, mock, or ridicule someone or",
+      "mnemonic": "Harshly Mock! = Deride.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 241–250 (#250)"
+    }
+  ],
+  "written": []
+}

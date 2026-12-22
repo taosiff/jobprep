@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-231-240",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 24: Words 231–240 (Debacle → Definitive)",
+  "subtitle": "Set 24 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 24 (Words 231–240)",
+  "summaryPoints": [
+    "231. Debacle (noun) — A sudden, complete, and often humiliating [Total Fail]",
+    "232. Debauchery (noun) — Extreme, reckless indulgence in wild partying, [Way Too Wild]",
+    "233. Debilitate (verb) — To severely weaken, drain, or sap someone's [Energy Wiped Out]",
+    "234. Decadent (adj.) — Luxuriously rich, indulgent, and over-thetop delicious (often playfully describing food/comfort), OR marked by moral/cultural decline from excessive luxury (noun: decadence) [Pure Luxury]",
+    "235. Decimate (verb) — To destroy, wipe out, or kill a huge portion [90% Wiped Out]",
+    "236. Decorous (adj.) — Polite, dignified, and proper in behavior, [10/10 Etiquette!]",
+    "237. Deduce (verb) — To figure out or arrive at a logical conclusion [Logic →Solved!]",
+    "238. Defame (verb) — To damage someone's good name or reputation [Attacking Reputation!]",
+    "239. Deference (noun) — Courteous submission, humble respect, or po- [After You, Sir!]",
+    "240. Definitive (adj.) — Final, authoritative, and completely conclu- [Case Closed 100%!]"
+  ],
+  "quickFormulasOrRules": [
+    "Debacle (Total Fail) vs Debauchery (Way Too Wild)",
+    "Debilitate (Energy Wiped Out) vs Decadent (Pure Luxury)",
+    "Defame (Attacking Reputation!) vs Definitive (Case Closed 100%!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws24-231",
+      "front": "Debacle (noun)",
+      "back": "A sudden, complete, and often humiliating",
+      "mnemonic": "Total Fail — French \"DÉBÂCLE\" (breaking",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-232",
+      "front": "Debauchery (noun)",
+      "back": "Extreme, reckless indulgence in wild partying,",
+      "mnemonic": "Way Too Wild — Old French \"DESBAUCHIER\"",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-233",
+      "front": "Debilitate (verb)",
+      "back": "To severely weaken, drain, or sap someone's",
+      "mnemonic": "Energy Wiped Out — Latin \"DEBILIS\" (weak/feeble —",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-234",
+      "front": "Decadent (adj.)",
+      "back": "Luxuriously rich, indulgent, and over-thetop delicious (often playfully describing food/comfort), OR marked by moral/cultural decline from excessive luxury (noun: decadence).",
+      "mnemonic": "Pure Luxury — ",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-235",
+      "front": "Decimate (verb)",
+      "back": "To destroy, wipe out, or kill a huge portion",
+      "mnemonic": "90% Wiped Out — Latin \"DECIMARE\" (to execute",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-236",
+      "front": "Decorous (adj.)",
+      "back": "Polite, dignified, and proper in behavior,",
+      "mnemonic": "10/10 Etiquette! — Same root as decorum (proper behav-",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-237",
+      "front": "Deduce (verb)",
+      "back": "To figure out or arrive at a logical conclusion",
+      "mnemonic": "Logic →Solved! — From Latin deducere (to lead down",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-238",
+      "front": "Defame (verb)",
+      "back": "To damage someone's good name or reputation",
+      "mnemonic": "Attacking Reputation! — Literally DE- (remove/strip away) +",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-239",
+      "front": "Deference (noun)",
+      "back": "Courteous submission, humble respect, or po-",
+      "mnemonic": "After You, Sir! — From defer (to yield/give way",
+      "tag": "Word Smart 231–240"
+    },
+    {
+      "id": "fc-ws24-240",
+      "front": "Definitive (adj.)",
+      "back": "Final, authoritative, and completely conclu-",
+      "mnemonic": "Case Closed 100%! — Has FINISH / FINAL baked right",
+      "tag": "Word Smart 231–240"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws24-01",
+      "question": "Poor drainage planning turned a routine afternoon shower into a citywide traffic _____ across three major intersections.",
+      "options": [
+        "deduce",
+        "debauchery",
+        "debacle",
+        "deference"
+      ],
+      "correctIndex": 2,
+      "explanation": "Debacle (noun) means A sudden, complete, and often humiliating",
+      "mnemonic": "Total Fail = Debacle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#231)"
+    },
+    {
+      "id": "mcq-ws24-02",
+      "question": "Historical novels often depict the final decades of declining empires as eras of lavish banquets and reckless _____ among the ruling elite.",
+      "options": [
+        "debacle",
+        "defame",
+        "debauchery",
+        "deference"
+      ],
+      "correctIndex": 2,
+      "explanation": "Debauchery (noun) means Extreme, reckless indulgence in wild partying,",
+      "mnemonic": "Way Too Wild = Debauchery.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#232)"
+    },
+    {
+      "id": "mcq-ws24-03",
+      "question": "Years of deferred maintenance and heavy monsoon flooding can severely _____ rural highway bridges and cut off supply chains.",
+      "options": [
+        "debilitate",
+        "deduce",
+        "decimate",
+        "defame"
+      ],
+      "correctIndex": 0,
+      "explanation": "Debilitate (verb) means To severely weaken, drain, or sap someone's",
+      "mnemonic": "Energy Wiped Out = Debilitate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#233)"
+    },
+    {
+      "id": "mcq-ws24-04",
+      "question": "Historians argue that _____ spending by royal courts often accelerated financial unrest among ordinary citizens during lean harvests.",
+      "options": [
+        "decorous",
+        "definitive",
+        "decadent",
+        "debacle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Decadent (adj.) means Luxuriously rich, indulgent, and over-thetop delicious (often playfully describing food/comfort), OR marked by moral/cultural decline from excessive luxury (noun: decadence).",
+      "mnemonic": "Pure Luxury = Decadent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#234)"
+    },
+    {
+      "id": "mcq-ws24-05",
+      "question": "Choose the closest SYNONYM of 'DECIMATE':",
+      "options": [
+        "Proper",
+        "Devastate",
+        "Slander",
+        "Infer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decimate (verb) means to destroy, wipe out, or kill a huge portion. Synonyms: devastate, annihilate, obliterate, wipe out.",
+      "mnemonic": "90% Wiped Out = Decimate.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#235)"
+    },
+    {
+      "id": "mcq-ws24-06",
+      "question": "A courtroom demands _____ silence from spectators so that testimony can proceed with fairness and respect.",
+      "options": [
+        "decadent",
+        "decorous",
+        "definitive",
+        "decimate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decorous (adj.) means Polite, dignified, and proper in behavior,",
+      "mnemonic": "10/10 Etiquette! = Decorous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 231–240 (#236)"
+    },
+    {
+      "id": "mcq-ws24-07",
+      "question": "Forensic investigators _____ the cause of a blackout by cross-checking substation trip logs, thermal sensors, and weather timestamps.",
+      "options": [
+        "deduce",
+        "decimate",
+        "debilitate",
+        "defame"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deduce (verb) means To figure out or arrive at a logical conclusion",
+      "mnemonic": "Logic →Solved! = Deduce.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 231–240 (#237)"
+    },
+    {
+      "id": "mcq-ws24-08",
+      "question": "Journalists rigorously fact-check every source before publication so they do not publish false claims that _____ private citizens.",
+      "options": [
+        "defame",
+        "debilitate",
+        "decimate",
+        "deduce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Defame (verb) means To damage someone's good name or reputation",
+      "mnemonic": "Attacking Reputation! = Defame.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#238)"
+    },
+    {
+      "id": "mcq-ws24-09",
+      "question": "Choose the closest ANTONYM of 'DEFERENCE':",
+      "options": [
+        "Proper",
+        "Disrespect",
+        "Infer",
+        "Indulgent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deference (noun) means courteous submission, humble respect, or po-; its direct antonym is disrespect (antonyms: disrespect, defiance, contempt, insolence).",
+      "mnemonic": "After You, Sir! = Deference (opposite = Disrespect).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#239)"
+    },
+    {
+      "id": "mcq-ws24-10",
+      "question": "DNA sequencing gave historians the _____ answer to a century-old royal mystery that paper archives could never settle.",
+      "options": [
+        "deference",
+        "definitive",
+        "decorous",
+        "decadent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Definitive (adj.) means Final, authoritative, and completely conclu-",
+      "mnemonic": "Case Closed 100%! = Definitive.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 231–240 (#240)"
+    }
+  ],
+  "written": []
+}

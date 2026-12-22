@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-401-410",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 41: Words 401–410 (Illicit → Impotent)",
+  "subtitle": "Set 41 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 41 (Words 401–410)",
+  "summaryPoints": [
+    "401. Illicit (adj.) — Illegal, forbidden, or strictly against the rules [Playful / Forbidden]",
+    "402. Imminent (adj.) — About to happen at ANY second now – right [Exciting Anticipation]",
+    "403. Immutable (adj.) — Permanent, unchangeable, and set in stone [Loyal / Rock-Solid]",
+    "404. Impartial (adj.) — Completely fair, neutral, and unbiased – not [Fair & Trustworthy +1]",
+    "405. Impeccable (adj.) — Flawless, spotless, and 10/10 perfect without [Top-Tier Compliment +1]",
+    "406. Imperial (adj.) — 1) Relating to an empire or emperor [Regal / Majestic]",
+    "407. Impervious (adj.) — Completely unaffected, untouchable, and im- [Unshakeable Aura +1350]",
+    "408. Impetuous (adj.) — Acting suddenly on impulse and emotion with- [Spontaneous Energy +1300]",
+    "409. Implement (verb) — Verb: To put a plan, rule, or idea into real [Action-Taker Aura]",
+    "410. Impotent (adj.) — Completely powerless, helpless, or lacking the [Clear / Precise]"
+  ],
+  "quickFormulasOrRules": [
+    "Illicit (Playful / Forbidden) vs Imminent (Exciting Anticipation)",
+    "Immutable (Loyal / Rock-Solid) vs Impartial (Fair & Trustworthy +1)",
+    "Impetuous (Spontaneous Energy +1300) vs Impotent (Clear / Precise)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws41-401",
+      "front": "Illicit (adj.)",
+      "back": "Illegal, forbidden, or strictly against the rules",
+      "mnemonic": "Playful / Forbidden — IL (not) + LICIT (licensed/legal)",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-402",
+      "front": "Imminent (adj.)",
+      "back": "About to happen at ANY second now – right",
+      "mnemonic": "Exciting Anticipation — IN-A-MINUTE ≈IMMINENT",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-403",
+      "front": "Immutable (adj.)",
+      "back": "Permanent, unchangeable, and set in stone",
+      "mnemonic": "Loyal / Rock-Solid — IM (not) + MUTATE (change)",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-404",
+      "front": "Impartial (adj.)",
+      "back": "Completely fair, neutral, and unbiased – not",
+      "mnemonic": "Fair & Trustworthy +1 — IM (not) + PARTIAL (favoring",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-405",
+      "front": "Impeccable (adj.)",
+      "back": "Flawless, spotless, and 10/10 perfect without",
+      "mnemonic": "Top-Tier Compliment +1 — IM (no) + PECC (sin/flaw) →",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-406",
+      "front": "Imperial (adj.)",
+      "back": "1) Relating to an empire or emperor.",
+      "mnemonic": "Regal / Majestic — IMPERIAL ≈EMPIRE →Grand,",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-407",
+      "front": "Impervious (adj.)",
+      "back": "Completely unaffected, untouchable, and im-",
+      "mnemonic": "Unshakeable Aura +1350 — IM (not) + PERVIOUS (able to",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-408",
+      "front": "Impetuous (adj.)",
+      "back": "Acting suddenly on impulse and emotion with-",
+      "mnemonic": "Spontaneous Energy +1300 — IMPETUS (sudden rush/push)",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-409",
+      "front": "Implement (verb)",
+      "back": "Verb: To put a plan, rule, or idea into real",
+      "mnemonic": "Action-Taker Aura — IN + FILL (complete) →Turn a",
+      "tag": "Word Smart 401–410"
+    },
+    {
+      "id": "fc-ws41-410",
+      "front": "Impotent (adj.)",
+      "back": "Completely powerless, helpless, or lacking the",
+      "mnemonic": "Clear / Precise — IM (not) + POTENT (powerful)",
+      "tag": "Word Smart 401–410"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws41-01",
+      "question": "Sneaking our own snacks into the movie theater felt like an _____ secret mission!",
+      "options": [
+        "immutable",
+        "illicit",
+        "imperial",
+        "impeccable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Illicit (adj.) means Illegal, forbidden, or strictly against the rules",
+      "mnemonic": "Playful / Forbidden = Illicit.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#401)"
+    },
+    {
+      "id": "mcq-ws41-02",
+      "question": "Just parked outside – massive hug is _____!",
+      "options": [
+        "impartial",
+        "impetuous",
+        "imminent",
+        "impeccable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Imminent (adj.) means About to happen at ANY second now – right",
+      "mnemonic": "Exciting Anticipation = Imminent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#402)"
+    },
+    {
+      "id": "mcq-ws41-03",
+      "question": "It's an _____ law of our relationship that your hoodie is yours and my hoodie is also yours.",
+      "options": [
+        "illicit",
+        "imminent",
+        "impartial",
+        "immutable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Immutable (adj.) means Permanent, unchangeable, and set in stone",
+      "mnemonic": "Loyal / Rock-Solid = Immutable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#403)"
+    },
+    {
+      "id": "mcq-ws41-04",
+      "question": "I try to be an _____ judge, except when it's you – I'm 100% biased in your favor!",
+      "options": [
+        "imperial",
+        "imminent",
+        "illicit",
+        "impartial"
+      ],
+      "correctIndex": 3,
+      "explanation": "Impartial (adj.) means Completely fair, neutral, and unbiased – not",
+      "mnemonic": "Fair & Trustworthy +1 = Impartial.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#404)"
+    },
+    {
+      "id": "mcq-ws41-05",
+      "question": "Choose the closest SYNONYM of 'IMPECCABLE':",
+      "options": [
+        "Flawless",
+        "Approaching",
+        "Illegal",
+        "Impulsive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Impeccable (adj.) means flawless, spotless, and 10/10 perfect without. Synonyms: flawless, spotless, faultless, pristine | Antonym: flawed.",
+      "mnemonic": "Top-Tier Compliment +1 = Impeccable.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#405)"
+    },
+    {
+      "id": "mcq-ws41-06",
+      "question": "Look at our cat sitting on the pillow with that _____ stare like we're his servants!",
+      "options": [
+        "imperial",
+        "impetuous",
+        "impartial",
+        "impeccable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Imperial (adj.) means 1) Relating to an empire or emperor.",
+      "mnemonic": "Regal / Majestic = Imperial.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 401–410 (#406)"
+    },
+    {
+      "id": "mcq-ws41-07",
+      "question": "I like to think I'm _____ to puppy-dog eyes, until you use them on me for ice cream.",
+      "options": [
+        "impervious",
+        "imperial",
+        "impetuous",
+        "imminent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Impervious (adj.) means Completely unaffected, untouchable, and im-",
+      "mnemonic": "Unshakeable Aura +1350 = Impervious.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 401–410 (#407)"
+    },
+    {
+      "id": "mcq-ws41-08",
+      "question": "Booking those weekend beach tickets at midnight was a little _____, and honestly our best decision all year!",
+      "options": [
+        "impeccable",
+        "imperial",
+        "imminent",
+        "impetuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Impetuous (adj.) means Acting suddenly on impulse and emotion with-",
+      "mnemonic": "Spontaneous Energy +1300 = Impetuous.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#408)"
+    },
+    {
+      "id": "mcq-ws41-09",
+      "question": "I'm officially _____ a strict 'no phones at dinner' rule tonight so I get your full attention.",
+      "options": [
+        "impeccable",
+        "implementing",
+        "impetuous",
+        "immutable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Implement (verb) means Verb: To put a plan, rule, or idea into real",
+      "mnemonic": "Action-Taker Aura = Implement.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#409)"
+    },
+    {
+      "id": "mcq-ws41-10",
+      "question": "My willpower becomes completely _____ the second you walk past a dessert shop and smile at me.",
+      "options": [
+        "impotent",
+        "illicit",
+        "impetuous",
+        "impervious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Impotent (adj.) means Completely powerless, helpless, or lacking the",
+      "mnemonic": "Clear / Precise = Impotent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 401–410 (#410)"
+    }
+  ],
+  "written": []
+}

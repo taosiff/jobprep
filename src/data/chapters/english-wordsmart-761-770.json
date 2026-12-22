@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-761-770",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 77: Words 761–770 (Succinct → Synthesis)",
+  "subtitle": "Set 77 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 77 (Words 761–770)",
+  "summaryPoints": [
+    "761. Succinct (adj.) — Short, sharp, and straight to the point – zero [Crisp Communicator +1400]",
+    "762. Succumb (verb) — To finally give in, surrender, or melt under [Playful / Romantic]",
+    "763. Supercilious (adj.) — Snobby, stuck-up, and looking down your nose [Humble-Check Aura]",
+    "764. Superficial (Sharp Contrast Pair +1350) — Superficial (adj.): Shallow, surface-level, [Deep & Clean Aura]",
+    "765. Superfluous (Sharp\nContrast\nPair\n+1350) — Superficial (adj.): Shallow, surface-level, [Deep & Clean Aura]",
+    "766. Surreal (adj.) — So dreamy, magical, or wildly unbelievable [Dreamy Romance +1500]",
+    "767. Surreptitious (Stealth & Sub Pair) — Surreptitious (adj.): Sneaky, secretive, and [Sneaky-Cute]",
+    "768. Surrogate (Stealth & Sub Pair) — Surreptitious (adj.): Sneaky, secretive, and [Sneaky-Cute]",
+    "769. Sycophant (Card 700 Power Trio +1500) — Sycophant (n.): A fake flatterer / bootlicker [Mastery Milestone]",
+    "770. Synthesis (Card 700 Power Trio +1500) — Sycophant (n.): A fake flatterer / bootlicker [Mastery Milestone]"
+  ],
+  "quickFormulasOrRules": [
+    "Succinct (Crisp Communicator +1400) vs Succumb (Playful / Romantic)",
+    "Supercilious (Humble-Check Aura) vs Superficial (Deep & Clean Aura)",
+    "Surrogate (Sneaky-Cute) vs Synthesis (Mastery Milestone)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws77-761",
+      "front": "Succinct (adj.)",
+      "back": "Short, sharp, and straight to the point – zero",
+      "mnemonic": "Crisp Communicator +1400 — SUCCINCT ≈SHORT + DIS-",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-762",
+      "front": "Succumb (verb)",
+      "back": "To finally give in, surrender, or melt under",
+      "mnemonic": "Playful / Romantic — SUCCUMB ≈GIVE IN / MELT",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-763",
+      "front": "Supercilious (adj.)",
+      "back": "Snobby, stuck-up, and looking down your nose",
+      "mnemonic": "Humble-Check Aura — SUPER (above) + CILIUM (eye-",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-764",
+      "front": "Superficial (Sharp Contrast Pair +1350)",
+      "back": "Superficial (adj.): Shallow, surface-level,",
+      "mnemonic": "Deep & Clean Aura — SUPER-FICIAL = SURFACE",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-765",
+      "front": "Superfluous (Sharp\nContrast\nPair\n+1350)",
+      "back": "Superficial (adj.): Shallow, surface-level,",
+      "mnemonic": "Deep & Clean Aura — SUPER-FICIAL = SURFACE",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-766",
+      "front": "Surreal (adj.)",
+      "back": "So dreamy, magical, or wildly unbelievable",
+      "mnemonic": "Dreamy Romance +1500 — SUR (above/beyond) + REAL →",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-767",
+      "front": "Surreptitious (Stealth & Sub Pair)",
+      "back": "Surreptitious (adj.): Sneaky, secretive, and",
+      "mnemonic": "Sneaky-Cute — SURREPTITIOUS = SNEAKY",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-768",
+      "front": "Surrogate (Stealth & Sub Pair)",
+      "back": "Surreptitious (adj.): Sneaky, secretive, and",
+      "mnemonic": "Sneaky-Cute — SURREPTITIOUS = SNEAKY",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-769",
+      "front": "Sycophant (Card 700 Power Trio +1500)",
+      "back": "Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone — SYCOPHANT = suck-up fake fan!",
+      "tag": "Word Smart 761–770"
+    },
+    {
+      "id": "fc-ws77-770",
+      "front": "Synthesis (Card 700 Power Trio +1500)",
+      "back": "Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone — SYCOPHANT = suck-up fake fan!",
+      "tag": "Word Smart 761–770"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws77-01",
+      "question": "I'll keep it _____: I miss you, grab your jacket, I'm outside in ten.",
+      "options": [
+        "succinct",
+        "supercilious",
+        "superfluous",
+        "surreal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Succinct (adj.) means Short, sharp, and straight to the point – zero",
+      "mnemonic": "Crisp Communicator +1400 = Succinct.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#761)"
+    },
+    {
+      "id": "mcq-ws77-02",
+      "question": "I swore I wouldn't buy more brownies, then I immediately _____ to temptation.",
+      "options": [
+        "succumbed",
+        "synthesis",
+        "surreal",
+        "superfluous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Succumb (verb) means To finally give in, surrender, or melt under",
+      "mnemonic": "Playful / Romantic = Succumb.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#762)"
+    },
+    {
+      "id": "mcq-ws77-03",
+      "question": "The waiter gave us a _____ look when we asked for extra ketchup – we still laughed it off!",
+      "options": [
+        "synthesis",
+        "supercilious",
+        "surreal",
+        "succinct"
+      ],
+      "correctIndex": 1,
+      "explanation": "Supercilious (adj.) means Snobby, stuck-up, and looking down your nose",
+      "mnemonic": "Humble-Check Aura = Supercilious.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#763)"
+    },
+    {
+      "id": "mcq-ws77-04",
+      "question": "I'm tired of _____ conversations; I love how real you always are.",
+      "options": [
+        "sycophant",
+        "succumb",
+        "superfluous",
+        "superficial"
+      ],
+      "correctIndex": 3,
+      "explanation": "Superficial (Sharp Contrast Pair +1350) means Superficial (adj.): Shallow, surface-level,",
+      "mnemonic": "Deep & Clean Aura = Superficial.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#764)"
+    },
+    {
+      "id": "mcq-ws77-05",
+      "question": "With a sunset view like this, words are almost _____.",
+      "options": [
+        "supercilious",
+        "surreptitious",
+        "superficial",
+        "superfluous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Superfluous (Sharp\nContrast\nPair\n+1350) means Superficial (adj.): Shallow, surface-level,",
+      "mnemonic": "Deep & Clean Aura = Superfluous.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#765)"
+    },
+    {
+      "id": "mcq-ws77-06",
+      "question": "Walking through the empty rain-lit streets with you at midnight felt completely _____.",
+      "options": [
+        "succinct",
+        "supercilious",
+        "synthesis",
+        "surreal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Surreal (adj.) means So dreamy, magical, or wildly unbelievable",
+      "mnemonic": "Dreamy Romance +1500 = Surreal.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 761–770 (#766)"
+    },
+    {
+      "id": "mcq-ws77-07",
+      "question": "I caught your _____ glance at the dessert tray – go ahead, order the cheesecake!",
+      "options": [
+        "succinct",
+        "superfluous",
+        "surrogate",
+        "surreptitious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Surreptitious (Stealth & Sub Pair) means Surreptitious (adj.): Sneaky, secretive, and",
+      "mnemonic": "Sneaky-Cute = Surreptitious.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 761–770 (#767)"
+    },
+    {
+      "id": "mcq-ws77-08",
+      "question": "Since I'm out of town, my oversized hoodie is serving as my _____ hug.",
+      "options": [
+        "surrogate",
+        "surreptitious",
+        "succinct",
+        "supercilious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surrogate (Stealth & Sub Pair) means Surreptitious (adj.): Sneaky, secretive, and",
+      "mnemonic": "Sneaky-Cute = Surrogate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#768)"
+    },
+    {
+      "id": "mcq-ws77-09",
+      "question": "I'll always hype you up for real, never like some fake _____ – I tell you the honest truth.",
+      "options": [
+        "sycophant",
+        "succinct",
+        "succumb",
+        "synthesis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sycophant (Card 700 Power Trio +1500) means Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone = Sycophant.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#769)"
+    },
+    {
+      "id": "mcq-ws77-10",
+      "question": "Our road-trip playlist is the ultimate _____ of your indie vibes and my classic rock.",
+      "options": [
+        "synthesis",
+        "surreptitious",
+        "sycophant",
+        "supercilious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Synthesis (Card 700 Power Trio +1500) means Sycophant (n.): A fake flatterer / bootlicker.",
+      "mnemonic": "Mastery Milestone = Synthesis.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 761–770 (#770)"
+    }
+  ],
+  "written": []
+}

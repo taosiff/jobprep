@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-521-530",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 53: Words 521–530 (Mitigate → Myriad)",
+  "subtitle": "Set 53 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 53 (Words 521–530)",
+  "summaryPoints": [
+    "521. Mitigate (verb) — To soften, reduce, or make a bad problem, [Problem-Solver Aura +1]",
+    "522. Mollify (verb) — To calm down an angry or upset person gently [Peacemaker Aura]",
+    "523. Monolithic (adj.) — Massive, rigid, uniform, and carved out of [Architecture & Tech A]",
+    "524. Moribund (adj.) — On its last legs, dying out, and barely hanging [Vivid / Dramatic]",
+    "525. Morose (adj.) — Gloomy, sulky, quiet, and stuck in a dark [Mood-Reader Aura]",
+    "526. Mortify (verb) — To embarrass someone so deeply they feel like [Funny Embarrassment]",
+    "527. Mundane (adj.) — Ordinary, routine, boringly everyday – like [Romantic Everyday Aura]",
+    "528. Munificent (adj.) — Extraordinarily generous, open-handed, and [Generous King Aura]",
+    "529. Myopia (noun) — 1) Medical nearsightedness [Visionary Aura]",
+    "530. Myriad (noun) — Countless, endless, a dazzling huge variety of [Poetic Abundance +1500]"
+  ],
+  "quickFormulasOrRules": [
+    "Mitigate (Problem-Solver Aura +1) vs Mollify (Peacemaker Aura)",
+    "Monolithic (Architecture & Tech A) vs Moribund (Vivid / Dramatic)",
+    "Munificent (Generous King Aura) vs Myriad (Poetic Abundance +1500)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws53-521",
+      "front": "Mitigate (verb)",
+      "back": "To soften, reduce, or make a bad problem,",
+      "mnemonic": "Problem-Solver Aura +1 — MITIGATE ≈\"MAKE IT GATE-",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-522",
+      "front": "Mollify (verb)",
+      "back": "To calm down an angry or upset person gently",
+      "mnemonic": "Peacemaker Aura — MOLL (soft, like mollusk) →Soft-",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-523",
+      "front": "Monolithic (adj.)",
+      "back": "Massive, rigid, uniform, and carved out of",
+      "mnemonic": "Architecture & Tech A — MONO (one) + LITH (stone) →",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-524",
+      "front": "Moribund (adj.)",
+      "back": "On its last legs, dying out, and barely hanging",
+      "mnemonic": "Vivid / Dramatic — MORT (death) + BOUND →",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-525",
+      "front": "Morose (adj.)",
+      "back": "Gloomy, sulky, quiet, and stuck in a dark",
+      "mnemonic": "Mood-Reader Aura — NO ROSE →MOROSE! Looking",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-526",
+      "front": "Mortify (verb)",
+      "back": "To embarrass someone so deeply they feel like",
+      "mnemonic": "Funny Embarrassment — MORT (death) →So embarrassed",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-527",
+      "front": "Mundane (adj.)",
+      "back": "Ordinary, routine, boringly everyday – like",
+      "mnemonic": "Romantic Everyday Aura — MONDAY = MUNDANE! Ordi-",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-528",
+      "front": "Munificent (adj.)",
+      "back": "Extraordinarily generous, open-handed, and",
+      "mnemonic": "Generous King Aura — MONEY + MAGNIFICENT →",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-529",
+      "front": "Myopia (noun)",
+      "back": "1) Medical nearsightedness.",
+      "mnemonic": "Visionary Aura — MY-EYE-OP-IA →Can't see far",
+      "tag": "Word Smart 521–530"
+    },
+    {
+      "id": "fc-ws53-530",
+      "front": "Myriad (noun)",
+      "back": "Countless, endless, a dazzling huge variety of",
+      "mnemonic": "Poetic Abundance +1500 — MYRIAD originally meant 10,000",
+      "tag": "Word Smart 521–530"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws53-01",
+      "question": "Nothing _____ a terrible Monday faster than grabbing dinner with you.",
+      "options": [
+        "mollify",
+        "morose",
+        "mitigates",
+        "mortify"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mitigate (verb) means To soften, reduce, or make a bad problem,",
+      "mnemonic": "Problem-Solver Aura +1 = Mitigate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#521)"
+    },
+    {
+      "id": "mcq-ws53-02",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "mitigate",
+        "myopia",
+        "mollify",
+        "mortify"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mollify (verb) means To calm down an angry or upset person gently",
+      "mnemonic": "Peacemaker Aura = Mollify.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#522)"
+    },
+    {
+      "id": "mcq-ws53-03",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 2",
+      "options": [
+        "moribund",
+        "morose",
+        "monolithic",
+        "mundane"
+      ],
+      "correctIndex": 2,
+      "explanation": "Monolithic (adj.) means Massive, rigid, uniform, and carved out of",
+      "mnemonic": "Architecture & Tech A = Monolithic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#523)"
+    },
+    {
+      "id": "mcq-ws53-04",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "mundane",
+        "munificent",
+        "moribund",
+        "morose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moribund (adj.) means On its last legs, dying out, and barely hanging",
+      "mnemonic": "Vivid / Dramatic = Moribund.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#524)"
+    },
+    {
+      "id": "mcq-ws53-05",
+      "question": "Choose the closest SYNONYM of 'MOROSE':",
+      "options": [
+        "Soothe",
+        "Dying",
+        "Super Generous",
+        "Gloomy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Morose (adj.) means gloomy, sulky, quiet, and stuck in a dark. Synonyms: gloomy, sullen, grumpy | Antonym: cheerful, radiant.",
+      "mnemonic": "Mood-Reader Aura = Morose.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#525)"
+    },
+    {
+      "id": "mcq-ws53-06",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 4",
+      "options": [
+        "mitigate",
+        "mortify",
+        "mollify",
+        "morose"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mortify (verb) means To embarrass someone so deeply they feel like",
+      "mnemonic": "Funny Embarrassment = Mortify.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 521–530 (#526)"
+    },
+    {
+      "id": "mcq-ws53-07",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "munificent",
+        "moribund",
+        "monolithic",
+        "mundane"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mundane (adj.) means Ordinary, routine, boringly everyday – like",
+      "mnemonic": "Romantic Everyday Aura = Mundane.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 521–530 (#527)"
+    },
+    {
+      "id": "mcq-ws53-08",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.",
+      "options": [
+        "morose",
+        "munificent",
+        "monolithic",
+        "moribund"
+      ],
+      "correctIndex": 1,
+      "explanation": "Munificent (adj.) means Extraordinarily generous, open-handed, and",
+      "mnemonic": "Generous King Aura = Munificent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#528)"
+    },
+    {
+      "id": "mcq-ws53-09",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 6",
+      "options": [
+        "monolithic",
+        "myriad",
+        "mortify",
+        "myopia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Myopia (noun) means 1) Medical nearsightedness.",
+      "mnemonic": "Visionary Aura = Myopia.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#529)"
+    },
+    {
+      "id": "mcq-ws53-10",
+      "question": "Once you learn _____, you suddenly start noticing it in news articles, podcasts, and movies every single week.\" 7",
+      "options": [
+        "myriad",
+        "myopia",
+        "mitigate",
+        "mollify"
+      ],
+      "correctIndex": 0,
+      "explanation": "Myriad (noun) means Countless, endless, a dazzling huge variety of",
+      "mnemonic": "Poetic Abundance +1500 = Myriad.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 521–530 (#530)"
+    }
+  ],
+  "written": []
+}

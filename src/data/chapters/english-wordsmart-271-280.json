@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-271-280",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 28: Words 271–280 (Disparate → Dubious)",
+  "subtitle": "Set 28 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 28 (Words 271–280)",
+  "summaryPoints": [
+    "271. Disparate (adj.) — Fundamentally different, distinct, or incom- [Worlds Apart!]",
+    "272. Disseminate (verb) — To spread, scatter, or circulate information, [Broadcast to All!]",
+    "273. Dissipate (verb) — To scatter, fade away, or disappear gradu- [Fading... Gone!]",
+    "274. Dissolution (noun) — The formal ending, breakup, or closing down [Clean Break / End]",
+    "275. Distend (verb) — To swell, bloat, or expand outward beyond [Swollen to the Max!]",
+    "276. Distinguish (verb) — To recognize or tell apart differences between things [Stands Out #1!]",
+    "277. Docile (adj.) — Calm, gentle, easy to teach, manage, or guide [Good Calm Puppy!]",
+    "278. Dogmatic (adj.) — Stubbornly insisting that one's own beliefs or [Zero Debate!]",
+    "279. Dormant (adj.) — Temporarily inactive, asleep, or suspended— [Sleeping Volcano!]",
+    "280. Dubious (adj.) — Hesitating or feeling uncertain and skeptical [Fishy / Doubtful!]"
+  ],
+  "quickFormulasOrRules": [
+    "Disparate (Worlds Apart!) vs Disseminate (Broadcast to All!)",
+    "Dissipate (Fading... Gone!) vs Dissolution (Clean Break / End)",
+    "Dogmatic (Zero Debate!) vs Dubious (Fishy / Doubtful!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws28-271",
+      "front": "Disparate (adj.)",
+      "back": "Fundamentally different, distinct, or incom-",
+      "mnemonic": "Worlds Apart! — Latin \"DIS-\" (apart/not) +",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-272",
+      "front": "Disseminate (verb)",
+      "back": "To spread, scatter, or circulate information,",
+      "mnemonic": "Broadcast to All! — Latin \"DIS-\" (apart/widely) +",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-273",
+      "front": "Dissipate (verb)",
+      "back": "To scatter, fade away, or disappear gradu-",
+      "mnemonic": "Fading... Gone! — Latin \"DIS-\" (apart) + \"SU-",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-274",
+      "front": "Dissolution (noun)",
+      "back": "The formal ending, breakup, or closing down",
+      "mnemonic": "Clean Break / End — Latin \"DIS-\" (apart) + \"SOL-",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-275",
+      "front": "Distend (verb)",
+      "back": "To swell, bloat, or expand outward beyond",
+      "mnemonic": "Swollen to the Max! — Latin \"DIS-\" (apart/outward) +",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-276",
+      "front": "Distinguish (verb)",
+      "back": "To recognize or tell apart differences between things; or to make oneself or something stand out noticeably through excellence, skill, or a unique trait (adj.: distinguished, distinctive).",
+      "mnemonic": "Stands Out #1! — ",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-277",
+      "front": "Docile (adj.)",
+      "back": "Calm, gentle, easy to teach, manage, or guide;",
+      "mnemonic": "Good Calm Puppy! — Latin \"DOCERE\" (to teach —",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-278",
+      "front": "Dogmatic (adj.)",
+      "back": "Stubbornly insisting that one's own beliefs or",
+      "mnemonic": "Zero Debate! — Greek \"DOGMA\" (fixed de-",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-279",
+      "front": "Dormant (adj.)",
+      "back": "Temporarily inactive, asleep, or suspended—",
+      "mnemonic": "Sleeping Volcano! — Latin \"DORMIRE\" (to sleep —",
+      "tag": "Word Smart 271–280"
+    },
+    {
+      "id": "fc-ws28-280",
+      "front": "Dubious (adj.)",
+      "back": "Hesitating or feeling uncertain and skeptical;",
+      "mnemonic": "Fishy / Doubtful! — Latin \"DUBIUM\" (doubt — re-",
+      "tag": "Word Smart 271–280"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws28-01",
+      "question": "Modern data centers must integrate _____ hardware platforms, legacy databases, and cloud APIs into a single reliable dashboard.",
+      "options": [
+        "dormant",
+        "docile",
+        "dogmatic",
+        "disparate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Disparate (adj.) means Fundamentally different, distinct, or incom-",
+      "mnemonic": "Worlds Apart! = Disparate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#271)"
+    },
+    {
+      "id": "mcq-ws28-02",
+      "question": "Public health agencies quickly _____ weather alerts and safety checklists via SMS, radio, and television ahead of severe cyclones.",
+      "options": [
+        "disseminate",
+        "dissipate",
+        "distinguish",
+        "distend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Disseminate (verb) means To spread, scatter, or circulate information,",
+      "mnemonic": "Broadcast to All! = Disseminate.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#272)"
+    },
+    {
+      "id": "mcq-ws28-03",
+      "question": "Aluminum heat sinks and cooling fans exist to _____ excess thermal energy so laptop processors don't throttle under heavy loads.",
+      "options": [
+        "disseminate",
+        "distinguish",
+        "distend",
+        "dissipate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dissipate (verb) means To scatter, fade away, or disappear gradu-",
+      "mnemonic": "Fading... Gone! = Dissipate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#273)"
+    },
+    {
+      "id": "mcq-ws28-04",
+      "question": "Constitutional rules govern the peaceful _____ of parliament before a general election can be called.",
+      "options": [
+        "dissolution",
+        "disparate",
+        "distend",
+        "dissipate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dissolution (noun) means The formal ending, breakup, or closing down",
+      "mnemonic": "Clean Break / End = Dissolution.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#274)"
+    },
+    {
+      "id": "mcq-ws28-05",
+      "question": "Choose the closest SYNONYM of 'DISTEND':",
+      "options": [
+        "Swell",
+        "Disperse",
+        "Distinct",
+        "Spread"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distend (verb) means to swell, bloat, or expand outward beyond. Synonyms: swell, bloat, inflate, expand.",
+      "mnemonic": "Swollen to the Max! = Distend.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#275)"
+    },
+    {
+      "id": "mcq-ws28-06",
+      "question": "Modern spam filters use machine learning to _____ urgent bank alerts from clever phishing emails in milliseconds.",
+      "options": [
+        "distinguish",
+        "dissipate",
+        "distend",
+        "disseminate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distinguish (verb) means To recognize or tell apart differences between things; or to make oneself or something stand out noticeably through excellence, skill, or a unique trait (adj.: distinguished, distinctive).",
+      "mnemonic": "Stands Out #1! = Distinguish.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 271–280 (#276)"
+    },
+    {
+      "id": "mcq-ws28-07",
+      "question": "Experienced riders often start beginners on a steady, _____ horse before introducing faster, more spirited breeds.",
+      "options": [
+        "dubious",
+        "disparate",
+        "dogmatic",
+        "docile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Docile (adj.) means Calm, gentle, easy to teach, manage, or guide;",
+      "mnemonic": "Good Calm Puppy! = Docile.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 271–280 (#277)"
+    },
+    {
+      "id": "mcq-ws28-08",
+      "question": "Good scientific research demands curiosity and peer review rather than _____ devotion to outdated theories.",
+      "options": [
+        "docile",
+        "dubious",
+        "disparate",
+        "dogmatic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dogmatic (adj.) means Stubbornly insisting that one's own beliefs or",
+      "mnemonic": "Zero Debate! = Dogmatic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#278)"
+    },
+    {
+      "id": "mcq-ws28-09",
+      "question": "Choose the closest ANTONYM of 'DORMANT':",
+      "options": [
+        "Active",
+        "Distinct",
+        "Swell",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dormant (adj.) means temporarily inactive, asleep, or suspended—; its direct antonym is active (antonyms: active, awake, bustling, erupting).",
+      "mnemonic": "Sleeping Volcano! = Dormant (opposite = Active).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#279)"
+    },
+    {
+      "id": "mcq-ws28-10",
+      "question": "Cybersecurity analysts isolate _____ email attachments inside a sandbox before allowing them anywhere near corporate servers.",
+      "options": [
+        "dogmatic",
+        "dormant",
+        "docile",
+        "dubious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dubious (adj.) means Hesitating or feeling uncertain and skeptical;",
+      "mnemonic": "Fishy / Doubtful! = Dubious.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 271–280 (#280)"
+    }
+  ],
+  "written": []
+}

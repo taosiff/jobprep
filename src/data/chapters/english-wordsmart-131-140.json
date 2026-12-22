@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-131-140",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 14: Words 131–140 (Broach → Candor)",
+  "subtitle": "Set 14 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 14 (Words 131–140)",
+  "summaryPoints": [
+    "131. Broach (verb) — To bring up or introduce a sensitive, diffi- [Icebreaker Starter]",
+    "132. Bucolic (adj.) — Relating to the pleasant, peaceful, and charm- [Peaceful Rural]",
+    "133. Bureaucracy (noun) — A system of government or large organization [Red Tape Maze]",
+    "134. Burgeon (verb) — To grow, expand, or flourish very rapidly [Rocket Growth]",
+    "135. Burlesque (noun / verb) — (n.) A ludicrous, exaggerated imitation or [Comedy Parody]",
+    "136. Cacophony (noun) — A harsh, chaotic, ear-splitting clash of loud, [Ear-Splitting Noise]",
+    "137. Cadence (noun) — A steady, rhythmic flow, beat, or natural rise [Smooth Beat & Flow]",
+    "138. Cajole (verb) — To persuade or coax someone into doing some- [Sweet-Talk Magic]",
+    "139. Callow (adj.) — Young, inexperienced, and immature—like a [Total Newbie Mode]",
+    "140. Candor (noun) — Complete, refreshing honesty and openness— [Crystal-Clear Honesty]"
+  ],
+  "quickFormulasOrRules": [
+    "Broach (Icebreaker Starter) vs Bucolic (Peaceful Rural)",
+    "Bureaucracy (Red Tape Maze) vs Burgeon (Rocket Growth)",
+    "Cajole (Sweet-Talk Magic) vs Candor (Crystal-Clear Honesty)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws14-131",
+      "front": "Broach (verb)",
+      "back": "To bring up or introduce a sensitive, diffi-",
+      "mnemonic": "Icebreaker Starter — Old French \"BROCHIER\" (to",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-132",
+      "front": "Bucolic (adj.)",
+      "back": "Relating to the pleasant, peaceful, and charm-",
+      "mnemonic": "Peaceful Rural — Greek \"BOUKOLOS\" (herdsman-",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-133",
+      "front": "Bureaucracy (noun)",
+      "back": "A system of government or large organization",
+      "mnemonic": "Red Tape Maze — French \"BUREAU\" (desk/of-",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-134",
+      "front": "Burgeon (verb)",
+      "back": "To grow, expand, or flourish very rapidly; to begin to sprout or shoot forth vigorously (inflections: burgeons, burgeoned, burgeoning).",
+      "mnemonic": "Rocket Growth — ",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-135",
+      "front": "Burlesque (noun / verb)",
+      "back": "(n.) A ludicrous, exaggerated imitation or",
+      "mnemonic": "Comedy Parody — Italian \"BURLA\" (joke/mock-",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-136",
+      "front": "Cacophony (noun)",
+      "back": "A harsh, chaotic, ear-splitting clash of loud,",
+      "mnemonic": "Ear-Splitting Noise — Greek kakos (bad, ugly) + phone",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-137",
+      "front": "Cadence (noun)",
+      "back": "A steady, rhythmic flow, beat, or natural rise",
+      "mnemonic": "Smooth Beat & Flow — Latin cadere (to fall)—the natural fall",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-138",
+      "front": "Cajole (verb)",
+      "back": "To persuade or coax someone into doing some-",
+      "mnemonic": "Sweet-Talk Magic — From French cajoler (to chatter like a",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-139",
+      "front": "Callow (adj.)",
+      "back": "Young, inexperienced, and immature—like a",
+      "mnemonic": "Total Newbie Mode — Old English calu (bald, featherless)—",
+      "tag": "Word Smart 131–140"
+    },
+    {
+      "id": "fc-ws14-140",
+      "front": "Candor (noun)",
+      "back": "Complete, refreshing honesty and openness—",
+      "mnemonic": "Crystal-Clear Honesty — Latin candere (to shine white, be",
+      "tag": "Word Smart 131–140"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws14-01",
+      "question": "During the neighborhood committee meeting, a resident finally _____ the touchy topic of late-night construction noise near the school.",
+      "options": [
+        "broached",
+        "bureaucracy",
+        "burgeon",
+        "cajole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Broach (verb) means To bring up or introduce a sensitive, diffi-",
+      "mnemonic": "Icebreaker Starter = Broach.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#131)"
+    },
+    {
+      "id": "mcq-ws14-02",
+      "question": "Tourists flock to the _____ valleys of Srimangal every winter to cycle along tree-lined trails and unwind among emerald tea estates.",
+      "options": [
+        "bucolic",
+        "burlesque",
+        "callow",
+        "cajole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bucolic (adj.) means Relating to the pleasant, peaceful, and charm-",
+      "mnemonic": "Peaceful Rural = Bucolic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#132)"
+    },
+    {
+      "id": "mcq-ws14-03",
+      "question": "Moving tax filings and license renewals onto a single digital portal drastically reduced _____ and saved citizens hours of waiting in queues.",
+      "options": [
+        "bureaucracy",
+        "candor",
+        "cadence",
+        "cacophony"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bureaucracy (noun) means A system of government or large organization",
+      "mnemonic": "Red Tape Maze = Bureaucracy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#133)"
+    },
+    {
+      "id": "mcq-ws14-04",
+      "question": "Demand for electric two-wheelers has _____ across South Asian cities as fuel prices rise and charging stations multiply.",
+      "options": [
+        "cajole",
+        "burgeoned",
+        "broach",
+        "burlesque"
+      ],
+      "correctIndex": 1,
+      "explanation": "Burgeon (verb) means To grow, expand, or flourish very rapidly; to begin to sprout or shoot forth vigorously (inflections: burgeons, burgeoned, burgeoning).",
+      "mnemonic": "Rocket Growth = Burgeon.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#134)"
+    },
+    {
+      "id": "mcq-ws14-05",
+      "question": "Choose the closest SYNONYM of 'BURLESQUE':",
+      "options": [
+        "Frankness",
+        "Parody",
+        "Din",
+        "Flourish"
+      ],
+      "correctIndex": 1,
+      "explanation": "Burlesque (noun / verb) means (n.) a ludicrous, exaggerated imitation or. Synonyms: parody, spoof, satire, caricature.",
+      "mnemonic": "Comedy Parody = Burlesque.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#135)"
+    },
+    {
+      "id": "mcq-ws14-06",
+      "question": "Before the conductor raised his baton, the orchestra pit buzzed with a brief _____ of violins, brass, and percussion tuning at once.",
+      "options": [
+        "bureaucracy",
+        "burlesque",
+        "candor",
+        "cacophony"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cacophony (noun) means A harsh, chaotic, ear-splitting clash of loud,",
+      "mnemonic": "Ear-Splitting Noise = Cacophony.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 131–140 (#136)"
+    },
+    {
+      "id": "mcq-ws14-07",
+      "question": "Raindrops tapping against the tin roof settled into a soothing _____ that lulled 5",
+      "options": [
+        "cadence",
+        "cacophony",
+        "candor",
+        "bureaucracy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cadence (noun) means A steady, rhythmic flow, beat, or natural rise",
+      "mnemonic": "Smooth Beat & Flow = Cadence.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 131–140 (#137)"
+    },
+    {
+      "id": "mcq-ws14-08",
+      "question": "Street vendors along the bazaar skillfully _____ passing shoppers into sampling spiced tea before showing off their handwoven scarves.",
+      "options": [
+        "cacophony",
+        "cajole",
+        "broach",
+        "burgeon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cajole (verb) means To persuade or coax someone into doing some-",
+      "mnemonic": "Sweet-Talk Magic = Cajole.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#138)"
+    },
+    {
+      "id": "mcq-ws14-09",
+      "question": "Choose the closest ANTONYM of 'CALLOW':",
+      "options": [
+        "Red Tape",
+        "Seasoned",
+        "Bring Up",
+        "Rhythm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Callow (adj.) means young, inexperienced, and immature—like a; its direct antonym is seasoned (antonyms: seasoned, mature, veteran, worldly).",
+      "mnemonic": "Total Newbie Mode = Callow (opposite = Seasoned).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#139)"
+    },
+    {
+      "id": "mcq-ws14-10",
+      "question": "Voters immediately warmed to the young mayor's refreshing _____ when she admitted the city's transit delays and published a realistic repair timeline.",
+      "options": [
+        "cadence",
+        "cacophony",
+        "bureaucracy",
+        "candor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Candor (noun) means Complete, refreshing honesty and openness—",
+      "mnemonic": "Crystal-Clear Honesty = Candor.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 131–140 (#140)"
+    }
+  ],
+  "written": []
+}

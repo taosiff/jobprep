@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-361-370",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 37: Words 361–370 (Fraternal → Genre)",
+  "subtitle": "Set 37 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 37 (Words 361–370)",
+  "summaryPoints": [
+    "361. Fraternal (adj.) — Like a brother [Brotherhood 100%!]",
+    "362. Frenetic (adj.) — Frantically busy, wild, fast-paced, and bursting [1000 MPH Chaos!]",
+    "363. Frugal (adj.) — Careful, economical, and wise with money, [Smart Saver Mode!]",
+    "364. Furtive (adj.) — Done secretly, slyly, or nervously to avoid [Nobody Saw Me... Right?]",
+    "365. Futile (adj.) — Completely useless, pointless, or incapable of [Pointless Effort!]",
+    "366. Gainsay (verb) — To deny, contradict, dispute, or declare some- [Deny It Flat Out!]",
+    "367. Garrulous (adj.) — Excessively talkative, especially about trivial, [Blah Blah Blah!]",
+    "368. Generosity (noun) — The quality of being kind, liberal, and willing to give time, money, help, or forgiveness freely (adj.: generous) [Giving With Big Heart!]",
+    "369. Genial (adj.) — Warm, cheerful, friendly, and pleasantly ap- [Warmest Smile Ever!]",
+    "370. Genre (noun) — A distinct category, style, or type of artistic, [Pick Your Category!]"
+  ],
+  "quickFormulasOrRules": [
+    "Fraternal (Brotherhood 100%!) vs Frenetic (1000 MPH Chaos!)",
+    "Frugal (Smart Saver Mode!) vs Furtive (Nobody Saw Me... Right?)",
+    "Generosity (Giving With Big Heart!) vs Genre (Pick Your Category!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws37-361",
+      "front": "Fraternal (adj.)",
+      "back": "Like a brother; warm, loyal, friendly, and",
+      "mnemonic": "Brotherhood 100%! — Latin \"FRATER\" (brother —",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-362",
+      "front": "Frenetic (adj.)",
+      "back": "Frantically busy, wild, fast-paced, and bursting",
+      "mnemonic": "1000 MPH Chaos! — Greek \"PHRENETIKOS\" (mad,",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-363",
+      "front": "Frugal (adj.)",
+      "back": "Careful, economical, and wise with money,",
+      "mnemonic": "Smart Saver Mode! — Latin \"FRUGI\" (useful, thrifty,",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-364",
+      "front": "Furtive (adj.)",
+      "back": "Done secretly, slyly, or nervously to avoid",
+      "mnemonic": "Nobody Saw Me... Right? — Latin \"FURTUM\" (theft) /",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-365",
+      "front": "Futile (adj.)",
+      "back": "Completely useless, pointless, or incapable of",
+      "mnemonic": "Pointless Effort! — Latin \"FUTILIS\" (leaky, pour-",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-366",
+      "front": "Gainsay (verb)",
+      "back": "To deny, contradict, dispute, or declare some-",
+      "mnemonic": "Deny It Flat Out! — Old English \"GEGN-\" (against) +",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-367",
+      "front": "Garrulous (adj.)",
+      "back": "Excessively talkative, especially about trivial,",
+      "mnemonic": "Blah Blah Blah! — Latin \"GARRULUS\" (chatter-",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-368",
+      "front": "Generosity (noun)",
+      "back": "The quality of being kind, liberal, and willing to give time, money, help, or forgiveness freely (adj.: generous).",
+      "mnemonic": "Giving With Big Heart! — ",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-369",
+      "front": "Genial (adj.)",
+      "back": "Warm, cheerful, friendly, and pleasantly ap-",
+      "mnemonic": "Warmest Smile Ever! — Latin \"GENIALIS\" (pleasant/fes-",
+      "tag": "Word Smart 361–370"
+    },
+    {
+      "id": "fc-ws37-370",
+      "front": "Genre (noun)",
+      "back": "A distinct category, style, or type of artistic,",
+      "mnemonic": "Pick Your Category! — French \"GENRE\" / Latin \"GENUS\" (kind/type/sort) →Same family as generic and general! Picture 4 crisp category tiles labeled \"SCI-FI\", \"HORROR\", \"COMEDY\", and \"DRAMA\".",
+      "tag": "Word Smart 361–370"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws37-01",
+      "question": "Veterans' clubs and alumni guilds foster _____ networks where members mentor newcomers and support families through hard times.",
+      "options": [
+        "genial",
+        "garrulous",
+        "fraternal",
+        "futile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fraternal (adj.) means Like a brother; warm, loyal, friendly, and",
+      "mnemonic": "Brotherhood 100%! = Fraternal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#361)"
+    },
+    {
+      "id": "mcq-ws37-02",
+      "question": "Stock-exchange trading floors and hospital emergency rooms often operate at a _____ pace when sudden crises hit.",
+      "options": [
+        "genial",
+        "fraternal",
+        "futile",
+        "frenetic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Frenetic (adj.) means Frantically busy, wild, fast-paced, and bursting",
+      "mnemonic": "1000 MPH Chaos! = Frenetic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#362)"
+    },
+    {
+      "id": "mcq-ws37-03",
+      "question": "_____ households lower long-term utility bills by using LED lighting, insulating 2",
+      "options": [
+        "genial",
+        "frugal",
+        "garrulous",
+        "fraternal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frugal (adj.) means Careful, economical, and wise with money,",
+      "mnemonic": "Smart Saver Mode! = Frugal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#363)"
+    },
+    {
+      "id": "mcq-ws37-04",
+      "question": "Wildlife photographers rely on silent shutters and camouflaged blinds so they don't spook _____ nocturnal creatures.",
+      "options": [
+        "garrulous",
+        "frugal",
+        "furtive",
+        "futile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Furtive (adj.) means Done secretly, slyly, or nervously to avoid",
+      "mnemonic": "Nobody Saw Me... Right? = Furtive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#364)"
+    },
+    {
+      "id": "mcq-ws37-05",
+      "question": "Choose the closest SYNONYM of 'FUTILE':",
+      "options": [
+        "Thrifty",
+        "Kindness",
+        "Pointless",
+        "Category"
+      ],
+      "correctIndex": 2,
+      "explanation": "Futile (adj.) means completely useless, pointless, or incapable of. Synonyms: pointless, useless, hopeless, vain.",
+      "mnemonic": "Pointless Effort! = Futile.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#365)"
+    },
+    {
+      "id": "mcq-ws37-06",
+      "question": "Independent auditors reviewed the sensor logs and confirmed the emissions drop, leaving critics unable to _____ the report's core numbers.",
+      "options": [
+        "genial",
+        "gainsay",
+        "genre",
+        "frenetic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gainsay (verb) means To deny, contradict, dispute, or declare some-",
+      "mnemonic": "Deny It Flat Out! = Gainsay.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 361–370 (#366)"
+    },
+    {
+      "id": "mcq-ws37-07",
+      "question": "A _____ fellow passenger kept the whole train compartment awake reciting every detail of his plumbing renovation until midnight.",
+      "options": [
+        "futile",
+        "garrulous",
+        "genial",
+        "fraternal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Garrulous (adj.) means Excessively talkative, especially about trivial,",
+      "mnemonic": "Blah Blah Blah! = Garrulous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 361–370 (#367)"
+    },
+    {
+      "id": "mcq-ws37-08",
+      "question": "Following the sudden floods, community _____ filled three neighborhood shelters with dry rations, blankets, and drinking water within hours.",
+      "options": [
+        "futile",
+        "generosity",
+        "genre",
+        "furtive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Generosity (noun) means The quality of being kind, liberal, and willing to give time, money, help, or forgiveness freely (adj.: generous).",
+      "mnemonic": "Giving With Big Heart! = Generosity.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#368)"
+    },
+    {
+      "id": "mcq-ws37-09",
+      "question": "Choose the closest ANTONYM of 'GENIAL':",
+      "options": [
+        "Talkative",
+        "Pointless",
+        "Kindness",
+        "Hostile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Genial (adj.) means warm, cheerful, friendly, and pleasantly ap-; its direct antonym is hostile (antonyms: hostile, cold, aloof, grim).",
+      "mnemonic": "Warmest Smile Ever! = Genial (opposite = Hostile).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#369)"
+    },
+    {
+      "id": "mcq-ws37-10",
+      "question": "Modern streaming algorithms analyze watch history closely to recommend niche sub-_____ tailored to each viewer's mood.",
+      "options": [
+        "futile",
+        "garrulous",
+        "generosity",
+        "genres"
+      ],
+      "correctIndex": 3,
+      "explanation": "Genre (noun) means A distinct category, style, or type of artistic,",
+      "mnemonic": "Pick Your Category! = Genre.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 361–370 (#370)"
+    }
+  ],
+  "written": []
+}

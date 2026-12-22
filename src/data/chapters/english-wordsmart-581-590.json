@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-581-590",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 59: Words 581–590 (Peccadillo → Perfidy)",
+  "subtitle": "Set 59 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 59 (Words 581–590)",
+  "summaryPoints": [
+    "581. Peccadillo (noun) — A tiny, harmless little flaw, minor slip-up, or [Forgiving / Cute Aura]",
+    "582. Pedantic (adj.) — Annoyingly nitpicky about tiny grammar rules [Chill & Charming +1400]",
+    "583. Pedestrian (adj.) — Ordinary, boring, dull, and totally uninspired [Extraordinary Date Aur]",
+    "584. Pejorative (adj.) — Insulting, belittling, or carrying a negative, [Respectful / Sharp]",
+    "585. Penchant (noun) — A strong, charming fondness, natural liking, [Smooth Signature Aura]",
+    "586. Penitent (adj.) — Genuinely sorry, regretful, and ready to make [Sincere Apology Aura]",
+    "587. Pensive (adj.) — Quietly deep in thought – usually with a soft, [Poetic Caring Aura +1400]",
+    "588. Peremptory (adj.) — Bossy, commanding, and expecting instant [Bossy / Playful Tease]",
+    "589. Perennial (adj.) — Lasting forever, returning year after year, or [Timeless Romance +1350]",
+    "590. Perfidy (noun) — Ultimate betrayal of trust – stabbing someone [Loyalty Check]"
+  ],
+  "quickFormulasOrRules": [
+    "Peccadillo (Forgiving / Cute Aura) vs Pedantic (Chill & Charming +1400)",
+    "Pedestrian (Extraordinary Date Aur) vs Pejorative (Respectful / Sharp)",
+    "Peremptory (Bossy / Playful Tease) vs Perfidy (Loyalty Check)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws59-581",
+      "front": "Peccadillo (noun)",
+      "back": "A tiny, harmless little flaw, minor slip-up, or",
+      "mnemonic": "Forgiving / Cute Aura — PECCADILLO sounds like a tiny,",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-582",
+      "front": "Pedantic (adj.)",
+      "back": "Annoyingly nitpicky about tiny grammar rules",
+      "mnemonic": "Chill & Charming +1400 — PED-ANTIC ≈PETTY + AN-",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-583",
+      "front": "Pedestrian (adj.)",
+      "back": "Ordinary, boring, dull, and totally uninspired",
+      "mnemonic": "Extraordinary Date Aur — A pedestrian just walks along on foot",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-584",
+      "front": "Pejorative (adj.)",
+      "back": "Insulting, belittling, or carrying a negative,",
+      "mnemonic": "Respectful / Sharp — PEJOR = WORSE →Making",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-585",
+      "front": "Penchant (noun)",
+      "back": "A strong, charming fondness, natural liking,",
+      "mnemonic": "Smooth Signature Aura — French pencher (to lean) →What",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-586",
+      "front": "Penitent (adj.)",
+      "back": "Genuinely sorry, regretful, and ready to make",
+      "mnemonic": "Sincere Apology Aura — PENITENT ≈PENALTY / RE-",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-587",
+      "front": "Pensive (adj.)",
+      "back": "Quietly deep in thought – usually with a soft,",
+      "mnemonic": "Poetic Caring Aura +1400 — PEN + SIVE →Sitting quietly with",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-588",
+      "front": "Peremptory (adj.)",
+      "back": "Bossy, commanding, and expecting instant",
+      "mnemonic": "Bossy / Playful Tease — PER-EMPTY →A bossy command",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-589",
+      "front": "Perennial (adj.)",
+      "back": "Lasting forever, returning year after year, or",
+      "mnemonic": "Timeless Romance +1350 — PER (through) + ANNUAL",
+      "tag": "Word Smart 581–590"
+    },
+    {
+      "id": "fc-ws59-590",
+      "front": "Perfidy (noun)",
+      "back": "Ultimate betrayal of trust – stabbing someone",
+      "mnemonic": "Loyalty Check — PER + FIDELITY (faithfulness)",
+      "tag": "Word Smart 581–590"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws59-01",
+      "question": "Leaving 47 open browser tabs is your cutest little _____.",
+      "options": [
+        "perfidy",
+        "peccadillo",
+        "penchant",
+        "peremptory"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peccadillo (noun) means A tiny, harmless little flaw, minor slip-up, or",
+      "mnemonic": "Forgiving / Cute Aura = Peccadillo.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#581)"
+    },
+    {
+      "id": "mcq-ws59-02",
+      "question": "Not to sound _____, babe, but tomatoes are technically fruit – okay, I'll stop!",
+      "options": [
+        "penitent",
+        "pedantic",
+        "pedestrian",
+        "pejorative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pedantic (adj.) means Annoyingly nitpicky about tiny grammar rules",
+      "mnemonic": "Chill & Charming +1400 = Pedantic.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#582)"
+    },
+    {
+      "id": "mcq-ws59-03",
+      "question": "Even a totally _____ grocery run turns into my favorite hour when I'm with you.",
+      "options": [
+        "perennial",
+        "pedantic",
+        "pedestrian",
+        "penitent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pedestrian (adj.) means Ordinary, boring, dull, and totally uninspired",
+      "mnemonic": "Extraordinary Date Aur = Pedestrian.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#583)"
+    },
+    {
+      "id": "mcq-ws59-04",
+      "question": "Hey, calling you 'extra' wasn't _____ – I genuinely love your big energy!",
+      "options": [
+        "penitent",
+        "pejorative",
+        "pedantic",
+        "perennial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pejorative (adj.) means Insulting, belittling, or carrying a negative,",
+      "mnemonic": "Respectful / Sharp = Pejorative.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#584)"
+    },
+    {
+      "id": "mcq-ws59-05",
+      "question": "Choose the closest SYNONYM of 'PENCHANT':",
+      "options": [
+        "Fondness",
+        "Derogatory",
+        "Ordinary",
+        "Treachery"
+      ],
+      "correctIndex": 0,
+      "explanation": "Penchant (noun) means a strong, charming fondness, natural liking,. Synonyms: fondness, liking, knack, inclination | Antonym: dislike.",
+      "mnemonic": "Smooth Signature Aura = Penchant.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#585)"
+    },
+    {
+      "id": "mcq-ws59-06",
+      "question": "I showed up with roses and a very _____ look after forgetting our movie night.",
+      "options": [
+        "pedestrian",
+        "penitent",
+        "peremptory",
+        "perennial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Penitent (adj.) means Genuinely sorry, regretful, and ready to make",
+      "mnemonic": "Sincere Apology Aura = Penitent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 581–590 (#586)"
+    },
+    {
+      "id": "mcq-ws59-07",
+      "question": "You look adorably _____ right now – penny for your thoughts?",
+      "options": [
+        "pedantic",
+        "pensive",
+        "pedestrian",
+        "peremptory"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pensive (adj.) means Quietly deep in thought – usually with a soft,",
+      "mnemonic": "Poetic Caring Aura +1400 = Pensive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 581–590 (#587)"
+    },
+    {
+      "id": "mcq-ws59-08",
+      "question": "With one _____ wave of her hand, she vetoed all three restaurants I suggested!",
+      "options": [
+        "penitent",
+        "pejorative",
+        "pedestrian",
+        "peremptory"
+      ],
+      "correctIndex": 3,
+      "explanation": "Peremptory (adj.) means Bossy, commanding, and expecting instant",
+      "mnemonic": "Bossy / Playful Tease = Peremptory.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#588)"
+    },
+    {
+      "id": "mcq-ws59-09",
+      "question": "'Where should we eat?' is our _____ Friday-night debate!",
+      "options": [
+        "pedestrian",
+        "penitent",
+        "perennial",
+        "peremptory"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perennial (adj.) means Lasting forever, returning year after year, or",
+      "mnemonic": "Timeless Romance +1350 = Perennial.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#589)"
+    },
+    {
+      "id": "mcq-ws59-10",
+      "question": "Watching Episode 4 of our show without me? That's pure _____!",
+      "options": [
+        "penchant",
+        "peccadillo",
+        "pedantic",
+        "perfidy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perfidy (noun) means Ultimate betrayal of trust – stabbing someone",
+      "mnemonic": "Loyalty Check = Perfidy.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 581–590 (#590)"
+    }
+  ],
+  "written": []
+}

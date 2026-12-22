@@ -1,0 +1,152 @@
+{
+  "id": "english-wordsmart-861-865",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 87: Words 861–865 (Xenophobia → Zest)",
+  "subtitle": "Set 87 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 87 (Words 861–865)",
+  "summaryPoints": [
+    "861. Xenophobia (noun) — Irrational fear, prejudice, or hostility toward [Worldly / Open-Minded]",
+    "862. Yearn (verb) — To ache with deep, heartfelt longing for some- [Deep Romance +1500]",
+    "863. Zenith (noun) — The absolute highest peak, summit, or golden [Peak-Aura Word +1500]",
+    "864. Zephyr (noun) — A soft, cool, gentle, refreshing breeze (espe- [Poetic Evening +1450]",
+    "865. Zest (noun) — Bright, infectious enthusiasm, spark, and pure [Joyful-Life Aura +1450]"
+  ],
+  "quickFormulasOrRules": [
+    "Xenophobia (Worldly / Open-Minded) vs Yearn (Deep Romance +1500)",
+    "Zenith (Peak-Aura Word +1500) vs Zephyr (Poetic Evening +1450)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws87-861",
+      "front": "Xenophobia (noun)",
+      "back": "Irrational fear, prejudice, or hostility toward",
+      "mnemonic": "Worldly / Open-Minded — XENO (stranger/foreign) + PHOBIA (fear) →Fear of the unfamiliar/foreign = xenophobia!",
+      "tag": "Word Smart 861–865"
+    },
+    {
+      "id": "fc-ws87-862",
+      "front": "Yearn (verb)",
+      "back": "To ache with deep, heartfelt longing for some-",
+      "mnemonic": "Deep Romance +1500 — YEARN ≈EARNEST HEART",
+      "tag": "Word Smart 861–865"
+    },
+    {
+      "id": "fc-ws87-863",
+      "front": "Zenith (noun)",
+      "back": "The absolute highest peak, summit, or golden",
+      "mnemonic": "Peak-Aura Word +1500 — Z = TOP OF THE SKY",
+      "tag": "Word Smart 861–865"
+    },
+    {
+      "id": "fc-ws87-864",
+      "front": "Zephyr (noun)",
+      "back": "A soft, cool, gentle, refreshing breeze (espe-",
+      "mnemonic": "Poetic Evening +1450 — From Greek Zephyrus, the gentle",
+      "tag": "Word Smart 861–865"
+    },
+    {
+      "id": "fc-ws87-865",
+      "front": "Zest (noun)",
+      "back": "Bright, infectious enthusiasm, spark, and pure",
+      "mnemonic": "Joyful-Life Aura +1450 — Like fresh lemon zest brightening a",
+      "tag": "Word Smart 861–865"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws87-01",
+      "question": "Traveling together cures _____ fast – you realize people everywhere share the same warmth.",
+      "options": [
+        "zephyr",
+        "zest",
+        "zenith",
+        "xenophobia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Xenophobia (noun) means Irrational fear, prejudice, or hostility toward",
+      "mnemonic": "Worldly / Open-Minded = Xenophobia.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 861–865 (#861)"
+    },
+    {
+      "id": "mcq-ws87-02",
+      "question": "Busy weeks just make me _____ for a quiet Sunday with you and zero alarms.",
+      "options": [
+        "yearn",
+        "zephyr",
+        "zenith",
+        "zest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yearn (verb) means To ache with deep, heartfelt longing for some-",
+      "mnemonic": "Deep Romance +1500 = Yearn.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 861–865 (#862)"
+    },
+    {
+      "id": "mcq-ws87-03",
+      "question": "Watching the sunset with you tonight was the absolute _____ of my entire month.",
+      "options": [
+        "zephyr",
+        "zenith",
+        "zest",
+        "xenophobia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zenith (noun) means The absolute highest peak, summit, or golden",
+      "mnemonic": "Peak-Aura Word +1500 = Zenith.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 861–865 (#863)"
+    },
+    {
+      "id": "mcq-ws87-04",
+      "question": "Feel that cool evening _____? Perfect weather for a long walk and ice cream.",
+      "options": [
+        "zephyr",
+        "zenith",
+        "xenophobia",
+        "zest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zephyr (noun) means A soft, cool, gentle, refreshing breeze (espe-",
+      "mnemonic": "Poetic Evening +1450 = Zephyr.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 861–865 (#864)"
+    },
+    {
+      "id": "mcq-ws87-05",
+      "question": "Choose the closest SYNONYM of 'ZEST':",
+      "options": [
+        "Gentle Breeze",
+        "Peak",
+        "Long For",
+        "Gusto"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zest (noun) means bright, infectious enthusiasm, spark, and pure. Synonyms: gusto, relish, verve, enthusiasm | Antonym: boredom.",
+      "mnemonic": "Joyful-Life Aura +1450 = Zest.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 861–865 (#865)"
+    }
+  ],
+  "written": []
+}

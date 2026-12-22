@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-821-830",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 83: Words 821–830 (Vindicate → Volatile)",
+  "subtitle": "Set 83 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 83 (Words 821–830)",
+  "summaryPoints": [
+    "821. Vindicate (verb) — To prove someone completely right (or clear [\"Told You So!\" Victo]",
+    "822. Vindictive (adj.) — Petty, vengeful, and determined to get payback [Healthy Maturity Aura]",
+    "823. Virtuoso (noun) — A dazzling master or genius at an art, skill, or [Elite Compliment +1400]",
+    "824. Virulent (adj.) — Extremely poisonous, nasty, or bitterly hostile [Sharp / Vivid]",
+    "825. Visionary (noun) — Someone with bold, brilliant imagination who [Ambitious Power-Couple]",
+    "826. Vitiate (verb) — To spoil, ruin, or weaken the quality, beauty, [Precise / Smart]",
+    "827. Vitriolic (adj.) — Burning with bitter, acid-sharp sarcasm or [Dramatic / Expressive]",
+    "828. Vocation (noun) — A deep, meaningful life calling or career you [Purposeful Aura]",
+    "829. Vociferous (adj.) — Loud, noisy, and enthusiastically shouting your [Funny / Vivid]",
+    "830. Volatile (adj.) — Unpredictable, explosive, and liable to flip [Emotional-IQ Aura +1350]"
+  ],
+  "quickFormulasOrRules": [
+    "Vindicate (\"Told You So!\" Victo) vs Vindictive (Healthy Maturity Aura)",
+    "Virtuoso (Elite Compliment +1400) vs Virulent (Sharp / Vivid)",
+    "Vocation (Purposeful Aura) vs Volatile (Emotional-IQ Aura +1350)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws83-821",
+      "front": "Vindicate (verb)",
+      "back": "To prove someone completely right (or clear",
+      "mnemonic": "\"Told You So!\" Victo — WIN + INDICATE →Evidence",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-822",
+      "front": "Vindictive (adj.)",
+      "back": "Petty, vengeful, and determined to get payback",
+      "mnemonic": "Healthy Maturity Aura — VENGEANCE / VENDETTA →",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-823",
+      "front": "Virtuoso (noun)",
+      "back": "A dazzling master or genius at an art, skill, or",
+      "mnemonic": "Elite Compliment +1400 — VIRTUE + OSO (full of) →Full",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-824",
+      "front": "Virulent (adj.)",
+      "back": "Extremely poisonous, nasty, or bitterly hostile",
+      "mnemonic": "Sharp / Vivid — VIRUS →VIRULENT – Spreading",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-825",
+      "front": "Visionary (noun)",
+      "back": "Someone with bold, brilliant imagination who",
+      "mnemonic": "Ambitious Power-Couple — VISION + -ARY →Having a",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-826",
+      "front": "Vitiate (verb)",
+      "back": "To spoil, ruin, or weaken the quality, beauty,",
+      "mnemonic": "Precise / Smart — VICE →VITIATE – Letting one",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-827",
+      "front": "Vitriolic (adj.)",
+      "back": "Burning with bitter, acid-sharp sarcasm or",
+      "mnemonic": "Dramatic / Expressive — VITRIOL = sulfuric acid →Words",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-828",
+      "front": "Vocation (noun)",
+      "back": "A deep, meaningful life calling or career you",
+      "mnemonic": "Purposeful Aura — VOC (voice/call) →Your true calling",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-829",
+      "front": "Vociferous (adj.)",
+      "back": "Loud, noisy, and enthusiastically shouting your",
+      "mnemonic": "Funny / Vivid — VOC (voice) + FER (carry) →",
+      "tag": "Word Smart 821–830"
+    },
+    {
+      "id": "fc-ws83-830",
+      "front": "Volatile (adj.)",
+      "back": "Unpredictable, explosive, and liable to flip",
+      "mnemonic": "Emotional-IQ Aura +1350 — In chemistry, volatile liquids evaporate",
+      "tag": "Word Smart 821–830"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws83-01",
+      "question": "See? The restaurant DID have a 1-hour wait – my early reservation is officially _____!",
+      "options": [
+        "virulent",
+        "volatile",
+        "vindicated",
+        "vitiate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vindicate (verb) means To prove someone completely right (or clear",
+      "mnemonic": "\"Told You So!\" Victo = Vindicate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#821)"
+    },
+    {
+      "id": "mcq-ws83-02",
+      "question": "Even when we argue, I love that neither of us ever gets petty or _____.",
+      "options": [
+        "vindictive",
+        "virulent",
+        "volatile",
+        "vociferous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vindictive (adj.) means Petty, vengeful, and determined to get payback",
+      "mnemonic": "Healthy Maturity Aura = Vindictive.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#822)"
+    },
+    {
+      "id": "mcq-ws83-03",
+      "question": "Honestly, you're a literal _____ at picking the coziest cafes in town.",
+      "options": [
+        "vitriolic",
+        "virtuoso",
+        "visionary",
+        "vocation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Virtuoso (noun) means A dazzling master or genius at an art, skill, or",
+      "mnemonic": "Elite Compliment +1400 = Virtuoso.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#823)"
+    },
+    {
+      "id": "mcq-ws83-04",
+      "question": "Ignore those _____ comment sections – miserable strangers don't deserve your peace.",
+      "options": [
+        "volatile",
+        "vociferous",
+        "vitriolic",
+        "virulent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Virulent (adj.) means Extremely poisonous, nasty, or bitterly hostile",
+      "mnemonic": "Sharp / Vivid = Virulent.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#824)"
+    },
+    {
+      "id": "mcq-ws83-05",
+      "question": "Choose the closest SYNONYM of 'VISIONARY':",
+      "options": [
+        "Prove Right",
+        "Spoil",
+        "Trailblazer",
+        "Loud"
+      ],
+      "correctIndex": 2,
+      "explanation": "Visionary (noun) means someone with bold, brilliant imagination who. Synonyms: trailblazer, innovator.",
+      "mnemonic": "Ambitious Power-Couple = Visionary.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#825)"
+    },
+    {
+      "id": "mcq-ws83-06",
+      "question": "Let's put our phones on silent so work emails don't _____ our dinner vibe.",
+      "options": [
+        "vitiate",
+        "vindicate",
+        "vocation",
+        "visionary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitiate (verb) means To spoil, ruin, or weaken the quality, beauty,",
+      "mnemonic": "Precise / Smart = Vitiate.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 821–830 (#826)"
+    },
+    {
+      "id": "mcq-ws83-07",
+      "question": "Her _____ rant says everything about her insecurity and nothing about you.",
+      "options": [
+        "volatile",
+        "vindictive",
+        "vitriolic",
+        "vociferous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitriolic (adj.) means Burning with bitter, acid-sharp sarcasm or",
+      "mnemonic": "Dramatic / Expressive = Vitriolic.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 821–830 (#827)"
+    },
+    {
+      "id": "mcq-ws83-08",
+      "question": "Seeing how much you care for people, teaching isn't just your job – it's your _____.",
+      "options": [
+        "vocation",
+        "visionary",
+        "vociferous",
+        "virtuoso"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vocation (noun) means A deep, meaningful life calling or career you",
+      "mnemonic": "Purposeful Aura = Vocation.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#828)"
+    },
+    {
+      "id": "mcq-ws83-09",
+      "question": "Your _____ cheering during cricket matches could wake up the entire neighborhood!",
+      "options": [
+        "volatile",
+        "vitriolic",
+        "virulent",
+        "vociferous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vociferous (adj.) means Loud, noisy, and enthusiastically shouting your",
+      "mnemonic": "Funny / Vivid = Vociferous.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#829)"
+    },
+    {
+      "id": "mcq-ws83-10",
+      "question": "Your mood before iced coffee is dangerously _____ – I come bearing caffeine in peace!",
+      "options": [
+        "vitriolic",
+        "vindictive",
+        "vociferous",
+        "volatile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Volatile (adj.) means Unpredictable, explosive, and liable to flip",
+      "mnemonic": "Emotional-IQ Aura +1350 = Volatile.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 821–830 (#830)"
+    }
+  ],
+  "written": []
+}

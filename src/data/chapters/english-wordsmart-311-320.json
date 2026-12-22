@@ -1,0 +1,273 @@
+{
+  "id": "english-wordsmart-311-320",
+  "subject": "english",
+  "partId": "wordsmart",
+  "title": "Set 32: Words 311–320 (Equitable → Exacting)",
+  "subtitle": "Set 32 Vocabulary with Visual Mnemonics & IBA / Bank / BPSC Contextual MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-ad",
+    "bangladesh-bank-it",
+    "nsi-ad",
+    "petrobangla-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-22",
+  "sourceNote": "Word Smart 1 Set 32 (Words 311–320)",
+  "summaryPoints": [
+    "311. Equitable (adj.) — Fair, just, balanced, and impartial [Fair 50/50 Split!]",
+    "312. Equivocal (adj.) — Ambiguous, vague, uncertain, or intention- [Maybe... Kinda!]",
+    "313. Erudite (adj.) — Deeply learned, scholarly, and possessing ex- [PhD Vibes!]",
+    "314. Esoteric (adj.) — Intended for, understood by, or likely to be ap- [VIP Only! 0.1% Get It!]",
+    "315. Espouse (verb) — To adopt, embrace, champion, or publicly [Fully Backed!]",
+    "316. Ethereal (adj.) — Extremely delicate, airy, heavenly, and light— [Otherworldly Glow]",
+    "317. Euphemism (noun) — A mild, polite, or pleasant expression substi- [Let Go Instead of Fired]",
+    "318. Evanescent (adj.) — Quickly fading, vanishing, or disappearing like mist or smoke [Pop! Fades Fast!]",
+    "319. Exacerbate (verb) — To make a bad situation, problem, pain, or [Gas on the Fire!]",
+    "320. Exacting (adj.) — Demanding extreme precision, perfection, skill, [Zero Margin for Error]"
+  ],
+  "quickFormulasOrRules": [
+    "Equitable (Fair 50/50 Split!) vs Equivocal (Maybe... Kinda!)",
+    "Erudite (PhD Vibes!) vs Esoteric (VIP Only! 0.1% Get It!)",
+    "Evanescent (Pop! Fades Fast!) vs Exacting (Zero Margin for Error)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ws32-311",
+      "front": "Equitable (adj.)",
+      "back": "Fair, just, balanced, and impartial; giving everyone what they rightfully deserve without bias or favoritism (noun: equity; adverb: equitably; opposite: inequitable).",
+      "mnemonic": "Fair 50/50 Split! — ",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-312",
+      "front": "Equivocal (adj.)",
+      "back": "Ambiguous, vague, uncertain, or intention-",
+      "mnemonic": "Maybe... Kinda! — Latin \"AEQUUS\" (equal) +",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-313",
+      "front": "Erudite (adj.)",
+      "back": "Deeply learned, scholarly, and possessing ex-",
+      "mnemonic": "PhD Vibes! — Latin \"E-\" (out of) + \"RUDIS\"",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-314",
+      "front": "Esoteric (adj.)",
+      "back": "Intended for, understood by, or likely to be ap-",
+      "mnemonic": "VIP Only! 0.1% Get It! — Greek \"ESOTERIKOS\" (belong-",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-315",
+      "front": "Espouse (verb)",
+      "back": "To adopt, embrace, champion, or publicly",
+      "mnemonic": "Fully Backed! — Old French \"ESPOUSER\" (to",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-316",
+      "front": "Ethereal (adj.)",
+      "back": "Extremely delicate, airy, heavenly, and light—",
+      "mnemonic": "Otherworldly Glow — Greek \"AITHER\" (pure upper",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-317",
+      "front": "Euphemism (noun)",
+      "back": "A mild, polite, or pleasant expression substi-",
+      "mnemonic": "Let Go Instead of Fired — Greek \"EU-\" (good/pleasant) +",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-318",
+      "front": "Evanescent (adj.)",
+      "back": "Quickly fading, vanishing, or disappearing like mist or smoke; lasting only a fleeting moment (noun: evanescence).",
+      "mnemonic": "Pop! Fades Fast! — ",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-319",
+      "front": "Exacerbate (verb)",
+      "back": "To make a bad situation, problem, pain, or",
+      "mnemonic": "Gas on the Fire! — Latin \"EX-\" (completely) +",
+      "tag": "Word Smart 311–320"
+    },
+    {
+      "id": "fc-ws32-320",
+      "front": "Exacting (adj.)",
+      "back": "Demanding extreme precision, perfection, skill,",
+      "mnemonic": "Zero Margin for Error — Latin \"EXIGERE\" (to drive out-",
+      "tag": "Word Smart 311–320"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "mcq-ws32-01",
+      "question": "City planners aim for an _____ distribution of parks, clinics, and bus routes so every neighborhood gets reliable access.",
+      "options": [
+        "esoteric",
+        "exacting",
+        "evanescent",
+        "equitable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equitable (adj.) means Fair, just, balanced, and impartial; giving everyone what they rightfully deserve without bias or favoritism (noun: equity; adverb: equitably; opposite: inequitable).",
+      "mnemonic": "Fair 50/50 Split! = Equitable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#311)"
+    },
+    {
+      "id": "mcq-ws32-02",
+      "question": "Because the early clinical trial produced _____ results, researchers scheduled a larger study before recommending the treatment.",
+      "options": [
+        "evanescent",
+        "ethereal",
+        "exacting",
+        "equivocal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equivocal (adj.) means Ambiguous, vague, uncertain, or intention-",
+      "mnemonic": "Maybe... Kinda! = Equivocal.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#312)"
+    },
+    {
+      "id": "mcq-ws32-03",
+      "question": "Her _____ commentary on constitutional law turned a dense court ruling into an article that thousands of ordinary readers understood.",
+      "options": [
+        "esoteric",
+        "exacting",
+        "equitable",
+        "erudite"
+      ],
+      "correctIndex": 3,
+      "explanation": "Erudite (adj.) means Deeply learned, scholarly, and possessing ex-",
+      "mnemonic": "PhD Vibes! = Erudite.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#313)"
+    },
+    {
+      "id": "mcq-ws32-04",
+      "question": "Software documentation should avoid _____ jargon so new developers and nontechnical teammates can actually follow the setup guide.",
+      "options": [
+        "equitable",
+        "esoteric",
+        "evanescent",
+        "erudite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Esoteric (adj.) means Intended for, understood by, or likely to be ap-",
+      "mnemonic": "VIP Only! 0.1% Get It! = Esoteric.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#314)"
+    },
+    {
+      "id": "mcq-ws32-05",
+      "question": "Modern engineering schools actively _____ sustainable design principles, urging students to factor energy efficiency into every prototype.",
+      "options": [
+        "ethereal",
+        "euphemism",
+        "exacerbate",
+        "espouse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Espouse (verb) means To adopt, embrace, champion, or publicly",
+      "mnemonic": "Fully Backed! = Espouse.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#315)"
+    },
+    {
+      "id": "mcq-ws32-06",
+      "question": "Morning light filtering through stained-glass windows painted _____ ribbons of gold and violet across the quiet hall.",
+      "options": [
+        "evanescent",
+        "esoteric",
+        "ethereal",
+        "equitable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ethereal (adj.) means Extremely delicate, airy, heavenly, and light—",
+      "mnemonic": "Otherworldly Glow = Ethereal.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 311–320 (#316)"
+    },
+    {
+      "id": "mcq-ws32-07",
+      "question": "Used-car dealerships famously rely on the _____ \"previously enjoyed\" instead of simply calling a sedan secondhand.",
+      "options": [
+        "equivocal",
+        "esoteric",
+        "equitable",
+        "euphemism"
+      ],
+      "correctIndex": 3,
+      "explanation": "Euphemism (noun) means A mild, polite, or pleasant expression substi-",
+      "mnemonic": "Let Go Instead of Fired = Euphemism.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Word Smart 311–320 (#317)"
+    },
+    {
+      "id": "mcq-ws32-08",
+      "question": "Fiber-optic engineers study _____ waves—fields that decay exponentially just outside the core boundary of the glass fiber.",
+      "options": [
+        "equivocal",
+        "evanescent",
+        "ethereal",
+        "exacting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evanescent (adj.) means Quickly fading, vanishing, or disappearing like mist or smoke; lasting only a fleeting moment (noun: evanescence).",
+      "mnemonic": "Pop! Fades Fast! = Evanescent.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#318)"
+    },
+    {
+      "id": "mcq-ws32-09",
+      "question": "Choose the closest ANTONYM of 'EXACERBATE':",
+      "options": [
+        "Polite Substitute",
+        "Alleviate",
+        "Fleeting",
+        "Fair"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exacerbate (verb) means to make a bad situation, problem, pain, or; its direct antonym is alleviate (antonyms: alleviate, soothe, ease, mitigate).",
+      "mnemonic": "Gas on the Fire! = Exacerbate (opposite = Alleviate).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#319)"
+    },
+    {
+      "id": "mcq-ws32-10",
+      "question": "Satellite antenna alignment requires _____ calibration, since even a tiny angular drift can cut signal strength dramatically.",
+      "options": [
+        "exacting",
+        "equitable",
+        "equivocal",
+        "esoteric"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exacting (adj.) means Demanding extreme precision, perfection, skill,",
+      "mnemonic": "Zero Margin for Error = Exacting.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Word Smart 311–320 (#320)"
+    }
+  ],
+  "written": []
+}
