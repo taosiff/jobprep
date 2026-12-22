@@ -408,7 +408,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       id: 'mp3-international',
       label: 'MP3 International',
       banglaLabel: 'জর্জের MP3 আন্তর্জাতিক বিষয়াবলি',
-      description: 'সূচিপত্র অনুযায়ী 17টি অধ্যায় — ব্যাখ্যাসহ 4472টি যাচাইকৃত MCQ (প্রতিটি অধ্যায়ে ৩০-MCQ সেটসহ)',
+      description: 'সূচিপত্র অনুযায়ী 19টি অধ্যায় — ব্যাখ্যাসহ 4711টি যাচাইকৃত MCQ (প্রতিটি অধ্যায়ে ৩০-MCQ সেটসহ)',
       chapters: [
         { id: 'gk-mp3-intl-01-current-affairs', group: 'সাম্প্রতিক, মহাদেশ, ভূগোল ও ইতিহাস', title: 'বিশ্বের সাম্প্রতিক ও চলমান ঘটনাপ্রবাহ', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-02-continents', group: 'সাম্প্রতিক, মহাদেশ, ভূগোল ও ইতিহাস', title: 'মহাদেশসমূহ — এশিয়া, ইউরোপ, আফ্রিকা, আমেরিকা ও ওশেনিয়া', topics: ['MP3 International'], resources: [MP3_INTL] },
@@ -418,6 +418,8 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
         { id: 'gk-mp3-intl-06-un-bretton-woods', group: 'বিশ্বযুদ্ধ, জাতিসংঘ, স্নায়ুযুদ্ধ ও ভূ-রাজনীতি', title: 'জাতিসংঘ, ব্রেটন উডস (IMF/WB/WTO), নিরস্ত্রীকরণ ও মানবাধিকার', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-07-cold-war-decolonization', group: 'বিশ্বযুদ্ধ, জাতিসংঘ, স্নায়ুযুদ্ধ ও ভূ-রাজনীতি', title: 'স্নায়ুযুদ্ধ (NATO/NAM), উপনিবেশবাদের পতন ও বিচ্ছিন্নতাবাদ', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-08-unipolar-geopolitics', group: 'বিশ্বযুদ্ধ, জাতিসংঘ, স্নায়ুযুদ্ধ ও ভূ-রাজনীতি', title: 'একমেরুকেন্দ্রিক বিশ্ব, রাশিয়া-চীন, QUAD/AUKUS ও সামরিক-গোয়েন্দা', topics: ['MP3 International'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-09-middle-east-south-asia', group: 'বিশ্বযুদ্ধ, জাতিসংঘ, স্নায়ুযুদ্ধ ও ভূ-রাজনীতি', title: 'মধ্যপ্রাচ্য ও আরব বিশ্ব এবং দক্ষিণ এশিয়ার ভূ-রাজনীতি', topics: ['MP3 International'], resources: [MP3_INTL] },
+        { id: 'gk-mp3-intl-10-international-relations', group: 'বিশ্বযুদ্ধ, জাতিসংঘ, স্নায়ুযুদ্ধ ও ভূ-রাজনীতি', title: 'আন্তর্জাতিক সম্পর্ক — বাস্তববাদ, উদারতাবাদ, সমাজতন্ত্রবাদ ও কূটনীতি', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-11-culture-literature', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'সংস্কৃতি, শিল্পকলা, স্থাপত্য, বিশ্ব ঐতিহ্য, সাহিত্য ও দর্শন', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-12-religion-media-sports', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'ধর্ম, গণমাধ্যম, সামাজিক বিচ্যুতি ও খেলাধুলা', topics: ['MP3 International'], resources: [MP3_INTL] },
         { id: 'gk-mp3-intl-13-state-govt-constitution', group: 'সংস্কৃতি, ধর্ম, রাষ্ট্র ও পরিবেশ', title: 'রাষ্ট্র, নাগরিকত্ব, সরকার ব্যবস্থা, আইন, সংবিধান ও সংসদ', topics: ['MP3 International'], resources: [MP3_INTL] },
