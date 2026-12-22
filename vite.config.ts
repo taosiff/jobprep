@@ -34,4 +34,21 @@ function serveLocalResourcePlugin(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss(), serveLocalResourcePlugin()],
+  build: {
+    chunkSizeWarningLimit: 1500,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules')) return 'vendor';
+          if (id.includes('src/data/chapters/gk-mp3-intl')) return 'data-gk-mp3';
+          if (id.includes('src/data/chapters/gk-')) return 'data-gk-other';
+          if (id.includes('src/data/chapters/english-ws')) return 'data-eng-wordsmart';
+          if (id.includes('src/data/chapters/english-')) return 'data-eng-other';
+          if (id.includes('src/data/chapters/bangla-')) return 'data-bangla';
+          if (id.includes('src/data/chapters/math-')) return 'data-math';
+          if (id.includes('src/data/chapters/cse-')) return 'data-cse';
+        },
+      },
+    },
+  },
 });

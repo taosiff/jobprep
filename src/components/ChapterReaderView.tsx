@@ -33,7 +33,11 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
-  const cards = chapter.flashcards;
+  const cards = chapter.flashcards ?? [];
+  const summaryPoints = chapter.summaryPoints ?? [];
+  const quickRules = chapter.quickFormulasOrRules ?? [];
+  const mcqs = chapter.mcqs ?? [];
+  const written = chapter.written ?? [];
   const currentCard = cards[cardIndex];
   const isMastered = currentCard ? masteredFlashcardIds.includes(currentCard.id) : false;
   const subjMeta = SUBJECT_META[chapter.subject];
@@ -62,15 +66,15 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
             className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
           >
             <Play className="h-3.5 w-3.5" />
-            Take MCQ ({chapter.mcqs.length})
+            Take MCQ ({mcqs.length})
           </button>
-          {chapter.written.length > 0 && (
+          {written.length > 0 && (
             <button
               onClick={() => onStartWritten(chapter)}
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
             >
               <PenLine className="h-3.5 w-3.5" />
-              Written ({chapter.written.length})
+              Written ({written.length})
             </button>
           )}
         </div>
@@ -110,24 +114,30 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
             <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               High-Yield Notes
             </h2>
-            <ul className="space-y-3">
-              {chapter.summaryPoints.map((pt, idx) => (
-                <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
-                  <span className="mt-0.5 font-mono text-xs font-semibold text-teal-700">
-                    {idx + 1}.
-                  </span>
-                  <span>{pt}</span>
-                </li>
-              ))}
-            </ul>
+            {summaryPoints.length > 0 ? (
+              <ul className="space-y-3">
+                {summaryPoints.map((pt, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+                    <span className="mt-0.5 font-mono text-xs font-semibold text-teal-700">
+                      {idx + 1}.
+                    </span>
+                    <span>{pt}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-sm text-slate-500">
+                This set contains {mcqs.length} verified practice MCQs with detailed explanations. Click <strong>Take MCQ</strong> above or open <strong>No-MCQ</strong> mode to read all Q&amp;As directly.
+              </p>
+            )}
           </div>
 
-          {chapter.quickFormulasOrRules && chapter.quickFormulasOrRules.length > 0 && (
+          {quickRules.length > 0 && (
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2">
               <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Quick Formulas &amp; Rules
               </h2>
-              {chapter.quickFormulasOrRules.map((rule, idx) => (
+              {quickRules.map((rule, idx) => (
                 <div
                   key={idx}
                   className="rounded-lg border border-slate-200 bg-white px-3 py-2 font-mono text-xs text-slate-800"

@@ -58,10 +58,11 @@ export interface StudyChapter {
   title: string;
   subtitle: string;
   examTakers: ExamTakerId[];
-  targetOrgs: OrganizationId[];
-  createdAt: string; // ISO date
+  targetOrgs?: OrganizationId[];
+  createdAt?: string; // ISO date
   sourceNote?: string; // e.g., "Uploaded textbook image / Chat CI drop-in"
   sourceImageUrl?: string; // Data URL or public asset path in /uploads/
+  notesMarkdown?: string;
   summaryPoints: string[];
   quickFormulasOrRules?: string[];
   flashcards: FlashcardItem[];
@@ -69,12 +70,30 @@ export interface StudyChapter {
   written: WrittenQuestion[];
 }
 
+export interface InProgressMcqSession {
+  title: string;
+  mode: 'mcq' | 'revision-10d' | 'mistake-drill';
+  chapterIds: string[];
+  onlyQuestionIds?: string[];
+  progressKey?: string;
+  answers: Record<string, number>;
+  answeredCount: number;
+  totalCount: number;
+  elapsedSec: number;
+  updatedAt: string;
+}
+
 export interface ChapterProgress {
   chapterId: string;
-  learnedAt: string; // ISO date when user studied this chapter
+  learnedAt: string; // ISO date when user studied this chapter (empty string if only opened)
   lastPracticedAt: string; // ISO date when user last completed an exam/revision on this chapter
   practiceCount: number;
   bestMcqAccuracy: number; // 0-100
+  firstOpenedAt?: string; // ISO timestamp
+  lastOpenedAt?: string; // ISO timestamp
+  lastAction?: 'study' | 'revision-sheet' | 'mcq-started' | 'mcq-completed' | 'written';
+  revisionReadCount?: number;
+  inProgressMcq?: InProgressMcqSession;
   lastMcqScore?: {
     obtained: number;
     total: number;

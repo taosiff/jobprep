@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  Activity,
   AlertCircle,
   ArrowLeft,
   ArrowRight,
@@ -7,6 +8,7 @@ import {
   BookOpen,
   Calendar,
   ChevronRight,
+  Clock,
   ExternalLink,
   FileText,
   PenLine,
@@ -15,21 +17,34 @@ import {
 } from 'lucide-react';
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { SUBJECT_ORDER, SYLLABUS, resourceUrl } from '../data/syllabus';
-import { ChapterProgress, StudyChapter, SubjectId } from '../types';
+import { ChapterProgress, InProgressMcqSession, StudyChapter, SubjectId } from '../types';
 import {
   ChapterRevisionStatus,
   buildIcsReminderFile,
   formatIsoDateLocal,
 } from '../utils/revisionEngine';
+import { classifyProgress } from './TrackerView';
+
+export type HubId = 'petrobangla-prev' | 'buet-nondept-prev';
+
+const IS_LOCAL_HOST =
+  typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
 
 interface SubjectsViewProps {
   selectedSubject: SubjectId | null;
+  selectedPartId: string | null;
+  activeHub: HubId | null;
   onSelectSubject: (subject: SubjectId | null) => void;
+  onSelectPartId: (partId: string | null) => void;
+  onSelectHub: (hub: HubId | null) => void;
   statuses: ChapterRevisionStatus[];
   progressMap: Record<string, ChapterProgress>;
   overdueTotalCount: number;
   reminderThresholdDays: number;
   onOpenRevisionQueue: () => void;
+  onOpenTracker: () => void;
+  onResumeInProgress: (session: InProgressMcqSession) => void;
   onOpenChapterReader: (chapter: StudyChapter) => void;
   onOpenRevisionSheet: (title: string, subtitle: string, chapters: StudyChapter[]) => void;
   onStartAllSubjectMcq: (subject: SubjectId, chapters: StudyChapter[]) => void;
@@ -45,7 +60,20 @@ interface SubjectsViewProps {
   onOpenStudio: () => void;
 }
 
-function getCompletionStyle(practiceCount: number) {
+function getCompletionStyle(progress?: ChapterProgress) {
+  const cat = classifyProgress(progress);
+  const practiceCount = progress?.practiceCount ?? 0;
+
+  if (cat === 'in_progress' && progress?.inProgressMcq) {
+    return {
+      rowClass: 'bg-amber-50/70 border-l-4 border-l-amber-500 hover:bg-amber-50',
+      pillClass:
+        'border-amber-300 bg-amber-100 text-amber-900 font-semibold hover:bg-amber-200/70',
+      badgeText: `In Progress (${progress.inProgressMcq.answeredCount}/${progress.inProgressMcq.totalCount})`,
+      badgeClass: 'bg-amber-100 text-amber-900 border border-amber-300',
+      isInProgress: true,
+    };
+  }
   if (practiceCount >= 3) {
     return {
       rowClass: 'bg-emerald-50/75 border-l-4 border-l-emerald-500 hover:bg-emerald-50',
@@ -53,6 +81,7 @@ function getCompletionStyle(practiceCount: number) {
         'border-emerald-300 bg-emerald-100 text-emerald-900 font-semibold hover:bg-emerald-200/70',
       badgeText: `${practiceCount}× Mastered`,
       badgeClass: 'bg-emerald-100 text-emerald-800 border border-emerald-200',
+      isInProgress: false,
     };
   }
   if (practiceCount === 2) {
@@ -62,6 +91,7 @@ function getCompletionStyle(practiceCount: number) {
         'border-violet-300 bg-violet-100 text-violet-900 font-semibold hover:bg-violet-200/70',
       badgeText: '2× Done',
       badgeClass: 'bg-violet-100 text-violet-800 border border-violet-200',
+      isInProgress: false,
     };
   }
   if (practiceCount === 1) {
@@ -71,6 +101,17 @@ function getCompletionStyle(practiceCount: number) {
         'border-sky-300 bg-sky-100 text-sky-900 font-semibold hover:bg-sky-200/70',
       badgeText: '1× Done',
       badgeClass: 'bg-sky-100 text-sky-800 border border-sky-200',
+      isInProgress: false,
+    };
+  }
+  if (cat === 'opened') {
+    return {
+      rowClass: 'bg-slate-50/80 border-l-4 border-l-slate-300 hover:bg-slate-100/60',
+      pillClass:
+        'border-slate-300 bg-slate-100 text-slate-700 hover:border-teal-400 hover:bg-teal-50',
+      badgeText: 'Opened',
+      badgeClass: 'bg-white text-slate-600 border border-slate-300',
+      isInProgress: false,
     };
   }
   return {
@@ -79,39 +120,54 @@ function getCompletionStyle(practiceCount: number) {
       'border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-400 hover:bg-teal-50 hover:text-teal-800',
     badgeText: null as string | null,
     badgeClass: '',
+    isInProgress: false,
   };
 }
 
 const CompletionLegend: React.FC = () => (
   <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-500">
-    <span className="font-medium text-slate-600">Completion Color:</span>
+    <span className="font-medium text-slate-600">Status:</span>
     <span className="inline-flex items-center gap-1.5">
       <span className="h-2.5 w-2.5 rounded-full border border-slate-300 bg-white" />
-      New (0×)
+      New
+    </span>
+    <span className="inline-flex items-center gap-1.5 text-slate-600 font-medium">
+      <span className="h-2.5 w-2.5 rounded-full bg-slate-400" />
+      Opened
+    </span>
+    <span className="inline-flex items-center gap-1.5 text-amber-800 font-medium">
+      <span className="h-2.5 w-2.5 rounded-full bg-amber-500" />
+      In Progress
     </span>
     <span className="inline-flex items-center gap-1.5 text-sky-800 font-medium">
       <span className="h-2.5 w-2.5 rounded-full bg-sky-500" />
-      1st Submit (1×)
+      1× Done
     </span>
     <span className="inline-flex items-center gap-1.5 text-violet-800 font-medium">
       <span className="h-2.5 w-2.5 rounded-full bg-violet-500" />
-      2nd Submit (2×)
+      2× Done
     </span>
     <span className="inline-flex items-center gap-1.5 text-emerald-800 font-medium">
       <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
-      3rd+ Mastered (3×+)
+      3×+ Mastered
     </span>
   </div>
 );
 
 export const SubjectsView: React.FC<SubjectsViewProps> = ({
   selectedSubject,
+  selectedPartId,
+  activeHub,
   onSelectSubject,
+  onSelectPartId,
+  onSelectHub,
   statuses,
   progressMap,
   overdueTotalCount,
   reminderThresholdDays,
   onOpenRevisionQueue,
+  onOpenTracker,
+  onResumeInProgress,
   onOpenChapterReader,
   onOpenRevisionSheet,
   onStartAllSubjectMcq,
@@ -121,9 +177,10 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   onMarkLearnedDate,
   onOpenStudio,
 }) => {
-  const [selectedPartId, setSelectedPartId] = useState<string | null>(null);
-  const [activeHub, setActiveHub] = useState<'petrobangla-prev' | 'buet-nondept-prev' | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string>('ALL');
+  const [statusFilter, setStatusFilter] = useState<
+    'ALL' | 'in_progress' | 'opened' | 'completed' | 'not_started'
+  >('ALL');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [editingDateId, setEditingDateId] = useState<string | null>(null);
   const [dateDraft, setDateDraft] = useState<string>(formatIsoDateLocal());
@@ -167,8 +224,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           const setNumStr = String(i + 1).padStart(2, '0');
           const setLabel = `Set ${setNumStr}`;
           const pKey = `${chapter.id}::set-${setNumStr}`;
-          const count = progressMap[pKey]?.practiceCount ?? 0;
-          const style = getCompletionStyle(count);
+          const setProg = progressMap[pKey];
+          const count = setProg?.practiceCount ?? 0;
+          const style = getCompletionStyle(setProg);
           return (
             <button
               key={setLabel}
@@ -182,7 +240,12 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               }
               className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${style.pillClass}`}
             >
-              {setLabel} ({startIdx + 1}–{endIdx}){count > 0 ? ` • ${count}×` : ''}
+              {setLabel} ({startIdx + 1}–{endIdx})
+              {setProg?.inProgressMcq && setProg.inProgressMcq.answeredCount > 0
+                ? ` • ${setProg.inProgressMcq.answeredCount}/${setProg.inProgressMcq.totalCount}`
+                : count > 0
+                ? ` • ${count}×`
+                : ''}
             </button>
           );
         })}
@@ -224,7 +287,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       <div className="space-y-6">
         <div className="space-y-3">
           <button
-            onClick={() => setActiveHub(null)}
+            onClick={() => onSelectHub(null)}
             className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
@@ -269,13 +332,38 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           </div>
         </div>
 
+        <div className="flex flex-wrap items-center justify-between gap-3">
         <CompletionLegend />
+        <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+          {(
+            [
+              { id: 'ALL', label: 'All' },
+              { id: 'in_progress', label: 'In Progress' },
+              { id: 'opened', label: 'Opened' },
+              { id: 'completed', label: 'Completed' },
+              { id: 'not_started', label: 'New' },
+            ] as const
+          ).map((f) => (
+            <button
+              key={f.id}
+              onClick={() => setStatusFilter(f.id)}
+              className={`rounded-lg border px-2.5 py-1 font-medium transition cursor-pointer ${
+                statusFilter === f.id
+                  ? 'border-teal-600 bg-teal-50 text-teal-800'
+                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
+      </div>
 
         <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white divide-y divide-slate-100">
           {orderedHub.map((item, idx) => {
             const { chapter, progress, status, daysSincePractice } = item;
             const sMeta = SUBJECT_META[chapter.subject];
-            const cStyle = getCompletionStyle(progress?.practiceCount ?? 0);
+            const cStyle = getCompletionStyle(progress);
             return (
               <div key={chapter.id} className={`px-5 py-4 transition ${cStyle.rowClass}`}>
                 <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
@@ -341,14 +429,80 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   if (!selectedSubject) {
     const petroTotalMcqs = petroStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
     const buetTotalMcqs = buetNonDeptStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
+
+    const trackerSummary = (() => {
+      let inProgress = 0;
+      let opened = 0;
+      let completed = 0;
+      const inProgSessions: InProgressMcqSession[] = [];
+      for (const prog of Object.values(progressMap)) {
+        const cat = classifyProgress(prog);
+        if (cat === 'in_progress' && prog.inProgressMcq) {
+          inProgress++;
+          inProgSessions.push(prog.inProgressMcq);
+        } else if (cat === 'opened') {
+          opened++;
+        } else if (cat === 'completed' || cat === 'mastered') {
+          completed++;
+        }
+      }
+      inProgSessions.sort(
+        (a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime()
+      );
+      return { inProgress, opened, completed, topSession: inProgSessions[0] ?? null };
+    })();
+
     return (
-      <div className="space-y-8">
-        <div className="flex flex-col gap-1">
-          <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Subjects</h1>
-          <p className="text-sm text-slate-500">
-            Choose a subject, then pick a book or section to study notes, take MCQs, and track 10-day revisions.
-          </p>
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div className="flex flex-col gap-1">
+            <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Subjects</h1>
+            <p className="text-sm text-slate-500">
+              Choose a subject, then pick a book or section to study notes, take MCQs, and track 10-day revisions.
+            </p>
+          </div>
+          <button
+            onClick={onOpenTracker}
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 hover:border-teal-300 hover:text-teal-800 cursor-pointer shadow-2xs"
+          >
+            <Activity className="h-3.5 w-3.5 text-teal-600" />
+            <span>
+              <strong>{trackerSummary.inProgress}</strong> In Progress •{' '}
+              <strong>{trackerSummary.opened}</strong> Opened •{' '}
+              <strong>{trackerSummary.completed}</strong> Done
+            </span>
+            <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+          </button>
         </div>
+
+        {trackerSummary.topSession && (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3">
+            <div className="flex items-center gap-2.5 text-sm text-amber-950 min-w-0">
+              <Clock className="h-4 w-4 text-amber-600 shrink-0" />
+              <span className="truncate">
+                <strong>In Progress:</strong> {trackerSummary.topSession.title}{' '}
+                <span className="text-xs font-semibold text-amber-800">
+                  ({trackerSummary.topSession.answeredCount}/{trackerSummary.topSession.totalCount})
+                </span>
+              </span>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                onClick={() => onResumeInProgress(trackerSummary.topSession!)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-amber-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-amber-700 cursor-pointer"
+              >
+                <Play className="h-3 w-3" />
+                Resume
+              </button>
+              <button
+                onClick={onOpenTracker}
+                className="text-xs font-medium text-amber-800 hover:text-amber-950 cursor-pointer"
+              >
+                All Activity
+              </button>
+            </div>
+          </div>
+        )}
 
         {overdueTotalCount > 0 && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3">
@@ -386,8 +540,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               <button
                 key={subj}
                 onClick={() => {
-                  setSelectedPartId(null);
                   setSelectedGroup('ALL');
+                  setStatusFilter('ALL');
                   setSearchQuery('');
                   onSelectSubject(subj);
                 }}
@@ -446,7 +600,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
 
           {petroStatuses.length > 0 && (
             <button
-              onClick={() => setActiveHub('petrobangla-prev')}
+              onClick={() => onSelectHub('petrobangla-prev')}
               className="group flex flex-col justify-between rounded-2xl border border-teal-200/90 bg-gradient-to-br from-teal-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-teal-400 hover:shadow-sm cursor-pointer"
             >
               <div>
@@ -474,7 +628,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
 
           {buetNonDeptStatuses.length > 0 && (
             <button
-              onClick={() => setActiveHub('buet-nondept-prev')}
+              onClick={() => onSelectHub('buet-nondept-prev')}
               className="group flex flex-col justify-between rounded-2xl border border-indigo-200/90 bg-gradient-to-br from-indigo-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-indigo-400 hover:shadow-sm cursor-pointer"
             >
               <div>
@@ -593,8 +747,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                 <div
                   key={part.id}
                   onClick={() => {
-                    setSelectedPartId(part.id);
+                    onSelectPartId(part.id);
                     setSelectedGroup('ALL');
+                    setStatusFilter('ALL');
                     setSearchQuery('');
                   }}
                   role="button"
@@ -602,8 +757,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      setSelectedPartId(part.id);
+                      onSelectPartId(part.id);
                       setSelectedGroup('ALL');
+                      setStatusFilter('ALL');
                       setSearchQuery('');
                     }
                   }}
@@ -710,10 +866,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       <div className="space-y-3">
         <div className="flex items-center gap-1.5 text-xs font-medium text-slate-500">
           <button
-            onClick={() => {
-              setSelectedPartId(null);
-              onSelectSubject(null);
-            }}
+            onClick={() => onSelectSubject(null)}
             className="hover:text-slate-900 cursor-pointer"
           >
             All Subjects
@@ -721,8 +874,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
           <button
             onClick={() => {
-              setSelectedPartId(null);
+              onSelectPartId(null);
               setSelectedGroup('ALL');
+              setStatusFilter('ALL');
               setSearchQuery('');
             }}
             className="hover:text-slate-900 cursor-pointer"
@@ -819,7 +973,32 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
         </div>
       </div>
 
-      <CompletionLegend />
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <CompletionLegend />
+        <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+          {(
+            [
+              { id: 'ALL', label: 'All' },
+              { id: 'in_progress', label: 'In Progress' },
+              { id: 'opened', label: 'Opened' },
+              { id: 'completed', label: 'Completed' },
+              { id: 'not_started', label: 'New' },
+            ] as const
+          ).map((f) => (
+            <button
+              key={f.id}
+              onClick={() => setStatusFilter(f.id)}
+              className={`rounded-lg border px-2.5 py-1 font-medium transition cursor-pointer ${
+                statusFilter === f.id
+                  ? 'border-teal-600 bg-teal-50 text-teal-800'
+                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
+      </div>
 
       {/* Grouped Chapter List */}
       {(activePart.id === 'petrobangla-prev' || activePart.id === 'buet-nondept-prev') &&
@@ -859,7 +1038,12 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   const setLabel = `Set ${setNumStr}`;
                   const pKey = `${ch.id}::set-${setNumStr}`;
                   const setProg = progressMap[pKey];
-                  const cStyle = getCompletionStyle(setProg?.practiceCount ?? 0);
+                  const cStyle = getCompletionStyle(setProg);
+                  const setCat = classifyProgress(setProg);
+                  if (statusFilter !== 'ALL') {
+                    if (statusFilter === 'completed' && setCat !== 'completed' && setCat !== 'mastered') return null;
+                    if (statusFilter !== 'completed' && setCat !== statusFilter) return null;
+                  }
                   const virtualSliceChapter: StudyChapter = {
                     ...ch,
                     title: `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
@@ -913,10 +1097,14 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                               pKey
                             )
                           }
-                          className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
+                          className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white cursor-pointer ${
+                            cStyle.isInProgress
+                              ? 'bg-amber-600 hover:bg-amber-700'
+                              : 'bg-teal-700 hover:bg-teal-800'
+                          }`}
                         >
                           <Play className="h-3.5 w-3.5" />
-                          MCQ ({sliceMcqs.length})
+                          {cStyle.isInProgress ? 'Resume' : `MCQ (${sliceMcqs.length})`}
                         </button>
                       </div>
                     </div>
@@ -932,13 +1120,23 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           const groupSlots = activePart.chapters.filter(
             (c) => (c.group ?? activePart.label) === groupLabel
           );
-          const filteredSlots = q
-            ? groupSlots.filter(
-                (c) =>
-                  c.title.toLowerCase().includes(q) ||
-                  c.topics.some((t) => t.toLowerCase().includes(q))
-              )
-            : groupSlots;
+          const filteredSlots = groupSlots.filter((c) => {
+            if (
+              q &&
+              !c.title.toLowerCase().includes(q) &&
+              !c.topics.some((t) => t.toLowerCase().includes(q))
+            ) {
+              return false;
+            }
+            if (statusFilter !== 'ALL') {
+              const cat = classifyProgress(progressMap[c.id]);
+              if (statusFilter === 'completed') {
+                return cat === 'completed' || cat === 'mastered';
+              }
+              return cat === statusFilter;
+            }
+            return true;
+          });
           if (filteredSlots.length === 0) return null;
 
           const groupBuiltChapters = filteredSlots
@@ -1013,7 +1211,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   }
 
                   const { chapter, progress, status, daysSincePractice } = item;
-                  const cStyle = getCompletionStyle(progress?.practiceCount ?? 0);
+                  const cStyle = getCompletionStyle(progress);
 
                   return (
                     <div key={chapter.id} className={`px-5 py-4 transition ${cStyle.rowClass}`}>
@@ -1064,20 +1262,31 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                                 Best: {progress.bestMcqAccuracy}%
                               </span>
                             )}
-                            {slot.resources.slice(0, 1).map((pdf) => (
-                              <a
-                                key={pdf}
-                                href={resourceUrl(pdf)}
-                                target="_blank"
-                                rel="noreferrer"
-                                title={pdf}
-                                className="inline-flex items-center gap-1 text-teal-700 hover:underline"
-                              >
-                                <FileText className="h-3 w-3" />
-                                {pdfShortName(pdf)}
-                                <ExternalLink className="h-2.5 w-2.5 opacity-60" />
-                              </a>
-                            ))}
+                            {slot.resources.slice(0, 1).map((pdf) =>
+                              IS_LOCAL_HOST ? (
+                                <a
+                                  key={pdf}
+                                  href={resourceUrl(pdf)}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  title={`Open local PDF: ${pdf}`}
+                                  className="inline-flex items-center gap-1 text-teal-700 hover:underline"
+                                >
+                                  <FileText className="h-3 w-3" />
+                                  {pdfShortName(pdf)}
+                                  <ExternalLink className="h-2.5 w-2.5 opacity-60" />
+                                </a>
+                              ) : (
+                                <span
+                                  key={pdf}
+                                  title={`Source book: ${pdf} (PDF opens locally in dev server)`}
+                                  className="inline-flex items-center gap-1 text-slate-400"
+                                >
+                                  <FileText className="h-3 w-3" />
+                                  {pdfShortName(pdf)}
+                                </span>
+                              )
+                            )}
                           </div>
                         </div>
 
@@ -1099,10 +1308,14 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                           </button>
                           <button
                             onClick={() => onStartChapterMcq(chapter)}
-                            className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3 py-1.5 text-xs font-medium text-white hover:bg-teal-800 cursor-pointer"
+                            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white cursor-pointer ${
+                              cStyle.isInProgress
+                                ? 'bg-amber-600 hover:bg-amber-700'
+                                : 'bg-teal-700 hover:bg-teal-800'
+                            }`}
                           >
                             <Play className="h-3.5 w-3.5" />
-                            MCQ
+                            {cStyle.isInProgress ? 'Resume' : 'MCQ'}
                           </button>
                           {chapter.written.length > 0 && (
                             <button

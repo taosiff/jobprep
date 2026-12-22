@@ -55,10 +55,10 @@ export function evaluateChapterRevision(
   thresholdDays: number = 10,
   now: Date = new Date()
 ): ChapterRevisionStatus {
-  if (!progress) {
+  if (!progress || (!progress.lastPracticedAt && !progress.learnedAt)) {
     return {
       chapter,
-      progress: undefined,
+      progress,
       status: 'UNLEARNED',
       daysSincePractice: null,
       daysUntilOverdue: null,

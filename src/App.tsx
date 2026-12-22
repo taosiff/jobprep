@@ -1,5 +1,6 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Activity,
   AlertTriangle,
   Award,
   Bell,
@@ -23,7 +24,8 @@ import { MistakesBankView } from './components/MistakesBankView';
 import { ModelTestsView } from './components/ModelTestsView';
 import { RevisionSheetView } from './components/RevisionSheetView';
 import { RevisionView } from './components/RevisionView';
-import { SubjectsView } from './components/SubjectsView';
+import { HubId, SubjectsView } from './components/SubjectsView';
+import { TrackerView, classifyProgress } from './components/TrackerView';
 import { WrittenExamView } from './components/WrittenExamView';
 import { getBuiltInChapters } from './data/chapterLoader';
 import { getDailyLogs } from './data/dailyLogLoader';
@@ -32,6 +34,7 @@ import { SUBJECT_ORDER } from './data/syllabus';
 import {
   DailyLearningLog,
   ExamAttemptRecord,
+  InProgressMcqSession,
   StudyChapter,
   SubjectId,
   UserStudyState,
@@ -46,6 +49,7 @@ import { loadStudyState, saveStudyState } from './utils/storage';
 
 type NavTab =
   | 'subjects'
+  | 'tracker'
   | 'revision'
   | 'revision-sheet'
   | 'mistakes'
@@ -57,11 +61,82 @@ type NavTab =
   | 'blueprints'
   | 'studio';
 
+interface RouteState {
+  tab: NavTab;
+  subject: SubjectId | null;
+  partId: string | null;
+  hub: HubId | null;
+  readerChapterId: string | null;
+}
+
+const VALID_SUBJECTS = new Set<string>(SUBJECT_ORDER);
+
+function buildHash(r: RouteState): string {
+  if (r.tab === 'subjects') {
+    if (r.hub) return `#/hub/${r.hub}`;
+    if (r.subject && r.partId) return `#/subject/${r.subject}/${encodeURIComponent(r.partId)}`;
+    if (r.subject) return `#/subject/${r.subject}`;
+    return '#/subjects';
+  }
+  if (r.tab === 'reader' && r.readerChapterId) {
+    return `#/reader/${encodeURIComponent(r.readerChapterId)}`;
+  }
+  return `#/${r.tab}`;
+}
+
+function parseHash(hash: string): Partial<RouteState> {
+  const clean = hash.replace(/^#\/?/, '').trim();
+  if (!clean || clean === 'subjects') {
+    return { tab: 'subjects', subject: null, partId: null, hub: null };
+  }
+  const parts = clean.split('/').map((p) => decodeURIComponent(p));
+  if (parts[0] === 'hub' && (parts[1] === 'petrobangla-prev' || parts[1] === 'buet-nondept-prev')) {
+    return { tab: 'subjects', subject: null, partId: null, hub: parts[1] };
+  }
+  if (parts[0] === 'subject' && parts[1] && VALID_SUBJECTS.has(parts[1])) {
+    return {
+      tab: 'subjects',
+      subject: parts[1] as SubjectId,
+      partId: parts[2] ?? null,
+      hub: null,
+    };
+  }
+  if (parts[0] === 'reader' && parts[1]) {
+    return { tab: 'reader', readerChapterId: parts[1] };
+  }
+  const simpleTabs: NavTab[] = [
+    'tracker',
+    'revision',
+    'revision-sheet',
+    'mistakes',
+    'daily-log',
+    'model-tests',
+    'mcq',
+    'written',
+    'blueprints',
+    'studio',
+  ];
+  if (simpleTabs.includes(parts[0] as NavTab)) {
+    return { tab: parts[0] as NavTab };
+  }
+  return { tab: 'subjects', subject: null, partId: null, hub: null };
+}
+
 export const App: React.FC = () => {
+  const initialParsed = useMemo(() => parseHash(window.location.hash), []);
+
   const [studyState, setStudyState] = useState<UserStudyState>(() => loadStudyState());
-  const [activeTab, setActiveTab] = useState<NavTab>('subjects');
-  const [selectedSubject, setSelectedSubject] = useState<SubjectId | null>(null);
-  const [activeReaderChapterId, setActiveReaderChapterId] = useState<string | null>(null);
+  const [activeTab, setActiveTab] = useState<NavTab>(initialParsed.tab ?? 'subjects');
+  const [selectedSubject, setSelectedSubject] = useState<SubjectId | null>(
+    initialParsed.subject ?? null
+  );
+  const [selectedPartId, setSelectedPartId] = useState<string | null>(
+    initialParsed.partId ?? null
+  );
+  const [activeHub, setActiveHub] = useState<HubId | null>(initialParsed.hub ?? null);
+  const [activeReaderChapterId, setActiveReaderChapterId] = useState<string | null>(
+    initialParsed.readerChapterId ?? null
+  );
   const [revisionSheetData, setRevisionSheetData] = useState<{
     title: string;
     subtitle: string;
@@ -71,9 +146,97 @@ export const App: React.FC = () => {
   const [writtenChapterFilter, setWrittenChapterFilter] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
+  const navDepthRef = useRef(0);
+  const isApplyingHashRef = useRef(false);
+
   useEffect(() => {
     saveStudyState(studyState);
   }, [studyState]);
+
+  // Helper to navigate and push real browser history entry so Back/Forward work natively
+  const navigateTo = useCallback(
+    (next: {
+      tab: NavTab;
+      subject?: SubjectId | null;
+      partId?: string | null;
+      hub?: HubId | null;
+      readerChapterId?: string | null;
+    }) => {
+      const nextTab = next.tab;
+      const nextSubj = next.subject !== undefined ? next.subject : selectedSubject;
+      const nextPart = next.partId !== undefined ? next.partId : selectedPartId;
+      const nextHub = next.hub !== undefined ? next.hub : activeHub;
+      const nextReader =
+        next.readerChapterId !== undefined ? next.readerChapterId : activeReaderChapterId;
+
+      setActiveTab(nextTab);
+      setSelectedSubject(nextSubj);
+      setSelectedPartId(nextPart);
+      setActiveHub(nextHub);
+      setActiveReaderChapterId(nextReader);
+      setMobileMenuOpen(false);
+
+      const targetHash = buildHash({
+        tab: nextTab,
+        subject: nextSubj,
+        partId: nextPart,
+        hub: nextHub,
+        readerChapterId: nextReader,
+      });
+
+      if (window.location.hash !== targetHash) {
+        isApplyingHashRef.current = true;
+        window.location.hash = targetHash;
+        navDepthRef.current += 1;
+        window.setTimeout(() => {
+          isApplyingHashRef.current = false;
+        }, 0);
+      }
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    },
+    [selectedSubject, selectedPartId, activeHub, activeReaderChapterId]
+  );
+
+  // Sync browser Back / Forward buttons via hashchange
+  useEffect(() => {
+    if (!window.location.hash) {
+      window.history.replaceState(null, '', '#/subjects');
+    }
+
+    const onHashChange = () => {
+      if (isApplyingHashRef.current) return;
+      const parsed = parseHash(window.location.hash);
+      const nextTab = parsed.tab ?? 'subjects';
+
+      // If user navigated back/forward to revision-sheet without in-memory data, fall back safely
+      if (nextTab === 'revision-sheet' && !revisionSheetData) {
+        setActiveTab('subjects');
+        return;
+      }
+
+      setActiveTab(nextTab);
+      if (parsed.subject !== undefined) setSelectedSubject(parsed.subject);
+      if (parsed.partId !== undefined) setSelectedPartId(parsed.partId);
+      if (parsed.hub !== undefined) setActiveHub(parsed.hub);
+      if (parsed.readerChapterId !== undefined) {
+        setActiveReaderChapterId(parsed.readerChapterId);
+      }
+      setMobileMenuOpen(false);
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    };
+
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, [revisionSheetData]);
+
+  const navigateBack = useCallback(() => {
+    if (navDepthRef.current > 0) {
+      navDepthRef.current = Math.max(0, navDepthRef.current - 1);
+      window.history.back();
+    } else {
+      navigateTo({ tab: 'subjects' });
+    }
+  }, [navigateTo]);
 
   const builtInChapters = useMemo(() => getBuiltInChapters(), []);
   const dailyLogs = useMemo(() => getDailyLogs(), []);
@@ -113,10 +276,18 @@ export const App: React.FC = () => {
 
   const overdueTotalCount = overdueChapters.length + overdueLogsCount;
 
+  const inProgressCount = useMemo(() => {
+    let count = 0;
+    for (const prog of Object.values(studyState.chapterProgress)) {
+      if (classifyProgress(prog) === 'in_progress') count++;
+    }
+    return count;
+  }, [studyState.chapterProgress]);
+
   const learnedChapterIds = useMemo(
     () =>
       allChapters
-        .filter((c) => Boolean(studyState.chapterProgress[c.id]))
+        .filter((c) => (studyState.chapterProgress[c.id]?.practiceCount ?? 0) > 0)
         .map((c) => c.id),
     [allChapters, studyState.chapterProgress]
   );
@@ -127,7 +298,106 @@ export const App: React.FC = () => {
     [allChapters, activeReaderChapterId]
   );
 
+  // Track when user opens a chapter/set (Study, Revision Sheet, or MCQ start)
+  const handleMarkOpened = useCallback(
+    (
+      ids: string[],
+      action: 'study' | 'revision-sheet' | 'mcq-started' | 'written'
+    ) => {
+      if (ids.length === 0) return;
+      const nowIso = new Date().toISOString();
+      setStudyState((prev) => {
+        const updated = { ...prev.chapterProgress };
+        for (const id of ids.slice(0, 15)) {
+          const existing = updated[id];
+          updated[id] = {
+            chapterId: id,
+            learnedAt: existing?.learnedAt ?? '',
+            lastPracticedAt: existing?.lastPracticedAt ?? '',
+            practiceCount: existing?.practiceCount ?? 0,
+            bestMcqAccuracy: existing?.bestMcqAccuracy ?? 0,
+            lastMcqScore: existing?.lastMcqScore,
+            writtenScorePct: existing?.writtenScorePct,
+            inProgressMcq: existing?.inProgressMcq,
+            firstOpenedAt: existing?.firstOpenedAt ?? nowIso,
+            lastOpenedAt: nowIso,
+            lastAction: action,
+            revisionReadCount:
+              action === 'revision-sheet'
+                ? (existing?.revisionReadCount ?? 0) + 1
+                : existing?.revisionReadCount,
+          };
+        }
+        return { ...prev, chapterProgress: updated };
+      });
+    },
+    []
+  );
+
+  const handleSaveInProgressMcq = useCallback((session: InProgressMcqSession) => {
+    const key = session.progressKey ?? session.chapterIds[0];
+    if (!key) return;
+    const nowIso = new Date().toISOString();
+    setStudyState((prev) => {
+      const existing = prev.chapterProgress[key];
+      return {
+        ...prev,
+        chapterProgress: {
+          ...prev.chapterProgress,
+          [key]: {
+            chapterId: key,
+            learnedAt: existing?.learnedAt ?? '',
+            lastPracticedAt: existing?.lastPracticedAt ?? '',
+            practiceCount: existing?.practiceCount ?? 0,
+            bestMcqAccuracy: existing?.bestMcqAccuracy ?? 0,
+            lastMcqScore: existing?.lastMcqScore,
+            writtenScorePct: existing?.writtenScorePct,
+            firstOpenedAt: existing?.firstOpenedAt ?? nowIso,
+            lastOpenedAt: nowIso,
+            lastAction: 'mcq-started',
+            revisionReadCount: existing?.revisionReadCount,
+            inProgressMcq: session,
+          },
+        },
+      };
+    });
+  }, []);
+
+  const handleDiscardInProgress = useCallback((progressKey: string) => {
+    setStudyState((prev) => {
+      const existing = prev.chapterProgress[progressKey];
+      if (!existing) return prev;
+      return {
+        ...prev,
+        chapterProgress: {
+          ...prev.chapterProgress,
+          [progressKey]: {
+            ...existing,
+            inProgressMcq: undefined,
+          },
+        },
+      };
+    });
+  }, []);
+
+  const handleResumeInProgress = useCallback(
+    (session: InProgressMcqSession) => {
+      setMcqPreset({
+        mode: session.mode,
+        title: session.title,
+        chapterIds: session.chapterIds,
+        onlyQuestionIds: session.onlyQuestionIds,
+        progressKey: session.progressKey,
+        initialAnswers: session.answers,
+        initialElapsedSec: session.elapsedSec,
+      });
+      navigateTo({ tab: 'mcq' });
+    },
+    [navigateTo]
+  );
+
   const handleMarkLearnedDate = (id: string, isoDate: string) => {
+    const nowIso = new Date().toISOString();
     setStudyState((prev) => {
       const existing = prev.chapterProgress[id];
       return {
@@ -136,12 +406,17 @@ export const App: React.FC = () => {
           ...prev.chapterProgress,
           [id]: {
             chapterId: id,
-            learnedAt: existing?.learnedAt ?? isoDate,
+            learnedAt: existing?.learnedAt || isoDate,
             lastPracticedAt: isoDate,
             practiceCount: existing ? existing.practiceCount + 1 : 1,
             bestMcqAccuracy: existing?.bestMcqAccuracy ?? 0,
             lastMcqScore: existing?.lastMcqScore,
             writtenScorePct: existing?.writtenScorePct,
+            firstOpenedAt: existing?.firstOpenedAt ?? nowIso,
+            lastOpenedAt: nowIso,
+            lastAction: 'study',
+            revisionReadCount: existing?.revisionReadCount,
+            inProgressMcq: existing?.inProgressMcq,
           },
         },
       };
@@ -178,16 +453,22 @@ export const App: React.FC = () => {
     wrongIds: string[]
   ) => {
     const today = formatIsoDateLocal();
+    const nowIso = new Date().toISOString();
     setStudyState((prev) => {
       const updatedProgress = { ...prev.chapterProgress };
       for (const chId of record.chapterIds) {
         const existing = updatedProgress[chId];
         updatedProgress[chId] = {
           chapterId: chId,
-          learnedAt: existing?.learnedAt ?? today,
+          learnedAt: existing?.learnedAt || today,
           lastPracticedAt: today,
           practiceCount: (existing?.practiceCount ?? 0) + 1,
           bestMcqAccuracy: Math.max(existing?.bestMcqAccuracy ?? 0, record.accuracyPct),
+          firstOpenedAt: existing?.firstOpenedAt ?? nowIso,
+          lastOpenedAt: nowIso,
+          lastAction: 'mcq-completed',
+          revisionReadCount: existing?.revisionReadCount,
+          inProgressMcq: undefined, // Clear in-progress once submitted!
           lastMcqScore: {
             obtained: record.obtainedMarks,
             total: record.totalMarks,
@@ -213,6 +494,7 @@ export const App: React.FC = () => {
 
   const handleSaveWrittenEvaluation = (submission: WrittenSubmissionRecord) => {
     const today = formatIsoDateLocal();
+    const nowIso = new Date().toISOString();
     const pct =
       submission.totalMarks > 0
         ? Math.round((submission.awardedMarks / submission.totalMarks) * 100)
@@ -230,12 +512,17 @@ export const App: React.FC = () => {
           ...prev.chapterProgress,
           [submission.chapterId]: {
             chapterId: submission.chapterId,
-            learnedAt: existing?.learnedAt ?? today,
+            learnedAt: existing?.learnedAt || today,
             lastPracticedAt: today,
             practiceCount: (existing?.practiceCount ?? 0) + 1,
             bestMcqAccuracy: existing?.bestMcqAccuracy ?? 0,
             lastMcqScore: existing?.lastMcqScore,
             writtenScorePct: Math.max(existing?.writtenScorePct ?? 0, pct),
+            firstOpenedAt: existing?.firstOpenedAt ?? nowIso,
+            lastOpenedAt: nowIso,
+            lastAction: 'written',
+            revisionReadCount: existing?.revisionReadCount,
+            inProgressMcq: existing?.inProgressMcq,
           },
         },
       };
@@ -254,7 +541,7 @@ export const App: React.FC = () => {
         subject: log.subject,
       })),
     });
-    setActiveTab('mcq');
+    navigateTo({ tab: 'mcq' });
   };
 
   const handleExportBackup = () => {
@@ -292,11 +579,9 @@ export const App: React.FC = () => {
       <div className="space-y-6">
         {/* Brand */}
         <button
-          onClick={() => {
-            setSelectedSubject(null);
-            setActiveTab('subjects');
-            setMobileMenuOpen(false);
-          }}
+          onClick={() =>
+            navigateTo({ tab: 'subjects', subject: null, partId: null, hub: null })
+          }
           className="flex items-center gap-2.5 px-2 text-left cursor-pointer"
         >
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-xs font-bold text-white">
@@ -311,12 +596,12 @@ export const App: React.FC = () => {
         {/* Primary Workspace Links */}
         <nav className="space-y-1">
           <button
-            onClick={() => {
-              setSelectedSubject(null);
-              setActiveTab('subjects');
-              setMobileMenuOpen(false);
-            }}
-            className={navItemClass(activeTab === 'subjects' && selectedSubject === null)}
+            onClick={() =>
+              navigateTo({ tab: 'subjects', subject: null, partId: null, hub: null })
+            }
+            className={navItemClass(
+              activeTab === 'subjects' && selectedSubject === null && activeHub === null
+            )}
           >
             <span className="inline-flex items-center gap-2.5">
               <BookOpen className="h-4 w-4" />
@@ -325,10 +610,22 @@ export const App: React.FC = () => {
           </button>
 
           <button
-            onClick={() => {
-              setActiveTab('revision');
-              setMobileMenuOpen(false);
-            }}
+            onClick={() => navigateTo({ tab: 'tracker' })}
+            className={navItemClass(activeTab === 'tracker')}
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <Activity className="h-4 w-4" />
+              Progress Tracker
+            </span>
+            {inProgressCount > 0 && (
+              <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                {inProgressCount}
+              </span>
+            )}
+          </button>
+
+          <button
+            onClick={() => navigateTo({ tab: 'revision' })}
             className={navItemClass(activeTab === 'revision')}
           >
             <span className="inline-flex items-center gap-2.5">
@@ -343,36 +640,7 @@ export const App: React.FC = () => {
           </button>
 
           <button
-            onClick={() => {
-              setActiveTab('daily-log');
-              setMobileMenuOpen(false);
-            }}
-            className={navItemClass(activeTab === 'daily-log')}
-          >
-            <span className="inline-flex items-center gap-2.5">
-              <CalendarDays className="h-4 w-4" />
-              Daily Study Log
-            </span>
-            <span className="text-[11px] text-slate-400">{dailyLogs.length}</span>
-          </button>
-
-          <button
-            onClick={() => {
-              setActiveTab('model-tests');
-              setMobileMenuOpen(false);
-            }}
-            className={navItemClass(activeTab === 'model-tests')}
-          >
-            <span className="inline-flex items-center gap-2.5">
-              <Award className="h-4 w-4" />
-              Model Tests &amp; PDFs
-            </span>
-          </button>
-          <button
-            onClick={() => {
-              setActiveTab('mistakes');
-              setMobileMenuOpen(false);
-            }}
+            onClick={() => navigateTo({ tab: 'mistakes' })}
             className={navItemClass(activeTab === 'mistakes')}
           >
             <span className="inline-flex items-center gap-2.5">
@@ -384,6 +652,27 @@ export const App: React.FC = () => {
                 {studyState.mistakeQuestionIds.length}
               </span>
             )}
+          </button>
+
+          <button
+            onClick={() => navigateTo({ tab: 'model-tests' })}
+            className={navItemClass(activeTab === 'model-tests')}
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <Award className="h-4 w-4" />
+              Model Tests &amp; PDFs
+            </span>
+          </button>
+
+          <button
+            onClick={() => navigateTo({ tab: 'daily-log' })}
+            className={navItemClass(activeTab === 'daily-log')}
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <CalendarDays className="h-4 w-4" />
+              Daily Study Log
+            </span>
+            <span className="text-[11px] text-slate-400">{dailyLogs.length}</span>
           </button>
         </nav>
 
@@ -397,11 +686,9 @@ export const App: React.FC = () => {
             return (
               <button
                 key={subj}
-                onClick={() => {
-                  setSelectedSubject(subj);
-                  setActiveTab('subjects');
-                  setMobileMenuOpen(false);
-                }}
+                onClick={() =>
+                  navigateTo({ tab: 'subjects', subject: subj, partId: null, hub: null })
+                }
                 className={navItemClass(isSubjActive)}
               >
                 <span>{SUBJECT_META[subj].label}</span>
@@ -421,8 +708,7 @@ export const App: React.FC = () => {
           <button
             onClick={() => {
               setMcqPreset(null);
-              setActiveTab('mcq');
-              setMobileMenuOpen(false);
+              navigateTo({ tab: 'mcq' });
             }}
             className={navItemClass(activeTab === 'mcq')}
           >
@@ -434,8 +720,7 @@ export const App: React.FC = () => {
           <button
             onClick={() => {
               setWrittenChapterFilter(null);
-              setActiveTab('written');
-              setMobileMenuOpen(false);
+              navigateTo({ tab: 'written' });
             }}
             className={navItemClass(activeTab === 'written')}
           >
@@ -445,10 +730,7 @@ export const App: React.FC = () => {
             </span>
           </button>
           <button
-            onClick={() => {
-              setActiveTab('blueprints');
-              setMobileMenuOpen(false);
-            }}
+            onClick={() => navigateTo({ tab: 'blueprints' })}
             className={navItemClass(activeTab === 'blueprints')}
           >
             <span className="inline-flex items-center gap-2.5">
@@ -457,10 +739,7 @@ export const App: React.FC = () => {
             </span>
           </button>
           <button
-            onClick={() => {
-              setActiveTab('studio');
-              setMobileMenuOpen(false);
-            }}
+            onClick={() => navigateTo({ tab: 'studio' })}
             className={navItemClass(activeTab === 'studio')}
           >
             <span className="inline-flex items-center gap-2.5">
@@ -526,13 +805,20 @@ export const App: React.FC = () => {
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
-          <span className="text-sm font-semibold text-slate-900">Grade-9 Prep BD</span>
           <button
-            onClick={() => setActiveTab('revision')}
-            className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-800"
+            onClick={() =>
+              navigateTo({ tab: 'subjects', subject: null, partId: null, hub: null })
+            }
+            className="text-sm font-semibold text-slate-900"
           >
-            <Bell className="h-3 w-3" />
-            {overdueTotalCount}
+            Grade-9 Prep BD
+          </button>
+          <button
+            onClick={() => navigateTo({ tab: 'tracker' })}
+            className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-1 text-xs font-semibold text-teal-800"
+          >
+            <Activity className="h-3 w-3" />
+            {inProgressCount > 0 ? `${inProgressCount} active` : 'Tracker'}
           </button>
         </header>
 
@@ -540,37 +826,71 @@ export const App: React.FC = () => {
           {activeTab === 'subjects' && (
             <SubjectsView
               selectedSubject={selectedSubject}
-              onSelectSubject={setSelectedSubject}
+              selectedPartId={selectedPartId}
+              activeHub={activeHub}
+              onSelectSubject={(subj) =>
+                navigateTo({ tab: 'subjects', subject: subj, partId: null, hub: null })
+              }
+              onSelectPartId={(partId) =>
+                navigateTo({ tab: 'subjects', subject: selectedSubject, partId, hub: null })
+              }
+              onSelectHub={(hub) =>
+                navigateTo({ tab: 'subjects', subject: null, partId: null, hub })
+              }
               statuses={revisionStatuses}
               progressMap={studyState.chapterProgress}
               overdueTotalCount={overdueTotalCount}
               reminderThresholdDays={studyState.reminderThresholdDays}
-              onOpenRevisionQueue={() => setActiveTab('revision')}
+              onOpenRevisionQueue={() => navigateTo({ tab: 'revision' })}
+              onOpenTracker={() => navigateTo({ tab: 'tracker' })}
+              onResumeInProgress={handleResumeInProgress}
               onOpenChapterReader={(ch) => {
-                setActiveReaderChapterId(ch.id);
-                setActiveTab('reader');
+                handleMarkOpened([ch.id], 'study');
+                navigateTo({ tab: 'reader', readerChapterId: ch.id });
               }}
               onOpenRevisionSheet={(title, subtitle, chapters) => {
+                handleMarkOpened(
+                  chapters.map((c) => c.id),
+                  'revision-sheet'
+                );
                 setRevisionSheetData({ title, subtitle, chapters });
-                setActiveTab('revision-sheet');
+                navigateTo({ tab: 'revision-sheet' });
               }}
               onStartAllSubjectMcq={(subject, chapters) => {
+                handleMarkOpened(
+                  chapters.slice(0, 1).map((c) => c.id),
+                  'mcq-started'
+                );
                 setMcqPreset({
                   mode: 'mcq',
                   title: `All ${SUBJECT_META[subject].label} Chapters Together (${chapters.length} Chapters)`,
                   chapterIds: chapters.map((c) => c.id),
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartChapterMcq={(ch) => {
+                const existingInProg = studyState.chapterProgress[ch.id]?.inProgressMcq;
+                if (existingInProg && existingInProg.answeredCount > 0) {
+                  handleResumeInProgress(existingInProg);
+                  return;
+                }
+                handleMarkOpened([ch.id], 'mcq-started');
                 setMcqPreset({
                   mode: 'mcq',
                   title: ch.title,
                   chapterIds: [ch.id],
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartCustomMcqSet={(title, chapterIds, onlyQuestionIds, progressKey) => {
+                if (progressKey) {
+                  const existingInProg = studyState.chapterProgress[progressKey]?.inProgressMcq;
+                  if (existingInProg && existingInProg.answeredCount > 0) {
+                    handleResumeInProgress(existingInProg);
+                    return;
+                  }
+                  handleMarkOpened([progressKey], 'mcq-started');
+                }
                 setMcqPreset({
                   mode: 'mcq',
                   title,
@@ -578,14 +898,56 @@ export const App: React.FC = () => {
                   onlyQuestionIds,
                   progressKey,
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartChapterWritten={(ch) => {
+                handleMarkOpened([ch.id], 'written');
                 setWrittenChapterFilter(ch.id);
-                setActiveTab('written');
+                navigateTo({ tab: 'written' });
               }}
               onMarkLearnedDate={handleMarkLearnedDate}
-              onOpenStudio={() => setActiveTab('studio')}
+              onOpenStudio={() => navigateTo({ tab: 'studio' })}
+            />
+          )}
+
+          {activeTab === 'tracker' && (
+            <TrackerView
+              allChapters={allChapters}
+              progressMap={studyState.chapterProgress}
+              onResumeInProgress={handleResumeInProgress}
+              onDiscardInProgress={handleDiscardInProgress}
+              onOpenChapterReader={(ch) => {
+                handleMarkOpened([ch.id], 'study');
+                navigateTo({ tab: 'reader', readerChapterId: ch.id });
+              }}
+              onOpenRevisionSheet={(title, subtitle, chapters) => {
+                handleMarkOpened(
+                  chapters.map((c) => c.id),
+                  'revision-sheet'
+                );
+                setRevisionSheetData({ title, subtitle, chapters });
+                navigateTo({ tab: 'revision-sheet' });
+              }}
+              onStartChapterMcq={(ch) => {
+                handleMarkOpened([ch.id], 'mcq-started');
+                setMcqPreset({
+                  mode: 'mcq',
+                  title: ch.title,
+                  chapterIds: [ch.id],
+                });
+                navigateTo({ tab: 'mcq' });
+              }}
+              onStartCustomMcqSet={(title, chapterIds, onlyQuestionIds, progressKey) => {
+                if (progressKey) handleMarkOpened([progressKey], 'mcq-started');
+                setMcqPreset({
+                  mode: 'mcq',
+                  title,
+                  chapterIds,
+                  onlyQuestionIds,
+                  progressKey,
+                });
+                navigateTo({ tab: 'mcq' });
+              }}
             />
           )}
 
@@ -597,12 +959,13 @@ export const App: React.FC = () => {
               mistakeCount={studyState.mistakeQuestionIds.length}
               reminderThresholdDays={studyState.reminderThresholdDays}
               onStartChapterMcq={(ch) => {
+                handleMarkOpened([ch.id], 'mcq-started');
                 setMcqPreset({
                   mode: 'revision-10d',
                   title: `Revision: ${ch.title}`,
                   chapterIds: [ch.id],
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartLogMcq={handleStartLogMcq}
               onStartAllOverdueMcq={() => {
@@ -612,7 +975,7 @@ export const App: React.FC = () => {
                   title: `Overdue Chapters Revision (${ids.length})`,
                   chapterIds: ids,
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartMistakeDrill={() => {
                 setMcqPreset({
@@ -621,7 +984,7 @@ export const App: React.FC = () => {
                   chapterIds: [],
                   onlyQuestionIds: studyState.mistakeQuestionIds,
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
             />
           )}
@@ -631,15 +994,21 @@ export const App: React.FC = () => {
               title={revisionSheetData.title}
               subtitle={revisionSheetData.subtitle}
               chapters={revisionSheetData.chapters}
+              onMarkRevisedToday={() => {
+                const today = formatIsoDateLocal();
+                for (const c of revisionSheetData.chapters) {
+                  handleMarkLearnedDate(c.id, today);
+                }
+              }}
               onStartMcq={() => {
                 setMcqPreset({
                   mode: 'mcq',
                   title: revisionSheetData.title.replace(' (No MCQ)', ' — MCQ Exam'),
                   chapterIds: revisionSheetData.chapters.map((c) => c.id),
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
-              onBack={() => setActiveTab('subjects')}
+              onBack={navigateBack}
             />
           )}
 
@@ -666,11 +1035,11 @@ export const App: React.FC = () => {
                   chapterIds,
                   initialNegativeMark: negativeMark,
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartModelTestWritten={(chId) => {
                 setWrittenChapterFilter(chId);
-                setActiveTab('written');
+                navigateTo({ tab: 'written' });
               }}
             />
           )}
@@ -686,7 +1055,7 @@ export const App: React.FC = () => {
                   chapterIds: [],
                   onlyQuestionIds: questionIds,
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onRemoveMistake={handleRemoveMistake}
               onClearAllMistakes={handleClearAllMistakes}
@@ -700,7 +1069,8 @@ export const App: React.FC = () => {
               onClearPreset={() => setMcqPreset(null)}
               onCompleteExam={handleCompleteMcqExam}
               onRecordWrongAnswer={handleRecordWrongAnswer}
-              onBackToDashboard={() => setActiveTab('subjects')}
+              onSaveInProgress={handleSaveInProgressMcq}
+              onBackToDashboard={navigateBack}
             />
           )}
 
@@ -711,7 +1081,7 @@ export const App: React.FC = () => {
               savedSubmissions={studyState.writtenSubmissions}
               onClearChapterFilter={() => setWrittenChapterFilter(null)}
               onSaveWrittenEvaluation={handleSaveWrittenEvaluation}
-              onBackToDashboard={() => setActiveTab('subjects')}
+              onBackToDashboard={navigateBack}
             />
           )}
 
@@ -731,24 +1101,23 @@ export const App: React.FC = () => {
                 })
               }
               onStartMcq={(ch) => {
+                handleMarkOpened([ch.id], 'mcq-started');
                 setMcqPreset({
                   mode: 'mcq',
                   title: ch.title,
                   chapterIds: [ch.id],
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
               onStartWritten={(ch) => {
+                handleMarkOpened([ch.id], 'written');
                 setWrittenChapterFilter(ch.id);
-                setActiveTab('written');
+                navigateTo({ tab: 'written' });
               }}
               onMarkStudiedToday={(chId) =>
                 handleMarkLearnedDate(chId, formatIsoDateLocal())
               }
-              onBack={() => {
-                setSelectedSubject(activeReaderChapter.subject);
-                setActiveTab('subjects');
-              }}
+              onBack={navigateBack}
             />
           )}
 
@@ -789,7 +1158,7 @@ export const App: React.FC = () => {
                   title: ch.title,
                   chapterIds: [ch.id],
                 });
-                setActiveTab('mcq');
+                navigateTo({ tab: 'mcq' });
               }}
             />
           )}

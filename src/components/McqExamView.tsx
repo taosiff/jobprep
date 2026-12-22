@@ -13,6 +13,7 @@ import { SUBJECT_META } from '../data/jobBlueprints';
 import {
   ExamAttemptRecord,
   ExamTakerId,
+  InProgressMcqSession,
   McqQuestion,
   StudyChapter,
   SubjectId,
@@ -25,6 +26,8 @@ export interface ActiveMcqPreset {
   onlyQuestionIds?: string[];
   progressKey?: string;
   initialNegativeMark?: number;
+  initialAnswers?: Record<string, number>;
+  initialElapsedSec?: number;
   customQuestions?: { question: McqQuestion; chapterId: string; chapterTitle: string; subject: SubjectId }[];
 }
 
@@ -44,6 +47,7 @@ interface McqExamViewProps {
     wrongQuestionIds: string[]
   ) => void;
   onRecordWrongAnswer?: (questionId: string) => void;
+  onSaveInProgress?: (session: InProgressMcqSession) => void;
   onBackToDashboard: () => void;
 }
 
@@ -53,6 +57,7 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
   onClearPreset,
   onCompleteExam,
   onRecordWrongAnswer,
+  onSaveInProgress,
   onBackToDashboard,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'ALL'>('ALL');
@@ -67,9 +72,9 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
 
   useEffect(() => {
     if (preset) {
-      setAnswers({});
+      setAnswers(preset.initialAnswers ?? {});
       setIsSubmitted(false);
-      setElapsedSec(0);
+      setElapsedSec(preset.initialElapsedSec ?? 0);
       if (typeof preset.initialNegativeMark === 'number') {
         setNegativeMark(preset.initialNegativeMark);
       }
@@ -131,12 +136,31 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
       onRecordWrongAnswer?.(qId);
     }
     setAnswers((prev) => {
+      let next: Record<string, number>;
       if (prev[qId] === optIdx && !instantFeedback) {
         const copy = { ...prev };
         delete copy[qId];
-        return copy;
+        next = copy;
+      } else {
+        next = { ...prev, [qId]: optIdx };
       }
-      return { ...prev, [qId]: optIdx };
+
+      if (onSaveInProgress && preset && (preset.progressKey || preset.chapterIds.length === 1)) {
+        const answeredCount = Object.keys(next).length;
+        onSaveInProgress({
+          title: preset.title,
+          mode: preset.mode,
+          chapterIds: preset.chapterIds,
+          onlyQuestionIds: preset.onlyQuestionIds,
+          progressKey: preset.progressKey,
+          answers: next,
+          answeredCount,
+          totalCount: activePool.length,
+          elapsedSec,
+          updatedAt: new Date().toISOString(),
+        });
+      }
+      return next;
     });
   };
 
