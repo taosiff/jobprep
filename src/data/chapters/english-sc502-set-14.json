@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-14",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 14: Questions 326–350 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 14 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 14",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 14: Sentence Completion Vocabulary & Notes (Q326–Q350)\n\n- **Q326 (`heralded`):** To herald (v.) is to proclaim or announce; to foreshadow.\n- **Q327 (`qualms`):** A qualm (n.) is a sudden or disturbing feeling.\n- **Q328 (`extraneous`):** Extraneous (adj.) means not vital or essential; not pertinent or relevant; coming from the outside or an outside source.\n- **Q329 (`kilter`):** Kilter (n.) is order or good condition.\n- **Q330 (`succumbed`):** To succumb (v.) means to give in, cease to resist.\n- **Q331 (`compulsory`):** Compulsory (adj.) means obligatory, mandatory, required.\n- **Q332 (`noble`):** Noble (adj.) means having high, selfless moral standards; of excellent character.\n- **Q333 (`extrinsic`):** Extrinsic (adj.) means not forming an essential part of a thing, extraneous; originating from the outside, external.\n- **Q334 (`immoderate`):** Immoderate (adj.) means excessive or extreme; exceeding reasonable limits.\n- **Q335 (`quandary`):** A quandary (n.) is a difficult situation.\n- **Q336 (`kinetic`):** Kinetic (adj.) means pertaining to motion or caused by motion.\n- **Q337 (`surmount`):** To surmount (v.) means to overcome by force of will.\n- **Q338 (`urbane`):** Urbane (adj.) means characterized by refined manners; elegant or sophisticated.\n- **Q339 (`chicanery`):** Chicanery (n.) is trickery or sophistry used to deceive someone (especially to extract money).\n- **Q340 (`nondescript`):** Nondescript (adj.) means lacking any distinctive characteristics.\n- **Q341 (`idolatry`):** Idolatry (n.) is excessive reverence or adoration; the worship of idols.\n- **Q342 (`ratify`):** To ratify (v.) means to make valid.\n- **Q343 (`culminated`):** To culminate (v.) is to come to completion, end; to reach the highest point or degree, climax.\n- **Q344 (`tantamount`):** Tantamount (adj.) means equal to; having equal or equivalent value in terms of seriousness.\n- **Q345 (`valorous`):** Valorous (adj.) means courageous, valiant.\n- **Q346 (`orient`):** To orient (v.) means to acquaint (oneself) with the existing situation or environment; determine one's position with reference to new ideas.\n- **Q347 (`cognizant`):** Cognizant (adj.) means fully knowledgeable or informed, conscious, aware.\n- **Q348 (`imbued`):** To imbue (v.) is to inspire or pervade with ideas or feelings; to saturate with color; to permeate.\n- **Q349 (`recanted`):** To recant (v.) means to renounce formally; to withdraw a former belief as erroneous.\n- **Q350 (`dearth`):** Dearth (n.) means a severe shortage or scarce supply, especially of food; a lack of, insufficient quantity.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-14-q1",
+      "question": "At the beginning of the ceremony, the high school band ______ the arrival of the graduates by playing the alma mater loudly and with enthusiasm.",
+      "options": [
+        "decried",
+        "heralded",
+        "permeated",
+        "conjured"
+      ],
+      "correctIndex": 1,
+      "explanation": "To herald (v.) is to proclaim or announce; to foreshadow.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q326"
+    },
+    {
+      "id": "english-sc502-set-14-q2",
+      "question": "Although Sophie was afraid of heights, she seemed to have no ______ about driving over bridges.",
+      "options": [
+        "enormity",
+        "qualms",
+        "imminence",
+        "resurrection"
+      ],
+      "correctIndex": 1,
+      "explanation": "A qualm (n.) is a sudden or disturbing feeling.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q327"
+    },
+    {
+      "id": "english-sc502-set-14-q3",
+      "question": "I will write a rough draft of the proposal, and then you can edit it for any ______ material so that it is as convincing and concise as possible.",
+      "options": [
+        "grandiose",
+        "incontrovertible",
+        "extraneous",
+        "abysmal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Extraneous (adj.) means not vital or essential; not pertinent or relevant; coming from the outside or an outside source.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q328"
+    },
+    {
+      "id": "english-sc502-set-14-q4",
+      "question": "I had to call the repairman because the washing machine was off ______—it began making terrible sounds and failed to clean the clothes thoroughly.",
+      "options": [
+        "detriment",
+        "preferment",
+        "prevision",
+        "kilter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kilter (n.) is order or good condition.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q329"
+    },
+    {
+      "id": "english-sc502-set-14-q5",
+      "question": "Minnie finally ______ to her sister's constant barrage of questions and revealed the identity of her new boyfriend.",
+      "options": [
+        "reiterated",
+        "succumbed",
+        "seceded",
+        "reneged"
+      ],
+      "correctIndex": 1,
+      "explanation": "To succumb (v.) means to give in, cease to resist.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q330"
+    },
+    {
+      "id": "english-sc502-set-14-q6",
+      "question": "The meeting is ______; everyone must attend.",
+      "options": [
+        "palatable",
+        "compulsory",
+        "reciprocal",
+        "resilient"
+      ],
+      "correctIndex": 1,
+      "explanation": "Compulsory (adj.) means obligatory, mandatory, required.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q331"
+    },
+    {
+      "id": "english-sc502-set-14-q7",
+      "question": "Through the ______ act of volunteering, it is possible to make a difference in the lives of the less fortunate.",
+      "options": [
+        "dilatory",
+        "insurmountable",
+        "diligent",
+        "noble"
+      ],
+      "correctIndex": 3,
+      "explanation": "Noble (adj.) means having high, selfless moral standards; of excellent character.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q332"
+    },
+    {
+      "id": "english-sc502-set-14-q8",
+      "question": "The proposed design includes many ______ features that are not functional and can be eliminated to cut costs.",
+      "options": [
+        "jovial",
+        "germane",
+        "kinetic",
+        "extrinsic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Extrinsic (adj.) means not forming an essential part of a thing, extraneous; originating from the outside, external.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q333"
+    },
+    {
+      "id": "english-sc502-set-14-q9",
+      "question": "Carly's ______ spending on shoes and clothing caused her parents a great deal of concern because she was no longer saving money for college.",
+      "options": [
+        "monotypic",
+        "inconsistent",
+        "perfunctory",
+        "immoderate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Immoderate (adj.) means excessive or extreme; exceeding reasonable limits.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q334"
+    },
+    {
+      "id": "english-sc502-set-14-q10",
+      "question": "The cop was in a ______: Should he chase the criminal or help the victim?",
+      "options": [
+        "quandary",
+        "litany",
+        "tatter",
+        "discord"
+      ],
+      "correctIndex": 0,
+      "explanation": "A quandary (n.) is a difficult situation.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q335"
+    },
+    {
+      "id": "english-sc502-set-14-q11",
+      "question": "The professor studied the ______ physics of ballet dancers and even published a study on the topic of dancers and movement.",
+      "options": [
+        "creditable",
+        "kinetic",
+        "symbolic",
+        "prevalent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kinetic (adj.) means pertaining to motion or caused by motion.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q336"
+    },
+    {
+      "id": "english-sc502-set-14-q12",
+      "question": "Kyle was able to ______ the difficulties of an uncooperative staff, an impossible deadline, and a complicated project in order to present the report to the client.",
+      "options": [
+        "surmount",
+        "dismount",
+        "retract",
+        "expel"
+      ],
+      "correctIndex": 0,
+      "explanation": "To surmount (v.) means to overcome by force of will.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q337"
+    },
+    {
+      "id": "english-sc502-set-14-q13",
+      "question": "Philbert's ______ manner fit in well with the atmosphere of the posh country club.",
+      "options": [
+        "untoward",
+        "riotous",
+        "mundane",
+        "urbane"
+      ],
+      "correctIndex": 3,
+      "explanation": "Urbane (adj.) means characterized by refined manners; elegant or sophisticated.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q338"
+    },
+    {
+      "id": "english-sc502-set-14-q14",
+      "question": "Elian tried his ______ on the wrong person, and it has finally landed him in jail.",
+      "options": [
+        "clemency",
+        "jocularity",
+        "calamity",
+        "chicanery"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chicanery (n.) is trickery or sophistry used to deceive someone (especially to extract money).",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q339"
+    },
+    {
+      "id": "english-sc502-set-14-q15",
+      "question": "There were several ______ buildings on the street, making it difficult for Margaret to determine which one was the dentist's office.",
+      "options": [
+        "nondescript",
+        "transient",
+        "impervious",
+        "zealous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nondescript (adj.) means lacking any distinctive characteristics.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q340"
+    },
+    {
+      "id": "english-sc502-set-14-q16",
+      "question": "Inflated by his fans' ______, Evan lost sense of his small-town roots and began traveling with an entourage.",
+      "options": [
+        "inconstancy",
+        "insolence",
+        "haughtiness",
+        "idolatry"
+      ],
+      "correctIndex": 3,
+      "explanation": "Idolatry (n.) is excessive reverence or adoration; the worship of idols.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q341"
+    },
+    {
+      "id": "english-sc502-set-14-q17",
+      "question": "To ______ a congressional bill, the president must use his official seal on all documents.",
+      "options": [
+        "nullify",
+        "patronize",
+        "victimize",
+        "ratify"
+      ],
+      "correctIndex": 3,
+      "explanation": "To ratify (v.) means to make valid.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q342"
+    },
+    {
+      "id": "english-sc502-set-14-q18",
+      "question": "The drama workshop's efforts ______ in the final production of a play written, directed, and acted by the students for the entire school.",
+      "options": [
+        "finalized",
+        "languished",
+        "teemed",
+        "culminated"
+      ],
+      "correctIndex": 3,
+      "explanation": "To culminate (v.) is to come to completion, end; to reach the highest point or degree, climax.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q343"
+    },
+    {
+      "id": "english-sc502-set-14-q19",
+      "question": "There is no way around it: plagiarism is ______ to thievery.",
+      "options": [
+        "tantamount",
+        "apathetic",
+        "fatuous",
+        "unscrupulous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tantamount (adj.) means equal to; having equal or equivalent value in terms of seriousness.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q344"
+    },
+    {
+      "id": "english-sc502-set-14-q20",
+      "question": "For ______ deeds during her mission overseas, Tyesha was awarded the Congressional Medal of Honor.",
+      "options": [
+        "inept",
+        "valorous",
+        "erroneous",
+        "malodorous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valorous (adj.) means courageous, valiant.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q345"
+    },
+    {
+      "id": "english-sc502-set-14-q21",
+      "question": "Adam read the employee manual so that he might ______ himself with his new responsibilities at the company.",
+      "options": [
+        "relinquish",
+        "synthesize",
+        "orient",
+        "validate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To orient (v.) means to acquaint (oneself) with the existing situation or environment; determine one's position with reference to new ideas.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q346"
+    },
+    {
+      "id": "english-sc502-set-14-q22",
+      "question": "I am ______ of the problems that this solution will cause, but I still believe that this is the best possible solution.",
+      "options": [
+        "innocuous",
+        "cognizant",
+        "precipitous",
+        "reminiscent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cognizant (adj.) means fully knowledgeable or informed, conscious, aware.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q347"
+    },
+    {
+      "id": "english-sc502-set-14-q23",
+      "question": "The spectacular presentation by a rainforest adventurer ______ Simon with the desire to travel to South America to see the jungles for himself.",
+      "options": [
+        "disheartened",
+        "inhibited",
+        "imbued",
+        "reconstituted"
+      ],
+      "correctIndex": 2,
+      "explanation": "To imbue (v.) is to inspire or pervade with ideas or feelings; to saturate with color; to permeate.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q348"
+    },
+    {
+      "id": "english-sc502-set-14-q24",
+      "question": "When the senator's popularity suffered in the polls, he ______ his decision to raise taxes.",
+      "options": [
+        "recanted",
+        "pulverized",
+        "enveloped",
+        "detracted"
+      ],
+      "correctIndex": 0,
+      "explanation": "To recant (v.) means to renounce formally; to withdraw a former belief as erroneous.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q349"
+    },
+    {
+      "id": "english-sc502-set-14-q25",
+      "question": "Because of the ______ of reliable information, Quentin's report was comprised mostly of speculation.",
+      "options": [
+        "dearth",
+        "diatribe",
+        "myriad",
+        "juxtaposition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dearth (n.) means a severe shortage or scarce supply, especially of food; a lack of, insufficient quantity.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 14",
+      "sourceTag": "501 Sentence Completion • Set 14 Q350"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-14-fc1",
+      "front": "heralded",
+      "back": "To herald (v.) is to proclaim or announce; to foreshadow.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc2",
+      "front": "qualms",
+      "back": "A qualm (n.) is a sudden or disturbing feeling.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc3",
+      "front": "extraneous",
+      "back": "Extraneous (adj.) means not vital or essential; not pertinent or relevant; coming from the outside or an outside source.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc4",
+      "front": "kilter",
+      "back": "Kilter (n.) is order or good condition.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc5",
+      "front": "succumbed",
+      "back": "To succumb (v.) means to give in, cease to resist.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc6",
+      "front": "compulsory",
+      "back": "Compulsory (adj.) means obligatory, mandatory, required.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc7",
+      "front": "noble",
+      "back": "Noble (adj.) means having high, selfless moral standards; of excellent character.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc8",
+      "front": "extrinsic",
+      "back": "Extrinsic (adj.) means not forming an essential part of a thing, extraneous; originating from the outside, external.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc9",
+      "front": "immoderate",
+      "back": "Immoderate (adj.) means excessive or extreme; exceeding reasonable limits.",
+      "tag": "Sentence Completion Set 14"
+    },
+    {
+      "id": "english-sc502-set-14-fc10",
+      "front": "quandary",
+      "back": "A quandary (n.) is a difficult situation.",
+      "tag": "Sentence Completion Set 14"
+    }
+  ]
+}

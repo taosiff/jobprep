@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-03",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 03: Questions 51–75 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 03 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 03",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 03: Sentence Completion Vocabulary & Notes (Q51–Q75)\n\n- **Q51 (`sentient`):** Sentient (adj.) means possessing the power of sense or senseperception; conscious.\n- **Q52 (`rant`):** To rant (v.) means to speak loudly or violently.\n- **Q53 (`negligent`):** Negligent (adj.) means to habitually lack in giving proper care or attention; having a careless manner.\n- **Q54 (`juncture`):** Juncture (n.) is a point of time, especially one that is at a critical point.\n- **Q55 (`martyr`):** A martyr (n.) is one who sacrifices something of supreme value, such as a life, for a cause or principle; a victim; one who suffers constantly.\n- **Q56 (`sibilant`):** Sibilant (adj.) means characterized by a hissing sound.\n- **Q57 (`rapport`):** A rapport (n.) is a relationship that is useful and harmonious.\n- **Q58 (`manifold`):** Manifold (adj.) means many and varied; of many kinds; multiple.\n- **Q59 (`untimely`):** Untimely (adj.) means happening before the proper time.\n- **Q60 (`arable`):** Arable (adj.) means suitable for cultivation, fit for plowing and farming productively.\n- **Q61 (`gangling`):** Gangling (adj.) means awkward, lanky, or unusually tall and thin.\n- **Q62 (`adulation`):** Adulation (n.) means strong or excessive admiration or praise; fawning flattery.\n- **Q63 (`nominal`):** Nominal (adj.) means small, virtually nothing, or much below the actual value of a thing.\n- **Q64 (`ransack`):** To ransack (v.) means to thoroughly search, to plunder, pillage.\n- **Q65 (`yearling`):** A yearling (n.) is a young animal past its first year but not yet two years old.\n- **Q66 (`enjoined`):** To enjoin (v.) means to issue an order or command; to direct or impose with authority.\n- **Q67 (`hindrance`):** Hindrance (n.) is an impediment or obstruction; a state of being hindered; a cause of being prevented or impeded.\n- **Q68 (`liquefaction`):** Liquefaction (n.) is the process of liquefying a solid or making a liquid.\n- **Q69 (`coerced`):** To coerce (v.) is to force to do through pressure, threats, or intimidation; to compel.\n- **Q70 (`nullified`):** To nullify (v.) means to make invalid or nonexistent.\n- **Q71 (`sedition`):** Sedition (n.) means resistance, insurrection; conduct directed against public order and the tranquility of the state.\n- **Q72 (`munificent`):** Munificent (adj.) means extremely generous or liberal in giving; lavish.\n- **Q73 (`zenith`):** Zenith (n.) means the highest point of any path or course.\n- **Q74 (`equivocal`):** Equivocal (adj.) means open to two or more interpretations, ambiguous and often intended to mislead; open to question, uncertain.\n- **Q75 (`honorarium`):** Honorarium (n.) is payment or reward for services for which payment is not usually required.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-03-q1",
+      "question": "As ______ beings we live each day conscious of our shortcomings and victories.",
+      "options": [
+        "sensational",
+        "sentient",
+        "sentimental",
+        "static"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sentient (adj.) means possessing the power of sense or senseperception; conscious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q51"
+    },
+    {
+      "id": "english-sc502-set-03-q2",
+      "question": "The curious crowd gathered to watch the irate customer ______ about the poor service he received in the restaurant.",
+      "options": [
+        "antiquate",
+        "trivialize",
+        "rant",
+        "placate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To rant (v.) means to speak loudly or violently.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q52"
+    },
+    {
+      "id": "english-sc502-set-03-q3",
+      "question": "The man's ______ driving resulted in a four-car pile-up on the freeway.",
+      "options": [
+        "burdensome",
+        "charismatic",
+        "exceptional",
+        "negligent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Negligent (adj.) means to habitually lack in giving proper care or attention; having a careless manner.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q53"
+    },
+    {
+      "id": "english-sc502-set-03-q4",
+      "question": "Ron didn't know the rules of rugby, but he could tell by the crowd's reaction that it was a critical ______ in the game.",
+      "options": [
+        "acclamation",
+        "conviction",
+        "juncture",
+        "enigma"
+      ],
+      "correctIndex": 2,
+      "explanation": "Juncture (n.) is a point of time, especially one that is at a critical point.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q54"
+    },
+    {
+      "id": "english-sc502-set-03-q5",
+      "question": "My ancestor who lost his life in the Revolutionary War was a ______ for American independence.",
+      "options": [
+        "knave",
+        "reactionary",
+        "compatriot",
+        "martyr"
+      ],
+      "correctIndex": 3,
+      "explanation": "A martyr (n.) is one who sacrifices something of supreme value, such as a life, for a cause or principle; a victim; one who suffers constantly.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q55"
+    },
+    {
+      "id": "english-sc502-set-03-q6",
+      "question": "The ______ sound of the radiator as it released steam became an increasingly annoying distraction.",
+      "options": [
+        "sibilant",
+        "scintillating",
+        "diverting",
+        "sinuous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sibilant (adj.) means characterized by a hissing sound.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q56"
+    },
+    {
+      "id": "english-sc502-set-03-q7",
+      "question": "It is helpful for salesmen to develop a good ______ with their customers in order to gain their trust.",
+      "options": [
+        "platitude",
+        "rapport",
+        "ire",
+        "tribute"
+      ],
+      "correctIndex": 1,
+      "explanation": "A rapport (n.) is a relationship that is useful and harmonious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q57"
+    },
+    {
+      "id": "english-sc502-set-03-q8",
+      "question": "In such a small office setting, the office manager found he had ______ responsibilities that required knowledge in a variety of different topics.",
+      "options": [
+        "heedless",
+        "complementary",
+        "mutual",
+        "manifold"
+      ],
+      "correctIndex": 3,
+      "explanation": "Manifold (adj.) means many and varied; of many kinds; multiple.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q58"
+    },
+    {
+      "id": "english-sc502-set-03-q9",
+      "question": "David's ______ entrance on stage disrupted the scene and caused the actors to flub their lines.",
+      "options": [
+        "untimely",
+        "precise",
+        "lithe",
+        "fortuitous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Untimely (adj.) means happening before the proper time.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q59"
+    },
+    {
+      "id": "english-sc502-set-03-q10",
+      "question": "The settlers found an ideal location with plenty of ______ land for farming and a mountain stream for fresh water and irrigation.",
+      "options": [
+        "candid",
+        "provincial",
+        "arable",
+        "timid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Arable (adj.) means suitable for cultivation, fit for plowing and farming productively.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q60"
+    },
+    {
+      "id": "english-sc502-set-03-q11",
+      "question": "The ______ seventh-grader towered over the other players on his basketball team.",
+      "options": [
+        "gangling",
+        "studious",
+        "mimetic",
+        "abject"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gangling (adj.) means awkward, lanky, or unusually tall and thin.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q61"
+    },
+    {
+      "id": "english-sc502-set-03-q12",
+      "question": "Carson was at first flattered by the ______ of his new colleagues, but he soon realized that their admiration rested chiefly on his connections, not his accomplishments.",
+      "options": [
+        "reprisal",
+        "adulation",
+        "bulwark",
+        "rapport"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adulation (n.) means strong or excessive admiration or praise; fawning flattery.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q62"
+    },
+    {
+      "id": "english-sc502-set-03-q13",
+      "question": "For a(n) ______ fee, it is possible to upgrade from regular gasoline to premium.",
+      "options": [
+        "nominal",
+        "judgmental",
+        "existential",
+        "bountiful"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nominal (adj.) means small, virtually nothing, or much below the actual value of a thing.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q63"
+    },
+    {
+      "id": "english-sc502-set-03-q14",
+      "question": "Searching frantically to find the hidden jewels, the thieves proceeded to ______ the entire house.",
+      "options": [
+        "justify",
+        "darken",
+        "amplify",
+        "ransack"
+      ],
+      "correctIndex": 3,
+      "explanation": "To ransack (v.) means to thoroughly search, to plunder, pillage.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q64"
+    },
+    {
+      "id": "english-sc502-set-03-q15",
+      "question": "The ______ deer stuck close to its mother when venturing out into the open field.",
+      "options": [
+        "starling",
+        "foundling",
+        "yearling",
+        "begrudging"
+      ],
+      "correctIndex": 2,
+      "explanation": "A yearling (n.) is a young animal past its first year but not yet two years old.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q65"
+    },
+    {
+      "id": "english-sc502-set-03-q16",
+      "question": "The police officer ______ the crowd to step back from the fire so that no one would get hurt.",
+      "options": [
+        "undulated",
+        "enjoined",
+        "stagnated",
+        "permeated"
+      ],
+      "correctIndex": 1,
+      "explanation": "To enjoin (v.) means to issue an order or command; to direct or impose with authority.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q66"
+    },
+    {
+      "id": "english-sc502-set-03-q17",
+      "question": "Jackson's poor typing skills were a ______ to finding employment at the nearby office complex.",
+      "options": [
+        "benefit",
+        "hindrance",
+        "partiality",
+        "temptation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hindrance (n.) is an impediment or obstruction; a state of being hindered; a cause of being prevented or impeded.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q67"
+    },
+    {
+      "id": "english-sc502-set-03-q18",
+      "question": "Through ______, the chef created a creamy sauce by combining brown sugar, butter, and cinnamon in a pan and cooking them over medium-high heat.",
+      "options": [
+        "impasse",
+        "obscurity",
+        "decadence",
+        "liquefaction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Liquefaction (n.) is the process of liquefying a solid or making a liquid.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q68"
+    },
+    {
+      "id": "english-sc502-set-03-q19",
+      "question": "The defendant claimed that he was innocent and that his confession was ______.",
+      "options": [
+        "coerced",
+        "flagrant",
+        "terse",
+        "benign"
+      ],
+      "correctIndex": 0,
+      "explanation": "To coerce (v.) is to force to do through pressure, threats, or intimidation; to compel.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q69"
+    },
+    {
+      "id": "english-sc502-set-03-q20",
+      "question": "Harvey was discouraged that his visa application was ______ due to his six convictions.",
+      "options": [
+        "lethargic",
+        "immeasurable",
+        "nullified",
+        "segregated"
+      ],
+      "correctIndex": 2,
+      "explanation": "To nullify (v.) means to make invalid or nonexistent.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q70"
+    },
+    {
+      "id": "english-sc502-set-03-q21",
+      "question": "The rebel spies were charged with ______ and put on trial.",
+      "options": [
+        "sedition",
+        "attrition",
+        "interaction",
+        "reiteration"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sedition (n.) means resistance, insurrection; conduct directed against public order and the tranquility of the state.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q71"
+    },
+    {
+      "id": "english-sc502-set-03-q22",
+      "question": "Keith was ______ in his giving to friends and charities throughout the year, not just during the holidays.",
+      "options": [
+        "munificent",
+        "portly",
+        "amphibious",
+        "guileful"
+      ],
+      "correctIndex": 0,
+      "explanation": "Munificent (adj.) means extremely generous or liberal in giving; lavish.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q72"
+    },
+    {
+      "id": "english-sc502-set-03-q23",
+      "question": "Calvin reached the ______ of his career in his early thirties when he became president and CEO of a software company.",
+      "options": [
+        "zephyr",
+        "plethora",
+        "vale",
+        "zenith"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zenith (n.) means the highest point of any path or course.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q73"
+    },
+    {
+      "id": "english-sc502-set-03-q24",
+      "question": "Although I'd asked a simple \"yes\" or \"no\" question, Irfan's reply was ______, and I didn't know how to interpret it.",
+      "options": [
+        "prodigal",
+        "irate",
+        "equivocal",
+        "voracious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equivocal (adj.) means open to two or more interpretations, ambiguous and often intended to mislead; open to question, uncertain.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q74"
+    },
+    {
+      "id": "english-sc502-set-03-q25",
+      "question": "The high-profile company CEO was given an ______ for speaking at the monthly meeting of the area business leaders' society.",
+      "options": [
+        "expiation",
+        "honorarium",
+        "inoculation",
+        "interpretation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Honorarium (n.) is payment or reward for services for which payment is not usually required.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 03",
+      "sourceTag": "501 Sentence Completion • Set 03 Q75"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-03-fc1",
+      "front": "sentient",
+      "back": "Sentient (adj.) means possessing the power of sense or senseperception; conscious.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc2",
+      "front": "rant",
+      "back": "To rant (v.) means to speak loudly or violently.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc3",
+      "front": "negligent",
+      "back": "Negligent (adj.) means to habitually lack in giving proper care or attention; having a careless manner.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc4",
+      "front": "juncture",
+      "back": "Juncture (n.) is a point of time, especially one that is at a critical point.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc5",
+      "front": "martyr",
+      "back": "A martyr (n.) is one who sacrifices something of supreme value, such as a life, for a cause or principle; a victim; one who suffers constantly.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc6",
+      "front": "sibilant",
+      "back": "Sibilant (adj.) means characterized by a hissing sound.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc7",
+      "front": "rapport",
+      "back": "A rapport (n.) is a relationship that is useful and harmonious.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc8",
+      "front": "manifold",
+      "back": "Manifold (adj.) means many and varied; of many kinds; multiple.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc9",
+      "front": "untimely",
+      "back": "Untimely (adj.) means happening before the proper time.",
+      "tag": "Sentence Completion Set 03"
+    },
+    {
+      "id": "english-sc502-set-03-fc10",
+      "front": "arable",
+      "back": "Arable (adj.) means suitable for cultivation, fit for plowing and farming productively.",
+      "tag": "Sentence Completion Set 03"
+    }
+  ]
+}

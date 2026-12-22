@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-08",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 08: Questions 176–200 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 08 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 08",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 08: Sentence Completion Vocabulary & Notes (Q176–Q200)\n\n- **Q176 (`vindictive`):** Vindictive (adj.) means revengeful, hateful.\n- **Q177 (`cache`):** A cache (n.) is a hiding place for storing or concealing provisions or valuables; a secret store of valuables or money, a stash.\n- **Q178 (`reluctant`):** Reluctant (adj.) means unwilling to do what one is being called to do.\n- **Q179 (`egocentric`):** Egocentric (adj.) means caring only about or interested only in oneself or one's needs.\n- **Q180 (`undermine`):** To undermine (v.) means to subvert in an underhanded way.\n- **Q181 (`plagiarize`):** To plagiarize (v.) is to steal thoughts or words in literary composition.\n- **Q182 (`wizened`):** Wizened (adj.) means withered or dry, especially with age.\n- **Q183 (`jeopardized`):** Jeopardize (v.) means to put in jeopardy or at risk; a hazard or danger.\n- **Q184 (`reminiscent`):** Reminiscent (adj.) means calling to mind or remembering.\n- **Q185 (`lexicon`):** Lexicon (n.) is the vocabulary used in a language, profession, class, or subject.\n- **Q186 (`liability`):** Liability (n.) is a debt or obligation; something for which one is liable.\n- **Q187 (`moratorium`):** Moratorium (n.) is a temporary suspension or postponement of a planned activity.\n- **Q188 (`congenial`):** Congenial (adj.) means having a friendly or pleasant disposition, sociable; having similar tastes, habits, or temperament; suitable to one's needs or nature.\n- **Q189 (`ungainly`):** Ungainly (adj.) means clumsy or awkward.\n- **Q190 (`plausible`):** Plausible (adj.) means apparently worthy of belief or praise.\n- **Q191 (`wile`):** Wile (n.) means an act or a means of cunning deception.\n- **Q192 (`infallible`):** Infallible (adj.) means not fallible; completely trustworthy; certain.\n- **Q193 (`levity`):** Levity (n.) is an inappropriate lack of seriousness or lightness of manner; frivolity.\n- **Q194 (`motif`):** Motif (n.) is a recurrent theme or form in an artistic or literary work.\n- **Q195 (`consonant`):** Consonant (adj.) means in agreement or accord, harmonious; having similar sounds.\n- **Q196 (`fastidious`):** Fastidious (adj.) means paying careful attention to detail, meticulous; difficult to please, exacting; extremely sensitive, squeamish, especially in regard to matters of cleanliness or propriety.\n- **Q197 (`remiss`):** Remiss (adj.) means careless in performing duties.\n- **Q198 (`ubiquitous`):** Ubiquitous (adj.) means being present everywhere.\n- **Q199 (`prevalent`):** Prevalent (adj.) means widespread or widely accepted; predominant or extensive.\n- **Q200 (`zephyrs`):** A zephyr is a soft, gentle breeze; a breeze that blows from the west.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-08-q1",
+      "question": "A(n) ______ spirit only causes more stress and strife; it is better to forgive and forget.",
+      "options": [
+        "apathetic",
+        "restorative",
+        "flaccid",
+        "vindictive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vindictive (adj.) means revengeful, hateful.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q176"
+    },
+    {
+      "id": "english-sc502-set-08-q2",
+      "question": "When we were renovating the old house, we found a(n) ______ of $10 and $20 bills hidden inside the old laundry chute.",
+      "options": [
+        "odyssey",
+        "matrix",
+        "lament",
+        "cache"
+      ],
+      "correctIndex": 3,
+      "explanation": "A cache (n.) is a hiding place for storing or concealing provisions or valuables; a secret store of valuables or money, a stash.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q177"
+    },
+    {
+      "id": "english-sc502-set-08-q3",
+      "question": "Even though the pilot promised it was safe, Neil was ______ to fly during a snowstorm.",
+      "options": [
+        "habitual",
+        "overzealous",
+        "pavid",
+        "reluctant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reluctant (adj.) means unwilling to do what one is being called to do.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q178"
+    },
+    {
+      "id": "english-sc502-set-08-q4",
+      "question": "Ron has few friends because he is ______ and cares only about himself.",
+      "options": [
+        "mundane",
+        "intrepid",
+        "garrulous",
+        "egocentric"
+      ],
+      "correctIndex": 3,
+      "explanation": "Egocentric (adj.) means caring only about or interested only in oneself or one's needs.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q179"
+    },
+    {
+      "id": "english-sc502-set-08-q5",
+      "question": "The workers attempted to ______ the supervisor's authority by negotiating terms with the clients themselves.",
+      "options": [
+        "contradict",
+        "instigate",
+        "resonate",
+        "undermine"
+      ],
+      "correctIndex": 3,
+      "explanation": "To undermine (v.) means to subvert in an underhanded way.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q180"
+    },
+    {
+      "id": "english-sc502-set-08-q6",
+      "question": "The student failed his research paper because he chose to ______ material from a another author's work.",
+      "options": [
+        "authorize",
+        "stimulate",
+        "overrule",
+        "plagiarize"
+      ],
+      "correctIndex": 3,
+      "explanation": "To plagiarize (v.) is to steal thoughts or words in literary composition.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q181"
+    },
+    {
+      "id": "english-sc502-set-08-q7",
+      "question": "The ______ old cowboy had a complexion that spoke of many years in the desert sun, rounding up wild horses.",
+      "options": [
+        "secular",
+        "suave",
+        "turgid",
+        "wizened"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wizened (adj.) means withered or dry, especially with age.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q182"
+    },
+    {
+      "id": "english-sc502-set-08-q8",
+      "question": "The swimmer's back injury ______ his prospects for a gold medal at the world championship competition.",
+      "options": [
+        "compelled",
+        "advanced",
+        "jeopardized",
+        "maintained"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jeopardize (v.) means to put in jeopardy or at risk; a hazard or danger.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q183"
+    },
+    {
+      "id": "english-sc502-set-08-q9",
+      "question": "As Ramiro strolled through his old neighborhood, he noticed sounds and smells that were ______ of his childhood.",
+      "options": [
+        "belligerent",
+        "malleable",
+        "reminiscent",
+        "recondite"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reminiscent (adj.) means calling to mind or remembering.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q184"
+    },
+    {
+      "id": "english-sc502-set-08-q10",
+      "question": "Lynette had to learn the ______ of the insurance profession before she felt comfortable describing products to her clients.",
+      "options": [
+        "lexicon",
+        "classicism",
+        "juncture",
+        "cessation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lexicon (n.) is the vocabulary used in a language, profession, class, or subject.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q185"
+    },
+    {
+      "id": "english-sc502-set-08-q11",
+      "question": "Marta had to pay off her ______ to the credit card company before she could get a mortgage.",
+      "options": [
+        "stipend",
+        "liability",
+        "remuneration",
+        "concession"
+      ],
+      "correctIndex": 1,
+      "explanation": "Liability (n.) is a debt or obligation; something for which one is liable.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q186"
+    },
+    {
+      "id": "english-sc502-set-08-q12",
+      "question": "The local high school issued a ______ on field trips until the bus was repaired; then traveling could begin again.",
+      "options": [
+        "indispensability",
+        "divergence",
+        "moratorium",
+        "subjection"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moratorium (n.) is a temporary suspension or postponement of a planned activity.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q187"
+    },
+    {
+      "id": "english-sc502-set-08-q13",
+      "question": "With Justine's ______ nature and passion for art, she would make an excellent tour guide for the museum.",
+      "options": [
+        "volatile",
+        "congenial",
+        "servile",
+        "fledgling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Congenial (adj.) means having a friendly or pleasant disposition, sociable; having similar tastes, habits, or temperament; suitable to one's needs or nature.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q188"
+    },
+    {
+      "id": "english-sc502-set-08-q14",
+      "question": "Patrice was a(n) ______ girl when she was teenager—long-limbed and constantly tripping over her own feet.",
+      "options": [
+        "blithe",
+        "resolute",
+        "ungainly",
+        "preternatural"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ungainly (adj.) means clumsy or awkward.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q189"
+    },
+    {
+      "id": "english-sc502-set-08-q15",
+      "question": "The employee's claim of being out with the flu did not seem very ______ because he returned from sick leave with a deep tan.",
+      "options": [
+        "inattentive",
+        "inarticulate",
+        "tactful",
+        "plausible"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plausible (adj.) means apparently worthy of belief or praise.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q190"
+    },
+    {
+      "id": "english-sc502-set-08-q16",
+      "question": "The con man used his ______ to convince the elderly woman to sign over her life savings to him.",
+      "options": [
+        "estuary",
+        "melee",
+        "flagrancy",
+        "wile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wile (n.) means an act or a means of cunning deception.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q191"
+    },
+    {
+      "id": "english-sc502-set-08-q17",
+      "question": "Mike proved to be ______ throw after throw, hitting the carnival dart game's bull's eye every time.",
+      "options": [
+        "sedentary",
+        "temporal",
+        "mediocre",
+        "infallible"
+      ],
+      "correctIndex": 3,
+      "explanation": "Infallible (adj.) means not fallible; completely trustworthy; certain.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q192"
+    },
+    {
+      "id": "english-sc502-set-08-q18",
+      "question": "Patrick, who was always joking, added ______ to the formal dinner, which his sedate employer did not appreciate.",
+      "options": [
+        "contemplation",
+        "ordinance",
+        "tutelage",
+        "levity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Levity (n.) is an inappropriate lack of seriousness or lightness of manner; frivolity.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q193"
+    },
+    {
+      "id": "english-sc502-set-08-q19",
+      "question": "Sunlight shining through a window was an obvious ______ in the nearly every one of the artist's works.",
+      "options": [
+        "disjunction",
+        "hindrance",
+        "repugnance",
+        "motif"
+      ],
+      "correctIndex": 3,
+      "explanation": "Motif (n.) is a recurrent theme or form in an artistic or literary work.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q194"
+    },
+    {
+      "id": "english-sc502-set-08-q20",
+      "question": "I like listening to Wesley go on about politics and social issues; his opinions are ______ with my own beliefs.",
+      "options": [
+        "latent",
+        "explicit",
+        "consonant",
+        "ensconced"
+      ],
+      "correctIndex": 2,
+      "explanation": "Consonant (adj.) means in agreement or accord, harmonious; having similar sounds.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q195"
+    },
+    {
+      "id": "english-sc502-set-08-q21",
+      "question": "Most people will find the film silly and childish in its humor; the most ______ viewers will find it downright crass and offensive.",
+      "options": [
+        "servile",
+        "petulant",
+        "fastidious",
+        "arcane"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fastidious (adj.) means paying careful attention to detail, meticulous; difficult to please, exacting; extremely sensitive, squeamish, especially in regard to matters of cleanliness or propriety.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q196"
+    },
+    {
+      "id": "english-sc502-set-08-q22",
+      "question": "Even though he wanted to win the game, the coach felt that he would be ______ if he let the injured quarterback continue to play.",
+      "options": [
+        "contentious",
+        "remiss",
+        "erudite",
+        "stringent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remiss (adj.) means careless in performing duties.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q197"
+    },
+    {
+      "id": "english-sc502-set-08-q23",
+      "question": "The goal of any company is to have its product name become ______—constantly at the forefront of the consumer's mind.",
+      "options": [
+        "garrulous",
+        "unctuous",
+        "tremulous",
+        "ubiquitous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ubiquitous (adj.) means being present everywhere.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q198"
+    },
+    {
+      "id": "english-sc502-set-08-q24",
+      "question": "During the holiday season, the ______ theme is \"Peace on Earth, Goodwill Toward All.\"",
+      "options": [
+        "mitigated",
+        "arrogant",
+        "controversial",
+        "prevalent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prevalent (adj.) means widespread or widely accepted; predominant or extensive.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q199"
+    },
+    {
+      "id": "english-sc502-set-08-q25",
+      "question": "Our cottage by the sea offers many days of relaxation with warm sunshine and soothing ______.",
+      "options": [
+        "zephyrs",
+        "dervishes",
+        "stanchions",
+        "ebbs"
+      ],
+      "correctIndex": 0,
+      "explanation": "A zephyr is a soft, gentle breeze; a breeze that blows from the west.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 08",
+      "sourceTag": "501 Sentence Completion • Set 08 Q200"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-08-fc1",
+      "front": "vindictive",
+      "back": "Vindictive (adj.) means revengeful, hateful.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc2",
+      "front": "cache",
+      "back": "A cache (n.) is a hiding place for storing or concealing provisions or valuables; a secret store of valuables or money, a stash.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc3",
+      "front": "reluctant",
+      "back": "Reluctant (adj.) means unwilling to do what one is being called to do.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc4",
+      "front": "egocentric",
+      "back": "Egocentric (adj.) means caring only about or interested only in oneself or one's needs.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc5",
+      "front": "undermine",
+      "back": "To undermine (v.) means to subvert in an underhanded way.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc6",
+      "front": "plagiarize",
+      "back": "To plagiarize (v.) is to steal thoughts or words in literary composition.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc7",
+      "front": "wizened",
+      "back": "Wizened (adj.) means withered or dry, especially with age.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc8",
+      "front": "jeopardized",
+      "back": "Jeopardize (v.) means to put in jeopardy or at risk; a hazard or danger.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc9",
+      "front": "reminiscent",
+      "back": "Reminiscent (adj.) means calling to mind or remembering.",
+      "tag": "Sentence Completion Set 08"
+    },
+    {
+      "id": "english-sc502-set-08-fc10",
+      "front": "lexicon",
+      "back": "Lexicon (n.) is the vocabulary used in a language, profession, class, or subject.",
+      "tag": "Sentence Completion Set 08"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-12",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 12: Questions 276–300 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 12 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 12",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 12: Sentence Completion Vocabulary & Notes (Q276–Q300)\n\n- **Q276 (`vulnerable`):** Vulnerable (adj.) means assailable; capable of receiving injuries; open to attack.\n- **Q277 (`subservient`):** Subservient (adj.) means following another's requests in a servantlike manner far below that which is called for.\n- **Q278 (`obtuse`):** Obtuse (adj.) means lacking quickness of perception or intellect.\n- **Q279 (`obstinate`):** Obstinate (adj.) means stubborn.\n- **Q280 (`indemnity`):** Indemnity (n.) is protection from loss or damage; immunity from punishment; compensation for loss or damage.\n- **Q281 (`esoteric`):** Esoteric (adj.) means designed for, confined to, or understandable only by a restricted number of people, an enlightened inner circle.\n- **Q282 (`circumscribe`):** To circumscribe (v.) is to draw a line around, encircle; to restrict or confine; to determine the limits of, define.\n- **Q283 (`quake`):** To quake (v.) means to shiver or tremble, as from fear or cold; to shake or vibrate violently.\n- **Q284 (`stupor`):** Stupor (n.) means profound lethargy, such as one might experience after being very ill.\n- **Q285 (`omit`):** To omit (v.) is to leave out; to neglect, disregard.\n- **Q286 (`waif`):** A waif (n.) is a stray; a homeless, neglected wanderer, especially a homeless child.\n- **Q287 (`irreparable`):** Irreparable (adj.) means not capable of being remedied or corrected; not reparable.\n- **Q288 (`foibles`):** A foible (n.) is a minor weakness or character flaw; a distinctive behavior or attribute peculiar to an individual.\n- **Q289 (`circumvent`):** To circumvent (v.) is to go around, bypass; to get around or avoid through cleverness or artful maneuvering; to surround, enclose, entrap.\n- **Q290 (`ramification`):** A ramification (n.) is a consequence for an action.\n- **Q291 (`superfluous`):** Superfluous (adj.) means extra; more than is needed, unnecessary.\n- **Q292 (`onerous`):** Onerous (adj.) is burdensome or troublesome.\n- **Q293 (`winsome`):** Winsome (adj.) means attractive.\n- **Q294 (`infuses`):** To infuse (v.) is to instill or cause to penetrate; to inspire.\n- **Q295 (`inexpedient`):** Inexpedient (adj.) means not expedient; not suitable or fit for the purpose; not tending to promote a proposed object.\n- **Q296 (`expedite`):** To expedite (v.) means to speed up the progress of, accelerate; to process or execute quickly and efficiently.\n- **Q297 (`concomitant`):** Concomitant (adj.) means occurring or existing concurrently; accompanying, attendant.\n- **Q298 (`purported`):** To purport (v.) means to give false appearance of being.\n- **Q299 (`Supine`):** Supine (adj.) means lying on the back.\n- **Q300 (`parlous`):** Parlous (adj.) means dangerous, risky, or extreme.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-12-q1",
+      "question": "Claude felt particularly ______ as he carried the large satchel filled with cash through the dark streets to the bank.",
+      "options": [
+        "inclusive",
+        "vulnerable",
+        "reclusive",
+        "unwieldy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vulnerable (adj.) means assailable; capable of receiving injuries; open to attack.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q276"
+    },
+    {
+      "id": "english-sc502-set-12-q2",
+      "question": "Niall's ______ attitude toward the boss is embarrassing; he does nearly everything for him except scratch his nose!",
+      "options": [
+        "subservient",
+        "subversive",
+        "subtle",
+        "sundry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subservient (adj.) means following another's requests in a servantlike manner far below that which is called for.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q277"
+    },
+    {
+      "id": "english-sc502-set-12-q3",
+      "question": "Although she was a successful professional, Debra's inability to accurately complete her taxes made her feel a bit ______.",
+      "options": [
+        "endowed",
+        "rapturous",
+        "ravenous",
+        "obtuse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obtuse (adj.) means lacking quickness of perception or intellect.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q278"
+    },
+    {
+      "id": "english-sc502-set-12-q4",
+      "question": "Jeremy didn't want to appear ______, but his brothers simply could not convince him to change his mind.",
+      "options": [
+        "pitiful",
+        "scrupulous",
+        "harmonious",
+        "obstinate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obstinate (adj.) means stubborn.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q279"
+    },
+    {
+      "id": "english-sc502-set-12-q5",
+      "question": "Buying homeowner's insurance is a wise decision because it provides ______ if your house should be damaged in a fire.",
+      "options": [
+        "chastisement",
+        "indemnity",
+        "clarification",
+        "resolution"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indemnity (n.) is protection from loss or damage; immunity from punishment; compensation for loss or damage.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q280"
+    },
+    {
+      "id": "english-sc502-set-12-q6",
+      "question": "Although it was supposed to be written for the general public, the report was so ______ that only those with inside knowledge of government workings could understand it.",
+      "options": [
+        "indigenous",
+        "ebullient",
+        "truculent",
+        "esoteric"
+      ],
+      "correctIndex": 3,
+      "explanation": "Esoteric (adj.) means designed for, confined to, or understandable only by a restricted number of people, an enlightened inner circle.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q281"
+    },
+    {
+      "id": "english-sc502-set-12-q7",
+      "question": "Todd set up a rope to ______ the part of the exhibit that was offlimits.",
+      "options": [
+        "circumscribe",
+        "laud",
+        "efface",
+        "undulate"
+      ],
+      "correctIndex": 0,
+      "explanation": "To circumscribe (v.) is to draw a line around, encircle; to restrict or confine; to determine the limits of, define.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q282"
+    },
+    {
+      "id": "english-sc502-set-12-q8",
+      "question": "The loud clap of thunder caused the little dog to ______ all over.",
+      "options": [
+        "slather",
+        "quake",
+        "enunciate",
+        "binge"
+      ],
+      "correctIndex": 1,
+      "explanation": "To quake (v.) means to shiver or tremble, as from fear or cold; to shake or vibrate violently.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q283"
+    },
+    {
+      "id": "english-sc502-set-12-q9",
+      "question": "Francois fell into a groggy ______ after having suffered a high fever for several days.",
+      "options": [
+        "profundity",
+        "sluggard",
+        "verve",
+        "stupor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Stupor (n.) means profound lethargy, such as one might experience after being very ill.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q284"
+    },
+    {
+      "id": "english-sc502-set-12-q10",
+      "question": "Blaine had a tendency to ______ certain details of his evenings out when he didn't want his parents to know where he had been.",
+      "options": [
+        "excel",
+        "oscillate",
+        "corroborate",
+        "omit"
+      ],
+      "correctIndex": 3,
+      "explanation": "To omit (v.) is to leave out; to neglect, disregard.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q285"
+    },
+    {
+      "id": "english-sc502-set-12-q11",
+      "question": "We took pity on the young ______ and brought him to a shelter where he could find food and warmth.",
+      "options": [
+        "waif",
+        "perfidy",
+        "ionic",
+        "plaintiff"
+      ],
+      "correctIndex": 0,
+      "explanation": "A waif (n.) is a stray; a homeless, neglected wanderer, especially a homeless child.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q286"
+    },
+    {
+      "id": "english-sc502-set-12-q12",
+      "question": "The fire caused ______ damage to the warehouse, which forced the owner to demolish the building.",
+      "options": [
+        "sanctified",
+        "equitable",
+        "preliminary",
+        "irreparable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Irreparable (adj.) means not capable of being remedied or corrected; not reparable.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q287"
+    },
+    {
+      "id": "english-sc502-set-12-q13",
+      "question": "When people are in love, they may find their beloved's ______— often annoying to or disparaged by others—to be charming and endearing.",
+      "options": [
+        "foibles",
+        "mendacity",
+        "ennui",
+        "aplomb"
+      ],
+      "correctIndex": 0,
+      "explanation": "A foible (n.) is a minor weakness or character flaw; a distinctive behavior or attribute peculiar to an individual.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q288"
+    },
+    {
+      "id": "english-sc502-set-12-q14",
+      "question": "Terreh was able to ______ the traffic jam by taking a series of oneway streets that led to the bridge.",
+      "options": [
+        "staunch",
+        "diffuse",
+        "corroborate",
+        "circumvent"
+      ],
+      "correctIndex": 3,
+      "explanation": "To circumvent (v.) is to go around, bypass; to get around or avoid through cleverness or artful maneuvering; to surround, enclose, entrap.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q289"
+    },
+    {
+      "id": "english-sc502-set-12-q15",
+      "question": "The risk of cheating on the test was not worth the possible ______ of failing the class.",
+      "options": [
+        "specification",
+        "gratification",
+        "ramification",
+        "narcissism"
+      ],
+      "correctIndex": 2,
+      "explanation": "A ramification (n.) is a consequence for an action.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q290"
+    },
+    {
+      "id": "english-sc502-set-12-q16",
+      "question": "We found that the gallons of water we had brought on our hike were ______, and we had to carry the extra bottles home.",
+      "options": [
+        "superannuated",
+        "extraordinary",
+        "derivative",
+        "superfluous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Superfluous (adj.) means extra; more than is needed, unnecessary.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q291"
+    },
+    {
+      "id": "english-sc502-set-12-q17",
+      "question": "Moving all the heavy cinder blocks by hand from the driveway to the backyard seemed like a(n) ______ task.",
+      "options": [
+        "precipitous",
+        "poignant",
+        "onerous",
+        "salient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Onerous (adj.) is burdensome or troublesome.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q292"
+    },
+    {
+      "id": "english-sc502-set-12-q18",
+      "question": "Claudia's ______ face gave no clue to her hard, cold heart.",
+      "options": [
+        "winsome",
+        "gruesome",
+        "fatuous",
+        "ironic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Winsome (adj.) means attractive.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q293"
+    },
+    {
+      "id": "english-sc502-set-12-q19",
+      "question": "Keeping hot peppers in the olive oil ______ it with a spicy kick.",
+      "options": [
+        "contemplates",
+        "stigmatizes",
+        "scrutinizes",
+        "infuses"
+      ],
+      "correctIndex": 3,
+      "explanation": "To infuse (v.) is to instill or cause to penetrate; to inspire.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q294"
+    },
+    {
+      "id": "english-sc502-set-12-q20",
+      "question": "She realized mortgage rates had declined and decided it was ______ to continue paying rent when she could now afford a monthly payment for her own home.",
+      "options": [
+        "referable",
+        "relative",
+        "subsequent",
+        "inexpedient"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inexpedient (adj.) means not expedient; not suitable or fit for the purpose; not tending to promote a proposed object.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q295"
+    },
+    {
+      "id": "english-sc502-set-12-q21",
+      "question": "The deadline has been moved to this Friday, so we must ______ our efforts and complete the project earlier than we had planned.",
+      "options": [
+        "wane",
+        "ruminate",
+        "burnish",
+        "expedite"
+      ],
+      "correctIndex": 3,
+      "explanation": "To expedite (v.) means to speed up the progress of, accelerate; to process or execute quickly and efficiently.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q296"
+    },
+    {
+      "id": "english-sc502-set-12-q22",
+      "question": "As the city grew and stretched its borders, it began to feel the ______ problems of urban sprawl and overpopulation.",
+      "options": [
+        "improvident",
+        "mendacious",
+        "ersatz",
+        "concomitant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Concomitant (adj.) means occurring or existing concurrently; accompanying, attendant.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q297"
+    },
+    {
+      "id": "english-sc502-set-12-q23",
+      "question": "Terrance, a dentist, ______ to be with the media, so he could see the concert for free.",
+      "options": [
+        "facilitated",
+        "conjugated",
+        "purported",
+        "tended"
+      ],
+      "correctIndex": 2,
+      "explanation": "To purport (v.) means to give false appearance of being.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q298"
+    },
+    {
+      "id": "english-sc502-set-12-q24",
+      "question": "______ on a lounge chair by the pool was the very tan owner of the estate, relaxing in the midday sunshine.",
+      "options": [
+        "Trident",
+        "Renegade",
+        "Fraught",
+        "Supine"
+      ],
+      "correctIndex": 3,
+      "explanation": "Supine (adj.) means lying on the back.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q299"
+    },
+    {
+      "id": "english-sc502-set-12-q25",
+      "question": "Observing his sister's ______ behavior of riding without a helmet, Jorge ran to get his mother.",
+      "options": [
+        "contemptuous",
+        "contented",
+        "fictitious",
+        "parlous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parlous (adj.) means dangerous, risky, or extreme.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 12",
+      "sourceTag": "501 Sentence Completion • Set 12 Q300"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-12-fc1",
+      "front": "vulnerable",
+      "back": "Vulnerable (adj.) means assailable; capable of receiving injuries; open to attack.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc2",
+      "front": "subservient",
+      "back": "Subservient (adj.) means following another's requests in a servantlike manner far below that which is called for.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc3",
+      "front": "obtuse",
+      "back": "Obtuse (adj.) means lacking quickness of perception or intellect.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc4",
+      "front": "obstinate",
+      "back": "Obstinate (adj.) means stubborn.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc5",
+      "front": "indemnity",
+      "back": "Indemnity (n.) is protection from loss or damage; immunity from punishment; compensation for loss or damage.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc6",
+      "front": "esoteric",
+      "back": "Esoteric (adj.) means designed for, confined to, or understandable only by a restricted number of people, an enlightened inner circle.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc7",
+      "front": "circumscribe",
+      "back": "To circumscribe (v.) is to draw a line around, encircle; to restrict or confine; to determine the limits of, define.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc8",
+      "front": "quake",
+      "back": "To quake (v.) means to shiver or tremble, as from fear or cold; to shake or vibrate violently.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc9",
+      "front": "stupor",
+      "back": "Stupor (n.) means profound lethargy, such as one might experience after being very ill.",
+      "tag": "Sentence Completion Set 12"
+    },
+    {
+      "id": "english-sc502-set-12-fc10",
+      "front": "omit",
+      "back": "To omit (v.) is to leave out; to neglect, disregard.",
+      "tag": "Sentence Completion Set 12"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-05",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 05: Questions 101–125 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 05 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 05",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 05: Sentence Completion Vocabulary & Notes (Q101–Q125)\n\n- **Q101 (`maxim`):** Maxim (n.) is an established principle or a general truth, often a condensed version of a practical truth.\n- **Q102 (`anathema`):** An anathema (n.) is one who is detested or shunned; one who is cursed or damned; a curse or vehement denunciation; a formal ban, curse, or excommunication.\n- **Q103 (`pinnacle`):** A pinnacle (n.) is the highest level or degree available.\n- **Q104 (`finesse`):** Finesse (n.) is the subtle, skillful handling of a situation, diplomacy, tact; refined or delicate performance or execution.\n- **Q105 (`tirade`):** A tirade (n.) is a long and blusterous speech given especially when the speaker is denouncing someone or something.\n- **Q106 (`predominant`):** Predominant (adj.) means most dominant, common, or frequent; to have surpassing power, influence, or authority.\n- **Q107 (`gesticulate`):** To gesticulate (v.) means to use gestures or make motions; express through motion, especially while speaking.\n- **Q108 (`tiresome`):** Tiresome (adj.) means causing to be weary.\n- **Q109 (`libel`):** Libel (n.) is defamatory writing; misrepresentative publication (writing, pictures, signs) that damages a person's reputation.\n- **Q110 (`misnomer`):** Misnomer (n.) is a misnaming of a person or place; a wrong or unsuitable name.\n- **Q111 (`affinity`):** An affinity (n.) is a natural attraction or liking; a feeling of kinship, connection or closeness, similarity; relationship by marriage.\n- **Q112 (`revel`):** To revel (v.) is to take great pleasure or delight.\n- **Q113 (`extols`):** To extol (v.) means to praise highly, exalt, glorify.\n- **Q114 (`preposterous`):** Preposterous (adj.) means contrary to common sense or utterly absurd.\n- **Q115 (`glean`):** To glean (v.) means to gather or collect slowly; to learn or discover bit by bit.\n- **Q116 (`ligature`):** A ligature (n.) is something that ties or binds up, such as a bandage, wire, or cord.\n- **Q117 (`virile`):** Virile (adj.) means having masculine strength; vigorous or energetic.\n- **Q118 (`modicum`):** Modicum (n.) is a small or token amount.\n- **Q119 (`arbiter`):** An arbiter (n.) is one selected or appointed to judge or decide a disputed issue, an arbitrator; someone with the power to settle matters at will.\n- **Q120 (`lurid`):** Lurid (adj.) means glaringly sensational or vivid; shocking.\n- **Q121 (`nonplussed`):** Nonplussed (adj.) means greatly perplexed, filled with bewilderment.\n- **Q122 (`facile`):** Facile (adj.) means arrived at or achieved with little difficulty or effort, thus lacking depth, superficial; performing or speaking effectively with effortless ease and fluency, adroit, eloquent.\n- **Q123 (`transpired`):** To transpire (v.) means to come to pass, to occur.\n- **Q124 (`prerogative`):** Prerogative (n.) means an exclusive or special right or privilege.\n- **Q125 (`glowered`):** To glower (v.) means to stare angrily or sullenly, to look intently with anger or dislike.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-05-q1",
+      "question": "Amie agrees with the ______ that the grass is always greener on the other side of the fence.",
+      "options": [
+        "perpetuity",
+        "penchant",
+        "maxim",
+        "conformation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Maxim (n.) is an established principle or a general truth, often a condensed version of a practical truth.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q101"
+    },
+    {
+      "id": "english-sc502-set-05-q2",
+      "question": "Victor Frankenstein's creature was a(n) ______, detested by everyone he met.",
+      "options": [
+        "itinerant",
+        "anathema",
+        "cosmopolitan",
+        "mercenary"
+      ],
+      "correctIndex": 1,
+      "explanation": "An anathema (n.) is one who is detested or shunned; one who is cursed or damned; a curse or vehement denunciation; a formal ban, curse, or excommunication.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q102"
+    },
+    {
+      "id": "english-sc502-set-05-q3",
+      "question": "Jack Nicholson was at the ______ of his career when he received the Oscar for Best Actor.",
+      "options": [
+        "detriment",
+        "pinnacle",
+        "oligarchy",
+        "rogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "A pinnacle (n.) is the highest level or degree available.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q103"
+    },
+    {
+      "id": "english-sc502-set-05-q4",
+      "question": "Ariana was outstanding as the moderator; she handled the intensely heated debate with great ______, diplomatically and tactfully keeping the conversation fair and on track.",
+      "options": [
+        "finesse",
+        "pretentiousness",
+        "prowess",
+        "succor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finesse (n.) is the subtle, skillful handling of a situation, diplomacy, tact; refined or delicate performance or execution.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q104"
+    },
+    {
+      "id": "english-sc502-set-05-q5",
+      "question": "The class endured a loud and lengthy ______ by the teacher on the subject of submitting written work on time.",
+      "options": [
+        "guile",
+        "polemic",
+        "bravado",
+        "tirade"
+      ],
+      "correctIndex": 3,
+      "explanation": "A tirade (n.) is a long and blusterous speech given especially when the speaker is denouncing someone or something.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q105"
+    },
+    {
+      "id": "english-sc502-set-05-q6",
+      "question": "Lauren's ______ features, what you first noticed about her, were her stunning black hair and large, dark eyes.",
+      "options": [
+        "savvy",
+        "affluent",
+        "predominant",
+        "universal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Predominant (adj.) means most dominant, common, or frequent; to have surpassing power, influence, or authority.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q106"
+    },
+    {
+      "id": "english-sc502-set-05-q7",
+      "question": "Whenever Tom and I would argue he would ______ with his hands and body to accentuate his point.",
+      "options": [
+        "interject",
+        "infuse",
+        "gesticulate",
+        "conjure"
+      ],
+      "correctIndex": 2,
+      "explanation": "To gesticulate (v.) means to use gestures or make motions; express through motion, especially while speaking.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q107"
+    },
+    {
+      "id": "english-sc502-set-05-q8",
+      "question": "Must we be subjected to your ______ complaints all day long?",
+      "options": [
+        "tiresome",
+        "fearsome",
+        "awesome",
+        "gleesome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tiresome (adj.) means causing to be weary.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q108"
+    },
+    {
+      "id": "english-sc502-set-05-q9",
+      "question": "The new political candidate refused to print ______ about her aggressive opponent, but that did not stop him from printing lies about her.",
+      "options": [
+        "dispensation",
+        "assignation",
+        "rendition",
+        "libel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Libel (n.) is defamatory writing; misrepresentative publication (writing, pictures, signs) that damages a person's reputation.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q109"
+    },
+    {
+      "id": "english-sc502-set-05-q10",
+      "question": "Awkwardly tall and prone to tripping over her own feet, Grace felt her name was truly a ______.",
+      "options": [
+        "misnomer",
+        "preoccupation",
+        "universality",
+        "garrulity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Misnomer (n.) is a misnaming of a person or place; a wrong or unsuitable name.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q110"
+    },
+    {
+      "id": "english-sc502-set-05-q11",
+      "question": "Although the villagers' lives were profoundly different from her own, Jing-Mae felt a deep ______ for the people when she served in the Peace Corps.",
+      "options": [
+        "reparation",
+        "affinity",
+        "injunction",
+        "exigency"
+      ],
+      "correctIndex": 1,
+      "explanation": "An affinity (n.) is a natural attraction or liking; a feeling of kinship, connection or closeness, similarity; relationship by marriage.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q111"
+    },
+    {
+      "id": "english-sc502-set-05-q12",
+      "question": "Sometimes late at night Sharon would gaze joyfully at her children as they slept and ______ in their innocence.",
+      "options": [
+        "sneer",
+        "ostracize",
+        "revel",
+        "repudiate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To revel (v.) is to take great pleasure or delight.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q112"
+    },
+    {
+      "id": "english-sc502-set-05-q13",
+      "question": "In the famous balcony scene, Romeo ______ Juliet's beauty in one of the most romantic soliloquies ever written.",
+      "options": [
+        "sanctions",
+        "extols",
+        "peruses",
+        "beguiles"
+      ],
+      "correctIndex": 1,
+      "explanation": "To extol (v.) means to praise highly, exalt, glorify.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q113"
+    },
+    {
+      "id": "english-sc502-set-05-q14",
+      "question": "It was ______ to think that it could possibly snow in the middle of the desert.",
+      "options": [
+        "advantageous",
+        "philosophical",
+        "eroding",
+        "preposterous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Preposterous (adj.) means contrary to common sense or utterly absurd.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q114"
+    },
+    {
+      "id": "english-sc502-set-05-q15",
+      "question": "Every evening at the restaurant, the reporter would eavesdrop on the Mayor's conversations in order to ______ any information that could make headlines.",
+      "options": [
+        "ignore",
+        "glean",
+        "extol",
+        "extend"
+      ],
+      "correctIndex": 1,
+      "explanation": "To glean (v.) means to gather or collect slowly; to learn or discover bit by bit.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q115"
+    },
+    {
+      "id": "english-sc502-set-05-q16",
+      "question": "The surgeon placed a ______ on the femoral artery to bind it during the long and exhausting surgery.",
+      "options": [
+        "ligature",
+        "doctrine",
+        "premise",
+        "synopsis"
+      ],
+      "correctIndex": 0,
+      "explanation": "A ligature (n.) is something that ties or binds up, such as a bandage, wire, or cord.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q116"
+    },
+    {
+      "id": "english-sc502-set-05-q17",
+      "question": "By sheer ______ force, the men pushed the truck to the side of the road and out of danger.",
+      "options": [
+        "virile",
+        "persnickety",
+        "meticulous",
+        "suave"
+      ],
+      "correctIndex": 0,
+      "explanation": "Virile (adj.) means having masculine strength; vigorous or energetic.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q117"
+    },
+    {
+      "id": "english-sc502-set-05-q18",
+      "question": "Based on his recent poor decisions, it was obvious that Seth lacked even a ______ of good sense.",
+      "options": [
+        "debasement",
+        "diversion",
+        "disapprobation",
+        "modicum"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modicum (n.) is a small or token amount.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q118"
+    },
+    {
+      "id": "english-sc502-set-05-q19",
+      "question": "To settle the dispute, the students elected a faculty member to serve as a(n) ______.",
+      "options": [
+        "maverick",
+        "dystopia",
+        "arbiter",
+        "fiduciary"
+      ],
+      "correctIndex": 2,
+      "explanation": "An arbiter (n.) is one selected or appointed to judge or decide a disputed issue, an arbitrator; someone with the power to settle matters at will.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q119"
+    },
+    {
+      "id": "english-sc502-set-05-q20",
+      "question": "The ______ newspaper accounts of the city scandal caused some readers to question the truth of the stories.",
+      "options": [
+        "lurid",
+        "vivacious",
+        "blithesome",
+        "prolific"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lurid (adj.) means glaringly sensational or vivid; shocking.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q120"
+    },
+    {
+      "id": "english-sc502-set-05-q21",
+      "question": "The ______ man with amnesia was unable to recognize where he was.",
+      "options": [
+        "endogenous",
+        "euphoric",
+        "nonplussed",
+        "amicable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nonplussed (adj.) means greatly perplexed, filled with bewilderment.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q121"
+    },
+    {
+      "id": "english-sc502-set-05-q22",
+      "question": "Justin's ______ solution to the problem revealed that he did not spend much time considering the consequences.",
+      "options": [
+        "facile",
+        "obsolete",
+        "resilient",
+        "pristine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Facile (adj.) means arrived at or achieved with little difficulty or effort, thus lacking depth, superficial; performing or speaking effectively with effortless ease and fluency, adroit, eloquent.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q122"
+    },
+    {
+      "id": "english-sc502-set-05-q23",
+      "question": "The events of the evening ______ without difficulty despite the lack of planning on the part of the host.",
+      "options": [
+        "expired",
+        "transpired",
+        "retired",
+        "ensured"
+      ],
+      "correctIndex": 1,
+      "explanation": "To transpire (v.) means to come to pass, to occur.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q123"
+    },
+    {
+      "id": "english-sc502-set-05-q24",
+      "question": "It is every American person's ______ to live the life he or she chooses.",
+      "options": [
+        "composite",
+        "eloquence",
+        "prerogative",
+        "allusion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prerogative (n.) means an exclusive or special right or privilege.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q124"
+    },
+    {
+      "id": "english-sc502-set-05-q25",
+      "question": "After the boisterous customers left the café without tipping, Carlos ______ at them through the restaurant's front window.",
+      "options": [
+        "interjected",
+        "jostled",
+        "glowered",
+        "emulated"
+      ],
+      "correctIndex": 2,
+      "explanation": "To glower (v.) means to stare angrily or sullenly, to look intently with anger or dislike.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 05",
+      "sourceTag": "501 Sentence Completion • Set 05 Q125"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-05-fc1",
+      "front": "maxim",
+      "back": "Maxim (n.) is an established principle or a general truth, often a condensed version of a practical truth.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc2",
+      "front": "anathema",
+      "back": "An anathema (n.) is one who is detested or shunned; one who is cursed or damned; a curse or vehement denunciation; a formal ban, curse, or excommunication.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc3",
+      "front": "pinnacle",
+      "back": "A pinnacle (n.) is the highest level or degree available.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc4",
+      "front": "finesse",
+      "back": "Finesse (n.) is the subtle, skillful handling of a situation, diplomacy, tact; refined or delicate performance or execution.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc5",
+      "front": "tirade",
+      "back": "A tirade (n.) is a long and blusterous speech given especially when the speaker is denouncing someone or something.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc6",
+      "front": "predominant",
+      "back": "Predominant (adj.) means most dominant, common, or frequent; to have surpassing power, influence, or authority.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc7",
+      "front": "gesticulate",
+      "back": "To gesticulate (v.) means to use gestures or make motions; express through motion, especially while speaking.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc8",
+      "front": "tiresome",
+      "back": "Tiresome (adj.) means causing to be weary.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc9",
+      "front": "libel",
+      "back": "Libel (n.) is defamatory writing; misrepresentative publication (writing, pictures, signs) that damages a person's reputation.",
+      "tag": "Sentence Completion Set 05"
+    },
+    {
+      "id": "english-sc502-set-05-fc10",
+      "front": "misnomer",
+      "back": "Misnomer (n.) is a misnaming of a person or place; a wrong or unsuitable name.",
+      "tag": "Sentence Completion Set 05"
+    }
+  ]
+}

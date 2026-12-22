@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-15",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 15: Questions 351–375 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 15 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 15",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 15: Sentence Completion Vocabulary & Notes (Q351–Q375)\n\n- **Q351 (`affable`):** Affable (adj.) means easy and pleasant to speak to, approachable; friendly, warm, gracious.\n- **Q352 (`lethargy`):** Lethargy (n.) is the state of drowsiness or sluggish inactivity.\n- **Q353 (`vista`):** Vista (n.) means a view or prospect.\n- **Q354 (`ornate`):** Ornate (adj.) means richly and artistically finished or stylized.\n- **Q355 (`hurtled`):** To hurtle (v.) is to rush with great speed; to move violently with great noise; to fling forcefully.\n- **Q356 (`rancid`):** Rancid (adj.) means rotten or putrid.\n- **Q357 (`desiccated`):** To desiccate (v.) means to dry out thoroughly, become dry; to make dry, dull, or lifeless.\n- **Q358 (`Spartan`):** Spartan (adj.) means rigorously severe (from the Greek citystate Sparta known for its austere and rigid lifestyle); marked by strict self-discipline; characteristically simple or frugal.\n- **Q359 (`laconic`):** Laconic (adj.) means curt, concise, but expressing much in a few words; brief and to the point.\n- **Q360 (`vapid`):** Vapid (adj.) means dull, lacking life, sprit or substance; tedious.\n- **Q361 (`palpable`):** Palpable (adj.) means tangible, noticeable; easily perceived and detected.\n- **Q362 (`recoiled`):** To recoil (v.) means to jump back suddenly.\n- **Q363 (`charlatan`):** A charlatan (n.) is someone who makes elaborate, fraudulent claims to having certain skills or knowledge; a quack, imposter, fraud.\n- **Q364 (`laborious`):** Laborious (adj.) means characterized by hard work, exertion, or perseverance.\n- **Q365 (`impelled`):** To impel (v.) is to motivate; push or drive forward; propel.\n- **Q366 (`dossier`):** A dossier (n.) is a collection of papers giving detailed information about a particular person or subject.\n- **Q367 (`Uproarious`):** Uproarious (adj.) means noisy.\n- **Q368 (`oration`):** An oration (n.) is a formal speech for a special occasion.\n- **Q369 (`colloquial`):** Colloquial (adj.) means characteristic of informal spoken language or conversation; conversational.\n- **Q370 (`quintessential`):** Quintessential (adj.) is the best and purest part of a thing; the most typical example of a thing.\n- **Q371 (`impenitence`):** Impenitence (n.) is the trait of refusing to repent; unwilling to show regret for wrongdoing.\n- **Q372 (`efface`):** To efface (v.) means to rub out, erase; to cause to dim or make indistinct; to make or conduct oneself inconspicuously.\n- **Q373 (`suffused`):** To suffuse (v.) means to cover or fill the surface of, as in to fill with light.\n- **Q374 (`indigenous`):** Indigenous (adj.) means originating or being native to a specific region or country; also inherent or natural.\n- **Q375 (`utilitarian`):** Utilitarian (adj.) means related to the ethical doctrine that actions are right because they are useful or beneficial to the greatest number of people.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-15-q1",
+      "question": "Teachers should not only be knowledgeable but also ______; students should feel comfortable approaching them with questions or problems.",
+      "options": [
+        "wheedling",
+        "patronizing",
+        "laconic",
+        "affable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Affable (adj.) means easy and pleasant to speak to, approachable; friendly, warm, gracious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q351"
+    },
+    {
+      "id": "english-sc502-set-15-q2",
+      "question": "The pain medication Kristy received after surgery offered relief; however, the overwhelming feeling of ______ was an unexpected side effect, and she didn't like being groggy.",
+      "options": [
+        "extortion",
+        "compellation",
+        "acquisition",
+        "lethargy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lethargy (n.) is the state of drowsiness or sluggish inactivity.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q352"
+    },
+    {
+      "id": "english-sc502-set-15-q3",
+      "question": "The ski lodge had a window that looked out upon a beautiful mountain ______.",
+      "options": [
+        "vista",
+        "melee",
+        "fray",
+        "foray"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vista (n.) means a view or prospect.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q353"
+    },
+    {
+      "id": "english-sc502-set-15-q4",
+      "question": "The palace's great hall was rich in history and splendor, the walls hung with ______ tapestries.",
+      "options": [
+        "mellifluous",
+        "malleable",
+        "prudent",
+        "ornate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ornate (adj.) means richly and artistically finished or stylized.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q354"
+    },
+    {
+      "id": "english-sc502-set-15-q5",
+      "question": "After weeks of heavy rains, the earth gave way; mud and trees ______ down the mountain swallowing cars and houses in their path.",
+      "options": [
+        "ascended",
+        "inculcated",
+        "aspersed",
+        "hurtled"
+      ],
+      "correctIndex": 3,
+      "explanation": "To hurtle (v.) is to rush with great speed; to move violently with great noise; to fling forcefully.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q355"
+    },
+    {
+      "id": "english-sc502-set-15-q6",
+      "question": "The ______ butter had been left in the refrigerator for years.",
+      "options": [
+        "complacent",
+        "scandalous",
+        "riveting",
+        "rancid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rancid (adj.) means rotten or putrid.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q356"
+    },
+    {
+      "id": "english-sc502-set-15-q7",
+      "question": "Several weeks of extremely hot, dry weather ______ the land, so instead of rowing across a river, we walked across a cracked, parched riverbed.",
+      "options": [
+        "oscillated",
+        "desiccated",
+        "subverted",
+        "coalesced"
+      ],
+      "correctIndex": 1,
+      "explanation": "To desiccate (v.) means to dry out thoroughly, become dry; to make dry, dull, or lifeless.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q357"
+    },
+    {
+      "id": "english-sc502-set-15-q8",
+      "question": "The pitcher's ______ workout regimen was the most grueling of all his teammates, and he never took a day off.",
+      "options": [
+        "Spartan",
+        "spasmodic",
+        "exclusive",
+        "turgid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spartan (adj.) means rigorously severe (from the Greek citystate Sparta known for its austere and rigid lifestyle); marked by strict self-discipline; characteristically simple or frugal.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q358"
+    },
+    {
+      "id": "english-sc502-set-15-q9",
+      "question": "Ethan's responses when he spoke on the telephone were ______ and he nearly always made his customers think he was rude.",
+      "options": [
+        "receptive",
+        "laconic",
+        "uncanny",
+        "suave"
+      ],
+      "correctIndex": 1,
+      "explanation": "Laconic (adj.) means curt, concise, but expressing much in a few words; brief and to the point.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q359"
+    },
+    {
+      "id": "english-sc502-set-15-q10",
+      "question": "I was bored with the ______ conversation of my roommates and longed for some intellectual stimulation.",
+      "options": [
+        "egregious",
+        "pronounced",
+        "vapid",
+        "intriguing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vapid (adj.) means dull, lacking life, sprit or substance; tedious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q360"
+    },
+    {
+      "id": "english-sc502-set-15-q11",
+      "question": "Ned's fear was ______ as he watched the 60-foot waves approach his little boat.",
+      "options": [
+        "futile",
+        "genteel",
+        "innovative",
+        "palpable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Palpable (adj.) means tangible, noticeable; easily perceived and detected.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q361"
+    },
+    {
+      "id": "english-sc502-set-15-q12",
+      "question": "Moving swiftly and gracefully through the backyard, the cat suddenly ______ when she hit the thorny bush.",
+      "options": [
+        "recoiled",
+        "recuperated",
+        "invigorated",
+        "fabricated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To recoil (v.) means to jump back suddenly.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q362"
+    },
+    {
+      "id": "english-sc502-set-15-q13",
+      "question": "Although others were fooled by \"Doctor\" Winston's speech, Lily knew him for what he was: a(n) ______.",
+      "options": [
+        "panacea",
+        "charlatan",
+        "prevarication",
+        "accolade"
+      ],
+      "correctIndex": 1,
+      "explanation": "A charlatan (n.) is someone who makes elaborate, fraudulent claims to having certain skills or knowledge; a quack, imposter, fraud.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q363"
+    },
+    {
+      "id": "english-sc502-set-15-q14",
+      "question": "The task of building the cabin was a ______ one, but Rob was up to the challenge.",
+      "options": [
+        "laborious",
+        "venerable",
+        "archaic",
+        "cynical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laborious (adj.) means characterized by hard work, exertion, or perseverance.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q364"
+    },
+    {
+      "id": "english-sc502-set-15-q15",
+      "question": "After the neighbor's stereo woke her up for the fifth night in a row, Brenda felt ______ to complain.",
+      "options": [
+        "impelled",
+        "rebuked",
+        "augmented",
+        "implicated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To impel (v.) is to motivate; push or drive forward; propel.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q365"
+    },
+    {
+      "id": "english-sc502-set-15-q16",
+      "question": "Carter is writing a letter of recommendation that I can include in my ______ for prospective employers.",
+      "options": [
+        "denunciation",
+        "panacea",
+        "dossier",
+        "incantation"
+      ],
+      "correctIndex": 2,
+      "explanation": "A dossier (n.) is a collection of papers giving detailed information about a particular person or subject.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q366"
+    },
+    {
+      "id": "english-sc502-set-15-q17",
+      "question": "______ laughter came from the upstairs apartment where Trang was having a graduation party.",
+      "options": [
+        "Scurrilous",
+        "Deleterious",
+        "Fatuous",
+        "Uproarious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uproarious (adj.) means noisy.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q367"
+    },
+    {
+      "id": "english-sc502-set-15-q18",
+      "question": "In the middle of his eloquent ______, the audience suddenly broke into applause.",
+      "options": [
+        "ovation",
+        "oration",
+        "inclination",
+        "provocation"
+      ],
+      "correctIndex": 1,
+      "explanation": "An oration (n.) is a formal speech for a special occasion.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q368"
+    },
+    {
+      "id": "english-sc502-set-15-q19",
+      "question": "I like the ______ style of these essays; they make complex issues accessible by presenting them in everyday language.",
+      "options": [
+        "colloquial",
+        "obsolete",
+        "pristine",
+        "exacting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colloquial (adj.) means characteristic of informal spoken language or conversation; conversational.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q369"
+    },
+    {
+      "id": "english-sc502-set-15-q20",
+      "question": "A diamond ring is the ______ symbol of love and affection.",
+      "options": [
+        "precocious",
+        "fugacious",
+        "supplemental",
+        "quintessential"
+      ],
+      "correctIndex": 3,
+      "explanation": "Quintessential (adj.) is the best and purest part of a thing; the most typical example of a thing.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q370"
+    },
+    {
+      "id": "english-sc502-set-15-q21",
+      "question": "Allen's ______ distanced him from his family, but he was still unwilling to apologize.",
+      "options": [
+        "regeneration",
+        "contingency",
+        "equivalence",
+        "impenitence"
+      ],
+      "correctIndex": 3,
+      "explanation": "Impenitence (n.) is the trait of refusing to repent; unwilling to show regret for wrongdoing.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q371"
+    },
+    {
+      "id": "english-sc502-set-15-q22",
+      "question": "Nothing will ______ my memory of the night we first met; the images are forever burned in my mind.",
+      "options": [
+        "appease",
+        "undulate",
+        "inculcate",
+        "efface"
+      ],
+      "correctIndex": 3,
+      "explanation": "To efface (v.) means to rub out, erase; to cause to dim or make indistinct; to make or conduct oneself inconspicuously.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q372"
+    },
+    {
+      "id": "english-sc502-set-15-q23",
+      "question": "With the curtains drawn back, the room was ______ with warm sunlight.",
+      "options": [
+        "recessed",
+        "intruded",
+        "suffused",
+        "belied"
+      ],
+      "correctIndex": 2,
+      "explanation": "To suffuse (v.) means to cover or fill the surface of, as in to fill with light.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q373"
+    },
+    {
+      "id": "english-sc502-set-15-q24",
+      "question": "The devastating drought forced the ______ tribes of the rainforest to leave their homes and venture into the modern world.",
+      "options": [
+        "indigenous",
+        "puritanical",
+        "indigent",
+        "imminent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indigenous (adj.) means originating or being native to a specific region or country; also inherent or natural.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q374"
+    },
+    {
+      "id": "english-sc502-set-15-q25",
+      "question": "Jason's ______ approach to management included narrowing the salary gap between the CEOs and office workers.",
+      "options": [
+        "stoic",
+        "apathetic",
+        "utilitarian",
+        "endemic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Utilitarian (adj.) means related to the ethical doctrine that actions are right because they are useful or beneficial to the greatest number of people.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 15",
+      "sourceTag": "501 Sentence Completion • Set 15 Q375"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-15-fc1",
+      "front": "affable",
+      "back": "Affable (adj.) means easy and pleasant to speak to, approachable; friendly, warm, gracious.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc2",
+      "front": "lethargy",
+      "back": "Lethargy (n.) is the state of drowsiness or sluggish inactivity.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc3",
+      "front": "vista",
+      "back": "Vista (n.) means a view or prospect.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc4",
+      "front": "ornate",
+      "back": "Ornate (adj.) means richly and artistically finished or stylized.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc5",
+      "front": "hurtled",
+      "back": "To hurtle (v.) is to rush with great speed; to move violently with great noise; to fling forcefully.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc6",
+      "front": "rancid",
+      "back": "Rancid (adj.) means rotten or putrid.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc7",
+      "front": "desiccated",
+      "back": "To desiccate (v.) means to dry out thoroughly, become dry; to make dry, dull, or lifeless.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc8",
+      "front": "Spartan",
+      "back": "Spartan (adj.) means rigorously severe (from the Greek citystate Sparta known for its austere and rigid lifestyle); marked by strict self-discipline; characteristically simple or frugal.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc9",
+      "front": "laconic",
+      "back": "Laconic (adj.) means curt, concise, but expressing much in a few words; brief and to the point.",
+      "tag": "Sentence Completion Set 15"
+    },
+    {
+      "id": "english-sc502-set-15-fc10",
+      "front": "vapid",
+      "back": "Vapid (adj.) means dull, lacking life, sprit or substance; tedious.",
+      "tag": "Sentence Completion Set 15"
+    }
+  ]
+}

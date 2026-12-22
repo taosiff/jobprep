@@ -25,6 +25,7 @@ const MP3_INTL = 'resource/mp3international.pdf';
 const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
 const BUET_NONDEPT = 'resource/buet based/Buet-Non-Dept-Mcq.pdf';
 const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.pdf';
+const SC_502 = 'resource/iba based/ENGLISH/Sentence_Completion_Questions.pdf';
 const WS_SET1 = 'resource/iba based/vocab/Word_Smart_1_Set01_Words_01_10.pdf';
 const WS_BOOK = 'resource/iba based/ENGLISH/Word_Smart_1_COMPLETE_16_Parts_Master_Book.pdf';
 
@@ -183,6 +184,33 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
           topics: ['Grammar', 'Synonyms & Antonyms', 'Preposition', 'Literature'],
           resources: [BUET_NONDEPT],
         },
+      ],
+    },
+    {
+      id: 'sentence-completion-502',
+      label: '502 Sentence Completion Questions',
+      description: 'LearningExpress 501 Sentence Completion Questions — 20 sets (25 MCQs/set) with vocabulary notes, definitions & flashcards',
+      chapters: [
+        { id: 'english-sc502-set-01', group: 'Sets 01–07 (Q1–175)', title: 'Set 01: Questions 1–25', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-02', group: 'Sets 01–07 (Q1–175)', title: 'Set 02: Questions 26–50', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-03', group: 'Sets 01–07 (Q1–175)', title: 'Set 03: Questions 51–75', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-04', group: 'Sets 01–07 (Q1–175)', title: 'Set 04: Questions 76–100', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-05', group: 'Sets 01–07 (Q1–175)', title: 'Set 05: Questions 101–125', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-06', group: 'Sets 01–07 (Q1–175)', title: 'Set 06: Questions 126–150', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-07', group: 'Sets 01–07 (Q1–175)', title: 'Set 07: Questions 151–175', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-08', group: 'Sets 08–14 (Q176–350)', title: 'Set 08: Questions 176–200', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-09', group: 'Sets 08–14 (Q176–350)', title: 'Set 09: Questions 201–225', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-10', group: 'Sets 08–14 (Q176–350)', title: 'Set 10: Questions 226–250', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-11', group: 'Sets 08–14 (Q176–350)', title: 'Set 11: Questions 251–275', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-12', group: 'Sets 08–14 (Q176–350)', title: 'Set 12: Questions 276–300', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-13', group: 'Sets 08–14 (Q176–350)', title: 'Set 13: Questions 301–325', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-14', group: 'Sets 08–14 (Q176–350)', title: 'Set 14: Questions 326–350', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-15', group: 'Sets 15–20 (Q351–501)', title: 'Set 15: Questions 351–375', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-16', group: 'Sets 15–20 (Q351–501)', title: 'Set 16: Questions 376–400', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-17', group: 'Sets 15–20 (Q351–501)', title: 'Set 17: Questions 401–425', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-18', group: 'Sets 15–20 (Q351–501)', title: 'Set 18: Questions 426–450', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-19', group: 'Sets 15–20 (Q351–501)', title: 'Set 19: Questions 451–475', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
+        { id: 'english-sc502-set-20', group: 'Sets 15–20 (Q351–501)', title: 'Set 20: Questions 476–501', topics: ['Sentence Completion', 'Vocabulary'], resources: [SC_502] },
       ],
     },
     {
@@ -591,6 +619,7 @@ export const PREVIOUS_PAPER_RESOURCES: { label: string; path: string }[] = [
   { label: 'Petrobangla Eminent Publication (Full Job Solution PDF)', path: PETRO_EMINENT },
   { label: '95 BMA Special GK Note (Full PDF)', path: BMA_GK },
   { label: "Phenom's IBA JS Bangla (Full Book PDF)", path: PHENOM_BAN },
+  { label: '501 Sentence Completion Questions (PDF)', path: SC_502 },
   { label: 'Cliffs TOEFL Preparation Guide (Full Book PDF)', path: CLIFFS_TOEFL },
   { label: "Phenom's IBA JS English (Full Book PDF)", path: PHENOM_ENG },
   { label: 'Word Smart 1 — Set 01 (Words 01–10)', path: WS_SET1 },

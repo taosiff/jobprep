@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-10",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 10: Questions 226–250 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 10 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 10",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 10: Sentence Completion Vocabulary & Notes (Q226–Q250)\n\n- **Q226 (`rallied`):** To rally (v.) means to come together for a common purpose or as a means of support; to recover or rebound.\n- **Q227 (`deft`):** Deft (adj.) means quick and skillful in movement, adroit.\n- **Q228 (`unison`):** Unison (n.) means a condition of perfect agreement and accord.\n- **Q229 (`nostalgic`):** Nostalgic (adj.) is sentimentally yearning for a point in the past.\n- **Q230 (`resume`):** To resume (v.) means to take up again after interruption.\n- **Q231 (`acute`):** Acute (adj.) means extremely sharp or intense; keenly perceptive or discerning; of great importance or consequence, crucial; also, having a sharp tip or point.\n- **Q232 (`jettisoned`):** To jettison (v.) is to toss goods overboard to lighten the load of a ship or aircraft to improve stability; to toss off (a burden).\n- **Q233 (`wean`):** To wean (v.) means to detach someone from that to which he is accustomed or devoted.\n- **Q234 (`vivacity`):** Vivacity (n.) means liveliness, to be fill of life.\n- **Q235 (`denizen`):** A denizen (n.) is one who frequents a particular place; one who lives in a particular place, an inhabitant.\n- **Q236 (`unbridled`):** Unbridled (adj.) means without restraint.\n- **Q237 (`novelty`):** A novelty (n.) is a new or unusual thing or occurrence.\n- **Q238 (`jostled`):** To jostle (v.) is to push or shove roughly against; to drive with pushing; to disturb or bump.\n- **Q239 (`objectionable`):** Objectionable (adj.) means unpleasant or offensive.\n- **Q240 (`avarice`):** Avarice (n.) means an excessive or insatiable desire for material wealth; inordinate greed.\n- **Q241 (`deride`):** To deride (v.) is to speak of or treat with contempt; to ridicule scornfully.\n- **Q242 (`rustic`):** Rustic (adj.) means rural; rough; made from rough limbs or trees.\n- **Q243 (`ulterior`):** Ulterior (adj.) means lying beyond or outside what is openly shown or said.\n- **Q244 (`vociferous`):** Vociferous (adj.) means making a loud outcry.\n- **Q245 (`iniquity`):** Iniquity (n.) is wickedness or overwhelming injustice.\n- **Q246 (`corollary`):** Corollary (n.) means a natural consequence or result; a deduction or inference that follows from the proof of another proposition.\n- **Q247 (`calumny`):** Calumny (n.) means a false statement or accusation uttered maliciously to harm another's reputation, slander.\n- **Q248 (`objectify`):** To objectify (v.) means to stare at amorously.\n- **Q249 (`tertiary`):** Tertiary (adj.) ranking third in order of importance, position, or value.\n- **Q250 (`nonpareil`):** A nonpareil (n.) is a person or thing of peerless excellence.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-10-q1",
+      "question": "When the house on the corner burned down, the entire neighborhood ______ together to help to the victims re-establish their lives.",
+      "options": [
+        "rallied",
+        "recited",
+        "skulked",
+        "disintegrated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To rally (v.) means to come together for a common purpose or as a means of support; to recover or rebound.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q226"
+    },
+    {
+      "id": "english-sc502-set-10-q2",
+      "question": "The massage therapist's ______ fingers quickly eased the tension in Blanche's back.",
+      "options": [
+        "deft",
+        "furtive",
+        "listless",
+        "tentative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deft (adj.) means quick and skillful in movement, adroit.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q227"
+    },
+    {
+      "id": "english-sc502-set-10-q3",
+      "question": "Jade's parents were in ______ about the decision not to allow her to drive the family car to the prom; they both agreed that it would be unsafe.",
+      "options": [
+        "affluence",
+        "redress",
+        "refraction",
+        "unison"
+      ],
+      "correctIndex": 3,
+      "explanation": "Unison (n.) means a condition of perfect agreement and accord.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q228"
+    },
+    {
+      "id": "english-sc502-set-10-q4",
+      "question": "As she walked through the halls of her old grade school, Madeline became ______, remembering her old friends and teachers.",
+      "options": [
+        "prolific",
+        "nostalgic",
+        "credulous",
+        "precocious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nostalgic (adj.) is sentimentally yearning for a point in the past.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q229"
+    },
+    {
+      "id": "english-sc502-set-10-q5",
+      "question": "After being cleared of all charges for slander, the attorney was able to go back to work and ______ his role as a prosecutor.",
+      "options": [
+        "inhibit",
+        "reprimand",
+        "remand",
+        "resume"
+      ],
+      "correctIndex": 3,
+      "explanation": "To resume (v.) means to take up again after interruption.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q230"
+    },
+    {
+      "id": "english-sc502-set-10-q6",
+      "question": "Ignacio's pain was so ______ that he called 911.",
+      "options": [
+        "remiss",
+        "rapacious",
+        "genteel",
+        "acute"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acute (adj.) means extremely sharp or intense; keenly perceptive or discerning; of great importance or consequence, crucial; also, having a sharp tip or point.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q231"
+    },
+    {
+      "id": "english-sc502-set-10-q7",
+      "question": "The captain ______ the cargo to keep his ship afloat.",
+      "options": [
+        "rebuked",
+        "listed",
+        "disunited",
+        "jettisoned"
+      ],
+      "correctIndex": 3,
+      "explanation": "To jettison (v.) is to toss goods overboard to lighten the load of a ship or aircraft to improve stability; to toss off (a burden).",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q232"
+    },
+    {
+      "id": "english-sc502-set-10-q8",
+      "question": "The teacher tried to ______ her class of their dependence on the number lines pasted to the tops of their desks.",
+      "options": [
+        "wane",
+        "wax",
+        "whet",
+        "wean"
+      ],
+      "correctIndex": 3,
+      "explanation": "To wean (v.) means to detach someone from that to which he is accustomed or devoted.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q233"
+    },
+    {
+      "id": "english-sc502-set-10-q9",
+      "question": "The young girl was so full of enthusiasm and ______ that she infected the room with energy.",
+      "options": [
+        "languidness",
+        "apathy",
+        "vivacity",
+        "blandness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vivacity (n.) means liveliness, to be fill of life.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q234"
+    },
+    {
+      "id": "english-sc502-set-10-q10",
+      "question": "Ricky is a ______ of the local coffee shop; you can find him there just about every morning.",
+      "options": [
+        "diva",
+        "relic",
+        "denizen",
+        "maverick"
+      ],
+      "correctIndex": 2,
+      "explanation": "A denizen (n.) is one who frequents a particular place; one who lives in a particular place, an inhabitant.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q235"
+    },
+    {
+      "id": "english-sc502-set-10-q11",
+      "question": "The child danced with ______ joy at hearing the news that her father had arrived home from his lengthy business trip.",
+      "options": [
+        "staid",
+        "unbridled",
+        "stealthy",
+        "beneficial"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unbridled (adj.) means without restraint.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q236"
+    },
+    {
+      "id": "english-sc502-set-10-q12",
+      "question": "Having never left the landlocked Midwest his entire life, Albert found that swimming in the ocean was quite a(n) ______.",
+      "options": [
+        "familiarity",
+        "extrovert",
+        "instinct",
+        "novelty"
+      ],
+      "correctIndex": 3,
+      "explanation": "A novelty (n.) is a new or unusual thing or occurrence.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q237"
+    },
+    {
+      "id": "english-sc502-set-10-q13",
+      "question": "The rowdy crowd at the music concert ______ Herve, and he spilled his soda on his pants.",
+      "options": [
+        "jettisoned",
+        "harrowed",
+        "jostled",
+        "lauded"
+      ],
+      "correctIndex": 2,
+      "explanation": "To jostle (v.) is to push or shove roughly against; to drive with pushing; to disturb or bump.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q238"
+    },
+    {
+      "id": "english-sc502-set-10-q14",
+      "question": "Known for his strong command of the courtroom, it was common knowledge that Judge Disantis considered outbursts from defendants to be ______.",
+      "options": [
+        "questionable",
+        "objectionable",
+        "antisocial",
+        "pliable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Objectionable (adj.) means unpleasant or offensive.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q239"
+    },
+    {
+      "id": "english-sc502-set-10-q15",
+      "question": "Blinded by ______, Nicholas accepted the job offer with the highest pay but the least possibility of making him happy.",
+      "options": [
+        "ennui",
+        "heresy",
+        "infamy",
+        "avarice"
+      ],
+      "correctIndex": 3,
+      "explanation": "Avarice (n.) means an excessive or insatiable desire for material wealth; inordinate greed.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q240"
+    },
+    {
+      "id": "english-sc502-set-10-q16",
+      "question": "It was very unprofessional of you to ______ your assistant in front of everyone at the meeting; she deserves more respect, and any criticism of her performance should be done in private.",
+      "options": [
+        "placate",
+        "augment",
+        "usurp",
+        "deride"
+      ],
+      "correctIndex": 3,
+      "explanation": "To deride (v.) is to speak of or treat with contempt; to ridicule scornfully.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q241"
+    },
+    {
+      "id": "english-sc502-set-10-q17",
+      "question": "The log cabin had a(n) ______ feel, so it was often enjoyed by vacationers from the city throughout the year.",
+      "options": [
+        "abstract",
+        "ersatz",
+        "rustic",
+        "raucous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rustic (adj.) means rural; rough; made from rough limbs or trees.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q242"
+    },
+    {
+      "id": "english-sc502-set-10-q18",
+      "question": "We knew Jana had ______ motives for running for class president: She wanted the nearby parking space that came with the office.",
+      "options": [
+        "anterior",
+        "interior",
+        "inferior",
+        "ulterior"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ulterior (adj.) means lying beyond or outside what is openly shown or said.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q243"
+    },
+    {
+      "id": "english-sc502-set-10-q19",
+      "question": "The town board heard many outraged and ______ arguments from the citizens against the destruction of some wooded areas in order to build a new mall.",
+      "options": [
+        "tenuous",
+        "vociferous",
+        "vacuous",
+        "satisfied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vociferous (adj.) means making a loud outcry.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q244"
+    },
+    {
+      "id": "english-sc502-set-10-q20",
+      "question": "The villainous gang's hideout was a den of ______ that no one would dare to enter.",
+      "options": [
+        "innocence",
+        "habitants",
+        "iniquity",
+        "accolades"
+      ],
+      "correctIndex": 2,
+      "explanation": "Iniquity (n.) is wickedness or overwhelming injustice.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q245"
+    },
+    {
+      "id": "english-sc502-set-10-q21",
+      "question": "Indigestion is a common ______ of participating in a hot-dog eating contest.",
+      "options": [
+        "euphemism",
+        "penchant",
+        "corollary",
+        "juxtaposition"
+      ],
+      "correctIndex": 2,
+      "explanation": "Corollary (n.) means a natural consequence or result; a deduction or inference that follows from the proof of another proposition.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q246"
+    },
+    {
+      "id": "english-sc502-set-10-q22",
+      "question": "Although it was so ridiculous that no one believed it to be true, the reporter's ______ still cost the governor his re-election.",
+      "options": [
+        "hegemony",
+        "sedition",
+        "malaise",
+        "calumny"
+      ],
+      "correctIndex": 3,
+      "explanation": "Calumny (n.) means a false statement or accusation uttered maliciously to harm another's reputation, slander.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q247"
+    },
+    {
+      "id": "english-sc502-set-10-q23",
+      "question": "People on the street stopped to ______ over the artist's rendition of the Eiffel Tower, amazed by his ability to capture the detail.",
+      "options": [
+        "bedazzle",
+        "innovate",
+        "gratify",
+        "objectify"
+      ],
+      "correctIndex": 3,
+      "explanation": "To objectify (v.) means to stare at amorously.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q248"
+    },
+    {
+      "id": "english-sc502-set-10-q24",
+      "question": "The veteran lieutenant was not happy with his ______ rank behind the two inexperienced men.",
+      "options": [
+        "tertiary",
+        "silly",
+        "unctuous",
+        "superior"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tertiary (adj.) ranking third in order of importance, position, or value.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q249"
+    },
+    {
+      "id": "english-sc502-set-10-q25",
+      "question": "The prime minister was admired by all, a(n) ______ even in an environment of corruption and disdain.",
+      "options": [
+        "admonishment",
+        "alleviation",
+        "nonpareil",
+        "prototype"
+      ],
+      "correctIndex": 2,
+      "explanation": "A nonpareil (n.) is a person or thing of peerless excellence.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 10",
+      "sourceTag": "501 Sentence Completion • Set 10 Q250"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-10-fc1",
+      "front": "rallied",
+      "back": "To rally (v.) means to come together for a common purpose or as a means of support; to recover or rebound.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc2",
+      "front": "deft",
+      "back": "Deft (adj.) means quick and skillful in movement, adroit.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc3",
+      "front": "unison",
+      "back": "Unison (n.) means a condition of perfect agreement and accord.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc4",
+      "front": "nostalgic",
+      "back": "Nostalgic (adj.) is sentimentally yearning for a point in the past.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc5",
+      "front": "resume",
+      "back": "To resume (v.) means to take up again after interruption.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc6",
+      "front": "acute",
+      "back": "Acute (adj.) means extremely sharp or intense; keenly perceptive or discerning; of great importance or consequence, crucial; also, having a sharp tip or point.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc7",
+      "front": "jettisoned",
+      "back": "To jettison (v.) is to toss goods overboard to lighten the load of a ship or aircraft to improve stability; to toss off (a burden).",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc8",
+      "front": "wean",
+      "back": "To wean (v.) means to detach someone from that to which he is accustomed or devoted.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc9",
+      "front": "vivacity",
+      "back": "Vivacity (n.) means liveliness, to be fill of life.",
+      "tag": "Sentence Completion Set 10"
+    },
+    {
+      "id": "english-sc502-set-10-fc10",
+      "front": "denizen",
+      "back": "A denizen (n.) is one who frequents a particular place; one who lives in a particular place, an inhabitant.",
+      "tag": "Sentence Completion Set 10"
+    }
+  ]
+}

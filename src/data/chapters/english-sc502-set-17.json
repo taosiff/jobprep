@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-17",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 17: Questions 401–425 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 17 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 17",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 17: Sentence Completion Vocabulary & Notes (Q401–Q425)\n\n- **Q401 (`hospitable`):** Hospitable (adj.) means treating guests kindly and generously; being agreeable, receptive or of an open mind.\n- **Q402 (`nomadic`):** Nomadic (adj.) means roaming from place to place or wandering.\n- **Q403 (`knack`):** Knack (n.) is a natural talent; a clever way of doing something.\n- **Q404 (`obsolete`):** Obsolete (adj.) means antiquated, disused; discarded.\n- **Q405 (`suave`):** Suave (adj.) means having a smooth and pleasant manner.\n- **Q406 (`visage`):** Visage (n.) means the face, countenance, or look of a person.\n- **Q407 (`habitable`):** Habitable (adj.) means acceptable for inhabiting.\n- **Q408 (`confluence`):** Confluence (n.) means a flowing or coming together; a gathering or meeting together at a point or juncture; a place where two things come together, the point of juncture.\n- **Q409 (`rescinded`):** Rescinded (v.) means revoked.\n- **Q410 (`empirical`):** Empirical (adj.) means relying on, derived from, or verifiable by; experimental or observational rather than theory.\n- **Q411 (`lascivious`):** Lascivious (adj.) means lewd, lustful, or wanton.\n- **Q412 (`taut`):** Taut (adj.) means stretched tight.\n- **Q413 (`vigilance`):** Vigilance (n.) means alert and intent mental watchfulness in guarding against danger.\n- **Q414 (`obtrude`):** To obtrude (v.) means to stick out, push forward.\n- **Q415 (`homage`):** Homage (n.) is respect paid publicly; reverence rendered; deference.\n- **Q416 (`recourse`):** Recourse (n.) means a last option or way out.\n- **Q417 (`exonerate`):** To exonerate (v.) means to free from blame or guilt, absolve; to release from a responsibility or obligation, discharge.\n- **Q418 (`lateral`):** Lateral (adj.) means pertaining to or extending from the side.\n- **Q419 (`temporal`):** Temporal (adj.) means enduring for a short time; transitory.\n- **Q420 (`virulent`):** Virulent (adj.) means exceedingly noxious, deleterious, or hateful.\n- **Q421 (`otiose`):** Otiose (adj.) means needless, functionless; unemployed or useless.\n- **Q422 (`aesthetic`):** Aesthetic (adj.) means concerning or characterized by an appreciation of beauty or good taste; characterized by a heightened sensitivity to beauty, artistic.\n- **Q423 (`gradation`):** Gradation (n.) is the changing of a color, shade, or tint to another by gradual degrees; the process of bringing to another grade in a series; a stage or degree in such a series.\n- **Q424 (`labyrinth`):** Labyrinth (n.) is a maze of paths or a complicated system of pathways in which it is challenging to find the exit; something extremely complex in structure or character.\n- **Q425 (`nescience`):** Nescience (n.) is ignorance, or the absence of knowledge.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-17-q1",
+      "question": "The owners of the bed-and-breakfast were extremely ______ to their guests, who enjoyed elegant meals, prompt service, and beautifully decorated rooms.",
+      "options": [
+        "hospitable",
+        "hostile",
+        "remiss",
+        "gallant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hospitable (adj.) means treating guests kindly and generously; being agreeable, receptive or of an open mind.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q401"
+    },
+    {
+      "id": "english-sc502-set-17-q2",
+      "question": "Homeless people often lead a(n) ______ lifestyle because they repeatedly get uprooted from the streets and alleys where they live.",
+      "options": [
+        "aristocratic",
+        "platonic",
+        "analytic",
+        "nomadic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nomadic (adj.) means roaming from place to place or wandering.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q402"
+    },
+    {
+      "id": "english-sc502-set-17-q3",
+      "question": "Linda's ______ for picking the right stocks made her a very wealthy woman.",
+      "options": [
+        "knack",
+        "reception",
+        "rendition",
+        "impropriety"
+      ],
+      "correctIndex": 0,
+      "explanation": "Knack (n.) is a natural talent; a clever way of doing something.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q403"
+    },
+    {
+      "id": "english-sc502-set-17-q4",
+      "question": "Computers and word processing software have made the art of hand-writing letters virtually ______.",
+      "options": [
+        "barren",
+        "boisterous",
+        "obsolete",
+        "dignified"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obsolete (adj.) means antiquated, disused; discarded.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q404"
+    },
+    {
+      "id": "english-sc502-set-17-q5",
+      "question": "Marco has an irresistibly ______ manner that many young women find charming and attractive.",
+      "options": [
+        "obstinate",
+        "staid",
+        "bland",
+        "suave"
+      ],
+      "correctIndex": 3,
+      "explanation": "Suave (adj.) means having a smooth and pleasant manner.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q405"
+    },
+    {
+      "id": "english-sc502-set-17-q6",
+      "question": "Chantel kept the ______ of her beloved foremost in her mind as she traveled to countries far and wide in her quest to find him.",
+      "options": [
+        "prelude",
+        "armistice",
+        "hirsute",
+        "visage"
+      ],
+      "correctIndex": 3,
+      "explanation": "Visage (n.) means the face, countenance, or look of a person.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q406"
+    },
+    {
+      "id": "english-sc502-set-17-q7",
+      "question": "The cozy beach cottage was only ______ for summer tenants because it lacked the insulation to make a winter stay comfortable.",
+      "options": [
+        "stagnant",
+        "erroneous",
+        "resilient",
+        "habitable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Habitable (adj.) means acceptable for inhabiting.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q407"
+    },
+    {
+      "id": "english-sc502-set-17-q8",
+      "question": "The settlers decided to build their town at the ______ of two rivers; that settlement became the city of Pittsburgh.",
+      "options": [
+        "veneer",
+        "lexicon",
+        "hiatus",
+        "confluence"
+      ],
+      "correctIndex": 3,
+      "explanation": "Confluence (n.) means a flowing or coming together; a gathering or meeting together at a point or juncture; a place where two things come together, the point of juncture.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q408"
+    },
+    {
+      "id": "english-sc502-set-17-q9",
+      "question": "Furious that Lou had lied about his references, Noi ______ her decision to promote him to assistant manager.",
+      "options": [
+        "elevated",
+        "incriminated",
+        "complied",
+        "rescinded"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rescinded (v.) means revoked.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q409"
+    },
+    {
+      "id": "english-sc502-set-17-q10",
+      "question": "To prove your theory, you need to design an experiment that will provide ______ evidence.",
+      "options": [
+        "perfunctory",
+        "elusive",
+        "noxious",
+        "empirical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Empirical (adj.) means relying on, derived from, or verifiable by; experimental or observational rather than theory.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q410"
+    },
+    {
+      "id": "english-sc502-set-17-q11",
+      "question": "Rachel's mother was appalled by the amount of ______ humor on television during hours when young children were still awake.",
+      "options": [
+        "fraudulent",
+        "senile",
+        "proportional",
+        "lascivious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lascivious (adj.) means lewd, lustful, or wanton.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q411"
+    },
+    {
+      "id": "english-sc502-set-17-q12",
+      "question": "The scared boy on the roller coaster made sure his seatbelt was ______ across his body.",
+      "options": [
+        "slack",
+        "taut",
+        "trite",
+        "striated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taut (adj.) means stretched tight.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q412"
+    },
+    {
+      "id": "english-sc502-set-17-q13",
+      "question": "The female fox's ______ over her burrow indicates that she has just birthed her young.",
+      "options": [
+        "vendetta",
+        "preening",
+        "vigilance",
+        "sepulcher"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vigilance (n.) means alert and intent mental watchfulness in guarding against danger.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q413"
+    },
+    {
+      "id": "english-sc502-set-17-q14",
+      "question": "After Ginger banged her head, she noticed that a large lump began to ______ from her forehead.",
+      "options": [
+        "invade",
+        "provoke",
+        "sustain",
+        "obtrude"
+      ],
+      "correctIndex": 3,
+      "explanation": "To obtrude (v.) means to stick out, push forward.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q414"
+    },
+    {
+      "id": "english-sc502-set-17-q15",
+      "question": "The devoted fans paid ______ to the late singer by placing flowers on his memorial and by holding burning votive candles.",
+      "options": [
+        "tariffs",
+        "accouterment",
+        "retrospection",
+        "homage"
+      ],
+      "correctIndex": 3,
+      "explanation": "Homage (n.) is respect paid publicly; reverence rendered; deference.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q415"
+    },
+    {
+      "id": "english-sc502-set-17-q16",
+      "question": "Losing his entire business to the flood, Bill's only ______ was to file bankruptcy.",
+      "options": [
+        "dross",
+        "enigma",
+        "fervor",
+        "recourse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Recourse (n.) means a last option or way out.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q416"
+    },
+    {
+      "id": "english-sc502-set-17-q17",
+      "question": "The new evidence convinced the District Attorney to overturn Martin's conviction and ______ him.",
+      "options": [
+        "appropriate",
+        "truncate",
+        "elucidate",
+        "exonerate"
+      ],
+      "correctIndex": 3,
+      "explanation": "To exonerate (v.) means to free from blame or guilt, absolve; to release from a responsibility or obligation, discharge.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q417"
+    },
+    {
+      "id": "english-sc502-set-17-q18",
+      "question": "Christopher hired a tree-trimming crew to cut the ______ branches of the pine tree that were scraping the side of his house.",
+      "options": [
+        "fastidious",
+        "lateral",
+        "nebulous",
+        "abject"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lateral (adj.) means pertaining to or extending from the side.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q418"
+    },
+    {
+      "id": "english-sc502-set-17-q19",
+      "question": "We both knew our summer romance was ______ , and we would just be memories in each other's minds by the winter.",
+      "options": [
+        "restorative",
+        "tempting",
+        "temporal",
+        "understated"
+      ],
+      "correctIndex": 2,
+      "explanation": "Temporal (adj.) means enduring for a short time; transitory.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q419"
+    },
+    {
+      "id": "english-sc502-set-17-q20",
+      "question": "The dissatisfied workers spread their ______ attitudes among themselves until there was a danger of a full-scale rebellion against the owners of the factory.",
+      "options": [
+        "paradoxical",
+        "monochromatic",
+        "benign",
+        "virulent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Virulent (adj.) means exceedingly noxious, deleterious, or hateful.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q420"
+    },
+    {
+      "id": "english-sc502-set-17-q21",
+      "question": "The junkyard was littered with ______ objects, making it unsightly to the neighborhood behind it.",
+      "options": [
+        "otiose",
+        "obtuse",
+        "jovial",
+        "decorative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Otiose (adj.) means needless, functionless; unemployed or useless.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q421"
+    },
+    {
+      "id": "english-sc502-set-17-q22",
+      "question": "Although Maya's ______ sensibilities are quite different from mine, I think she is a remarkable interior decorator and I recommend her highly.",
+      "options": [
+        "aesthetic",
+        "dialectical",
+        "reclusive",
+        "synthetic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aesthetic (adj.) means concerning or characterized by an appreciation of beauty or good taste; characterized by a heightened sensitivity to beauty, artistic.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q422"
+    },
+    {
+      "id": "english-sc502-set-17-q23",
+      "question": "The meticulous art student arranged her paint colors by a darkening ______ on her palette.",
+      "options": [
+        "limitation",
+        "gradation",
+        "moratorium",
+        "juncture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gradation (n.) is the changing of a color, shade, or tint to another by gradual degrees; the process of bringing to another grade in a series; a stage or degree in such a series.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q423"
+    },
+    {
+      "id": "english-sc502-set-17-q24",
+      "question": "J.P. recalled running through the ______ of tall rows of corn stalks that dominated his grandfather's summer garden.",
+      "options": [
+        "terminals",
+        "temperament",
+        "labyrinth",
+        "basin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Labyrinth (n.) is a maze of paths or a complicated system of pathways in which it is challenging to find the exit; something extremely complex in structure or character.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q424"
+    },
+    {
+      "id": "english-sc502-set-17-q25",
+      "question": "Peter displayed an air of ______ when the officer asked him if he knew the speed limit.",
+      "options": [
+        "omniscience",
+        "obstinacy",
+        "nescience",
+        "obstetrics"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nescience (n.) is ignorance, or the absence of knowledge.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 17",
+      "sourceTag": "501 Sentence Completion • Set 17 Q425"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-17-fc1",
+      "front": "hospitable",
+      "back": "Hospitable (adj.) means treating guests kindly and generously; being agreeable, receptive or of an open mind.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc2",
+      "front": "nomadic",
+      "back": "Nomadic (adj.) means roaming from place to place or wandering.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc3",
+      "front": "knack",
+      "back": "Knack (n.) is a natural talent; a clever way of doing something.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc4",
+      "front": "obsolete",
+      "back": "Obsolete (adj.) means antiquated, disused; discarded.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc5",
+      "front": "suave",
+      "back": "Suave (adj.) means having a smooth and pleasant manner.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc6",
+      "front": "visage",
+      "back": "Visage (n.) means the face, countenance, or look of a person.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc7",
+      "front": "habitable",
+      "back": "Habitable (adj.) means acceptable for inhabiting.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc8",
+      "front": "confluence",
+      "back": "Confluence (n.) means a flowing or coming together; a gathering or meeting together at a point or juncture; a place where two things come together, the point of juncture.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc9",
+      "front": "rescinded",
+      "back": "Rescinded (v.) means revoked.",
+      "tag": "Sentence Completion Set 17"
+    },
+    {
+      "id": "english-sc502-set-17-fc10",
+      "front": "empirical",
+      "back": "Empirical (adj.) means relying on, derived from, or verifiable by; experimental or observational rather than theory.",
+      "tag": "Sentence Completion Set 17"
+    }
+  ]
+}

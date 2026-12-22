@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-07",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 07: Questions 151–175 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 07 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 07",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 07: Sentence Completion Vocabulary & Notes (Q151–Q175)\n\n- **Q151 (`brooding`):** To brood (v.) is to be in deep thought, to think moodily or anxiously about something; to cover over, as with wings, in order to protect; to hang over, as of something threatening, dark, or menacing, to loom; to be silent or sullen, sulk; to sit on or hatch eggs.\n- **Q152 (`riddled`):** To riddle (v.) means to pierce with many holes.\n- **Q153 (`derogatory`):** Derogatory (adj.) means tending to lessen in value, to detract or diminish; disparaging, belittling, injurious.\n- **Q154 (`undulating`):** Undulating (adj.) means characterized by a wavelike motion.\n- **Q155 (`ponder`):** To ponder (v.) is to weigh carefully in the mind.\n- **Q156 (`wrangle`):** To wrangle (v.) means to bicker, dispute, create a noisy argument.\n- **Q157 (`itinerant`):** Itinerant (adj.) means traveling from one place to another, usually on a planned course; working in one place for a short while before moving onto another place to work; wandering.\n- **Q158 (`liberal`):** Liberal (adj.) means characterized by generosity or a willingness to give freely in large amounts; untraditional or broad-minded in beliefs.\n- **Q159 (`monotonous`):** Monotonous (adj.) means tediously lacking in variety; unvarying; repetitious.\n- **Q160 (`wiry`):** Wiry (adj.) means thin, but tough and sinewy.\n- **Q161 (`underrated`):** Underrated (adj.) means undervalued.\n- **Q162 (`buffoon`):** A buffoon (n.) is a ludicrous or bumbling person, a fool; someone given to clowning and amusing others through ridiculous behavior; a clown or jester.\n- **Q163 (`osteopathic`):** Osteopathic (adj.) means a system of medicine pertaining to the bone and skeletal system.\n- **Q164 (`decorous`):** Decorous (adj.) means characterized by good taste in manners and conduct, exhibiting propriety or decorum, proper.\n- **Q165 (`pristine`):** Pristine (adj.) means pure, fresh and clean, as if new; original or primitive.\n- **Q166 (`jaunty`):** Jaunty (adj.) means sprightly in manner; stylish or smart in dress.\n- **Q167 (`litigious`):** Litigious (adj.) means inclined to disagree or dispute, especially in lawsuits; argumentative.\n- **Q168 (`mawkish`):** Mawkish (adj.) means characterized by excessive sentimentality; overly emotional.\n- **Q169 (`callow`):** Callow (adj.) means lacking maturity or experience; immature, naïve.\n- **Q170 (`oafish`):** Oafish (adj.) means acting stupid, goofy, or clumsy.\n- **Q171 (`deleterious`):** Deleterious (adj.) means having a harmful or adverse effect; destructive, hurtful, noxious.\n- **Q172 (`unctuous`):** Unctuous (adj.) means characterized by insincere earnestness; oily or fatty in appearance.\n- **Q173 (`witless`):** Witless (adj.) means foolish, indiscreet, or silly.\n- **Q174 (`pavid`):** Pavid (adj.) means timid or fearful.\n- **Q175 (`malediction`):** Malediction (n.) is a curse or a proclaiming of a curse against someone; an imprecation.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-07-q1",
+      "question": "When we first meet Romeo, he is ______ over his unrequited love for Rosaline.",
+      "options": [
+        "brooding",
+        "ogling",
+        "meandering",
+        "embellishing"
+      ],
+      "correctIndex": 0,
+      "explanation": "To brood (v.) is to be in deep thought, to think moodily or anxiously about something; to cover over, as with wings, in order to protect; to hang over, as of something threatening, dark, or menacing, to loom; to be silent or sullen, sulk; to sit on or hatch eggs.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q151"
+    },
+    {
+      "id": "english-sc502-set-07-q2",
+      "question": "Because it had been worn and washed so often, Linus's favorite tshirt was tattered and ______ with holes.",
+      "options": [
+        "salvaged",
+        "circulated",
+        "riddled",
+        "emulated"
+      ],
+      "correctIndex": 2,
+      "explanation": "To riddle (v.) means to pierce with many holes.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q152"
+    },
+    {
+      "id": "english-sc502-set-07-q3",
+      "question": "Henley's ______ remarks about my presentation did not bother me because I knew I'd done a good job.",
+      "options": [
+        "derogatory",
+        "voracious",
+        "tactile",
+        "capricious"
+      ],
+      "correctIndex": 0,
+      "explanation": "Derogatory (adj.) means tending to lessen in value, to detract or diminish; disparaging, belittling, injurious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q153"
+    },
+    {
+      "id": "english-sc502-set-07-q4",
+      "question": "Eels swim using a rapid ______ motion that propels them through the water.",
+      "options": [
+        "dissipating",
+        "undulating",
+        "eradicating",
+        "objurgating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Undulating (adj.) means characterized by a wavelike motion.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q154"
+    },
+    {
+      "id": "english-sc502-set-07-q5",
+      "question": "Sick and tired of her boring job, Cecilia began to ______ what it would be like to quit.",
+      "options": [
+        "ponder",
+        "disengage",
+        "negate",
+        "relinquish"
+      ],
+      "correctIndex": 0,
+      "explanation": "To ponder (v.) is to weigh carefully in the mind.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q155"
+    },
+    {
+      "id": "english-sc502-set-07-q6",
+      "question": "The way my father likes to ______with any salesperson to see if he can bargain for a lower price is embarrassing.",
+      "options": [
+        "striate",
+        "variegate",
+        "capitulate",
+        "wrangle"
+      ],
+      "correctIndex": 3,
+      "explanation": "To wrangle (v.) means to bicker, dispute, create a noisy argument.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q156"
+    },
+    {
+      "id": "english-sc502-set-07-q7",
+      "question": "The ______ construction crew built large new buildings all over the East Coast, wherever the demand for qualified workers took them.",
+      "options": [
+        "laconic",
+        "irresolute",
+        "itinerant",
+        "parietal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Itinerant (adj.) means traveling from one place to another, usually on a planned course; working in one place for a short while before moving onto another place to work; wandering.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q157"
+    },
+    {
+      "id": "english-sc502-set-07-q8",
+      "question": "The CEO's large expense accounts proved she was a ______ spender with the company's money.",
+      "options": [
+        "injurious",
+        "ineffectual",
+        "liberal",
+        "malignant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Liberal (adj.) means characterized by generosity or a willingness to give freely in large amounts; untraditional or broad-minded in beliefs.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q158"
+    },
+    {
+      "id": "english-sc502-set-07-q9",
+      "question": "Daniela found the unchanging rhythm of the musical piece to be annoyingly ______.",
+      "options": [
+        "recusant",
+        "monotonous",
+        "irreverent",
+        "coherent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Monotonous (adj.) means tediously lacking in variety; unvarying; repetitious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q159"
+    },
+    {
+      "id": "english-sc502-set-07-q10",
+      "question": "The young, thin boy surprised his wrestling opponent with his ______ strength.",
+      "options": [
+        "fraudulent",
+        "wiry",
+        "frolicsome",
+        "pretentious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wiry (adj.) means thin, but tough and sinewy.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q160"
+    },
+    {
+      "id": "english-sc502-set-07-q11",
+      "question": "The new actress's talents were severely ______ by the local critics; she went on to be a distinguished member of a well-respected acting company.",
+      "options": [
+        "underrated",
+        "berated",
+        "placated",
+        "dissuaded"
+      ],
+      "correctIndex": 0,
+      "explanation": "Underrated (adj.) means undervalued.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q161"
+    },
+    {
+      "id": "english-sc502-set-07-q12",
+      "question": "To hide his insecurity, Barton often acted like a ______ so that he could make people laugh.",
+      "options": [
+        "buffoon",
+        "martyr",
+        "neophyte",
+        "plebian"
+      ],
+      "correctIndex": 0,
+      "explanation": "A buffoon (n.) is a ludicrous or bumbling person, a fool; someone given to clowning and amusing others through ridiculous behavior; a clown or jester.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q162"
+    },
+    {
+      "id": "english-sc502-set-07-q13",
+      "question": "When Arnold's grandmother began to complain about the excruciating pain in her knees and legs, she was referred to an ______ specialist for a diagnosis.",
+      "options": [
+        "optical",
+        "oral",
+        "archeological",
+        "osteopathic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Osteopathic (adj.) means a system of medicine pertaining to the bone and skeletal system.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q163"
+    },
+    {
+      "id": "english-sc502-set-07-q14",
+      "question": "Charlie's ______ behavior made it clear that he had been highly educated in matters of etiquette.",
+      "options": [
+        "decorous",
+        "surreptitious",
+        "erratic",
+        "caustic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Decorous (adj.) means characterized by good taste in manners and conduct, exhibiting propriety or decorum, proper.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q164"
+    },
+    {
+      "id": "english-sc502-set-07-q15",
+      "question": "Staring at the ______ crystal blue water of the sea, Eileen thought she had never seen anything so beautiful.",
+      "options": [
+        "flamboyant",
+        "appalling",
+        "devious",
+        "pristine"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pristine (adj.) means pure, fresh and clean, as if new; original or primitive.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q165"
+    },
+    {
+      "id": "english-sc502-set-07-q16",
+      "question": "Wearing the designer's latest fashions, the ______ clothing model sashayed down the runway.",
+      "options": [
+        "jaunty",
+        "tranquil",
+        "fanatical",
+        "recessive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jaunty (adj.) means sprightly in manner; stylish or smart in dress.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q166"
+    },
+    {
+      "id": "english-sc502-set-07-q17",
+      "question": "Given his ______ nature, it was appropriate that he decided to be a trial lawyer after law school.",
+      "options": [
+        "lackluster",
+        "engrossed",
+        "penitent",
+        "litigious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Litigious (adj.) means inclined to disagree or dispute, especially in lawsuits; argumentative.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q167"
+    },
+    {
+      "id": "english-sc502-set-07-q18",
+      "question": "After her relationship ended, Patty, feeling ______, insisted on playing sad love songs repeatedly.",
+      "options": [
+        "infallible",
+        "plausible",
+        "formative",
+        "mawkish"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mawkish (adj.) means characterized by excessive sentimentality; overly emotional.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q168"
+    },
+    {
+      "id": "english-sc502-set-07-q19",
+      "question": "Sanji went abroad as a ______ young man; when he returned two years later, he seemed like an experienced man of the world.",
+      "options": [
+        "sardonic",
+        "egalitarian",
+        "reticent",
+        "callow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Callow (adj.) means lacking maturity or experience; immature, naïve.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q169"
+    },
+    {
+      "id": "english-sc502-set-07-q20",
+      "question": "Normally distinguished and reserved, Robert would act ______ when he joined his friends to cheer for their old high school team at annual the homecoming game.",
+      "options": [
+        "indignant",
+        "oafish",
+        "poignant",
+        "reputable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oafish (adj.) means acting stupid, goofy, or clumsy.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q170"
+    },
+    {
+      "id": "english-sc502-set-07-q21",
+      "question": "The protesters were concerned that the proposed legislation would have a(n) ______ effect on the state's nature preserves.",
+      "options": [
+        "scintillating",
+        "deleterious",
+        "insipid",
+        "punctilious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deleterious (adj.) means having a harmful or adverse effect; destructive, hurtful, noxious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q171"
+    },
+    {
+      "id": "english-sc502-set-07-q22",
+      "question": "Not swayed by his student's ______ flattery, the professor told him that his grade would not be changed.",
+      "options": [
+        "forlorn",
+        "striated",
+        "undulating",
+        "unctuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Unctuous (adj.) means characterized by insincere earnestness; oily or fatty in appearance.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q172"
+    },
+    {
+      "id": "english-sc502-set-07-q23",
+      "question": "Tonya found Isaac's public declarations of his love for her ______ and embarrassing.",
+      "options": [
+        "necrotic",
+        "intriguing",
+        "witless",
+        "malodorous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Witless (adj.) means foolish, indiscreet, or silly.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q173"
+    },
+    {
+      "id": "english-sc502-set-07-q24",
+      "question": "The young kitten had a ______ look on its face when it noticed the menacing dog entering the yard.",
+      "options": [
+        "servile",
+        "diligent",
+        "scornful",
+        "pavid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pavid (adj.) means timid or fearful.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q174"
+    },
+    {
+      "id": "english-sc502-set-07-q25",
+      "question": "According to pirate lore, a terrible ______ would follow whoever opened the treasure chest.",
+      "options": [
+        "precursor",
+        "precession",
+        "rendition",
+        "malediction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Malediction (n.) is a curse or a proclaiming of a curse against someone; an imprecation.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 07",
+      "sourceTag": "501 Sentence Completion • Set 07 Q175"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-07-fc1",
+      "front": "brooding",
+      "back": "To brood (v.) is to be in deep thought, to think moodily or anxiously about something; to cover over, as with wings, in order to protect; to hang over, as of something threatening, dark, or menacing, to loom; to be silent or sullen, sulk; to sit on or hatch eggs.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc2",
+      "front": "riddled",
+      "back": "To riddle (v.) means to pierce with many holes.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc3",
+      "front": "derogatory",
+      "back": "Derogatory (adj.) means tending to lessen in value, to detract or diminish; disparaging, belittling, injurious.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc4",
+      "front": "undulating",
+      "back": "Undulating (adj.) means characterized by a wavelike motion.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc5",
+      "front": "ponder",
+      "back": "To ponder (v.) is to weigh carefully in the mind.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc6",
+      "front": "wrangle",
+      "back": "To wrangle (v.) means to bicker, dispute, create a noisy argument.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc7",
+      "front": "itinerant",
+      "back": "Itinerant (adj.) means traveling from one place to another, usually on a planned course; working in one place for a short while before moving onto another place to work; wandering.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc8",
+      "front": "liberal",
+      "back": "Liberal (adj.) means characterized by generosity or a willingness to give freely in large amounts; untraditional or broad-minded in beliefs.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc9",
+      "front": "monotonous",
+      "back": "Monotonous (adj.) means tediously lacking in variety; unvarying; repetitious.",
+      "tag": "Sentence Completion Set 07"
+    },
+    {
+      "id": "english-sc502-set-07-fc10",
+      "front": "wiry",
+      "back": "Wiry (adj.) means thin, but tough and sinewy.",
+      "tag": "Sentence Completion Set 07"
+    }
+  ]
+}

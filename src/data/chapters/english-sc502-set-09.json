@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-09",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 09: Questions 201–225 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 09 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 09",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 09: Sentence Completion Vocabulary & Notes (Q201–Q225)\n\n- **Q201 (`accosted`):** To accost (v.) means to approach and speak to someone, usually in a bold and aggressive manner as with a demand.\n- **Q202 (`forfeit`):** To forfeit (v.) means to be deprived of or lose the right to by the act of a crime, offense, fault, breach, or error.\n- **Q203 (`quips`):** A quip (n.) is a sarcastic or cutting jest; a witty remark.\n- **Q204 (`tantalizing`):** Tantalizing (adj.) means tempting, attractive, often via the senses.\n- **Q205 (`overwrought`):** Overwrought (adj.) means labored to excess; anxious, agitated.\n- **Q206 (`stigma`):** Stigma means a mark of infamy or token of disgrace.\n- **Q207 (`haggle`):** To haggle (v.) means to bargain, such as over a price, or dispute in a petty way; to wrangle.\n- **Q208 (`lauded`):** To laud (v.) is to praise, honor, or glorify.\n- **Q209 (`partake`):** To partake (v.) is to have a share or take part.\n- **Q210 (`marauding`):** To maraud (v.) is to rove and raid in quest of plunder.\n- **Q211 (`acerbic`):** Acerbic (adj.) means sour or bitter in taste; sharp or biting in tone, character, or expression.\n- **Q212 (`frenetic`):** Frenetic (adj.) means wildly excited or agitated, frenzied, frantic.\n- **Q213 (`quarantine`):** To quarantine (v.) means to restrict the entrance to and exit from any place under observation for infectious disease.\n- **Q214 (`toilsome`):** Toilsome (adj.) means laborious or hard work.\n- **Q215 (`whet`):** To whet (v.) means to make more keen or eager.\n- **Q216 (`hovel`):** A hovel (n.) is a small crude house; a filthy or disorganized hut or shed.\n- **Q217 (`latitude`):** Latitude (n.) is freedom from normal limitations or restraints in conduct; an angular distance from a plane of reference.\n- **Q218 (`transmute`):** To transmute (v.) means to change in nature, substance, or form.\n- **Q219 (`gratuitous`):** Gratuitous (adj.) means unjustified or unnecessary; of no cost.\n- **Q220 (`acquitted`):** To acquit (v.) means to free or clear from an accusation or charge; to release or discharge from a duty, obligation, or debt; to behave oneself in a certain manner.\n- **Q221 (`fodder`):** Fodder (n.) is a consumable, often inferior resource or item, high in demand and usually abundant in supply.\n- **Q222 (`quell`):** To quell (v.) means to cease or suppress.\n- **Q223 (`parvis`):** A parvis (n.) is the porch or area before a building (as a church).\n- **Q224 (`wantonness`):** Wantonness (n.) means recklessness; bawdy; merciless.\n- **Q225 (`joists`):** Joist (n.) is a small, horizontal beam that supports a ceiling or floor, usually made of wood, reinforced concrete, or steel.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-09-q1",
+      "question": "When Melinda arrived in the impoverished city, she was immediately ______ by bands of children begging for food.",
+      "options": [
+        "bedraggled",
+        "accosted",
+        "infiltrated",
+        "rebuked"
+      ],
+      "correctIndex": 1,
+      "explanation": "To accost (v.) means to approach and speak to someone, usually in a bold and aggressive manner as with a demand.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q201"
+    },
+    {
+      "id": "english-sc502-set-09-q2",
+      "question": "According to the terms of the agreement, if Nicole defaulted on her loan, she would have to ______ her house and car, both which would become property of the bank.",
+      "options": [
+        "usurp",
+        "evince",
+        "debut",
+        "forfeit"
+      ],
+      "correctIndex": 3,
+      "explanation": "To forfeit (v.) means to be deprived of or lose the right to by the act of a crime, offense, fault, breach, or error.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q202"
+    },
+    {
+      "id": "english-sc502-set-09-q3",
+      "question": "Tony was tired of roommate's petty ______ about his personal life, so he moved out.",
+      "options": [
+        "appeasements",
+        "quips",
+        "quotas",
+        "rallies"
+      ],
+      "correctIndex": 1,
+      "explanation": "A quip (n.) is a sarcastic or cutting jest; a witty remark.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q203"
+    },
+    {
+      "id": "english-sc502-set-09-q4",
+      "question": "The food at the buffet table was a ______ array of delights that even the most disciplined dieter would find difficult to resist.",
+      "options": [
+        "tempestuous",
+        "tantamount",
+        "truculent",
+        "tantalizing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tantalizing (adj.) means tempting, attractive, often via the senses.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q204"
+    },
+    {
+      "id": "english-sc502-set-09-q5",
+      "question": "After fighting the five-alarm fire, the ______ firefighter could not relax enough to unwind and get some rest.",
+      "options": [
+        "amicable",
+        "treacherous",
+        "pliable",
+        "overwrought"
+      ],
+      "correctIndex": 3,
+      "explanation": "Overwrought (adj.) means labored to excess; anxious, agitated.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q205"
+    },
+    {
+      "id": "english-sc502-set-09-q6",
+      "question": "For years Henry bore the ______ of being the only man in five generations of his family not to make the varsity baseball team.",
+      "options": [
+        "stigma",
+        "brunt",
+        "treatise",
+        "scintillation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stigma means a mark of infamy or token of disgrace.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q206"
+    },
+    {
+      "id": "english-sc502-set-09-q7",
+      "question": "Tabitha found an overpriced dining table at the antique shop and tried to ______ with the shopkeeper, but he refused to lower the price.",
+      "options": [
+        "haggle",
+        "stipulate",
+        "annunciate",
+        "ruminate"
+      ],
+      "correctIndex": 0,
+      "explanation": "To haggle (v.) means to bargain, such as over a price, or dispute in a petty way; to wrangle.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q207"
+    },
+    {
+      "id": "english-sc502-set-09-q8",
+      "question": "The firefighter was ______ in the news for his heroic rescue of a child from a burning house.",
+      "options": [
+        "mandated",
+        "inferred",
+        "reconstituted",
+        "lauded"
+      ],
+      "correctIndex": 3,
+      "explanation": "To laud (v.) is to praise, honor, or glorify.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q208"
+    },
+    {
+      "id": "english-sc502-set-09-q9",
+      "question": "Although she was on a diet, Hannah intended to ______ in the feast of Thanksgiving.",
+      "options": [
+        "dilate",
+        "enervate",
+        "expunge",
+        "partake"
+      ],
+      "correctIndex": 3,
+      "explanation": "To partake (v.) is to have a share or take part.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q209"
+    },
+    {
+      "id": "english-sc502-set-09-q10",
+      "question": "The villagers locked their doors when they heard about the pirates who were ______ unprotected villages along the island's coastline.",
+      "options": [
+        "reforming",
+        "marauding",
+        "reclaiming",
+        "conceding"
+      ],
+      "correctIndex": 1,
+      "explanation": "To maraud (v.) is to rove and raid in quest of plunder.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q210"
+    },
+    {
+      "id": "english-sc502-set-09-q11",
+      "question": "I could tell by Angelica's ______ tone that she was still very angry with me.",
+      "options": [
+        "ingratiating",
+        "adjacent",
+        "oblique",
+        "acerbic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acerbic (adj.) means sour or bitter in taste; sharp or biting in tone, character, or expression.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q211"
+    },
+    {
+      "id": "english-sc502-set-09-q12",
+      "question": "After years of living at a(n) ______ pace, Paola decided it was time to slow down and learn how to relax.",
+      "options": [
+        "frenetic",
+        "pedestrian",
+        "pretentious",
+        "colloquial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frenetic (adj.) means wildly excited or agitated, frenzied, frantic.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q212"
+    },
+    {
+      "id": "english-sc502-set-09-q13",
+      "question": "The hospital had an outbreak of chicken pox and was forced to ______ all patients and staff to prevent more infected victims.",
+      "options": [
+        "clandestine",
+        "saturate",
+        "germinate",
+        "quarantine"
+      ],
+      "correctIndex": 3,
+      "explanation": "To quarantine (v.) means to restrict the entrance to and exit from any place under observation for infectious disease.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q213"
+    },
+    {
+      "id": "english-sc502-set-09-q14",
+      "question": "Living on several acres of land dotted with oak and maple trees makes autumn leaf-raking a ______ task.",
+      "options": [
+        "fatuous",
+        "toilsome",
+        "tardy",
+        "obsequious"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toilsome (adj.) means laborious or hard work.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q214"
+    },
+    {
+      "id": "english-sc502-set-09-q15",
+      "question": "Acting in the high school play served to ______ Ander's appetite for professional acting.",
+      "options": [
+        "satiate",
+        "whet",
+        "purport",
+        "incriminate"
+      ],
+      "correctIndex": 1,
+      "explanation": "To whet (v.) means to make more keen or eager.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q215"
+    },
+    {
+      "id": "english-sc502-set-09-q16",
+      "question": "It would take many hours of cleaning and repairing for the young family to transform the ______ into a clean and comfortable little cottage.",
+      "options": [
+        "territory",
+        "manor",
+        "hovel",
+        "demesne"
+      ],
+      "correctIndex": 2,
+      "explanation": "A hovel (n.) is a small crude house; a filthy or disorganized hut or shed.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q216"
+    },
+    {
+      "id": "english-sc502-set-09-q17",
+      "question": "Ms. Lu allowed her son a great deal of ______ in spending his birthday money, because she believed it should be his decision.",
+      "options": [
+        "injunction",
+        "assimilation",
+        "latitude",
+        "declamation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Latitude (n.) is freedom from normal limitations or restraints in conduct; an angular distance from a plane of reference.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q217"
+    },
+    {
+      "id": "english-sc502-set-09-q18",
+      "question": "It was once believed that alchemists could ______ common metals to gold.",
+      "options": [
+        "transmute",
+        "commute",
+        "execute",
+        "repute"
+      ],
+      "correctIndex": 0,
+      "explanation": "To transmute (v.) means to change in nature, substance, or form.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q218"
+    },
+    {
+      "id": "english-sc502-set-09-q19",
+      "question": "The close-up of the actor drinking the popular brand of cola in the movie was a ______ display of commercialism.",
+      "options": [
+        "dispassionate",
+        "languid",
+        "apathetic",
+        "gratuitous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gratuitous (adj.) means unjustified or unnecessary; of no cost.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q219"
+    },
+    {
+      "id": "english-sc502-set-09-q20",
+      "question": "Juneod was ______ after his alibi proved that he could not have committed the crime.",
+      "options": [
+        "acquitted",
+        "protracted",
+        "derided",
+        "denounced"
+      ],
+      "correctIndex": 0,
+      "explanation": "To acquit (v.) means to free or clear from an accusation or charge; to release or discharge from a duty, obligation, or debt; to behave oneself in a certain manner.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q220"
+    },
+    {
+      "id": "english-sc502-set-09-q21",
+      "question": "This summer's movies are ______ for audiences of escape-the-heat mindless entertainment—not one film offers a substantive or even plausible plot.",
+      "options": [
+        "privation",
+        "dulcet",
+        "jargon",
+        "fodder"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fodder (n.) is a consumable, often inferior resource or item, high in demand and usually abundant in supply.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q221"
+    },
+    {
+      "id": "english-sc502-set-09-q22",
+      "question": "The dictator used propaganda and intimidation to ______ the revolution.",
+      "options": [
+        "prelude",
+        "intimate",
+        "congregate",
+        "quell"
+      ],
+      "correctIndex": 3,
+      "explanation": "To quell (v.) means to cease or suppress.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q222"
+    },
+    {
+      "id": "english-sc502-set-09-q23",
+      "question": "Standing on the ______, the preacher greeted the parishioners every Sunday morning.",
+      "options": [
+        "steeple",
+        "pillar",
+        "parvis",
+        "manifestation"
+      ],
+      "correctIndex": 2,
+      "explanation": "A parvis (n.) is the porch or area before a building (as a church).",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q223"
+    },
+    {
+      "id": "english-sc502-set-09-q24",
+      "question": "Simona's ______ with her money caught up with her when she didn't have the resources to buy a badly needed new car.",
+      "options": [
+        "miserliness",
+        "thriftiness",
+        "wantonness",
+        "intuition"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wantonness (n.) means recklessness; bawdy; merciless.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q224"
+    },
+    {
+      "id": "english-sc502-set-09-q25",
+      "question": "The architect designed the ceiling using wood ______ that would remain uncovered, creating a rustic ambience in the living room.",
+      "options": [
+        "pediments",
+        "joists",
+        "mullions",
+        "banisters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Joist (n.) is a small, horizontal beam that supports a ceiling or floor, usually made of wood, reinforced concrete, or steel.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 09",
+      "sourceTag": "501 Sentence Completion • Set 09 Q225"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-09-fc1",
+      "front": "accosted",
+      "back": "To accost (v.) means to approach and speak to someone, usually in a bold and aggressive manner as with a demand.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc2",
+      "front": "forfeit",
+      "back": "To forfeit (v.) means to be deprived of or lose the right to by the act of a crime, offense, fault, breach, or error.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc3",
+      "front": "quips",
+      "back": "A quip (n.) is a sarcastic or cutting jest; a witty remark.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc4",
+      "front": "tantalizing",
+      "back": "Tantalizing (adj.) means tempting, attractive, often via the senses.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc5",
+      "front": "overwrought",
+      "back": "Overwrought (adj.) means labored to excess; anxious, agitated.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc6",
+      "front": "stigma",
+      "back": "Stigma means a mark of infamy or token of disgrace.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc7",
+      "front": "haggle",
+      "back": "To haggle (v.) means to bargain, such as over a price, or dispute in a petty way; to wrangle.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc8",
+      "front": "lauded",
+      "back": "To laud (v.) is to praise, honor, or glorify.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc9",
+      "front": "partake",
+      "back": "To partake (v.) is to have a share or take part.",
+      "tag": "Sentence Completion Set 09"
+    },
+    {
+      "id": "english-sc502-set-09-fc10",
+      "front": "marauding",
+      "back": "To maraud (v.) is to rove and raid in quest of plunder.",
+      "tag": "Sentence Completion Set 09"
+    }
+  ]
+}

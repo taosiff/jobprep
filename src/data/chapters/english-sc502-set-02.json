@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-02",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 02: Questions 26–50 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 02 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 02",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 02: Sentence Completion Vocabulary & Notes (Q26–Q50)\n\n- **Q26 (`jesting`):** Jesting (adj.) means characterized by making jests; joking; playful.\n- **Q27 (`prone`):** Prone (adj.) means a tendency or inclination to something.\n- **Q28 (`antebellum`):** Antebellum (adj.) means belonging to the period before a war, especially the American Civil War.\n- **Q29 (`encroached`):** To encroach (v.) means to gradually or stealthily take the rights or possessions of another; to advance beyond proper or formal limits; trespass.\n- **Q30 (`proficient`):** Proficient (adj.) means well versed in any business or branch of learning; adept.\n- **Q31 (`probe`):** To probe (v.) is to examine thoroughly; tentatively survey.\n- **Q32 (`jovial`):** Jovial (adj.) means showing hearty good cheer; marked with the spirit of jolly merriment.\n- **Q33 (`invulnerable`):** Invulnerable (adj.) means incapable of being damaged or wounded; unassailable or invincible.\n- **Q34 (`judicious`):** Judicious (adj.) means being wise or prudent; showing good judgment; sensible.\n- **Q35 (`flagrant`):** Flagrant (adj.) means conspicuously and outrageously bad, offensive, or reprehensible.\n- **Q36 (`malignant`):** Malignant (adj.) means disposed to cause distress or inflict suffering intentionally; inclining to produce death; an injurious infiltration.\n- **Q37 (`apocryphal`):** Apocryphal (adj.) means of questionable authenticity or doubtful authority; fictitious, false.\n- **Q38 (`procrastinate`):** To procrastinate (v.) is to put off from day to day.\n- **Q39 (`tactful`):** Tacit (adj.) means unspoken yet understood.\n- **Q40 (`apogee`):** Apogee (n.) means the highest or farthest point, culmination; the point in its orbit where a satellite is at the greatest distance from the body it is orbiting.\n- **Q41 (`jubilant`):** Jubilant (adj.) means rejoicing; expressing joyfulness; exulting.\n- **Q42 (`fawning`):** Fawning (adj.) means attempting to win favor or attention by excessive flattery, ingratiating displays of affection, or servile compliance; obsequious.\n- **Q43 (`travesty`):** Travesty (n.) means a parody; a grotesque imitation with the intent to ridicule.\n- **Q44 (`mottled`):** Mottled (adj.) means blotched or spotted with different colors or shades.\n- **Q45 (`flourished`):** To flourish (v.) is (of artists) to be in a state of high productivity, excellence, or influence; to grow luxuriously, thrive; to fare well, prosper, increase in wealth, honor, comfort or whatever is desirable; to make bold, sweeping movements.\n- **Q46 (`flummoxed`):** To flummox (v.) is to confuse, perplex, bewilder.\n- **Q47 (`protagonist`):** A protagonist (n.) is the main character in a drama.\n- **Q48 (`wreak`):** To wreak (v.) means to inflict, as a revenge or punishment.\n- **Q49 (`aplomb`):** Aplomb (n.) is self-assurance, composure, poise, especially under strain.\n- **Q50 (`mandate`):** Mandate (n.) is a command or authoritative instruction.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-02-q1",
+      "question": "Phillip's ______ tone endeared him to his comical friends, but irritated his serious father.",
+      "options": [
+        "aloof",
+        "jesting",
+        "grave",
+        "earnest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesting (adj.) means characterized by making jests; joking; playful.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q26"
+    },
+    {
+      "id": "english-sc502-set-02-q2",
+      "question": "Brian's pale Irish skin was ______ to burn if he spent too much time in the sun.",
+      "options": [
+        "prone",
+        "urbane",
+        "eminent",
+        "erect"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prone (adj.) means a tendency or inclination to something.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q27"
+    },
+    {
+      "id": "english-sc502-set-02-q3",
+      "question": "A fan of historical fiction, Joline is now reading a novel about slavery in the ______ South.",
+      "options": [
+        "decorous",
+        "rogue",
+        "droll",
+        "antebellum"
+      ],
+      "correctIndex": 3,
+      "explanation": "Antebellum (adj.) means belonging to the period before a war, especially the American Civil War.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q28"
+    },
+    {
+      "id": "english-sc502-set-02-q4",
+      "question": "Over the years the Wilsons slowly ______ upon the Jacksons' property, moving the stone markers that divided their lots farther and farther onto the Jacksons' land.",
+      "options": [
+        "encroached",
+        "jettisoned",
+        "conjoined",
+        "repudiated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To encroach (v.) means to gradually or stealthily take the rights or possessions of another; to advance beyond proper or formal limits; trespass.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q29"
+    },
+    {
+      "id": "english-sc502-set-02-q5",
+      "question": "Mary became ______ at typing because she practiced every day for six months.",
+      "options": [
+        "proficient",
+        "reflective",
+        "dormant",
+        "redundant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Proficient (adj.) means well versed in any business or branch of learning; adept.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q30"
+    },
+    {
+      "id": "english-sc502-set-02-q6",
+      "question": "To find out what her husband bought for her birthday, Susan attempted to ______ his family members about his recent shopping excursions.",
+      "options": [
+        "prescribe",
+        "probe",
+        "alienate",
+        "converge"
+      ],
+      "correctIndex": 1,
+      "explanation": "To probe (v.) is to examine thoroughly; tentatively survey.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q31"
+    },
+    {
+      "id": "english-sc502-set-02-q7",
+      "question": "Juan's friends found him in a ______ mood after he learned he would be homecoming king.",
+      "options": [
+        "jovial",
+        "stealthy",
+        "paltry",
+        "gullible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jovial (adj.) means showing hearty good cheer; marked with the spirit of jolly merriment.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q32"
+    },
+    {
+      "id": "english-sc502-set-02-q8",
+      "question": "His suit of armor made the knight ______ to his enemy's attack, and he was able to escape safely to his castle.",
+      "options": [
+        "vulnerable",
+        "churlish",
+        "invulnerable",
+        "static"
+      ],
+      "correctIndex": 2,
+      "explanation": "Invulnerable (adj.) means incapable of being damaged or wounded; unassailable or invincible.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q33"
+    },
+    {
+      "id": "english-sc502-set-02-q9",
+      "question": "Choosing a small, fuel-efficient car is a ______ purchase for a recent college graduate.",
+      "options": [
+        "corrupt",
+        "tedious",
+        "unhallowed",
+        "judicious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Judicious (adj.) means being wise or prudent; showing good judgment; sensible.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q34"
+    },
+    {
+      "id": "english-sc502-set-02-q10",
+      "question": "Such a ______ violation of school policy should be punished by nothing less than expulsion.",
+      "options": [
+        "copious",
+        "flagrant",
+        "raucous",
+        "nominal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flagrant (adj.) means conspicuously and outrageously bad, offensive, or reprehensible.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q35"
+    },
+    {
+      "id": "english-sc502-set-02-q11",
+      "question": "With all of the recent negative events in her life, she felt ______ forces must be at work.",
+      "options": [
+        "resurgent",
+        "premature",
+        "malignant",
+        "punctilious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Malignant (adj.) means disposed to cause distress or inflict suffering intentionally; inclining to produce death; an injurious infiltration.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q36"
+    },
+    {
+      "id": "english-sc502-set-02-q12",
+      "question": "The ______ rumors did a great deal of damage even though they turned out to be false.",
+      "options": [
+        "bemused",
+        "prosaic",
+        "apocryphal",
+        "ebullient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apocryphal (adj.) means of questionable authenticity or doubtful authority; fictitious, false.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q37"
+    },
+    {
+      "id": "english-sc502-set-02-q13",
+      "question": "When her schoolwork got to be too much, Pam had a tendency to ______, which always put her further behind.",
+      "options": [
+        "dedicate",
+        "rejuvenate",
+        "ponder",
+        "procrastinate"
+      ],
+      "correctIndex": 3,
+      "explanation": "To procrastinate (v.) is to put off from day to day.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q38"
+    },
+    {
+      "id": "english-sc502-set-02-q14",
+      "question": "Racha's glance was a ______ invitation to speak later in private about events of the meeting.",
+      "options": [
+        "trecherous",
+        "scintillating",
+        "tactful",
+        "tacit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tacit (adj.) means unspoken yet understood.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q39"
+    },
+    {
+      "id": "english-sc502-set-02-q15",
+      "question": "She reached the ______ of her career with her fourth novel, which won the Pulitzer Prize.",
+      "options": [
+        "harbinger",
+        "apogee",
+        "metamorphosis",
+        "dictum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apogee (n.) means the highest or farthest point, culmination; the point in its orbit where a satellite is at the greatest distance from the body it is orbiting.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q40"
+    },
+    {
+      "id": "english-sc502-set-02-q16",
+      "question": "The ______ townspeople celebrated the soldier's return to his home by adorning trees with yellow ribbons and balloons.",
+      "options": [
+        "somber",
+        "jubilant",
+        "pitiless",
+        "cunning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jubilant (adj.) means rejoicing; expressing joyfulness; exulting.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q41"
+    },
+    {
+      "id": "english-sc502-set-02-q17",
+      "question": "The governor-elect was hounded by a group of ______ lobbyists and others hoping to gain favor with her administration.",
+      "options": [
+        "facetious",
+        "abstruse",
+        "magnanimous",
+        "fawning"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fawning (adj.) means attempting to win favor or attention by excessive flattery, ingratiating displays of affection, or servile compliance; obsequious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q42"
+    },
+    {
+      "id": "english-sc502-set-02-q18",
+      "question": "The mock graduation ceremony—with a trained skunk posing as the college president—was a complete ______ that offended many college officials.",
+      "options": [
+        "tempest",
+        "epitome",
+        "quintessence",
+        "travesty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Travesty (n.) means a parody; a grotesque imitation with the intent to ridicule.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q43"
+    },
+    {
+      "id": "english-sc502-set-02-q19",
+      "question": "The busy, ______ fabric of the clown's tie matched his oversized jacket, which was equally atrocious.",
+      "options": [
+        "mottled",
+        "bleak",
+        "credible",
+        "malleable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mottled (adj.) means blotched or spotted with different colors or shades.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q44"
+    },
+    {
+      "id": "english-sc502-set-02-q20",
+      "question": "Kendrick's talent ______ under the tutelage of Anya Kowalonek, who as a young woman had been the most accomplished pianist in her native Lithuania.",
+      "options": [
+        "bantered",
+        "touted",
+        "flourished",
+        "embellished"
+      ],
+      "correctIndex": 2,
+      "explanation": "To flourish (v.) is (of artists) to be in a state of high productivity, excellence, or influence; to grow luxuriously, thrive; to fare well, prosper, increase in wealth, honor, comfort or whatever is desirable; to make bold, sweeping movements.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q45"
+    },
+    {
+      "id": "english-sc502-set-02-q21",
+      "question": "The children were ______ by the seemingly nonsensical clues until Kinan pointed out that the messages were in code.",
+      "options": [
+        "censured",
+        "striated",
+        "feigned",
+        "flummoxed"
+      ],
+      "correctIndex": 3,
+      "explanation": "To flummox (v.) is to confuse, perplex, bewilder.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q46"
+    },
+    {
+      "id": "english-sc502-set-02-q22",
+      "question": "As the ______ in Romeo and Juliet, Romeo is a hero able to capture the audience's sympathy by continually professing his love for Juliet.",
+      "options": [
+        "protagonist",
+        "enigma",
+        "facade",
+        "activist"
+      ],
+      "correctIndex": 0,
+      "explanation": "A protagonist (n.) is the main character in a drama.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q47"
+    },
+    {
+      "id": "english-sc502-set-02-q23",
+      "question": "The chess master promised to ______ havoc upon his opponent's pawns for taking his bishop.",
+      "options": [
+        "wreak",
+        "warrant",
+        "ensue",
+        "placate"
+      ],
+      "correctIndex": 0,
+      "explanation": "To wreak (v.) means to inflict, as a revenge or punishment.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q48"
+    },
+    {
+      "id": "english-sc502-set-02-q24",
+      "question": "I have always admired Seymour's ______; I've never seen him rattled by anything.",
+      "options": [
+        "aplomb",
+        "confluence",
+        "propriety",
+        "compunction"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aplomb (n.) is self-assurance, composure, poise, especially under strain.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q49"
+    },
+    {
+      "id": "english-sc502-set-02-q25",
+      "question": "The soldiers received a military ______ to inspect all their vehicles before traveling.",
+      "options": [
+        "allotment",
+        "dominion",
+        "affectation",
+        "mandate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mandate (n.) is a command or authoritative instruction.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 02",
+      "sourceTag": "501 Sentence Completion • Set 02 Q50"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-02-fc1",
+      "front": "jesting",
+      "back": "Jesting (adj.) means characterized by making jests; joking; playful.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc2",
+      "front": "prone",
+      "back": "Prone (adj.) means a tendency or inclination to something.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc3",
+      "front": "antebellum",
+      "back": "Antebellum (adj.) means belonging to the period before a war, especially the American Civil War.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc4",
+      "front": "encroached",
+      "back": "To encroach (v.) means to gradually or stealthily take the rights or possessions of another; to advance beyond proper or formal limits; trespass.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc5",
+      "front": "proficient",
+      "back": "Proficient (adj.) means well versed in any business or branch of learning; adept.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc6",
+      "front": "probe",
+      "back": "To probe (v.) is to examine thoroughly; tentatively survey.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc7",
+      "front": "jovial",
+      "back": "Jovial (adj.) means showing hearty good cheer; marked with the spirit of jolly merriment.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc8",
+      "front": "invulnerable",
+      "back": "Invulnerable (adj.) means incapable of being damaged or wounded; unassailable or invincible.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc9",
+      "front": "judicious",
+      "back": "Judicious (adj.) means being wise or prudent; showing good judgment; sensible.",
+      "tag": "Sentence Completion Set 02"
+    },
+    {
+      "id": "english-sc502-set-02-fc10",
+      "front": "flagrant",
+      "back": "Flagrant (adj.) means conspicuously and outrageously bad, offensive, or reprehensible.",
+      "tag": "Sentence Completion Set 02"
+    }
+  ]
+}

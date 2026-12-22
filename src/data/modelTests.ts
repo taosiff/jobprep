@@ -232,6 +232,18 @@ export const MODEL_TEST_PAPERS: ModelTestBlueprint[] = [
     sourcePapers: ['Phenoms-IBA-JS-English.pdf'],
   },
   {
+    id: 'mt-english-sc502-all',
+    title: '502 Sentence Completion Questions — Complete Mock (Sets 01–20, 501 MCQs)',
+    subtitle: 'All 20 sets of LearningExpress Sentence Completion with official vocabulary definitions',
+    examTaker: 'IBA',
+    negativeMark: 0.25,
+    durationMinutes: 150,
+    badge: 'Sentence Completion • 501 MCQs',
+    chapterIds: Array.from({ length: 20 }, (_, i) => `english-sc502-set-${String(i + 1).padStart(2, '0')}`),
+    subjects: ['english'],
+    sourcePapers: ['Sentence_Completion_Questions.pdf (All 20 Sets)'],
+  },
+  {
     id: 'mt-wordsmart-all-13',
     title: 'Word Smart 1 Vocabulary — Sets 01–13 Complete Mock (130 Words, 130 MCQs)',
     subtitle: 'All 13 Word Smart sets (Abash → Brevity) in Set 01 contextual fill-in-the-blank & synonym/antonym style',

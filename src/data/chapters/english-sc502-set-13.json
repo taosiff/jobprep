@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-13",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 13: Questions 301–325 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 13 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 13",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 13: Sentence Completion Vocabulary & Notes (Q301–Q325)\n\n- **Q301 (`obliterate`):** To obliterate (v.) means to blot out or destroy.\n- **Q302 (`adverse`):** Adverse (adj.) means acting against or contrary to; unfavorable; or opposed or opposing.\n- **Q303 (`gimmick`):** A gimmick (n.) is a tricky scheme or gadget.\n- **Q304 (`recruit`):** To recruit (v.) means to seek to induct or enroll; to enlist.\n- **Q305 (`contrite`):** Contrite (adj.) means feeling or expressing sorrow or regret for one's sins or offenses; penitent.\n- **Q306 (`justification`):** Justification (n.) is an explanation or reason that justifies or shows something to be necessary.\n- **Q307 (`jurisdiction`):** Jurisdiction (n.) is authority or power; sphere of power or authority.\n- **Q308 (`satiate`):** To satiate (v.) means to satisfy fully the appetite or desire of.\n- **Q309 (`unutterable`):** Unutterable (adj.) means inexpressible.\n- **Q310 (`obscure`):** Obscure (adj.) means not clearly expressed or easily understood; not easily seen or distinguished.\n- **Q311 (`ardent`):** Ardent (adj.) means characterized by intense emotion or enthusiasm, passionate, fervent; glowing or burning like fire.\n- **Q312 (`gluttony`):** Gluttony (n.) is drinking or eating to excess; excessive indulgence.\n- **Q313 (`relinquish`):** To relinquish (v.) means to give up (something), renounce claim to.\n- **Q314 (`dilettante`):** A dilettante (n.) is an amateur, one who dabbles in an art or field of knowledge for amusement; a lover of fine arts, a connoisseur.\n- **Q315 (`scrupulous`):** Scrupulous (adj.) means extremely careful, cautious in action for fear of doing wrong.\n- **Q316 (`unwieldy`):** Unwieldy (adj.) means moved or managed with difficulty, as from great size or awkward shape.\n- **Q317 (`oracle`):** An oracle (n.) is a person of great knowledge; the place where answers are given, as in a sanctuary.\n- **Q318 (`behemoth`):** A behemoth (n.) is a giant; something or someone who is enormous in size, power, or importance.\n- **Q319 (`impertinent`):** Impertinent (adj.) means improperly bold; rude; lacking good manners.\n- **Q320 (`render`):** To render (v.) means to give in return in compliance with a duty; to make or depict.\n- **Q321 (`disseminate`):** To disseminate (v.) means to scatter widely, diffuse, spread abroad.\n- **Q322 (`knell`):** Knell (n.) is the sound of a bell ringing slowly for a funeral or death.\n- **Q323 (`stringent`):** Stringent (adj.) means rigid, strict, or exacting.\n- **Q324 (`vicissitudes`):** Vicissitudes (n.) means a change, especially a complete change, of condition or circumstances.\n- **Q325 (`blanched`):** To blanch (v.) means to turn pale, as if in fear; to take the color from, whiten.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-13-q1",
+      "question": "In an attempt to ______ the enemy, Braveheart rallied hundreds of fierce warriors.",
+      "options": [
+        "alienate",
+        "scoff",
+        "obliterate",
+        "ostracize"
+      ],
+      "correctIndex": 2,
+      "explanation": "To obliterate (v.) means to blot out or destroy.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q301"
+    },
+    {
+      "id": "english-sc502-set-13-q2",
+      "question": "The film was completed on schedule despite the ______ circumstances regarding the location and extreme weather conditions.",
+      "options": [
+        "tenuous",
+        "imperial",
+        "cryptic",
+        "adverse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adverse (adj.) means acting against or contrary to; unfavorable; or opposed or opposing.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q302"
+    },
+    {
+      "id": "english-sc502-set-13-q3",
+      "question": "The postcard advertised a free cruise to anyone who bought a magazine subscription, but after reading the fine print Sasha found the cruise was just a ______.",
+      "options": [
+        "petition",
+        "gimmick",
+        "compromise",
+        "reference"
+      ],
+      "correctIndex": 1,
+      "explanation": "A gimmick (n.) is a tricky scheme or gadget.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q303"
+    },
+    {
+      "id": "english-sc502-set-13-q4",
+      "question": "Many employers like to visit college campuses and ______ college seniors to work for their companies.",
+      "options": [
+        "daunt",
+        "recruit",
+        "illuminate",
+        "dither"
+      ],
+      "correctIndex": 1,
+      "explanation": "To recruit (v.) means to seek to induct or enroll; to enlist.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q304"
+    },
+    {
+      "id": "english-sc502-set-13-q5",
+      "question": "I could tell by Konrad's ______ manner that he was really sorry for how he had treated Annette.",
+      "options": [
+        "callous",
+        "erratic",
+        "zealous",
+        "contrite"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contrite (adj.) means feeling or expressing sorrow or regret for one's sins or offenses; penitent.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q305"
+    },
+    {
+      "id": "english-sc502-set-13-q6",
+      "question": "The company officials felt the rising cost of health coverage was ______ enough to raise their employees' insurance premiums.",
+      "options": [
+        "moratorium",
+        "justification",
+        "symbolism",
+        "disposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "Justification (n.) is an explanation or reason that justifies or shows something to be necessary.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q306"
+    },
+    {
+      "id": "english-sc502-set-13-q7",
+      "question": "The ______ of the sheriff's department ended at the county line.",
+      "options": [
+        "prerequisite",
+        "emendation",
+        "alliteration",
+        "jurisdiction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jurisdiction (n.) is authority or power; sphere of power or authority.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q307"
+    },
+    {
+      "id": "english-sc502-set-13-q8",
+      "question": "Ralph plays golf every chance he gets; even a weeklong golfing vacation could not ______ his appetite for the game.",
+      "options": [
+        "initiate",
+        "satiate",
+        "relinquish",
+        "revive"
+      ],
+      "correctIndex": 1,
+      "explanation": "To satiate (v.) means to satisfy fully the appetite or desire of.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q308"
+    },
+    {
+      "id": "english-sc502-set-13-q9",
+      "question": "We could not describe the scene before us; it was filled with such ______ beauty.",
+      "options": [
+        "inexorable",
+        "unutterable",
+        "uproarious",
+        "mnemonic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unutterable (adj.) means inexpressible.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q309"
+    },
+    {
+      "id": "english-sc502-set-13-q10",
+      "question": "The subject matter was ______ because the mumbling professor spoke too quickly.",
+      "options": [
+        "obscure",
+        "magnanimous",
+        "treacherous",
+        "vital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Obscure (adj.) means not clearly expressed or easily understood; not easily seen or distinguished.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q310"
+    },
+    {
+      "id": "english-sc502-set-13-q11",
+      "question": "Arnie becomes so ______ when he talks about painting that it is hard not to be infected by his enthusiasm.",
+      "options": [
+        "laconic",
+        "circuitous",
+        "impertinent",
+        "ardent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ardent (adj.) means characterized by intense emotion or enthusiasm, passionate, fervent; glowing or burning like fire.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q311"
+    },
+    {
+      "id": "english-sc502-set-13-q12",
+      "question": "The cruise ship's deliciously appetizing dinner buffets encouraged ______ among the vacationing passengers.",
+      "options": [
+        "gluttony",
+        "squabbling",
+        "equivocation",
+        "restraint"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gluttony (n.) is drinking or eating to excess; excessive indulgence.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q312"
+    },
+    {
+      "id": "english-sc502-set-13-q13",
+      "question": "As the pressures of her business became overwhelming, Charlotte chose to ______ her role as PTA president.",
+      "options": [
+        "expedite",
+        "transgress",
+        "propagate",
+        "relinquish"
+      ],
+      "correctIndex": 3,
+      "explanation": "To relinquish (v.) means to give up (something), renounce claim to.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q313"
+    },
+    {
+      "id": "english-sc502-set-13-q14",
+      "question": "Don't let Julie's enthusiasm fool you; she's just a ______, not a professional dancer.",
+      "options": [
+        "maverick",
+        "denizen",
+        "mercenary",
+        "dilettante"
+      ],
+      "correctIndex": 3,
+      "explanation": "A dilettante (n.) is an amateur, one who dabbles in an art or field of knowledge for amusement; a lover of fine arts, a connoisseur.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q314"
+    },
+    {
+      "id": "english-sc502-set-13-q15",
+      "question": "Normally, Maya would not have made so many spelling mistakes in her essay; she is usually ______ about her spelling.",
+      "options": [
+        "sumptuous",
+        "scurrilous",
+        "ridiculous",
+        "scrupulous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Scrupulous (adj.) means extremely careful, cautious in action for fear of doing wrong.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q315"
+    },
+    {
+      "id": "english-sc502-set-13-q16",
+      "question": "It took four men two hours to move the ______ sofa up three flights of stairs into our apartment.",
+      "options": [
+        "suave",
+        "garrulous",
+        "unwieldy",
+        "pivotal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unwieldy (adj.) means moved or managed with difficulty, as from great size or awkward shape.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q316"
+    },
+    {
+      "id": "english-sc502-set-13-q17",
+      "question": "In the Roman myth, Artemis made a pilgrimage to the ______, hoping to learn the answer to her dilemma.",
+      "options": [
+        "denouement",
+        "decorum",
+        "oracle",
+        "vizier"
+      ],
+      "correctIndex": 2,
+      "explanation": "An oracle (n.) is a person of great knowledge; the place where answers are given, as in a sanctuary.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q317"
+    },
+    {
+      "id": "english-sc502-set-13-q18",
+      "question": "Orson was truly a(n) ______: towering over others at six feet nine inches, he was also one of the most influential and successful producers in the feature film industry.",
+      "options": [
+        "behemoth",
+        "anathema",
+        "demagogue",
+        "viceroy"
+      ],
+      "correctIndex": 0,
+      "explanation": "A behemoth (n.) is a giant; something or someone who is enormous in size, power, or importance.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q318"
+    },
+    {
+      "id": "english-sc502-set-13-q19",
+      "question": "Brian was an ______ child, he was sent to the principal's office on numerous occasions for his rude classroom behavior.",
+      "options": [
+        "impeccable",
+        "impertinent",
+        "observant",
+        "obscure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Impertinent (adj.) means improperly bold; rude; lacking good manners.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q319"
+    },
+    {
+      "id": "english-sc502-set-13-q20",
+      "question": "The defendant waited anxiously for the jury to ______ the decision that would seal his fate.",
+      "options": [
+        "render",
+        "deprecate",
+        "rejuvenate",
+        "disparage"
+      ],
+      "correctIndex": 0,
+      "explanation": "To render (v.) means to give in return in compliance with a duty; to make or depict.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q320"
+    },
+    {
+      "id": "english-sc502-set-13-q21",
+      "question": "We must ______ the information about the agenda changes immediately so that the conference attendees have time to adjust their schedules.",
+      "options": [
+        "burnish",
+        "disseminate",
+        "galvanize",
+        "placate"
+      ],
+      "correctIndex": 1,
+      "explanation": "To disseminate (v.) means to scatter widely, diffuse, spread abroad.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q321"
+    },
+    {
+      "id": "english-sc502-set-13-q22",
+      "question": "During the time of the plague in the little village, the forlorn ______ of the church bells was an almost daily sound.",
+      "options": [
+        "prepossession",
+        "premise",
+        "delectation",
+        "knell"
+      ],
+      "correctIndex": 3,
+      "explanation": "Knell (n.) is the sound of a bell ringing slowly for a funeral or death.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q322"
+    },
+    {
+      "id": "english-sc502-set-13-q23",
+      "question": "If you can adhere to the ______ rules of a military society, the Marines may be an excellent career choice.",
+      "options": [
+        "strident",
+        "raucous",
+        "stringent",
+        "pedantic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stringent (adj.) means rigid, strict, or exacting.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q323"
+    },
+    {
+      "id": "english-sc502-set-13-q24",
+      "question": "The natural ______ of the canyon cause it to be an everlasting source of new adventures and beauty.",
+      "options": [
+        "blandishments",
+        "vicissitudes",
+        "mores",
+        "platitudes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vicissitudes (n.) means a change, especially a complete change, of condition or circumstances.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q324"
+    },
+    {
+      "id": "english-sc502-set-13-q25",
+      "question": "A life-long vegetarian, Xiomara ______ when she learned that the sauce she'd just eaten was made with chicken broth.",
+      "options": [
+        "wavered",
+        "blanched",
+        "coalesced",
+        "stagnated"
+      ],
+      "correctIndex": 1,
+      "explanation": "To blanch (v.) means to turn pale, as if in fear; to take the color from, whiten.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 13",
+      "sourceTag": "501 Sentence Completion • Set 13 Q325"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-13-fc1",
+      "front": "obliterate",
+      "back": "To obliterate (v.) means to blot out or destroy.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc2",
+      "front": "adverse",
+      "back": "Adverse (adj.) means acting against or contrary to; unfavorable; or opposed or opposing.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc3",
+      "front": "gimmick",
+      "back": "A gimmick (n.) is a tricky scheme or gadget.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc4",
+      "front": "recruit",
+      "back": "To recruit (v.) means to seek to induct or enroll; to enlist.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc5",
+      "front": "contrite",
+      "back": "Contrite (adj.) means feeling or expressing sorrow or regret for one's sins or offenses; penitent.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc6",
+      "front": "justification",
+      "back": "Justification (n.) is an explanation or reason that justifies or shows something to be necessary.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc7",
+      "front": "jurisdiction",
+      "back": "Jurisdiction (n.) is authority or power; sphere of power or authority.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc8",
+      "front": "satiate",
+      "back": "To satiate (v.) means to satisfy fully the appetite or desire of.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc9",
+      "front": "unutterable",
+      "back": "Unutterable (adj.) means inexpressible.",
+      "tag": "Sentence Completion Set 13"
+    },
+    {
+      "id": "english-sc502-set-13-fc10",
+      "front": "obscure",
+      "back": "Obscure (adj.) means not clearly expressed or easily understood; not easily seen or distinguished.",
+      "tag": "Sentence Completion Set 13"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-11",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 11: Questions 251–275 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 11 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 11",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 11: Sentence Completion Vocabulary & Notes (Q251–Q275)\n\n- **Q251 (`emissary`):** An emissary (n.) is an agent sent on a mission to represent the interests of someone else.\n- **Q252 (`beleaguered`):** To beleaguer (v.) is to harass, beset, besiege.\n- **Q253 (`posh`):** Posh (adj.) means elegant and fashionable.\n- **Q254 (`norm`):** A norm (n.) is an average standard, pattern, or type.\n- **Q255 (`tremulous`):** Tremulous (adj.) means characterized by quivering or unsteadiness.\n- **Q256 (`vocation`):** Vocation (n.) means a regular occupation or profession.\n- **Q257 (`inadvertent`):** Inadvertent (adj.) means not attentive or heedless; acting carelessly; unintentional.\n- **Q258 (`bucolic`):** Bucolic (adj.) means of or characteristic of country life or people, rustic, especially in an idealized sense; of or characteristic of shepherds or herdsmen, pastoral.\n- **Q259 (`discomfited`):** To discomfit (v.) means to make uneasy, disconcert; to cause to lose one's composure; to break up or thwart the plans of, frustrate.\n- **Q260 (`obliged`):** Obliged (v.) means to be indebted.\n- **Q261 (`trepidation`):** Trepidation (n.) means nervous uncertainty of feeling.\n- **Q262 (`ogre`):** An ogre (n.) is, in popular usage, a cruel person, or a monster.\n- **Q263 (`imposition`):** Imposition (n.) is the act of imposing something such as a burden or duty; an unfair demand.\n- **Q264 (`perforated`):** Perforated (adj.) means with a line of holes to facilitate separation; pierced with a pointed instrument.\n- **Q265 (`vitiated`):** To vitiate (v.) means to spoil; to make faulty or impure; to corrupt morally.\n- **Q266 (`elliptical`):** Elliptical (adj.) means characterized by extreme economy of words or style; of, relating to, or having the shape of an ellipsis.\n- **Q267 (`catalyst`):** A catalyst (n.) is something that precipitates or causes a process or event; (in chemistry) a substance that initiates or accelerates a chemical reaction without itself being affected in the process.\n- **Q268 (`oleander`):** An oleander (n.) is a beautiful but poisonous evergreen shrub.\n- **Q269 (`turgid`):** Turgid (adj.) means swollen.\n- **Q270 (`overt`):** Overt (adj.) means apparent, obvious.\n- **Q271 (`vitriolic`):** Vitriolic (adj.) means bitterly scathing; caustic.\n- **Q272 (`inauspicious`):** Inauspicious (adj.) means not favorable or unfortunate; not promising success.\n- **Q273 (`vogue`):** Vogue (n.) means the prevalent way or fashion.\n- **Q274 (`circuitous`):** Circuitous (adj.) means having or taking a roundabout, lengthy, or indirect course.\n- **Q275 (`encomium`):** Encomium (n.) means a formal expression of praise, a glowing tribute.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-11-q1",
+      "question": "The queen's ______ fell ill during his journey and was unable to negotiate on her behalf when he arrived at the economic summit.",
+      "options": [
+        "penury",
+        "miscreant",
+        "emissary",
+        "denizen"
+      ],
+      "correctIndex": 2,
+      "explanation": "An emissary (n.) is an agent sent on a mission to represent the interests of someone else.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q251"
+    },
+    {
+      "id": "english-sc502-set-11-q2",
+      "question": "Tai was ______ by a series of setbacks that nearly made him miss his deadline.",
+      "options": [
+        "ensconced",
+        "relegated",
+        "beleaguered",
+        "solicited"
+      ],
+      "correctIndex": 2,
+      "explanation": "To beleaguer (v.) is to harass, beset, besiege.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q252"
+    },
+    {
+      "id": "english-sc502-set-11-q3",
+      "question": "New York boasts many ______ restaurants—places that are elegant and frequented by famous movie stars, political figures, and other elite members of society.",
+      "options": [
+        "pungent",
+        "posh",
+        "diminutive",
+        "mediocre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Posh (adj.) means elegant and fashionable.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q253"
+    },
+    {
+      "id": "english-sc502-set-11-q4",
+      "question": "Patsy was shocked to discover how much higher her IQ was than the ______.",
+      "options": [
+        "norm",
+        "stimulation",
+        "prudence",
+        "solitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "A norm (n.) is an average standard, pattern, or type.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q254"
+    },
+    {
+      "id": "english-sc502-set-11-q5",
+      "question": "Although she appeared confident, once she began her speech, the valedictorian's ______ voice indicated her nervousness.",
+      "options": [
+        "supercilious",
+        "resonant",
+        "tenuous",
+        "tremulous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tremulous (adj.) means characterized by quivering or unsteadiness.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q255"
+    },
+    {
+      "id": "english-sc502-set-11-q6",
+      "question": "Danielle cannot seem to find her niche in life; she has changed her ______ at least three times in the past ten years.",
+      "options": [
+        "automation",
+        "vocation",
+        "plethora",
+        "pliancy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vocation (n.) means a regular occupation or profession.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q256"
+    },
+    {
+      "id": "english-sc502-set-11-q7",
+      "question": "The discovery of the new element was ______; the scientist was looking for something else.",
+      "options": [
+        "insignificant",
+        "intrepid",
+        "eloquent",
+        "inadvertent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inadvertent (adj.) means not attentive or heedless; acting carelessly; unintentional.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q257"
+    },
+    {
+      "id": "english-sc502-set-11-q8",
+      "question": "A charming painting of a pleasant ______ landscape hung above Vitaly's fireplace, in marked contrast to the noise and lights of the bustling city outside his window.",
+      "options": [
+        "nascent",
+        "histrionic",
+        "bucolic",
+        "indigenous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bucolic (adj.) means of or characteristic of country life or people, rustic, especially in an idealized sense; of or characteristic of shepherds or herdsmen, pastoral.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q258"
+    },
+    {
+      "id": "english-sc502-set-11-q9",
+      "question": "Aidan, who has always been painfully shy, was very ______ by the news that he would have to do a presentation in front of his classmates.",
+      "options": [
+        "discomfited",
+        "circumvented",
+        "relegated",
+        "promulgated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To discomfit (v.) means to make uneasy, disconcert; to cause to lose one's composure; to break up or thwart the plans of, frustrate.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q259"
+    },
+    {
+      "id": "english-sc502-set-11-q10",
+      "question": "Since his parents had little money, Peter was ______ to his uncle for paying for his college education.",
+      "options": [
+        "alleged",
+        "provided",
+        "obliged",
+        "demented"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obliged (v.) means to be indebted.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q260"
+    },
+    {
+      "id": "english-sc502-set-11-q11",
+      "question": "With great ______, we stepped gingerly onto the planks of the dilapidated bridge that spanned a rocky stream twenty feet below.",
+      "options": [
+        "trepidation",
+        "instigation",
+        "perdition",
+        "refraction"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trepidation (n.) means nervous uncertainty of feeling.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q261"
+    },
+    {
+      "id": "english-sc502-set-11-q12",
+      "question": "At the risk of sounding like an ______, the teacher assigned extra homework for the weekend.",
+      "options": [
+        "oaf",
+        "ogre",
+        "impost",
+        "alcove"
+      ],
+      "correctIndex": 1,
+      "explanation": "An ogre (n.) is, in popular usage, a cruel person, or a monster.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q262"
+    },
+    {
+      "id": "english-sc502-set-11-q13",
+      "question": "Felix felt that his mother's request to run her errands was a huge ______ since he would have rather watched a soccer match with his friends that afternoon.",
+      "options": [
+        "justification",
+        "imposition",
+        "preponderance",
+        "deviation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Imposition (n.) is the act of imposing something such as a burden or duty; an unfair demand.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q263"
+    },
+    {
+      "id": "english-sc502-set-11-q14",
+      "question": "The paper was ______ so that it could be easily removed from the bound notebook.",
+      "options": [
+        "voracious",
+        "infectious",
+        "fickle",
+        "perforated"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perforated (adj.) means with a line of holes to facilitate separation; pierced with a pointed instrument.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q264"
+    },
+    {
+      "id": "english-sc502-set-11-q15",
+      "question": "The mad scientist ______ the potion with acid, making it not only useless, but also dangerous.",
+      "options": [
+        "corrugated",
+        "vitiated",
+        "implemented",
+        "instigated"
+      ],
+      "correctIndex": 1,
+      "explanation": "To vitiate (v.) means to spoil; to make faulty or impure; to corrupt morally.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q265"
+    },
+    {
+      "id": "english-sc502-set-11-q16",
+      "question": "Jayne's paintings were not minimalist, but they were ______, using only the most elemental and essential elements.",
+      "options": [
+        "elliptical",
+        "truculent",
+        "pernicious",
+        "perfunctory"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elliptical (adj.) means characterized by extreme economy of words or style; of, relating to, or having the shape of an ellipsis.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q266"
+    },
+    {
+      "id": "english-sc502-set-11-q17",
+      "question": "Wendell's prolonged illness was the ______ that ignited his interest in science and led to his illustrious career in medical research.",
+      "options": [
+        "hyperbole",
+        "catalyst",
+        "penchant",
+        "insolence"
+      ],
+      "correctIndex": 1,
+      "explanation": "A catalyst (n.) is something that precipitates or causes a process or event; (in chemistry) a substance that initiates or accelerates a chemical reaction without itself being affected in the process.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q267"
+    },
+    {
+      "id": "english-sc502-set-11-q18",
+      "question": "Stopping to admire the ______ in the front yard, the young woman continued on with her gardening duties.",
+      "options": [
+        "paradigm",
+        "compost",
+        "clutter",
+        "oleander"
+      ],
+      "correctIndex": 3,
+      "explanation": "An oleander (n.) is a beautiful but poisonous evergreen shrub.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q268"
+    },
+    {
+      "id": "english-sc502-set-11-q19",
+      "question": "The river, ______ with new-fallen rain, overflowed its banks and flooded the tiny village in a matter of hours.",
+      "options": [
+        "placated",
+        "turgid",
+        "redundant",
+        "equivalent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turgid (adj.) means swollen.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q269"
+    },
+    {
+      "id": "english-sc502-set-11-q20",
+      "question": "In a(n) ______ expression of pleasure, the infant clapped her hands and squealed with joy.",
+      "options": [
+        "overt",
+        "obligatory",
+        "illusive",
+        "peremptory"
+      ],
+      "correctIndex": 0,
+      "explanation": "Overt (adj.) means apparent, obvious.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q270"
+    },
+    {
+      "id": "english-sc502-set-11-q21",
+      "question": "Paula's ______ humor does not amuse many people; rather many find it offensive and hurtful.",
+      "options": [
+        "nebulous",
+        "truncated",
+        "stoic",
+        "vitriolic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vitriolic (adj.) means bitterly scathing; caustic.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q271"
+    },
+    {
+      "id": "english-sc502-set-11-q22",
+      "question": "The play's ______ debut was not a good sign for the struggling producer.",
+      "options": [
+        "unsubstantial",
+        "inauspicious",
+        "copious",
+        "disembodied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inauspicious (adj.) means not favorable or unfortunate; not promising success.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q272"
+    },
+    {
+      "id": "english-sc502-set-11-q23",
+      "question": "At one time it was in ______ for women to wear gloves and hats whenever they were out in public.",
+      "options": [
+        "gore",
+        "gauge",
+        "vogue",
+        "brawn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vogue (n.) means the prevalent way or fashion.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q273"
+    },
+    {
+      "id": "english-sc502-set-11-q24",
+      "question": "To ensure that Brenda wouldn't know where we were going for her birthday, I took the most ______ route I could think of.",
+      "options": [
+        "ardent",
+        "craven",
+        "enigmatic",
+        "circuitous"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circuitous (adj.) means having or taking a roundabout, lengthy, or indirect course.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q274"
+    },
+    {
+      "id": "english-sc502-set-11-q25",
+      "question": "The editorial was essentially a(n) ______ to the governor, praising her for her enactment of a series of environmental laws and for balancing the state budget for the first time in 20 years.",
+      "options": [
+        "juggernaut",
+        "imprecation",
+        "cabal",
+        "encomium"
+      ],
+      "correctIndex": 3,
+      "explanation": "Encomium (n.) means a formal expression of praise, a glowing tribute.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 11",
+      "sourceTag": "501 Sentence Completion • Set 11 Q275"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-11-fc1",
+      "front": "emissary",
+      "back": "An emissary (n.) is an agent sent on a mission to represent the interests of someone else.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc2",
+      "front": "beleaguered",
+      "back": "To beleaguer (v.) is to harass, beset, besiege.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc3",
+      "front": "posh",
+      "back": "Posh (adj.) means elegant and fashionable.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc4",
+      "front": "norm",
+      "back": "A norm (n.) is an average standard, pattern, or type.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc5",
+      "front": "tremulous",
+      "back": "Tremulous (adj.) means characterized by quivering or unsteadiness.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc6",
+      "front": "vocation",
+      "back": "Vocation (n.) means a regular occupation or profession.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc7",
+      "front": "inadvertent",
+      "back": "Inadvertent (adj.) means not attentive or heedless; acting carelessly; unintentional.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc8",
+      "front": "bucolic",
+      "back": "Bucolic (adj.) means of or characteristic of country life or people, rustic, especially in an idealized sense; of or characteristic of shepherds or herdsmen, pastoral.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc9",
+      "front": "discomfited",
+      "back": "To discomfit (v.) means to make uneasy, disconcert; to cause to lose one's composure; to break up or thwart the plans of, frustrate.",
+      "tag": "Sentence Completion Set 11"
+    },
+    {
+      "id": "english-sc502-set-11-fc10",
+      "front": "obliged",
+      "back": "Obliged (v.) means to be indebted.",
+      "tag": "Sentence Completion Set 11"
+    }
+  ]
+}

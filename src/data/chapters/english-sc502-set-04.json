@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-04",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 04: Questions 76–100 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 04 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 04",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 04: Sentence Completion Vocabulary & Notes (Q76–Q100)\n\n- **Q76 (`coveted`):** To covet (v.) is to wish or long for; to feel immoderate desire for that which belongs to another.\n- **Q77 (`ravines`):** A ravine (n.) is a deep narrow canyon.\n- **Q78 (`staid`):** Staid (adj.) means of a steady and sober character; prudently reserved and colorless.\n- **Q79 (`nimble`):** Nimble (adj.) is quick and light in movement, to be agile.\n- **Q80 (`gamut`):** A gamut (n.) is an entire range or a whole series.\n- **Q81 (`lolled`):** To loll (v.) is to lean, recline, or act lazily or indolently; lounge.\n- **Q82 (`vainglory`):** Vainglory (n.) means excessive, pretentious, and demonstrative vanity.\n- **Q83 (`mordant`):** Mordant (adj.) means bitingly sarcastic or harshly caustic.\n- **Q84 (`advocate`):** An advocate (n.) is one who argues for a cause, a supporter or defender; one who pleads on another's behalf.\n- **Q85 (`relented`):** To relent (v.) means to yield or comply.\n- **Q86 (`cow`):** To cow (v.) is to intimidate, frighten with threats or show of force.\n- **Q87 (`torpor`):** Torpor (n.) means extreme sluggishness; lethargy or apathy; dullness.\n- **Q88 (`primal`):** Primal (adj.) means primary, the first in order or the original; primitive.\n- **Q89 (`garrison`):** A garrison (n.) is a fort or outpost where troops are stationed; any military post.\n- **Q90 (`amenable`):** Amenable (adj.) means disposed or willing to comply; responsive, willing; responsible to a higher authority, accountable.\n- **Q91 (`list`):** To list (v.) (related to a vessel) is to incline or to cause to lean to one side.\n- **Q92 (`verdant`):** Verdant (adj.) means green with vegetation.\n- **Q93 (`maltreat`):** To maltreat (v.) means to treat poorly; abuse.\n- **Q94 (`quirt`):** A quirt (n.) is a riding whip with a short handle and braided rawhide leash.\n- **Q95 (`extricate`):** To extricate (v.) is to release from an entanglement or difficulty, disengage.\n- **Q96 (`terminus`):** The terminus (n) is the final point or goal; the final stop on a transportation line.\n- **Q97 (`prosper`):** To prosper (v.) means to be successful.\n- **Q98 (`gelid`):** Gelid (adj.) means icy or extremely cold; possessing a cold or unfriendly manner.\n- **Q99 (`loquacity`):** Loquacity (n.) is talkativeness; the state of continual talking.\n- **Q100 (`vertex`):** Vertex (n.) means the highest point of anything; the apex or summit.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-04-q1",
+      "question": "Zachary was doomed to a miserable life, for no matter how much he had, he always ______ the possessions of others.",
+      "options": [
+        "protracted",
+        "exalted",
+        "engendered",
+        "coveted"
+      ],
+      "correctIndex": 3,
+      "explanation": "To covet (v.) is to wish or long for; to feel immoderate desire for that which belongs to another.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q76"
+    },
+    {
+      "id": "english-sc502-set-04-q2",
+      "question": "Sheila's grueling hike included passing through numerous ______.",
+      "options": [
+        "terrariums",
+        "neoprene",
+        "jurisdictions",
+        "ravines"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ravine (n.) is a deep narrow canyon.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q77"
+    },
+    {
+      "id": "english-sc502-set-04-q3",
+      "question": "The college professor was known on campus as a ______ character—bland but harmless and noble in his ideals.",
+      "options": [
+        "staid",
+        "stagnant",
+        "auspicious",
+        "sterile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Staid (adj.) means of a steady and sober character; prudently reserved and colorless.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q78"
+    },
+    {
+      "id": "english-sc502-set-04-q4",
+      "question": "Because he was so ______, the athlete was able to complete the obstacle course in record time.",
+      "options": [
+        "belligerent",
+        "nimble",
+        "demure",
+        "volatile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nimble (adj.) is quick and light in movement, to be agile.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q79"
+    },
+    {
+      "id": "english-sc502-set-04-q5",
+      "question": "The toy store's extensive inventory offered a ______ of toys from baby items to video games for teenagers.",
+      "options": [
+        "manifold",
+        "lexicon",
+        "burrow",
+        "gamut"
+      ],
+      "correctIndex": 3,
+      "explanation": "A gamut (n.) is an entire range or a whole series.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q80"
+    },
+    {
+      "id": "english-sc502-set-04-q6",
+      "question": "With sunscreen and a good book, April ______ by the pool in her lounge chair while the children swam.",
+      "options": [
+        "ensconced",
+        "sustained",
+        "expelled",
+        "lolled"
+      ],
+      "correctIndex": 3,
+      "explanation": "To loll (v.) is to lean, recline, or act lazily or indolently; lounge.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q81"
+    },
+    {
+      "id": "english-sc502-set-04-q7",
+      "question": "NaQuan had a terrible habit of boasting so much about his smallest accomplishments that his ______ became renowned throughout the small college campus.",
+      "options": [
+        "vainglory",
+        "timidity",
+        "diffidence",
+        "tempestuousness"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vainglory (n.) means excessive, pretentious, and demonstrative vanity.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q82"
+    },
+    {
+      "id": "english-sc502-set-04-q8",
+      "question": "Only a small number of people in the audience laughed at the comic's ______ sense of humor, while the rest found him to be too sarcastic.",
+      "options": [
+        "consequential",
+        "avaricious",
+        "venturous",
+        "mordant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mordant (adj.) means bitingly sarcastic or harshly caustic.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q83"
+    },
+    {
+      "id": "english-sc502-set-04-q9",
+      "question": "He has long been a(n) ______ of year-round school, believing it would significantly improve learning and ease the burden on working parents.",
+      "options": [
+        "advocate",
+        "levity",
+        "detractor",
+        "epiphany"
+      ],
+      "correctIndex": 0,
+      "explanation": "An advocate (n.) is one who argues for a cause, a supporter or defender; one who pleads on another's behalf.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q84"
+    },
+    {
+      "id": "english-sc502-set-04-q10",
+      "question": "Tired of hearing the child whine for more candy, the babysitter finally ______ and offered him a piece of chocolate.",
+      "options": [
+        "relented",
+        "abated",
+        "rendered",
+        "placated"
+      ],
+      "correctIndex": 0,
+      "explanation": "To relent (v.) means to yield or comply.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q85"
+    },
+    {
+      "id": "english-sc502-set-04-q11",
+      "question": "Dogs growl and show their teeth in an attempt to ______ the animal or person they perceive as a threat.",
+      "options": [
+        "bolster",
+        "waylay",
+        "cow",
+        "exacerbate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To cow (v.) is to intimidate, frighten with threats or show of force.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q86"
+    },
+    {
+      "id": "english-sc502-set-04-q12",
+      "question": "In biology class, Sabine observed the slug's ______, its barely discernible movement in the tank.",
+      "options": [
+        "parody",
+        "prescience",
+        "torpor",
+        "insight"
+      ],
+      "correctIndex": 2,
+      "explanation": "Torpor (n.) means extreme sluggishness; lethargy or apathy; dullness.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q87"
+    },
+    {
+      "id": "english-sc502-set-04-q13",
+      "question": "The ______ instinct of a watchdog is to attack strangers who enter its home.",
+      "options": [
+        "judicious",
+        "intimate",
+        "pragmatic",
+        "primal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Primal (adj.) means primary, the first in order or the original; primitive.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q88"
+    },
+    {
+      "id": "english-sc502-set-04-q14",
+      "question": "The battalion's ______ was a well-fortified structure near the enemy lines.",
+      "options": [
+        "labyrinth",
+        "summary",
+        "villa",
+        "garrison"
+      ],
+      "correctIndex": 3,
+      "explanation": "A garrison (n.) is a fort or outpost where troops are stationed; any military post.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q89"
+    },
+    {
+      "id": "english-sc502-set-04-q15",
+      "question": "Much to my surprise, my teenage daughter was ______ to the idea of going out with me on Friday night instead of with her friends.",
+      "options": [
+        "contrite",
+        "impartial",
+        "partisan",
+        "amenable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Amenable (adj.) means disposed or willing to comply; responsive, willing; responsible to a higher authority, accountable.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q90"
+    },
+    {
+      "id": "english-sc502-set-04-q16",
+      "question": "The enormous waves forced the lobster boat to ______ heavily to the starboard side, causing crates of lobsters to topple and fall into the ocean.",
+      "options": [
+        "trifle",
+        "degenerate",
+        "list",
+        "expedite"
+      ],
+      "correctIndex": 2,
+      "explanation": "To list (v.) (related to a vessel) is to incline or to cause to lean to one side.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q91"
+    },
+    {
+      "id": "english-sc502-set-04-q17",
+      "question": "Walking through the ______ forest in spring was a welcome escape from the cold, gray winter we had spent in the city.",
+      "options": [
+        "pliant",
+        "verdant",
+        "factious",
+        "bland"
+      ],
+      "correctIndex": 1,
+      "explanation": "Verdant (adj.) means green with vegetation.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q92"
+    },
+    {
+      "id": "english-sc502-set-04-q18",
+      "question": "Nina called the humane society when she saw her neighbor ______ his dog.",
+      "options": [
+        "mandate",
+        "forebode",
+        "maltreat",
+        "stipulate"
+      ],
+      "correctIndex": 2,
+      "explanation": "To maltreat (v.) means to treat poorly; abuse.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q93"
+    },
+    {
+      "id": "english-sc502-set-04-q19",
+      "question": "Meredith used the ______ to steer the horse and keep him in line.",
+      "options": [
+        "jolt",
+        "bristle",
+        "chine",
+        "quirt"
+      ],
+      "correctIndex": 3,
+      "explanation": "A quirt (n.) is a riding whip with a short handle and braided rawhide leash.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q94"
+    },
+    {
+      "id": "english-sc502-set-04-q20",
+      "question": "Oliver was unable to ______ himself from the difficulties he had caused by forging the documents.",
+      "options": [
+        "reprove",
+        "pique",
+        "oust",
+        "extricate"
+      ],
+      "correctIndex": 3,
+      "explanation": "To extricate (v.) is to release from an entanglement or difficulty, disengage.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q95"
+    },
+    {
+      "id": "english-sc502-set-04-q21",
+      "question": "The ______ of our expedition was still so far away that I felt we would never get there.",
+      "options": [
+        "nadir",
+        "terminus",
+        "speculation",
+        "apex"
+      ],
+      "correctIndex": 1,
+      "explanation": "The terminus (n) is the final point or goal; the final stop on a transportation line.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q96"
+    },
+    {
+      "id": "english-sc502-set-04-q22",
+      "question": "If he expected to ______ as a doctor, Lou knew he would have to study hard in medical school and work long hours to gain experience and skill.",
+      "options": [
+        "perpetrate",
+        "palliate",
+        "palpitate",
+        "prosper"
+      ],
+      "correctIndex": 3,
+      "explanation": "To prosper (v.) means to be successful.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q97"
+    },
+    {
+      "id": "english-sc502-set-04-q23",
+      "question": "Doc Wilson grew up in Florida and was not prepared to face the ______ climate of the Alaskan winter.",
+      "options": [
+        "freshwater",
+        "gelid",
+        "compendious",
+        "subsidiary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gelid (adj.) means icy or extremely cold; possessing a cold or unfriendly manner.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q98"
+    },
+    {
+      "id": "english-sc502-set-04-q24",
+      "question": "Marvin's ______ prevented him from finishing his work and was evidenced in his large phone bills.",
+      "options": [
+        "loquacity",
+        "heroism",
+        "decadence",
+        "depreciation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loquacity (n.) is talkativeness; the state of continual talking.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q99"
+    },
+    {
+      "id": "english-sc502-set-04-q25",
+      "question": "The graph clearly showed the company reaching the ______ in profits during the 1980s when the economy was in a boom period.",
+      "options": [
+        "narthex",
+        "gullet",
+        "gamut",
+        "vertex"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vertex (n.) means the highest point of anything; the apex or summit.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 04",
+      "sourceTag": "501 Sentence Completion • Set 04 Q100"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-04-fc1",
+      "front": "coveted",
+      "back": "To covet (v.) is to wish or long for; to feel immoderate desire for that which belongs to another.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc2",
+      "front": "ravines",
+      "back": "A ravine (n.) is a deep narrow canyon.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc3",
+      "front": "staid",
+      "back": "Staid (adj.) means of a steady and sober character; prudently reserved and colorless.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc4",
+      "front": "nimble",
+      "back": "Nimble (adj.) is quick and light in movement, to be agile.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc5",
+      "front": "gamut",
+      "back": "A gamut (n.) is an entire range or a whole series.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc6",
+      "front": "lolled",
+      "back": "To loll (v.) is to lean, recline, or act lazily or indolently; lounge.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc7",
+      "front": "vainglory",
+      "back": "Vainglory (n.) means excessive, pretentious, and demonstrative vanity.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc8",
+      "front": "mordant",
+      "back": "Mordant (adj.) means bitingly sarcastic or harshly caustic.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc9",
+      "front": "advocate",
+      "back": "An advocate (n.) is one who argues for a cause, a supporter or defender; one who pleads on another's behalf.",
+      "tag": "Sentence Completion Set 04"
+    },
+    {
+      "id": "english-sc502-set-04-fc10",
+      "front": "relented",
+      "back": "To relent (v.) means to yield or comply.",
+      "tag": "Sentence Completion Set 04"
+    }
+  ]
+}

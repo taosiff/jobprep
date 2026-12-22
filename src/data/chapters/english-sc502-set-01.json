@@ -1,0 +1,460 @@
+{
+  "id": "english-sc502-set-01",
+  "subject": "english",
+  "partId": "sentence-completion-502",
+  "title": "Set 01: Questions 1–25 (25 MCQs)",
+  "subtitle": "502 Sentence Completion — Set 01 (Vocabulary Notes, Flashcards & 25 MCQs)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC"
+  ],
+  "difficulty": "Medium",
+  "estimatedMinutes": 18,
+  "tags": [
+    "Sentence Completion",
+    "Set 01",
+    "IBA Vocabulary"
+  ],
+  "notesMarkdown": "## Set 01: Sentence Completion Vocabulary & Notes (Q1–Q25)\n\n- **Q1 (`ravenous`):** Ravenous (adj.) means extremely hungry.\n- **Q2 (`vulgarity`):** Vulgarity (n.) means offensive speech or conduct.\n- **Q3 (`magisterial`):** Magisterial (adj.) means overbearing or offensively self-assured.\n- **Q4 (`punctual`):** Punctual (adj.) means arriving exactly on time.\n- **Q5 (`provoke`):** To provoke (v.) is to incite anger or resentment; to call forth a feeling or action.\n- **Q6 (`scintillated`):** To scintillate (v.) means to emit or send forth sparks or little flashes of light, creating a shimmering effect; to sparkle.\n- **Q7 (`necessitate`):** To necessitate (v.) means to make necessary, especially as a result.\n- **Q8 (`abetted`):** To abet (v.) means to assist, encourage, urge, or aid, usually an act of wrongdoing.\n- **Q9 (`prolific`):** Prolific (adj.) means abundantly creative.\n- **Q10 (`galling`):** Galling (adj.) means irritating, annoying, or exasperating.\n- **Q11 (`abdicate`):** To abdicate (v.) means to formally relinquish or surrender power, office, or responsibility.\n- **Q12 (`volition`):** Volition (n.) means accord; an act or exercise of will.\n- **Q13 (`malodorous`):** Malodorous (adj.) means having a foul-smelling odor.\n- **Q14 (`fetid`):** Fetid (adj.) means having a foul or offensive odor, putrid.\n- **Q15 (`irreverent`):** Irreverent (adj.) means lacking respect or seriousness; not reverent.\n- **Q16 (`keen`):** Keen (adj.) means being extremely sensitive or responsive; having strength of perception.\n- **Q17 (`nefarious`):** Nefarious (adj.) means wicked, vicious, or evil.\n- **Q18 (`maudlin`):** Maudlin (adj.) means excessively and weakly sentimental or tearfully emotional.\n- **Q19 (`complicit`):** Complicit (adj.) means participating in or associated with a questionable act or a crime.\n- **Q20 (`subversion`):** Subversion (n.) means an overthrow, as from the foundation.\n- **Q21 (`malevolence`):** Malevolence (n.) means ill will or malice toward others; hate.\n- **Q22 (`usury`):** Usury (n.) is the lending of money at exorbitant interest rates.\n- **Q23 (`kaleidoscopic`):** Kaleidoscopic (adj.) means continually changing or quickly shifting.\n- **Q24 (`votive`):** Votive (adj.) means dedicated by a vow.\n- **Q25 (`indiscriminate`):** Indiscriminate (adj.) means not discriminating or choosing randomly; haphazard; without distinction.",
+  "mcqs": [
+    {
+      "id": "english-sc502-set-01-q1",
+      "question": "She hadn't eaten all day, and by the time she got home she was ______.",
+      "options": [
+        "blighted",
+        "confutative",
+        "ravenous",
+        "ostentatious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ravenous (adj.) means extremely hungry.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q1"
+    },
+    {
+      "id": "english-sc502-set-01-q2",
+      "question": "The movie offended many of the parents of its younger viewers by including unnecessary ______ in the dialogue.",
+      "options": [
+        "vulgarity",
+        "verbosity",
+        "vocalizations",
+        "garishness"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vulgarity (n.) means offensive speech or conduct.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q2"
+    },
+    {
+      "id": "english-sc502-set-01-q3",
+      "question": "His neighbors found his ______ manner bossy and irritating, and they stopped inviting him to backyard barbeques.",
+      "options": [
+        "insentient",
+        "magisterial",
+        "reparatory",
+        "restorative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Magisterial (adj.) means overbearing or offensively self-assured.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q3"
+    },
+    {
+      "id": "english-sc502-set-01-q4",
+      "question": "Steven is always ______ about showing up for work because he feels that tardiness is a sign of irresponsibility.",
+      "options": [
+        "legible",
+        "tolerable",
+        "punctual",
+        "literal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Punctual (adj.) means arriving exactly on time.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q4"
+    },
+    {
+      "id": "english-sc502-set-01-q5",
+      "question": "Candace would ______ her little sister into an argument by teasing her and calling her names.",
+      "options": [
+        "advocate",
+        "provoke",
+        "perforate",
+        "lamente"
+      ],
+      "correctIndex": 1,
+      "explanation": "To provoke (v.) is to incite anger or resentment; to call forth a feeling or action.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q5"
+    },
+    {
+      "id": "english-sc502-set-01-q6",
+      "question": "The dress Ariel wore ______ with small, glassy beads, creating a shimmering effect.",
+      "options": [
+        "titillated",
+        "reiterated",
+        "scintillated",
+        "enthralled"
+      ],
+      "correctIndex": 2,
+      "explanation": "To scintillate (v.) means to emit or send forth sparks or little flashes of light, creating a shimmering effect; to sparkle.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q6"
+    },
+    {
+      "id": "english-sc502-set-01-q7",
+      "question": "Being able to afford this luxury car will ______ getting a betterpaying job.",
+      "options": [
+        "maximize",
+        "recombinant",
+        "reiterate",
+        "necessitate"
+      ],
+      "correctIndex": 3,
+      "explanation": "To necessitate (v.) means to make necessary, especially as a result.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q7"
+    },
+    {
+      "id": "english-sc502-set-01-q8",
+      "question": "Levina unknowingly ______ the thief by holding open the elevator doors and ensuring his escape.",
+      "options": [
+        "coerced",
+        "proclaimed",
+        "abetted",
+        "sanctioned"
+      ],
+      "correctIndex": 2,
+      "explanation": "To abet (v.) means to assist, encourage, urge, or aid, usually an act of wrongdoing.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q8"
+    },
+    {
+      "id": "english-sc502-set-01-q9",
+      "question": "Shakespeare, a(n) ______ writer, entertained audiences by writing many tragic and comic plays.",
+      "options": [
+        "numeric",
+        "obstinate",
+        "dutiful",
+        "prolific"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prolific (adj.) means abundantly creative.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q9"
+    },
+    {
+      "id": "english-sc502-set-01-q10",
+      "question": "I had the ______ experience of sitting next to an over-talkative passenger on my flight home from Brussels.",
+      "options": [
+        "satisfactory",
+        "commendable",
+        "galling",
+        "acceptable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Galling (adj.) means irritating, annoying, or exasperating.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q10"
+    },
+    {
+      "id": "english-sc502-set-01-q11",
+      "question": "Prince Phillip had to choose: marry the woman he loved and ______ his right to the throne, or marry Lady Fiona and inherit the crown.",
+      "options": [
+        "reprimand",
+        "upbraid",
+        "abdicate",
+        "winnow"
+      ],
+      "correctIndex": 2,
+      "explanation": "To abdicate (v.) means to formally relinquish or surrender power, office, or responsibility.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q11"
+    },
+    {
+      "id": "english-sc502-set-01-q12",
+      "question": "If you will not do your work of your own ______, I have no choice but to penalize you if it is not done on time.",
+      "options": [
+        "predilection",
+        "coercion",
+        "excursion",
+        "volition"
+      ],
+      "correctIndex": 3,
+      "explanation": "Volition (n.) means accord; an act or exercise of will.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q12"
+    },
+    {
+      "id": "english-sc502-set-01-q13",
+      "question": "After sitting in the sink for several days, the dirty, food-encrusted dishes became ______.",
+      "options": [
+        "malodorous",
+        "prevalent",
+        "imposing",
+        "perforated"
+      ],
+      "correctIndex": 0,
+      "explanation": "Malodorous (adj.) means having a foul-smelling odor.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q13"
+    },
+    {
+      "id": "english-sc502-set-01-q14",
+      "question": "Giulia soon discovered the source of the ______ smell in the room: a week-old tuna sandwich that one of the children had hidden in the closet.",
+      "options": [
+        "quaint",
+        "fastidious",
+        "clandestine",
+        "fetid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fetid (adj.) means having a foul or offensive odor, putrid.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q14"
+    },
+    {
+      "id": "english-sc502-set-01-q15",
+      "question": "After making ______ remarks to the President, the reporter was not invited to return to the White House pressroom.",
+      "options": [
+        "hospitable",
+        "itinerant",
+        "enterprising",
+        "irreverent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Irreverent (adj.) means lacking respect or seriousness; not reverent.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q15"
+    },
+    {
+      "id": "english-sc502-set-01-q16",
+      "question": "With her ______ eyesight, Krystyna spotted a trio of deer on the hillside and she reduced the speed of her car.",
+      "options": [
+        "inferior",
+        "keen",
+        "impressionable",
+        "ductile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keen (adj.) means being extremely sensitive or responsive; having strength of perception.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q16"
+    },
+    {
+      "id": "english-sc502-set-01-q17",
+      "question": "With a(n) ______ grin, the boy quickly slipped the candy into his pocket without his mother's knowledge.",
+      "options": [
+        "jaundiced",
+        "nefarious",
+        "stereotypical",
+        "sentimental"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nefarious (adj.) means wicked, vicious, or evil.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q17"
+    },
+    {
+      "id": "english-sc502-set-01-q18",
+      "question": "Her ______ display of tears at work did not impress her new boss, who felt she should try to control her emotions.",
+      "options": [
+        "maudlin",
+        "meritorious",
+        "precarious",
+        "plausible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maudlin (adj.) means excessively and weakly sentimental or tearfully emotional.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q18"
+    },
+    {
+      "id": "english-sc502-set-01-q19",
+      "question": "Johan argued, \"If you know about a crime but don't report it, you are ______ in that crime because you allowed it to happen.\"",
+      "options": [
+        "acquitted",
+        "steadfast",
+        "tenuous",
+        "complicit"
+      ],
+      "correctIndex": 3,
+      "explanation": "Complicit (adj.) means participating in or associated with a questionable act or a crime.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q19"
+    },
+    {
+      "id": "english-sc502-set-01-q20",
+      "question": "The authorities, fearing a ______ of their power, called for a military state in the hopes of restoring order.",
+      "options": [
+        "subversion",
+        "premonition",
+        "predilection",
+        "infusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subversion (n.) means an overthrow, as from the foundation.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q20"
+    },
+    {
+      "id": "english-sc502-set-01-q21",
+      "question": "The story's bitter antagonist felt such great ______ for all of the other characters that as a result, his life was very lonely and he died alone.",
+      "options": [
+        "insurgence",
+        "malevolence",
+        "reciprocation",
+        "declamation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malevolence (n.) means ill will or malice toward others; hate.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q21"
+    },
+    {
+      "id": "english-sc502-set-01-q22",
+      "question": "It is difficult to believe that charging 20% on an outstanding credit card balance isn't ______!",
+      "options": [
+        "bankruptcy",
+        "usury",
+        "novice",
+        "kleptomania"
+      ],
+      "correctIndex": 1,
+      "explanation": "Usury (n.) is the lending of money at exorbitant interest rates.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q22"
+    },
+    {
+      "id": "english-sc502-set-01-q23",
+      "question": "The ______ weather patterns of the tropical island meant tourists had to carry both umbrellas and sunglasses.",
+      "options": [
+        "impertinent",
+        "supplicant",
+        "preeminent",
+        "kaleidoscopic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kaleidoscopic (adj.) means continually changing or quickly shifting.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q23"
+    },
+    {
+      "id": "english-sc502-set-01-q24",
+      "question": "Wedding ceremonies often include the exchange of ______ rings to symbolize the couple's promises to each other.",
+      "options": [
+        "hirsute",
+        "acrimonious",
+        "plaintive",
+        "votive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Votive (adj.) means dedicated by a vow.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q24"
+    },
+    {
+      "id": "english-sc502-set-01-q25",
+      "question": "Kym was ______ in choosing her friends, so her parties were attended by vastly different and sometimes bizarre personalities.",
+      "options": [
+        "indispensable",
+        "indiscriminate",
+        "commensurate",
+        "propulsive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indiscriminate (adj.) means not discriminating or choosing randomly; haphazard; without distinction.",
+      "examTaker": "IBA",
+      "topic": "Sentence Completion Set 01",
+      "sourceTag": "501 Sentence Completion • Set 01 Q25"
+    }
+  ],
+  "written": [],
+  "flashcards": [
+    {
+      "id": "english-sc502-set-01-fc1",
+      "front": "ravenous",
+      "back": "Ravenous (adj.) means extremely hungry.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc2",
+      "front": "vulgarity",
+      "back": "Vulgarity (n.) means offensive speech or conduct.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc3",
+      "front": "magisterial",
+      "back": "Magisterial (adj.) means overbearing or offensively self-assured.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc4",
+      "front": "punctual",
+      "back": "Punctual (adj.) means arriving exactly on time.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc5",
+      "front": "provoke",
+      "back": "To provoke (v.) is to incite anger or resentment; to call forth a feeling or action.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc6",
+      "front": "scintillated",
+      "back": "To scintillate (v.) means to emit or send forth sparks or little flashes of light, creating a shimmering effect; to sparkle.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc7",
+      "front": "necessitate",
+      "back": "To necessitate (v.) means to make necessary, especially as a result.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc8",
+      "front": "abetted",
+      "back": "To abet (v.) means to assist, encourage, urge, or aid, usually an act of wrongdoing.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc9",
+      "front": "prolific",
+      "back": "Prolific (adj.) means abundantly creative.",
+      "tag": "Sentence Completion Set 01"
+    },
+    {
+      "id": "english-sc502-set-01-fc10",
+      "front": "galling",
+      "back": "Galling (adj.) means irritating, annoying, or exasperating.",
+      "tag": "Sentence Completion Set 01"
+    }
+  ]
+}
