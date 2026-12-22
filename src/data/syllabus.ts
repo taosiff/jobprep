@@ -20,6 +20,7 @@ export const SUBJECT_ORDER: SubjectId[] = ['english', 'bangla', 'math', 'gk', 'c
 
 const PHENOM_ENG = 'resource/iba based/Phenoms-IBA-JS-English.pdf';
 const PHENOM_BAN = 'resource/iba based/Phenoms-IBA-JS-Bangla.pdf';
+const AGRADOOT_BAN = 'resource/iba based/অগ্রদূত বাংলা ২০২৬ [students.bd].pdf';
 const BMA_GK = 'resource/army/bma_gk.pdf';
 const MP3_INTL = 'resource/mp3international.pdf';
 const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
@@ -309,6 +310,47 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
     },
   ],
   bangla: [
+    {
+      id: 'agradoot-bangla-sahitya',
+      label: 'Agradoot Bangla — সাহিত্য (Part 1)',
+      banglaLabel: 'প্রথম ভাগ: বাংলা সাহিত্য (Non-Grammar)',
+      description: 'অগ্রদূত বাংলা ২০২৬ — প্রথম ভাগ: বাংলা সাহিত্য (সূচিপত্র অনুযায়ী বাঙালি জাতি, ভাষা, প্রাচীন, মধ্য, আধুনিক যুগ ও কবি-সাহিত্যিক; Wave 1: ১৩৯টি যাচাইকৃত MCQ)',
+      chapters: [
+        { id: 'bangla-agradoot-s01-bangali-bhasha-lipi-jug', group: 'সূচনা ও প্রাচীন যুগ (পৃ. ১০–২৫)', title: '০১. বাঙালি জাতি, বাংলা ভাষার উদ্ভব ও বিকাশ, লিপি ও যুগবিভাগ', topics: ['বাঙালি জাতি', 'উদ্ভব ও বিকাশ', 'বাংলা লিপি', 'যুগবিভাগ'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s02-charyapada', group: 'সূচনা ও প্রাচীন যুগ (পৃ. ১০–২৫)', title: '০২. প্রাচীন যুগ — চর্যাপদ', topics: ['চর্যাপদ', 'পদকর্তা', 'সান্ধ্যভাষা', 'প্রবাদ বাক্য'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s03-andhokar-srikrishnakirtan', group: 'মধ্যযুগ (পৃ. ২৬–৫৫)', title: '০৩. অন্ধকার যুগ ও শ্রীকৃষ্ণকীর্তন', topics: ['অন্ধকার যুগ', 'শ্রীকৃষ্ণকীর্তন'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s04-boishnob-mongolkabyo', group: 'মধ্যযুগ (পৃ. ২৬–৫৫)', title: '০৪. বৈষ্ণব পদাবলি ও মঙ্গলকাব্য', topics: ['বৈষ্ণব পদাবলি', 'মঙ্গলকাব্য'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s05-jiboni-nath-morsiya-lok', group: 'মধ্যযুগ (পৃ. ২৬–৫৫)', title: '০৫. জীবনী, নাথ, মর্সিয়া ও লোকসাহিত্য', topics: ['জীবনী সাহিত্য', 'নাথ সাহিত্য', 'মর্সিয়া সাহিত্য', 'লোকসাহিত্য'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s06-onubad-romantic-arakan-jugsondhi', group: 'মধ্যযুগ (পৃ. ২৬–৫৫)', title: '০৬. অনুবাদ, রোমান্টিক প্রণয়োপাখ্যান, আরাকান রাজসভা ও যুগসন্ধিক্ষণ', topics: ['অনুবাদ সাহিত্য', 'রোমান্টিক প্রণয়োপাখ্যান', 'আরাকান রাজসভা', 'পৃষ্ঠপোষক', 'যুগসন্ধিক্ষণ'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s07-adhunik-goddya-institutions', group: 'আধুনিক যুগ (পৃ. ৫৬–১০৫)', title: '০৭. বাংলা গদ্যসাহিত্য, ফোর্ট উইলিয়াম, শ্রীরামপুর, হিন্দু কলেজ ও বাংলা একাডেমি', topics: ['গদ্যসাহিত্য', 'ফোর্ট উইলিয়াম কলেজ', 'বাংলা একাডেমি'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s08-uponyas-natok-probondho', group: 'আধুনিক যুগ (পৃ. ৫৬–১০৫)', title: '০৮. উপন্যাস, নাটক, প্রবন্ধ, কাব্য, মহাকাব্য ও ছোটগল্প', topics: ['উপন্যাস', 'নাটক', 'প্রবন্ধ', 'ছোটগল্প'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s09-bhasha-muktijuddho-bibidh', group: 'আধুনিক যুগ (পৃ. ৫৬–১০৫)', title: '০৯. ভাষা আন্দোলন, মুক্তিযুদ্ধভিত্তিক গ্রন্থ, চরিত্র, উপাধি, ছদ্মনাম ও পত্রিকা', topics: ['মুক্তিযুদ্ধভিত্তিক গ্রন্থ', 'ছদ্মনাম ও উপাধি', 'বিখ্যাত পঙ্‌ক্তি ও পত্রিকা'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-s10-kobi-sahityik', group: 'বিখ্যাত কবি ও সাহিত্যিক (পৃ. ১১১–৩২০)', title: '১০. বিখ্যাত কবি ও সাহিত্যিকবৃন্দ (বড়ু চণ্ডীদাস → রুদ্র মুহম্মদ শহিদুল্লাহ)', topics: ['রবীন্দ্রনাথ', 'নজরুল', 'মধুসূদন', 'বঙ্কিম', 'জসীমউদ্দীন', 'জীবনানন্দ'], resources: [AGRADOOT_BAN] },
+      ],
+    },
+    {
+      id: 'agradoot-bangla-byakoron',
+      label: 'Agradoot Bangla — ব্যাকরণ (Part 2)',
+      banglaLabel: 'দ্বিতীয় ভাগ: বাংলা ভাষা (Grammar)',
+      description: 'অগ্রদূত বাংলা ২০২৬ — দ্বিতীয় ভাগ: বাংলা ভাষা / ব্যাকরণ (সূচিপত্র অনুযায়ী ২৩৮টি যাচাইকৃত MCQ সহ Wave 1 প্রস্তুত)',
+      chapters: [
+        { id: 'bangla-agradoot-b01-bangla-bhasha', group: 'ভাষা, রীতি ও ব্যাকরণ (পৃ. ৩২৩–৩৪০)', title: '০১. বাংলা ভাষা', topics: ['মৌলিক অংশ', 'ব্রেইল ও ইশারা ভাষা', 'রাষ্ট্রভাষা'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b02-bhashariti', group: 'ভাষা, রীতি ও ব্যাকরণ (পৃ. ৩২৩–৩৪০)', title: '০২. বাংলা ভাষারীতি (সাধু, চলিত, প্রমিত ও উপভাষা)', topics: ['সাধু ও চলিত রীতি', 'প্রমিত রীতি', 'উপভাষা'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b03-byakoron', group: 'ভাষা, রীতি ও ব্যাকরণ (পৃ. ৩২৩–৩৪০)', title: '০৩. ব্যাকরণ', topics: ['ব্যাকরণের উৎপত্তি', 'মনোএল', 'হ্যালহেড', 'রামমোহন'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b04-abhidhan', group: 'ভাষা, রীতি ও ব্যাকরণ (পৃ. ৩২৩–৩৪০)', title: '০৪. অভিধান', topics: ['বর্ণানুক্রম', 'আভিধানিক ক্রম', 'প্রথম অভিধান'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b05-alochyo-bishoy', group: 'ভাষা, রীতি ও ব্যাকরণ (পৃ. ৩২৩–৩৪০)', title: '০৫. বাংলা ব্যাকরণের আলোচ্য বিষয়', topics: ['ধ্বনিতত্ত্ব', 'রূপতত্ত্ব', 'বাক্যতত্ত্ব', 'অর্থতত্ত্ব'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b06-dhwoni-borno', group: 'ধ্বনি, বানান ও সন্ধি (পৃ. ৩৪১–৪৩৪)', title: '০৬. ধ্বনি ও বর্ণ, উচ্চারণ, যুক্তবর্ণ ও ধ্বনি পরিবর্তন', topics: ['স্বর ও ব্যঞ্জনবর্ণ', 'উচ্চারণ', 'ধ্বনি পরিবর্তন'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b07-notto-shotto-banan-bakko', group: 'ধ্বনি, বানান ও সন্ধি (পৃ. ৩৪১–৪৩৪)', title: '০৭. ণ-ত্ব ও ষ-ত্ব বিধান, বানান ও বাক্য শুদ্ধীকরণ', topics: ['ণ-ত্ব ও ষ-ত্ব', 'বানান শুদ্ধি', 'বাক্য শুদ্ধি'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b08-sondhi', group: 'ধ্বনি, বানান ও সন্ধি (পৃ. ৩৪১–৪৩৪)', title: '০৮. সন্ধি', topics: ['স্বরসন্ধি', 'ব্যঞ্জনসন্ধি', 'বিসর্গ সন্ধি'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b09-lingo-purush-dwirukto-bochon', group: 'শব্দতত্ত্ব ও গঠন (পৃ. ৪৩৫–৫৫৯)', title: '০৯. লিঙ্গ, পুরুষ, দ্বিরুক্ত শব্দ, বচন, সংখ্যাবাচক ও পদাশ্রিত নির্দেশক', topics: ['লিঙ্গ', 'পুরুষ', 'দ্বিরুক্ত শব্দ', 'বচন'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b10-somas-uposorgo', group: 'শব্দতত্ত্ব ও গঠন (পৃ. ৪৩৫–৫৫৯)', title: '১০. সমাস ও উপসর্গ', topics: ['সমাস', 'খাঁটি বাংলা ও তৎসম উপসর্গ'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b11-dhatu-prokriti-prottoy-shobdo', group: 'শব্দতত্ত্ব ও গঠন (পৃ. ৪৩৫–৫৫৯)', title: '১১. ধাতু, প্রকৃতি-প্রত্যয় ও শব্দ প্রকরণ', topics: ['ধাতু', 'কৃৎ ও তদ্ধিত প্রত্যয়', 'শব্দ'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b12-somarthok-biporit-protishobdo', group: 'অর্থতত্ত্ব, পদ ও বাক্য (পৃ. ৫৬০–৮১৬)', title: '১২. সমার্থক, বিপরীত, প্রতিশব্দ ও প্রায় সমোচ্চারিত শব্দ', topics: ['সমার্থক শব্দ', 'বিপরীত শব্দ', 'প্রায় সমোচ্চারিত'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b13-pod-karok-onusorgo-bakko', group: 'অর্থতত্ত্ব, পদ ও বাক্য (পৃ. ৫৬০–৮১৬)', title: '১৩. পদ প্রকরণ, ক্রিয়ার কাল ও ভাব, কারক-বিভক্তি, অনুসর্গ ও বাক্য', topics: ['পদ', 'ক্রিয়ার কাল', 'কারক', 'অনুসর্গ', 'বাক্য'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b14-bagdhara-probad-bachyo-joti-paribhashik', group: 'অর্থতত্ত্ব, পদ ও বাক্য (পৃ. ৫৬০–৮১৬)', title: '১৪. বাক্য সংকোচন, বাগধারা, প্রবাদ, বাচ্য, যতি চিহ্ন ও পারিভাষিক শব্দ', topics: ['বাক্য সংকোচন', 'বাগধারা', 'বাচ্য', 'যতি চিহ্ন', 'পারিভাষিক শব্দ'], resources: [AGRADOOT_BAN] },
+        { id: 'bangla-agradoot-b15-bcs-solution', group: 'বিসিএস প্রিলিমিনারি সমাধান (পৃ. ৮১৭–৮৫৪)', title: '১৫. বিসিএস প্রিলিমিনারি পরীক্ষার প্রশ্নের সমাধান (বাংলা)', topics: ['বিসিএস বাংলা সমাধান'], resources: [AGRADOOT_BAN] },
+      ],
+    },
     {
       id: 'phenoms-iba-bangla',
       label: "Phenom's IBA JS Bangla",
