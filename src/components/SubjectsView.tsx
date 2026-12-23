@@ -210,7 +210,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
     const isPrevBank =
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
-      chapter.partId === 'mp3-international';
+      chapter.partId === 'mp3-international' ||
+      chapter.partId === 'agradoot-bangla-sahitya' ||
+      chapter.partId === 'agradoot-bangla-byakoron';
     if (!isPrevBank || chapter.mcqs.length <= 30) return null;
     const setSize = 30;
     const setCount = Math.ceil(chapter.mcqs.length / setSize);
