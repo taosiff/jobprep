@@ -1,0 +1,408 @@
+{
+  "id": "cse-dsa-06-graphs-shortest-paths-mst",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "06. Graphs, Shortest Paths & MST",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (10 Written • 5 MCQs • 12 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "6.1 Graph basics: A graph is G = (V, E), where V is a set of vertices (nodes) and E is a set of edges (connections). It may be directed or undirected, weighted or unweighted. • Degree: number of edges touching a vertex in an undirected graph. • In-degree/out-degree: incoming/ou...",
+    "6.2 Eulerian vs Hamiltonian: An Euler trail uses every edge exactly once; an Euler circuit also returns to its start. A Hamiltonian path visits every vertex exactly once; a Hamiltonian cycle returns to its start after visiting every vertex once. Euler concerns edges; Hamiltonian concerns ...",
+    "6.3 Graph representation: • Adjacency matrix: V × V table; entry is 1 (or weight) if an edge exists. Space O(V 2); edge check O(1). Good for dense graphs. • Adjacency list: each vertex stores its neighbours. Space O(V + E); good for sparse graphs and visiting neighbours.",
+    "6.4 BFS and DFS: Breadth-First Search (BFS) visits level by level using a queue. In an unweighted graph, it finds shortest paths measured by number of edges. Time O(V + E) with adjacency lists. Depth-First Search (DFS) follows one path as far as possible, then backtracks. It u...",
+    "6.5 Topological sorting: A topological order is a linear order of vertices such that for every directed edge u → v, u appears before v. It is possible only for a directed acyclic graph (DAG). Kahn’s algorithm repeatedly removes a vertex with in-degree zero. If fewer than V vertices ar...",
+    "6.6 Dijkstra’s shortest path: Dijkstra finds shortest paths from one source in a graph with non-negative edge weights. 1. Set source distance to 0 and all others to infinity. 2. Repeatedly choose the unvisited vertex with the smallest tentative distance. 3. Mark it final and relax its outg...",
+    "6.7 Bellman–Ford: Bellman–Ford handles negative edge weights. Initialise distances as in Dijkstra. Relax every edge V − 1 times. Then scan all edges once more: if any distance can still be reduced, a reachable negative cycle exists. Time O(V E), space O(V ). It is not a greedy ...",
+    "6.8 Floyd–Warshall: Floyd–Warshall finds all-pairs shortest distances using dynamic programming: D[i][j] ← min(D[i][j], D[i][k] + D[k][j]) for each intermediate vertex k. Time O(V 3), space O(V 2). It supports negative edges but shortest paths are not well-defined for pairs affec...",
+    "6.9 Minimum Spanning Tree (MST): A spanning tree connects all vertices of a connected, undirected graph without cycles. A minimum spanning tree has the minimum total edge weight among all spanning trees. Applications include low-cost network, cable, road and power-line planning. 6.9.1 Prim’s ...",
+    "6.10 Second-best MST: A common method: first build an MST. For each non-tree edge (u, v), add it to the MST; this creates one cycle. Remove the maximum-weight edge on that cycle to get a candidate spanning tree. The smallest candidate weight greater than the MST weight is a second-...",
+    "6.11 A* search and heuristic search: A* ranks a node using f(n) = g(n) + h(n), where g(n) is the known cost from start to n and h(n) estimates the remaining cost. A useful heuristic is non-negative; for optimality, it should be admissible (never overestimate the true remaining cost), and consiste...",
+    "6.12 Minimax: Minimax is used in two-player games. One player (MAX) tries to maximise the score; the opponent (MIN) tries to minimise it. Values are backed up from leaf states toward the root. Alpha-beta pruning skips branches that cannot change the final choice."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-06-fc1",
+      "front": "Explain: Graph basics",
+      "back": "A graph is G = (V, E), where V is a set of vertices (nodes) and E is a set of edges (connections). It may be directed or undirected, weighted or unweighted. • Degree: number of edges touching a vertex in an undirected graph. • In-degree/out-degree: incoming/outgoing edges in a directed graph. • Path: sequence of connected vertices. • Cycle: path that returns"
+    },
+    {
+      "id": "cse-dsa-06-fc2",
+      "front": "Explain: Eulerian vs Hamiltonian",
+      "back": "An Euler trail uses every edge exactly once; an Euler circuit also returns to its start. A Hamiltonian path visits every vertex exactly once; a Hamiltonian cycle returns to its start after visiting every vertex once. Euler concerns edges; Hamiltonian concerns vertices."
+    },
+    {
+      "id": "cse-dsa-06-fc3",
+      "front": "Explain: Graph representation",
+      "back": "• Adjacency matrix: V × V table; entry is 1 (or weight) if an edge exists. Space O(V 2); edge check O(1). Good for dense graphs. • Adjacency list: each vertex stores its neighbours. Space O(V + E); good for sparse graphs and visiting neighbours."
+    },
+    {
+      "id": "cse-dsa-06-fc4",
+      "front": "Explain: BFS and DFS",
+      "back": "Breadth-First Search (BFS) visits level by level using a queue. In an unweighted graph, it finds shortest paths measured by number of edges. Time O(V + E) with adjacency lists. Depth-First Search (DFS) follows one path as far as possible, then backtracks. It uses recursion or a stack. Time O(V + E) with adjacency lists. DFS is useful for cycle detection, con"
+    },
+    {
+      "id": "cse-dsa-06-fc5",
+      "front": "Explain: Topological sorting",
+      "back": "A topological order is a linear order of vertices such that for every directed edge u → v, u appears before v. It is possible only for a directed acyclic graph (DAG). Kahn’s algorithm repeatedly removes a vertex with in-degree zero. If fewer than V vertices are output, a cycle exists. Time O(V + E)."
+    },
+    {
+      "id": "cse-dsa-06-fc6",
+      "front": "Explain: Dijkstra’s shortest path",
+      "back": "Dijkstra finds shortest paths from one source in a graph with non-negative edge weights. 1. Set source distance to 0 and all others to infinity. 2. Repeatedly choose the unvisited vertex with the smallest tentative distance. 3. Mark it final and relax its outgoing edges: if dist[u] + w(u, v) < dist[v], update dist[v]. 4. Stop when all reachable vertices are "
+    },
+    {
+      "id": "cse-dsa-06-fc7",
+      "front": "Explain: Bellman–Ford",
+      "back": "Bellman–Ford handles negative edge weights. Initialise distances as in Dijkstra. Relax every edge V − 1 times. Then scan all edges once more: if any distance can still be reduced, a reachable negative cycle exists. Time O(V E), space O(V ). It is not a greedy algorithm; it is based on repeated relaxation / dynamic-programming reasoning."
+    },
+    {
+      "id": "cse-dsa-06-fc8",
+      "front": "Explain: Floyd–Warshall",
+      "back": "Floyd–Warshall finds all-pairs shortest distances using dynamic programming: D[i][j] ← min(D[i][j], D[i][k] + D[k][j]) for each intermediate vertex k. Time O(V 3), space O(V 2). It supports negative edges but shortest paths are not well-defined for pairs affected by a negative cycle. Afterward, a negative diagonal entry indicates a negative cycle."
+    },
+    {
+      "id": "cse-dsa-06-fc9",
+      "front": "Explain: Minimum Spanning Tree (MST)",
+      "back": "A spanning tree connects all vertices of a connected, undirected graph without cycles. A minimum spanning tree has the minimum total edge weight among all spanning trees. Applications include low-cost network, cable, road and power-line planning. 6.9.1 Prim’s algorithm Start from any vertex. Repeatedly add the minimum-weight edge that connects a visited vert"
+    },
+    {
+      "id": "cse-dsa-06-fc10",
+      "front": "Explain: Second-best MST",
+      "back": "A common method: first build an MST. For each non-tree edge (u, v), add it to the MST; this creates one cycle. Remove the maximum-weight edge on that cycle to get a candidate spanning tree. The smallest candidate weight greater than the MST weight is a second-best MST (when the problem asks for a distinct weight). Efficient implementations use path-maximum q"
+    },
+    {
+      "id": "cse-dsa-06-fc11",
+      "front": "Explain: A* search and heuristic search",
+      "back": "A* ranks a node using f(n) = g(n) + h(n), where g(n) is the known cost from start to n and h(n) estimates the remaining cost. A useful heuristic is non-negative; for optimality, it should be admissible (never overestimate the true remaining cost), and consistency is also commonly required for graph-search implementations. On a grid, Manhattan distance is a c"
+    },
+    {
+      "id": "cse-dsa-06-fc12",
+      "front": "Explain: Minimax",
+      "back": "Minimax is used in two-player games. One player (MAX) tries to maximise the score; the opponent (MIN) tries to minimise it. Values are backed up from leaf states toward the root. Alpha-beta pruning skips branches that cannot change the final choice."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-06-q1",
+      "question": "Which of the following is true regarding Graph Adjacency Matrix representation?",
+      "options": [
+        "Adjacency matrix is better for a dense graph",
+        "Adjacency matrix is better for a sparse graph",
+        "Both a and b",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Adjacency matrix is better for a dense graph (BPDB AE (CSE) (2021) [Buet based cse.pdf pp. 8--9])",
+      "examTaker": "BUET",
+      "difficulty": "Standard",
+      "yearTag": "BPDB AE (CSE) (2021) [Buet based cse.pdf pp. 8--9]"
+    },
+    {
+      "id": "cse-dsa-06-q2",
+      "question": "Which data structure is used to represent a Graph?",
+      "options": [
+        "Adjacency list",
+        "Pointer",
+        "Queue",
+        "Stack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Adjacency list (DoICT ANE (2019) [misc_itjobbd.pdf p. 6])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT ANE (2019) [misc_itjobbd.pdf p. 6]"
+    },
+    {
+      "id": "cse-dsa-06-q3",
+      "question": "Match the algorithms with their underlying data structures: X: Depth-First Search, Y: Breadth-First Search, Z: Sorting with 1: Heap, 2: Queue, 3: Stack.",
+      "options": [
+        "X-3, Y-1, Z-2",
+        "X-1, Y-2, Z-3",
+        "X-3, Y-2, Z-1",
+        "X-2, Y-3, Z-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) X-3 (DFS-Stack), Y-2 (BFS-Queue), Z-1 (Heapsort-Heap) (GATE CS (2000) [misc_itjobbd.pdf pp. 2--3])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "GATE CS (2000) [misc_itjobbd.pdf pp. 2--3]"
+    },
+    {
+      "id": "cse-dsa-06-q4",
+      "question": "Which of the following search algorithms requires less memory?",
+      "options": [
+        "Breadth-First Search",
+        "Linear Search",
+        "Depth-First Search",
+        "Optimal Search"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) Depth-First Search (O(d) space vs BFS O(b^d)) (BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 13])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 13]"
+    },
+    {
+      "id": "cse-dsa-06-q5",
+      "question": "In which of the following graphs can we apply Topological Sort?",
+      "options": [
+        "Undirected Cyclic graph",
+        "Directed Cyclic graph",
+        "Undirected Acyclic graph",
+        "Directed Acyclic graph"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) Directed Acyclic graph (DAG) (BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 13])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 13]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-06-w1",
+      "prompt": "Define a Graph and explain degree, path, cycle, and connectedness. Differentiate between Graph and Tree, and between Eulerian and Hamiltonian graphs with examples.\n[36th BCS ICT (2016); 47th BCS ICT-281]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA graph has vertices (points) and edges (connections). A path follows edges. A cycle returns to its starting vertex. A connected undirected graph has a path between every pair of vertices\n\n### Exam-Ready Answer\nDegree is the number of edges incident to a vertex (for directed graphs, distinguish in-degree and out-degree). A tree is a connected acyclic undirected graph; a graph may contain cycles or be disconnected. An Eulerian circuit uses every edge exactly once and returns to the start; a Hamiltonian cycle visits every vertex exactly once and returns to the start. Euler focuses on edges; Hamilton focuses on vertices.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w1-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w1-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q74 (Graphs, Shortest Paths & MST): Definegraph, degree, path, cycle, connectedness; comparegraph/tree and Eulerian/Hamiltonian."
+    },
+    {
+      "id": "cse-dsa-06-w2",
+      "prompt": "Graph Theory Proofs: (a) Prove that a graph G is chordal if and only if every minimal vertex separator of G is a clique; (b) Define the complement of a graph and prove that any graph on 6 vertices or its complement contains a triangle (Ramsey R(3,3)=6); (c) Determine whether two given graphs are isomorphic and justify in one sentence.\n[Combined Bank Officer-IT (17/10/2025); 47th BCS ICT-281]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA clique is a set of vertices all joined to one another. A separator is a set of vertices whose removal disconnects a graph. A graph is chordal if every cycle of length at least four has a chord\n\n### Exam-Ready Answer\n(a) In a chordal graph, every minimal vertex separator is a clique. Conversely, if every minimal separator is a clique, the graph is chordal. Proof idea: a chordless cycle of length at least four has two nonadjacent vertices whose minimal separator contains nonadjacent vertices, contradicting the clique property; conversely, a non-clique minimal separator can be used to construct a chordless cycle by joining two nonadjacent separator vertices through paths in distinct components. (b) Ramsey statement R(3, 3) = 6: in any red/blue coloring of the edges of K6, there is a monochromatic triangle. Pick a vertex; among its five incident edges, at least three share a color. If any two of those three neighbors are joined by that same color, there is a monochromatic triangle with the chosen vertex. Otherwise all three pairwise edges among those neighbors have the other color, forming a triangle. The value is sharp because K5 can be colored without a monochromatic triangle. (c) Two graphs are isomorphic if there is a one-to-one mapping between their vertices that preserves adjacency (and non-adjacency). Compare vertex count, edge count, degree sequence and adjacency structure; matching degree sequence alone is not sufficient.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w2-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w2-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-06-w2-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q75 (Graphs, Shortest Paths & MST): Graphtheory: chordalgraphseparatortheorem, RamseyR(3,3)=6, and isomorphism."
+    },
+    {
+      "id": "cse-dsa-06-w3",
+      "prompt": "How can a graph be represented in memory? Compare Adjacency Matrix and Adjacency List. Give one problem solved more efficiently with an adjacency list and one with an adjacency matrix. Also write the adjacency list, adjacency matrix, and vertex in-/out-degrees for a given directed graph and for a 7-vertex complete binary tree numbered 1..7 as in a binary heap.\n[IBBL AD (2017); ANA JBL (25/01/2022); Combined 5 Bank (03/02/2023); Bangladesh Bank AP (03/02/2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn adjacency matrix uses a table: entry (i,j) indicates whether an edge exists. An adjacency list stores each vertex’s neighbors\n\n### Exam-Ready Answer\nFeature Matrix List Space O(V 2) O(V + E) Check edge O(1) O(deg(v)) List neighbors O(V ) O(deg(v)) Best suited Dense graph Sparse graph For a directed graph, matrix entry M[i][j] = 1 means edge i → j. Out-degree is row sum; in-degree is column sum. For the complete binary tree numbered 1..7 as heap indices, edges are 1–2, 1–3, 2–4, 2–5, 3–6, 3–7 (if treated as undirected). Its adjacency list is: 1:2,3; 2:1,4,5; 3:1,6,7; 4:2; 5:2; 6:3; 7:3.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q76 (Graphs, Shortest Paths & MST): Compare adjacency matrix and adjacency list."
+    },
+    {
+      "id": "cse-dsa-06-w4",
+      "prompt": "Write the Breadth-First Search (BFS) algorithm (and BFS shortest path). Differentiate between BFS and DFS, explain for which problems BFS is better than DFS, and explain why DFS is not optimal.\n[Combined Bank SO-IT (2020); 45th BCS CS-971 & ICT-281 (2024) [Orig. Bangla]; 46th BCS ICT-281; IFIC MTO Practical (2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nBFS explores all neighbors first, then neighbors of those neighbors. It uses a queue. DFS follows one path deeply before backtracking and uses recursion or a stack\n\n### Exam-Ready Answer\n`BFS(G, start):`\n\nmark all vertices unvisited create empty queue Q mark start visited; enqueue(start)\n\n`while Q not empty:`\n\nu = dequeue(Q) visit(u)\n\n`for each neighbor v of u:`\n\n`if v is unvisited:`\n\nmark v visited parent[v] = u distance[v] = distance[u] + 1 enqueue(v) BFS finds shortest paths in an unweighted graph (fewest edges). Both BFS and DFS take O(V +E) with adjacency lists. BFS is better for shortest unweighted paths and level-order exploration. DFS is useful for cycle detection, topological sorting and connected components, but it does not generally find a shortest path.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w4-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w4-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q77 (Graphs, Shortest Paths & MST): Write BFS, compare BFS and DFS, and explain shortest path."
+    },
+    {
+      "id": "cse-dsa-06-w5",
+      "prompt": "What is Topological Sorting? On which type of graph (DAG) is topological sorting possible?\n[DIP ME (2014) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nTopological sorting is a linear ordering of vertices such that for every directed edge u → v, u appears before v. It is possible only for a Directed Acyclic Graph (DAG). Kahn’s algorithm repeatedly removes a zero-in-degree vertex; DFS finishing order is another method. Time complexity is O(V + E). If a directed cycle exists, no topological ordering is possible.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q78 (Graphs, Shortest Paths & MST): What is Topological Sorting?"
+    },
+    {
+      "id": "cse-dsa-06-w6",
+      "prompt": "What is Dijkstra's single-source shortest path algorithm? Explain how it works and trace it step-by-step on a given weighted graph (e.g., BTCL vertex 1 to 6; ANE JBL A to all; 47th BCS ICT vertices A..E with edges A-B:4, A-C:2, B-C:1, B-D:5, C-D:8, C-E:10, D-E:2 -> find min distance A to E).\n[5 Bank AME (2019); BPDB AE-CSE (2021); ANE JBL (24/01/2022); BTCL JAM (05/04/2024); 45th BCS CS-971 (2024); BUET MSc (2026); 47th BCS ICT-281; Army Signals]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nDijkstra repeatedly chooses the unvisited vertex with the smallest known distance and relaxes its outgoing edges. It requires non-negative edge weights\n\n### Exam-Ready Answer\nGiven A-B:4, A-C:2, B-C:1, B-D:5, C-D:8, C-E:10, D-E:2: Initialize d(A)=0 and all others infinity. From A: d(B)=4, d(C)=2. Choose C (2): d(B) remains 4, d(D)=10, d(E)=12. Choose B (4): improve d(D)=9. Choose D (9): improve d(E)=11. Choose E (11). Thus shortest A-to-E distance is: 11, A → B → D → E Dijkstra with a binary heap takes O((V + E) log V ); with a simple array O(V 2). It is not correct for negative edge weights.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q79 (Graphs, Shortest Paths & MST): Explain Dijkstra’s single-source shortest-path algorithm and trace A to E."
+    },
+    {
+      "id": "cse-dsa-06-w7",
+      "prompt": "Explain how the Bellman-Ford algorithm finds shortest paths with negative edge weights and detects negative cycles. Is Bellman-Ford a greedy algorithm? Can All-Pairs Shortest Paths (with negative cycles) be solved in O(V^3)?\n[36th BCS ICT (2016); ADA SBL/JBL (01/03/2022); BUET MSc in CSE (03/10/2026)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nBellman–Ford relaxes every edge repeatedly. It can handle negative edge weights. If a further relaxation is possible after V-1 rounds, a reachable negative-weight cycle exists\n\n### Exam-Ready Answer\nInitialize source distance to 0 and all others to infinity. Repeat V-1 times: for every edge (u,v,w), if d[u]+w<d[v], update d[v]. Then scan edges once more to detect a negative cycle. Time is O(V E) and space O(V ). Bellman– Ford is a dynamic-programming-style repeated relaxation algorithm, not a greedy algorithm. Floyd–Warshall solves all-pairs shortest paths in O(V 3) time and O(V 2) space, but negative cycles make shortest paths undefined\n\n`for affected pairs; it can detect them by checking for a negative diagonal distance after the algorithm.`",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q80 (Graphs, Shortest Paths & MST): Explain Bellman–Ford, negative cycles and all-pairs shortest paths."
+    },
+    {
+      "id": "cse-dsa-06-w8",
+      "prompt": "What is a Minimum Spanning Tree (MST) and what are its applications? Explain Prim's and Kruskal's algorithms and trace MST construction on a given weighted undirected graph.\n[36th BCS ICT (2016); PSC Lecturer (2017); Combined 4 Bank AP (2020); ASA JBL (2021); Sonali Bank Officer-IT (2021); ANE JBL (2022); DESCO AE-IT (2022); 46th BCS CS-971]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA spanning tree connects every vertex without cycles. A minimum spanning tree is a spanning tree with the smallest total edge weight\n\n### Exam-Ready Answer\nApplications include low-cost network wiring, roads, pipelines and power distribution. Prim starts from one vertex and repeatedly adds the cheapest edge connecting the current tree to a new vertex. Kruskal sorts edges by weight and adds an edge if it does not create a cycle (using Disjoint Set Union). Prim is often convenient for dense graphs; Kruskal is often convenient for sparse graphs. Both produce an MST for a connected, weighted, undirected graph. Typical time: Prim with heap O(E log V ); Kruskal O(E log E).",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q81 (Graphs, Shortest Paths & MST): What is an MST? Explain Prim and Kruskal."
+    },
+    {
+      "id": "cse-dsa-06-w9",
+      "prompt": "Write an algorithm to find the Second-Best Minimum Spanning Tree (Second-Best MST) of a weighted graph.\n[47th BCS CS-971 [1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nFirst compute an MST T. For each edge e not in T, add e to T; this creates one cycle. Remove the maximumweight edge f on that cycle (excluding e if appropriate). The resulting tree is a candidate spanning tree. Evaluate\n\nall such candidates and choose the cheapest tree whose weight is strictly greater than the MST weight (if “secondbest” means a distinct tree, equal-weight alternatives may also be considered). A straightforward method uses path-maximumqueries; asimpleimplementationcantraversethetreeforeachnon-treeedge. Withefficientbinarylifting preprocessing, each path-maximum query is O(log V ), after MST construction. The exact convention for equal-weight MSTs should be stated.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q82 (Graphs, Shortest Paths & MST): Algorithm for Second-Best Minimum Spanning Tree"
+    },
+    {
+      "id": "cse-dsa-06-w10",
+      "prompt": "What is the A* Search Algorithm (f(n) = g(n) + h(n))? Compare Blind Search (BFS) vs Informed/Heuristic Search (Best-First Search, A*), explain why a heuristic function is non-negative, explain why A* is faster than BFS on a robot grid-map pathfinding problem, and explain Minimax / Adversarial Search in game trees.\n[BHTPA AP (01/10/2019) [hitech.pdf]; 45th BCS CS-971 & ICT-281 (2024); 46th BCS CS-971; DPDC AM-ICT (27/06/2025); BSCS Bank AP (17/01/2026)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA* searches using both the cost already travelled and an estimate of the remaining cost. BFS explores by number of edges, without estimating which direction is promising\n\n### Exam-Ready Answer\nA* uses: f(n) = g(n) + h(n) where g(n) is the known path cost from start to n and h(n) estimates the remaining cost to goal. A non-negative heuristic is commonly used because estimated remaining cost should not be negative; for optimality, the key condition is admissibility (never overestimates the true remaining cost), with consistency often preferred for graph search. A* can examine fewer nodes than BFS on a grid when the heuristic guides it toward the goal. Greedy Best-First uses h(n) alone and is not generally optimal. BFS is blind and is optimal for unweighted edges. Minimax is adversarial game-tree search: maximize the score on the player’s turn and minimize it on the opponent’s turn. It assumes optimal play by both sides.",
+      "rubric": [
+        {
+          "id": "cse-dsa-06-w10-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-06-w10-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-06-w10-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q83 (Graphs, Shortest Paths & MST): Explain A*, BFS, Best-First, heuristic and Minimax."
+    }
+  ]
+}

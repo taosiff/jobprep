@@ -1,0 +1,310 @@
+{
+  "id": "cse-dsa-08-algorithm-design-paradigms",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "08. Algorithm Design Paradigms (D&C, Greedy, DP, Backtracking)",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (9 Written • 1 MCQs • 11 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "8.1 Divide and Conquer: Divide and Conquer has three steps: divide the problem into smaller subproblems, conquer them recursively, and combine their results. Examples include Merge Sort, Quick Sort, Binary Search and Strassen-style matrix multiplication.",
+    "8.2 Dynamic Programming: DP solves a problem by storing answers to smaller subproblems so they are not solved again. Two key properties: • Overlapping subproblems: the same smaller problem appears repeatedly. • Optimal substructure: an optimal solution can be built from optimal soluti...",
+    "8.3 Divide and Conquer vs Dynamic Programming: Divide and Conquer often creates independent subproblems, such as the two halves in Merge Sort. DP is useful when subproblems overlap and their answers can be saved, such as Fibonacci or coin change.",
+    "8.4 Greedy algorithms: A greedy algorithm makes the best-looking local choice at each step. It is correct only when the problem has a property that makes those local choices safe. Examples: activity selection, Huffman coding, Prim and Kruskal. Dijkstra is greedy for non-negative edg...",
+    "8.5 Coin change: minimum number of coins: Let dp[x] be the minimum coins needed to make amount x. Set dp[0] = 0 and all other entries to infinity. For every amount x and coin c: dp[x] = min(dp[x], 1 + dp[x − c]) when x ≥ c. For coins {1, 2, 5} and amount 11, an optimal solution is 5 + 5 + 1, so answer...",
+    "8.6 Kadane’s maximum subarray algorithm: Find the contiguous subarray with the largest sum: current = max(a[i], current + a[i]), best = max(best, current). For [−2, 1, −3, 1, 2, 1, −5, 4], the best subarray is [1, 2, 1] with sum 4 . Time O(n), space O(1). Initialise from the first element so all-nega...",
+    "8.7 Catalan numbers: C0 = 1, Cn = n−1∑ i=0 CiCn−1−i. They count several structures, including the number of different BST shapes with n distinct keys and valid balanced-parenthesis patterns. DP computes the first n values in O(n2) time and O(n) space.",
+    "8.8 Activity selection / interval scheduling: To select the maximum number of non-overlapping activities: 1. Sort activities by finishing time. 2. Select the activity that finishes first. 3. Continue selecting the next activity whose start time is at least the finish time of the last selected activity. Ti...",
+    "8.9 Huffman coding: Huffman coding creates a prefix-free variable-length code. Repeatedly combine the two lowest- frequency nodes into a new node whose frequency is their sum. Insert the new node back and repeat until one tree remains. Frequent symbols receive shorter codes. For ...",
+    "8.10 Feasible and optimal solution: A feasible solution satisfies all constraints of a problem. An optimal solution is a feasible solution with the best objective value (minimum cost or maximum profit).",
+    "8.11 Backtracking: sum of subsets: Backtracking explores choices and reverses a choice when it cannot lead to a valid answer. For weights {11, 13, 24, 6} and target 30, the subsets are: {24, 6}, {11, 13, 6}. A solution-space tree branches on include/exclude for each item. Prune a branch when it..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-08-fc1",
+      "front": "Explain: Divide and Conquer",
+      "back": "Divide and Conquer has three steps: divide the problem into smaller subproblems, conquer them recursively, and combine their results. Examples include Merge Sort, Quick Sort, Binary Search and Strassen-style matrix multiplication."
+    },
+    {
+      "id": "cse-dsa-08-fc2",
+      "front": "Explain: Dynamic Programming",
+      "back": "DP solves a problem by storing answers to smaller subproblems so they are not solved again. Two key properties: • Overlapping subproblems: the same smaller problem appears repeatedly. • Optimal substructure: an optimal solution can be built from optimal solutions to smaller parts. DP can be top-down (recursion + memoisation) or bottom-up (table)."
+    },
+    {
+      "id": "cse-dsa-08-fc3",
+      "front": "Explain: Divide and Conquer vs Dynamic Programming",
+      "back": "Divide and Conquer often creates independent subproblems, such as the two halves in Merge Sort. DP is useful when subproblems overlap and their answers can be saved, such as Fibonacci or coin change."
+    },
+    {
+      "id": "cse-dsa-08-fc4",
+      "front": "Explain: Greedy algorithms",
+      "back": "A greedy algorithm makes the best-looking local choice at each step. It is correct only when the problem has a property that makes those local choices safe. Examples: activity selection, Huffman coding, Prim and Kruskal. Dijkstra is greedy for non-negative edge weights; Bellman–Ford is not greedy."
+    },
+    {
+      "id": "cse-dsa-08-fc5",
+      "front": "Explain: Coin change: minimum number of coins",
+      "back": "Let dp[x] be the minimum coins needed to make amount x. Set dp[0] = 0 and all other entries to infinity. For every amount x and coin c: dp[x] = min(dp[x], 1 + dp[x − c]) when x ≥ c. For coins {1, 2, 5} and amount 11, an optimal solution is 5 + 5 + 1, so answer is 3. Time O(A · C), space O(A), where A is amount and C is number of coin types. If no amount can "
+    },
+    {
+      "id": "cse-dsa-08-fc6",
+      "front": "Explain: Kadane’s maximum subarray algorithm",
+      "back": "Find the contiguous subarray with the largest sum: current = max(a[i], current + a[i]), best = max(best, current). For [−2, 1, −3, 1, 2, 1, −5, 4], the best subarray is [1, 2, 1] with sum 4 . Time O(n), space O(1). Initialise from the first element so all-negative arrays are handled correctly."
+    },
+    {
+      "id": "cse-dsa-08-fc7",
+      "front": "Explain: Catalan numbers",
+      "back": "C0 = 1, Cn = n−1∑ i=0 CiCn−1−i. They count several structures, including the number of different BST shapes with n distinct keys and valid balanced-parenthesis patterns. DP computes the first n values in O(n2) time and O(n) space."
+    },
+    {
+      "id": "cse-dsa-08-fc8",
+      "front": "Explain: Activity selection / interval scheduling",
+      "back": "To select the maximum number of non-overlapping activities: 1. Sort activities by finishing time. 2. Select the activity that finishes first. 3. Continue selecting the next activity whose start time is at least the finish time of the last selected activity. Time O(n log n) including sorting; after sorting, the scan is O(n). The earliest-finish-time choice is"
+    },
+    {
+      "id": "cse-dsa-08-fc9",
+      "front": "Explain: Huffman coding",
+      "back": "Huffman coding creates a prefix-free variable-length code. Repeatedly combine the two lowest- frequency nodes into a new node whose frequency is their sum. Insert the new node back and repeat until one tree remains. Frequent symbols receive shorter codes. For frequencies A:5, B:9, C:12, D:13, E:16, F:45, one valid merge sequence is: 5 + 9 = 14, 12 + 13 = 25,"
+    },
+    {
+      "id": "cse-dsa-08-fc10",
+      "front": "Explain: Feasible and optimal solution",
+      "back": "A feasible solution satisfies all constraints of a problem. An optimal solution is a feasible solution with the best objective value (minimum cost or maximum profit)."
+    },
+    {
+      "id": "cse-dsa-08-fc11",
+      "front": "Explain: Backtracking: sum of subsets",
+      "back": "Backtracking explores choices and reverses a choice when it cannot lead to a valid answer. For weights {11, 13, 24, 6} and target 30, the subsets are: {24, 6}, {11, 13, 6}. A solution-space tree branches on include/exclude for each item. Prune a branch when its sum exceeds 30 (for positive weights), or when remaining weights cannot reach 30. Worst-case time "
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-08-q1",
+      "question": "Which one of the following algorithm design techniques is used in finding all-pairs shortest distances in a graph (Floyd-Warshall)?",
+      "options": [
+        "Dynamic programming",
+        "Backtracking",
+        "Greedy",
+        "Divide and Conquer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Dynamic programming (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 14])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 14]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-08-w1",
+      "prompt": "What is the Divide and Conquer strategy? Give two examples and list which classic algorithms follow Divide and Conquer. Differentiate between Divide and Conquer and Dynamic Programming (using Merge Sort and Fibonacci).\n[36th BCS ICT (2016); BB SO-IT (2018); BPDB AE-CSE (2021); BCC AP (2021) [Book Image Q13]; ANA JBL (25/01/2022)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nDivide and Conquer splits a problem into smaller independent parts, solves them, then combines the results. Merge Sort is an example. Dynamic Programming is useful when subproblems overlap and their answers can be reused\n\n### Exam-Ready Answer\nThree steps: divide, conquer, combine. Examples: Merge Sort, Quick Sort, Binary Search. Fibonacci by plain recursion repeats the same subproblems; DP stores previous results. Merge Sort subproblems are mostly independent, while Fibonacci has overlapping subproblems. Divide and Conquer typically combines recursively computed results; DP uses memoization or tabulation to avoid repeated work.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w1-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w1-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q86 (Algorithm Design Paradigms): Explain Divide and Conquer and compare with Dynamic Pro- gramming."
+    },
+    {
+      "id": "cse-dsa-08-w2",
+      "prompt": "What is Dynamic Programming? Where do we use DP, what are its required properties (optimal substructure & overlapping subproblems), and how does it differ from a Greedy algorithm with examples?\n[BB SO-IT (2018); BAERA (28/07/2023); 46th BCS CS-971; Sonali Bank PLC ADA (09/01/2026)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nDynamic Programming (DP) solves a problem by breaking it into subproblems and storing their results. Its key properties are:\n\n1. Optimal substructure: an optimal solution can be built from optimal solutions to smaller subproblems.\n\n2. Overlapping subproblems: the same smaller problems occur repeatedly.\n\nMemoization is top-down caching; tabulation is bottom-up table filling. Greedy makes a locally best choice at each step and does not normally reconsider it. DP compares subproblem possibilities and stores results. Coin change (minimum coins) is a common DP example; activity selection by earliest finish time is a greedy example.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q87 (Algorithm Design Paradigms): WhatisDynamicProgramming? RequiredpropertiesandGreedy comparison"
+    },
+    {
+      "id": "cse-dsa-08-w3",
+      "prompt": "Dynamic Programming (Coin Change): Given a set of coin denominations and a target integer amount, write a DP algorithm to compute the minimum number of coins needed to make the amount (or return -1 if impossible). Example: Coins={1,2,5}, Amount=11 -> Output=3 (5+5+1).\n[46th BCS CS-971 [1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nLet dp[x] be the minimum coins needed to make amount x. Start with dp[0]=0. For each amount, try every coin that does not exceed it\n\n### Exam-Ready Answer\ndp[0] = 0, dp[x] = 1 + min c≤x dp[x − c]. Set all other dp values to infinity before filling.\n\n`int minCoins(vector<int>& coins, int amount) {`\n\nconst int INF = 1000000000; vector<int> dp(amount+1, INF); dp[0]=0;\n\n`for (int x=1; x<=amount; x++)`\n\n`for (int c: coins)`\n\n`if (c<=x && dp[x-c]!=INF)`\n\ndp[x]=min(dp[x], dp[x-c]+1);\n\n`return dp[amount]==INF ? -1 : dp[amount];`\n\n`}`\n\nFor 11, the best combination is 5+5+1, so answer is 3 . Time O(A · C), space O(A), where A is amount and C is number of coin types.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q88 (Algorithm Design Paradigms): CoinChangeDP:minimumcoinsforCoins={1,2,5}, Amount=11."
+    },
+    {
+      "id": "cse-dsa-08-w4",
+      "prompt": "Dynamic Programming (Maximum Subarray / Kadane's Algorithm): Given A = [-2, 1, -3, 1, 2, 1, -5, 4], find the contiguous subarray with the largest sum and its sum.\n[BPDB AE (CSE) (24/02/2023) [Buet based cse.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nKadane’s algorithm maintains the best subarray ending at the current position and the best overall sum: current = max(A[i], current + A[i]), best = max(best, current). For the given array, the maximum contiguous subarray is [1,2,1] and its sum is: 4 . Time O(n) and extra space O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w4-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w4-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q89 (Algorithm Design Paradigms): Maximum Subarray / Kadane’s Algorithm for [-2,1,-3,1,2,1,-5,4]"
+    },
+    {
+      "id": "cse-dsa-08-w5",
+      "prompt": "Dynamic Programming (Catalan Numbers): Write a program to compute the n-th Catalan number using Dynamic Programming.\n[ADA SBL (14/12/2020) [bank_it_exam_2020_2026.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nCatalan numbers count structures such as valid parenthesis arrangements and binary tree shapes. Each value is formed by combining two smaller Catalan values\n\n### Exam-Ready Answer\nC0 = 1, Cn = n−1∑ i=0 CiCn−1−i. long long catalan(int n) { vector<long long> dp(n+1, 0); dp[0]=1;\n\n`for (int i=1; i<=n; i++)`\n\n`for (int j=0; j<i; j++)`\n\ndp[i] += dp[j]*dp[i-1-j];\n\n`return dp[n];`\n\n`}`\n\nTime O(n2) and space O(n). Use a sufficiently large integer type or big integers for larger n because Catalan numbers grow quickly.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q90 (Algorithm Design Paradigms): Compute the nth Catalan number using DP."
+    },
+    {
+      "id": "cse-dsa-08-w6",
+      "prompt": "Greedy Algorithm (Activity Selection / Interval Scheduling): BPDB/BAERA receives n service/power requests with time slots [start, end], and overlapping requests cannot be served simultaneously. Write an algorithm to serve the maximum number of non-overlapping requests.\n[BPDB AE (CSE) (24/02/2023); BAERA (28/07/2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nTo schedule the largest number of non-overlapping requests, choose the request that finishes earliest first. This leaves as much time as possible for later requests\n\n### Exam-Ready Answer\nSort activities by increasing finish time. Select the first activity; then scan the rest and select activity i if its start time is at least the finish time of the last selected activity. sort activities by finish time selected = [] lastFinish = -infinity\n\n`for activity in activities:`\n\n`if activity.start >= lastFinish:`\n\nselected.append(activity) lastFinish = activity.finish\n\n`return selected`\n\nSorting costs O(n log n); the scan costs O(n). Total time O(n log n); if already sorted, O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q91 (Algorithm Design Paradigms): Activity Selection / Interval Scheduling."
+    },
+    {
+      "id": "cse-dsa-08-w7",
+      "prompt": "Greedy Algorithm (Huffman Coding): Describe Huffman's algorithm. For frequencies {A:5, B:9, C:12, D:13, E:16, F:45}, construct the Huffman Tree and compute the Average Code Length.\n[36th BCS ICT (2016); 47th BCS CS-971]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nHuffman coding gives shorter binary codes to frequent symbols. Repeatedly combine the two least frequent nodes into a new node whose weight is their sum\n\n### Exam-Ready Answer\nCombining: 5 + 9 = 14, 12 + 13 = 25, 14 + 16 = 30, 25 + 30 = 55, 45 + 55 = 100. One valid code assignment (left=0, right=1) is: F = 0, C = 100, D = 101, E = 111, A = 1100, B = 1101. Weighted bit count: 45(1) + 12(3) + 13(3) + 16(3) + 5(4) + 9(4) = 224. Average code length: 224/100 = 2.24 bits/symbol . Different left/right choices produce different bit strings but the same code lengths and average length.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q92 (Algorithm Design Paradigms): Explain Huffman Coding for frequencies A:5, B:9, C:12, D:13, E:16, F:45."
+    },
+    {
+      "id": "cse-dsa-08-w8",
+      "prompt": "Define Feasible Solution and Optimal Solution in optimization / greedy algorithms.\n[45th BCS CS-971 (2024) [Orig. Bangla]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nA feasible solution satisfies all constraints of a problem. An optimal solution is a feasible solution with the best objective value (minimum cost or maximum benefit) among all feasible solutions. Every optimal solution is feasible, but every feasible solution is not necessarily optimal.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q93 (Algorithm Design Paradigms): Define Feasible Solution and Optimal Solution"
+    },
+    {
+      "id": "cse-dsa-08-w9",
+      "prompt": "Backtracking (Sum of Subsets): Given n = 4, w = (11, 13, 24, 6), and m = 30, find all subsets of w whose sum equals m, draw the solution space tree, and mark the answer nodes. Also define Backtracking.\n[45th BCS CS-971 (2024) [Orig. Bangla]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nBacktracking builds a solution step by step. If a partial choice cannot lead to a valid answer, it stops exploring that branch and goes back\n\n### Exam-Ready Answer\nCheck combinations: 24 + 6 = 30, 11 + 13 + 6 = 30. Thus the subsets are {24, 6} and {11, 13, 6} . A compact solution tree (include/exclude decisions) can be represented as:\n\n{} / include 11 \\ exclude 11 {11} {} / \\ / \\ {11,13} {11} {13} {} | | | | +6 gives +13,+6 +? +24,+6 30 gives 30 prune gives 30 A full tree explores include/exclude for each of the four weights; branches whose sum exceeds 30 or cannot reach 30 are pruned. Backtracking is a systematic search method that abandons a partial candidate when it cannot produce a valid solution.",
+      "rubric": [
+        {
+          "id": "cse-dsa-08-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-08-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q94 (Algorithm Design Paradigms): Backtracking / Sum of Subsets: w=(11,13,24,6), target 30."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "cse-dsa-01-fundamentals-complexity",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "01. DSA Fundamentals & Complexity Analysis",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (14 Written • 5 MCQs • 11 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "1.1 What is a data structure?: A data structure is a method of organising and storing data in a computer so that data can be accessed, inserted, deleted and updated efficiently. Examples are arrays, linked lists, stacks, queues, trees, graphs and hash tables.",
+    "1.2 Classification of data structures: • Primitive: basic built-in types such as int, char, float and pointers. • Non-primitive: structures built from primitive types. • Linear: elements are arranged in a sequence. Examples: array, linked list, stack and queue. • Non-linear: elements form levels or...",
+    "1.3 Linear vs non-linear structures: Point Linear Non-linear Arrangement Sequential Hierarchical or network-like Relationship Usually one previous and one next item Anodemayconnecttomanynodes Traversal Often one-by-one May follow several paths Examples Array, list, stack, queue Tree, graph Use Or...",
+    "1.4 What is an algorithm?: An algorithm is a finite sequence of clear and unambiguous steps that takes input, processes it and produces the required output. A good algorithm must be correct, finite, definite and effective. Three common ways to express an algorithm are: 1. Natural langua...",
+    "1.5 Characteristics of a good algorithm: 1. Input: accepts zero or more inputs. 2. Output: produces at least one result. 3. Definiteness: every step is clear. 4. Finiteness: it stops after a finite number of steps. 5. Effectiveness: each step is basic enough to perform. 6. Correctness: it gives the r...",
+    "1.6 Time and space complexity: Time complexity is the growth rate of the number of basic operations performed by an algorithm as input size increases. Space complexity is the amount of memory required by an algorithm as input size increases. They depend on input size, number of operations, ...",
+    "1.7 Big-O, Big-Omega and Big-Theta: • Big-O, O(g(n)): an asymptotic upper bound. The growth will not be higher than a constant multiple of g(n) after some point. • Big-Omega, Ω(g(n)): an asymptotic lower bound. • Big-Theta, Θ(g(n)): a tight bound; both upper and lower bounds have the same order....",
+    "1.8 How to count loop complexity: 1 for (i = 0; i < n; i++) 2 work(); // n times: O(n) 4 for (i = 0; i < n; i++) 5 for (j = 0; j < n; j++) 6 work(); // n*n: O(n^2) 8 for (i = 0; i < n; i++) 9 for (j = 0; j < n; j++) 10 for (k = 0; k < n; k++) 11 work(); // n*n*n: O(n^3) For two different limit...",
+    "1.9 Recurrence and Master Theorem: A recurrence describes the running time of a recursive algorithm. For T (n) = aT (n/b) + f(n), compare f(n) with nlogb a. • If f(n) is smaller by a polynomial factor, then T (n) = Θ(nlogb a). • If f(n) = Θ(nlogb a logk n), then T (n) = Θ(nlogb a logk+1 n). • I...",
+    "1.10 NP, NP-hard and NP-complete: • P: decision problems that can be solved in polynomial time by a deterministic algorithm. • NP: decision problems for which a proposed solution can be checked in polynomial time. • NP-hard: at least as hard as every problem in NP under the chosen polynomial-t...",
+    "1.11 Parameterized algorithms: A parameterized algorithm measures difficulty using input size n and a separate parameter k. A common efficient form is f(k)nc, where c is a constant. The algorithm can be practical when k is small even if n is large. A generic algorithm can accept different v..."
+  ],
+  "quickFormulasOrRules": [
+    "1. The '20-Second Grader' Effect: Professors grading 300–1,500 scripts prefer deterministic visual states: BST trees, Heap arrays, Linear Probing tables, Infix-to-Postfix stacks, and Dijkstra distance tables. Show every intermediate step to lock in full marks.",
+    "2. The 'Domain-Disguised Classic' (BUET Signature): BUET wraps textbook algorithms inside company stories: BPDB/BAERA customer slots → Greedy Activity Selection; DPDC grid robot → BFS/A*; BGDCL 16×16 on 8×8 CPU → Block Matrix D&C; BAERA missing 1..N → Gauss Sum.",
+    "3. The 'Conceptual Trap' Filter: Recurring edge cases expose memorizers: Quicksort O(n²) on already-sorted input; Binary Search failing O(log n) on a Linked List; Queue via 2 stacks (and 1 stack via recursion); custom Right→Left→Root traversal; Bellman-Ford is DP, not Greedy.",
+    "4. GATE / Sanfoundry / CLRS Pipeline: Over 70% of Bank, DU, DoICT, and BPSC Non-Cadre MCQs recycle GATE CS / CLRS / Sanfoundry classics (k-ary leaves = n(k-1)+1, sorted LL insertion = Θ(n²), Heap Sort for tight extra memory). Watch out for book answer-key typos!",
+    "5. The 6–18 Month Repeat-Velocity Law: New questions echo across institutes rapidly: Quicksort worst-case jumped from 45th BCS → Petrobangla → Bank IT 2024 → Bank IT 2025; Queue via 2 stacks jumped BAERA → BCIC 2025 → Bank AP 2026.",
+    "6. Role-Title Bifurcation: AP, AE(CSE), AM(ICT), AD(ICT), Officer(IT), and BCS CS/ICT are 20–35% DSA. AME, Hardware Engineer, BTRC, and Signals Corps drop to 0–5% DSA and focus on 8086, Circuits, OS, and Networking.",
+    "7. The 2011 → 2026 Difficulty Shift: Older exams asked rote definitions ('What is Stack?'). Modern 2023–2026 exams demand code-output dry runs, full sorting complexity tables, DP Coin Change/Kadane's, bit manipulation (Kernighan's algorithm), and scenario-based algorithm justification."
+  ],
+  "flashcards": [
+    {
+      "id": "cse-dsa-01-fc1",
+      "front": "Explain: What is a data structure?",
+      "back": "A data structure is a method of organising and storing data in a computer so that data can be accessed, inserted, deleted and updated efficiently. Examples are arrays, linked lists, stacks, queues, trees, graphs and hash tables."
+    },
+    {
+      "id": "cse-dsa-01-fc2",
+      "front": "Explain: Classification of data structures",
+      "back": "• Primitive: basic built-in types such as int, char, float and pointers. • Non-primitive: structures built from primitive types. • Linear: elements are arranged in a sequence. Examples: array, linked list, stack and queue. • Non-linear: elements form levels or networks. Examples: tree and graph. • Static: size is fixed or decided before use, e.g. a fixed-siz"
+    },
+    {
+      "id": "cse-dsa-01-fc3",
+      "front": "Explain: Linear vs non-linear structures",
+      "back": "Point Linear Non-linear Arrangement Sequential Hierarchical or network-like Relationship Usually one previous and one next item Anodemayconnecttomanynodes Traversal Often one-by-one May follow several paths Examples Array, list, stack, queue Tree, graph Use Ordered records, task lists File systems, maps, networks No type is always more memory-efficient. It d"
+    },
+    {
+      "id": "cse-dsa-01-fc4",
+      "front": "Explain: What is an algorithm?",
+      "back": "An algorithm is a finite sequence of clear and unambiguous steps that takes input, processes it and produces the required output. A good algorithm must be correct, finite, definite and effective. Three common ways to express an algorithm are: 1. Natural language / numbered steps. 2. Pseudocode. 3. Flowchart. A program is an implementation of an algorithm in "
+    },
+    {
+      "id": "cse-dsa-01-fc5",
+      "front": "Explain: Characteristics of a good algorithm",
+      "back": "1. Input: accepts zero or more inputs. 2. Output: produces at least one result. 3. Definiteness: every step is clear. 4. Finiteness: it stops after a finite number of steps. 5. Effectiveness: each step is basic enough to perform. 6. Correctness: it gives the right answer for valid inputs."
+    },
+    {
+      "id": "cse-dsa-01-fc6",
+      "front": "Explain: Time and space complexity",
+      "back": "Time complexity is the growth rate of the number of basic operations performed by an algorithm as input size increases. Space complexity is the amount of memory required by an algorithm as input size increases. They depend on input size, number of operations, data arrangement, algorithm design and memory used by variables or data structures. 1.6.1 Common gro"
+    },
+    {
+      "id": "cse-dsa-01-fc7",
+      "front": "Explain: Big-O, Big-Omega and Big-Theta",
+      "back": "• Big-O, O(g(n)): an asymptotic upper bound. The growth will not be higher than a constant multiple of g(n) after some point. • Big-Omega, Ω(g(n)): an asymptotic lower bound. • Big-Theta, Θ(g(n)): a tight bound; both upper and lower bounds have the same order. Example: 3n2 + 5n + 7 is Θ(n2), and therefore also O(n2) and Ω(n2). In an exam, explain that consta"
+    },
+    {
+      "id": "cse-dsa-01-fc8",
+      "front": "Explain: How to count loop complexity",
+      "back": "1 for (i = 0; i < n; i++) 2 work(); // n times: O(n) 4 for (i = 0; i < n; i++) 5 for (j = 0; j < n; j++) 6 work(); // n*n: O(n^2) 8 for (i = 0; i < n; i++) 9 for (j = 0; j < n; j++) 10 for (k = 0; k < n; k++) 11 work(); // n*n*n: O(n^3) For two different limits, one loop over n and one over m gives Θ(nm), not automatically Θ(n2). Example 1: three nested loop"
+    },
+    {
+      "id": "cse-dsa-01-fc9",
+      "front": "Explain: Recurrence and Master Theorem",
+      "back": "A recurrence describes the running time of a recursive algorithm. For T (n) = aT (n/b) + f(n), compare f(n) with nlogb a. • If f(n) is smaller by a polynomial factor, then T (n) = Θ(nlogb a). • If f(n) = Θ(nlogb a logk n), then T (n) = Θ(nlogb a logk+1 n). • If f(n) is larger by a polynomial factor and the regularity condition holds, then T (n) = Θ(f(n)). Fo"
+    },
+    {
+      "id": "cse-dsa-01-fc10",
+      "front": "Explain: NP, NP-hard and NP-complete",
+      "back": "• P: decision problems that can be solved in polynomial time by a deterministic algorithm. • NP: decision problems for which a proposed solution can be checked in polynomial time. • NP-hard: at least as hard as every problem in NP under the chosen polynomial-time reduction. It need not itself be in NP. • NP-complete: problems that are both in NP and NP-hard."
+    },
+    {
+      "id": "cse-dsa-01-fc11",
+      "front": "Explain: Parameterized algorithms",
+      "back": "A parameterized algorithm measures difficulty using input size n and a separate parameter k. A common efficient form is f(k)nc, where c is a constant. The algorithm can be practical when k is small even if n is large. A generic algorithm can accept different values of k, which improves reuse."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-01-q1",
+      "question": "What is the name given to the sequence of steps which a computer follows?",
+      "options": [
+        "Instructions",
+        "Algorithms",
+        "Flowcharts",
+        "Debugging"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Algorithms (Bangladesh Bank AME (2013) [BB Compilation p. 20])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AME (2013) [BB Compilation p. 20]"
+    },
+    {
+      "id": "cse-dsa-01-q2",
+      "question": "Which of the following is a non-linear data structure?",
+      "options": [
+        "Array",
+        "Graph",
+        "Queue",
+        "Linked list"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Graph (BB AP Prelim (2016); BB AP (03/02/2023) [BB Compilation pp. 12, 19])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "BB AP Prelim (2016); BB AP (03/02/2023) [BB Compilation pp. 12, 19]"
+    },
+    {
+      "id": "cse-dsa-01-q3",
+      "question": "There are 8 balls, and one of them is heavier than the other 7 (which have equal weight). How many weighings on a balance scale are required to guarantee finding the heavier ball?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) 2  [Note: Book prints (c) 3, but 3-way split (3 vs 3, then 1 vs 1) guarantees it in ceil(log_3 8) = 2 weighings] (Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 4])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 4]"
+    },
+    {
+      "id": "cse-dsa-01-q4",
+      "question": "Which of the following belongs to the algorithm paradigm (classic optimization paradigm problem)?",
+      "options": [
+        "Minimum & Maximum problem",
+        "Knapsack problem",
+        "Selection problem",
+        "Merge sort"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Knapsack problem (Book key) (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12]"
+    },
+    {
+      "id": "cse-dsa-01-q5",
+      "question": "The time taken by an NP-class (as printed; likely O(n) non-comparison / linear-time) sorting algorithm is:",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) O(n) (Book key) (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-01-w1",
+      "prompt": "What is a Data Structure? Classify different types of data structures with examples.\n[Bangladesh Bank AP (2016) [it_job_ques.pdf]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA data structure is a way to store and arrange data in a computer so that we can use it easily. Think about a bookshelf: books are arranged in a particular order so that we can find one quickly. A computer also needs a proper way to arrange information. Common examples are:\n\n- Array: stores items in a row, such as marks of students.\n\n- Linked list: stores items in connected nodes.\n\n- Stack: works like a pile of plates; the last item added is removed first.\n\n- Queue: works like a line of people; the first person comes out first.\n\n- Tree: stores data in parent-child form, like folders on a computer.\n\n- Graph: stores connections, like roads between cities\n\n### Exam-Ready Answer\nA data structure is a method of organizing and storing data in a computer so that it can be accessed and updated efficiently. Data structures can be classified as follows:\n\n1. Primitive data structures: Basic data types such as int, char, float, and double.\n\n2. Non-primitive data structures: These are made using primitive data types.\n\n- Linear: Elements are arranged in a sequence. Examples: array, linked list, stack, and queue.\n\n- Non-linear: Elements are not arranged in one simple sequence. Examples: tree and graph.\n\n3. Static data structures: Their size is fixed before or during program setup. Example: a fixed-size array.\n\n4. Dynamic data structures: Their size can change while the program runs. Example: a linked list.\n\nThe choice of a data structure depends on how the data will be stored, searched, inserted, and deleted.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w1-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w1-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w1-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q1 (Fundamentals & Complexity): What is a Data Structure? Classify different types with examples."
+    },
+    {
+      "id": "cse-dsa-01-w2",
+      "prompt": "What is an algorithm? Write the names of three methods of expressing an algorithm.\n[AP ICT Ministry (2021) [Book Image p. xviii]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn algorithm is simply a set of clear steps to solve a problem. For example, to make tea, we follow steps in a proper order. In the same way, a program follows an algorithm to solve a computer problem. Three common ways to show an algorithm are:\n\n1. Plain language / step-by-step description.\n\n2. Pseudocode: code-like steps that are not tied to a programming language.\n\n3. Flowchart: a diagram made with standard shapes and arrows\n\n### Exam-Ready Answer\nAn algorithm is a finite sequence of clear and ordered steps used to solve a problem or perform a task. Three methods of expressing an algorithm are:\n\n1. Natural language: Writing the steps using simple sentences.\n\n2. Pseudocode: Writing the steps in a programming-like form without following the exact rules of a programming language.\n\n3. Flowchart: Showing the steps using symbols and arrows.\n\nExample pseudocode to add two numbers:\n\n`START`\n\n`INPUT A, B`\n\nSUM = A + B\n\n`PRINT SUM`\n\n`STOP`",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w2-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w2-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w2-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q2 (Fundamentals & Complexity): What is an algorithm? Write three methods of expressing an algorithm."
+    },
+    {
+      "id": "cse-dsa-01-w3",
+      "prompt": "What are linear and non-linear data structures? Differentiate between them and explain their use cases. Write the names of three linear and three non-linear data structures, mention which type is more memory efficient, and give an example of a data structure that represents logarithmic complexity.\n[37th BCS ICT (2017); 46th BCS CS-971; WZPDCL AE-CSE (2019); NWPGCL JAM (2020) [Orig. Bangla]; Jamuna Oil JO-IT (2025)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nIn a linear structure, data items are arranged one after another. We can imagine a queue of people. In a non-linear structure, one item can connect to many other items. A family tree is a simple example. Examples:\n\n- Linear: array, linked list, stack.\n\n- Non-linear: tree, graph, heap.\n\nNeither type is always more memory-efficient. Memory use depends on the structure and the task. A balanced binary search tree can have logarithmic search time, written as O(log n)\n\n### Exam-Ready Answer\nA linear data structure stores elements in a sequence. Except for the first and last elements, each element has a previous and a next element. A non-linear data structure stores elements in a connected or hierarchical form. One element may be connected to more than one element. Point Linear Non-linear Arrangement Sequential Hierarchical or network form Relationship Usually one-to-one One-to-many or many-to-many Traversal Often follows one sequence May follow different paths Examples Array, linked list, stack, queue Tree, graph, heap Uses: Arrays are useful for storing a list of marks. Queues are useful for job scheduling. Trees are useful for folder systems and searching. Graphs are useful for maps and social networks. There is no fixed rule that one type always uses less memory. It depends on the implementation. A balanced binary search tree is an example where search takes O(log n) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w3-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w3-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w3-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q3 (Fundamentals & Complexity): What are linear and non-linear data structures? Compare them and give examples."
+    },
+    {
+      "id": "cse-dsa-01-w4",
+      "prompt": "What is Time and Space complexity? Describe the factors on which algorithm efficiency and complexity depend, with examples.\n[Combined 4 Bank AP (2020); BSCS Combined 2 Bank Officer-IT (2020); BSCS Combined 3 Banks SO-IT (2020)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nTime complexity tells us how the running work grows when the input becomes larger. It does not usually mean the exact number of seconds. Space complexity tells us how much memory an algorithm needs as the input grows. For example, checking every item in a list of n items takes about n checks: O(n) time. Using only a few extra variables takes O(1) extra space. Important factors include input size, number of operations, loops, recursion, data structure choice, and extra memory\n\n### Exam-Ready Answer\nTime complexity describes how the running time of an algorithm grows with the size of its input. Space complexity describes how the memory requirement of an algorithm grows with the size of its input. The efficiency of an algorithm depends on:\n\n1. Input size: A larger input may require more operations.\n\n2. Number of operations: More comparisons, assignments, and calculations can increase running time.\n\n3. Loops: Nested loops often perform more operations than a single loop.\n\n4. Recursion: Recursive calls may use extra call-stack memory.\n\n5. Data structure: The selected data structure affects searching, insertion, and deletion.\n\n6. Extra memory: Arrays, temporary variables, and other storage affect space complexity.\n\nExamples: Linear search has O(n) time complexity. Binary search on a sorted array has O(log n) time complexity. An algorithm using only a fixed number of extra variables has O(1) auxiliary space.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w4-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w4-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w4-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q4 (Fundamentals & Complexity): What are time and space complexity? What affects algorithm efficiency?"
+    },
+    {
+      "id": "cse-dsa-01-w5",
+      "prompt": "Explain Big-O, Big-Omega, and Big-Theta asymptotic notations with graphical representation.\n[36th BCS ICT (2016); Pubali Bank SO (2018)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThese notations describe how an algorithm grows when the input becomes large.\n\n- Big-O (O): an upper bound; it tells us the growth will not exceed this order (asymptotically).\n\n- Big-Omega (Ω): a lower bound.\n\n- Big-Theta (Θ): a tight bound; both upper and lower bounds have the same order.\n\nFor example, 3n2 + 2n + 1 grows like n2, so it is Θ(n2)\n\n### Exam-Ready Answer\nAsymptotic notations describe the growth of an algorithm’s time or space requirement as input size n becomes large.\n\n1. Big-O, O(g(n)): Gives an asymptotic upper bound. It is commonly used to express the worstcase growth.\n\n2. Big-Omega, Ω(g(n)): Gives an asymptotic lower bound.\n\n3. Big-Theta, Θ(g(n)): Gives a tight bound when both upper and lower bounds have the same order.\n\nFor example, if T (n) = 3n2 + 2n + 1, then the highest-order term is n2. Therefore, T (n) = O(n2), T (n) = Ω(n2), T (n) = Θ(n2). A simple growth picture is: the function g(n) is an upper bound for Big-O, a lower bound for BigOmega, and a close matching bound for Big-Theta.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w5-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w5-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w5-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q5 (Fundamentals & Complexity): Explain Big-O, Big-Omega, and Big-Theta."
+    },
+    {
+      "id": "cse-dsa-01-w6",
+      "prompt": "Find the time and space complexity of the following triple-nested loop pseudo-code:\n[Bangladesh Bank AP Written (2016) [BB Compilation p. 48]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe outer loop runs n times. For every outer turn, the middle loop runs n times. For every middle turn, the inner loop also runs n times. So the statement runs n × n × n = n3 times. Only a fixed number of variables are used\n\n### Exam-Ready Answer\nThe outer, middle, and inner loops each execute n times. Therefore, the total number of executions of count++ is n × n × n = n3. Hence, the time complexity is O(n3) . Only a fixed number of variables are used, so the auxiliary space complexity is O(1) .",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q6 (Fundamentals & Complexity): Find the time and space complexity of the triple-nested loop. for (i = 0; i < n; i++) for (j = 0; j < n; j++) for (k = 0; k < n; k++) count++;",
+      "codeContext": "for (i = 0; i < n; i++)\n    for (j = 0; j < n; j++)\n        for (k = 0; k < n; k++)\n            count++;"
+    },
+    {
+      "id": "cse-dsa-01-w7",
+      "prompt": "Analyze the time and space complexity of the following code snippet:\n[46th BCS CS-971 [1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe first loop runs N times. For each run, the second loop runs M times. So the print statement runs N × M times. The loops use only a fixed number of variables\n\n### Exam-Ready Answer\nThe outer loop executes N times, and the inner loop executes M times for each outer-loop iteration. Thus, the total number of executions is NM. Time complexity = O(NM) Auxiliary space complexity = O(1) If the printed output is counted as stored output, its size is O(NM); normally, printing directly does not require storing all output.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q7 (Fundamentals & Complexity): Analyze the time and space complexity. for i in N: for j in M: print(i, j)",
+      "codeContext": "for i in N:\n    for j in M:\n        print(i, j)"
+    },
+    {
+      "id": "cse-dsa-01-w8",
+      "prompt": "Determine the time complexity of the following nested-loop function:\n[Senior Officer IT -- SBL, BDBL (31/01/2022) [bank_it_exam_2020_2026.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe outer loop runs about n/2 times. The inner loop runs about n times for each outer turn. The total work is about (n/2)n = n2/2. We ignore constant factors in Big-O\n\n### Exam-Ready Answer\nThe outer loop executes approximately n/2 times. The inner loop executes approximately n times\n\n`for each outer iteration.`\n\nTherefore, T (n) = n 2 × n = n2 2 . Ignoring the constant factor, Time complexity = O(n2) Only a fixed number of variables are used, so the auxiliary space complexity is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q8 (Fundamentals & Complexity): Determine the time complexity of the nested-loop function. for (i = 1; i < n/2; i++) { for (j = 1; j < n; j++) { // Some O(1) code } }",
+      "codeContext": "for (i = 1; i < n/2; i++) {\n    for (j = 1; j < n; j++) {\n        // Some O(1) code\n    }\n}"
+    },
+    {
+      "id": "cse-dsa-01-w9",
+      "prompt": "Find the output and analyze the time and space complexity of the following iterative Fibonacci code (and similarly for a given Python snippet):\n[Rupali Bank ANA (04/11/2023); RAKUB ANSE (03/11/2023) [bank_it_exam_2020_2026.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe Fibonacci series starts with 0, 1. Every next number is the sum of the previous two. The code prints the terms from the third term up to the term at index n − 1. For example, when n = 7, it prints 1, 2, 3, 5, 8 (without separators in the exact code)\n\n### Exam-Ready Answer\nThe Fibonacci series is defined as: F (0) = 0, F (1) = 1, F (n) = F (n − 1) + F (n − 2). The program stores the previous two values and calculates the next value in each loop. For n = 7, the output is: 1 2 3 5 8 The loop runs n − 2 times. Each iteration performs a constant amount of work. Therefore, the time complexity is O(n). Only three integer variables are used, so the auxiliary space complexity is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q9 (Fundamentals & Complexity): Find the output and complexity of the iterative Fibonacci code. int first = 0, second = 1; for (int i = 2; i < n; i++) { int next = first + second; cout << next; first = second; second = next; }",
+      "codeContext": "int first = 0, second = 1;\nfor (int i = 2; i < n; i++) {\n    int next = first + second;\n    cout << next;\n    first = second;\n    second = next;\n}"
+    },
+    {
+      "id": "cse-dsa-01-w10",
+      "prompt": "Solve the recurrence relation T(n) = 2T(n/2) + n using the Master Theorem or the Recursion Tree method.\n[Agrani Bank Officer (ICT) (2017) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThere are two smaller problems, each of size n/2, and an extra n work for dividing and combining. The Master Theorem compares the extra work f(n) with nlogb a. Here a = 2, b = 2, so nlog2 2 = n. The two parts are equal, so the answer is n log n\n\n### Exam-Ready Answer\nGiven: T (n) = 2T (n ) + n. Compare it with the Master Theorem form: T (n) = aT (n b ) + f(n). Here, a = 2, b = 2, and f(n) = n. Now, nlogb a = nlog2 2 = n. Thus, f(n) = Θ(nlogb a). By Master Theorem Case 2, T (n) = Θ(n log n). Therefore, the final answer is T (n) = Θ(n log n) .",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w10-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w10-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q10 (Fundamentals & Complexity): Solve T (n) = 2T (n/2) + n using the Master Theorem."
+    },
+    {
+      "id": "cse-dsa-01-w11",
+      "prompt": "Explain NP, NP-Hard, and NP-Complete problems with examples, and discuss the significance of NP-Complete problems.\n[36th BCS ICT (2016); 45th BCS CS-971 (2024) [Orig. Bangla]; 46th BCS ICT-281]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThese terms are used to group difficult problems.\n\n- NP: if someone gives us a possible answer, we can check it in polynomial time.\n\n- NP-Hard: at least as hard as every problem in NP. It does not have to be in NP.\n\n- NP-Complete: a problem that is both in NP and NP-Hard.\n\nFor example, the decision version of the Travelling Salesperson Problem is NP-Complete. Its optimization version is NP-Hard\n\n### Exam-Ready Answer\nNP (Nondeterministic Polynomial time): NP is the class of decision problems for which a proposed solution can be verified in polynomial time. Example: the decision version of the Hamiltonian Cycle problem. NP-Hard: A problem is NP-Hard if every problem in NP can be reduced to it in polynomial time. It may or may not belong to NP. Example: the optimization version of the Travelling Salesperson Problem. NP-Complete: A problem is NP-Complete if it is both in NP and NP-Hard. Example: SAT and the decision version of the Travelling Salesperson Problem. Significance: NP-Complete problems are important because they represent some of the hardest problems in NP. If any NP-Complete problem has a polynomial-time solution, then every problem in NP has a polynomial-time solution, meaning P = NP.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w11-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w11-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w11-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q11 (Fundamentals & Complexity): Explain NP, NP-Hard, and NP-Complete with examples."
+    },
+    {
+      "id": "cse-dsa-01-w12",
+      "prompt": "If Problem A can be reduced to Problem B in polynomial time, which problem is harder and why?\n[TGTDCL AE (CSE) (24/05/2024) [1716661561.pdf / TGTDCL_buet_2024.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nIf A can be changed into B quickly, then a fast solution for B would also give a fast solution for A. So B is at least as hard as A. Be careful: the reduction direction matters\n\n### Exam-Ready Answer\nIf Problem A can be reduced to Problem B in polynomial time, written as A ≤p B, then Problem B is at least as hard as Problem A. ThisisbecauseasolutionforBcanbeusedtosolveAafterthepolynomial-timeconversion. Therefore,\n\n`if A is known to be NP-Hard and A ≤p B, then B is also NP-Hard.`",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w12-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w12-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q12 (Fundamentals & Complexity): If Problem A is reduced to Problem B in polynomial time, which is harder?"
+    },
+    {
+      "id": "cse-dsa-01-w13",
+      "prompt": "What is a parameterized algorithm, and how does it improve code reusability and efficiency?\n[BUET MSc in CSE (03/10/2026) [Buet based cse.pdf]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA parameterized algorithm takes some values from outside instead of fixing them inside the code. For example, a function that sorts an array can accept the array and its size as inputs. Then we can use the same function for arrays of different sizes\n\n### Exam-Ready Answer\nA parameterized algorithm is an algorithm that accepts one or more input parameters to control its operation instead of using fixed values. For example:\n\n`int findMax(int arr[], int n) {`\n\n`int mx = arr[0];`\n\n`for (int i = 1; i < n; i++) {`\n\n`if (arr[i] > mx)`\n\nmx = arr[i];\n\n`}`\n\n`return mx;`\n\n`}`\n\nHere, arr and n are parameters. The same function can work with arrays of different sizes. Benefits:\n\n1. Code reuse: The same algorithm can be used with different inputs.\n\n2. Flexibility: Values can be changed without rewriting the algorithm.\n\n3. Easy testing: We can test the algorithm with different parameter values.\n\n4. Efficiency: A suitable parameter can help control the amount of work or memory used.\n\nA parameterized algorithm does not automatically make every program faster; its main benefit is flexibility and reuse.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w13-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w13-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w13-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q13 (Fundamentals & Complexity): What is a parameterized algorithm? How does it improve reuse and effi- ciency?"
+    },
+    {
+      "id": "cse-dsa-01-w14",
+      "prompt": "Running time of a data structure search is O(1). Which data structure / algorithm should we use? (Also: BAERA stores a set of objects; write the best data structure appropriate to search a specific object in O(1) runtime.)\n[BCC AP (2021) [Book Image p. xviii]; BAERA (28/07/2023) [1782205758.pdf]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nIf we needto find an itemveryquickly, a hash tableis usually a good choice. Ahash function calculates where the item should be stored. Then we can go directly to that location instead of checking every item one by one. Average search time is O(1), but in the worst case, many collisions can make it slower\n\n### Exam-Ready Answer\nA hash table is a suitable data structure for searching an object in average O(1) time. A hash function maps a key to an index in a table: h(k) = k mod m, where k is the key and m is the table size. To search for an object, the hash function calculates its possible position. The object can then be found without checking every element. Complexity:\n\n- Average search time: O(1).\n\n- Worst-case search time: O(n), when many keys collide.\n\nCollisions can be handled using methods such as separate chaining or open addressing. Therefore, a hash table is a good choice when fast object lookup is required.",
+      "rubric": [
+        {
+          "id": "cse-dsa-01-w14-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-01-w14-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-01-w14-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q14 (Fundamentals & Complexity): Which data structure is suitable for O(1) search?"
+    }
+  ]
+}

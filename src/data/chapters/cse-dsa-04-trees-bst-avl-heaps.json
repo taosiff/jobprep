@@ -1,0 +1,494 @@
+{
+  "id": "cse-dsa-04-trees-bst-avl-heaps",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "04. Trees, BST, AVL & Heaps",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (12 Written • 8 MCQs • 10 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "4.1 Tree basics: A tree is a connected, acyclic data structure made of nodes and edges. The top node is the root. A node with no children is a leaf. A node with children is an internal node. Important terms: parent, child, sibling, ancestor, descendant, degree, level, depth, h...",
+    "4.2 Binary tree types: • Full/proper/strict binary tree: every node has either 0 or 2 children. • Complete binary tree: every level is full except possibly the last, and the last level is filled from left to right. • Perfect binary tree: all internal nodes have two children and all ...",
+    "4.3 Array representation of a binary tree: With zero-based indexing, for node at index i: left(i) = 2i + 1, right(i) = 2i + 2, parent(i) = ⌊(i − 1)/2⌋. For array {4, 10, 3, 5, 1}: 5 1",
+    "4.4 Tree traversals: For a node with left subtree L, root N and right subtree R: • Preorder: N, L, R (Root–Left–Right). • Inorder: L, N, R (Left–Root–Right). • Postorder: L, R, N (Left–Right–Root). For a custom Right–Left–Root traversal, visit right subtree, then left subtree, the...",
+    "4.5 Reconstructing a tree from traversals: Preorder gives the root first. Find that root in inorder: values to its left belong to the left subtree; values to its right belong to the right subtree. Repeat recursively. Example: inorder {4, 2, 1, 7, 5, 8, 3, 6} and preorder {1, 2, 4, 3, 5, 7, 8, 6}. Root ...",
+    "4.6 Binary Search Tree (BST): A Binary Search Tree is a binary tree in which, for every node, all keys in its left subtree are smaller and all keys in its right subtree are larger (assuming distinct keys). The same rule holds for every subtree. To insert a key, compare it with root: go lef...",
+    "4.7 AVL tree: An AVL tree is a self-balancing BST. For every node: BF = height(left) − height(right), BF ∈{−1, 0, +1}. If balance factor becomes outside this range, rotate: • LL case: right rotation. • RR case: left rotation. • LR case: left rotation on left child, then rig...",
+    "4.8 Heap and priority queue: A binary heap is a complete binary tree that satisfies the heap-order property. In a max-heap each parent is greater than or equal to its children; in a min-heap each parent is smaller than or equal to its children. Operation Binary heap time Meaning Peek root...",
+    "4.9 B+ tree and indexing: A B+ tree is a balanced multiway search tree used in databases and file systems. Internal nodes guide the search; actual records or record pointers are stored at leaf level, and leaves are commonly linked. It has high branching, so tree height and disk accesse..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-04-fc1",
+      "front": "Explain: Tree basics",
+      "back": "A tree is a connected, acyclic data structure made of nodes and edges. The top node is the root. A node with no children is a leaf. A node with children is an internal node. Important terms: parent, child, sibling, ancestor, descendant, degree, level, depth, height, subtree and leaf."
+    },
+    {
+      "id": "cse-dsa-04-fc2",
+      "front": "Explain: Binary tree types",
+      "back": "• Full/proper/strict binary tree: every node has either 0 or 2 children. • Complete binary tree: every level is full except possibly the last, and the last level is filled from left to right. • Perfect binary tree: all internal nodes have two children and all leaves are at the same level. A binary tree can have at most 2h+1 − 1 nodes when root height is 0 an"
+    },
+    {
+      "id": "cse-dsa-04-fc3",
+      "front": "Explain: Array representation of a binary tree",
+      "back": "With zero-based indexing, for node at index i: left(i) = 2i + 1, right(i) = 2i + 2, parent(i) = ⌊(i − 1)/2⌋. For array {4, 10, 3, 5, 1}: 5 1"
+    },
+    {
+      "id": "cse-dsa-04-fc4",
+      "front": "Explain: Tree traversals",
+      "back": "For a node with left subtree L, root N and right subtree R: • Preorder: N, L, R (Root–Left–Right). • Inorder: L, N, R (Left–Root–Right). • Postorder: L, R, N (Left–Right–Root). For a custom Right–Left–Root traversal, visit right subtree, then left subtree, then root."
+    },
+    {
+      "id": "cse-dsa-04-fc5",
+      "front": "Explain: Reconstructing a tree from traversals",
+      "back": "Preorder gives the root first. Find that root in inorder: values to its left belong to the left subtree; values to its right belong to the right subtree. Repeat recursively. Example: inorder {4, 2, 1, 7, 5, 8, 3, 6} and preorder {1, 2, 4, 3, 5, 7, 8, 6}. Root is 1. Left inorder is {4, 2} and right inorder is {7, 5, 8, 3, 6}. Continue recursively. A unique bi"
+    },
+    {
+      "id": "cse-dsa-04-fc6",
+      "front": "Explain: Binary Search Tree (BST)",
+      "back": "A Binary Search Tree is a binary tree in which, for every node, all keys in its left subtree are smaller and all keys in its right subtree are larger (assuming distinct keys). The same rule holds for every subtree. To insert a key, compare it with root: go left if smaller, right if larger, and place it at the first empty position. Search follows the same pat"
+    },
+    {
+      "id": "cse-dsa-04-fc7",
+      "front": "Explain: AVL tree",
+      "back": "An AVL tree is a self-balancing BST. For every node: BF = height(left) − height(right), BF ∈{−1, 0, +1}. If balance factor becomes outside this range, rotate: • LL case: right rotation. • RR case: left rotation. • LR case: left rotation on left child, then right rotation. • RL case: right rotation on right child, then left rotation. AVL search, insertion and"
+    },
+    {
+      "id": "cse-dsa-04-fc8",
+      "front": "Explain: Heap and priority queue",
+      "back": "A binary heap is a complete binary tree that satisfies the heap-order property. In a max-heap each parent is greater than or equal to its children; in a min-heap each parent is smaller than or equal to its children. Operation Binary heap time Meaning Peek root O(1) Read min/max Insert O(log n) Add at end, bubble up Extract root O(log n) Move last to root, bu"
+    },
+    {
+      "id": "cse-dsa-04-fc9",
+      "front": "Explain: B+ tree and indexing",
+      "back": "A B+ tree is a balanced multiway search tree used in databases and file systems. Internal nodes guide the search; actual records or record pointers are stored at leaf level, and leaves are commonly linked. It has high branching, so tree height and disk accesses are reduced. Disk access is much slower than memory access, which is why B+ trees are useful for d"
+    },
+    {
+      "id": "cse-dsa-04-fc10",
+      "front": "Define Full Binary Tree, Complete Binary Tree, and Strictly (Proper) Binary Tree. Prove that in a proper binary tree, leaves = internal nodes + 1.",
+      "back": "A binary tree allows at most two children per node. The terms describe how children are arranged: • Full/perfect (common textbook use): every internal node has two children and all leaves are at the same level. Some books use “full” to mean every node has either 0 or 2 children; state the convention in an exam. • Complete: every level is full except possibly"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-04-q1",
+      "question": "Where is the maximum element located in a Max-Heap?",
+      "options": [
+        "Outside",
+        "Root",
+        "Leaf",
+        "Internal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Root (DoICT ANE (2019) [misc_itjobbd.pdf p. 6])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT ANE (2019) [misc_itjobbd.pdf p. 6]"
+    },
+    {
+      "id": "cse-dsa-04-q2",
+      "question": "What is the average-case search time complexity of a Binary Search Tree (BST)?",
+      "options": [
+        "O(n log2 n)",
+        "O(n)",
+        "O(log2 n)",
+        "O(n^2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) O(log2 n) (DoICT ANE (2019) [misc_itjobbd.pdf p. 6])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT ANE (2019) [misc_itjobbd.pdf p. 6]"
+    },
+    {
+      "id": "cse-dsa-04-q3",
+      "question": "Access time of a symbol table will be logarithmic if it is implemented by:",
+      "options": [
+        "Linear list",
+        "Search tree",
+        "Hash table",
+        "Self-organizing list"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Search tree (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 14])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 14]"
+    },
+    {
+      "id": "cse-dsa-04-q4",
+      "question": "If a complete binary tree has height n (0-indexed root), what is the maximum number of nodes it can contain? [Originally in Bangla]",
+      "options": [
+        "2n - 1",
+        "n",
+        "2n",
+        "2^(n+1) - 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) 2^(n+1) - 1 (DoICT AP (2020) [misc_itjobbd.pdf p. 3])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT AP (2020) [misc_itjobbd.pdf p. 3]"
+    },
+    {
+      "id": "cse-dsa-04-q5",
+      "question": "In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is:",
+      "options": [
+        "(n-1)k + 1",
+        "nk",
+        "n(k-1)",
+        "n(k-1) + 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) n(k-1) + 1 (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 13])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 13]"
+    },
+    {
+      "id": "cse-dsa-04-q6",
+      "question": "Consider the nested representation (X Y Z) of binary trees where Y and Z are left and right subtrees of X. Which represents a valid binary tree?",
+      "options": [
+        "(1 (2 3 NULL) (4 5))",
+        "(1 2 (4 5 6 7))",
+        "(1 (2 3 4) (5 6 7))",
+        "(1 (2 3 4) 5 6) 7)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) (1 (2 3 4) (5 6 7)) (GATE CS (2000) [misc_itjobbd.pdf p. 2])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "GATE CS (2000) [misc_itjobbd.pdf p. 2]"
+    },
+    {
+      "id": "cse-dsa-04-q7",
+      "question": "Let LASTPOST, LASTIN, and LASTPRE denote the last vertex visited in postorder, inorder, and preorder traversal of a complete binary tree. Which is always true?",
+      "options": [
+        "LASTIN = LASTPOST",
+        "LASTIN = LASTPRE",
+        "LASTPRE = LASTPOST",
+        "None of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) None of the above (GATE CS (2000) [misc_itjobbd.pdf p. 3])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "GATE CS (2000) [misc_itjobbd.pdf p. 3]"
+    },
+    {
+      "id": "cse-dsa-04-q8",
+      "question": "B+ trees are preferred over binary trees in databases because:",
+      "options": [
+        "Disk access is much slower than memory access",
+        "Disk capacities are greater than memory capacities",
+        "Disks are more reliable than memory",
+        "Disk data transfer rates are much less than memory rates"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Disk access is much slower than memory access (GATE CS (2000) [misc_itjobbd.pdf p. 3])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "GATE CS (2000) [misc_itjobbd.pdf p. 3]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-04-w1",
+      "prompt": "Define Full Binary Tree, Complete Binary Tree, and Strictly (Proper) Binary Tree with diagrams. Prove that in a proper binary tree, the number of leaf nodes is one more than the number of internal nodes.\n[ICT Ministry AP (2017); TGTDCL AE-CSE (24/05/2024)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA binary tree allows at most two children per node. The terms describe how children are arranged:\n\n- Full/perfect (common textbook use): every internal node has two children and all leaves are at the same level. Some books use “full” to mean every node has either 0 or 2 children; state the convention in an exam.\n\n- Complete: every level is full except possibly the last, and the last level is filled from left to right.\n\n- Strict/proper: each node has either exactly two children or no children.\n\nDiagrams: Perfect: Complete: Proper: 1 1 1 / \\ / \\ / \\ 2 3 2 3 2 3 / \\ / \\ / \\ / / \\ / \\ 4 5 6 7 4 5 6 4 5 6 7\n\n### Exam-Ready Answer\nLet I be the number of internal nodes and L the number of leaves in a non-empty proper binary tree. Every internal node has exactly two outgoing child edges, so the total number of edges is 2I. Any tree with I + L total nodes has exactly I + L − 1 edges. Therefore, 2I = I + L − 1 ⇒ L = I + 1 . This proves that the number of leaves is one greater than the number of internal nodes.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w1-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w1-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-04-w1-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q52 (Trees, BST, AVL & Heaps): Define Full Binary Tree, Complete Binary Tree, and Strictly (Proper) Binary Tree. Prove that in a proper binary tree, leaves = internal nodes + 1."
+    },
+    {
+      "id": "cse-dsa-04-w2",
+      "prompt": "How do you represent a binary tree using an array? Also draw a binary tree from the input array {4, 10, 3, 5, 1}.\n[BOF SAE-Computer (20/03/2021) [Orig. Bangla]; BGDCL AM/AE-CSE (15/03/2024) [1713750743.pdf + Book Image Q7]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nFor an array representation, place the root at index 0. For a node at index i, its left child is at 2i + 1 and right child at 2i + 2. Missing array positions mean missing nodes\n\n### Exam-Ready Answer\nFor level-order input {4,10,3,5,1}, the tree is: / \\ 10 3\n\n/ \\ 5 1 Array: index 0:4, 1:10, 2:3, 3:5, 4:1. Left(i) = 2i + 1, Right(i) = 2i + 2, Parent(i) = ⌊(i − 1)/2⌋ This representation is space-efficient for complete or nearly complete trees, such as heaps.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q53 (Trees, BST, AVL & Heaps): Represent a binary tree using an array and draw the tree for {4,10,3,5,1}."
+    },
+    {
+      "id": "cse-dsa-04-w3",
+      "prompt": "What is a Binary Tree? Explain Pre-order, In-order, and Post-order traversal with an example, and determine traversals (including custom Right -> Left -> Root traversal on BST {8,3,10,1,6,14,4,7,13}) for a given tree.\n[Combined Bank SO-IT (2020); BAERA (29/01/2021 & 28/07/2023); WZPDCL AE-CSE (27/05/2023); DPDC AM-ICT (27/06/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA traversal is a rule for visiting every node once. Preorder visits the node before its children; inorder visits it between left and right; postorder visits it after both children\n\n### Exam-Ready Answer\nTraversal orders:\n\n- Preorder: Root, Left, Right (NLR).\n\n- Inorder: Left, Root, Right (LNR).\n\n- Postorder: Left, Right, Root (LRN).\n\n- Reverse postorder requested: Right, Left, Root (RLN).\n\nFor BST built from {8,3,10,1,6,14,4,7,13}: / \\ 3 10 / \\ \\ 1 6 14 / \\ / 4 7 13 Preorder: 8,3,1,6,4,7,10,14,13. Inorder: 1,3,4,6,7,8,10,13,14. Postorder: 1,4,7,6,3,13,14,10,8. Right–Left–Root: 13,14,10,7,4,6,1,3,8.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q54 (Trees, BST, AVL & Heaps): Explainpreorder, inorder, postorderandRight–Left–Roottraver- sals."
+    },
+    {
+      "id": "cse-dsa-04-w4",
+      "prompt": "Reconstruct a Binary Tree from given traversal sequences: (a) Inorder {4,2,1,7,5,8,3,6} & Preorder {1,2,4,3,5,7,8,6}, plus write sumNodes(*root); (b) Preorder {1,2,4,5,3,6,8,9,7} & Postorder {4,5,2,8,9,6,7,3,1}; (c) Preorder & Inorder sequences {deafg, abdecfg} -> find Postorder; (d) Nodes {a..i} with postorder {a b f c h d e g i} -> draw tree & array representation; (e) General Preorder+Inorder reconstruction.\n[ANE RBL (2021); SO-IT SBL/BDBL (2022); 45th BCS CS-971 (2024); Petrobangla AM (2024); BSCPLC AE-CSE (2026)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nPreorder tells us the root first. Inorder tells us which values belong to the left and right subtrees. Find the root in inorder, split the list, and repeat recursively\n\n### Exam-Ready Answer\n(a) Inorder {4,2,1,7,5,8,3,6}, preorder {1,2,4,3,5,7,8,6}. Root is 1. Left subtree is rooted at 2 with child 4. Right subtree is rooted at 3; its left subtree is rooted at 5 with children 7 and 8, and right child is 6. / \\ 2 3 / / \\ 4 5 6 / \\ 7 8\n\nPostorder: 4,2,7,8,5,6,3,1. Sum of nodes:\n\n`int sumNodes(Node* root) {`\n\n`if (root == nullptr) return 0;`\n\n`return root->data + sumNodes(root->left)`\n\n+ sumNodes(root->right);\n\n`}`\n\n(b) Preorder {1,2,4,5,3,6,8,9,7}, postorder {4,5,2,8,9,6,7,3,1}. Root is 1. The left subtree is rooted at 2 with children 4 and 5; the right subtree is rooted at 3 with left subtree rooted at 6 (children 8 and 9) and right child 7. This reconstruction is unique if the tree is full; otherwise preorder+postorder alone may be ambiguous. (c) Preorder “deafg”, inorder “abdecfg”. Root d; left inorder “ab” and right “ecfg”. The resulting postorder is abegfcd. (d) Postorder a b f c h d e g i alone does not uniquely determine a general binary tree. Additional traversal information or a stated tree constraint is required. If the original question supplies a diagram or other traversal, use it with postorder to reconstruct. (e) General method: choose first preorder item as root; locate it in inorder; recursively construct left and right parts. With distinct keys this takes O(n2) using linear searches, or O(n) using a hash map of inorder positions.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w4-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w4-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-04-w4-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q55 (Trees, BST, AVL & Heaps): Reconstruct binary trees from traversal sequences."
+    },
+    {
+      "id": "cse-dsa-04-w5",
+      "prompt": "Construct an Expression Tree for: (a) X = (a^2 - 5b) * (7a + b^3); (b) (a + b) / (a * b - c) + d.\n[DESCO SAE (2022) [Orig. Bangla]; 46th BCS CS-971]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn expression tree stores operands (numbers/variables) in leaves and operators in internal nodes. The root is the last operation performed\n\n### Exam-Ready Answer\n(a) Interpret 5b as 5 ∗ b, 7a as 7 ∗ a: * / \\\n\n- + / \\ / \\ ^ * * ^ / \\ / \\ / \\ / \\ a 2 5 b * a b 3 / \\ 7 (see note) A clearer operator structure is: root ‘mul‘; left child ‘sub‘ with children ‘pow(a,2)‘ and ‘mul(5,b)‘; right child ‘add‘ with children ‘mul(7,a)‘ and ‘pow(b,3)‘. (b) Root ‘+‘; left child ‘/‘ with numerator ‘+(a,b)‘ and denominator ‘-( *(a,b), c)‘; right child ‘d‘.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q56 (Trees, BST, AVL & Heaps): Construct expression trees for (a) (a2 − 5b)(7a + b3) and (b) (a + b)/(ab − c) + d."
+    },
+    {
+      "id": "cse-dsa-04-w6",
+      "prompt": "What is a Binary Search Tree (BST)? Explain its ordering rule and core operations (insert, search, postorder traversal, delete a node) with examples.\n[BSCS Combined 3 Banks SO-IT (2020); WZPDCL AE-CSE (27/05/2023); PGCB AE-CSE (17/05/2024)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA Binary Search Tree (BST) keeps smaller keys on the left and larger keys on the right. This ordering makes searching similar to binary search, but performance depends on tree height\n\n### Exam-Ready Answer\nRule: for each node, all keys in its left subtree are smaller and all keys in its right subtree are larger (assuming distinct keys).\n\n- Insert: compare from root; move left for smaller, right for larger; insert at the first empty position.\n\n- Search: compare key with current node and follow the matching side until found or null.\n\n- Postorder: recursively visit left, right, then root.\n\n- Delete: (1) leaf: remove it; (2) one child: link parent to child; (3) two children: replace with inorder successor (minimum in right subtree) or predecessor, then delete that replacement node.\n\nAverage search/insert/delete: O(log n) in a balanced tree; worst case: O(n) in a skewed tree. Space for recursive traversal is O(h) where h is height.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w6-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w6-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-04-w6-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q57 (Trees, BST, AVL & Heaps): What is a BST? Explain insert, search, postorder and deletion."
+    },
+    {
+      "id": "cse-dsa-04-w7",
+      "prompt": "Construct a Binary Search Tree (BST) step-by-step from the given sequence: (a) 28, 25, 30, 15, 100, 105; (b) 45, 36, 76, 23, 89, 115, 98, 39, 41, 56, 69, 48; (c) 4, 7, 5, 1, 3, 9, 10, 8, 12; (d) From Inorder {10,20,40,50,60,70,90,100} and Preorder {50,20,10,40,70,60,90,100}, plus write pseudocode for sum of all nodes.\n[36th BCS ICT (2016); BCC Programmer (2019); ANE JBL (12/11/2020); ADA SBL (14/12/2020)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "code-sql",
+      "modelAnswer": "### Exam-Ready Answer\nInsert values one by one using the BST rule. (a) 28,25,30,15,100,105 / \\ 25 30 / \\ 15 100 \\ (b) 45,36,76,23,89,115,98,39,41,56,69,48 / \\ 36 76 / \\ / \\ 23 39 56 89 \\ / \\ \\ 41 48 69 115 / (c) 4,7,5,1,3,9,10,8,12 / \\ 1 7 \\ / \\ 3 5 9 / \\ 8 10 \\ (d) Inorder {10,20,40,50,60,70,90,100}, preorder {50,20,10,40,70,60,90,100}: root 50; left subtree 20 with children 10 and 40; right subtree 70 with left 60 and right 90 with right 100.\n\n`int sum(Node* r) {`\n\n`if (!r) return 0;`\n\n`return r->key + sum(r->left) + sum(r->right);`\n\n`}`\n\nTime O(n), recursion space O(h).",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q58 (Trees, BST, AVL & Heaps): Construct BSTs from sequences and write sum-of-nodes pseu- docode"
+    },
+    {
+      "id": "cse-dsa-04-w8",
+      "prompt": "Define an AVL Tree and Balance Factor. Explain LL, RR, LR, and RL rotations.\n[Bangladesh Bank AP (2016); JBL SO-ANE (2020)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn AVL tree is a self-balancing BST. For each node, left and right subtree heights differ by at most one. Balance factor is height(left) minus height(right)\n\n### Exam-Ready Answer\nBF (v) = h(v.left) − h(v.right) ∈{−1, 0, +1}. After insertion, if a node becomes unbalanced:\n\n- LL: insertion in left subtree of left child; perform one right rotation.\n\n- RR: insertion in right subtree of right child; perform one left rotation.\n\n- LR: insertion in right subtree of left child; left-rotate child, then right-rotate node.\n\n- RL: insertion in left subtree of right child; right-rotate child, then left-rotate node.\n\nAVL search, insertion and deletion take O(log n) time because height remains logarithmic.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q59 (Trees, BST, AVL & Heaps): Define AVL Tree and Balance Factor. Explain LL, RR, LR, RL rotations."
+    },
+    {
+      "id": "cse-dsa-04-w9",
+      "prompt": "What is a Heap? Differentiate between Min-Heap and Max-Heap. Build a Min-Heap from: (a) {56, 33, 48, 29, 99, 12, 344}; (b) {12, 29, 33, 56, 66, 99, 100, 344}; (c) given array in 46th BCS.\n[CB AP (2018); 46th BCS CS-971; BB AD-ICT (07/02/2025) [BB Compilation + Book Image Q1]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA heap is a complete binary tree that obeys a parent-child order. In a min-heap, every parent is no larger than its children. In a max-heap, every parent is no smaller than its children\n\n### Exam-Ready Answer\n(a) Insert in order 56,33,48,29,99,12,344: After each insertion and upward adjustment, one valid min-heap array is [12, 33, 29, 56, 99, 48, 344] . Tree: / \\ 33 29 / \\ / \\ 56 99 48 344 (b) The input {12,29,33,56,66,99,100,344} already satisfies min-heap order, so it is a valid min-heap array. A heap is not fully sorted; only parent-child order is guaranteed. Insert and extract take O(log n); peek takes O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q60 (Trees, BST, AVL & Heaps): What is a Heap? Differentiate Min-Heap and Max-Heap. Build Min-Heaps."
+    },
+    {
+      "id": "cse-dsa-04-w10",
+      "prompt": "Trace a Max-Heap after each operation (and state values returned on Extract-Root): Insert 5, Insert 6, Insert 8, Extract-Root, Insert 4, Insert 11, Extract-Root, Insert 7, Extract-Root, Extract-Root. (Also: Build Max-Heap; trace given Max-Heapify code output.)\n[BAERA (26/11/2021); DMTCL AE-ICT (27/01/2023); Combined 5 Bank (03/02/2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nRepresent the heap as an array, with root at index 0. Operation Heap array after operation Insert 5 [5] Insert 6 [6,5] Insert 8 [8,5,6] Extract-root (returns 8) [6,5] Insert 4 [6,5,4] Insert 11 [11,6,4,5] Extract-root (returns 11) [6,5,4] Insert 7 [7,6,4,5] Extract-root (returns 7) [6,5,4] Extract-root (returns 6) [5,4] The returned values are 8, 11, 7, 6 . Each insertion/extraction takes O(log n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w10-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w10-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q61 (Trees, BST, AVL & Heaps): Trace Max-Heap operations: Insert 5,6,8, Extract, Insert 4, Insert 11, Extract, Insert 7, Extract, Extract"
+    },
+    {
+      "id": "cse-dsa-04-w11",
+      "prompt": "Describe, and estimate the time/space costs of, a procedure to insert a new item into an existing binary Max-Heap.\n[Combined 2 Bank Officer-IT (04/10/2024) [bank_it + Book Image p. xviii Q4]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nAppend the new item at the next free position to preserve completeness. Compare it with its parent; while it is larger, swap it with the parent. Stop at the root or when the parent is larger/equal. This is called sift-up or heapify-up.\n\n`void insert(int x) {`\n\nheap.push_back(x);\n\n`int i = heap.size() - 1;`\n\n`while (i > 0) {`\n\n`int p = (i - 1) / 2;`\n\n`if (heap[p] >= heap[i]) break;`\n\nswap(heap[p], heap[i]); i = p;\n\n`}`\n\n`}`\n\nHeap height is O(log n), so worst-case time is O(log n); best case O(1). Extra working space is O(1), excluding possible dynamic-array resizing; heap storage is O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w11-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w11-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q62 (Trees, BST, AVL & Heaps): Describe and estimate the time/space cost of inserting into a binary Max-Heap"
+    },
+    {
+      "id": "cse-dsa-04-w12",
+      "prompt": "Explain Hash Indexing vs B+ Tree Indexing, and show the resulting B+ Tree after deleting a specific node (key 200).\n[36th BCS ICT (2016); BAERA (26/11/2021)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nHash indexing calculates a bucket from a key and is good for exact-match lookup. A B+ tree keeps keys sorted and is useful for both exact lookup and range queries\n\n### Exam-Ready Answer\nFeature Hash index B+ tree Organization Hash buckets Balanced sorted tree Equality lookup Usually O(1) average O(log n) Range query Poor Efficient Ordering Not maintained Maintained Worst case Can degrade to O(n) O(log n) A B+ tree deletion must follow the tree’s order and minimum occupancy rules: delete key; if a node underflows, first borrow/redistribute from a sibling; if not possible, merge with a sibling and update the parent; if the root becomes empty, replace it with its only child. The exact final B+ tree after deleting key 200 cannot be uniquely drawn without the original tree, its order, and the other keys. In an exam, use the supplied starting B+ tree and apply these steps.",
+      "rubric": [
+        {
+          "id": "cse-dsa-04-w12-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-04-w12-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-04-w12-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q63 (Trees, BST, AVL & Heaps): Explain Hash Indexing vs B+ Tree Indexing."
+    }
+  ]
+}

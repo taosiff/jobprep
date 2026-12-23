@@ -1,0 +1,305 @@
+{
+  "id": "cse-dsa-09-recursion-algorithmic-coding",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "09. Recursion, Number Theory & Algorithmic Coding",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (9 Written • 10 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "9.0 Overview: Coding",
+    "9.1 Recursion vs iteration: Recursion is when a function calls itself. It needs a base case to stop. Iteration repeats using loops. Point Recursion Iteration Repeat method Function calls itself Loop Memory Uses call stack Usually constant extra space Risk Stack overflow if too deep Infin...",
+    "9.2 Factorial: n! = n(n − 1) ··· 1, 0! = 1. 1 long long fact( int n) { 2 if (n <= 1) return 1; 3 return n * fact(n-1); 4 } Time O(n); call-stack space O(n).",
+    "9.3 Power: For positive integer n, simple recursion power(x, n) = x · power(x, n − 1) takes O(n) time and O(n) stack. Faster exponentiation by squaring: xn = { (xn/2)2 n even x(x(n−1)/2)2 n odd takes O(log n) time and O(log n) recursive space.",
+    "9.4 GCD and LCM: Euclid’s algorithm: gcd(a, b) = gcd(b, a mod b), gcd(a, 0) = |a|. For 96 and 36: 96 mod 36 = 24, 36 mod 24 = 12, 24 mod 12 = 0, so GCD is 12. Then LCM(a, b) = |ab| GCD(a, b). For 96 and 36, LCM = 96 · 36/12 = 288. Use division before multiplication when possib...",
+    "9.5 Fibonacci: F0 = 0, F1 = 1, Fn = Fn−1 + Fn−2. Iterative solution takes O(n) time and O(1) auxiliary space. Naive recursion takes exponential time (approximately O(2n)) because it repeats the same calculations. For F (5) with this convention, the value is 5. Some questions...",
+    "9.6 Bit manipulation: • x « k shifts bits left by k positions; for unsigned values this is multiplication by 2k if no overflow. • x » k shifts bits right; for unsigned values this is division by 2k. • a & b is bitwise AND; a | b is OR; a ^ b is XOR; ~a is bitwise NOT. • XOR propert...",
+    "9.7 Number and digit algorithms: • Prime test: test divisors from 2 through √n. Time O(√n) for one number. • Sieve of Eratosthenes: mark multiples of each prime up to √n. Time O(n log log n), space O(n). • Reverse integer: repeatedly take digit d = n mod 10, update result = 10 · result + d, t...",
+    "9.8 Series and patterns: For sums, first identify the term pattern and number of terms. 1 + 2 + ··· + n = n(n + 1) 2 , 2 + 4 + ··· + 2n = n(n + 1). For geometric series 1+2+4+···+2n−1 = 2n −1. The series 1+(1+2)+(1+2+3)+···+(1+···+n) equals n∑ k=1 k(k + 1) 2 = n(n + 1)(n + 2) 6 . For ...",
+    "9.9 Flowchart and simple algorithm questions: A flowchart uses standard symbols: oval for Start/End, parallelogram for Input/Output, rectangle for Process, diamond for Decision, and arrows for flow. • Largest of three: read A,B,C; set max=A; if B>max set max=B; if C>max set max=C; print max. • Second larg..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-09-fc1",
+      "front": "Explain: Overview",
+      "back": "Coding"
+    },
+    {
+      "id": "cse-dsa-09-fc2",
+      "front": "Explain: Recursion vs iteration",
+      "back": "Recursion is when a function calls itself. It needs a base case to stop. Iteration repeats using loops. Point Recursion Iteration Repeat method Function calls itself Loop Memory Uses call stack Usually constant extra space Risk Stack overflow if too deep Infinite loop if condition wrong Best use Tree traversal, divide-and-conquer Simple repeated work"
+    },
+    {
+      "id": "cse-dsa-09-fc3",
+      "front": "Explain: Factorial",
+      "back": "n! = n(n − 1) ··· 1, 0! = 1. 1 long long fact( int n) { 2 if (n <= 1) return 1; 3 return n * fact(n-1); 4 } Time O(n); call-stack space O(n)."
+    },
+    {
+      "id": "cse-dsa-09-fc4",
+      "front": "Explain: Power",
+      "back": "For positive integer n, simple recursion power(x, n) = x · power(x, n − 1) takes O(n) time and O(n) stack. Faster exponentiation by squaring: xn = { (xn/2)2 n even x(x(n−1)/2)2 n odd takes O(log n) time and O(log n) recursive space."
+    },
+    {
+      "id": "cse-dsa-09-fc5",
+      "front": "Explain: GCD and LCM",
+      "back": "Euclid’s algorithm: gcd(a, b) = gcd(b, a mod b), gcd(a, 0) = |a|. For 96 and 36: 96 mod 36 = 24, 36 mod 24 = 12, 24 mod 12 = 0, so GCD is 12. Then LCM(a, b) = |ab| GCD(a, b). For 96 and 36, LCM = 96 · 36/12 = 288. Use division before multiplication when possible to reduce overflow risk."
+    },
+    {
+      "id": "cse-dsa-09-fc6",
+      "front": "Explain: Fibonacci",
+      "back": "F0 = 0, F1 = 1, Fn = Fn−1 + Fn−2. Iterative solution takes O(n) time and O(1) auxiliary space. Naive recursion takes exponential time (approximately O(2n)) because it repeats the same calculations. For F (5) with this convention, the value is 5. Some questions define the first two terms as 1,1; state the convention."
+    },
+    {
+      "id": "cse-dsa-09-fc7",
+      "front": "Explain: Bit manipulation",
+      "back": "• x « k shifts bits left by k positions; for unsigned values this is multiplication by 2k if no overflow. • x » k shifts bits right; for unsigned values this is division by 2k. • a & b is bitwise AND; a | b is OR; a ^ b is XOR; ~a is bitwise NOT. • XOR properties: x ⊕ x = 0, x ⊕ 0 = x. Brian Kernighan’s bit-count method: 1 count = 0; 2 while (x != 0) { 3 x ="
+    },
+    {
+      "id": "cse-dsa-09-fc8",
+      "front": "Explain: Number and digit algorithms",
+      "back": "• Prime test: test divisors from 2 through √n. Time O(√n) for one number. • Sieve of Eratosthenes: mark multiples of each prime up to √n. Time O(n log log n), space O(n). • Reverse integer: repeatedly take digit d = n mod 10, update result = 10 · result + d, then divide n by 10. Check overflow and handle sign. • Digit sum: repeatedly add n mod 10 and divide "
+    },
+    {
+      "id": "cse-dsa-09-fc9",
+      "front": "Explain: Series and patterns",
+      "back": "For sums, first identify the term pattern and number of terms. 1 + 2 + ··· + n = n(n + 1) 2 , 2 + 4 + ··· + 2n = n(n + 1). For geometric series 1+2+4+···+2n−1 = 2n −1. The series 1+(1+2)+(1+2+3)+···+(1+···+n) equals n∑ k=1 k(k + 1) 2 = n(n + 1)(n + 2) 6 . For a Taylor series, write the general term and update terms carefully rather than recomputing factorial"
+    },
+    {
+      "id": "cse-dsa-09-fc10",
+      "front": "Explain: Flowchart and simple algorithm questions",
+      "back": "A flowchart uses standard symbols: oval for Start/End, parallelogram for Input/Output, rectangle for Process, diamond for Decision, and arrows for flow. • Largest of three: read A,B,C; set max=A; if B>max set max=B; if C>max set max=C; print max. • Second largest of three distinct numbers: if A is between B and C, A is second; otherwise apply the same compar"
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-dsa-09-w1",
+      "prompt": "Define Recursion and differentiate between Recursion and Iteration (especially their impact on call-stack usage and memory overhead). Write a recursive function in C/Java to calculate the factorial of an integer.\n[ICT AP (2014); MM AP (2017); WZPDCL AE-CSE (2019); BPSC ANE (2020); BSCS 2 Bank (2020); 45th & 46th BCS ICT-281; 47th BCS CS-971; BBA AME (2025); Army Signals]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nRecursion occurs when a function calls itself. It needs a base case to stop. Iteration repeats statements using loops\n\n### Exam-Ready Answer\nlong long factorial(int n) {\n\n`if (n < 0) return -1; // invalid input`\n\n`if (n == 0 || n == 1) return 1;`\n\n`return n * factorial(n-1);`\n\n`}`\n\nFor n=5: 5! = 5 × 4 × 3 × 2 × 1 = 120. Recursion uses call-stack memory O(n) and time O(n). An iterative factorial uses O(1) extra space and O(n) time. Recursion can make tree-like problems clearer but may have call overhead and stack overflow risk.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w1-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w1-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q95 (Recursion & Algorithmic Coding): Define Recursion; compare with Iteration; write recursive facto- rial."
+    },
+    {
+      "id": "cse-dsa-09-w2",
+      "prompt": "Write a recursive C function to compute: (a) X^n (where x is real, n is positive integer); (b) GCD of two integers (and trace GCD(96, 36); also Euclid's pseudocode); (c) LCM of two integers A and B.\n[MM AP (2017) [Book Image Q39 + it_job_ques]; BB AP (03/02/2023); 47th BCS CS-971; Army Signals]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Exam-Ready Answer\n(a) Power: double power(double x, int n) {\n\n`if (n==0) return 1;`\n\n`if (n%2==0) {`\n\ndouble y=power(x,n/2);\n\n`return y*y;`\n\n`}`\n\n`return x*power(x,n-1);`\n\n`}`\n\nFor positive n, this exponentiation-by-squaring method takes O(log n) time. (b) GCD (Euclid):\n\n`int gcd(int a, int b) {`\n\n`if (b==0) return abs(a);`\n\n`return gcd(b, a%b);`\n\n`}`\n\nTrace: gcd(96,36)=gcd(36,24)=gcd(24,12)=gcd(12,0)=12. (c) LCM: for nonzero a,b, LCM(a, b) = |a/gcd(a, b) × b|. Dividing before multiplying reduces overflow risk.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q96 (Recursion & Algorithmic Coding): Recursive power, GCD and LCM"
+    },
+    {
+      "id": "cse-dsa-09-w3",
+      "prompt": "Write a program (iterative or recursive) to display the Fibonacci series up to n / 100 terms. Also find the output and time complexity of recursive Fibonacci F(5).\n[BB AP (2016); NWPGCL JAM (2020); Combined Bank Officer-IT (14/10/2023); Army Signals]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nFibonacci starts 0,1; every later term is the sum of the previous two. The naive recursive function repeats many calculations\n\n### Exam-Ready Answer\nlong long fib(int n) {\n\n`if (n<=1) return n;`\n\n`return fib(n-1)+fib(n-2);`\n\n`}`\n\n`void printFib(int n) {`\n\nlong long a=0,b=1;\n\n`for (int i=0;i<n;i++) {`\n\ncout << a << \"␣\"; long long c=a+b; a=b; b=c;\n\n`}`\n\n`}`\n\nFirst terms: 0,1,1,2,3,5,8,13,... Under the convention F(0)=0, F(5)=5. Naive recursion has exponential time O(2n) (more tightly Θ(φn)) and recursion depth O(n). Iterative generation takes O(n) time and O(1) extra space.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q97 (Recursion & Algorithmic Coding): Fibonacci series and recursive F(5)."
+    },
+    {
+      "id": "cse-dsa-09-w4",
+      "prompt": "Convert the following nested loop into an equivalent recursive function:\n[TGTDCL AE (CSE) (24/05/2024) [1716661561.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Exam-Ready Answer\nThe given loops execute the body ∑n−1 i=1 i2 times: n−1∑ i=1 i2 = (n − 1)n(2n − 1) 6 = Θ(n3). A direct recursive equivalent that counts the same number of increments is:\n\n`void repeatK(int i, int k, int n, long long& x) {`\n\n`if (i >= n) return;`\n\n`if (k < i*i) {`\n\nx++; repeatK(i, k+1, n, x); } else { repeatK(i+1, 0, n, x);\n\n`}`\n\n`}`\n\nCall ‘repeatK(1,0,n,x)‘. It performs exactly i*i increments for each i from 1 to n-1. Time is Θ(n3); recursion depth in this version is Θ(n3), so an iterative implementation is safer for large n.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w4-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w4-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q98 (Recursion & Algorithmic Coding): Convert the nested loop into an equivalent recursive function",
+      "codeContext": "for (int i = 1; i < n; i++)\n    for (int j = 0; j < i; j++)\n        for (int k = 0; k < i; k++)\n            x = x + 1;"
+    },
+    {
+      "id": "cse-dsa-09-w5",
+      "prompt": "Trace the exact output of the following recursive C functions:\n[Combined 5 Bank AP (09/02/2024); BUET AP (22/02/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Exam-Ready Answer\nSnippet 1:\n\n`void fun(int i) {`\n\nif(i<=0) return; printf(\"%d,␣\", i--); fun(--i); printf(\"%d,␣\", i);\n\n`}`\n\nCall fun(5): first frame prints 5, then i becomes 4; recursive call receives 3. Next prints 3, then calls 1. Next prints 1, then calls -1 and returns. Unwinding prints 0, then 2, then 4. Exact output: 5, 3, 1, 0, 2, 4,\n\nSnippet 2: foo(3,4) calls foo(2,7), foo(1,9), foo(0,10), so returns 10 . The recursive rev function prints characters\n\n`while returning from recursion, so rev(\"COVID-19\") outputs 91-DIVOC .`",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q99 (Recursion & Algorithmic Coding): Trace recursive C functions",
+      "codeContext": "// Snippet 1 (Combined 5 Bank AP 09/02/2024):\nvoid fun(int i) { if(i<=0) return; printf(\"%d, \", i--); fun(--i); printf(\"%d, \", i); }\n// Call: fun(5);\n\n// Snippet 2 (BUET AP 22/02/2025):\nint foo(int x, int y) { if(x==0) return y; return foo(x-1, x+y); } // Call: foo(3, 4);\nvoid rev(char *a) { if(*a) { rev(a+1); putchar(*a); } } // Call: rev(\"COVID-19\");"
+    },
+    {
+      "id": "cse-dsa-09-w6",
+      "prompt": "Bit Manipulation Algorithms: (a) Count the number of 1-bits in a 32-bit unsigned integer (Brian Kernighan's algorithm); (b) Count how many bits must flip to convert integer A to B (e.g., A=31, B=14); (c) Swap two integers without a third variable (XOR / arithmetic); (d) Trace left-shift outputs: a<<1, b<<1 (a=3,b=9) and a<<a+b (a=1,b=2).\n[CB AP (2018); ADA SBL (2020); WZPDCL AE (2023); 45th BCS ICT (2024); BTCL AM (18/12/2026) [btcl26.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\n(a) Brian Kernighan:\n\n`int countBits(unsigned int x) {`\n\n`int count=0;`\n\n`while (x) { x &= (x-1); count++; }`\n\n`return count;`\n\n`}`\n\nEach loop removes the lowest set bit. Time O(k) where k is number of 1-bits. (b) Bits to flip from A to B = popcount(A XOR B). For A=31 (11111) and B=14 (01110), XOR=10001, so answer is 2. (c) XOR swap: a = a ^ b; b = a ^ b; a = a ^ b; Use a temporary variable in normal production code for clarity; XOR swap requires distinct storage locations. (d) Left shift multiplies by powers of two if no overflow: 3«1=6; 9«1=18; 1«(1+2)=1«3=8. The expression ‘a « a+b‘ is parsed as ‘a « (a+b)‘ because addition has higher precedence than shift.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q100 (Recursion & Algorithmic Coding): Bit manipulation: count set bits, flips, XOR swap, left shifts"
+    },
+    {
+      "id": "cse-dsa-09-w7",
+      "prompt": "Number Theory & Digit-Manipulation Coding: (a) Check prime / print primes 1..n / first 100 primes; (b) Reverse an integer (handling positive, negative, and trailing zeros like 220 -> 022); (c) Sum digits of a 5-digit number / repeated digital root (12345 -> 6); (d) Count digits; (e) Check Armstrong / Perfect number; (f) Binary-to-Decimal conversion.\n[BWDB/BLPU (2018); BCC (2019); Combined Bank (2020--2024); BAERA (2021); ANE JBL (2022); BKSP (2022); BGDCL (2024); 45th--47th BCS; DUET AP (2025); Islami Bank (2025)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nPrime check: a number n greater than 1 is prime if no integer from 2 through √n divides it. Time O(√n) per number. bool isPrime(int n) {\n\n`if (n<2) return false;`\n\n`for (int d=2; d*d<=n; d++)`\n\n`if (n%d==0) return false;`\n\n`return true;`\n\n`}`\n\nReverse integer: long long reverseNum(long long n) { long long sign = n<0 ? -1 : 1; n = llabs(n); long long r=0; while(n) { r=r*10+n%10; n/=10; }\n\n`return sign*r;`\n\n`}`\n\n220 reverses numerically to 22; the leading zero is not stored in an integer. To display 022, use string reversal. Digit sum: repeatedly add nDigit count: repeatedly divide by 10; handle zero as one digit. Armstrong number: sum each digit raised to the number of digits; equals original number. Example 153=13 + 53 + 33. Perfect number: sum of positive proper divisors equals the number; 6=1+2+3. Binary to decimal: process bits from left to right: value = value*2 + currentBit.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w7-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w7-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-09-w7-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q101 (Recursion & Algorithmic Coding): Number theory and digit-manipulation coding"
+    },
+    {
+      "id": "cse-dsa-09-w8",
+      "prompt": "Series & Pattern Coding + Complexity: (a) 1 + (1+2) + ... + (1+2+...+n); (b) 1 + 2 + 4 + 7 + 11 + ... (n terms); (c) 1, 2, 2, 3, 3, 3, ..., 100 (100 times) + complexity; (d) e^x Taylor series; (e) sin(x) series x - x^3/3! + x^5/5! - ...; (f) Sum of even numbers 1..n; (g) Binary Floyd's Triangle; (h) Progressive salary tax & highest taxpayer.\n[Multi Ministry (2017) [Book Image Q37]; BCPCL (2019); Combined Bank (2023--2025); NWPGCL (2024); PGCB (2024); Combined 3 Bank ADA (2024)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\n(a) 1 + (1 + 2) + ··· + (1 + ··· + n) = ∑n k=1 k(k + 1)/2 = n(n + 1)(n + 2)/6 . (b) Series 1,2,4,7,11,... has increments 1,2,3,4,...; term an = 1+n(n−1)/2. Sum of first n terms is n+ n(n−1)(n−2) 6\n\n(verify by summing the triangular increments; equivalently n + ∑n−1 k=1(n − k)k). (c) In 1,2,2,3,3,3,...,100 repeated 100 times, total terms are 1 + 2 + ··· + 100 = 5050. Print each i exactly i times; time Θ(n2) when max value is n. (d) Taylor series: ex = ∑n k=0 xk/k! (approximation through n). (e) sin x = x − x3/3! + x5/5! −···. Add terms with alternating signs; stop at required precision or number of terms. (f) Sum of even numbers up to n: if m=floor(n/2), sum 2 + 4 + ··· + 2m = m(m + 1). (g) Binary Floyd triangle: print consecutive binary representations row by row, with row r containing r values; maintain a counter and output its binary form. (h) Progressive tax: sort/apply tax brackets from lowest to highest. For each bracket, tax only the income portion inside that bracket; total tax is the sum of bracket taxes. Exact numerical answer requires the tax slabs and income from the question. Highest taxpayer is the record with maximum computed tax. Complexity is O(b) per person for b brackets.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w8-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w8-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-09-w8-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q102 (Recursion & Algorithmic Coding): Series and pattern coding with complexity"
+    },
+    {
+      "id": "cse-dsa-09-w9",
+      "prompt": "Flowcharts & Basic Algorithms: Draw flowcharts / algorithms for: (a) Quadratic equation ax^2 + bx + c = 0; (b) Largest of three distinct numbers (A, B, C) & second highest of 3 numbers; (c) Display numbers 1 to 100; (d) ATM PIN verification decision flow.\n[PSC/Engg. College Lecturer (2017) [Book Image Q41]; BCPCL (2019); SPARRSO AE (2020); BTCL JAM (2024); Sonali Bank ADA (2026); BSCS Bank AP (2026)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA flowchart represents steps with standard symbols: oval for start/end, parallelogram for input/output, rectangle\n\n`for processing, and diamond for decisions`\n\n### Exam-Ready Answer\n(a) Quadratic equation ax2 + bx + c = 0: compute D = b2 − 4ac. If a=0, handle as a linear equation (or invalid if b=0). If D>0, roots are (−b± √ D)/(2a); if D=0, one repeated real root −b/(2a); if D<0, complex roots −b/(2a) ± i √ −D/(2a). (b) Largest and second highest among three distinct values:\n\n`if A>B:`\n\n`if A>C: largest=A; second=max(B,C)`\n\n`else: largest=C; second=A`\n\n`else:`\n\n`if B>C: largest=B; second=max(A,C)`\n\n`else: largest=C; second=B`\n\n(c) Display 1 to 100:\n\n`for i = 1 to 100:`\n\nprint i (d) ATM PIN flow: Start -> Insert card -> Enter PIN -> Is PIN correct? Yes -> Allow banking menu -> End No -> Increase failed-attempt count -> Attempts reached limit? Yes -> Block/retain card per policy -> End No -> Ask PIN again A real ATM should avoid revealing the correct PIN, limit retries, and follow the bank’s security policy.",
+      "rubric": [
+        {
+          "id": "cse-dsa-09-w9-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-09-w9-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-09-w9-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q103 (Recursion & Algorithmic Coding): Flowcharts/algorithms: quadraticequation, largestandsecond largest, 1..100, ATM PIN."
+    }
+  ]
+}

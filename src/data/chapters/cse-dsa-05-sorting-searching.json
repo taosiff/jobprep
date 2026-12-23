@@ -1,0 +1,428 @@
+{
+  "id": "cse-dsa-05-sorting-searching",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "05. Searching & Sorting Algorithms",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (10 Written • 8 MCQs • 10 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "5.1 Searching: 5.1.1 Linear search Check each item from the beginning until the target is found or the array ends. 1 for (i = 0; i < n; i++) 2 if (a[i] == key) return i; 3 return -1; Best O(1), average/worst O(n), auxiliary space O(1). It works on sorted and unsorted data. 5...",
+    "5.2 Sorting: Sorting arranges data in ascending or descending order. 5.2.1 Bubble sort Compare adjacent items and swap them if they are in the wrong order. After each pass, the largest unsorted item reaches the end. 1 for (i = 0; i < n-1; i++) { 2 swapped = 0; 3 for (j = 0..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-05-fc1",
+      "front": "Explain: Searching",
+      "back": "5.1.1 Linear search Check each item from the beginning until the target is found or the array ends. 1 for (i = 0; i < n; i++) 2 if (a[i] == key) return i; 3 return -1; Best O(1), average/worst O(n), auxiliary space O(1). It works on sorted and unsorted data. 5.1.2 Binary search Binary search requires sorted data and efficient access to the middle element (as"
+    },
+    {
+      "id": "cse-dsa-05-fc2",
+      "front": "Explain: Sorting",
+      "back": "Sorting arranges data in ascending or descending order. 5.2.1 Bubble sort Compare adjacent items and swap them if they are in the wrong order. After each pass, the largest unsorted item reaches the end. 1 for (i = 0; i < n-1; i++) { 2 swapped = 0; 3 for (j = 0; j < n-1-i; j++) 4 if (a[j] > a[j+1]) { 5 swap(a[j], a[j+1]); 6 swapped = 1; 7 } 8 if (!swapped) br"
+    },
+    {
+      "id": "cse-dsa-05-fc3",
+      "front": "Compare Linear and Binary Search. Give algorithms and limi- tations.",
+      "back": "Linear search checks one item at a time and works on any list. Binary search repeatedly halves the search range, but it requires sorted data and efficient middle access"
+    },
+    {
+      "id": "cse-dsa-05-fc4",
+      "front": "Is Binary Search efficient on a sorted Linked List?",
+      "back": "Although a linked list can be sorted, it does not support constant-time access to the middle element. To reach the middle, nodes must be traversed sequentially. Repeating this for binary search leads to O(n) traversal work (and often more overhead), so it does not provide the array’s O(log n) performance. Linear search is usually simpler and has O(n) time."
+    },
+    {
+      "id": "cse-dsa-05-fc5",
+      "front": "Best, average and worst time complexities of sorting algorithms",
+      "back": "Algorithm Best Average Worst Bubble (optimized) O(n) O(n2) O(n2) Selection O(n2) O(n2) O(n2) Insertion O(n) O(n2) O(n2) Merge O(n log n) O(n log n) O(n log n) Quick O(n log n) O(n log n) O(n2) Heap O(n log n) O(n log n) O(n log n) Typical auxiliary space: Bubble/Selection/Insertion O(1); Merge Sort O(n); Quick Sort average recursion O(log n) and worst O(n); "
+    },
+    {
+      "id": "cse-dsa-05-fc6",
+      "front": "Write Bubble Sort, trace four items, and analyze complexity.",
+      "back": "Bubble Sort compares neighboring values and swaps them if they are in the wrong order. After each pass, the largest remaining value moves to the end"
+    },
+    {
+      "id": "cse-dsa-05-fc7",
+      "front": "Selection Sort and trace {50,90,23,12,72,10,25}",
+      "back": "Selection Sort finds the smallest remaining item and swaps it into the next sorted position. Pass Array Start 50,90,23,12,72,10,25 1 10,90,23,12,72,50,25 2 10,12,23,90,72,50,25 3 10,12,23,90,72,50,25 4 10,12,23,25,72,50,90 5 10,12,23,25,50,72,90 6 10,12,23,25,50,72,90 Best, average and worst time are all O(n2) because it scans the unsorted portion on every p"
+    },
+    {
+      "id": "cse-dsa-05-fc8",
+      "front": "Write a program to sort numbers using Insertion Sort.",
+      "back": "Insertion Sort grows a sorted section from left to right. Take the next value and move larger sorted values one position right to make room"
+    },
+    {
+      "id": "cse-dsa-05-fc9",
+      "front": "State the array after two passes of Bubble, Insertion and Selec- tion Sort on {4,3,2,1,5}",
+      "back": "Assume ascending order and one complete outer-loop pass at a time. Algorithm After pass 1 After pass 2 Bubble 3,2,1,4,5 2,1,3,4,5 Insertion 3,4,2,1,5 2,3,4,1,5 Selection 1,3,2,4,5 1,2,3,4,5 Bubble moves the largest item to the right; Insertion sorts the prefix; Selection puts the next minimum in its final place."
+    },
+    {
+      "id": "cse-dsa-05-fc10",
+      "front": "Explain Merge Sort and trace {5,1,6,3,7,2,8,4}.",
+      "back": "Merge Sort divides the array into halves, sorts each half recursively, and merges the sorted halves"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-05-q1",
+      "question": "What is the worst-case time complexity of the Linear Search algorithm?",
+      "options": [
+        "O(n^2)",
+        "O(1)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) O(n) (BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 10])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 10]"
+    },
+    {
+      "id": "cse-dsa-05-q2",
+      "question": "For a sorted linear array, which is the fastest algorithm to find the location of an element?",
+      "options": [
+        "Linear search",
+        "Binary search",
+        "Quick search",
+        "Selection search"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Binary search (Bangladesh Bank AME (2013) [BB Compilation p. 20])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AME (2013) [BB Compilation p. 20]"
+    },
+    {
+      "id": "cse-dsa-05-q3",
+      "question": "What is the advantage of Linear Search over Binary Search?",
+      "options": [
+        "The array is ordered",
+        "Less number of comparisons",
+        "Less time and space complexity",
+        "Linear search can be used irrespective of whether the array is sorted or not"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) Linear search can be used irrespective of whether the array is sorted or not (Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 4])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 4]"
+    },
+    {
+      "id": "cse-dsa-05-q4",
+      "question": "Which of the following is NOT a required condition for the Binary Search algorithm?",
+      "options": [
+        "The list must be sorted",
+        "Direct access to the middle element in any sublist",
+        "A mechanism to delete and/or insert elements in the list",
+        "Number values should only be present"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) A mechanism to delete and/or insert elements in the list (Book key) (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12]"
+    },
+    {
+      "id": "cse-dsa-05-q5",
+      "question": "What is the time complexity of Merge Sort?",
+      "options": [
+        "O(n^2 log n)",
+        "O(n log n)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) O(n log n) (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12]"
+    },
+    {
+      "id": "cse-dsa-05-q6",
+      "question": "Which of the following is the slowest sorting algorithm (in general)?",
+      "options": [
+        "Bubble Sort",
+        "Quick Sort",
+        "Heap Sort",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Bubble Sort (Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18]"
+    },
+    {
+      "id": "cse-dsa-05-q7",
+      "question": "Quick Sort algorithm is an example of:",
+      "options": [
+        "Divide and conquer",
+        "Dynamic programming",
+        "Greedy approach",
+        "Improved binary search"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Divide and conquer (BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 9])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 9]"
+    },
+    {
+      "id": "cse-dsa-05-q8",
+      "question": "If we have a very small amount of additional memory, but a large number of items to sort, which sorting algorithm should we use?",
+      "options": [
+        "Heap sort",
+        "Merge sort",
+        "Bogo sort",
+        "Bubble sort"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Heap sort (O(n log n) worst-case time and O(1) auxiliary space) (BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 12])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AME General Pool (2022) [misc_itjobbd.pdf p. 12]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-05-w1",
+      "prompt": "Compare Linear Search and Binary Search. Why is Binary Search faster, what are its limitations, and why does it fail on an unsorted array? Write Linear Search and Binary Search algorithms / pseudocode (including optimal search in an ascending array of 2^20 elements).\n[PSB Programmer (2018); BCPCL JI (2019) [Orig. Bangla]; BPSC ANE (2020); Combined 3 Banks SO-IT (2020); APSCL (2021) [Book Image Q11]; BSCS Bank AP (17/01/2026)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nLinear search checks one item at a time and works on any list. Binary search repeatedly halves the search range, but it requires sorted data and efficient middle access\n\n### Exam-Ready Answer\nFeature Linear Binary Requirement Any order Sorted data Worst time O(n) O(log n) Best time O(1) O(1) Array suitability Yes Excellent Linked-list suitability Yes Poor\n\n`int linearSearch(int a[], int n, int x) {`\n\n`for (int i=0; i<n; i++)`\n\n`if (a[i] == x) return i;`\n\n`return -1;`\n\n`}`\n\n`int binarySearch(int a[], int n, int x) {`\n\n`int l=0, r=n-1;`\n\n`while (l<=r) {`\n\n`int m=l+(r-l)/2;`\n\n`if (a[m]==x) return m;`\n\n`if (a[m]<x) l=m+1;`\n\n`else r=m-1;`\n\n`}`\n\n`return -1;`\n\n`}`\n\nBinary search fails on unsorted data because the comparison cannot safely tell which half contains the target. For 220 = 1, 048, 576 elements, binary search needs at most about log2(220) + 1 = 21 comparisons.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w1-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w1-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-05-w1-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q64 (Sorting & Searching): Compare Linear and Binary Search. Give algorithms and limi- tations."
+    },
+    {
+      "id": "cse-dsa-05-w2",
+      "prompt": "Is it possible to apply Binary Search efficiently on a sorted Linked List? Justify your answer with an example.\n[45th BCS CS-971 (2024) [Orig. Bangla] [1706723189.pdf + 1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nAlthough a linked list can be sorted, it does not support constant-time access to the middle element. To reach the middle, nodes must be traversed sequentially. Repeating this for binary search leads to O(n) traversal work (and often more overhead), so it does not provide the array’s O(log n) performance. Linear search is usually simpler and has O(n) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q65 (Sorting & Searching): Is Binary Search efficient on a sorted Linked List?"
+    },
+    {
+      "id": "cse-dsa-05-w3",
+      "prompt": "Write the Best-Case, Average-Case, and Worst-Case time complexities of Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort, and Heap Sort.\n[5 Bank AME (2019); DPDC AM-ICT (27/06/2025) [Buet based cse.pdf + buet_prev_pattern.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nAlgorithm Best Average Worst Bubble (optimized) O(n) O(n2) O(n2) Selection O(n2) O(n2) O(n2) Insertion O(n) O(n2) O(n2) Merge O(n log n) O(n log n) O(n log n) Quick O(n log n) O(n log n) O(n2) Heap O(n log n) O(n log n) O(n log n) Typical auxiliary space: Bubble/Selection/Insertion O(1); Merge Sort O(n); Quick Sort average recursion O(log n) and worst O(n); Heap Sort O(1) auxiliary space.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q66 (Sorting & Searching): Best, average and worst time complexities of sorting algorithms"
+    },
+    {
+      "id": "cse-dsa-05-w4",
+      "prompt": "Write the Bubble Sort algorithm (and C code to sort 4 items), analyze its best/average/worst-case time complexity, and explain why it is inefficient for large datasets compared to Merge Sort.\n[ICT AP (2014); BPSC ANE (2020); Army Signals Pattern; BSCS Bank AP (17/01/2026); DESCO SAE (15/05/2026) [Orig. Bangla]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nBubble Sort compares neighboring values and swaps them if they are in the wrong order. After each pass, the largest remaining value moves to the end\n\n### Exam-Ready Answer\n`void bubbleSort(int a[], int n) {`\n\n`for (int i=0; i<n-1; i++) {`\n\nbool changed=false;\n\n`for (int j=0; j<n-1-i; j++) {`\n\n`if (a[j] > a[j+1]) {`\n\nswap(a[j], a[j+1]); changed=true;\n\n`}`\n\n`}`\n\n`if (!changed) break;`\n\n`}`\n\n`}`\n\nFor {4,3,2,1}: Pass 1: {3,2,1,4}; Pass 2: {2,1,3,4}; Pass 3: {1,2,3,4}. Best O(n) with early-stop optimization; average/worst O(n2). Merge Sort is more efficient for large datasets because it guarantees O(n log n) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w4-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w4-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q67 (Sorting & Searching): Write Bubble Sort, trace four items, and analyze complexity."
+    },
+    {
+      "id": "cse-dsa-05-w5",
+      "prompt": "Write the Selection Sort algorithm, analyze its best/average/worst-case time complexity, and trace Selection Sort on {50, 90, 23, 12, 72, 10, 25}.\n[NWPGCL JAM (17/01/2020) [Orig. Bangla]; Cadet College Lecturer-ICT (10/05/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nSelection Sort finds the smallest remaining item and swaps it into the next sorted position. Pass Array Start 50,90,23,12,72,10,25 1 10,90,23,12,72,50,25 2 10,12,23,90,72,50,25 3 10,12,23,90,72,50,25 4 10,12,23,25,72,50,90 5 10,12,23,25,50,72,90 6 10,12,23,25,50,72,90 Best, average and worst time are all O(n2) because it scans the unsorted portion on every pass. Auxiliary space is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q68 (Sorting & Searching): Selection Sort and trace {50,90,23,12,72,10,25}"
+    },
+    {
+      "id": "cse-dsa-05-w6",
+      "prompt": "Write a program to sort given numbers using the Insertion Sort algorithm.\n[BSCS Combined 2 Bank Officer-IT (2020) [bank_it + it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nInsertion Sort grows a sorted section from left to right. Take the next value and move larger sorted values one position right to make room\n\n### Exam-Ready Answer\n`void insertionSort(int a[], int n) {`\n\n`for (int i=1; i<n; i++) {`\n\n`int key=a[i];`\n\n`int j=i-1;`\n\n`while (j>=0 && a[j]>key) {`\n\na[j+1]=a[j]; j--;\n\n`}`\n\na[j+1]=key;\n\n`}`\n\n`}`\n\nBest time O(n) for already sorted data; average/worst O(n2). Auxiliary space O(1). It is stable when equal elements are not shifted past each other.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q69 (Sorting & Searching): Write a program to sort numbers using Insertion Sort."
+    },
+    {
+      "id": "cse-dsa-05-w7",
+      "prompt": "Given the array {4, 3, 2, 1, 5}, compare/identify the state after two passes of Bubble Sort, Insertion Sort, and Selection Sort for ascending order.\n[BCIC AP (14/02/2025) [buet_prev_pattern.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nAssume ascending order and one complete outer-loop pass at a time. Algorithm After pass 1 After pass 2 Bubble 3,2,1,4,5 2,1,3,4,5 Insertion 3,4,2,1,5 2,3,4,1,5 Selection 1,3,2,4,5 1,2,3,4,5 Bubble moves the largest item to the right; Insertion sorts the prefix; Selection puts the next minimum in its final place.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q70 (Sorting & Searching): State the array after two passes of Bubble, Insertion and Selec- tion Sort on {4,3,2,1,5}"
+    },
+    {
+      "id": "cse-dsa-05-w8",
+      "prompt": "Write a sorting algorithm that always sorts n numbers in O(n log n) time (Merge Sort using Divide & Conquer), analyze its time complexity, and trace Merge Sort on {5, 1, 6, 3, 7, 2, 8, 4}.\n[36th BCS ICT (2016); 37th BCS ICT (2017); BLPU AP (2018); 45th BCS CS-971 (2024); IFIC MTO Practical (2025); Jamuna Oil JO-IT (23/05/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nMerge Sort divides the array into halves, sorts each half recursively, and merges the sorted halves\n\n### Exam-Ready Answer\nSplitting: [5, 1, 6, 3, 7, 2, 8, 4] → [5, 1, 6, 3] [7, 2, 8, 4] Sorted halves: [1,3,5,6] and [2,4,7,8]. Merging gives: [1, 2, 3, 4, 5, 6, 7, 8] .\n\n`void mergeSort(int a[], int l, int r) {`\n\n`if (l>=r) return;`\n\n`int m=l+(r-l)/2;`\n\nmergeSort(a,l,m); mergeSort(a,m+1,r); merge(a,l,m,r); // merge two sorted halves\n\n`}`\n\nRecurrence T (n) = 2T (n/2) + O(n), so best/average/worst time O(n log n). Auxiliary space is O(n) for arrays.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q71 (Sorting & Searching): Explain Merge Sort and trace {5,1,6,3,7,2,8,4}."
+    },
+    {
+      "id": "cse-dsa-05-w9",
+      "prompt": "Explain the Quick Sort algorithm with a step-by-step trace (e.g., on {45, 15, 60, 30, 75, 20}). What are its worst-case time and space complexities? Analyze the time complexity when the first element is chosen as pivot and the input array is already sorted.\n[Combined 4 Bank AP (2020); 45th BCS CS-971 (2024); Petrobangla AM (31/05/2024) [Book Image Q9]; Combined 2 Bank Officer-IT (04/10/2024) [Book Image Q5]; Combined Bank Officer-IT (17/10/2025); 47th BCS CS-971]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nQuick Sort chooses a pivot, partitions values into smaller and larger groups, then recursively sorts each group\n\n### Exam-Ready Answer\nUsing the first element 45 as pivot and a partition rule that places smaller values before it, the final sorted result is: [15, 20, 30, 45, 60, 75] . A valid high-level partition is [15,30,20] | 45 | [60,75], then recursively sort the two sides. Exact intermediate swaps depend on the partition scheme (Lomuto or Hoare), so name the scheme when giving a detailed trace. Average/best time O(n log n); worst time O(n2). If the first item is always chosen as pivot and input is already sorted, partitions are of sizes 0 and n-1, producing T (n) = T (n − 1) + O(n) = O(n2). Recursion space is average O(log n), worst O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q72 (Sorting & Searching): ExplainQuickSort, trace{45,15,60,30,75,20}, andanalyzesorted input with first pivot."
+    },
+    {
+      "id": "cse-dsa-05-w10",
+      "prompt": "Explain the Heap Sort algorithm with an example.\n[ICT Ministry AP (2017) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nHeap Sort first builds a max-heap. Then repeatedly swaps the root (largest value) with the last item in the heap, reduces heap size, and heapifies the root. Example: [4,1,3,2] builds max-heap [4,2,3,1]. Swap root with last: [1,2,3,4], heapify first three: [3,2,1,4]. Continue to get [1,2,3,4]. Time in all cases: O(n log n); auxiliary space: O(1) for in-place array heap sort. It is not stable.",
+      "rubric": [
+        {
+          "id": "cse-dsa-05-w10-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-05-w10-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q73 (Sorting & Searching): Explain Heap Sort with an example"
+    }
+  ]
+}

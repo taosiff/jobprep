@@ -1,0 +1,477 @@
+{
+  "id": "cse-dsa-03-stacks-queues-expressions",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "03. Stacks, Queues & Expressions",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (11 Written • 7 MCQs • 10 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "3.1 Stack: A stack is a linear data structure that follows LIFO (Last In, First Out). Insertion is called PUSH and deletion is called POP. The top pointer identifies the top element. Applications: function calls/recursion, undo operations, browser history, expression con...",
+    "3.2 Queue: A queue is a linear data structure that follows FIFO (First In, First Out). Insertion is called ENQUEUE and deletion is called DEQUEUE. Insertion takes place at the rear and deletion at the front. Applications: printer queue, CPU scheduling, customer service, ...",
+    "3.3 Circular queue: A circular queue connects the last array position back to the first. It reuses empty spaces created by deletions. For array size N: rear = (rear + 1) mod N, front = (front + 1) mod N. Empty condition can be represented by front = −1. Full condition (one common...",
+    "3.4 Deque and priority queue: A deque (double-ended queue) allows insertion and deletion at both ends. A priority queue removes the item with the highest (or lowest) priority, not necessarily the item that arrived first. A binary heap is a common efficient implementation.",
+    "3.5 Queue using two stacks: Use input stack S1 and output stack S2. • ENQUEUE(x): push x onto S1. • DEQUEUE(): if S2 is empty, move every item from S1 to S2; then pop S2. If both are empty, queue is empty. Each item moves at most once from S1 to S2 and once back only if a different desig...",
+    "3.6 Stack using two queues: One method makes PUSH costly: enqueue the new item into an empty queue, move all old items behind it, then swap the queue roles. POP simply dequeues. PUSH is O(n) and POP is O(1). Another design makes POP costly.",
+    "3.7 Balanced parentheses: Scan the expression from left to right. Push each opening bracket. For a closing bracket, the stack must be non-empty and its top must be the matching opening bracket; then pop. At the end, the stack must be empty. Time O(n), space O(n).",
+    "3.8 Infix, postfix and prefix: • Infix: operator between operands, e.g. A+B. • Postfix: operator after operands, e.g. AB+. • Prefix: operator before operands, e.g. +AB. Postfix and prefix do not need parentheses if the expression is valid. Operator precedence (typical): parentheses first, e...",
+    "3.9 Expression tree: An expression tree stores operators in internal nodes and operands in leaves. For (a + b)/(a ∗ b − c) + d, the root is +; its left subtree is division and its right child is d. The division’s children are (a + b) and (a ∗ b − c). Build the tree by respecting p..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-03-fc1",
+      "front": "Explain: Stack",
+      "back": "A stack is a linear data structure that follows LIFO (Last In, First Out). Insertion is called PUSH and deletion is called POP. The top pointer identifies the top element. Applications: function calls/recursion, undo operations, browser history, expression conversion/evalu- ation, balanced brackets and depth-first search. 3.1.1 PUSH and POP using an array As"
+    },
+    {
+      "id": "cse-dsa-03-fc2",
+      "front": "Explain: Queue",
+      "back": "A queue is a linear data structure that follows FIFO (First In, First Out). Insertion is called ENQUEUE and deletion is called DEQUEUE. Insertion takes place at the rear and deletion at the front. Applications: printer queue, CPU scheduling, customer service, network packet handling and breadth- first search. 3.2.1 Stack vs queue Point Stack Queue Rule LIFO "
+    },
+    {
+      "id": "cse-dsa-03-fc3",
+      "front": "Explain: Circular queue",
+      "back": "A circular queue connects the last array position back to the first. It reuses empty spaces created by deletions. For array size N: rear = (rear + 1) mod N, front = (front + 1) mod N. Empty condition can be represented by front = −1. Full condition (one common convention) is: (rear + 1) mod N = front. When inserting into an empty queue, set front=rear=0. Whe"
+    },
+    {
+      "id": "cse-dsa-03-fc4",
+      "front": "Explain: Deque and priority queue",
+      "back": "A deque (double-ended queue) allows insertion and deletion at both ends. A priority queue removes the item with the highest (or lowest) priority, not necessarily the item that arrived first. A binary heap is a common efficient implementation."
+    },
+    {
+      "id": "cse-dsa-03-fc5",
+      "front": "Explain: Queue using two stacks",
+      "back": "Use input stack S1 and output stack S2. • ENQUEUE(x): push x onto S1. • DEQUEUE(): if S2 is empty, move every item from S1 to S2; then pop S2. If both are empty, queue is empty. Each item moves at most once from S1 to S2 and once back only if a different design is used. This method has amortised O(1) queue operation time; an individual dequeue may take O(n)."
+    },
+    {
+      "id": "cse-dsa-03-fc6",
+      "front": "Explain: Stack using two queues",
+      "back": "One method makes PUSH costly: enqueue the new item into an empty queue, move all old items behind it, then swap the queue roles. POP simply dequeues. PUSH is O(n) and POP is O(1). Another design makes POP costly."
+    },
+    {
+      "id": "cse-dsa-03-fc7",
+      "front": "Explain: Balanced parentheses",
+      "back": "Scan the expression from left to right. Push each opening bracket. For a closing bracket, the stack must be non-empty and its top must be the matching opening bracket; then pop. At the end, the stack must be empty. Time O(n), space O(n)."
+    },
+    {
+      "id": "cse-dsa-03-fc8",
+      "front": "Explain: Infix, postfix and prefix",
+      "back": "• Infix: operator between operands, e.g. A+B. • Postfix: operator after operands, e.g. AB+. • Prefix: operator before operands, e.g. +AB. Postfix and prefix do not need parentheses if the expression is valid. Operator precedence (typical): parentheses first, exponentiation, multiplication/division, addition/- subtraction. Exponentiation is usually right-asso"
+    },
+    {
+      "id": "cse-dsa-03-fc9",
+      "front": "Explain: Expression tree",
+      "back": "An expression tree stores operators in internal nodes and operands in leaves. For (a + b)/(a ∗ b − c) + d, the root is +; its left subtree is division and its right child is d. The division’s children are (a + b) and (a ∗ b − c). Build the tree by respecting parentheses and operator precedence."
+    },
+    {
+      "id": "cse-dsa-03-fc10",
+      "front": "What are Stack and Queue? Differentiate between Stack (LIFO) and Queue (FIFO) in terms of operations, and write at least two real- world applications of each.",
+      "back": "A stack works like a pile of plates. You put a new plate on the top and remove the top plate first. This is called LIFO: Last In, First Out. A queue works like a line of people waiting for a ticket. The first person who joins the line is served first. This is FIFO: First In, First Out. Feature Stack Queue Rule LIFO FIFO Insert PUSH (top) ENQUEUE (rear) Remov"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-03-q1",
+      "question": "Which data structure follows the LIFO (Last-In First-Out) principle?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Linked list",
+        "Graph"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) Stack (BB AP Prelim (2016); DoICT ANE (2019); BPSC Non-Cadre AME (2022) [BB + misc_itjobbd])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "BB AP Prelim (2016); DoICT ANE (2019); BPSC Non-Cadre AME (2022) [BB + misc_itjobbd]"
+    },
+    {
+      "id": "cse-dsa-03-q2",
+      "question": "Standard Stack operations are:",
+      "options": [
+        "delete, insertion",
+        "insertion, delete",
+        "push, pop",
+        "pop, push"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) push, pop (Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18]"
+    },
+    {
+      "id": "cse-dsa-03-q3",
+      "question": "Which one of the following is an application of the Stack Data Structure?",
+      "options": [
+        "Managing function calls",
+        "The stock span problem",
+        "Arithmetic expression evaluation",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) All of the above (Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 2])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 2]"
+    },
+    {
+      "id": "cse-dsa-03-q4",
+      "question": "Find the sequence of popped values after stack operations: push(1), push(2), pop, push(1), push(2), pop, pop, pop, push(2), pop.",
+      "options": [
+        "2 2 1 1 2",
+        "2 2 1 2 1",
+        "2 2 2 2 1",
+        "2 2 2 1 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) 2 2 1 1 2 (Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP Prelim (2016) [BB Compilation p. 18]"
+    },
+    {
+      "id": "cse-dsa-03-q5",
+      "question": "Which of the following is a valid Postfix expression? [Originally in Bangla]",
+      "options": [
+        "a+b-c",
+        "abc+de-+",
+        "+ab",
+        "ab(c+d)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ans: (b) abc+de-+ (DoICT AP (2020) [misc_itjobbd.pdf pp. 3--4])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT AP (2020) [misc_itjobbd.pdf pp. 3--4]"
+    },
+    {
+      "id": "cse-dsa-03-q6",
+      "question": "Which data structure allows insertion and deletion of elements from both ends?",
+      "options": [
+        "Deque",
+        "Queue",
+        "Stack",
+        "Linked list"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) Deque (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 12]"
+    },
+    {
+      "id": "cse-dsa-03-q7",
+      "question": "Which data structure is preferred / best for implementing a Priority Queue?",
+      "options": [
+        "Array / Table",
+        "Linked List / Graph",
+        "Heap / Heap Tree",
+        "Stack"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) Heap / Heap Tree (Asked TWICE in the same BB AD 2025 exam: Q4 and Q20!) (Bangladesh Bank AD (ICT) (07/02/2025) Q4 & Q20 [BB Compilation pp. 1, 2])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AD (ICT) (07/02/2025) Q4 & Q20 [BB Compilation pp. 1, 2]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-03-w1",
+      "prompt": "What are Stack and Queue? Differentiate between Stack (LIFO) and Queue (FIFO) in terms of operations, and write at least two real-world applications of each.\n[BCPCL JI (2019) [Orig. Bangla]; JBL SO-ANE (2020); Combined Bank Officer-IT (2020); Security Printing Sub-AE (2022); Combined 5 Bank AP (2024); 47th BCS ICT-281]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA stack works like a pile of plates. You put a new plate on the top and remove the top plate first. This is called LIFO: Last In, First Out. A queue works like a line of people waiting for a ticket. The first person who joins the line is served first. This is FIFO: First In, First Out. Feature Stack Queue Rule LIFO FIFO Insert PUSH (top) ENQUEUE (rear) Remove POP (top) DEQUEUE (front) Access Top item Front item Examples Undo; function calls Printer queue; people in a line In a stack, insertion and deletion happen at the same end. In a normal queue, insertion happens at the rear and deletion happens at the front\n\n### Exam-Ready Answer\nA stack is a linear data structure that follows the Last-In, First-Out (LIFO) principle. Its main operations are PUSH, which inserts an item at the top, and POP, which removes the top item. A queue is a linear data structure that follows the First-In, First-Out (FIFO) principle. Its main operations are ENQUEUE, which inserts an item at the rear, and DEQUEUE, which removes an item from the front. Applications of stack:\n\n1. Managing function calls and recursion.\n\n2. Undo/redo operations in text editors.\n\n3. Checking balanced parentheses and evaluating expressions.\n\nApplications of queue:\n\n1. Printer job scheduling.\n\n2. CPU/process scheduling and buffering.\n\n3. Managing customers waiting for service.\n\nBoth are linear data structures, but they differ in the order in which elements are removed.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w1-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w1-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w1-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q41 (Stacks, Queues & Expressions): What are Stack and Queue? Differentiate between Stack (LIFO) and Queue (FIFO) in terms of operations, and write at least two real- world applications of each."
+    },
+    {
+      "id": "cse-dsa-03-w2",
+      "prompt": "Why do we use a stack? Write algorithms / procedures for PUSH and POP operations on a stack.\n[37th BCS ICT (2017); BWDB AP (2018); NWPGCL JAM (17/01/2020) [Orig. Bangla]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA stack is useful when the most recently added item must be handled first. Examples include returning from a function call, undoing the latest action, and checking brackets. Assume an array S[0...N-1] stores the stack and TOP points to the last inserted item. Initially, TOP = -1. If TOP is N-1, the stack is full. If TOP is -1, it is empty\n\n### Exam-Ready Answer\nA stack is used to store data in LIFO order. It supports insertion and deletion at one end called the top.\n\n`PUSH(S, x)`\n\n`PUSH(S, x)`\n\n1. If TOP == N - 1:\n\nPrint \"Stack Overflow\" Return\n\n2. TOP = TOP + 1\n\n3. S[TOP] = x\n\n`POP(S)`\n\n`POP(S)`\n\n1. If TOP == -1:\n\nPrint \"Stack Underflow\" Return\n\n2. x = S[TOP]\n\n3. TOP = TOP - 1\n\n4. Return x Explanation: PUSH first checks whether the stack is full. If not, it increases TOP and stores the new value. POP checks whether the stack is empty. If not, it saves the top value, decreases TOP, and returns the saved value.\n\nComplexity: PUSH takes O(1) time; POP takes O(1) time. The array uses O(N) space.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w2-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w2-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w2-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q42 (Stacks, Queues & Expressions): Why do we use a stack? Write algorithms / procedures for PUSH and POP operations on a stack."
+    },
+    {
+      "id": "cse-dsa-03-w3",
+      "prompt": "Write pseudocode / steps to implement Enqueue and Dequeue operations of a Queue using an array in C.\n[36th BCS ICT (2016); BSCS Combined 2 Bank Officer-IT (2020)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA queue has two position markers: FRONT and REAR. New items enter at REAR. Items leave from FRONT. For a simple linear array queue, both begin at -1\n\n### Exam-Ready Answer\nLet Q[0...N-1] be the queue. Initially, FRONT = REAR = -1.\n\n`ENQUEUE(Q, x)`\n\n`ENQUEUE(Q, x)`\n\n1. If REAR == N - 1:\n\nPrint \"Queue Overflow\" Return\n\n2. If FRONT == -1:\n\nFRONT = 0\n\n3. REAR = REAR + 1\n\n4. Q[REAR] = x\n\n`DEQUEUE(Q)`\n\n`DEQUEUE(Q)`\n\n1. If FRONT == -1 or FRONT > REAR:\n\nPrint \"Queue Underflow\" Return\n\n2. x = Q[FRONT]\n\n3. If FRONT == REAR:\n\nFRONT = REAR = -1 Else: FRONT = FRONT + 1\n\n4. Return x ENQUEUE inserts at the rear, while DEQUEUE removes from the front. The special case in DEQUEUE resets both markers when the last item is removed.\n\nComplexity: Both operations take O(1) time. The array requires O(N) space. A limitation of a linear array queue is that deleted positions at the beginning cannot be reused without shifting; a circular queue solves this problem.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w3-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w3-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w3-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q43 (Stacks, Queues & Expressions): Write pseudocode / steps to implement Enqueue and Dequeue operations of a Queue using an array in C."
+    },
+    {
+      "id": "cse-dsa-03-w4",
+      "prompt": "What is a Circular Queue and why is it preferred over a linear queue? Trace a circular array QUEUE of 6 locations to find FRONT and REAR after: (i) Empty, (ii) Add A, C, D, (iii) Insert F, (iv) Delete 2, (v) Add K, L, M, (vi) Delete 2, (vii) Add R.\n[38th BCS ICT Lecturer (2018); BWDB AP (2018)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA circular queue connects the last array position back to the first. Therefore, when REAR reaches the last position, it can move to index 0 if that position is free. This reuses empty spaces created by deletion. For a circular queue of size 6, indices are 0, 1, 2, 3, 4, 5. Use: next position = (current position + 1) mod 6. The queue is full when (REAR + 1) mod 6 = FRONT and empty when FRONT = -1\n\n### Exam-Ready Answer\nA circular queue is a queue in which the last position is logically connected to the first position. It follows FIFO and uses modulo arithmetic to reuse vacant array locations. Advantages over a linear queue:\n\n1. Reuses positions freed by deletion.\n\n2. Avoids unnecessary shifting of elements.\n\n3. Uses array space more efficiently.\n\nTrace (6 locations): Start with FRONT = REAR = -1. The operations are: add A, C, D; insert F; delete 2; add K, L, M; delete 2; add R.\n\nOperation 0 1 2 3 4 5 (F,R) Empty – – – – – – (-1,-1) Add A,C,D A C D – – – (0,2) Insert F A C D F – – (0,3) Delete 2 – – D F – – (2,3) Add K,L,M M – D F K L (2,0) Delete 2 M – – – K L (4,0) Add R M R – – K L (4,1) After the final operation, the logical queue order is K, L, M, R. FRONT = 4 and REAR = 1. The queue wraps from index 5 to index 0. Complexity: Enqueue and Dequeue both take O(1) time; storage is O(N).",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w4-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w4-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w4-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q44 (Stacks, Queues & Expressions): What is a Circular Queue and why is it preferred over a linear queue? Trace a circular array QUEUE of 6 locations."
+    },
+    {
+      "id": "cse-dsa-03-w5",
+      "prompt": "Implement a Stack using two Queues.\n[BCIC AP (2025) [Book Image p. xviii Q6]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA queue removes the oldest item first, but a stack must remove the newest item first. We can use two queues and move items between them so that the newest item is always at the front of the active queue\n\n### Exam-Ready Answer\nLet two queues be Q1 and Q2. The following method makes PUSH costly and POP efficient.\n\n`PUSH(x):`\n\n1. Insert x into the empty queue Q2.\n\n2. Remove every element from Q1 and insert it into Q2.\n\n3. Swap the names of Q1 and Q2.\n\nPOP(): Remove and return the front element of Q1. If Q1 is empty, report Stack Underflow. Example: PUSH(10) gives Q1 = [10]. PUSH(20) first puts 20 in Q2, then moves 10 behind it, so Q1 becomes [20, 10]. POP returns 20, which is the last inserted value. Complexity: PUSH takes O(n) time because existing elements are moved. POP takes O(1) time. Total storage is O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q45 (Stacks, Queues & Expressions): Implement a Stack using two Queues."
+    },
+    {
+      "id": "cse-dsa-03-w6",
+      "prompt": "Implement a Queue (FIFO) using two Stacks (supporting enqueue and dequeue). Is it possible to implement a Queue using only one Stack?\n[BAERA (29/01/2021); BCIC AP (14/02/2025); BSCS Various Bank AP (17/01/2026)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA stack reverses order. By moving items from an input stack to an output stack, we reverse the order again and make the oldest item available first\n\n### Exam-Ready Answer\nUse two stacks: S1 for enqueue and S2 for dequeue. ENQUEUE(x): Push x into S1.\n\n`DEQUEUE():`\n\n1. If S2 is empty, repeatedly pop each item from S1 and push it into S2.\n\n2. If S2 is still empty, the queue is empty: report underflow.\n\n3. Otherwise, pop and return the top item of S2.\n\nExample: Enqueue 10, 20, 30. S1 has top 30. Transfer all items: S2 has top 10, then 20, then 30. DEQUEUE returns 10, preserving FIFO order. Complexity: ENQUEUE is O(1). A DEQUEUE can take O(n) when transfer is needed, but its amortized time is O(1) because each item is transferred at most once. Can one stack implement a queue? Yes, but not efficiently with only ordinary stack operations. A recursive procedure can use the program’s call stack as extra storage: to dequeue, pop items recursively until the bottom (oldest) item is reached, remove it, then push the other items back. This takes O(n) time and O(n) call-stack space per dequeue. Thus, one explicit stack plus recursion can implement a queue.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w6-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w6-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w6-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q46 (Stacks, Queues & Expressions): Implement a Queue (FIFO) using two Stacks. Is it possible to implement a Queue using only one Stack?"
+    },
+    {
+      "id": "cse-dsa-03-w7",
+      "prompt": "Write a C/C++ program using a stack to check whether parentheses/brackets in an expression are balanced (ended correctly). Example: ((a+b)+(a-b)) -> Matched; (a+b)+a-c) -> Not matched.\n[JBL SO-ANE (12/11/2020); TGTDCL AE-CSE (24/05/2024)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nEvery opening bracket must have a matching closing bracket in the correct order. For example, ((a+b)) is balanced, but (a+b]) is not. Push opening brackets onto a stack. When a closing bracket appears, compare it with the most recent opening bracket\n\n### Exam-Ready Answer\nAlgorithm:\n\n1. Scan the expression from left to right.\n\n2. Push each opening bracket (, [, or {.\n\n3. For a closing bracket, check that the stack is not empty and that its top is the matching opening bracket. If not, return false.\n\n4. Pop the matching opening bracket.\n\n5. At the end, the expression is balanced only if the stack is empty.\n\nC++ program:\n\n`#include <iostream>`\n\n`#include <stack>`\n\n`#include <string>`\n\nusing namespace std; bool balanced(const string& s) { stack<char> st;\n\n`for (char c : s) {`\n\n`if (c == ’(’ || c == ’[’ || c == ’{’) {`\n\nst.push(c); } else if (c == ’)’ || c == ’]’ || c == ’}’) {\n\n`if (st.empty()) return false;`\n\nchar t = st.top(); st.pop();\n\n`if ((c == ’)’ && t != ’(’) ||`\n\n(c == ’]’ && t != ’[’) || (c == ’}’ && t != ’{’))\n\n`return false;`\n\n`}`\n\n`}`\n\n`return st.empty();`\n\n`}`\n\n`int main() {`\n\nstring s; getline(cin, s); cout << (balanced(s) ? \"Matched\" : \"Not␣matched\");\n\n`}`\n\nComplexity: If the expression has n characters, time is O(n) and worst-case auxiliary space is O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w7-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w7-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w7-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q47 (Stacks, Queues & Expressions): Write a C/C++ program using a stack to check whether paren- theses/brackets in an expression are balanced."
+    },
+    {
+      "id": "cse-dsa-03-w8",
+      "prompt": "Convert the infix expression P = 12 / (7 - 3) + 2 to postfix expression and evaluate it.\n[Combined 2 Bank Officer-IT (04/10/2024) [bank_it + Book Image p. xviii Q2]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nInfix puts the operator between operands, such as A + B. Postfix puts the operator after its operands, such as AB+. Parentheses and operator precedence determine the order. First calculate the parentheses: 7 − 3 = 4. Then divide: 12/4 = 3. Finally add 2, giving 5\n\n### Exam-Ready Answer\nGiven: 12/(7 − 3) + 2 The postfix expression is: 12 7 3 − / 2 + Evaluation using a stack: Token Stack after processing 12 [12] 7 [12, 7] 3 [12, 7, 3]\n\n- [12, 4] (7-3=4) / [3] (12/4=3) 2 [3, 2] + [5] (3+2=5) Therefore, the postfix form is 12 7 3 - / 2 + and its value is 5 .",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q48 (Stacks, Queues & Expressions): Convert the infix expression P = 12/(7 − 3) + 2 to postfix expres- sion and evaluate it."
+    },
+    {
+      "id": "cse-dsa-03-w9",
+      "prompt": "Convert the following infix expressions to postfix (and/or prefix) showing stack contents at each step: (a) ((A + B) * C - (D - E) ^ F); (b) A + (B * C - (D / E ^ F) * G) * H; (c) (A + B) * (C - D) / E.\n[BB AP Written (2016); BB AME (2019); 47th BCS CS-971]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nUse an operator stack. Send operands directly to the output. Push opening parentheses. When an operator arrives, pop operators of higher precedence (and equal precedence when the incoming operator is left-associative). On a closing parenthesis, pop until the matching opening parenthesis. Precedence: exponentiation ˆ is highest, then multiplication/division, then addition/subtraction. Exponentiation is usually right-associative\n\n### Exam-Ready Answer\n(a) ((A + B) ∗ C − (D − E)F ) Step grouping: A + B → AB+, (A + B)C → AB + C∗ D − E → DE−, (D − E)F → DE − Fˆ Subtract the right part: AB + C ∗ DE − Fˆ− (b) A + (B ∗ C − (D/EF ) ∗ G) ∗ H First, EF → EFˆ; then D/(EF ) → DEFˆ/; then multiply by G: DEFˆ/G∗. Also B ∗ C → BC∗. Subtract and multiply by H, then add A: ABC ∗ DEFˆ/G ∗−H ∗ + (c) (A + B) ∗ (C − D)/E A + B → AB+, C − D → CD− AB + CD −∗E/ Final postfix answers:\n\n1. AB+C*DE-Fˆ2. ABC*DEFˆ /G*-H*+ (without spaces: ABC*DEFˆ /G*-H*+)\n\n3. AB+CD-*E/ For an exam, show the operator stack and output after each token if explicitly requested. The grouped conversion above shows the precedence decisions; it is not a full token-by-token trace.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w9-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w9-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w9-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q49 (Stacks, Queues & Expressions): Convert the following infix expressions to postfix (and/or prefix) showing stack contents at each step."
+    },
+    {
+      "id": "cse-dsa-03-w10",
+      "prompt": "Evaluate the following postfix expression using a stack: 5, 6, 2, +, *, 12, 4, /, -.\n[MM AP (2017) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nFor a postfix expression, push each number. When an operator appears, pop the top two numbers. The first popped value is the right operand and the second popped value is the left operand. Calculate left operator right, then push the result\n\n### Exam-Ready Answer\nToken Stack after processing 5 [5] 6 [5, 6] 2 [5, 6, 2] + [5, 8] (6+2=8)\n\n- [40] (5*8=40) 12 [40, 12] 4 [40, 12, 4] / [40, 3] (12/4=3)\n\n- [37] (40-3=37) Therefore, the final answer is:",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w10-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w10-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q50 (Stacks, Queues & Expressions): Evaluatethepostfixexpressionusingastack: 5, 6, 2, +, ∗, 12, 4, /, −."
+    },
+    {
+      "id": "cse-dsa-03-w11",
+      "prompt": "What are the main functionalities of a Priority Queue and how is it implemented using a Heap? Also: (a) Update a priority queue for a given problem; (b) Which data structure best handles BAERA requests arriving with priority (highest to lowest)?\n[36th BCS ICT (2016); Teletalk CSE (2023) [Book Image Q12]; BAERA (28/07/2023)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA normal queue serves items in arrival order. A priority queue serves the item with the highest (or lowest) priority first. For example, an emergency request with higher priority should be handled before a routine request, even if it arrived later. A heap is a good way to implement a priority queue. In a max-heap, the largest-priority item is at the root. In a min-heap, the smallest-priority item is at the root\n\n### Exam-Ready Answer\nA priority queue is an abstract data type in which each item has a priority. Removal returns the item with the highest priority (or lowest priority in a min-priority queue), rather than necessarily the earliest inserted item. Main operations:\n\n1. Insert: Add an item with its priority.\n\n2. Peek: Return the highest-priority item without removing it.\n\n3. Extract: Remove and return the highest-priority item.\n\n4. Change priority: Update an item’s priority and restore heap order.\n\nHeap implementation (max-heap):\n\n- Insert the new item at the end and move it upward (heapify-up).\n\n- For extraction, remove the root, move the last item to the root, and move it downward (heapifydown).\n\n- The root always stores the maximum-priority item.\n\nOperation Binary heap time Peek maximum O(1) Insert O(log n) Extract maximum O(log n) Build heap from n items O(n) For BAERA requests arriving with different priorities, a priority queue implemented with a heap is suitable. A max-heap is used when a larger priority value means greater urgency. If smaller values represent greater urgency, use a min-heap or reverse the priority convention. Remember: A heap is the data structure; a priority queue is the abstract behavior it implements.",
+      "rubric": [
+        {
+          "id": "cse-dsa-03-w11-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-03-w11-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-03-w11-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q51 (Stacks, Queues & Expressions): What are the main functionalities of a Priority Queue and how is it implemented using a Heap?"
+    }
+  ]
+}

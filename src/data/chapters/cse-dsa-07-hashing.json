@@ -1,0 +1,108 @@
+{
+  "id": "cse-dsa-07-hashing",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "07. Hashing & Collision Resolution",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (2 Written • 6 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "7.1 What is hashing?: Hashing is a technique that maps a key to an index in a hash table using a hash function. It supports expected O(1) insertion, search and deletion when the hash function distributes keys well and collisions are managed. A collision occurs when two keys map to ...",
+    "7.2 Collision handling: • Separate chaining: each table slot stores a linked list (or bucket) of keys. • Open addressing: all keys stay inside the table; on collision, probe another slot. • Linear probing: try (h(k) + i) mod m for i = 0, 1, 2, . . .. • Quadratic probing: use a quadra...",
+    "7.3 Linear probing example: Table size 13, h(k) = k mod 13, insert 10, 3, 5, 6, 16, 17, 19. Key 10 3 5 6 16 17 19 Home slot 10 3 5 6 3 4 6 Final slot 10 3 5 6 7 4 8 16 hashes to 3, occupied; 4,5,6 are occupied, so it goes to 7. 17 hashes to 4, which is empty at that moment, so it goes to...",
+    "7.4 Hashing vs encryption: Hashing maps input to a fixed-size digest and is designed to be one-way; encryption uses a key and is designed to be reversible by authorised decryption. A hash table hash function is for indexing and is not automatically a secure cryptographic hash. MD5 and S..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-07-fc1",
+      "front": "Explain: What is hashing?",
+      "back": "Hashing is a technique that maps a key to an index in a hash table using a hash function. It supports expected O(1) insertion, search and deletion when the hash function distributes keys well and collisions are managed. A collision occurs when two keys map to the same index."
+    },
+    {
+      "id": "cse-dsa-07-fc2",
+      "front": "Explain: Collision handling",
+      "back": "• Separate chaining: each table slot stores a linked list (or bucket) of keys. • Open addressing: all keys stay inside the table; on collision, probe another slot. • Linear probing: try (h(k) + i) mod m for i = 0, 1, 2, . . .. • Quadratic probing: use a quadratic step. • Double hashing: use a second hash function to choose the step size."
+    },
+    {
+      "id": "cse-dsa-07-fc3",
+      "front": "Explain: Linear probing example",
+      "back": "Table size 13, h(k) = k mod 13, insert 10, 3, 5, 6, 16, 17, 19. Key 10 3 5 6 16 17 19 Home slot 10 3 5 6 3 4 6 Final slot 10 3 5 6 7 4 8 16 hashes to 3, occupied; 4,5,6 are occupied, so it goes to 7. 17 hashes to 4, which is empty at that moment, so it goes to 4. 19 hashes to 6; 7 is occupied, so it goes to 8. (The insertion order matters.)"
+    },
+    {
+      "id": "cse-dsa-07-fc4",
+      "front": "Explain: Hashing vs encryption",
+      "back": "Hashing maps input to a fixed-size digest and is designed to be one-way; encryption uses a key and is designed to be reversible by authorised decryption. A hash table hash function is for indexing and is not automatically a secure cryptographic hash. MD5 and SHA are cryptographic hash families; MD5 is no longer suitable for collision-resistant security use."
+    },
+    {
+      "id": "cse-dsa-07-fc5",
+      "front": "What is hashing? Explain collision resolution and compare hash- ing with encryption.",
+      "back": "Hashing maps a key to a table index. A collision occurs when two different keys map to the same index. Encryption is different: it transforms data to protect confidentiality using a key"
+    },
+    {
+      "id": "cse-dsa-07-fc6",
+      "front": "Insert 10,3,5,6,16,17,19 into table size 13 using h(k)=k mod 13 and linear probing",
+      "back": "Insert in order: • 10 goes to 10. • 3 goes to 3. • 5 goes to 5. • 6 goes to 6. • 16 hashes to 3 (occupied); probe 4, so 16 goes to 4. • 17 hashes to 4 (occupied); probe 5,6, then 7, so 17 goes to 7. • 19 hashes to 6 (occupied); probe 7, then 8, so 19 goes to 8. Index 0 1 2 3 4 5 6 7 8 9 10 11 12 Key – – – 3 16 5 6 17 19 – 10 – – Linear probing checks the nex"
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-dsa-07-w1",
+      "prompt": "What is Hashing? Explain collision resolution techniques (chaining, open addressing / linear probing), and explain how hashing differs from encryption.\n[BCC Programmer (2019); DESCO AE-IT (10/09/2022); BSCS Sonali & Bank PLC AP/Officer-IT (03/01/2026)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nHashing maps a key to a table index. A collision occurs when two different keys map to the same index. Encryption is different: it transforms data to protect confidentiality using a key\n\n### Exam-Ready Answer\nA hash function computes h(k) to select a bucket. Collision techniques:\n\n- Chaining: each table slot stores a linked list (or collection) of keys.\n\n- Linear probing: if a slot is occupied, check the next slot cyclically: (h(k) + i) mod m.\n\n- Other open-addressing methods include quadratic probing and double hashing.\n\nHashing is not encryption: a hash table is for indexing/retrieval; cryptographic hashing is one-way integrity support; encryption is reversible with the correct key.",
+      "rubric": [
+        {
+          "id": "cse-dsa-07-w1-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-07-w1-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q84 (Hashing): What is hashing? Explain collision resolution and compare hash- ing with encryption."
+    },
+    {
+      "id": "cse-dsa-07-w2",
+      "prompt": "Consider a hash table of size 13 with h(k) = k mod 13. Insert keys 10, 3, 5, 6, 16, 17, 19 in order using Linear Probing to resolve collisions (show all work). (Also: show hashing with f(x) = x mod 10 and evaluate True/False properties of hash functions.)\n[BAERA (26/11/2021); ADA SBL/JBL (01/03/2022); Bangladesh Bank AP (03/02/2023) [1737452307.pdf + bank_it + BB Compilation + misc_itjobbd]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nInsert in order:\n\n- 10 goes to 10.\n\n- 3 goes to 3.\n\n- 5 goes to 5.\n\n- 6 goes to 6.\n\n- 16 hashes to 3 (occupied); probe 4, so 16 goes to 4.\n\n- 17 hashes to 4 (occupied); probe 5,6, then 7, so 17 goes to 7.\n\n- 19 hashes to 6 (occupied); probe 7, then 8, so 19 goes to 8.\n\nIndex 0 1 2 3 4 5 6 7 8 9 10 11 12 Key – – – 3 16 5 6 17 19 – 10 – – Linear probing checks the next available slot; average operations are O(1) under a good hash function and controlled load factor, but worst case is O(n).",
+      "rubric": [
+        {
+          "id": "cse-dsa-07-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-07-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q85 (Hashing): Insert 10,3,5,6,16,17,19 into table size 13 using h(k)=k mod 13 and linear probing"
+    }
+  ]
+}

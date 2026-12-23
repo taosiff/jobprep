@@ -1,0 +1,742 @@
+{
+  "id": "cse-dsa-02-arrays-matrices-linked-lists",
+  "subject": "cse",
+  "partId": "data-structures-algorithms",
+  "title": "02. Arrays, Matrices & Linked Lists",
+  "subtitle": "9th-Grade BD Govt IT & Bank DSA Master Bank (26 Written • 5 MCQs • 10 Cards)",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-23",
+  "sourceNote": "DSA 9th-Grade Complete Study Notes & 2011–2026 Solved Master Bank (Q1–Q103 + 40 MCQs)",
+  "summaryPoints": [
+    "2.1 Array: An array is a collection of elements of the same data type stored in consecutive memory locations and accessed using an index. Array access by index takes O(1) time. Example: 1 int marks[5] = {70, 80, 65, 90, 75}; 2 printf(\"%d\", marks[2]); // 65; index starts ...",
+    "2.2 Array operations and complexity: Operation Typical time Reason Access by index O(1) Direct address calculation Search unsorted array O(n) May check every item Insert at end O(1) amortised for dynamic array If capacity is available Insert at beginning/middle O(n) Shift elements Delete at begin...",
+    "2.3 2-D array address calculation: For an array with R rows, C columns, element size w, and base address BA: Row-major: LOC(A[i][j]) = BA + w(iC + j) Column-major: LOC(A[i][j]) = BA + w(jR + i) These formulas assume zero-based indices. With lower bounds Lr, Lc, replace i, j by i − Lr, j − Lc. E...",
+    "2.4 Linked list: A linked list is a dynamic linear data structure made of nodes. Each node contains data and one or more links to other nodes. The first node is pointed to by head. 10 20 30 NULL head 2.4.1 Types • Singly linked list: each node points to the next node. • Doubly...",
+    "2.5 Important array algorithms: 2.5.1 Find minimum and maximum 1 min = a[0]; max = a[0]; 2 for (i = 1; i < n; i++) { 3 if (a[i] < min) min = a[i]; 4 if (a[i] > max) max = a[i]; 5 } Time O(n), auxiliary space O(1). 2.5.2 Second largest and second smallest Track two values for each direction. ...",
+    "2.6 Matrix algorithms: Matrix multiplication is possible only if columns of A equal rows of B. If A is m × n and B is n × p, result C is m × p: C[i][j] = n−1∑ k=0 A[i][k]B[k][j]. Standard time is O(mnp) and output storage is O(mp). To find average, sum all result elements and divide...",
+    "2.7 Strings: A C string is a character array ending with the null character ’\\0’. • Reverse in place: use left and right indices and swap until they meet. Time O(n), space O(1). • Palindrome: compare characters from both ends. Time O(n), space O(1). • Count vowels/consonan..."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "cse-dsa-02-fc1",
+      "front": "Explain: Array",
+      "back": "An array is a collection of elements of the same data type stored in consecutive memory locations and accessed using an index. Array access by index takes O(1) time. Example: 1 int marks[5] = {70, 80, 65, 90, 75}; 2 printf(\"%d\", marks[2]); // 65; index starts at 0 A 1-D array can be initialized as int a[5]=1,2,3,4,5;. In C, when an array is passed to a funct"
+    },
+    {
+      "id": "cse-dsa-02-fc2",
+      "front": "Explain: Array operations and complexity",
+      "back": "Operation Typical time Reason Access by index O(1) Direct address calculation Search unsorted array O(n) May check every item Insert at end O(1) amortised for dynamic array If capacity is available Insert at beginning/middle O(n) Shift elements Delete at beginning/middle O(n) Shift elements"
+    },
+    {
+      "id": "cse-dsa-02-fc3",
+      "front": "Explain: 2-D array address calculation",
+      "back": "For an array with R rows, C columns, element size w, and base address BA: Row-major: LOC(A[i][j]) = BA + w(iC + j) Column-major: LOC(A[i][j]) = BA + w(jR + i) These formulas assume zero-based indices. With lower bounds Lr, Lc, replace i, j by i − Lr, j − Lc. Example: 5 by 8 array, BA = 1000, w = 4, find A[2][3] in row-major: 1000 + 4(2 · 8 + 3) = 1000 + 76 ="
+    },
+    {
+      "id": "cse-dsa-02-fc4",
+      "front": "Explain: Linked list",
+      "back": "A linked list is a dynamic linear data structure made of nodes. Each node contains data and one or more links to other nodes. The first node is pointed to by head. 10 20 30 NULL head 2.4.1 Types • Singly linked list: each node points to the next node. • Doubly linked list: each node has previous and next links; traversal is possible in both directions. • Cir"
+    },
+    {
+      "id": "cse-dsa-02-fc5",
+      "front": "Explain: Important array algorithms",
+      "back": "2.5.1 Find minimum and maximum 1 min = a[0]; max = a[0]; 2 for (i = 1; i < n; i++) { 3 if (a[i] < min) min = a[i]; 4 if (a[i] > max) max = a[i]; 5 } Time O(n), auxiliary space O(1). 2.5.2 Second largest and second smallest Track two values for each direction. For second largest, maintain largest and second; update them as each item is read. Decide whether du"
+    },
+    {
+      "id": "cse-dsa-02-fc6",
+      "front": "Explain: Matrix algorithms",
+      "back": "Matrix multiplication is possible only if columns of A equal rows of B. If A is m × n and B is n × p, result C is m × p: C[i][j] = n−1∑ k=0 A[i][k]B[k][j]. Standard time is O(mnp) and output storage is O(mp). To find average, sum all result elements and divide by mp; maximum is found in one scan. For an m × n matrix, row sums use an outer loop over rows and "
+    },
+    {
+      "id": "cse-dsa-02-fc7",
+      "front": "Explain: Strings",
+      "back": "A C string is a character array ending with the null character ’\\0’. • Reverse in place: use left and right indices and swap until they meet. Time O(n), space O(1). • Palindrome: compare characters from both ends. Time O(n), space O(1). • Count vowels/consonants: scan letters; test vowel after converting to one case. • Character frequency: use a frequency ar"
+    },
+    {
+      "id": "cse-dsa-02-fc8",
+      "front": "How can a 1-D array be initialized and passed to a function? Differentiate a structure and an array.",
+      "back": "An array stores many values of the same type under one name. A structure groups related values that may have different types. In C, when an array is passed to a function, the function receives its starting address (pointer), not a full copy of the array"
+    },
+    {
+      "id": "cse-dsa-02-fc9",
+      "front": "Find a 2-D array element address using row-major and column-major order.",
+      "back": "In row-major order, a complete row is stored before the next row. In column-major order, a complete column is stored before the next column. For a zero-based array, row-major offset is i × C + j, where C is the number of columns"
+    },
+    {
+      "id": "cse-dsa-02-fc10",
+      "front": "Compare an array and a linked list.",
+      "back": "An array stores elements next to each other in memory. A linked list stores separate nodes; each node points to the next node. An array gives fast access by index. A linked list is easier to grow and can insert or delete a node without shifting all later values, if the node position is already known"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "cse-dsa-02-q1",
+      "question": "What type of data is stored in an array data structure? [Originally also asked in Bangla]",
+      "options": [
+        "Different types of data",
+        "Pointer data",
+        "Same / Similar type of data",
+        "Class data"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) Same / Similar type of data (DoICT ANE (2019); DoICT AP (2020) [misc_itjobbd.pdf pp. 3, 6])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "DoICT ANE (2019); DoICT AP (2020) [misc_itjobbd.pdf pp. 3, 6]"
+    },
+    {
+      "id": "cse-dsa-02-q2",
+      "question": "Which of the following correctly accesses the seventh element stored in arr, an array with 100 elements?",
+      "options": [
+        "arr[6]",
+        "arr[7]",
+        "arr{6}",
+        "arr{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ans: (a) arr[6] (Bangladesh Bank AP (03/02/2023) [BB Compilation p. 13])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (03/02/2023) [BB Compilation p. 13]"
+    },
+    {
+      "id": "cse-dsa-02-q3",
+      "question": "Assuming an int is of 4 bytes, what is the memory size of 'int array[15]'?",
+      "options": [
+        "11",
+        "19",
+        "15",
+        "60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ans: (d) 60 bytes (BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 11])",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BPSC Non-Cadre AP General Pool (2022) [misc_itjobbd.pdf p. 11]"
+    },
+    {
+      "id": "cse-dsa-02-q4",
+      "question": "In C, if you pass an array as an argument to a function, what actually gets passed?",
+      "options": [
+        "Value of elements in array",
+        "First element of the array",
+        "Base address of the array",
+        "Address of the last element of the array"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) Base address of the array (Bangladesh Bank AP (2011) [BB Compilation p. 22])",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AP (2011) [BB Compilation p. 22]"
+    },
+    {
+      "id": "cse-dsa-02-q5",
+      "question": "What is the worst-case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?",
+      "options": [
+        "Theta(n)",
+        "Theta(n log n)",
+        "Theta(n^2)",
+        "Theta(1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ans: (c) Theta(n^2) (Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 2])",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 2]"
+    }
+  ],
+  "written": [
+    {
+      "id": "cse-dsa-02-w1",
+      "prompt": "How can a 1-D array be initialized? How can we pass an array to a function? Also write the difference between a structure and an array.\n[45th BCS CS-971 (2024) [Orig. Bangla]; BOF AE (06/03/2021)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 8,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn array stores many values of the same type under one name. A structure groups related values that may have different types. In C, when an array is passed to a function, the function receives its starting address (pointer), not a full copy of the array\n\n### Exam-Ready Answer\nA one-dimensional array can be initialized at declaration:\n\n`int marks[5] = {70, 80, 65, 90, 75};`\n\n`int numbers[] = {2, 4, 6};`\n\nAn array can be passed to a function as follows:\n\n`void display(int a[], int n) {`\n\n`for (int i = 0; i < n; i++) printf(\"%d \", a[i]);`\n\n`}`\n\nIn a function parameter, int a[] acts like int *a; the base address is passed. The function should also receive the array size. Point Array Structure Data types Normally stores same-type elements Can store different data types Access By index, e.g. a[0] By member name, e.g. s.age Purpose Stores a list of similar values Groups related information",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w1-r1",
+          "criterion": "Clear core definition / concept intuition",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w1-r2",
+          "criterion": "Complete step-by-step algorithm, trace, or comparison",
+          "marks": 5
+        },
+        {
+          "id": "cse-dsa-02-w1-r3",
+          "criterion": "Accurate complexity / example / edge-case mention",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q15 (Arrays, Matrices & Linked Lists): How can a 1-D array be initialized and passed to a function? Differentiate a structure and an array."
+    },
+    {
+      "id": "cse-dsa-02-w2",
+      "prompt": "Consider a 2-D array A stored with row-major organization. Its base address is 1000 and every element requires 4 bytes. (i) Write a formula to calculate the address of A[i][j]. (ii) Find the address of A[2][3] in a 5 x 8 array. (iii) Transform the equation for column-major organization.\n[46th BCS CS-971 [1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nIn row-major order, a complete row is stored before the next row. In column-major order, a complete column is stored before the next column. For a zero-based array, row-major offset is i × C + j, where C is the number of columns\n\n### Exam-Ready Answer\nGiven base address BA, element size w, number of rows R, and columns C, for zero-based indexes: Row-major: LOC(A[i][j]) = BA + w(iC + j) Column-major: LOC(A[i][j]) = BA + w(jR + i) For a 5 by 8 array, BA = 1000, w = 4, and i = 2, j = 3: LOC = 1000 + 4(2 × 8 + 3) = 1000 + 76 = 1076 The column-major address is 1000+4(3×5+2) = 1068 . These formulas assume zero-based indexing.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w2-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w2-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q16 (Arrays, Matrices & Linked Lists): Find a 2-D array element address using row-major and column-major order."
+    },
+    {
+      "id": "cse-dsa-02-w3",
+      "prompt": "What is the difference between an Array and a Linked List? Explain the advantages and disadvantages of using a Linked List instead of an Array.\n[37th BCS ICT (2017); 45th BCS CS-971 (2024) [Orig. Bangla]; Combined 4 Bank AP (2020); DUET AP (01/02/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn array stores elements next to each other in memory. A linked list stores separate nodes; each node points to the next node. An array gives fast access by index. A linked list is easier to grow and can insert or delete a node without shifting all later values, if the node position is already known\n\n### Exam-Ready Answer\nFeature Array Linked List Memory Contiguous Nodes may be anywhere Size Usually fixed after creation in basic arrays Can grow or shrink Access by index O(1) O(n) Insert/delete at known position May need shifting, O(n) Pointer update, O(1) Extra memory No link field Stores pointer(s) Advantages of a linked list: dynamic size and easy insertion/deletion when the node is known. Disadvantages: no direct indexing, extra pointer memory, and slower traversal. Arrays are better when frequent indexed access is needed.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w3-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w3-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q17 (Arrays, Matrices & Linked Lists): Compare an array and a linked list."
+    },
+    {
+      "id": "cse-dsa-02-w4",
+      "prompt": "Explain the differences between a Singly Linked List, a Doubly Linked List, and a Circular Linked List.\n[Combined 2 Bank Officer-IT (04/10/2024) [Book Image + bank_it]; PSB Programmer (2018)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA singly linked list points only forward. A doubly linked list points forward and backward. In a circular list, the last node points back to the first node instead of pointing to NULL\n\n### Exam-Ready Answer\n- Singly linked list: Each node contains data and a pointer to the next node. The last node points to NULL. Traversal is forward only.\n\n- Doubly linked list: Each node contains data, a previous pointer and a next pointer. Traversal is possible in both directions, but it needs more memory.\n\n- Circular linked list: The last node points to the first node. It can be singly or doubly circular and is useful for repeated round-based processing.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w4-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w4-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q18 (Arrays, Matrices & Linked Lists): Differentiate singly, doubly and circular linked lists."
+    },
+    {
+      "id": "cse-dsa-02-w5",
+      "prompt": "Write an algorithm to insert and delete a node in a singly linked list.\n[CB AP (2018) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nEach node has a value and a pointer to the next node. To insert at the beginning, connect the new node to the old first node and make it the new head. To delete the first node, move head to the second node and free the old first node\n\n### Exam-Ready Answer\nInsert at beginning: newNode = allocate node newNode->data = value newNode->next = head head = newNode Delete from beginning:\n\n`if (head == NULL) report \"List is empty\"`\n\n`else:`\n\ntemp = head head = head->next free(temp) Both operations take O(1) time. To insert or delete at a position, traversal may be required and can take O(n) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w5-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w5-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q19 (Arrays, Matrices & Linked Lists): Write algorithms to insert and delete a node in a singly linked list."
+    },
+    {
+      "id": "cse-dsa-02-w6",
+      "prompt": "A list of numbers 3, 5, 7, 11, 13, 17 is stored in sequence. Which of the following data structures will have the least data movement when the number 11 is removed: FIFO, Queue, Heap, Linked List, or Stack? Justify your answer.\n[38th BCS ICT Lecturer (2018) [1775612046.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA linked list is a good answer when we want to remove a known middle item without shifting the later values. In an array, the values after 11 usually need to move left. In a linked list, we change a pointer\n\n### Exam-Ready Answer\nThe linked list has the least data movement. After locating the\n\nnode containing 11, update the previous node’s next pointer to skip the node containing 11, then free that node. No later data elements need to be shifted. Finding the node takes O(n) time in a singly linked list; deletion after the node is found takes O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w6-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w6-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q20 (Arrays, Matrices & Linked Lists): Which structure has the least data movement when removing 11 from 3, 5, 7, 11, 13, 17?"
+    },
+    {
+      "id": "cse-dsa-02-w7",
+      "prompt": "What is an algorithm? Write down an algorithm to find the second highest and second lowest element in an n-element array.\n[ICT Ministry (2017) [Book Image p. xviii Q40]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nKeep four values while scanning: smallest, second smallest, largest and second largest. Update them whenever a new value is found. This avoids sorting the whole array. The following version assumes at least two distinct values\n\n### Exam-Ready Answer\nsecondMinMax(a, n): min1 = +infinity; min2 = +infinity max1 = -infinity; max2 = -infinity\n\n`for x in a:`\n\n`if x < min1: min2 = min1; min1 = x`\n\n`else if min1 < x and x < min2: min2 = x`\n\n`if x > max1: max2 = max1; max1 = x`\n\n`else if x < max1 and x > max2: max2 = x`\n\n`if min2 == +infinity or max2 == -infinity:`\n\nreport \"Not enough distinct values\"\n\n`else print min2, max2`\n\nTime complexity is O(n), and auxiliary space complexity is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w7-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w7-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q21 (Arrays, Matrices & Linked Lists): Find the second highest and second lowest values in an array."
+    },
+    {
+      "id": "cse-dsa-02-w8",
+      "prompt": "Write a function / program to find the maximum, minimum, or largest/smallest number in an array (or linked list) of N elements (including 10 elements, 20 item prices, or average marks with students above/below average).\n[BB AP (2019 DU); NWPGCL JAM (2020); BKSP AP (2022); BOF AP/AME (2022); Combined 5 Bank (2023); BSCPLC AE-CSE (2025); BBA AME (2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nUnderstandingRead the first element as both the current minimum and maximum. Then compare every other element with them. For an average, add all values and divide the sum by N. Exam Answer\n\n`int mn = a[0], mx = a[0];`\n\nlong long sum = 0;\n\n`for (int i = 0; i < n; i++) {`\n\n`if (a[i] < mn) mn = a[i];`\n\n`if (a[i] > mx) mx = a[i];`\n\nsum += a[i];\n\n`}`\n\ndouble avg = (double)sum / n; The algorithm finds minimum, maximum and average in one traversal. Time complexity is O(n); auxiliary space is O(1). Assume n > 0.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w8-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w8-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q22 (Arrays, Matrices & Linked Lists): Find the maximum, minimum or average of N array elements."
+    },
+    {
+      "id": "cse-dsa-02-w9",
+      "prompt": "Write a program in any language to find the k-th smallest element from an array of n elements (where n >= k).\n[BRPL AM (ICT) (29/03/2024) [1713804982.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nUnderstandingThe easiest method is to sort the array in ascending order. The k-th smallest value will then be at index k-1. Faster average methods such as Quickselect are also possible. Exam Answer sort(a, a+n); // ascending order answer = a[k-1]; // 1 <= k <= n Sorting takes O(n log n) time with an efficient comparison sort. The answer is at position k−1 because array indexing starts at zero. Quickselect can find the value in average O(n) time, but its worst case is O(n2).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w9-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w9-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q23 (Arrays, Matrices & Linked Lists): Find the k-th smallest element in an array."
+    },
+    {
+      "id": "cse-dsa-02-w10",
+      "prompt": "An array of size N contains numbers 1 to N in random order, but one value was accidentally replaced by 0. Write a C/C++ program to find and restore the missing value.\n[BAERA (28/07/2023) [1782205758.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe sum of numbers from 1 to N is N(N + 1)/2. Subtract the sum of the array from this expected sum. The remaining value is the missing number\n\n### Exam-Ready Answer\nlong long expected = 1LL * n * (n + 1) / 2; long long actual = 0;\n\n`for (int i = 0; i < n; i++) actual += a[i];`\n\n`int missing = expected - actual;`\n\nTime complexity is O(n), and auxiliary space complexity is O(1). A sufficiently wide integer type should be used to avoid overflow.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w10-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w10-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q24 (Arrays, Matrices & Linked Lists): An array contains values 1 to N, but one value is replaced by 0. Find the missing value."
+    },
+    {
+      "id": "cse-dsa-02-w11",
+      "prompt": "Write a C program or pseudocode to find the common (similar) elements of two arrays and print those elements along with the count of common elements.\n[Bangladesh Bank AD (ICT) (07/02/2025) [BB Compilation p. 4]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nCompare each value in the first array with values in the second array. If it is found, print it and increase the count. To avoid printing duplicates, use a set or mark already printed values\n\n### Exam-Ready Answer\nA simple method uses two loops: count = 0\n\n`for each x in A:`\n\n`if x appears in B and x has not been printed:`\n\nprint x count++ print count The simple nested-loop method takes O(nm) time for arrays of sizes n and m. Using a hash set for the second array gives expected O(n + m) time, with extra memory O(m), when duplicate handling is considered.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w11-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w11-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q25 (Arrays, Matrices & Linked Lists): Find common elements in two arrays and count them."
+    },
+    {
+      "id": "cse-dsa-02-w12",
+      "prompt": "Write pseudocode or a function merge(int n, int m) to merge two already-sorted arrays X (size n) and Y (size m) into a new sorted array Z (size n+m) without sorting after the merge.\n[ADA SBL (14/12/2020); AHE SBL/JBL/RBL (24/12/2021) [bank_it_exam_2020_2026.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "GENERAL",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nUse one pointer for each input array. Compare the values at both pointers and copy the smaller one into the result. Move the pointer from the array where the value came from. When one array ends, copy the remaining values from the other\n\n### Exam-Ready Answer\ni = 0; j = 0; k = 0\n\n`while i < n and j < m:`\n\n`if X[i] <= Y[j]: Z[k++] = X[i++]`\n\n`else: Z[k++] = Y[j++]`\n\n`while i < n: Z[k++] = X[i++]`\n\n`while j < m: Z[k++] = Y[j++]`\n\nThe result contains n + m elements in sorted order. Time complexity is O(n + m); output space is O(n + m).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w12-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w12-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q26 (Arrays, Matrices & Linked Lists): Merge two already sorted arrays into a new sorted array."
+    },
+    {
+      "id": "cse-dsa-02-w13",
+      "prompt": "Write a function int equilibrium(int[] arr, int n) that returns an equilibrium index (where the sum of elements at lower indices equals the sum at higher indices), or -1 if none exists. Example: {-7, 1, 5, 2, -4, 3, 0} -> 3; {1, 2, 3} -> -1.\n[BPDB AE (CSE) (24/02/2023) [Buet based cse.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nAn index is an equilibrium index when the sum on its left equals the sum on its right. First calculate the total sum. Then move from left to right while keeping the left sum. The right sum is total minus left sum minus the current value\n\n### Exam-Ready Answer\n`int equilibrium(int a[], int n) {`\n\nlong long total = 0, left = 0;\n\n`for (int i = 0; i < n; i++) total += a[i];`\n\n`for (int i = 0; i < n; i++) {`\n\ntotal -= a[i]; // now total is right sum\n\n`if (left == total) return i;`\n\nleft += a[i];\n\n`}`\n\n`return -1;`\n\n`}`\n\nFor {−7, 1, 5, 2, −4, 3, 0}, the equilibrium index is 3. Time complexity is O(n); auxiliary space is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w13-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w13-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q27 (Arrays, Matrices & Linked Lists): Find an equilibrium index of an array."
+    },
+    {
+      "id": "cse-dsa-02-w14",
+      "prompt": "Write pseudocode that accepts n integers into an array and a target value, and returns all pairs whose sum equals the target value. Example: Input n=5, arr={1, 7, -1, 5, -7}, value=6 -> Output: {1, 5}, {7, -1}.\n[Bangladesh Bank SO (IT/ICT) (2018) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nFor every number x, we need its partner, target-x. A simple method checks all pairs. A hash set can make the expected running time faster\n\n### Exam-Ready Answer\nseen = empty hash set\n\n`for x in a:`\n\nneed = target - x\n\n`if need is in seen: print need, x`\n\ninsert x into seen This hash-based method takes expected O(n) time and O(n) extra space. If each pair must be printed only once, handle duplicates carefully. For the example target 6, the pairs are (1, 5) and (7, −1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w14-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w14-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q28 (Arrays, Matrices & Linked Lists): Print all pairs whose sum equals a target value."
+    },
+    {
+      "id": "cse-dsa-02-w15",
+      "prompt": "X is an integer stream of N numbers. Select two elements P and Q such that A <= (P + Q) <= B. Write an algorithm / pseudocode / C program to count how many ways you can select P and Q in O(n log n) time complexity.\n[Combined 4 Bank AP (2020) [it_job_ques.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nSort the array. Define a function that counts pairs with sum at most X using two pointers. The required answer is count-at-most-B minus count-at-most-(A-1)\n\n### Exam-Ready Answer\ncountAtMost(a, n, X): sort(a) l = 0; r = n - 1; count = 0\n\n`while l < r:`\n\n`if a[l] + a[r] <= X:`\n\ncount += r - l l++\n\n`else:`\n\nr-return count answer = countAtMost(B) - countAtMost(A - 1) Sort the array once and reuse the sorted array for both counts. Time complexity is O(n log n); extra space depends on the sorting method. Pairs are counted by index, so equal values at different positions are treated as separate elements.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w15-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w15-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q29 (Arrays, Matrices & Linked Lists): Count pairs whose sum is between A and B in O(n log n)."
+    },
+    {
+      "id": "cse-dsa-02-w16",
+      "prompt": "Write a program in C, C++, or Java that takes an array of integers and determines whether it is sorted in ascending order, descending order, or is unordered. Examples: {-3,-2,-1,0,1,2} -> Ascending; {2,1,0,-1,-2,-3} -> Descending; {2,1,-3,0,-2,-1} -> Unordered.\n[BUET MSc in CSE (03/10/2026) [Buet based cse.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nCheck whether every neighbouring pair is in ascending order and whether every neighbouring pair is in descending order. If only the first is true, it is ascending. If only the second is true, it is descending. Otherwise it is unordered. Equal neighbouring values can be allowed in non-decreasing/non-increasing order if the question says so\n\n### Exam-Ready Answer\nasc = true; desc = true\n\n`for i = 1 to n-1:`\n\n`if a[i] < a[i-1]: asc = false`\n\n`if a[i] > a[i-1]: desc = false`\n\n`if asc: print \"Ascending\"`\n\n`else if desc: print \"Descending\"`\n\n`else: print \"Unordered\"`\n\nTime complexity is O(n), and auxiliary space is O(1). For a single-element array, both checks are true; choose a stated convention, such as reporting ascending.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w16-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w16-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q30 (Arrays, Matrices & Linked Lists): Check whether an array is ascending, descending or unordered."
+    },
+    {
+      "id": "cse-dsa-02-w17",
+      "prompt": "Write a function that receives an array of integers and prints all numbers divisible by 3 (or takes 10 integers and prints the average of those divisible by 5; or takes command-line integers and prints their sum).\n[DESCO SAE (2022) [Orig. Bangla]; Combined 2 Bank Officer-IT (04/10/2024); DPDC AM-ICT (27/06/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nUse the remainder operator %. If x % 3 == 0, x is divisible by 3. To calculate an average, add only the values that pass the condition and count them\n\n### Exam-Ready Answer\nsum = 0; count = 0\n\n`for each x in array:`\n\n`if x % 5 == 0:`\n\nsum += x count++\n\n`if count > 0: print sum / count`\n\n`else: print \"No matching values\"`\n\nTime complexity is O(n), and auxiliary space is O(1). For printing values divisible by 3, use the condition x % 3 == 0.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w17-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w17-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q31 (Arrays, Matrices & Linked Lists): Print numbers divisible by 3, or average numbers divisible by 5."
+    },
+    {
+      "id": "cse-dsa-02-w18",
+      "prompt": "Predict the output of the following C array-indexing snippet (note: original scan has typo 'int arr[a]' intended as 'int a[]'):\n[BSCPLC CSE (13/12/2024) [buet_prev_pattern.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nThe array a is {5,3,2,1,4}. So a[2] is 2. The expression becomes b[2], which is 30\n\n### Exam-Ready Answer\nGiven a = {5,3,2,1,4} and b = {66,55,30,20,45}, a[2] = 2, b[a[2]] = b[2] = 30 . Therefore, the output is 30.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w18-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w18-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q32 (Arrays, Matrices & Linked Lists): Predict the output of b[a[2]] for the given arrays.",
+      "codeContext": "#include <stdio.h>\nint main() {\n    int a[] = {5, 3, 2, 1, 4};\n    int b[] = {66, 55, 30, 20, 45};\n    printf(\"%d\", b[a[2]]);\n}"
+    },
+    {
+      "id": "cse-dsa-02-w19",
+      "prompt": "Write an algorithm / program to multiply two matrices A (m1 of size a x b) and B (m2 of size p x q), handling incompatible dimensions, and compute the average and maximum element of the product matrix C.\n[WZPDCL AE-CSE (29/06/2019); Combined 4 Bank SO-IT (13/10/2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nMatrix multiplication is possible only when the number of columns in A equals the number of rows in B. If A is a by b and B is p by q, we need b=p. The result has a rows and q columns\n\n### Exam-Ready Answer\nFor compatible matrices, the product is: C[i][j] = b−1∑ k=0 A[i][k]B[k][j]. The dimensions must satisfy b = p. Otherwise, multiplication is not possible. After calculating C, scan all its a × q elements to find the maximum and sum. The average is Average = sum of all elements of C aq . The multiplication takes O(abq) time using the standard method. Scanning C takes O(aq) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w19-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w19-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q33 (Arrays, Matrices & Linked Lists): Multiply two matrices and find the average and maximum of the result."
+    },
+    {
+      "id": "cse-dsa-02-w20",
+      "prompt": "You are given two 16 x 16 matrices, but your processor only supports 8 x 8 matrix multiplication. How can you multiply them? Write the block-matrix (Divide & Conquer) algorithm.\n[BGDCL AM/AE (CSE) (15/03/2024) [1713750743.pdf + Book Image p. xviii Q8]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nSplit each 16 by 16 matrix into four 8 by 8 blocks. Then use the usual matrix multiplication formula, but each multiplication is now between 8 by 8 blocks\n\n### Exam-Ready Answer\nWrite the matrices in block form: A = [ A11 A12 A21 A22 ] , B = [ B11 B12 B21 B22 ] .\n\nEach block is 8 by 8. The result is: C11 = A11B11 + A12B21, C12 = A11B12 + A12B22, C21 = A21B11 + A22B21, C22 = A21B12 + A22B22. Each block product uses the available 8 by 8 multiplication operation. Combine the four result blocks to get the 16 by 16 answer.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w20-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w20-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q34 (Arrays, Matrices & Linked Lists): Multiply two 16 by 16 matrices using only 8 by 8 multiplication."
+    },
+    {
+      "id": "cse-dsa-02-w21",
+      "prompt": "Write a program in any language to find the sum of each row and each column of an m x n matrix (where m and n are user inputs), and also write a Java program using a 2D array to print the triangular pattern 1 / 1 2 / 1 2 3 / 1 2 3 4.\n[BWDB AP (2018); Combined 3 Bank SO-IT (17/05/2024)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nUnderstandingFor each row, add all columns. For each column, add all rows. For the triangle, the outer loop controls the row number and the inner loop prints from 1 up to that row number. Exam Answer\n\n`for i = 0 to m-1:`\n\nrowSum = 0\n\n`for j = 0 to n-1: rowSum += A[i][j]`\n\nprint rowSum\n\n`for j = 0 to n-1:`\n\ncolSum = 0\n\n`for i = 0 to m-1: colSum += A[i][j]`\n\nprint colSum For the pattern:\n\n`for i = 1 to 4:`\n\n`for j = 1 to i: print j`\n\nprint newline Output: 1, then 1 2, then 1 2 3, then 1 2 3 4. Matrix sum calculation takes O(mn) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w21-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w21-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q35 (Arrays, Matrices & Linked Lists): Find row and column sums of a matrix; print a number triangle."
+    },
+    {
+      "id": "cse-dsa-02-w22",
+      "prompt": "Write a program to reverse a string in-place without using extra memory or built-in library functions.\n[ADA SBL/JBL (01/03/2022); IFIC Bank MTO Practical (17/05/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nUse two indexes: one at the first character and one at the last. Swap the characters and move both indexes toward the middle. The original string is changed directly\n\n### Exam-Ready Answer\n`void reverse(char s[]) {`\n\n`int l = 0, r = strlen_manual(s) - 1;`\n\n`while (l < r) {`\n\nchar t = s[l]; s[l] = s[r]; s[r] = t; l++; r--;\n\n`}`\n\n`}`\n\nHere, strlen_manual is a simple loop that counts characters until the null character. Time complexity is O(n); auxiliary space is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w22-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w22-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q36 (Arrays, Matrices & Linked Lists): Reverse a string in-place without extra memory or library functions."
+    },
+    {
+      "id": "cse-dsa-02-w23",
+      "prompt": "Write a C or Java function to convert a given string into an integer (atoi) without using any built-in library conversion function.\n[DPDC AM (ICT) (27/06/2025) [Buet based cse.pdf + buet_prev_pattern.pdf]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition (Understand First)\nRead an optional plus or minus sign. For each digit, multiply the current answer by 10 and add the new digit. For example, reading 247 gives 2, then 24, then 247\n\n### Exam-Ready Answer\n`int myAtoi(const char *s) {`\n\n`int i = 0, sign = 1, value = 0;`\n\n`while (s[i] == ’ ’) i++;`\n\n`if (s[i] == ’-’) { sign = -1; i++; }`\n\n`else if (s[i] == ’+’) i++;`\n\n`while (s[i] >= ’0’ && s[i] <= ’9’) {`\n\nvalue = value * 10 + (s[i] - ’0’); i++;\n\n`}`\n\n`return sign * value;`\n\n`}`\n\nThis basic version assumes the result fits in an int and that the string begins with an optional sign followed by digits. Time complexity is O(n); auxiliary space is O(1).",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w23-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w23-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q37 (Arrays, Matrices & Linked Lists): Convert a string to an integer without a built-in conversion function."
+    },
+    {
+      "id": "cse-dsa-02-w24",
+      "prompt": "Write a program to check whether a given string (using recursion or iteration) or integer is a palindrome.\n[BWDB AP (2018); Senior Officer IT SBL/BDBL (31/01/2022); BUET AP Exam Controller (21/06/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition (Understand First)\nA palindrome reads the same from left to right and right to left. Examples are madam and 121. Compare the first and last characters, then move toward the middle\n\n### Exam-Ready Answer\nbool isPalindrome(string s) {\n\n`int l = 0, r = s.length() - 1;`\n\n`while (l < r) {`\n\n`if (s[l] != s[r]) return false;`\n\nl++; r--;\n\n`}`\n\n`return true;`\n\n`}`\n\nTime complexity is O(n). The two-pointer method uses O(1) extra space if the input string is not copied or changed. For an integer, reverse its digits and compare with the original, while checking overflow.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w24-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w24-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q38 (Arrays, Matrices & Linked Lists): Check whether a string or integer is a palindrome."
+    },
+    {
+      "id": "cse-dsa-02-w25",
+      "prompt": "String processing coding questions: (a) Count character frequencies in a string; (b) Convert a string to camelCase; (c) Count vowels and consonants; (d) Convert uppercase to lowercase; (e) Sum all numeric digit characters (0--9) inside an alphanumeric string; (f) Identify the IPv4 class from an IP string.\n[BWDB AP (2018); ANE RBL (2021); ANA JBL (2022); BOF AP/AME (2022); DMTCL AE-ICT (2023); Jamuna Oil JO-IT (2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Exam-Ready Answer\nUnderstandingString questions often ask us to count characters, vowels, digits, or change letter case. Most can be solved by visiting each character once and checking its value. Exam Answer(a) Character frequency: Use a frequency array or map and increase the count for each character. (b) Camel case: Remove spaces and make the first letter of each later word uppercase. (c) Vowels and consonants: Check alphabetic characters; vowels are a, e, i, o, u, and other letters are consonants. (d) Uppercase to lowercase: Convert each uppercase letter using tolower. (e) Sum digits in a string: For each character c between ’0’ and ’9’, add c-’0’. (f) IPv4 class: Use the first octet: Class A 1–126, B 128–191, C 192–223, D 224–239, E 240–255. Modern networking uses CIDR; class ranges are a historical classification. Each simple string scan takes O(n) time.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w25-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w25-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q39 (Arrays, Matrices & Linked Lists): Common string processing tasks."
+    },
+    {
+      "id": "cse-dsa-02-w26",
+      "prompt": "Predict the output of the following string-pointer / loop-tracing code snippets:\n[BCC Programmer (2019); PSB Programmer (2018); Dhaka Wasa AME (04/07/2025)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Exam-Ready Answer\nUnderstandingA pointer expression such as f[1]+2 starts printing from the third character of the string at index 1. Setting a character to ’ 0’ ends a C string at that position. Assigning a C++ string copies its current contents. Exam AnswerSnippet A: f[1] is \"Messi\"; adding 2 points to ’s’, so it prints ssi. f[2] is \"Zidan\"; adding 1 prints idan. Snippet B: str[4]=’ 0’ ends the string after the first four characters. Output: Digi. Snippet C: s=S and R=S make copies of the original string. The loop changes characters in S and s, but not R. However, the code contains a return 0 inside the loop, so only the first iteration runs. At i=0, the first character of S becomes uppercase (already uppercase), the first character of s becomes lowercase, and the printed values are s: wasa Authority and r: Wasa Authority.",
+      "rubric": [
+        {
+          "id": "cse-dsa-02-w26-r1",
+          "criterion": "Accurate definition / core principle",
+          "marks": 2
+        },
+        {
+          "id": "cse-dsa-02-w26-r2",
+          "criterion": "Clear explanation with example, diagram, or complexity",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Q40 (Arrays, Matrices & Linked Lists): Predict the output of string-pointer and loop-tracing snippets.",
+      "codeContext": "// Snippet A (BCC Programmer 2019):\nchar *f[] = {\"Ronaldo\", \"Messi\", \"Zidan\", \"Maradona\"};\nprintf(\"%s\\n\", f[1] + 2);  printf(\"%s\", f[2] + 1);\n\n// Snippet B (PSB Programmer 2018):\nchar str[120] = \"Digital Bangladesh\"; str[4] = '\\0'; printf(\"%s\", str);\n\n// Snippet C (Dhaka Wasa AME 2025):\nstring S=\"Wasa Authority\", s=S, R=S;\nfor(int i=0; i<s.length(); i++) { if(i%2==0){S[i]=toupper(S[i]); s[i]=tolower(s[i]);}\n  cout<<\"s: \"<<s<<endl<<\"r: \"<<R<<endl; return 0; }"
+    }
+  ]
+}
