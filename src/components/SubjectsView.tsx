@@ -1300,32 +1300,40 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                             <BookOpen className="h-3.5 w-3.5 text-slate-500" />
                             Study
                           </button>
-                          <button
-                            onClick={() =>
-                              onOpenRevisionSheet(slot.title, chapter.subtitle, [chapter])
-                            }
-                            className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
-                          >
-                            No-MCQ
-                          </button>
-                          <button
-                            onClick={() => onStartChapterMcq(chapter)}
-                            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white cursor-pointer ${
-                              cStyle.isInProgress
-                                ? 'bg-amber-600 hover:bg-amber-700'
-                                : 'bg-teal-700 hover:bg-teal-800'
-                            }`}
-                          >
-                            <Play className="h-3.5 w-3.5" />
-                            {cStyle.isInProgress ? 'Resume' : 'MCQ'}
-                          </button>
+                          {chapter.mcqs.length > 0 && (
+                            <>
+                              <button
+                                onClick={() =>
+                                  onOpenRevisionSheet(slot.title, chapter.subtitle, [chapter])
+                                }
+                                className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                              >
+                                No-MCQ
+                              </button>
+                              <button
+                                onClick={() => onStartChapterMcq(chapter)}
+                                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white cursor-pointer ${
+                                  cStyle.isInProgress
+                                    ? 'bg-amber-600 hover:bg-amber-700'
+                                    : 'bg-teal-700 hover:bg-teal-800'
+                                }`}
+                              >
+                                <Play className="h-3.5 w-3.5" />
+                                {cStyle.isInProgress ? 'Resume' : 'MCQ'}
+                              </button>
+                            </>
+                          )}
                           {chapter.written.length > 0 && (
                             <button
                               onClick={() => onStartChapterWritten(chapter)}
-                              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium cursor-pointer ${
+                                chapter.mcqs.length === 0
+                                  ? 'bg-teal-700 text-white hover:bg-teal-800'
+                                  : 'border border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                              }`}
                             >
-                              <PenLine className="h-3.5 w-3.5 text-slate-500" />
-                              Written
+                              <PenLine className={`h-3.5 w-3.5 ${chapter.mcqs.length === 0 ? 'text-white' : 'text-slate-500'}`} />
+                              {chapter.mcqs.length === 0 ? `Written (${chapter.written.length})` : 'Written'}
                             </button>
                           )}
                           <button

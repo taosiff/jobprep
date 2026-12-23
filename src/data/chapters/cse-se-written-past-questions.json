@@ -1,0 +1,288 @@
+{
+  "id": "cse-se-written-past-questions",
+  "subject": "cse",
+  "partId": "software-engineering",
+  "title": "Past Written Questions (Complete Memorization Set — 16 Solved)",
+  "subtitle": "BD Govt IT & Bank Jobs — Solved Past Written Questions with Diagrams, Tables & Rubrics (16 Written)",
+  "examTakers": ["BUET", "BPSC", "BIBM", "IBA", "GENERAL"],
+  "targetOrgs": ["bangladesh-bank-it", "petrobangla-cse", "power-sector-cse", "bpsc-9th-it"],
+  "createdAt": "2026-12-23",
+  "sourceNote": "BD Govt IT & Bank Jobs | Software Engineering Master Book — Chapter 9 (pp. 45–46)",
+  "summaryPoints": [
+    "SDLC 6 Phases & Deliverables: Requirement Analysis (SRS) -> Design (SDD/HLD/LLD) -> Implementation (Source Code) -> Testing (Test Report) -> Deployment (Live App) -> Maintenance (Patches/Updates).",
+    "SRS is governed by IEEE 830 and created in Phase 1 (Requirement Analysis). Key qualities: Unambiguous, Complete, Consistent, Verifiable, Traceable, Modifiable.",
+    "Functional requirements define WHAT the system does; Non-Functional requirements (NFR) define HOW well it performs (speed, security, scalability, uptime). Always verify requirements via 5 validation checks: Validity, Consistency, Completeness, Realism, Verifiability.",
+    "Waterfall suits small, low-risk, fixed-requirement projects; Spiral (Boehm) suits large, complex, high-risk, evolving projects due to built-in Risk Analysis every cycle.",
+    "Scrum 3-3-5 Rule: 3 Roles (Product Owner, Scrum Master, Dev Team), 3 Artifacts (Product Backlog, Sprint Backlog, Increment), 5 Events (Sprint, Planning, Daily Scrum 15m, Review, Retrospective).",
+    "GoF Design Patterns (23 total) fall into 3 categories: Creational (Singleton, Factory, Builder), Structural (Adapter, Facade, Decorator, Proxy), Behavioral (Observer, Strategy, Command).",
+    "Testing pyramid order: Unit -> Integration -> System -> UAT. Black-Box tests behavior without code (EP, BVA); White-Box tests internal logic with code (Branch/Path, Cyclomatic Complexity V(G)).",
+    "COCOMO Effort: E = a_b * (KLOC)^b_b (Person-Months); Duration: D = c_b * E^d_b (Months). Git: commit saves locally/offline; push uploads commits to remote (GitHub/GitLab)."
+  ],
+  "quickFormulasOrRules": [
+    "SDLC Outputs: SRS -> SDD -> Code -> Test Report -> Live App -> Patches",
+    "Scrum 3-3-5: 3 Roles | 3 Artifacts | 5 Events (2–4 week Sprint, 15 min Daily Scrum)",
+    "COCOMO: E = a_b * (KLOC)^b_b | D = c_b * E^d_b | Modes: Organic, Semi-Detached, Embedded",
+    "REST Verbs: GET (Read) | POST (Create) | PUT (Update) | DELETE (Remove)",
+    "Git: git commit (local snapshot, offline) vs git push (remote upload, online)"
+  ],
+  "flashcards": [
+    { "id": "cse-se-w-fc1", "front": "What are the 6 SDLC phases and their key output artifacts?", "back": "1. Requirement Analysis (SRS) -> 2. Design (SDD) -> 3. Implementation (Code) -> 4. Testing (Test Report) -> 5. Deployment (Live App) -> 6. Maintenance (Patches/Updates)." },
+    { "id": "cse-se-w-fc2", "front": "Which IEEE standard governs SRS, in which phase is it created, and what are 5 key traits?", "back": "IEEE 830; created in Requirement Analysis (Phase 1). Traits: Unambiguous, Complete, Consistent, Verifiable, Traceable." },
+    { "id": "cse-se-w-fc3", "front": "What are the 5 checks in Requirement Validation?", "back": "Validity, Consistency, Completeness, Realism, and Verifiability." },
+    { "id": "cse-se-w-fc4", "front": "When do you prefer Spiral over Waterfall?", "back": "Spiral for large, complex, high-risk, evolving projects (explicit Risk Analysis per cycle). Waterfall for small, low-risk projects with fixed, well-understood requirements." },
+    { "id": "cse-se-w-fc5", "front": "Recall the Scrum 3-3-5 framework.", "back": "3 Roles: PO, Scrum Master, Dev Team. 3 Artifacts: Product Backlog, Sprint Backlog, Increment. 5 Events: Sprint, Sprint Planning, Daily Scrum (15m), Sprint Review, Sprint Retrospective." },
+    { "id": "cse-se-w-fc6", "front": "Name the 3 GoF Design Pattern categories with 2 examples each.", "back": "Creational (Singleton, Factory Method), Structural (Adapter, Facade), Behavioral (Observer, Strategy)." },
+    { "id": "cse-se-w-fc7", "front": "Key difference between Black-Box and White-Box testing?", "back": "Black-Box: no code knowledge, behavioral/spec-based (EP, BVA), QA/testers. White-Box: full internal code knowledge, structural (Branch/Path, V(G)), developers." },
+    { "id": "cse-se-w-fc8", "front": "Differentiate Alpha, Beta, and Gamma testing.", "back": "Alpha: internal team at developer site. Beta: external real users in their own environment. Gamma: post-release field testing/verification for final readiness." },
+    { "id": "cse-se-w-fc9", "front": "List the 4 levels of the Testing Pyramid bottom-to-top.", "back": "1. Unit Testing -> 2. Integration Testing -> 3. System Testing -> 4. User Acceptance Testing (UAT)." },
+    { "id": "cse-se-w-fc10", "front": "Name 5 tests conducted during the Implementation stage.", "back": "Unit Testing, Static Code Analysis / Peer Code Review, Component/API Integration Testing, Smoke Testing, and TDD checks." },
+    { "id": "cse-se-w-fc11", "front": "Categorize Selenium, JUnit, JMeter, Postman, and JIRA.", "back": "Selenium/Cypress: UI Automation. JUnit/PyTest: Unit. JMeter/LoadRunner: Performance/Load. Postman: API. JIRA/Bugzilla: Bug Tracking." },
+    { "id": "cse-se-w-fc12", "front": "List the 6 factors affecting Software Pricing.", "back": "1. Development Cost, 2. Market Opportunity, 3. Cost Uncertainty, 4. Contractual Terms, 5. Requirements Volatility, 6. Financial Health." },
+    { "id": "cse-se-w-fc13", "front": "List the 4 core REST HTTP methods and what they do.", "back": "GET (Retrieve/Read), POST (Create), PUT (Update/Replace), DELETE (Remove)." },
+    { "id": "cse-se-w-fc14", "front": "Key difference between git commit and git push?", "back": "git commit saves a snapshot to the LOCAL repository (works offline, private). git push uploads local commits to a REMOTE repo like GitHub (needs internet, shared with team)." },
+    { "id": "cse-se-w-fc15", "front": "Write the Basic COCOMO formulas and 3 project modes.", "back": "E = a_b * (KLOC)^b_b (Person-Months); D = c_b * E^d_b (Months). Modes: Organic (small/simple), Semi-Detached (medium/mixed), Embedded (tightly constrained real-time)." },
+    { "id": "cse-se-w-fc16", "front": "Name 4 real-life project challenges and their engineering fixes.", "back": "1. Changing reqs -> Agile Sprints. 2. Slow DB queries -> Indexing & Normalization. 3. Security risks -> Parameterized SQL, JWT, bcrypt. 4. Code conflicts -> Git branching & PR reviews." }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-se-w1",
+      "prompt": "Explain SDLC (Software Development Life Cycle) with a diagram and briefly describe each of its 6 phases along with their key deliverables. [Krishi Biponon-22, BPSC-SAE-21, BTV-19, BMA]",
+      "totalMarks": 10,
+      "suggestedMinutes": 10,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\n**SDLC (Software Development Life Cycle)** is a structured, step-by-step engineering framework used to plan, design, build, test, deploy, and maintain high-quality software systematically within time and budget constraints.\n\n### SDLC 6-Phase Cycle Diagram\n```text\n+------------------------+     +------------------------+     +------------------------+\n| 1. Requirement         | --> | 2. System Design       | --> | 3. Implementation      |\n|    Analysis (SRS)      |     |    (SDD / HLD & LLD)   |     |    (Source Code)       |\n+------------------------+     +------------------------+     +------------------------+\n            ^                                                              |\n            |                                                              v\n+------------------------+     +------------------------+     +------------------------+\n| 6. Maintenance         | <-- | 5. Deployment          | <-- | 4. Testing             |\n|    (Patches & Updates) |     |    (Live Application)  |     |    (Test Report)       |\n+------------------------+     +------------------------+     +------------------------+\n```\n\n### The 6 Phases & Key Outputs\n1. **Requirement Analysis** — Analysts gather business needs from stakeholders via interviews, workshops, JAD, and ethnography, and verify feasibility (TELOS).\n   - **Key Output:** **SRS** (Software Requirement Specification, IEEE 830).\n2. **System Design** — Translates the SRS into architectural blueprints: High-Level Design (architecture, DB schema, API contracts) and Low-Level Design (module logic, UML diagrams, UI wireframes).\n   - **Key Output:** **SDD** (Software Design Document).\n3. **Implementation (Coding)** — Developers write clean, modular source code in chosen languages/frameworks following coding standards and version control (Git).\n   - **Key Output:** **Source Code / Executable Build**.\n4. **Testing** — QA engineers verify and validate software against SRS using Unit, Integration, System, and Acceptance testing to detect and fix defects.\n   - **Key Output:** **Test Report & Bug Log** (verified build).\n5. **Deployment (Release)** — Verified software is released to production servers using strategies like Direct Cutover, Parallel, or Phased rollout, along with user training.\n   - **Key Output:** **Live Production Application** & User Manual.\n6. **Maintenance** — Ongoing post-release support (60%–80% of total lifecycle cost): Corrective (bug fixes), Adaptive (OS/policy changes), Perfective (new features), and Preventive (refactoring).\n   - **Key Output:** **Patches, Updates & Release Notes**.",
+      "rubric": [
+        { "id": "r1-1", "criterion": "Clear definition of SDLC", "marks": 1.5 },
+        { "id": "r1-2", "criterion": "Neat 6-box cyclic SDLC diagram with arrows", "marks": 2.5 },
+        { "id": "r1-3", "criterion": "Accurate description of all 6 phases", "marks": 4 },
+        { "id": "r1-4", "criterion": "Key output/deliverable stated for every phase (SRS, SDD, Code, Test Report, Live App, Patches)", "marks": 2 }
+      ],
+      "keyTakeaway": "Memorize the output chain: SRS → SDD → Source Code → Test Report → Live App → Patches."
+    },
+    {
+      "id": "cse-se-w2",
+      "prompt": "What is SRS (Software Requirement Specification)? In which layer/phase of SDLC is it created? Mention 5 key characteristics of a good SRS. [AP ICT-21]",
+      "totalMarks": 5,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\n**SRS (Software Requirement Specification)** is a formal, structured technical document—governed by **IEEE Standard 830**—that specifies all **functional** (what the system must do) and **non-functional** (performance, security, reliability, constraints) requirements of a software system. It acts as a binding **contract** between the client and the development team.\n\n### SDLC Phase / Layer Where SRS Is Created\n- **Created in:** **Phase 1 — Requirement Analysis** (also called the Planning / Specification phase, the very first phase of the SDLC).\n- It serves as the direct input to **System Design (HLD/LLD)** and **Test Plan** creation.\n\n### 5 Key Characteristics of a Good SRS (IEEE 830)\n1. **Unambiguous:** Every requirement has one and only one clear interpretation (no vague words like \"fast\" or \"user-friendly\").\n2. **Complete:** Includes all required features, inputs, outputs, error states, and external interfaces with no missing sections.\n3. **Consistent:** No requirement conflicts with or contradicts another requirement or terminology elsewhere in the document.\n4. **Verifiable (Testable):** Every requirement can be objectively verified through a measurable test, demo, or metric (e.g., \"login responds within ≤ 2 seconds\").\n5. **Traceable:** Each requirement has a unique ID (e.g., `REQ-01`) linked forward to design/test cases via an **RTM (Requirements Traceability Matrix)** and backward to its business source.\n\n*(Bonus: Correct, Modifiable, Ranked for importance, Implementation-independent.)*",
+      "rubric": [
+        { "id": "r2-1", "criterion": "Accurate definition referencing IEEE 830 & client-developer contract", "marks": 1.5 },
+        { "id": "r2-2", "criterion": "Explicitly states Phase 1: Requirement Analysis", "marks": 1 },
+        { "id": "r2-3", "criterion": "5 IEEE 830 characteristics clearly explained", "marks": 2.5 }
+      ],
+      "keyTakeaway": "SRS = IEEE 830 contract, created in Phase 1 (Requirement Analysis); remember UCCVT (Unambiguous, Complete, Consistent, Verifiable, Traceable)."
+    },
+    {
+      "id": "cse-se-w3",
+      "prompt": "Differentiate between Functional and Non-Functional Requirements (6 points). Define Requirement Validation and list its 5 checks. [Bank IT 24-25]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Functional vs Non-Functional Requirements (6-Row Comparison)\n| Criterion | Functional Requirements (FR) | Non-Functional Requirements (NFR) |\n| :--- | :--- | :--- |\n| **1. Core Meaning** | Defines **WHAT** the system should do (features & services). | Defines **HOW WELL** the system performs (quality attributes & constraints). |\n| **2. Mandatory vs Quality** | Core mandatory behavior; without it the system fails its purpose. | Quality/operational benchmarks; without it users face poor UX or risk. |\n| **3. Source / Focus** | Driven by user tasks, business rules, and use cases. | Driven by system architecture, SLAs, security standards, and laws. |\n| **4. Testing Method** | Verified by Functional, Unit, Integration, and UAT tests. | Verified by Performance, Load, Stress, Security, and Usability tests. |\n| **5. Documentation** | Captured via Use Cases, User Stories, and DFD/Flowcharts. | Captured via measurable metrics (SLA, latency, uptime, compliance). |\n| **6. Banking Example** | \"User can transfer funds via BEFTN/NPSB and print a receipt.\" | \"Balance inquiry responds in ≤ 1.5s; 99.9% uptime; PCI-DSS & BB ICT security.\" |\n\n### Definition of Requirement Validation\n**Requirement Validation** is the formal process of checking the SRS to confirm that the documented requirements **accurately reflect what the customer truly wants and needs** (*\"Are we specifying the right product?\"*). Fixing an error here is up to **100× cheaper** than fixing it after deployment.\n\n### 5 Checks of Requirement Validation\n1. **Validity Checks:** Do the functions actually satisfy real user and business needs?\n2. **Consistency Checks:** Are there any contradictions between requirements, rules, or terms?\n3. **Completeness Checks:** Are all required features, constraints, and edge cases included?\n4. **Realism Checks:** Can the requirements be achieved within the available budget, schedule, and technology?\n5. **Verifiability Checks:** Can objective test cases be written to prove each requirement is met?",
+      "rubric": [
+        { "id": "r3-1", "criterion": "6-row Functional vs Non-Functional comparison table with concrete examples", "marks": 5 },
+        { "id": "r3-2", "criterion": "Clear definition of Requirement Validation", "marks": 1.5 },
+        { "id": "r3-3", "criterion": "All 5 checks (Validity, Consistency, Completeness, Realism, Verifiability) explained", "marks": 3.5 }
+      ],
+      "keyTakeaway": "FR = WHAT (features), NFR = HOW WELL (quality); Validation 5 checks = V-C-C-R-V."
+    },
+    {
+      "id": "cse-se-w4",
+      "prompt": "Compare the Waterfall Model and the Spiral Model in a table. Which one is preferable and why? [SPCBL-22]",
+      "totalMarks": 8,
+      "suggestedMinutes": 8,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Waterfall vs Spiral Model Comparison\n| Aspect | Waterfall Model (Winston Royce, 1970) | Spiral Model (Barry Boehm, 1986) |\n| :--- | :--- | :--- |\n| **Approach** | Linear, sequential (each phase runs once in order). | Iterative, evolutionary (loops outward in spirals). |\n| **Risk Analysis** | **No** explicit risk analysis phase. | **Explicit Risk Analysis** in every single iteration/quadrant. |\n| **Requirement Flexibility** | Rigid; very hard & costly to change requirements mid-way. | Flexible; accommodates changing/evolving requirements each loop. |\n| **Cost & Complexity** | Low cost, simple to manage and document. | High cost & complex; requires risk-assessment expertise. |\n| **Customer Involvement** | Mostly at the beginning and final delivery. | High continuous involvement at every spiral review. |\n| **Working Product** | Delivered only at the very end of the project. | Prototypes / working increments delivered early in cycles. |\n| **Project Size / Ideal Use** | Small-to-medium, low-risk, well-understood systems. | Large, complex, mission-critical, high-risk systems. |\n\n### Conclusion: Which Is Preferable and Why?\n**Neither model is universally best**—choice depends on project risk and requirement stability:\n- **Spiral Model is preferable** for **large, complex, high-risk, or innovative projects** (e.g., core banking switch, defense/telecom systems) where requirements evolve and early risk mitigation prevents catastrophic failure.\n- **Waterfall Model is preferable** for **small, low-risk projects with fixed, clear, and well-understood requirements** (e.g., simple payroll or government compliance portals) because it avoids Spiral's overhead and keeps costs predictable.",
+      "rubric": [
+        { "id": "r4-1", "criterion": "Structured comparison table covering approach, risk, flexibility, cost, customer involvement, and project size", "marks": 5 },
+        { "id": "r4-2", "criterion": "Balanced conclusion explaining when Spiral vs Waterfall is preferable", "marks": 3 }
+      ],
+      "keyTakeaway": "High risk & evolving large system -> Spiral; fixed, clear, small low-risk system -> Waterfall."
+    },
+    {
+      "id": "cse-se-w5",
+      "prompt": "What is the SCRUM method? Explain its roles, artifacts, and events with a neat diagram. [DESCO-19]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\n**Scrum** is the most widely used lightweight **Agile framework** for managing complex software development iteratively through fixed time-boxed cycles called **Sprints** (typically **1–4 weeks**, most commonly 2 weeks), delivering a potentially shippable product increment at the end of every Sprint.\n\n### Scrum Framework Diagram\n```text\n[Product Backlog] --> (Sprint Planning) --> [Sprint Backlog]\n                                                   |\n                                                   v\n                                    +----------------------------+\n                                    |   SPRINT (1 - 4 Weeks)     | <-- Daily Scrum (15 min)\n                                    +----------------------------+\n                                                   |\n                                                   v\n   (Sprint Retrospective) <-- (Sprint Review) <-- [Working Increment]\n```\n\n### The 3-3-5 Structure of Scrum\n**A. 3 Roles (Scrum Team)**\n1. **Product Owner (PO):** Owns and prioritizes the **Product Backlog** to maximize business value.\n2. **Scrum Master:** Servant-leader who coaches the team on Scrum rules and **removes impediments/blockers**.\n3. **Development Team:** Cross-functional, self-organizing group (devs, QA, designers) that builds the Increment.\n\n**B. 3 Artifacts**\n1. **Product Backlog:** Prioritized master list of all desired features, fixes, and enhancements.\n2. **Sprint Backlog:** Subset of Product Backlog items selected for the current Sprint plus the execution plan.\n3. **Increment:** The usable, tested, \"Done\" working software added by the end of the Sprint.\n\n**C. 5 Events (Ceremonies)**\n1. **Sprint:** The fixed 1–4 week container within which all work occurs.\n2. **Sprint Planning:** Selects Sprint Backlog items and defines the Sprint Goal.\n3. **Daily Scrum (Stand-up):** **15-minute** daily sync (done yesterday, doing today, blockers).\n4. **Sprint Review:** Demo of the working Increment to stakeholders for feedback.\n5. **Sprint Retrospective:** Internal team reflection to improve processes for the next Sprint.",
+      "rubric": [
+        { "id": "r5-1", "criterion": "Clear definition mentioning Agile & 1–4 week Sprints", "marks": 1.5 },
+        { "id": "r5-2", "criterion": "Clean Scrum workflow diagram", "marks": 2 },
+        { "id": "r5-3", "criterion": "3 Roles correctly named and explained", "marks": 2 },
+        { "id": "r5-4", "criterion": "3 Artifacts correctly named and explained", "marks": 2 },
+        { "id": "r5-5", "criterion": "5 Events (including 15-min Daily Scrum) explained", "marks": 2.5 }
+      ],
+      "keyTakeaway": "Remember Scrum 3-3-5: 3 Roles (PO, SM, Dev), 3 Artifacts (PB, SB, Increment), 5 Events."
+    },
+    {
+      "id": "cse-se-w6",
+      "prompt": "What are Software Design Patterns? Describe the 3 GoF categories with examples and list 4 key advantages. [MilkVita-23]",
+      "totalMarks": 6,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\nA **Software Design Pattern** is a general, **reusable, proven blueprint/solution** to a commonly occurring problem in software architecture and object-oriented design. It is *not* finished copy-paste code, but a tested structural template formalized by the **Gang of Four (GoF)** (23 classic patterns).\n\n### 3 GoF Design Pattern Categories\n1. **Creational Patterns** *(Object creation mechanisms)*\n   - **Singleton:** Ensures a class has only one global instance (e.g., DB connection pool / logger).\n   - **Factory Method:** Creates objects without exposing exact instantiation logic to clients.\n   - *(Also: Abstract Factory, Builder, Prototype.)*\n2. **Structural Patterns** *(Class and object composition)*\n   - **Adapter:** Allows incompatible interfaces to work together like a plug converter.\n   - **Facade:** Provides a simplified front interface to a complex subsystem.\n   - *(Also: Decorator, Proxy, Composite.)*\n3. **Behavioral Patterns** *(Communication & responsibility between objects)*\n   - **Observer:** Implements 1-to-many publish/subscribe notification (e.g., SMS/email alerts).\n   - **Strategy:** Encapsulates interchangeable algorithms (e.g., bKash/Nagad/Card payment checkout).\n   - *(Also: Command, Iterator, State.)*\n\n### 4 Key Advantages\n1. **Reusability:** Proven solutions avoid reinventing the wheel across projects.\n2. **Loose Coupling & Maintainability:** Cleaner separation of concerns makes code easier to extend and debug.\n3. **Faster Development:** Teams spend less time debating basic architecture and more time on business logic.\n4. **Shared Vocabulary:** Engineers communicate complex designs instantly (e.g., \"Use an Adapter here\").",
+      "rubric": [
+        { "id": "r6-1", "criterion": "Accurate definition of Design Pattern (template/blueprint, not finished code)", "marks": 1.5 },
+        { "id": "r6-2", "criterion": "All 3 GoF categories with correct examples", "marks": 2.5 },
+        { "id": "r6-3", "criterion": "4 clear advantages listed", "marks": 2 }
+      ],
+      "keyTakeaway": "GoF 3 Categories: Creational (Singleton/Factory), Structural (Adapter/Facade), Behavioral (Observer/Strategy)."
+    },
+    {
+      "id": "cse-se-w7",
+      "prompt": "Compare Black-Box Testing and White-Box Testing (6 points). [BPSC-21, Teletalk-23, Pally Sa-18]",
+      "totalMarks": 6,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Black-Box vs White-Box Testing (6-Row Comparison)\n| Criterion | Black-Box Testing | White-Box Testing |\n| :--- | :--- | :--- |\n| **1. Other Names** | Behavioral / Specification-based / Closed-box testing. | Glass-box / Clear-box / Structural testing. |\n| **2. Code Knowledge** | **Not required** (treats software as an opaque box). | **Full knowledge** of internal source code & control logic required. |\n| **3. Performed By** | Primarily QA testers and end users. | Primarily developers and specialized technical testers. |\n| **4. Testing Level** | Mostly higher levels: System & Acceptance Testing (UAT). | Mostly lower levels: Unit & Integration Testing. |\n| **5. Techniques Used** | Equivalence Partitioning (EP), Boundary Value Analysis (BVA), Decision Tables, State Transition. | Statement, Branch, Path Coverage, Basis Path (Cyclomatic Complexity `V(G)`), Loop testing. |\n| **6. Primary Purpose** | Verify software meets **functional specs/SRS** (input → expected output). | Verify **internal logic**, branches, security flaws, and dead/unreachable code. |",
+      "rubric": [
+        { "id": "r7-1", "criterion": "All 6 comparison rows accurate (names/code/performer/level/techniques/purpose)", "marks": 6 }
+      ],
+      "keyTakeaway": "Black-Box = Behavior (EP, BVA, no code); White-Box = Logic (Branch/Path, V(G), full code)."
+    },
+    {
+      "id": "cse-se-w8",
+      "prompt": "Explain the differences between Alpha, Beta, and Gamma Testing in a comparison table. [PowerGrid BUET-24, AP ICT-21]",
+      "totalMarks": 6,
+      "suggestedMinutes": 6,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Alpha vs Beta vs Gamma Testing (4-Row Comparison)\n| Aspect | Alpha Testing | Beta Testing | Gamma Testing |\n| :--- | :--- | :--- | :--- |\n| **1. Performed By** | Internal developers and QA staff (in-house team). | Real **external end users / customers** (limited public). | Specialized QA / end users **just prior to or after final release**. |\n| **2. Environment** | Controlled lab/staging environment at the **developer's site**. | Real-world, uncontrolled **customer/user environment**. | Live **production / real-world deployment** environment. |\n| **3. Testing Type & Timing** | Both Black-Box & White-Box; done **before Beta** testing. | Primarily **Black-Box**; done **after Alpha** & before final launch. | Field verification/acceptance; done as the **final step before/at general release**. |\n| **4. Main Goal** | Catch major functional bugs and crashes before external exposure. | Gather real-world UX feedback, compatibility & edge-case defects. | Confirm full readiness, stability & security so the release needs no further major changes. |",
+      "rubric": [
+        { "id": "r8-1", "criterion": "4-row comparison table covering performers, environment, type/timing, and goal for all 3", "marks": 6 }
+      ],
+      "keyTakeaway": "Alpha = Internal lab; Beta = External users' own devices; Gamma = Final live production readiness."
+    },
+    {
+      "id": "cse-se-w9",
+      "prompt": "Draw the 4-level Testing Pyramid (Unit, Integration, System, UAT) and explain how each level complements the others. [Bank IT]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### The 4-Level Testing Pyramid\n```text\n                 /\\\n                /  \\      4. User Acceptance Testing (UAT)\n               /    \\        -> Real users validate business readiness\n              /------\\\n             /        \\   3. System Testing\n            /          \\     -> End-to-end FR & NFR (load, security)\n           /------------\\\n          /              \\ 2. Integration Testing\n         /                \\   -> Interfaces & API data flow between modules\n        /------------------\\\n       /                    \\ 1. Unit Testing (Most tests, fastest, cheapest)\n      /______________________\\   -> Individual functions/classes in isolation\n```\n\n### How the 4 Levels Complement Each Other\n1. **Unit Testing** (base): Fastest and cheapest to run. Catches **logic bugs inside individual functions or classes** using mocks/stubs—but cannot see how modules interact.\n2. **Integration Testing:** Combines tested units (Top-Down with **Stubs**, Bottom-Up with **Drivers**) to catch **interface mismatches, API contract bugs, and database query failures** between modules.\n3. **System Testing:** Tests the **entire integrated application end-to-end** against SRS requirements, covering both functional flows and non-functional attributes (performance, stress, security).\n4. **User Acceptance Testing (UAT)** (top): Performed by real clients/business stakeholders (Alpha/Beta) to guarantee the finished product **solves the actual business problem** and is ready for production sign-off.\n\n**Complementarity Summary:** Unit proves *each brick is strong*; Integration proves *bricks fit together*; System proves *the whole building stands under load*; UAT proves *the client actually wants to live in it*.",
+      "rubric": [
+        { "id": "r9-1", "criterion": "Neat 4-level pyramid diagram in correct order (Unit -> Integration -> System -> UAT)", "marks": 2.5 },
+        { "id": "r9-2", "criterion": "Clear role of each level (what defect class it catches)", "marks": 3.5 },
+        { "id": "r9-3", "criterion": "Explains complementarity between levels", "marks": 2 }
+      ],
+      "keyTakeaway": "Unit = logic; Integration = interfaces; System = end-to-end specs & NFR; UAT = business readiness."
+    },
+    {
+      "id": "cse-se-w10",
+      "prompt": "What types of tests are conducted during the Implementation (Coding) Stage? [Officer SBL-JBL-20]",
+      "totalMarks": 5,
+      "suggestedMinutes": 6,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Tests Conducted During the Implementation Stage\nDuring coding, developers perform immediate quality checks to catch defects early (before handing the build to dedicated QA):\n\n1. **Unit Testing:** Developers write automated tests (e.g., **JUnit, PyTest, Jest**) to verify individual functions, classes, and edge cases in isolation.\n2. **Static Code Analysis & Peer Code Reviews:** Automated linters/analyzers (e.g., **SonarQube, ESLint**) and **Pull Request (PR) code reviews** catch syntax flaws, security smells, unused code, and style violations *without running the code*.\n3. **Component / API Integration Testing:** Verifies that newly written modules connect cleanly with databases, internal services, and external REST APIs (e.g., using **Postman**, mocks, stubs, drivers).\n4. **Smoke Testing (Build Verification Test):** A quick, shallow check run after merging/building code to confirm the application launches and core paths work without crashing.\n5. **Test-Driven Development (TDD) Checks:** Developers follow the **Red → Green → Refactor** loop—writing a failing unit test *first*, implementing minimal code to pass it, then refactoring safely.",
+      "rubric": [
+        { "id": "r10-1", "criterion": "Unit Testing explained with tool examples", "marks": 1 },
+        { "id": "r10-2", "criterion": "Static Code Analysis / Peer Code Review explained", "marks": 1 },
+        { "id": "r10-3", "criterion": "Component/API Integration Testing explained", "marks": 1 },
+        { "id": "r10-4", "criterion": "Smoke Testing & TDD cycle explained", "marks": 2 }
+      ],
+      "keyTakeaway": "Implementation checks: Unit, Static/PR Review, Component/API Integration, Smoke, and TDD (Red-Green-Refactor)."
+    },
+    {
+      "id": "cse-se-w11",
+      "prompt": "Define Software Testing and categorize widely used testing tools by purpose. [IBBL-17]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\n**Software Testing** is the systematic process of evaluating and executing a software application to verify that it **meets specified requirements (Verification)**, satisfies **real user expectations (Validation)**, and identifies **bugs, defects, or security gaps** prior to release.\n\n### Categorized Software Testing Tools\n| Category | Purpose | Popular Tools |\n| :--- | :--- | :--- |\n| **1. UI / End-to-End Automation** | Automates browser clicks, forms & user flows. | **Selenium**, **Cypress**, Playwright |\n| **2. Unit Testing** | Tests single functions/methods in isolation. | **JUnit** (Java), **PyTest** (Python), Jest (JS) |\n| **3. Performance / Load Testing** | Measures speed, concurrency & breaking point. | **Apache JMeter**, **LoadRunner**, k6 |\n| **4. API Testing** | Tests REST/SOAP requests, status codes & JSON. | **Postman**, REST Assured, SoapUI |\n| **5. Bug / Defect Tracking** | Logs, assigns, prioritizes & tracks bugs to closure. | **JIRA**, **Bugzilla**, Redmine |",
+      "rubric": [
+        { "id": "r11-1", "criterion": "Accurate definition of software testing (V&V + defect discovery)", "marks": 1.5 },
+        { "id": "r11-2", "criterion": "All 5 tool categories accurately mapped with examples", "marks": 3.5 }
+      ],
+      "keyTakeaway": "UI=Selenium/Cypress, Unit=JUnit/PyTest, Load=JMeter, API=Postman, Bug=JIRA/Bugzilla."
+    },
+    {
+      "id": "cse-se-w12",
+      "prompt": "Explain the 6 major factors that affect Software Pricing. [Krishi Biponon-22]",
+      "totalMarks": 6,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "Software pricing is **not** simply `Cost + Profit`. According to Sommerville's Software Engineering framework, **6 major factors** govern software pricing:\n\n1. **Development Cost:** Direct effort (salaries, cloud/hardware, tools, licenses, QA, and overhead) required to design, build, test, and deploy the software.\n2. **Market Opportunity:** If a vendor wants to enter a competitive new market or win a flagship government/bank client, they may price aggressively low initially and earn profit from future renewals/licenses.\n3. **Cost Estimation Uncertainty:** If requirements or technology are unfamiliar, vendors add a **contingency risk buffer** to protect against budget overruns.\n4. **Contractual Terms:** Price shifts based on who owns the **source code / intellectual property (IP)**. Allowing the vendor to retain IP and resell the product lowers the client's price; exclusive ownership raises it.\n5. **Requirements Volatility:** Frequently changing requirements during development increase rework and push up the quoted price (especially in fixed-price contracts).\n6. **Financial Health:** A cash-strapped company may accept lower-margin contracts simply to maintain cash flow and keep engineering teams employed during slow periods.",
+      "rubric": [
+        { "id": "r12-1", "criterion": "All 6 factors clearly named and briefly explained (1 mark each)", "marks": 6 }
+      ],
+      "keyTakeaway": "6 Pricing Factors: Cost, Market Opportunity, Cost Uncertainty, Contractual Terms (IP), Requirements Volatility, Financial Health."
+    },
+    {
+      "id": "cse-se-w13",
+      "prompt": "What is an API? Explain with a real-life analogy, a concrete REST JSON example (e.g., bKash or Google Maps), and the 4 core HTTP verbs. [Krishi Biponon-22]",
+      "totalMarks": 6,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\nAn **API (Application Programming Interface)** is a standardized set of rules and protocols that allows **two different software applications to communicate and exchange data** securely without exposing each other's internal code or database.\n\n### Restaurant Waiter Analogy\n- **Customer** = Frontend / Mobile App (client)\n- **Kitchen** = Backend Server & Database\n- **Waiter** = **API** — takes the customer's order (Request), carries it to the kitchen, and brings back the prepared food (Response).\n\n### Concrete Example: bKash Payment Verification / Google Maps REST API\n```http\nGET /api/v1/payments/verify?trxId=9K7X2L8P HTTP/1.1\nHost: api.bkash.example.com\nAuthorization: Bearer <token>\n```\n**JSON Response:**\n```json\n{\n  \"status\": \"SUCCESS\",\n  \"trxId\": \"9K7X2L8P\",\n  \"amount\": 1500,\n  \"currency\": \"BDT\"\n}\n```\n*(Similarly, an e-commerce app calls the **Google Maps API** with pickup/drop-off coordinates and receives distance & route JSON.)*\n\n### 4 Core REST HTTP Methods (CRUD)\n- **GET** — Retrieve/read data from the server without modifying it (e.g., check balance).\n- **POST** — Create a new resource on the server (e.g., initiate a payment).\n- **PUT** — Update/replace an existing resource (e.g., update user profile).\n- **DELETE** — Remove a resource from the server (e.g., cancel/delete a saved address).",
+      "rubric": [
+        { "id": "r13-1", "criterion": "Accurate API definition", "marks": 1.5 },
+        { "id": "r13-2", "criterion": "Clear Waiter analogy", "marks": 1 },
+        { "id": "r13-3", "criterion": "Valid REST request + JSON response example (bKash/Maps)", "marks": 1.5 },
+        { "id": "r13-4", "criterion": "All 4 HTTP verbs (GET, POST, PUT, DELETE) explained", "marks": 2 }
+      ],
+      "keyTakeaway": "API = Waiter connecting Client & Server using JSON over HTTP (GET/POST/PUT/DELETE)."
+    },
+    {
+      "id": "cse-se-w14",
+      "prompt": "What is Version Control (Git)? Compare `git commit` vs `git push` in a structured table. [Bank IT 25-26]",
+      "totalMarks": 5,
+      "suggestedMinutes": 5,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### What is Git (Version Control)?\n**Git** is a **Distributed Version Control System (DVCS)** created by Linus Torvalds that tracks changes to source code over time, lets teams collaborate via branches without overwriting each other's work, and allows instant rollback to any previous snapshot.\n\n### `git commit` vs `git push`\n| Feature | `git commit` | `git push` |\n| :--- | :--- | :--- |\n| **Where Changes Go** | Saves a snapshot to the **Local Repository** (your PC). | Uploads local commits to the **Remote Repository** (GitHub / GitLab). |\n| **Internet Required?** | **No** — works completely offline. | **Yes** — requires network/internet connectivity. |\n| **Team Visibility** | **Private** to you; teammates cannot see it yet. | **Shared** with teammates and triggers CI/CD pipelines. |\n| **Typical Command** | `git commit -m \"Add login validation\"` | `git push origin main` |\n| **Prerequisite** | Changes must first be staged (`git add .`). | At least one local commit must already exist. |",
+      "rubric": [
+        { "id": "r14-1", "criterion": "Accurate definition of Git as Distributed VCS", "marks": 1.5 },
+        { "id": "r14-2", "criterion": "Comparison table clearly contrasting location, internet, visibility, command, and prerequisite", "marks": 3.5 }
+      ],
+      "keyTakeaway": "commit = save snapshot locally (offline, private); push = upload commits to remote (online, shared)."
+    },
+    {
+      "id": "cse-se-w15",
+      "prompt": "Write a short note on COCOMO (Constructive Cost Model) including its 3 modes, formulas, 3 levels, and COCOMO II. [DMTCL-AE-23, ICT-17]",
+      "totalMarks": 6,
+      "suggestedMinutes": 6,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Definition\n**COCOMO (Constructive Cost Model)** is a widely used algorithmic software cost and effort estimation model proposed by **Barry Boehm (1981)**. It estimates required **Effort (Person-Months)** and **Development Time (Months)** from the estimated software size in **KLOC** (Thousands of Lines of Code).\n\n### Basic COCOMO Formulas\n- **Effort:** $E = a_b \\times (\\text{KLOC})^{b_b}$ *(in Person-Months, PM)*\n- **Development Time:** $D = c_b \\times E^{d_b}$ *(in Months)*\n- **Average Staff Size:** $P = E / D$ *(Persons)*\n\n### 3 Project Modes\n| Mode | Nature of Project | $a_b$ | $b_b$ | $c_b$ | $d_b$ |\n| :--- | :--- | :---: | :---: | :---: | :---: |\n| **Organic** | Small, simple, familiar team, relaxed requirements (e.g., inventory app). | 2.4 | 1.05 | 2.5 | 0.38 |\n| **Semi-Detached** | Medium size, mixed experience & requirements (e.g., compiler, OS utility). | 3.0 | 1.12 | 2.5 | 0.35 |\n| **Embedded** | Tightly constrained real-time hardware/software (e.g., avionics, ATM switch). | 3.6 | 1.20 | 2.5 | 0.32 |\n\n### 3 Levels of COCOMO\n1. **Basic COCOMO:** Quick, rough single-step estimate using only KLOC.\n2. **Intermediate COCOMO:** Multiplies Basic Effort by **EAF** (Effort Adjustment Factor) computed from **15 cost drivers** (reliability, team capability, etc.).\n3. **Detailed COCOMO:** Applies cost drivers **phase-by-phase** across every SDLC stage.\n\n### COCOMO II (Modern Extension, 1995+)\nUpdated by Boehm for modern OOP, reuse, Agile/iterative development, and **Function Points / Object Points** instead of relying solely on LOC.",
+      "rubric": [
+        { "id": "r15-1", "criterion": "Definition crediting Barry Boehm & KLOC basis", "marks": 1 },
+        { "id": "r15-2", "criterion": "Accurate Effort & Development Time formulas", "marks": 1.5 },
+        { "id": "r15-3", "criterion": "3 modes (Organic, Semi-Detached, Embedded) with correct coefficients/examples", "marks": 1.5 },
+        { "id": "r15-4", "criterion": "3 levels (Basic, Intermediate 15 drivers, Detailed) + COCOMO II note", "marks": 2 }
+      ],
+      "keyTakeaway": "COCOMO (Boehm): E = a_b(KLOC)^b_b, D = c_b E^d_b | Modes: Organic (2.4, 1.05), Semi-Detached (3.0, 1.12), Embedded (3.6, 1.20)."
+    },
+    {
+      "id": "cse-se-w16",
+      "prompt": "Describe a real-life software project you know or built, highlighting 4 major engineering challenges and their practical solutions. [Bank IT]",
+      "totalMarks": 8,
+      "suggestedMinutes": 8,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Project Overview: **Online Banking & Payment Portal (or E-Commerce / Hospital Management System)**\nA full-stack web application enabling customers to authenticate securely, view account balances, transfer funds in real time, and generate transaction statements while supporting thousands of concurrent users.\n\n### 4 Real-Life Challenges & Practical Solutions\n1. **Challenge 1 — Frequently Changing Requirements (Scope Creep)**\n   - *Problem:* Business stakeholders kept adding new compliance rules and report formats mid-development, threatening deadlines.\n   - *Solution:* Adopted **Agile Scrum** with **2-week Sprints**, prioritized the Product Backlog with **MoSCoW** (`Must / Should / Could / Won't`), and froze Sprint scope once started while welcoming changes in the next Sprint.\n\n2. **Challenge 2 — Slow Database Queries Under Heavy Traffic**\n   - *Problem:* Transaction history and reporting queries took 6–8 seconds during peak hours due to full-table scans.\n   - *Solution:* Normalized the relational schema (up to **3NF**) to eliminate anomalies, added **B-Tree indexes** on foreign keys/date columns, implemented **pagination**, and cached hot read queries using **Redis**—reducing response time below 300 ms.\n\n3. **Challenge 3 — Security Vulnerabilities (SQL Injection, Broken Auth, Weak Passwords)**\n   - *Problem:* Financial data is a prime target for SQL injection, unauthorized API access, and credential breaches.\n   - *Solution:* Used **parameterized/prepared SQL statements** (ORM), salted **bcrypt** password hashing, short-lived **JWT tokens** with role-based access control (RBAC), HTTPS/TLS encryption, and rate limiting.\n\n4. **Challenge 4 — Team Merge Conflicts & Broken Production Releases**\n   - *Problem:* Multiple developers editing shared files caused frequent overwrite bugs and regressions during deployment.\n   - *Solution:* Enforced **Git feature-branch workflow**, mandatory **Pull Request (PR) code reviews**, and an automated **CI/CD pipeline** (unit tests + build check) before merging to `main`.",
+      "rubric": [
+        { "id": "r16-1", "criterion": "Concrete real-life project context stated clearly", "marks": 1 },
+        { "id": "r16-2", "criterion": "Challenge 1 (Changing reqs) + Agile/Scrum solution", "marks": 1.75 },
+        { "id": "r16-3", "criterion": "Challenge 2 (Slow DB queries) + Indexing/Normalization/Caching solution", "marks": 1.75 },
+        { "id": "r16-4", "criterion": "Challenge 3 (Security) + Parameterized SQL/JWT/bcrypt solution", "marks": 1.75 },
+        { "id": "r16-5", "criterion": "Challenge 4 (Team conflicts) + Git branching/PR/CI-CD solution", "marks": 1.75 }
+      ],
+      "keyTakeaway": "4 classic IT challenges: Scope creep -> Agile; Slow DB -> Index/3NF/Cache; Security -> Param SQL/JWT/bcrypt; Conflicts -> Git PR & CI/CD."
+    }
+  ]
+}

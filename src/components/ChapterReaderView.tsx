@@ -61,17 +61,23 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
             <CheckCircle2 className="h-3.5 w-3.5 text-teal-600" />
             Log Studied Today
           </button>
-          <button
-            onClick={() => onStartMcq(chapter)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
-          >
-            <Play className="h-3.5 w-3.5" />
-            Take MCQ ({mcqs.length})
-          </button>
+          {mcqs.length > 0 && (
+            <button
+              onClick={() => onStartMcq(chapter)}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
+            >
+              <Play className="h-3.5 w-3.5" />
+              Take MCQ ({mcqs.length})
+            </button>
+          )}
           {written.length > 0 && (
             <button
               onClick={() => onStartWritten(chapter)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs cursor-pointer ${
+                mcqs.length === 0
+                  ? 'bg-teal-700 font-semibold text-white hover:bg-teal-800'
+                  : 'border border-slate-200 bg-white font-medium text-slate-700 hover:bg-slate-50'
+              }`}
             >
               <PenLine className="h-3.5 w-3.5" />
               Written ({written.length})

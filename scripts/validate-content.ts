@@ -50,28 +50,32 @@ for (const file of files) {
   if (typeof data.title !== 'string' || !data.title.trim()) {
     fail(`${file}: Missing "title"`);
   }
-  if (!Array.isArray(data.mcqs) || data.mcqs.length === 0) {
-    fail(`${file}: Each chapter must contain at least 1 MCQ in "mcqs"`);
+  const hasMcqs = Array.isArray(data.mcqs) && data.mcqs.length > 0;
+  const hasWritten = Array.isArray(data.written) && data.written.length > 0;
+  if (!hasMcqs && !hasWritten) {
+    fail(`${file}: Each chapter must contain at least 1 MCQ or 1 Written question`);
   }
 
-  for (const q of data.mcqs as Array<Record<string, unknown>>) {
-    if (typeof q.id !== 'string' || !q.id) fail(`${file}: MCQ missing id`);
-    if (seenQuestionIds.has(q.id)) fail(`${file}: Duplicate MCQ id "${q.id}"`);
-    seenQuestionIds.add(q.id);
+  if (Array.isArray(data.mcqs)) {
+    for (const q of data.mcqs as Array<Record<string, unknown>>) {
+      if (typeof q.id !== 'string' || !q.id) fail(`${file}: MCQ missing id`);
+      if (seenQuestionIds.has(q.id)) fail(`${file}: Duplicate MCQ id "${q.id}"`);
+      seenQuestionIds.add(q.id);
 
-    if (!Array.isArray(q.options) || q.options.length !== 4) {
-      fail(`${file} (${q.id}): MCQ must have exactly 4 options`);
+      if (!Array.isArray(q.options) || q.options.length !== 4) {
+        fail(`${file} (${q.id}): MCQ must have exactly 4 options`);
+      }
+      if (typeof q.correctIndex !== 'number' || q.correctIndex < 0 || q.correctIndex > 3) {
+        fail(`${file} (${q.id}): correctIndex must be 0, 1, 2, or 3`);
+      }
+      if (typeof q.explanation !== 'string' || !q.explanation.trim()) {
+        fail(`${file} (${q.id}): MCQ missing explanation`);
+      }
+      if (typeof q.examTaker !== 'string' || !VALID_TAKERS.has(q.examTaker)) {
+        fail(`${file} (${q.id}): Invalid examTaker "${String(q.examTaker)}"`);
+      }
+      totalMcqs++;
     }
-    if (typeof q.correctIndex !== 'number' || q.correctIndex < 0 || q.correctIndex > 3) {
-      fail(`${file} (${q.id}): correctIndex must be 0, 1, 2, or 3`);
-    }
-    if (typeof q.explanation !== 'string' || !q.explanation.trim()) {
-      fail(`${file} (${q.id}): MCQ missing explanation`);
-    }
-    if (typeof q.examTaker !== 'string' || !VALID_TAKERS.has(q.examTaker)) {
-      fail(`${file} (${q.id}): Invalid examTaker "${String(q.examTaker)}"`);
-    }
-    totalMcqs++;
   }
 
   if (Array.isArray(data.written)) {
