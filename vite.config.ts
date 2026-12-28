@@ -41,6 +41,7 @@ export default defineConfig({
         manualChunks(id) {
           if (id.includes('node_modules')) return 'vendor';
           if (id.includes('src/data/chapters/gk-mp3-intl')) return 'data-gk-mp3';
+          if (id.includes('src/data/chapters/gk-george-bd')) return 'data-gk-george-bd';
           if (id.includes('src/data/chapters/gk-')) return 'data-gk-other';
           if (id.includes('src/data/chapters/english-ws')) return 'data-eng-wordsmart';
           if (id.includes('src/data/chapters/english-')) return 'data-eng-other';

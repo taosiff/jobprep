@@ -23,6 +23,7 @@ const PHENOM_BAN = 'resource/iba based/Phenoms-IBA-JS-Bangla.pdf';
 const AGRADOOT_BAN = 'resource/iba based/অগ্রদূত বাংলা ২০২৬ [students.bd].pdf';
 const BMA_GK = 'resource/army/bma_gk.pdf';
 const MP3_INTL = 'resource/mp3international.pdf';
+const GEORGE_GK_BD = 'resource/George GK.pdf';
 const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
 const BUET_NONDEPT = 'resource/buet based/Buet-Non-Dept-Mcq.pdf';
 const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.pdf';
@@ -489,6 +490,32 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       ],
     },
     {
+      id: 'george-gk-old-bd',
+      label: 'George GK Old Bangladesh',
+      banglaLabel: 'জর্জের MP3 বাংলাদেশ (পুরাতন সংস্করণ)',
+      description: 'সূচিপত্র অনুযায়ী ১৮টি অধ্যায় — যাচাইকৃত বাংলা MCQ ও ব্যাখ্যা (প্রতিটি অধ্যায়ে ৩০-MCQ সেটসহ)',
+      chapters: [
+        { id: 'gk-george-bd-01-ancient-medieval', group: 'ইতিহাস, ব্রিটিশ আমল, ভাষা আন্দোলন ও মুক্তিযুদ্ধ', title: '০১. বাংলার প্রাচীন ও মধ্যযুগ (পৃ. ১–৪৬)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-02-british-partition', group: 'ইতিহাস, ব্রিটিশ আমল, ভাষা আন্দোলন ও মুক্তিযুদ্ধ', title: '০২. ইউরোপীয় আগমন, ইংরেজ শাসন ও ভারত বিভাগ (পৃ. ৪৭–৭৬)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-03-pakistan-language', group: 'ইতিহাস, ব্রিটিশ আমল, ভাষা আন্দোলন ও মুক্তিযুদ্ধ', title: '০৩. পাকিস্তান আমল, ভাষা আন্দোলন, ৬ দফা ও গণঅভ্যুত্থান (পৃ. ৭৭–৯৬)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-04-liberation-war', group: 'ইতিহাস, ব্রিটিশ আমল, ভাষা আন্দোলন ও মুক্তিযুদ্ধ', title: '০৪. মহান মুক্তিযুদ্ধ, স্বাধীন বাংলা ও যুদ্ধোত্তর বাংলাদেশ (পৃ. ৯৭–১৪৪)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-05-constitution', group: 'সংবিধান, জাতীয় বিষয়াবলি, সরকার, উপজাতি ও বিখ্যাত ব্যক্তি', title: '০৫. বাংলাদেশের সংবিধান ও সংবিধান সংশোধনী (পৃ. ১৪৫–১৯৮)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-06-national-affairs', group: 'সংবিধান, জাতীয় বিষয়াবলি, সরকার, উপজাতি ও বিখ্যাত ব্যক্তি', title: '০৬. বাংলাদেশের জাতীয় বিষয়াবলি, দিবস ও পদক-পুরস্কার (পৃ. ১৯৯–২১৭)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-07-govt-admin-judiciary', group: 'সংবিধান, জাতীয় বিষয়াবলি, সরকার, উপজাতি ও বিখ্যাত ব্যক্তি', title: '০৭. সরকার ব্যবস্থা, প্রশাসন, স্থানীয় সরকার ও বিচার বিভাগ (পৃ. ২১৮–২৪৭)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-08-ethnic-cht', group: 'সংবিধান, জাতীয় বিষয়াবলি, সরকার, উপজাতি ও বিখ্যাত ব্যক্তি', title: '০৮. উপজাতি, ক্ষুদ্র নৃ-গোষ্ঠী ও পার্বত্য চট্টগ্রাম শান্তি চুক্তি (পৃ. ২৪৮–২৫৮)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-09-famous-social', group: 'সংবিধান, জাতীয় বিষয়াবলি, সরকার, উপজাতি ও বিখ্যাত ব্যক্তি', title: '০৯. বিখ্যাত ব্যক্তি, বাংলাদেশের প্রথম ও সামাজিক সমস্যা (পৃ. ২৫৯–৩১২)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-10-geography-rivers', group: 'ভূগোল, নদ-নদী, ঐতিহাসিক স্থান, সংস্কৃতি ও সম্পদ', title: '১০. ভৌগোলিক অবস্থান, সীমানা, জলবায়ু, ভূ-প্রকৃতি ও নদ-নদী (পৃ. ৩১৩–৩৬৯)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-11-heritage-culture', group: 'ভূগোল, নদ-নদী, ঐতিহাসিক স্থান, সংস্কৃতি ও সম্পদ', title: '১১. ঐতিহাসিক স্থান, নিদর্শন, স্মৃতিসৌধ ও বাঙালির সংস্কৃতি (পৃ. ৩৭০–৪১৯)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-12-resources-industry', group: 'ভূগোল, নদ-নদী, ঐতিহাসিক স্থান, সংস্কৃতি ও সম্পদ', title: '১২. বাংলাদেশের সম্পদ — কৃষি, খনিজ, বনজ, প্রাণি, জলজ, শক্তি ও শিল্প (পৃ. ৪২০–৪৭৯)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-13-transport-comm', group: 'ভূগোল, নদ-নদী, ঐতিহাসিক স্থান, সংস্কৃতি ও সম্পদ', title: '১৩. পরিবহন ও যোগাযোগ — বিমান, রেল, সড়ক, সেতু, বন্দর ও ডাক (পৃ. ৪৮০–৫০৫)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-14-education-health-sports-media', group: 'শিক্ষা, খেলাধুলা, প্রতিরক্ষা, অর্থনীতি, উন্নয়ন ও বিসিএস', title: '১৪. শিক্ষাব্যবস্থা, স্বাস্থ্যসেবা, খেলাধুলা ও গণমাধ্যম (পৃ. ৫০৬–৫৬৭)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-15-defense-forces', group: 'শিক্ষা, খেলাধুলা, প্রতিরক্ষা, অর্থনীতি, উন্নয়ন ও বিসিএস', title: '১৫. প্রতিরক্ষা ও সশস্ত্র বাহিনী — সেনা, নৌ, বিমান, BGB, পুলিশ ও RAB (পৃ. ৫৬৮–৫৭৫)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-16-economy-banking', group: 'শিক্ষা, খেলাধুলা, প্রতিরক্ষা, অর্থনীতি, উন্নয়ন ও বিসিএস', title: '১৬. অর্থনীতি, ব্যাংক, বীমা, মুদ্রা, পুঁজিবাজার ও পরিকল্পনা (পৃ. ৫৭৬–৬৪৬)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-17-environment-human-dev', group: 'শিক্ষা, খেলাধুলা, প্রতিরক্ষা, অর্থনীতি, উন্নয়ন ও বিসিএস', title: '১৭. পরিবেশ দূষণ ও মানব উন্নয়ন — দারিদ্র্য বিমোচন, BARD, RDA ও এনজিও (পৃ. ৬৪৭–৬৫২, ৭০৫–৭১২)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+        { id: 'gk-george-bd-18-bcs-preliminary', group: 'শিক্ষা, খেলাধুলা, প্রতিরক্ষা, অর্থনীতি, উন্নয়ন ও বিসিএস', title: '১৮. বিসিএস প্রিলিমিনারি প্রশ্নোত্তর — বাংলাদেশ বিষয়াবলি (পৃ. ৬৫৩–৭০৪)', topics: ['George GK BD'], resources: [GEORGE_GK_BD] },
+      ],
+    },
+    {
       id: 'bma-gk',
       label: '95 BMA Special GK Note',
       banglaLabel: 'Set 01–78 (20 MCQs/Set)',
@@ -858,6 +885,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
 export const PREVIOUS_PAPER_RESOURCES: { label: string; path: string }[] = [
   { label: 'BD 9th-Grade CSE Exam Analysis & Question Bank (102 Exams PDF)', path: CSE_MASTER_PDF },
   { label: "George's MP3 International Affairs (PDF)", path: MP3_INTL },
+  { label: "George's MP3 Bangladesh (Old Edition PDF)", path: GEORGE_GK_BD },
   { label: 'BUET Based Non-Dept MCQ (Full PDF)', path: BUET_NONDEPT },
   { label: 'Petrobangla Eminent Publication (Full Job Solution PDF)', path: PETRO_EMINENT },
   { label: '95 BMA Special GK Note (Full PDF)', path: BMA_GK },
