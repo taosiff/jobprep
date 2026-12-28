@@ -1,0 +1,2504 @@
+{
+  "id": "cse-bank-13-fundamentals",
+  "subject": "cse",
+  "partId": "cse-master-bank",
+  "title": "13. Computer Fundamentals & Hardware",
+  "subtitle": "21/102 papers • 29 Core + 38 Historical + 7 Supp",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.md (102 Core Exams 2019–2026 + Historical + Supplementary)",
+  "summaryPoints": [
+    "Appears in 21/102 core papers (29 Core Qs) plus 38 Historical pre-2019 Qs (especially Bank AME/AP 2011–2016).",
+    "Covers SRAM vs DRAM, BIOS/Firmware, HDD vs SSD, Unicode vs ASCII, RAID levels, and Office basics."
+  ],
+  "quickFormulasOrRules": [
+    "1 Byte = 8 bits  |  1 KB = 1024 B  |  ASCII = 7-bit (128)  |  Extended = 8-bit (256)",
+    "RAID 0 = Striping (0 fault tol) | RAID 1 = Mirror (50%) | RAID 5 = Parity (min 3 disks)"
+  ],
+  "flashcards": [
+    {
+      "id": "cse-bank-13-fundamentals-fc-01",
+      "front": "SRAM vs DRAM?",
+      "back": "SRAM: 6 transistors, no refresh, ultra-fast (Cache). DRAM: capacitor, needs refresh (Main RAM)",
+      "mnemonic": "S=Static fast, D=Dynamic",
+      "tag": "Computer Fundamentals "
+    },
+    {
+      "id": "cse-bank-13-fundamentals-fc-02",
+      "front": "Where is firmware stored?",
+      "back": "ROM / Flash / EEPROM (e.g., BIOS/UEFI, router OS)",
+      "mnemonic": "Non-volatile low-level",
+      "tag": "Computer Fundamentals "
+    },
+    {
+      "id": "cse-bank-13-fundamentals-fc-03",
+      "front": "ASCII vs Unicode?",
+      "back": "ASCII = 7-bit (English only); Unicode/UTF-8 = global incl. Bangla!",
+      "mnemonic": "Universal encoding",
+      "tag": "Computer Fundamentals "
+    },
+    {
+      "id": "cse-bank-13-fundamentals-fc-04",
+      "front": "RAID 0 vs 1 vs 5?",
+      "back": "0=fast stripe, 1=mirror copy, 5=stripe+parity (survives 1 disk failure)",
+      "mnemonic": "0=0 tol, 1=mirror, 5=parity",
+      "tag": "Computer Fundamentals "
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-bank-13-fundamentals-q0001",
+      "prompt": "You have 4 hard drives of 2 TB each. Calculate the usable storage for: (a) RAID 0, (b) RAID 5, (c) RAID 10.\n[BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q18]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q18",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0002",
+      "prompt": "Distinguish between Preventive and Corrective maintenance with a real-world example for each in a data center environment. A critical system consists of three components (Power Supply, Motherboard, and Storage) connected in series, each with reliability 0.95; what is the total reliability of the system?\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q2]",
+      "totalMarks": 15,
+      "suggestedMinutes": 14,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 5
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 4
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0003",
+      "prompt": "What is the total number of bits in IPv6? What do the following acronyms stand for? DIMM, TDP, SSD & HTTP.\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW10]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW10",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0004",
+      "prompt": "What is the difference between SSD and SATA in terms of: (i) Interface (ii) Speed (iii) Reliability\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW11]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW11",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0005",
+      "prompt": "Classify and discuss common storage devices. What is meant by a solid-state device?\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP1-3c]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP1-3c",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0006",
+      "prompt": "What should be checked before buying servers?\n[Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q13]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0007",
+      "prompt": "During critical banking transactions, which RAID level is best and why?\n[Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q14]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q14",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0008",
+      "prompt": "Differentiate the following terms (specific terms missing in source).\n[Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q2]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0009",
+      "prompt": "To maintain a data center cooling system, a backup generator is needed. Which type of generator do you prefer considering fuel, cost, energy, and budget?\n[Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0010",
+      "prompt": "What are the challenges in optimizing energy efficiency of data centers? Explain!\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-7",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0011",
+      "prompt": "Differentiate between 32-bit and 64-bit microprocessors. Differentiate between Core i3, i5, and i7. Write down the configuration of a latest laptop. Why is SSD better than HDD?\n[Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q1]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0012",
+      "prompt": "Differentiate between Digital Banking System and Traditional Banking System.\n[Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0013",
+      "prompt": "What is digital banking and how does it differ from traditional banking? How can digital banking promote financial inclusion?\n[Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q4]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0014",
+      "prompt": "In banking applications data should not be lost or destroyed. How can disk redundancy and RAID technology help achieve that? What are the different levels of RAID configuration?\n[Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0015",
+      "prompt": "You want to host a new banking solution for your organization in a data center. Describe the most important factors you consider when making a purchasing decision for the data center.\n[Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q9]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0016",
+      "prompt": "What is BIOS?\n[Rajshahi Krishi Unnayan Bank (RAKUB) — Assistant Network Systems Engineer (ANSE) [2 posts] (2023-11-03, BIBM / BSCS / CTI (Bank)) Q1]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Rajshahi Krishi Unnayan Bank (RAKUB) — Assistant Network Systems Engineer (ANSE) [2 posts] (2023-11-03, BIBM / BSCS / CTI (Bank)) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0017",
+      "prompt": "What are the key hardware components that make up a typical server, and how do they contribute to its overall performance and functionality?\n[Rupali Bank — Assistant Network Administrator (ANA) [Job ID: 10166, 5 posts] (2023-11-04, BIBM / BSCS / CTI (Bank)) Q14]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Rupali Bank — Assistant Network Administrator (ANA) [Job ID: 10166, 5 posts] (2023-11-04, BIBM / BSCS / CTI (Bank)) Q14",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0018",
+      "prompt": "Which technology is used in Compact Disk (CD)?\n[BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q2]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0019",
+      "prompt": "RAID-related question (exact prompt not collected in source).\n[Combined 2 Bank (SBL, JBL) — Assistant Database Administrator (ADA) (2022-03-01, BIBM / BSCS / CTI (Bank)) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 2 Bank (SBL, JBL) — Assistant Database Administrator (ADA) (2022-03-01, BIBM / BSCS / CTI (Bank)) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0020",
+      "prompt": "Write the differences between Data and Information.\n[The Security Printing Corporation (Bangladesh) Ltd (SPCBL) — Sub-Assistant Engineer / Sub-Assistant Programmer (2022-01-15, BIBM / BSCS / CTI (Bank)) Q8]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "The Security Printing Corporation (Bangladesh) Ltd (SPCBL) — Sub-Assistant Engineer / Sub-Assistant Programmer (2022-01-15, BIBM / BSCS / CTI (Bank)) Q8",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0021",
+      "prompt": "Write shortcut commands for the given tasks (task list missing in source).\n[The Security Printing Corporation (Bangladesh) Ltd (SPCBL) — Sub-Assistant Maintenance Engineer (2022-01-15, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "The Security Printing Corporation (Bangladesh) Ltd (SPCBL) — Sub-Assistant Maintenance Engineer (2022-01-15, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0022",
+      "prompt": "Identify True or False for 5 given technical statements. [Statements missing in source]\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (26/11/2021, BUET) Q4]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (26/11/2021, BUET) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0023",
+      "prompt": "Write the differences between BIOS and CMOS.\n[Bangladesh Ordnance Factory (BOF) — Assistant Engineer (EEE/ME/CSE) (2021-03-06) Q9]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Ordnance Factory (BOF) — Assistant Engineer (EEE/ME/CSE) (2021-03-06) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0024",
+      "prompt": "Write the differences between System Software and Application Software.\n[Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q1a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q1a",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0025",
+      "prompt": "Write the uses of RAM and ROM in a computer.\n[Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q5",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0026",
+      "prompt": "Write the differences between Impact and Non-Impact Printers.\n[Combined 3 Bank (SBL, JBL, RBL) — Assistant Hardware Engineer (AHE) (2021-12-24, BIBM / BSCS / CTI (Bank)) Q9]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 3 Bank (SBL, JBL, RBL) — Assistant Hardware Engineer (AHE) (2021-12-24, BIBM / BSCS / CTI (Bank)) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0027",
+      "prompt": "What are block and page in an SSD? Draw a simple block and page diagram in an SSD (Solid State Drive).\n[BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q7]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0028",
+      "prompt": "Ergonomics is the study of human-system interaction characteristics. How do you measure the ergonomic quality of a good sitting chair?\n[BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q13]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0029",
+      "prompt": "Due to which characteristic is RAM unsuitable for permanent memory storage?\n[Bangladesh Telecommunication Regulatory Commission (BTRC) — Assistant Director (Technical) (05/04/2019) QMCQ-27]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Telecommunication Regulatory Commission (BTRC) — Assistant Director (Technical) (05/04/2019) QMCQ-27",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0030",
+      "prompt": "On which aspect the analog computers are better than digital? (Speed / Accuracy / Reliability / Automatic)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0031",
+      "prompt": "How many numbers could ENIAC store in its internal memory?\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0032",
+      "prompt": "Which of the following terms is the most closely related to main memory? (Non-volatile / Permanent / Control unit / Temporary)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0033",
+      "prompt": "Which of the following is used for manufacturing chips? (Control bus / Control unit / Parity unit / Semiconductor)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0034",
+      "prompt": "Which unit holds data permanently? (Input / Secondary storage / Output / Primary Memory unit)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0035",
+      "prompt": "Magnetic tape can serve as- (Secondary storage media / Output media / Input media / All of them)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0036",
+      "prompt": "Which technology is used in Compact disks? (Mechanical / Electrical / Electromagnetic / Laser)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0037",
+      "prompt": "Which of the following is a storage device? (Tape / Hard Disk / Floppy Disk / All of them)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0038",
+      "prompt": "Which of the following is a class of computers based on model? (Digital / Hybrid / Analog / AT Computers)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0039",
+      "prompt": "Which of the following produces the best quality graphics reproduction? (Laser printer / Inkjet printer / Plotter / Dot matrix printer)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0040",
+      "prompt": "What does the disk drive of computer do?\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0041",
+      "prompt": "Which of the items below are considered removable storage media?\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0042",
+      "prompt": "Which was the most popular first-generation computer? (IBM 1650 / IBM 360 / IBM 1130 / IBM 650)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0043",
+      "prompt": "What type of device is computer keyboard? (Memory / Output / Storage / Input)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0044",
+      "prompt": "Which of the following is not a form of data? (Numbers and characters / images / sound / None of this)\n[Bangladesh Bank — Assistant Director (IT) (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (IT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0045",
+      "prompt": "Define system software and application software with three examples of each.\n[Bangladesh Bank — Assistant Maintenance Engineer (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0046",
+      "prompt": "Suppose you are entering data into computer but facing some problem with your monitor. You need to buy a new monitor. What factors should you consider in case of monitor?\n[Bangladesh Bank — Assistant Maintenance Engineer (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0047",
+      "prompt": "Distinguish between OMR and MICR.\n[Bangladesh Bank — Assistant Maintenance Engineer (2016)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0048",
+      "prompt": "You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB is needed to store the file?\n[Bangladesh Bank — Assistant Maintenance Engineer (2016)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0049",
+      "prompt": "How does an optical mouse work?\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0050",
+      "prompt": "CPU, _____ are the basic components of a computer system. (Main memory and I/O devices)\n[Bangladesh Bank — Assistant Maintenance Engineer (2013)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2013)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2013
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0051",
+      "prompt": "The resolution of a printer is measured in _____. (Megabits / Dots per inch (DPI) / Inches / GHz)\n[Bangladesh Bank — Assistant Maintenance Engineer (2013)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2013)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2013
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0052",
+      "prompt": "From what location are the 1st computer instructions available on boot up? (ROM BIOS / CPU / boot.ini / CONFIG.SYS)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0053",
+      "prompt": "What is different between AT & ATX power supplies?\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0054",
+      "prompt": "A hard disk is divided into tracks which are further subdivided into _____. (Clusters / Sectors / Vectors / Heads)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0055",
+      "prompt": "CRT monitor produce image by _____. (Laser beam / Electron beam / Light beam / ink jet)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0056",
+      "prompt": "Monitor image is refreshed at least _____. (60 time/sec)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0057",
+      "prompt": "DIP stands for _____. (Dual Inline Package)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`Dual Inline Package`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0058",
+      "prompt": "What type of interface has the fastest data transfer? (Parallel / Serial / SCSI / IDE)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0059",
+      "prompt": "This is the smallest unit of data in a computer _____. (Bit)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`Bit`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0060",
+      "prompt": "Simplifying the PC configuration means _____. (disabling some of driver software)\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`disabling some of driver software`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0061",
+      "prompt": "What are the characteristics and elements of a computer system?\n[Bangladesh Bank — Assistant Maintenance Engineer (2011)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0062",
+      "prompt": "What is entered by the function =today()? (The date value for the day according to system clock)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`The date value for the day according to system clock`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0063",
+      "prompt": "Where can you find the horizontal split bar on MS Word screen?\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0064",
+      "prompt": "What happens when you press Ctrl+X after selecting some cells in Excel?\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0065",
+      "prompt": "You cannot close MS Word application by _____. (From File Menu choose close Sub Menu)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`From File Menu choose close Sub Menu`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0066",
+      "prompt": "What program do you use to create a spreadsheet? (Excel)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`Excel`**\n\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0067",
+      "prompt": "What is term used when you press and hold the left mouse key and move the mouse round the slide? (Dragging)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`Dragging`**\n\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0068",
+      "prompt": "Explain URL, FTP, ASCII & BIOS.\n[[Multi. Ministry-2017]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Multi. Ministry-2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0069",
+      "prompt": "Differentiate between 32-bit & 64-bit Microprocessor with example. What are the differences among Intel's i3, i5 & i7 Processors? Write down the latest specifications of a high-performance Laptop Computer. Why do you prefer SSD instead of HD?\n[[Com.SOIT(-23)] (2023)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Com.SOIT(-23)] (2023)",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0070",
+      "prompt": "Write the full form of: VIRUS, BIOS, DoS attack, OSPF, DVD, WIFI\n[[BCC-project-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[BCC-project-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0071",
+      "prompt": "Difference between ROM and RAM. What are EPROM and EEPROM?\n[[ICT Ministry-2017]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**RAM** = desk workspace (clears when power cuts!). **SSD/HDD** = filing cabinet (permanent!). **SRAM** is super-fast cache memory that never needs refreshing; **DRAM** is cheaper main RAM that refreshes constantly!\n\n### Exam-Ready Answer\n| Type | Volatile? | Refresh? | Typical Use |\n|---|---|---|---|\n| **SRAM** | Yes | **No** (6T cell) | CPU L1/L2/L3 Cache |\n| **DRAM** | Yes | **Yes** (capacitor) | Main system RAM |\n| **ROM / Flash** | **No** | No | BIOS/UEFI **Firmware**, SSD |\n\n- **RAID 0:** Striping (fast, 0 redundancy) • **RAID 1:** Mirroring (50% capacity, safe) • **RAID 5:** Striping + distributed parity (min 3 disks, survives 1 failure).\n\n> [!TIP]\n> **SSD vs HDD:** SSD uses NAND flash (no moving parts, ~10× faster random I/O, shockproof); HDD uses spinning magnetic platters (cheaper per TB).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Accurate volatile/refresh/speed specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Clear comparison table",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Practical hardware example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "SRAM=cache (no refresh) | DRAM=RAM | Firmware=ROM/Flash | RAID 5 needs ≥3 disks.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[ICT Ministry-2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Memory (RAM/ROM/SRAM/DRAM/SSD/RAID)",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0072",
+      "prompt": "Distinguish between OMR and MICR.\n[[BB-AME.-2016]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[BB-AME.-2016]",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0073",
+      "prompt": "Describe about Firewalls, Microcontroller, COCOMO, Query Optimization.\n[[DMTCL-AE(ICT-23)][ICT Ministry-2017]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[DMTCL-AE(ICT-23)][ICT Ministry-2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-13-fundamentals-q0074",
+      "prompt": "Differentiate between system software and application software.\n[[Multi. Ministry-2017]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **System Software** runs the machine itself (Linux, Windows, device drivers).\n- **Application Software** helps *you* work (Excel, Chrome, Photoshop).\n- **Unicode (`UTF-8`)** supports **Bangla + every world language**, unlike 7-bit English-only **ASCII**!\n\n### Exam-Ready Answer\n- **Units:** `1 Byte = 8 bits`, `1 KB = 1024 B (KiB)`, `1 MB = 1024 KB`.\n- **Encoding:** `ASCII` (7-bit = 128 chars) • `Extended ASCII` (8-bit = 256) • **`Unicode / UTF-8`** (universal, Bangla `U+0980–U+09FF`).\n- **Generations:** 1st Vacuum Tube → 2nd Transistor → 3rd IC → 4th Microprocessor (VLSI) → 5th AI/ULSI.\n- **Excel Quick Facts:** Formulas start with `=`; `$A$1` = absolute ref; `VLOOKUP`/`INDEX-MATCH`, `COUNTIF`, `SUM`.\n\n> [!TIP]\n> **UPS vs IPS:** UPS switches in milliseconds with clean sine wave for PCs; IPS handles longer home backups.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear definitions & accurate specs",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Concrete examples per category",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Include comparison/unit facts",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "System SW=OS/drivers | App SW=Excel/Browser | ASCII=7-bit, Unicode=Bangla+global.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Multi. Ministry-2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Hardware, Software Types, Encoding & Office",
+      "year": 2017
+    }
+  ]
+}

@@ -1,0 +1,2917 @@
+{
+  "id": "cse-bank-09-software-eng",
+  "subject": "cse",
+  "partId": "cse-master-bank",
+  "title": "09. Software Engineering, UML & SQA",
+  "subtitle": "46/102 papers • 64 Core + 5 Historical + 17 Supp",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.md (102 Core Exams 2019–2026 + Historical + Supplementary)",
+  "summaryPoints": [
+    "Appears in 46/102 papers (64 Core Qs); jumped from 1–4 Qs/yr (2019–22) to 13–18 Qs/yr (2023–25)!",
+    "Testing & SQA (Black vs White-Box, Unit/Integration/Alpha/Beta): 18/102 papers.",
+    "SDLC (Waterfall/Agile/Scrum/Spiral), SRS, Maintenance & Design Patterns: 17/102 papers.",
+    "UML Diagrams & DFD: 7/102 papers."
+  ],
+  "quickFormulasOrRules": [
+    "McCabe Cyclomatic Complexity: V(G) = E − N + 2  =  P + 1",
+    "Modular Goal: HIGH Cohesion (Functional) + LOW Coupling (Data)",
+    "BVA test cases for n variables = 4n + 1"
+  ],
+  "flashcards": [
+    {
+      "id": "cse-bank-09-software-eng-fc-01",
+      "front": "Verification vs Validation?",
+      "back": "Verification: building product RIGHT (specs). Validation: building RIGHT product (user needs)",
+      "mnemonic": "Process vs Product",
+      "tag": "Software Engineering, "
+    },
+    {
+      "id": "cse-bank-09-software-eng-fc-02",
+      "front": "Stubs vs Drivers?",
+      "back": "Top-Down uses Stubs (dummy children); Bottom-Up uses Drivers (dummy callers)",
+      "mnemonic": "S=down, D=up",
+      "tag": "Software Engineering, "
+    },
+    {
+      "id": "cse-bank-09-software-eng-fc-03",
+      "front": "Scrum 3-3-5 rule?",
+      "back": "3 Roles (PO, SM, Dev), 3 Artifacts (Prod/Sprint Backlog, Inc), 5 Events",
+      "mnemonic": "Sprint 1–4 wks, Daily 15m",
+      "tag": "Software Engineering, "
+    },
+    {
+      "id": "cse-bank-09-software-eng-fc-04",
+      "front": "4 Software Maintenance types?",
+      "back": "Corrective (bugs), Adaptive (env/law), Perfective (~50% features), Preventive (refactor)",
+      "mnemonic": "C-A-P-P",
+      "tag": "Software Engineering, "
+    },
+    {
+      "id": "cse-bank-09-software-eng-fc-05",
+      "front": "GoF 3 categories + top examples?",
+      "back": "Creational (Singleton/Factory), Structural (Adapter/Facade), Behavioral (Observer/Strategy)",
+      "mnemonic": "C-S-B",
+      "tag": "Software Engineering, "
+    },
+    {
+      "id": "cse-bank-09-software-eng-fc-06",
+      "front": "Which symbol is NOT in a DFD?",
+      "back": "Diamond (Decision)! Level-0 Context diagram also omits Data Stores",
+      "mnemonic": "No diamonds in DFD",
+      "tag": "Software Engineering, "
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-bank-09-software-eng-q0001",
+      "prompt": "What is the difference between functional and non-functional requirements? What is requirement validation?\n[BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0002",
+      "prompt": "Critically analyze the limitations of the Waterfall model and explain how Agile methodologies address those limitations.\n[BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q13]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0003",
+      "prompt": "Explain the concept of the Software Development Life Cycle (SDLC) and describe its main phases.\n[BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q2]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0004",
+      "prompt": "What is Version Control (e.g., Git)? Explain the specific difference between 'Committing' code and 'Pushing' code.\n[BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q6]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0005",
+      "prompt": "A bank's ATM network experiences an average of 4 hours of downtime every 30 days. Calculate the System Availability percentage for the month. If the bank processes 500 transactions/hour at an average fee of Taka 0.50/transaction, calculate the total revenue loss during this downtime.\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q3(ii)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q3(ii)",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0006",
+      "prompt": "A third-party cloud service is used for continuous system monitoring through APIs. a. Which software architecture would you recommend for this monitoring system? b. Which design patterns would be appropriate for implementing the system? c. Explain why you selected the proposed architecture and design patterns.\n[Bangladesh Satellite Company PLC — Assistant Engineer (CSE) (21.08.2026, BUET) Q2]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Bangladesh Satellite Company PLC — Assistant Engineer (CSE) (21.08.2026, BUET) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0007",
+      "prompt": "Define software testing levels: Unit, Integration, System, and User Acceptance Testing (UAT). Explain how they complement each other.\n[Sonali Bank PLC — Assistant Database Administrator (2026-01-09, BIBM / BSCS / CTI (Bank)) Q9]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Sonali Bank PLC — Assistant Database Administrator (2026-01-09, BIBM / BSCS / CTI (Bank)) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0008",
+      "prompt": "What is the major drawback of waterfall Model?\n[Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-26]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-26",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0009",
+      "prompt": "Integration testing is the process of testing the _____ between two software units or modules. (Performance / Functionality / Interface / Security)\n[Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-39]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-39",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0010",
+      "prompt": "Which one of the following is NOT desired in a good Software requirement specification document? A. Functional Requirements B. Non-Functional Requirements C. Goals of Implementation D. Algorithm for Software Implementation\n[Bangladesh Chemical Industries Corporation (BCIC) — Assistant Programmer (14/02/2025, BUET) Q3]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Chemical Industries Corporation (BCIC) — Assistant Programmer (14/02/2025, BUET) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0011",
+      "prompt": "What is a Sandbox? Why is it used in software development?\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q8a]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q8a",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0012",
+      "prompt": "What is regression testing? Discuss its importance.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q8b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q8b",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0013",
+      "prompt": "Explain the concepts of Coupling and Cohesion with examples.\n[Bangladesh Satellite Company PLC — Assistant Engineer (CSE) (23.08.2025, BUET) Q3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Satellite Company PLC — Assistant Engineer (CSE) (23.08.2025, BUET) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0014",
+      "prompt": "What are the common stages of a CI/CD pipeline?\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW3",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0015",
+      "prompt": "What is the difference between vertical and horizontal scaling? What is auto scaling and how does it work?\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW5]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QW5",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0016",
+      "prompt": "A banking application requires a 4-digit PIN for login. Explain how you would test this input field to accept only valid 4-digit numbers and reject invalid inputs, mention test cases, and explain why such testing is important for security and reliability.\n[Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q23]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q23",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0017",
+      "prompt": "Write a Code examples of the following terms: i) Feature Entry [Feature Envy] ii) Shotgun Surgery iii) Duplicate Code iv) Dead Code\n[Dhaka Power Distribution Company Limited (DPDC) — AM ICT (Exam Controller) (27/06/2025, BUET) Q12]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Dhaka Power Distribution Company Limited (DPDC) — AM ICT (Exam Controller) (27/06/2025, BUET) Q12",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0018",
+      "prompt": "Differentiate between Black Box Testing and White Box Testing.\n[Islami Bank PLC — SQA, Senior Officer (Network) (14.03.2025, BUET) Q6]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Islami Bank PLC — SQA, Senior Officer (Network) (14.03.2025, BUET) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0019",
+      "prompt": "What is the CI/CD development model? Explain its major stages and benefits.\n[Islami Bank PLC — SQA, Senior Officer (Network) (14.03.2025, BUET) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Islami Bank PLC — SQA, Senior Officer (Network) (14.03.2025, BUET) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0020",
+      "prompt": "A software needs to be developed for an important government sector of Bangladesh. The requirements for this software must be finalized very quickly, possibly within 18 months. It will be reviewed every 6 months, and many important files will be stored in it. In this case, which model is perfect—Agile or Waterfall? Give justification.\n[Jamuna Oil Company Limited — Junior Officer (IT & MIS) (23/05/2025, BUET) Q9]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Jamuna Oil Company Limited — Junior Officer (IT & MIS) (23/05/2025, BUET) Q9",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0021",
+      "prompt": "Draw a UML Class Diagram for a Library Management System.\n[Bakhrabad Gas Distribution Company Limited (BGDCL) — Assistant Manager (CSE) (15/03/2024, BUET) Q6]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Bakhrabad Gas Distribution Company Limited (BGDCL) — Assistant Manager (CSE) (15/03/2024, BUET) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0022",
+      "prompt": "Given 5 software testing scenarios (Unit, Regression, Smoke, Integration, Load testing), write the name of each testing type and state whether it is functional, non-functional, or both.\n[Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q4(b)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q4(b)",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0023",
+      "prompt": "Write the responsibilities of a software engineer in designing software.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q6d]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q6d",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0024",
+      "prompt": "What is software testing? Write the differences between: (i) Black-box testing and White-box testing, (ii) Verification and Validation.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q6e]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q6e",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0025",
+      "prompt": "What are the characteristics of software? Explain Black-box testing and White-box testing.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-5b]",
+      "totalMarks": 6,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-5b",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0026",
+      "prompt": "What is SDLC? List its stages. Which stage ensures user acceptance of the system?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q9d]",
+      "totalMarks": 4,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q9d",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0027",
+      "prompt": "Distinguish between White-Box and Black-Box testing.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7a",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0028",
+      "prompt": "Explain the principles of low coupling and high cohesion in software design.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7b",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0029",
+      "prompt": "Given software project tasks A-H with optimistic/most-likely/pessimistic times and precedence relationships (A:--, B:--, C:A, D:B, E:C, F:D, G:E, H:B,F,G), draw the precedence diagram and find the expected project completion time using the PERT method.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7c]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q7c",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0030",
+      "prompt": "Write down the SDLC steps.\n[Bangladesh Reference Institute for Chemical Measurements (BRICM) — Assistant Maintenance Engineer (AME) (24/02/2024) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Reference Institute for Chemical Measurements (BRICM) — Assistant Maintenance Engineer (AME) (24/02/2024) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0031",
+      "prompt": "Draw a UML Use Case diagram for an online product purchase system: Customer browses catalog, selects items to buy, goes to checkout, fills in shipping information (address, receive time); System presents full pricing information; Customer fills in credit card information; System authorizes purchase, confirms sale, and sends confirmation email.\n[Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q8]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0032",
+      "prompt": "What do you understand about Software Quality Assurance (SQA)? While purchasing a software system for your company, as an SQA team leader what aspects will you look into for quality software?\n[Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q16]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q16",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0033",
+      "prompt": "You are asked to lead a team to develop and deploy an application software system as fast as possible. Between the Waterfall approach and the Incremental approach, which software development approach will you choose? Explain.\n[Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q23]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q23",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0034",
+      "prompt": "Describe a real-life software project that you built: what problems/challenges did you face during development and how did you solve them?\n[Combined 5 Bank (SBL, BKB, KB, ICB) — Assistant Programmer [Job ID: 10198] (2024-02-09, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 5 Bank (SBL, BKB, KB, ICB) — Assistant Programmer [Job ID: 10198] (2024-02-09, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0035",
+      "prompt": "As CEO of a software company needing an ERP software, evaluate three options: (a) Buy at fixed cost 50 lac; (b) Build: 40 lac for easy process (30% probability) or 50 lac for hard process (70% probability); (c) Open Source & Modification: 30 lac for small modifications (20% probability) or 50 lac for large modifications (80% probability). Which option would you choose and why? Explain with calculation.\n[North West Power Generation Company Limited (NWPGCL) — Assistant Manager (ICT) (12/01/2024, BUET) Q4]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "North West Power Generation Company Limited (NWPGCL) — Assistant Manager (ICT) (12/01/2024, BUET) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0036",
+      "prompt": "Draw a UML Class Diagram for an e-commerce website where customers can view different products and pay by either card or cash.\n[Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q4]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0037",
+      "prompt": "Write the differences among Alpha, Beta, and Gamma testing.\n[Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q7(a)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q7(a)",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0038",
+      "prompt": "Find the appropriate pairing of items in the two columns listing various activities encountered in a software life cycle. [Column table missing in source]\n[Titas Gas Transmission and Distribution Company Limited (TGTDCL) — Assistant Engineer (CSE) (24/05/2024, BUET) Q3(b)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Titas Gas Transmission and Distribution Company Limited (TGTDCL) — Assistant Engineer (CSE) (24/05/2024, BUET) Q3(b)",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0039",
+      "prompt": "Write five software testing names performed before/during software development.\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0040",
+      "prompt": "How many steps in waterfall model?\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-3]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-3",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0041",
+      "prompt": "Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities.\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-9]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-9",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0042",
+      "prompt": "Draw a class diagram for a token-ring based local area network (LAN) consisting of nodes (Workstations as originators, Servers and Printers as receivers), Packets (originator, destination, content), and circular node configuration.\n[Bangladesh Bank — Assistant Programmer (03.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-8]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Bangladesh Bank — Assistant Programmer (03.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-8",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0043",
+      "prompt": "[Stem cropped; ends with '...and real-time processing.'] Options: (a) strongly coupled and loosely cohesive (b) loosely coupled and strongly cohesive (c) loosely coupled and loosely cohesive (d) strongly coupled and strongly cohesive\n[Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-1]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-1",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0044",
+      "prompt": "Design pattern for hierarchical structure is _____. (Structure chart / DFD / ERD / UML)\n[Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-11]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-11",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0045",
+      "prompt": "We are going to create a Shape interface and concrete classes implementing the Shape interface. A facade class ShapeMaker is defined as the next step. The ShapeMaker class uses the concrete classes to delegate user calls to these classes. FacadePatternDemo, our demo class, will use the ShapeMaker class to show the results. Which design pattern is being described?\n[Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0046",
+      "prompt": "Project management-related question: What are the approaches to software/IT project management?\n[Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0047",
+      "prompt": "Software scenario-based question (exact scenario not preserved in source).\n[Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q12]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q12",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0048",
+      "prompt": "Draw a UML class diagram representing a book: a book is composed of several parts, which are composed of several chapters, which are composed of sections. A book includes a publisher, publication date, and ISBN; a part includes a title and number; a chapter includes a title, number, and abstract; a section includes a title and number.\n[Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q3]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0049",
+      "prompt": "A software project estimates the unadjusted function points as 180, the value-added factor as 0.87, and the performance factor as 4. Find the required effort.\n[Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q4a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q4a",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0050",
+      "prompt": "Which SDLC model do you prefer between Agile and Waterfall? Explain with an example.\n[Combined Bank — Officer (IT) [Job ID: 10152] (2023-10-14, BIBM / BSCS / CTI (Bank)) Q4]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined Bank — Officer (IT) [Job ID: 10152] (2023-10-14, BIBM / BSCS / CTI (Bank)) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0051",
+      "prompt": "What is MVC? Draw the MVC pattern.\n[West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0052",
+      "prompt": "Write names of a few architectural design patterns of software development.\n[West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q9]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0053",
+      "prompt": "Differentiate between Waterfall model and Spiral model. Which model is preferable in software development and why?\n[Janata Bank Limited (JBL) — Assistant Network Engineer (ANE) (2022-01-24, BIBM / BSCS / CTI (Bank)) Q3]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Janata Bank Limited (JBL) — Assistant Network Engineer (ANE) (2022-01-24, BIBM / BSCS / CTI (Bank)) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0054",
+      "prompt": "What is Black-Box Testing? Is Equivalence Partitioning a type of Black-Box Testing? Why or why not?\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q2]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0055",
+      "prompt": "Which is not part of the Agile framework? [Options omitted in source]\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q13(7)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q13(7)",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0056",
+      "prompt": "Write about Verification and Validation in Software Engineering.\n[Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Ordnance Factory (BOF) — Sub-Assistant Engineer (Computer) (2021-03-20) Q3",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0057",
+      "prompt": "What is SDLC? List the stages involved in the SDLC process. Which stage ensures user acceptance of the system?\n[Bangladesh Telecommunication Regulatory Commission (BTRC) — Deputy Assistant Director (19/02/2021) Q8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Telecommunication Regulatory Commission (BTRC) — Deputy Assistant Director (19/02/2021) Q8",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0058",
+      "prompt": "Testing is an activity performed to verify correct behavior of a program. Describe different types of tests conducted in the implementation stage.\n[BSCS – Combined 2 Bank (Sonali Bank & Janata Bank) — Officer (IT) (2020, BIBM / BSCS / CTI (Bank)) Q5A]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Combined 2 Bank (Sonali Bank & Janata Bank) — Officer (IT) (2020, BIBM / BSCS / CTI (Bank)) Q5A",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0059",
+      "prompt": "Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.\n[BSCS – Combined 2 Bank (Sonali Bank & Janata Bank) — Officer (IT) (2020, BIBM / BSCS / CTI (Bank)) Q5I]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Combined 2 Bank (Sonali Bank & Janata Bank) — Officer (IT) (2020, BIBM / BSCS / CTI (Bank)) Q5I",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0060",
+      "prompt": "Write the different approaches to debugging code.\n[BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q4a]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Combined 3 Banks (Sonali Bank, BDBL) — Senior Officer (IT) (2020-11-03, BIBM / BSCS / CTI (Bank)) Q4a",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0061",
+      "prompt": "Input-output এর জন্য কোন ধরনের টেস্টিং ব্যবহৃত হয়? (What type of testing is used for input-output?).\n[DoICT — Assistant Programmer (2020) (2020) Q10]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "DoICT — Assistant Programmer (2020) (2020) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0062",
+      "prompt": "[Stem cropped between p38 and p39; printed answer lists software test cases for an ATM banking system (PIN checks, network drop, concurrent withdrawals, balance check, logout timeout).]\n[Bangladesh Bank — Assistant Maintenance Engineer (2019, BUET) QWritten-5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2019, BUET) QWritten-5",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0063",
+      "prompt": "What is a Data Flow Diagram (DFD) in database/system design? Show two symbols of a DFD.\n[Bangladesh-China Power Company Limited (BCPCL) — Junior Instructor (27/12/2019, Dhaka Polytechnic) Q8]",
+      "totalMarks": 4,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Bangladesh-China Power Company Limited (BCPCL) — Junior Instructor (27/12/2019, Dhaka Polytechnic) Q8",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0064",
+      "prompt": "Input-output is understood by?\n[DoICT — Assistant Network Engineer (2019) (2019) Q21]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "DoICT — Assistant Network Engineer (2019) (2019) Q21",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0065",
+      "prompt": "Describe different techniques used for risk analysis in software development.\n[Bangladesh Public Service Commission (BPSC) — 38th BCS (ICT Lecturer) (2018)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 38th BCS (ICT Lecturer) (2018)",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2018
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0066",
+      "prompt": "Describe the Agile software development model.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0067",
+      "prompt": "Explain each component of a Unit Testing environment.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0068",
+      "prompt": "What are the reasons for failure of a software project?\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0069",
+      "prompt": "Describe the disadvantages of the prototyping technique.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0070",
+      "prompt": "Suppose we want to develop software for a graphic package and we are given the task to implement circle class. The circle class has to be translatable from its origin. And it should also be able to give perimeter and area of the circle. Identify the data and method requirements for the class and give the data flow of translation method.\n[[Com. Ofc(IT-24)] (2024)]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Diagram / Design",
+      "examSource": "[Com. Ofc(IT-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0071",
+      "prompt": "You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer.\n[[Com. SO(IT-24)] (2024)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Com. SO(IT-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0072",
+      "prompt": "What is software design pattern? Advantage of software design pattern?\n[[MilkVita-23] (2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[MilkVita-23] (2023)",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0073",
+      "prompt": "Explain the software development life cycle (SDLC).\n[[Krishi_Biponon_Ministry -2022]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Krishi_Biponon_Ministry -2022]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0074",
+      "prompt": "What is Alpha & Beta version of software?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0075",
+      "prompt": "What is software requirement specification (SRS)? In which layer SRS is created in software development?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0076",
+      "prompt": "What is unit testing, integration testing, beta testing?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0077",
+      "prompt": "Testing is an activity that is performed to verify correct behavior of a program. Testing should be conducted in all the stages of program development. Describe different types of tests conducted in the implementation stage.\n[[officer(SBL-JBL-IT)-2020]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[officer(SBL-JBL-IT)-2020]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0078",
+      "prompt": "Software Development এর Agile Method সম্পর্কে আলোচনা করুন।\n[[BPSC-(M.o.Commercee)-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[BPSC-(M.o.Commercee)-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0079",
+      "prompt": "Black Box testing এবং White Box testing এর মধ্যে পার্থক্য কি?\n[[BPSC-2021] [Teletalk-CSE-23]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[BPSC-2021] [Teletalk-CSE-23]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0080",
+      "prompt": "SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phase গুলি কি।\n[[BPSC-SAE.-2021]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Diagram / Design",
+      "examSource": "[BPSC-SAE.-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0081",
+      "prompt": "What is SDLC? Write down the step of SDLC.\n[[BTV(AP)-2019]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[BTV(AP)-2019]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0082",
+      "prompt": "What is the SCRUM method in software Development?\n[[Desco-2019]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Desco-2019]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0083",
+      "prompt": "Difference between black box and white box testing.\n[[Pally Sa.-2018]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Pally Sa.-2018]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2018
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0084",
+      "prompt": "What is software testing? Name of some testing tool.\n[[IBBL-2017]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Verification:** *\"Are we building it **right**?\"* **Validation:** *\"Are we building the **right** thing?\"* **Black-Box:** drive the car without opening the hood. **White-Box:** inspect every wire inside!\n\n### Exam-Ready Answer\n| Feature | Black-Box (Behavioral) | White-Box (Structural) |\n|---|---|---|\n| Code Access | **None** | **Full source code** |\n| Techniques | Equivalence Partition, **BVA (`4n+1`)** | Statement, Branch, **Basis Path** |\n\n```flow\nUnit (Stubs/Drivers) -> Integration -> System (E2E) -> Acceptance (Alpha / Beta / UAT)\n```\n\n> [!FORMULA]\n> **McCabe's Cyclomatic Complexity:** `V(G) = E − N + 2` = `P + 1` *(predicates + 1)*. **Top-Down = Stubs** (dummy children); **Bottom-Up = Drivers** (dummy callers).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare Black vs White-Box & levels",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Give concrete test case / V(G) math",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Distinguish Alpha/Beta/Regression/Smoke",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "V=right way, Validation=right product | Stubs=Top-Down, Drivers=Bottom-Up | V(G)=E−N+2.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[IBBL-2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Software Testing, SQA & Cyclomatic Complexity",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0085",
+      "prompt": "Which factors are to be considered as software pricing?\n[[Krishi_Biponon_Ministry 2022]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Waterfall** locks the blueprint before building (best for simple, fixed specs). **Agile/Scrum** builds **one working piece every 2–4 weeks** so the client can test & steer early! **Spiral** adds an explicit **Risk Check** on every loop.\n\n### Exam-Ready Answer\n```flow\nReq Analysis (SRS) -> Design (SDD) -> Coding -> Testing -> Deployment -> Maintenance\n```\n\n| Model | Best When | Risk Focus | Feedback |\n|---|---|---|---|\n| **Waterfall** | Small, fixed, clear requirements | Low | Start & end |\n| **Spiral** | Large, complex, **high-risk** | **Every loop** | Every cycle |\n| **Agile / Scrum** | Changing requirements | Continuous | Every **2–4 wk Sprint** |\n\n> [!TIP]\n> **Scrum 3-3-5:** **3 Roles** (PO, Scrum Master, Dev), **3 Artifacts** (Product Backlog, Sprint Backlog, Increment), **5 Events** (Sprint, Planning, Daily 15m, Review, Retro). **SRS** = IEEE 830 contract (Functional vs Non-Functional).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Outline phases/models clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Recommend model suited to scenario",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention SRS / Scrum specifics",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Waterfall=fixed | Spiral=high risk | Scrum=3 Roles, 3 Artifacts, 5 Events | SRS=IEEE 830.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Krishi_Biponon_Ministry 2022]",
+      "gradeTag": "9th",
+      "conceptTag": "SDLC Models, Agile/Scrum & SRS",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-09-software-eng-q0086",
+      "prompt": "Typical web based log in system এর জন্য sequence diagram আঁকুন।\n[[BPSC-SAE.-2021]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Design Patterns** are **proven blueprints**: *1 global DB instance?* **Singleton**. *Plug UK charger into BD socket?* **Adapter**. *Clean front desk hiding 10 subsystems?* **Facade**!\n\n### Exam-Ready Answer\n| GoF Category | Purpose | Top Patterns |\n|---|---|---|\n| **Creational** | Object creation | **Singleton**, Factory, Builder |\n| **Structural** | Composition | **Adapter**, **Facade**, Decorator, Proxy |\n| **Behavioral** | Messaging/behavior | **Observer**, Strategy, Command |\n\n- **Modular Goal:** **HIGH Cohesion** (*Functional* best, *Coincidental* worst) + **LOW Coupling** (*Data* best, *Content/Global* worst).\n- **UML Class Arrows:** ◆ Filled = **Composition**, ◇ Hollow = **Aggregation**, △ = **Inheritance**. Use Case: `<<include>>` mandatory, `<<extend>>` optional.\n- **DFD:** **NO decision diamonds**; Level-0 Context Diagram omits data stores!\n\n> [!TIP]\n> **MVC:** Model = data/logic • View = UI • Controller = coordinates input between Model & View.",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Draw clean UML/DFD notation or pattern table",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include concrete scenario (login/bank)",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note reuse/coupling benefits",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "High Cohesion + Low Coupling | C=Singleton/Factory, S=Adapter/Facade, B=Observer | No diamonds in DFD.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Diagram / Design",
+      "examSource": "[BPSC-SAE.-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "UML, DFD, Cohesion/Coupling & Patterns",
+      "year": 2021
+    }
+  ]
+}

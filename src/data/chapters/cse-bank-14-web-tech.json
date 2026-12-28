@@ -1,0 +1,1448 @@
+{
+  "id": "cse-bank-14-web-tech",
+  "subject": "cse",
+  "partId": "cse-master-bank",
+  "title": "14. Web Technologies",
+  "subtitle": "17/102 papers • 23 Core + 14 Historical + 5 Supp",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.md (102 Core Exams 2019–2026 + Historical + Supplementary)",
+  "summaryPoints": [
+    "Appears in 17/102 core papers (23 Core Qs) + 14 Historical Qs; popular in DUET, BUET practicals (2025) & Bank web roles.",
+    "Core focus: HTML forms/tables, CSS box model, JS phone validation, GET vs POST, Cookies vs Sessions, REST vs SOAP, MVC."
+  ],
+  "quickFormulasOrRules": [
+    "BD 11-digit mobile regex: ^01[3-9]\\d{8}$",
+    "HTTP Status: 200 OK | 201 Created | 400 Bad Req | 401 Unauth | 403 Forbidden | 404 Not Found | 500 Err"
+  ],
+  "flashcards": [
+    {
+      "id": "cse-bank-14-web-tech-fc-01",
+      "front": "GET vs POST?",
+      "back": "GET: query URL, cached, idempotent, small. POST: body, hidden, supports files, modifies server",
+      "mnemonic": "Fetch vs Submit",
+      "tag": "Web Technologies"
+    },
+    {
+      "id": "cse-bank-14-web-tech-fc-02",
+      "front": "Cookie vs Session?",
+      "back": "Cookie lives on client browser (~4 KB); Session lives on server (browser stores SessionID)",
+      "mnemonic": "Client vs Server",
+      "tag": "Web Technologies"
+    },
+    {
+      "id": "cse-bank-14-web-tech-fc-03",
+      "front": "REST vs SOAP?",
+      "back": "REST: stateless HTTP verbs + JSON (fast/modern). SOAP: strict XML + WS-Security (legacy)",
+      "mnemonic": "JSON vs XML",
+      "tag": "Web Technologies"
+    },
+    {
+      "id": "cse-bank-14-web-tech-fc-04",
+      "front": "401 vs 403 HTTP status?",
+      "back": "401 Unauthorized (not logged in / auth failed); 403 Forbidden (logged in but no permission)",
+      "mnemonic": "Who are you vs Not allowed",
+      "tag": "Web Technologies"
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-bank-14-web-tech-q0001",
+      "prompt": "In web technology, what do HTTP status code categories 2xx, 4xx, and 5xx represent? Give specific examples for each.\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q5(i)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q5(i)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0002",
+      "prompt": "What are HTTP Cookies? How can cookies be a security risk?\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q5(ii)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q5(ii)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0003",
+      "prompt": "Explain the role of CSS Media Queries and the Viewport Meta Tag in creating responsive applications. What is the 'Mobile-First' approach?\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0004",
+      "prompt": "Explain HTTP status codes and their categories (1xx-5xx).\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0005",
+      "prompt": "Which of the following is not a web server? (Apache tomcat / PHP / Jetty / Tornado)\n[Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-14]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-14",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0006",
+      "prompt": "What does HTTP Status Code 500 indicate?\n[Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-23]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QMCQ-23",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0007",
+      "prompt": "Create 3 table in Oracle DB. All data were given. Then you are asked to show a single web page where there will be 3 button: 1. Show student (clicking that will show student list from DB) [Remaining buttons clipped between p04 and p05]\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Programmer (22/02/2025, BUET) QPractical-1]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "core",
+      "questionCategory": "Coding / Output Trace",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Programmer (22/02/2025, BUET) QPractical-1",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0008",
+      "prompt": "Create a webpage and deploy this page into the server and run it with apache server.\n[Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QP3]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BUET",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Coding / Output Trace",
+      "examSource": "Bangladesh University of Engineering and Technology (BUET) — Assistant Hardware Engineer, ICT Cell (12/04/2025, BUET) QP3",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0009",
+      "prompt": "What are SOAP and RESTful APIs in web services? State one main difference between SOAP and REST in terms of how they exchange data.\n[Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q19]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q19",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0010",
+      "prompt": "Write a client program in any language that connects to a database so a client can log in to a page using ID and password.\n[Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q18]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Coding / Output Trace",
+      "examSource": "Combined 3 Bank — Assistant Database Administrator [Job ID: 10200] (2024-02-23, BIBM / BSCS / CTI (Bank)) Q18",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0011",
+      "prompt": "Write the differences between HTTPS and HTTP.\n[Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q3(c)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Power Grid Company of Bangladesh (PGCB) — Assistant Engineer (CSE) (17/05/2024, BUET) Q3(c)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0012",
+      "prompt": "Suppose A and B are two frames in a browser loaded from different origins. Why is it a reasonable security policy to allow A to navigate B to another origin based only on whether the display area of A contains B and A has control over that area?\n[Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q7a]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 5 Bank — IT Officer / Assistant Programmer (Combined 5 Bank) (2023-02-03, BIBM / BSCS / CTI (Bank)) Q7a",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0013",
+      "prompt": "Describe a typical web application deployment architecture, and explain how the components interact with each other during the deployment process.\n[Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q10]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Combined Bank — Senior Officer (AHE/AME) [Job ID: 10165, 5 posts] (2023-11-24, BIBM / BSCS / CTI (Bank)) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0014",
+      "prompt": "What is web caching? Is it available for every user request? Why or why not?\n[Combined 2 Bank (SBL, BDBL) — Senior Officer (IT) (2022-01-31, BIBM / BSCS / CTI (Bank)) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 2 Bank (SBL, BDBL) — Senior Officer (IT) (2022-01-31, BIBM / BSCS / CTI (Bank)) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0015",
+      "prompt": "What is Web caching? Why is caching used?\n[BSCS – Sonali Bank Limited — Officer (IT) (2021-12-11, BIBM / BSCS / CTI (Bank)) Q1]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS – Sonali Bank Limited — Officer (IT) (2021-12-11, BIBM / BSCS / CTI (Bank)) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0016",
+      "prompt": "Write three differences between HTTP POST and GET methods.\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q11]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q11",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0017",
+      "prompt": "Write the difference between == and === in JavaScript.\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q12]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (29/01/2021, BUET) Q12",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0018",
+      "prompt": "Write down the different types of e-commerce.\n[Combined 3 Bank (SBL, JBL, RBL) — Assistant Hardware Engineer (AHE) (2021-12-24, BIBM / BSCS / CTI (Bank)) Q13]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank (SBL, JBL, RBL) — Assistant Hardware Engineer (AHE) (2021-12-24, BIBM / BSCS / CTI (Bank)) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0019",
+      "prompt": "Which type of CSS is better (Inline, Internal, or External CSS)? [Terse prompt in source]\n[Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q1]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0020",
+      "prompt": "Write HTML code to create a table structure.\n[Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q2]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "GENERAL",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "core",
+      "questionCategory": "Coding / Output Trace",
+      "examSource": "Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0021",
+      "prompt": "What do you mean by MVC Pattern? How can it be detected/handled in GET and POST methods?\n[Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Dhaka University of Engineering and Technology (DUET) — Assistant Programmer (2020, DUET) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0022",
+      "prompt": "Discuss the necessity of using application framework in web application development.\n[Bangladesh Bank — Assistant Maintenance Engineer (2019, BUET) QWritten-7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (2019, BUET) QWritten-7",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0023",
+      "prompt": "What is SOAP?\n[Bangladesh Bank — Assistant Programmer (2019, DU) QWritten-8]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2019, DU) QWritten-8",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0024",
+      "prompt": "Write the differences between E-Commerce and M-Commerce.\n[Bangladesh Public Service Commission (BPSC) — 37th BCS (ICT) (2017)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 37th BCS (ICT) (2017)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0025",
+      "prompt": "What are the barriers of E-Commerce?\n[Bangladesh Public Service Commission (BPSC) — 37th BCS (ICT) (2017)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 37th BCS (ICT) (2017)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0026",
+      "prompt": "Which is correct? (<body bgcolor='yello'> HTML attribute syntax)\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`<body bgcolor='yello'> HTML attribute syntax`**\n\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0027",
+      "prompt": "Which is correct to open new window/tab of browser? (<a href=... target=\"_blank\">)\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`<a href=... target=\"_blank\">`**\n\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0028",
+      "prompt": "Which is the correct variable declaration in JavaScript? (array syntax)\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`array syntax`**\n\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0029",
+      "prompt": "Which is correct for concatenation in PHP? [Options cropped at bottom of p17]\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0030",
+      "prompt": "Which is used for adding two or more string in PHP? (+ / * / . (dot) / |)\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0031",
+      "prompt": "What are the minimum HTML Tags used in web pages? How can you write comments in web pages so that browser does not read this?\n[Bangladesh Bank — Assistant Programmer (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0032",
+      "prompt": "What is the correct JavaScript syntax to view \"Hello World\"? (document.write(\"Hello World\"))\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0033",
+      "prompt": "Which of the following function returns the number of characters in a string variable? (strlen($variable))\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0034",
+      "prompt": "One advantage of XML compared to HTML is _____.\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0035",
+      "prompt": "PHP is widely used _____ scripting language that is especially suited for web development and can be embedded into html.\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0036",
+      "prompt": "Inside which HTML element do we put the JavaScript? (<script>)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`<script>`**\n\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0037",
+      "prompt": "Which of the following is not true? (PHP cannot be embedded into html)\n[Bangladesh Bank — Assistant Programmer (2011)]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n> [!TIP]\n> **Direct Answer:** **`PHP cannot be embedded into html`**\n\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "historical",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2011)",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2011
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0038",
+      "prompt": "What is API? Explain with example.\n[[Krishi_Biponon_Ministry 2022]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Krishi_Biponon_Ministry 2022]",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0039",
+      "prompt": "What is the role of HTML & CSS in web page development in any organization? Is it possible to create a webpage using html only?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0040",
+      "prompt": "What is PHP? Explain the need for java script in web development.\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Cookie** = small sticky note saved in *your browser*. **Session** = secure folder kept *on the server* (browser holds only the ID badge!).\n- **REST API** = a waiter delivering light **JSON** orders over HTTP verbs!\n\n### Exam-Ready Answer\n| Feature | `GET` | `POST` |\n|---|---|---|\n| Data Location | URL query (`?id=5`) | **HTTP Request Body** |\n| Cached / Bookmarked? | Yes | No |\n| Idempotent / Safe? | Yes | No (creates/changes data) |\n\n- **REST vs SOAP:** REST = stateless, HTTP verbs (`GET/POST/PUT/DELETE`), **JSON** (modern/fast). SOAP = strict XML + WS-Security (legacy banking).\n- **Status Codes:** `200 OK` • `201 Created` • `400 Bad Req` • **`401 Unauthorized`** (not logged in) • **`403 Forbidden`** (no permission) • `404 Not Found` • `500 Server Error`.\n- **Application Frameworks (Laravel/Django/Spring):** Enforce **MVC**, built-in CSRF/SQLi/auth security, faster maintainable development.\n\n> [!TIP]\n> **AJAX** updates parts of a page asynchronously in the background **without reloading the entire page**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Clear table (GET/POST or REST/SOAP or Cookie/Session)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Include status codes / HTTP verbs",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Explain security/stateless benefit",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "GET=URL fetch, POST=Body submit | Cookie=client, Session=server | 401=auth?, 403=denied.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "HTTP GET/POST, Cookies/Sessions, REST & MVC",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0041",
+      "prompt": "Why is CSS used in a website?\n[[NESCO 2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[NESCO 2021]",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-14-web-tech-q0042",
+      "prompt": "Write a JavaScript code to validate mobile number input, which should be 11 digits, and the number must include + before it.\n[[NESCO 2021]]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "GENERAL",
+      "answerType": "code-sql",
+      "modelAnswer": "### Simple Intuition\n**HTML** = skeleton (tables, forms) • **CSS** = clothes & layout (Box Model) • **JavaScript** = reflexes (checking phone numbers before Submit!).\n\n### Exam-Ready Answer\n```html\n<!-- BD 11-Digit Mobile Validation (Classic Exam Question!) -->\n<form onsubmit=\"return checkPhone()\">\n  <input id=\"phone\" placeholder=\"017XXXXXXXX\" required />\n  <button type=\"submit\">Submit</button>\n</form>\n<script>\nfunction checkPhone() {\n  const val = document.getElementById('phone').value.trim();\n  if (!/^01[3-9]\\d{8}$/.test(val)) {\n    alert('Enter a valid 11-digit BD number (013-019)!');\n    return false;\n  }\n  return true;\n}\n</script>\n```\n**CSS Box Model (Inner → Outer):** `Content → Padding → Border → Margin`.\n\n> [!TRAP]\n> **Always repeat validation on the server** — JS validation improves UX only and is trivially bypassed!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Valid clean HTML/CSS/JS syntax",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Correct regex / table / form logic",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note server-side validation",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "HTML=structure, CSS=Box Model, JS=interactivity | BD phone regex: ^01[3-9]\\d{8}$.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Coding / Output Trace",
+      "examSource": "[NESCO 2021]",
+      "gradeTag": "9th",
+      "conceptTag": "HTML, CSS & JavaScript Validation",
+      "year": 2021
+    }
+  ]
+}

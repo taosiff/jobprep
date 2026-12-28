@@ -1,0 +1,1324 @@
+{
+  "id": "cse-bank-12-discrete-automata",
+  "subject": "cse",
+  "partId": "cse-master-bank",
+  "title": "12. Discrete Math, Automata & Compiler",
+  "subtitle": "19/102 papers • 32 Core + 3 Historical + 3 Supp [SYLLABUS FLAG]",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.md (102 Core Exams 2019–2026 + Historical + Supplementary)",
+  "summaryPoints": [
+    "SYLLABUS FLAG (BUET & BCS CS-971 specialized): 19/102 papers (32 Core Qs).",
+    "Focus on truth tables, contrapositive, permutations/combinations, Regex/DFA, and C lexical token counting."
+  ],
+  "quickFormulasOrRules": [
+    "p → q ≡ ¬p ∨ q ≡ ¬q → ¬p (Contrapositive)",
+    "P(n,r) = n!/(n−r)!  |  C(n,r) = n!/(r!(n−r)!)",
+    "|A ∪ B| = |A| + |B| − |A ∩ B|  |  Pigeonhole: ⌈N/k⌉"
+  ],
+  "flashcards": [
+    {
+      "id": "cse-bank-12-discrete-automata-fc-01",
+      "front": "When is implication p → q FALSE?",
+      "back": "ONLY when p is True and q is False!",
+      "mnemonic": "Promise broken",
+      "tag": "Discrete Math, Automat"
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-fc-02",
+      "front": "Equivalence relation properties?",
+      "back": "Reflexive + Symmetric + Transitive",
+      "mnemonic": "R-S-T",
+      "tag": "Discrete Math, Automat"
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-fc-03",
+      "front": "DFA vs NFA language power?",
+      "back": "Identical — both recognize ONLY Regular Languages",
+      "mnemonic": "Just state representation differs",
+      "tag": "Discrete Math, Automat"
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-fc-04",
+      "front": "Machine for Context-Free Grammar?",
+      "back": "Pushdown Automaton (PDA) — adds 1 stack to finite automaton",
+      "mnemonic": "Regex=FA, CFG=PDA",
+      "tag": "Discrete Math, Automat"
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-fc-05",
+      "front": "How many tokens in `int x = 5;`?",
+      "back": "6 tokens: int, x, =, 5, ; (wait: 5! Never split string literals)",
+      "mnemonic": "Count each lexeme + ;",
+      "tag": "Discrete Math, Automat"
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-bank-12-discrete-automata-q0001",
+      "prompt": "Explain the difference between compiler and interpreter.\n[BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q8]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0002",
+      "prompt": "Using \"CARBON\" word Put vowel in even/odd position. How many ways permutation possible?\n[Bangladesh Chemical Industries Corporation (BCIC) — Assistant Programmer (14/02/2025, BUET) Q14]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Chemical Industries Corporation (BCIC) — Assistant Programmer (14/02/2025, BUET) Q14",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0003",
+      "prompt": "Using the Newton-Raphson method, determine a root of the equation f(x) = cos(x) - x (printed as '(x)=cos xx') starting at x0 = 0.5.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q3b]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q3b",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0004",
+      "prompt": "Prove that a graph G is chordal if and only if every minimal vertex separator of G is a clique.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q6c]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q6c",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0005",
+      "prompt": "Define the complement of a graph. Prove that for any graph of six vertices, either the graph or its complement contains a triangle.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q6d]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q6d",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0006",
+      "prompt": "Define a graph and explain degree, path, cycle, and connectedness in an undirected graph. Differentiate between Eulerian and Hamiltonian graphs with examples.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q7a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q7a",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0007",
+      "prompt": "Explain the difference between Deterministic Finite Automata (DFA) and Non-Deterministic Finite Automata (NFA). Prove that for every NFA there exists an equivalent DFA recognizing the same language.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q7b]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS Written – Information and Communication Technology (Code: 281) (2025, BPSC) Q7b",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0008",
+      "prompt": "Determine whether the given pair of graphs are isomorphic, and justify your answer in one sentence (graph diagrams missing in source).\n[Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q7]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0009",
+      "prompt": "What is a Just-In-Time (JIT) compiler? How does it support machine-independent programming?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q1d]",
+      "totalMarks": 4,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q1d",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0010",
+      "prompt": "Given sets A = {2, 3, 5, 9} and B = {5, 7, 9, 11}, find: (i) A U B, (ii) A intersect B, (iii) A - B.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3a]",
+      "totalMarks": 3,
+      "suggestedMinutes": 3,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3a",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0011",
+      "prompt": "What is interpolation? Why is it required in engineering?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3b]",
+      "totalMarks": 3,
+      "suggestedMinutes": 3,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3b",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0012",
+      "prompt": "What are absolute error and relative error? Describe them with an example.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3c]",
+      "totalMarks": 3,
+      "suggestedMinutes": 3,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3c",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0013",
+      "prompt": "Solve the linear system using the Gauss-Jordan method: 2x1 + 4x2 - 6x3 = -8; x1 + 3x2 + x3 = 10; 2x1 - 4x2 - 2x3 = -12.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3d]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3d",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0014",
+      "prompt": "A bakery produces 10 different types of cookies. In how many ways can you make boxes with 6 different types of cookies?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3e]",
+      "totalMarks": 3,
+      "suggestedMinutes": 3,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q3e",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0015",
+      "prompt": "Compare and contrast lexical analysis, syntax analysis, and semantic analysis.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q5d]",
+      "totalMarks": 4,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q5d",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0016",
+      "prompt": "How many numbers from 1 to 100 are not divisible by 3 or 4?\n[Bangladesh Telecommunications Company Limited (BTCL) — Junior Assistant Manager (Technical) (05/04/2024) Q4a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Telecommunications Company Limited (BTCL) — Junior Assistant Manager (Technical) (05/04/2024) Q4a",
+      "gradeTag": "10th/Jr",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0017",
+      "prompt": "Find the sets X and Y if X ∪ Y = {1, 2, 3, 5, 6, 8, 9, 10}, X ∩ Y = {1, 5}, and Y - X = {2, 6, 9, 10}.\n[Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q2]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0018",
+      "prompt": "If you throw two unbiased six-sided dice together, what is the probability that the sum of the two upward faces will be 7? Explain your answer.\n[Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q5]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Combined 2 Bank — Officer (IT) [Job ID: 10184] (2024-10-04, BIBM / BSCS / CTI (Bank)) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0019",
+      "prompt": "If random variable X assumes values 0, 1, and 2 with probabilities 0.2, 0.4, and 0.4 respectively, what is the expected value of X?\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q9]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0020",
+      "prompt": "Access time of the symbolic table will be logarithmic if it is implemented by- (Linear list / Search tree / Hash table / Self organization list)\n[Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-21]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Unknown (header cropped below 'Bangladesh Bank'; book pp. 25-27 immediately follow BB AME 04.02.2023 BIBM, likely BB Assistant Programmer 03.02.2023 BIBM) (Unknown (adjacent to 04.02.2023), BIBM / BSCS / CTI (Bank)) QMCQ-21",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0021",
+      "prompt": "What is the total number of tokens that will be generated by the lexical analyzer for the C statement given below? You can disregard the spaces. Power = bpdb * (nuclear + coal + hydro)\n[Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q1]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0022",
+      "prompt": "Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s? - (0 + 1)*0011(0 + 1)* + (0 + 1)*1100(0 + 1)* - (0 + 1)*(00(0 + 1)*11 + 11(0 + 1)*00)(0 + 1)* - (0 + 1)*00(0 + 1)* + (0 + 1)*11(0 + 1)* - 00(0 + 1)*11 + 11(0 + 1)*00\n[Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q5]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0023",
+      "prompt": "Suppose we have 6 hospitals and 4 police stations. We need to select 4 stations for uninterrupted power supply. In how many ways can we select them such that at least one hospital is on the uninterrupted power supply list?\n[Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q13]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0024",
+      "prompt": "Two sets are called disjoint if their ..... is an empty set.\n[BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q12]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q12",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0025",
+      "prompt": "A computer program that converts an entire program into machine language is called a/an;.\n[BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q15]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "BPSC Non-Cadre — General Pool, Assistant Programmer (2022) (2022, BPSC) Q15",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0026",
+      "prompt": "Draw a DFA that accepts all strings over {a, b} containing at least two b's.\n[Combined 2 Bank (SBL, BDBL) — Senior Officer (IT) (2022-01-31, BIBM / BSCS / CTI (Bank)) Q14]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Combined 2 Bank (SBL, BDBL) — Senior Officer (IT) (2022-01-31, BIBM / BSCS / CTI (Bank)) Q14",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0027",
+      "prompt": "Construct a Finite Automaton (FA) over {0, 1} that accepts strings with an even number of 1's and an even number of 0's.\n[Janata Bank Limited (JBL) — Assistant Network Engineer (ANE) (2022-01-24, BIBM / BSCS / CTI (Bank)) Q5]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Janata Bank Limited (JBL) — Assistant Network Engineer (ANE) (2022-01-24, BIBM / BSCS / CTI (Bank)) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0028",
+      "prompt": "Write the differences between Compiler and Interpreter.\n[Bangladesh Space Research and Remote Sensing Organization (SPARRSO) — Technical Officer-IT (2021-12-03) Q4]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Space Research and Remote Sensing Organization (SPARRSO) — Technical Officer-IT (2021-12-03) Q4",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0029",
+      "prompt": "Draw a DFA diagram to identify all valid file names, where a file name is a non-empty string starting with an underscore or alphanumeric character only.\n[Janata Bank Limited (JBL) — Assistant System Administrator (ASA) (2021-12-01, BIBM / BSCS / CTI (Bank)) Q12]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Janata Bank Limited (JBL) — Assistant System Administrator (ASA) (2021-12-01, BIBM / BSCS / CTI (Bank)) Q12",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0030",
+      "prompt": "[1]0-bits number taken randomly, find the probability that all the bits are 1.\n[Bangladesh Bank — Assistant Programmer (2019, DU) QWritten-2]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Bank — Assistant Programmer (2019, DU) QWritten-2",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0031",
+      "prompt": "What is First Order logic?\n[Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0032",
+      "prompt": "What is a tautology? Write an example of a contrapositive.\n[West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE) (29/06/2019, KUET) Q1]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE) (29/06/2019, KUET) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0033",
+      "prompt": "How many permutations of the 26 English alphabet letters do not contain the substrings 'car', 'dog', or 'byte'?\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "historical",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0034",
+      "prompt": "Write down the differences between Propositional Logic and Predicate Logic.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "historical",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0035",
+      "prompt": "Explain the functionality of a Pushdown Automaton (PDA).\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0036",
+      "prompt": "Difference between compiler and interpreter? Give example of two?\n[[Competition Commition(P)-2019][Pally Sa.-2018]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Competition Commition(P)-2019][Pally Sa.-2018]",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0037",
+      "prompt": "Find the sets X and Y if X U Y = {1, 2, 3, 5, 6, 8, 9, 10}, X ∩ Y = {1, 5} and Y - X = {2, 6, 9, 10}\n[[Com. Ofc(IT-24)] (2024)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\nA **Compiler** is a factory line: **Lexical** chops text into *words (tokens)* → **Syntax** checks *grammar* → **Semantic** checks *meaning* → **Optimizer** speeds it up → **Code Gen** emits machine instructions!\n\n### Exam-Ready Answer\n```flow\nSource -> Lexical (Tokens) -> Syntax (Parse Tree) -> Semantic (Types) -> IR Gen -> Optimizer -> Target Code\n```\n\n| Chomsky Type | Language | Machine |\n|---|---|---|\n| Type 3 | **Regular** (Regex) | **DFA / NFA** (equal power!) |\n| Type 2 | **Context-Free** (CFG) | **PDA** (1 stack) |\n| Type 1 | Context-Sensitive | LBA |\n| Type 0 | Recursively Enumerable | **Turing Machine** |\n\n> [!TRAP]\n> **Lexical Token Counting:** Count every keyword, identifier, operator, literal & `; , ( ) { }`. A quoted string `\"hello world\"` = **1 SINGLE token**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct phases / Chomsky level",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Exact state diagram or token list",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Note edge cases cleanly",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Lex→Syntax→Semantic→IR→Opt→CodeGen | DFA≡NFA (Regular), PDA=CFG | Quoted string = 1 token.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "[Com. Ofc(IT-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "Automata (DFA/NFA/Regex) & Compiler Phases",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-12-discrete-automata-q0038",
+      "prompt": "দেখাও যে (p ∧ q) -> (p ∨ q) is a tautology.\n[[BPSC-SAE.-২০২১] (2021)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n`p → q` (*\"If it rains, road is wet\"*) is **ONLY FALSE** when **it rains (`T`) yet the road is dry (`F`)**! Its **Contrapositive** (`¬q → ¬p`: *\"Not wet → didn't rain\"*) is always 100% identical!\n\n### Exam-Ready Answer\n| Statement | Formula | Equiv. to `p → q`? |\n|---|---|---|\n| **Contrapositive** | `¬q → ¬p` | **YES** |\n| Converse / Inverse | `q → p` / `¬p → ¬q` | NO (equiv. to each other) |\n\n> [!FORMULA]\n> `P(n,r) = n!/(n−r)!` | `C(n,r) = n!/(r!(n−r)!)` | `|A∪B| = |A|+|B|−|A∩B|` | **Equivalence Relation:** Reflexive + Symmetric + Transitive. ",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Correct logical/set/counting formula",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Accurate truth table or proof",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Clear final conclusion",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "p→q ≡ ¬q→¬p (only F on T→F) | Equiv = R + S + T.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "[BPSC-SAE.-২০২১] (2021)",
+      "gradeTag": "9th",
+      "conceptTag": "Logic, Proofs, Sets & Combinatorics",
+      "year": 2021
+    }
+  ]
+}

@@ -49,6 +49,12 @@ export interface WrittenQuestion {
   modelAnswer: string;
   rubric: WrittenRubricPoint[];
   keyTakeaway?: string;
+  corpusTier?: 'core' | 'historical' | 'supplementary';
+  questionCategory?: string;
+  examSource?: string;
+  year?: number;
+  gradeTag?: string;
+  conceptTag?: string;
 }
 
 export interface StudyChapter {

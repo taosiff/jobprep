@@ -35,7 +35,7 @@ export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss(), serveLocalResourcePlugin()],
   build: {
-    chunkSizeWarningLimit: 1500,
+    chunkSizeWarningLimit: 4500,
     rollupOptions: {
       output: {
         manualChunks(id) {
@@ -46,6 +46,7 @@ export default defineConfig({
           if (id.includes('src/data/chapters/english-')) return 'data-eng-other';
           if (id.includes('src/data/chapters/bangla-')) return 'data-bangla';
           if (id.includes('src/data/chapters/math-')) return 'data-math';
+          if (id.includes('src/data/chapters/cse-bank-')) return 'data-cse-bank';
           if (id.includes('src/data/chapters/cse-')) return 'data-cse';
         },
       },

@@ -1,0 +1,2578 @@
+{
+  "id": "cse-bank-10-ai-ml-emerging",
+  "subject": "cse",
+  "partId": "cse-master-bank",
+  "title": "10. AI, Machine Learning & Emerging Tech",
+  "subtitle": "29/102 papers • 60 Core + 3 Historical + 13 Supp [SYLLABUS FLAG]",
+  "examTakers": [
+    "BUET",
+    "BIBM",
+    "BPSC",
+    "GENERAL"
+  ],
+  "targetOrgs": [
+    "bangladesh-bank-it",
+    "petrobangla-cse",
+    "power-sector-cse",
+    "bpsc-9th-it"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.md (102 Core Exams 2019–2026 + Historical + Supplementary)",
+  "summaryPoints": [
+    "SYLLABUS FLAG (Emerging): 29/102 papers (60 Core Qs) — surged dramatically in 2023–2026!",
+    "Every single paper mentioning it in the core corpus is a Grade-9 exam (29/29 Grade-9).",
+    "High-yield topics: Supervised/Unsupervised/RL, Overfitting, IaaS/PaaS/SaaS, Edge, Big Data 5Vs, Blockchain, IR 4.0."
+  ],
+  "quickFormulasOrRules": [
+    "Precision = TP / (TP + FP)  |  Recall = TP / (TP + FN)  |  F1 = 2PR / (P + R)",
+    "Big Data 5 Vs: Volume, Velocity, Variety, Veracity, Value"
+  ],
+  "flashcards": [
+    {
+      "id": "cse-bank-10-ai-ml-emerging-fc-01",
+      "front": "Supervised vs Unsupervised ML?",
+      "back": "Supervised uses labeled data (SVM, Tree, Reg); Unsupervised finds patterns without labels (K-Means, PCA)",
+      "mnemonic": "Answer key vs no key",
+      "tag": "AI, Machine Learning &"
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-fc-02",
+      "front": "What is Overfitting & 3 fixes?",
+      "back": "High variance (memorizes noise, low test acc). Fix: more data, L1/L2 reg, Dropout, pruning",
+      "mnemonic": "Aces mock, fails real",
+      "tag": "AI, Machine Learning &"
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-fc-03",
+      "front": "IaaS vs PaaS vs SaaS?",
+      "back": "IaaS: rent VM (EC2) | PaaS: deploy code (App Engine) | SaaS: ready app (Gmail)",
+      "mnemonic": "Pizza analogy",
+      "tag": "AI, Machine Learning &"
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-fc-04",
+      "front": "Edge vs Cloud Computing?",
+      "back": "Edge processes near IoT sensor for ultra-low latency; Cloud uses centralized data centers",
+      "mnemonic": "Local vs remote",
+      "tag": "AI, Machine Learning &"
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-fc-05",
+      "front": "Blockchain core guarantee?",
+      "back": "Immutable, transparent, decentralized hash-chained ledger verified by consensus",
+      "mnemonic": "Tamper-evident chain",
+      "tag": "AI, Machine Learning &"
+    }
+  ],
+  "mcqs": [],
+  "written": [
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0001",
+      "prompt": "What is cloud computing? Mention its service models.\n[BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q9]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "BSCS (Sonali Bank PLC) — Assistant Programmer / Officer (IT) (2026-01-03, BIBM / BSCS / CTI (Bank)) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0002",
+      "prompt": "Construct a logical argument explaining why a heuristic search (like A* search) might be faster than a blind search (like BFS), even if it does not guarantee the absolute optimal path in all cases.\n[BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q13]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0003",
+      "prompt": "Compare and contrast the three fundamental paradigms of Machine Learning: Supervised Learning, Unsupervised Learning, and Reinforcement Learning.\n[BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q15]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "BSCS – Various Bank — Assistant Programmer (2026-01-17, BIBM / BSCS / CTI (Bank)) Q15",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0004",
+      "prompt": "List 5 key enabling technologies of Cloud Computing.\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0005",
+      "prompt": "Design a big data analytics pipeline for an e-commerce company requiring real-time log ingestion, petabyte-scale storage, batch/stream processing, near real-time recommendations, and ML at scale. From the Hadoop ecosystem list (MapReduce, HDFS, YARN, HBase, ZooKeeper, Pig, Hive, Mahout, Chukwa, Cassandra, Avro, Oozie, Flume, Sqoop), identify 5 components and justify the role of each.\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q8-9]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q8-9",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0006",
+      "prompt": "'Data is the new compute in today's AI era.' Critically analyze this statement in the context of modern AI applications.\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q16]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Engineer (IT) / Assistant Maintenance Engineer (24/01/2026, BIBM / BSCS / CTI (Bank)) Q16",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0007",
+      "prompt": "Identify 5 components of the Hadoop/MapReduce ecosystem suitable for processing massive server logs for real-time fraud detection and ML predictive maintenance, and justify their roles. [Memory-recalled repeat of previous BSCS exam]\n[Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank (Banker's Selection Committee Secretariat - BSCS) — Assistant Maintenance Engineer / Assistant Engineer (IT) (08/05/2026, BIBM / BSCS / CTI (Bank)) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0008",
+      "prompt": "Find the gradient of the sigmoid function f(x) = 1 / (1 + e^(-x)) at x = 0.2.\n[Bangladesh Telecommunications Company Limited (BTCL) — Assistant Manager (EEE / CSE / ICT) (18/12/2026) Q13]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Telecommunications Company Limited (BTCL) — Assistant Manager (EEE / CSE / ICT) (18/12/2026) Q13",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2026
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0009",
+      "prompt": "[English section, 6 marks] Write short note on: \"The role of AI and machine language mitigate challenges of cyber attack on banking system\" 100 to 150 Words.\n[Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QWritten-10c]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Director (ICT) (07.02.2025, DU) QWritten-10c",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0010",
+      "prompt": "Discuss the differences between Supervised Learning and Unsupervised Learning with examples.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9a",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0011",
+      "prompt": "How do neural networks in computer vision separate necessary features from unnecessary features?\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0012",
+      "prompt": "What is Explainable AI (XAI)? How does it work? Explain with an example.\n[Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9c]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 47th BCS – Computer Science (Code: 971) (2025, BPSC) Q9c",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0013",
+      "prompt": "Explain Reinforcement Learning (RL), Deep Learning (DL), and Federated Learning (FL) in Machine Learning, describing how each differs in learning mechanism, data usage, and real-world applications.\n[Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q20]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q20",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0014",
+      "prompt": "A government agency is developing an AI-based citizen service chatbot to generate responses, summarize documents, and provide policy info. Explain how Generative AI powers such a system and how Explainable AI (XAI) ensures transparency, reliability, and accountability.\n[Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q21]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined Bank — Officer (IT) (2025-10-17, BIBM / BSCS / CTI (Bank)) Q21",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0015",
+      "prompt": "Given a dataset of customer (age, name, purchase history). If they bought a product it shows (YES/No). Which type of Machine Learning Algorithm can be used to predict to by next buy. Which machine learning model can be used to this case and how it works.?\n[Dhaka Power Distribution Company Limited (DPDC) — AM ICT (Exam Controller) (27/06/2025, BUET) Q2]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Dhaka Power Distribution Company Limited (DPDC) — AM ICT (Exam Controller) (27/06/2025, BUET) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2025
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0016",
+      "prompt": "What is the use of mmWaves in IoT?\n[Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q5(c)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q5(c)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0017",
+      "prompt": "What is the need for an Edge Server?\n[Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q5(d)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Oil, Gas and Mineral Corporation (Petrobangla) — Assistant Manager (CSE/IT/ICT) (31/05/2024) Q5(d)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0018",
+      "prompt": "How many types of AI agents are there? Name them and write their functions.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8a]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8a",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0019",
+      "prompt": "Explain Adversarial Search in AI with an example.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0020",
+      "prompt": "What is overfitting in machine learning? How can we avoid overfitting?\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8c]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8c",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0021",
+      "prompt": "Define supervised learning, unsupervised learning, and reinforcement learning, and state their purposes.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8d]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS General Education (Lecturer - ICT) – Computer Science (Code: 971) (2024-01-31, BPSC) Q8d",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0022",
+      "prompt": "What is the Minimax algorithm (printed as 'Maximum algorithm')? Describe Terminal and Utility in game playing. What are the disadvantages of the Minimax algorithm?\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-2a]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-2a",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0023",
+      "prompt": "Write the differences between blind search and intelligent search. What is a heuristic function?\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-2b]",
+      "totalMarks": 6,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-2b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0024",
+      "prompt": "Explain the different domains of Artificial Intelligence.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3a]",
+      "totalMarks": 7,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3a",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0025",
+      "prompt": "What is meant by the Turing Test in AI? How is Artificial Intelligence related to Machine Learning?\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3b]",
+      "totalMarks": 7,
+      "suggestedMinutes": 6,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0026",
+      "prompt": "Define: (i) Cloud Computing, (ii) Freelancing, (iii) System Life Cycle.\n[Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3c]",
+      "totalMarks": 6,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 45th BCS – Information and Communication Technology (Code: 281) (2024, BPSC) QP2-3c",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0027",
+      "prompt": "What is an Artificial Neural Network (ANN)? Differentiate between deep learning and traditional machine learning techniques.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q10a]",
+      "totalMarks": 6,
+      "suggestedMinutes": 5,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q10a",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0028",
+      "prompt": "Why does a heuristic function always produce a non-negative/positive value? Explain how Best-First Search finds the path from start node A to destination node I in the given tree with heuristic values h(n) (tree and heuristic table missing in source).\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q10c]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 4
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Computer Science (Code: 971) (2024, BPSC) Q10c",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0029",
+      "prompt": "What is an expert system? Explain its components.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q9b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q9b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0030",
+      "prompt": "Differentiate between supervised and unsupervised learning.\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10a]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10a",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0031",
+      "prompt": "Present the KNN algorithm. What is the significance of the value of K in the KNN algorithm?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10b]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10b",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0032",
+      "prompt": "What are the limitations of k-means clustering? How can you minimize these limitations?\n[Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10c]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 46th BCS Written – Information and Communication Technology (Code: 281) (2024, BPSC) Q10c",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0033",
+      "prompt": "Given some features of diabetic dataset. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence.\n[Bangladesh Submarine Cables PLC (BSCPLC) (13 December, 2024, BUET) Q7]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Submarine Cables PLC (BSCPLC) (13 December, 2024, BUET) Q7",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0034",
+      "prompt": "Find Mean, median, mode value from the below data set: 24, 24, 23, 25, 28, 30, 22, 12\n[Bangladesh Submarine Cables PLC (BSCPLC) (13 December, 2024, BUET) Q8]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Submarine Cables PLC (BSCPLC) (13 December, 2024, BUET) Q8",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0035",
+      "prompt": "Describe the transformative power of ICT with ten innovations for online banking systems.\n[Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0036",
+      "prompt": "Your bank wants to migrate its entire data center into the cloud. Sketch your strategy and implementation plan for this migration.\n[Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q9]",
+      "totalMarks": 10,
+      "suggestedMinutes": 9,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 3
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Diagram / Design",
+      "examSource": "Combined 3 Bank — Assistant Maintenance Engineer / Assistant Engineer IT [Job ID: 10199] (2024-02-24, BIBM / BSCS / CTI (Bank)) Q9",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0037",
+      "prompt": "What is Machine Learning? Differentiate between Supervised, Unsupervised, and Reinforcement Learning.\n[Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q24]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "Combined 3 Bank — Senior Officer (IT) [Job ID: 10185] (2024-05-17, BIBM / BSCS / CTI (Bank)) Q24",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0038",
+      "prompt": "Given a Decision Tree for playing football under different weather conditions (cloudy, sunny, rainy, etc.), determine whether to play football under a specified condition. [Decision tree diagram missing in source]\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q10]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (28/07/2023, BUET) Q10",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0039",
+      "prompt": "Which one of the following is related to the services provided by cloud? (Sourcing / Ownership / Reliability / PaaS)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-2]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-2",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0040",
+      "prompt": "What is the use of data cleaning? (Remove noisy data / Transformations to correct wrong data / Correct inconsistencies / All of the above)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-8]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-8",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0041",
+      "prompt": "Which of the following is an essential process in which the intelligent methods are applied to extract data patterns? (Warehousing / Data Mining / Text Mining / Data Selection)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-13]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-13",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0042",
+      "prompt": "What type of computing technology refers to services and applications that typically run on a distributed network through virtualized resources? (Distributed / Cloud / Soft / Parallel Computing)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-15]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-15",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0043",
+      "prompt": "Cloud Computing architecture is a combination of _____.\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-16]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-16",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0044",
+      "prompt": "Service that generally focuses on the hardware following which one of the following services models? (IaaS / PaaS / SaaS / Both A and B)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-17]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-17",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0045",
+      "prompt": "Which one of the following cloud concepts is related to sharing and pooling the resources? (Virtualization / Polymorphism / Abstraction / None)\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-20]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QMCQ-20",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0046",
+      "prompt": "Explain IaaS, PaaS, and SaaS with respect to cloud computing.\n[Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Bank — Assistant Maintenance Engineer (04.02.2023, BIBM / BSCS / CTI (Bank)) QWritten-5",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0047",
+      "prompt": "An artificial intelligence agent is an entity that continuously perceives its environment and acts upon it.\n[Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Power Development Board (BPDB) — Assistant Engineer (CSE) (24.02.2023, BUET) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0048",
+      "prompt": "What is blockchain? How does it work? What are the benefits and usages of blockchain?\n[Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Combined 4 Bank — Senior Officer (IT) [Job ID: 10149, 222 posts] (2023-10-13, BIBM / BSCS / CTI (Bank)) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0049",
+      "prompt": "Describe SaaS, PaaS, and IaaS.\n[Dhaka Mass Transit Company Limited (DMTCL) — Assistant Engineer (ICT) (2023-01-27, MIST) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Dhaka Mass Transit Company Limited (DMTCL) — Assistant Engineer (ICT) (2023-01-27, MIST) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0050",
+      "prompt": "Write down about Blockchain.\n[West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q14]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "West Zone Power Distribution Company Limited (WZPDCL) — Assistant Engineer (CSE/CS/ECE/ETE) (27/05/2023, KUET) Q14",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0051",
+      "prompt": "What is Artificial Intelligence?\n[BPSC Non-Cadre — General Pool, Assistant Maintenance Engineer (2022) (2022, BPSC) Q1]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "BPSC Non-Cadre — General Pool, Assistant Maintenance Engineer (2022) (2022, BPSC) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0052",
+      "prompt": "Which of the following is not in connection with blockchain technology?\n[BPSC Non-Cadre — General Pool, Assistant Maintenance Engineer (2022) (2022, BPSC) Q11]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "BPSC Non-Cadre — General Pool, Assistant Maintenance Engineer (2022) (2022, BPSC) Q11",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2022
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0053",
+      "prompt": "Categorize the given ML algorithms/tasks (Support Vector Machine, Linear Regression, Clustering, Dimensionality Reduction, Classification) into Supervised Learning and Unsupervised Learning.\n[Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (26/11/2021, BUET) Q3]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Atomic Energy Regulatory Authority (BAERA) — Engineer (CSE) (26/11/2021, BUET) Q3",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0054",
+      "prompt": "Write the three basic service models/functions of cloud services.\n[Bangladesh Ordnance Factory (BOF) — Assistant Engineer (EEE/ME/CSE) (2021-03-06) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Ordnance Factory (BOF) — Assistant Engineer (EEE/ME/CSE) (2021-03-06) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0055",
+      "prompt": "Hill Climbing Search এর প্রধান সমস্যা কোনটি? (What is the main problem of Hill Climbing Search?).\n[DoICT — Assistant Programmer (2020) (2020) Q1]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "DoICT — Assistant Programmer (2020) (2020) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0056",
+      "prompt": "Write five name of supervised machine learning algorithm.\n[Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q2]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0057",
+      "prompt": "What is A * algorithm?\n[Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q5]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q5",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0058",
+      "prompt": "What is Blockchain process?\n[Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q6]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BUET",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Hi-Tech Park Authority (BHTPA) — Assistant Programmer (01.10.2019, BUET) Q6",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0059",
+      "prompt": "What is the environment of Chess Game?\n[DoICT — Assistant Network Engineer (2019) (2019) Q1]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "DoICT — Assistant Network Engineer (2019) (2019) Q1",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0060",
+      "prompt": "Which is a genetic algorithm operator?\n[DoICT — Assistant Network Engineer (2019) (2019) Q2]",
+      "totalMarks": 2,
+      "suggestedMinutes": 2,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 1
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 1
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "core",
+      "questionCategory": "MCQ",
+      "examSource": "DoICT — Assistant Network Engineer (2019) (2019) Q2",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0061",
+      "prompt": "Full joint probability distribution question for the Toothache, Cavity, and Catch world (probability table and sub-questions missing in source).\n[Bangladesh Public Service Commission (BPSC) — 38th BCS (ICT Lecturer) (2018)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "historical",
+      "questionCategory": "Problem Solving / Math",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 38th BCS (ICT Lecturer) (2018)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2018
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0062",
+      "prompt": "Explain the Naive Bayesian Model with an example.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0063",
+      "prompt": "Describe the procedure of a Genetic Algorithm.\n[Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BPSC",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "historical",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "Bangladesh Public Service Commission (BPSC) — 36th BCS (ICT) (2016)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2016
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0064",
+      "prompt": "What do you understand by cloud computing?\n[[Uttara Bank(AP)-2019]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Uttara Bank(AP)-2019]",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0065",
+      "prompt": "What are the benefits of using cloud computing?\n[[Uttara Bank(AP)-2019]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Uttara Bank(AP)-2019]",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2019
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0066",
+      "prompt": "What is SaaS and multi-tenant architecture? How are they related? What are the advantages and disadvantages of multi-tenancy? For a multi-vendor e-commerce application, you can choose a database architecture where you can put all the vendors in a single database or each vendor in a separate database. Which architecture will you follow and why?\n[[Com. SO(IT-24)] (2024)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Com. SO(IT-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0067",
+      "prompt": "What is cloud computing? Describe between IaaS, PaaS & SaaS. Mention five advantages & threats of cloud computing.\n[[Combined 3 bank (AP)-2018]]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "BIBM",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Combined 3 bank (AP)-2018]",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2018
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0068",
+      "prompt": "What is cloud computing? How does it works?\n[[Engineering college lecturer -2017]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Engineering college lecturer -2017]",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2017
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0069",
+      "prompt": "What is the need of edge server?\n[[PetroBangla (AE-24)] (2024)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[PetroBangla (AE-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0070",
+      "prompt": "What is machine learning? Difference between supervised vs unsupervised vs reinforce.\n[[Com. SO(IT-24)] (2024)]",
+      "totalMarks": 8,
+      "suggestedMinutes": 7,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 2
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Comparison / Difference",
+      "examSource": "[Com. SO(IT-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0071",
+      "prompt": "What is IR 4.0? what is the main elements of IR 4.0?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0072",
+      "prompt": "What is big data? The characteristics of Big data?\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0073",
+      "prompt": "Write down services of Cloud computing.\n[[AP ICT ministry-2021]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Pizza Analogy:** **IaaS** = rent a kitchen + oven • **PaaS** = dough ready, just add sauce (your code!) • **SaaS** = pizza delivered hot, just eat (Gmail)! **Edge Computing** puts the mini-oven right next to the IoT sensor for zero wait!\n\n### Exam-Ready Answer\n| Model | Provider Manages | You Manage | Examples |\n|---|---|---|---|\n| **IaaS** | Hardware, Network, Hypervisor | OS, Runtime, Code, Data | AWS EC2, Azure VMs |\n| **PaaS** | Above + OS, Runtime | **Code & Data** | App Engine, Heroku |\n| **SaaS** | **Everything** | Settings / Usage | Gmail, Microsoft 365 |\n\n- **Edge vs Cloud:** Cloud = centralized massive compute, higher latency. **Edge** = local processing near sensor, ultra-low latency (smart grids, self-driving cars).\n\n> [!TIP]\n> Mention **Deployment Models** too: **Public, Private, Hybrid, Community**!",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Compare IaaS/PaaS/SaaS clearly",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Contrast Cloud vs Edge with example",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Mention deployment models or security",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "IaaS=VMs, PaaS=deploy code, SaaS=ready app | Edge = low-latency processing near IoT device.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[AP ICT ministry-2021]",
+      "gradeTag": "9th",
+      "conceptTag": "Cloud (IaaS/PaaS/SaaS) & Edge Computing",
+      "year": 2021
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0074",
+      "prompt": "RFID has applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief.\n[[officer (SBL-JBL-IT) 2020]]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[officer (SBL-JBL-IT) 2020]",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2020
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0075",
+      "prompt": "What is Blockchain? How does Blockchain Work? Mention top 5 benefits of blockchain technology in business. What is the key difference between Traditional (Online) banking and Digital banking?\n[[Com.SOIT(-23)] (2023)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n**Blockchain** is a **public glass notebook** glued page-to-page by math hashes — nobody can rip out or rewrite page 3 without breaking every page after it!\n\n### Exam-Ready Answer\n- **Big Data 5 Vs:** **V**olume, **V**elocity, **V**ariety, **V**eracity, **V**alue *(Hadoop HDFS + MapReduce / Spark)*.\n- **Blockchain:** Decentralized, **immutable**, transparent hash-chained ledger validated via consensus (**PoW / PoS**).\n- **IR 4.0 Pillars:** AI/ML, IoT, Cloud/Edge, Big Data, Robotics, Blockchain, Cyber-Physical Systems.\n\n> [!TIP]\n> Pair with a **Bangladesh use case**: smart prepaid meters (IoT/Edge), land registry verification (Blockchain), digital census analytics (Big Data).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Define core properties accurately (5Vs / immutability)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Explain workflow/consensus briefly",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Cite concrete BD/global application",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Big Data=5Vs | Blockchain=immutable hash-chained ledger | IR 4.0 = AI+IoT+Cloud+Robotics+Blockchain.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Com.SOIT(-23)] (2023)",
+      "gradeTag": "9th",
+      "conceptTag": "Big Data, Blockchain, IoT & IR 4.0",
+      "year": 2023
+    },
+    {
+      "id": "cse-bank-10-ai-ml-emerging-q0076",
+      "prompt": "Given some features of diabetic patient dataset. From this it can be predict whether this patient is diabetic or not. Is this supervised learning or unsupervised learning problem. Explain in one sentence.\n[[Bangladesh Submarine Cables(AE-24)] (2024)]",
+      "totalMarks": 5,
+      "suggestedMinutes": 4,
+      "examTaker": "GENERAL",
+      "answerType": "descriptive",
+      "modelAnswer": "### Simple Intuition\n- **Supervised:** Learning with an **answer key** (labeled spam vs ham emails).\n- **Unsupervised:** Sorting unmarked coins into piles by size (**no labels**!).\n- **Reinforcement:** Training a puppy with **rewards & penalties**!\n\n### Exam-Ready Answer\n| Paradigm | Data | Task | Key Algorithms |\n|---|---|---|---|\n| **Supervised** | Labeled `(X, y)` | Classification & Regression | Linear/Logistic Reg, **SVM**, Decision Tree, Random Forest, KNN, Naive Bayes |\n| **Unsupervised** | Unlabeled `X` | Clustering / Dim. Reduction | **K-Means**, Hierarchical, **PCA**, Apriori |\n| **Reinforcement** | States + Rewards | Optimal policy | Q-Learning, DQN, PPO |\n\n> [!TIP]\n> **AI ⊃ ML ⊃ Deep Learning!** Deep Learning uses multi-layer neural networks (**CNN** for images, **RNN/Transformers** for text/sequences).",
+      "rubric": [
+        {
+          "id": "r1",
+          "criterion": "Distinguish all 3 ML paradigms",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "criterion": "Cite 3–5 accurate algorithms",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "criterion": "Give real-world example",
+          "marks": 1
+        }
+      ],
+      "keyTakeaway": "Supervised=labeled, Unsupervised=unlabeled, RL=rewards | AI ⊃ ML ⊃ Deep Learning.",
+      "corpusTier": "supplementary",
+      "questionCategory": "Short Conceptual / Theory",
+      "examSource": "[Bangladesh Submarine Cables(AE-24)] (2024)",
+      "gradeTag": "9th",
+      "conceptTag": "AI, Machine Learning & Algorithms",
+      "year": 2024
+    }
+  ]
+}

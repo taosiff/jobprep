@@ -29,6 +29,7 @@ const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.
 const SC_502 = 'resource/iba based/ENGLISH/Sentence_Completion_Questions.pdf';
 const WS_SET1 = 'resource/iba based/vocab/Word_Smart_1_Set01_Words_01_10.pdf';
 const WS_BOOK = 'resource/iba based/ENGLISH/Word_Smart_1_COMPLETE_16_Parts_Master_Book.pdf';
+const CSE_MASTER_PDF = 'resource/CSE prev questions/BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.pdf';
 
 export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   english: [
@@ -602,6 +603,111 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   ],
   cse: [
     {
+      id: 'cse-master-bank',
+      label: '9th-Grade CSE Master Bank (102 Exams)',
+      description: 'Complete 2019–2026 Exam Analysis, 33 Predicted Questions, 24-Step Roadmap & All 1,852 Solved Previous Questions (Beginner Intuition + Exam-Ready Answers)',
+      chapters: [
+        {
+          id: 'cse-bank-01-networks',
+          group: 'Core Big Five Pillars',
+          title: '01. Computer Networks & Data Communication',
+          topics: ['OSI & TCP/IP', 'IPv4 CIDR/VLSM', 'TCP vs UDP', 'DNS/DHCP/NAT', 'OSPF/BGP', 'CRC/CSMA'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-02-programming-oop',
+          group: 'Core Big Five Pillars',
+          title: '02. Programming Fundamentals & OOP',
+          topics: ['C/C++ Coding', 'Output Tracing', 'Pointers & Static', 'OOP Pillars', 'Overload vs Override'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-03-dsa',
+          group: 'Core Big Five Pillars',
+          title: '03. Data Structures & Algorithms',
+          topics: ['Big-O & Sorting', 'BST & Heaps', 'Stack/Queue/LL', 'BFS/DFS/Dijkstra', 'Hashing & DP'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-04-dbms-sql',
+          group: 'Core Big Five Pillars',
+          title: '04. Database Management Systems & SQL',
+          topics: ['JOIN & Subqueries', 'ER Diagrams', 'Normalization 1NF–BCNF', 'ACID & 2PL', 'B+ Tree'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-05-os-linux',
+          group: 'Core Big Five Pillars',
+          title: '05. Operating Systems & Linux',
+          topics: ["Deadlock & Banker's", 'CPU Scheduling', 'Paging & LRU', 'Linux Commands', 'Docker'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-06-dld-numbers',
+          group: 'High-Return Secondary Tier',
+          title: '06. Digital Logic Design & Number Systems',
+          topics: ['K-Map', 'NAND/NOR Universal', 'Adders & MUX', 'Flip-Flops', "2's Complement"],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-07-cybersecurity',
+          group: 'High-Return Secondary Tier',
+          title: '07. Cyber Security & Cryptography',
+          topics: ['SQLi & XSS/CSP', 'DDoS & MitM', 'Firewall/IDS/IPS', 'AES vs RSA', 'Digital Signature & TLS'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-08-architecture',
+          group: 'High-Return Secondary Tier',
+          title: '08. Computer Architecture & Microprocessor',
+          topics: ['Cache & AMAT', 'Pipelining', 'RISC vs CISC', 'DMA', '8086 BIU/EU [FLAG]'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-09-software-eng',
+          group: 'High-Return Secondary Tier',
+          title: '09. Software Engineering, UML & SQA',
+          topics: ['SDLC & Scrum', 'Black vs White-Box', 'V(G)', 'GoF Patterns', 'UML & DFD'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-10-ai-ml-emerging',
+          group: 'Emerging & Track-Specific',
+          title: '10. AI, Machine Learning & Emerging Tech',
+          topics: ['Supervised vs Unsupervised', 'Overfitting', 'IaaS/PaaS/SaaS', 'Edge', 'Blockchain & IR 4.0'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-11-electronics-telecom',
+          group: 'Emerging & Track-Specific',
+          title: '11. Electronics, Circuits & Telecom',
+          topics: ['Thevenin & Op-Amp', 'Zener & Rectifier', 'AM/FM/PCM', 'Optical Fiber', 'LTE/5G'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-12-discrete-automata',
+          group: 'Emerging & Track-Specific',
+          title: '12. Discrete Math, Automata & Compiler',
+          topics: ['Tautology/Logic', 'Combinatorics', 'DFA/NFA/Regex', 'Lexical Tokens'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-13-fundamentals',
+          group: 'Core Foundations & Web',
+          title: '13. Computer Fundamentals & Hardware',
+          topics: ['SRAM vs DRAM', 'BIOS/Firmware', 'HDD vs SSD', 'Unicode', 'RAID'],
+          resources: [CSE_MASTER_PDF],
+        },
+        {
+          id: 'cse-bank-14-web-tech',
+          group: 'Core Foundations & Web',
+          title: '14. Web Technologies',
+          topics: ['HTML/CSS/JS', 'GET vs POST', 'Cookies vs Sessions', 'REST vs SOAP', 'MVC'],
+          resources: [CSE_MASTER_PDF],
+        },
+      ],
+    },
+    {
       id: 'data-structures-algorithms',
       label: 'Data Structures & Algorithms',
       description: 'Complete 9th-Grade BD Govt IT & Bank DSA Bank — Study Notes, 103 Solved Written Q&As (Intuition + Exam Answer) & 40 Past MCQs (2011–2026)',
@@ -750,6 +856,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
 };
 
 export const PREVIOUS_PAPER_RESOURCES: { label: string; path: string }[] = [
+  { label: 'BD 9th-Grade CSE Exam Analysis & Question Bank (102 Exams PDF)', path: CSE_MASTER_PDF },
   { label: "George's MP3 International Affairs (PDF)", path: MP3_INTL },
   { label: 'BUET Based Non-Dept MCQ (Full PDF)', path: BUET_NONDEPT },
   { label: 'Petrobangla Eminent Publication (Full Job Solution PDF)', path: PETRO_EMINENT },

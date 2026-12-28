@@ -1,5 +1,14 @@
-import React from 'react';
-import { BookOpenCheck, Lightbulb, Sparkles } from 'lucide-react';
+import React, { useState } from 'react';
+import {
+  AlertTriangle,
+  ArrowRight,
+  BookOpenCheck,
+  Calculator,
+  Check,
+  Copy,
+  Lightbulb,
+  Sparkles,
+} from 'lucide-react';
 
 function renderInline(text: string): React.ReactNode[] {
   const tokens: React.ReactNode[] = [];
@@ -26,7 +35,7 @@ function renderInline(text: string): React.ReactNode[] {
       tokens.push(
         <code
           key={key++}
-          className="rounded-md bg-slate-900/5 border border-slate-200 px-1.5 py-0.5 font-mono text-[12px] font-medium text-teal-900"
+          className="rounded-md bg-slate-900/6 border border-slate-200 px-1.5 py-0.5 font-mono text-[12px] font-medium text-teal-900"
         >
           {raw.slice(1, -1)}
         </code>
@@ -61,6 +70,96 @@ function splitTableRow(line: string): string[] {
     .map((cell) => cell.trim());
 }
 
+const CodeBlockCard: React.FC<{ lang: string; code: string }> = ({ lang, code }) => {
+  const [copied, setCopied] = useState(false);
+
+  const handleCopy = () => {
+    navigator.clipboard?.writeText(code).catch(() => {});
+    setCopied(true);
+    window.setTimeout(() => setCopied(false), 1500);
+  };
+
+  return (
+    <div className="overflow-hidden rounded-xl border border-slate-800 bg-[#0F172A] shadow-sm">
+      <div className="flex items-center justify-between border-b border-slate-800 bg-slate-900/90 px-3.5 py-1.5">
+        <div className="flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full bg-rose-400/80" />
+          <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
+          <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+        </div>
+        <div className="flex items-center gap-2.5">
+          <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+            {lang && lang !== 'text' ? lang : 'Diagram / Pseudocode'}
+          </span>
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-slate-800/80 px-2 py-0.5 text-[10px] font-medium text-slate-300 hover:bg-slate-700 hover:text-white transition cursor-pointer"
+          >
+            {copied ? (
+              <>
+                <Check className="h-3 w-3 text-emerald-400" />
+                Copied
+              </>
+            ) : (
+              <>
+                <Copy className="h-3 w-3" />
+                Copy
+              </>
+            )}
+          </button>
+        </div>
+      </div>
+      <pre className="overflow-x-auto p-4 font-mono text-xs text-sky-100 leading-relaxed whitespace-pre">
+        {code}
+      </pre>
+    </div>
+  );
+};
+
+const FlowDiagramCard: React.FC<{ raw: string }> = ({ raw }) => {
+  const rows = raw
+    .split('\n')
+    .map((r) => r.trim())
+    .filter(Boolean)
+    .flatMap((line) => line.split(/\s*\|\s*/).map((seg) => seg.trim()))
+    .filter(Boolean);
+
+  return (
+    <div className="rounded-xl border border-indigo-200/80 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 p-4 shadow-sm space-y-2.5">
+      <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-indigo-300">
+        <Sparkles className="h-3 w-3 text-teal-300" />
+        Visual Pipeline / Flow
+      </div>
+      <div className="space-y-2.5">
+        {rows.map((row, rIdx) => {
+          const steps = row
+            .split(/\s*(?:->|→|⇒)\s*/)
+            .map((s) => s.trim())
+            .filter(Boolean);
+          return (
+            <div key={rIdx} className="flex flex-wrap items-center gap-2">
+              {steps.map((step, sIdx) => (
+                <React.Fragment key={sIdx}>
+                  <div className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 backdrop-blur-xs px-3 py-2 text-xs font-medium text-white shadow-2xs">
+                    <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-teal-400/25 font-mono text-[10px] font-bold text-teal-200 border border-teal-300/30">
+                      {sIdx + 1}
+                    </span>
+                    <span className="leading-snug">{step}</span>
+                  </div>
+                  {sIdx < steps.length - 1 && (
+                    <ArrowRight className="h-4 w-4 shrink-0 text-teal-300/90" />
+                  )}
+                </React.Fragment>
+              ))}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 function renderBlocks(content: string): React.ReactNode[] {
   const lines = content.replace(/\r\n/g, '\n').split('\n');
   const blocks: React.ReactNode[] = [];
@@ -76,7 +175,89 @@ function renderBlocks(content: string): React.ReactNode[] {
       continue;
     }
 
-    // Fenced code or ASCII diagram block
+    // Horizontal rule divider
+    if (/^-{3,}$/.test(trimmed)) {
+      blocks.push(<hr key={key++} className="border-slate-200/80 my-2" />);
+      i++;
+      continue;
+    }
+
+    // Callout blockquotes: > [!TRAP], > [!FORMULA], > [!TIP], or plain >
+    if (trimmed.startsWith('>')) {
+      const quoteLines: string[] = [];
+      while (i < lines.length && lines[i].trim().startsWith('>')) {
+        quoteLines.push(lines[i].trim().replace(/^>\s?/, ''));
+        i++;
+      }
+      const first = quoteLines[0] ?? '';
+      let kind: 'trap' | 'formula' | 'tip' = 'tip';
+      let bodyLines = quoteLines;
+      if (/^\[!TRAP\]/i.test(first)) {
+        kind = 'trap';
+        const rest = first.replace(/^\[!TRAP\]\s*/i, '').trim();
+        bodyLines = rest ? [rest, ...quoteLines.slice(1)] : quoteLines.slice(1);
+      } else if (/^\[!FORMULA\]/i.test(first)) {
+        kind = 'formula';
+        const rest = first.replace(/^\[!FORMULA\]\s*/i, '').trim();
+        bodyLines = rest ? [rest, ...quoteLines.slice(1)] : quoteLines.slice(1);
+      } else if (/^\[!TIP\]/i.test(first)) {
+        kind = 'tip';
+        const rest = first.replace(/^\[!TIP\]\s*/i, '').trim();
+        bodyLines = rest ? [rest, ...quoteLines.slice(1)] : quoteLines.slice(1);
+      }
+
+      const styles = {
+        trap: {
+          wrap: 'border-rose-200/90 bg-gradient-to-r from-rose-50 via-amber-50/50 to-white text-rose-950',
+          iconWrap: 'bg-rose-600 text-white',
+          label: 'Exam Trap Alert',
+          labelCls: 'text-rose-800',
+          Icon: AlertTriangle,
+        },
+        formula: {
+          wrap: 'border-violet-200/90 bg-gradient-to-r from-violet-50 via-indigo-50/40 to-white text-violet-950',
+          iconWrap: 'bg-violet-600 text-white',
+          label: 'Key Formula & Shortcut',
+          labelCls: 'text-violet-800',
+          Icon: Calculator,
+        },
+        tip: {
+          wrap: 'border-emerald-200/90 bg-gradient-to-r from-emerald-50 via-teal-50/40 to-white text-emerald-950',
+          iconWrap: 'bg-emerald-600 text-white',
+          label: 'Pro Tip / Examiner Insight',
+          labelCls: 'text-emerald-800',
+          Icon: Sparkles,
+        },
+      }[kind];
+
+      const Icon = styles.Icon;
+      blocks.push(
+        <div
+          key={key++}
+          className={`rounded-xl border px-4 py-3.5 shadow-2xs space-y-1.5 ${styles.wrap}`}
+        >
+          <div className="flex items-center gap-2">
+            <span className={`inline-flex h-5 w-5 items-center justify-center rounded-md ${styles.iconWrap}`}>
+              <Icon className="h-3 w-3" />
+            </span>
+            <span className={`text-[11px] font-bold uppercase tracking-wider ${styles.labelCls}`}>
+              {styles.label}
+            </span>
+          </div>
+          <div className="space-y-1 pl-7 text-[13.5px] leading-relaxed">
+            {bodyLines
+              .map((bl) => bl.replace(/^[-*]\s+/, '').trim())
+              .filter(Boolean)
+              .map((bl, bi) => (
+                <p key={bi}>{renderInline(bl)}</p>
+              ))}
+          </div>
+        </div>
+      );
+      continue;
+    }
+
+    // Fenced flow / code / ASCII diagram block
     if (trimmed.startsWith('```')) {
       const lang = trimmed.slice(3).trim();
       const codeLines: string[] = [];
@@ -86,26 +267,12 @@ function renderBlocks(content: string): React.ReactNode[] {
         i++;
       }
       i++;
-      blocks.push(
-        <div
-          key={key++}
-          className="overflow-hidden rounded-xl border border-slate-800 bg-[#0F172A] shadow-sm"
-        >
-          <div className="flex items-center justify-between border-b border-slate-800 bg-slate-900/80 px-3.5 py-1.5">
-            <div className="flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-rose-400/80" />
-              <span className="h-2 w-2 rounded-full bg-amber-400/80" />
-              <span className="h-2 w-2 rounded-full bg-emerald-400/80" />
-            </div>
-            <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-              {lang && lang !== 'text' ? lang : 'Diagram / Pseudocode'}
-            </span>
-          </div>
-          <pre className="overflow-x-auto p-4 font-mono text-xs text-sky-100 leading-relaxed whitespace-pre">
-            {codeLines.join('\n')}
-          </pre>
-        </div>
-      );
+      const joined = codeLines.join('\n');
+      if (lang.toLowerCase() === 'flow') {
+        blocks.push(<FlowDiagramCard key={key++} raw={joined} />);
+      } else {
+        blocks.push(<CodeBlockCard key={key++} lang={lang} code={joined} />);
+      }
       continue;
     }
 
@@ -251,8 +418,12 @@ function renderBlocks(content: string): React.ReactNode[] {
       continue;
     }
 
-    // Standalone inline-code line group (e.g., pseudocode lines wrapped in backticks)
-    if (trimmed.startsWith('`') && trimmed.endsWith('`') && trimmed.indexOf('`', 1) === trimmed.length - 1) {
+    // Standalone inline-code line group
+    if (
+      trimmed.startsWith('`') &&
+      trimmed.endsWith('`') &&
+      trimmed.indexOf('`', 1) === trimmed.length - 1
+    ) {
       const codeLines: string[] = [];
       while (
         i < lines.length &&
@@ -263,14 +434,7 @@ function renderBlocks(content: string): React.ReactNode[] {
         codeLines.push(lines[i].trim().slice(1, -1));
         i++;
       }
-      blocks.push(
-        <div
-          key={key++}
-          className="overflow-x-auto rounded-xl border border-slate-800 bg-[#0F172A] px-4 py-3 font-mono text-xs text-sky-100 leading-relaxed"
-        >
-          {codeLines.join('\n')}
-        </div>
-      );
+      blocks.push(<CodeBlockCard key={key++} lang="code" code={codeLines.join('\n')} />);
       continue;
     }
 
@@ -283,6 +447,8 @@ function renderBlocks(content: string): React.ReactNode[] {
       !lines[i].trim().startsWith('#') &&
       !lines[i].trim().startsWith('```') &&
       !lines[i].trim().startsWith('|') &&
+      !lines[i].trim().startsWith('>') &&
+      !/^-{3,}$/.test(lines[i].trim()) &&
       !/^\d+\.\s+/.test(lines[i].trim()) &&
       !/^[-*]\s+/.test(lines[i].trim())
     ) {
@@ -300,7 +466,7 @@ function renderBlocks(content: string): React.ReactNode[] {
 }
 
 export const RichAnswer: React.FC<{ content: string }> = ({ content }) => {
-  // Detect two-layer DSA structure: "### Simple Intuition..." + "### Exam-Ready Answer"
+  // Detect two-layer structure: "### Simple Intuition..." + "### Exam-Ready Answer"
   const intuitionMatch = content.match(
     /###\s+Simple Intuition[^\n]*\n([\s\S]*?)(?=###\s+Exam-Ready Answer|$)/i
   );
@@ -310,13 +476,18 @@ export const RichAnswer: React.FC<{ content: string }> = ({ content }) => {
     return (
       <div className="space-y-4">
         {intuitionMatch && intuitionMatch[1].trim() && (
-          <div className="rounded-2xl border border-indigo-200/80 bg-gradient-to-br from-indigo-50/80 via-sky-50/40 to-white p-5 space-y-3">
-            <div className="flex items-center gap-2">
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-2xs">
-                <Lightbulb className="h-3.5 w-3.5" />
-              </span>
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-900">
-                Simple Intuition — Understand First
+          <div className="rounded-2xl border border-indigo-200/80 bg-gradient-to-br from-indigo-50/90 via-sky-50/50 to-white p-5 space-y-3 shadow-2xs">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span className="inline-flex h-7 w-7 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-sky-600 text-white shadow-sm">
+                  <Lightbulb className="h-3.5 w-3.5" />
+                </span>
+                <span className="text-xs font-bold uppercase tracking-wider text-indigo-950">
+                  Simple Intuition — Understand First
+                </span>
+              </div>
+              <span className="rounded-full bg-indigo-100/90 border border-indigo-200 px-2.5 py-0.5 text-[10px] font-semibold text-indigo-800">
+                Beginner-Friendly Analogy
               </span>
             </div>
             <div className="space-y-3">{renderBlocks(intuitionMatch[1].trim())}</div>
@@ -324,22 +495,22 @@ export const RichAnswer: React.FC<{ content: string }> = ({ content }) => {
         )}
 
         {examMatch && examMatch[1].trim() && (
-          <div className="rounded-2xl border border-teal-200/80 border-l-4 border-l-teal-600 bg-gradient-to-br from-teal-50/40 via-white to-white p-5 space-y-3">
-            <div className="flex items-center justify-between gap-2">
+          <div className="rounded-2xl border border-teal-200/80 border-l-4 border-l-teal-600 bg-gradient-to-br from-teal-50/45 via-white to-white p-5 space-y-3.5 shadow-2xs">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
-                <span className="inline-flex h-6 w-6 items-center justify-center rounded-lg bg-teal-700 text-white shadow-2xs">
+                <span className="inline-flex h-7 w-7 items-center justify-center rounded-xl bg-gradient-to-br from-teal-700 to-emerald-600 text-white shadow-sm">
                   <BookOpenCheck className="h-3.5 w-3.5" />
                 </span>
-                <span className="text-xs font-bold uppercase tracking-wider text-teal-900">
+                <span className="text-xs font-bold uppercase tracking-wider text-teal-950">
                   Exam-Ready Answer — Write This
                 </span>
               </div>
-              <span className="inline-flex items-center gap-1 rounded-full bg-teal-100/80 px-2.5 py-0.5 text-[10px] font-semibold text-teal-800">
+              <span className="inline-flex items-center gap-1 rounded-full bg-teal-100/90 border border-teal-200 px-2.5 py-0.5 text-[10px] font-semibold text-teal-800">
                 <Sparkles className="h-3 w-3" />
-                High-Scoring Structure
+                Full-Marks Blueprint
               </span>
             </div>
-            <div className="space-y-3">{renderBlocks(examMatch[1].trim())}</div>
+            <div className="space-y-3.5">{renderBlocks(examMatch[1].trim())}</div>
           </div>
         )}
       </div>
