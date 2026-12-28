@@ -1,0 +1,3404 @@
+{
+  "id": "gk-george-bd-05-constitution",
+  "subject": "gk",
+  "partId": "george-gk-old-bd",
+  "title": "০৫. বাংলাদেশের সংবিধান ও সংবিধান সংশোধনী (পৃ. ১৪৫–১৯৮)",
+  "subtitle": "George's MP3 Bangladesh (Old) — সংবিধান রচনা, অনুচ্ছেদ, মৌলিক অধিকার, সংশোধনী ও আন্তর্জাতিক চুক্তি (219 MCQs)",
+  "examTakers": [
+    "BPSC",
+    "BIBM",
+    "IBA",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2026-12-28",
+  "sourceNote": "George's MP3 সাধারণ জ্ঞান ১ম খণ্ড — বাংলাদেশ (George GK.pdf)",
+  "notesMarkdown": "## ০৫. বাংলাদেশের সংবিধান ও সংবিধান সংশোধনী (পৃ. ১৪৫–১৯৮)\n\n- **মোট যাচাইকৃত MCQ:** 219টি\n- **উৎস:** George's MP3 সাধারণ জ্ঞান (বাংলাদেশ — পুরাতন সংস্করণ)\n\n**No-MCQ** বাটনে ক্লিক করে ব্যাখ্যাসহ সব প্রশ্ন একসাথে পড়তে পারেন, অথবা নিচের **৩০-MCQ সেট** বা **MCQ** বাটনে পরীক্ষা দিন।",
+  "summaryPoints": [
+    "মোট যাচাইকৃত MCQ: 219টি (৩০-MCQ সেটসহ)।",
+    "উৎস: George's MP3 সাধারণ জ্ঞান (১ম খণ্ড — বাংলাদেশ, পুরাতন সংস্করণ)।",
+    "সংবিধান বা শাসনতন্ত্র হচ্ছে— → রাষ্ট্রের মৌলিক আইন",
+    "'রাষ্ট্রের পছন্দকৃত জীবন পদ্ধতিই সংবিধান'—উক্তিটি কে করেন? → এরিস্টটল",
+    "Constitution is the way of life the state has chosen for itself — উক্তিটি কার? → Aristotle",
+    "Which of the following country does not have a written constitution? / কোন দেশটির কোনো লিখিত সংবিধান নেই? → England",
+    "বাংলাদেশ সংবিধান দুষ্পরিবর্তনীয় কেন? → পরিবর্তন সহজ নয় বলে",
+    "সাংবিধানিক সার্বভৌমত্বের বৈশিষ্ট্য হলো— → সবগুলো সঠিক",
+    "পৃথিবীতে বাংলা ভাষায় রচিত সংবিধানের সংখ্যা মোট— → একটি",
+    "Which is the supreme law of Bangladesh? / গণপ্রজাতন্ত্রী বাংলাদেশের সর্বোচ্চ আইন কী? → Constitution"
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "gk-george-bd-05-constitution-fc-01",
+      "front": "সংবিধান বা শাসনতন্ত্র হচ্ছে—",
+      "back": "রাষ্ট্রের মৌলিক আইন",
+      "mnemonic": "সংবিধান হলো রাষ্ট্র পরিচালনার সর্বোচ্চ ও মৌলিক আইন, যার ওপর ভিত্তি করে রাষ্ট্রের অন্যান্য আইন প্রণীত হয়।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-02",
+      "front": "The Constitution Day of Bangladesh is— / গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখে?",
+      "back": "৪ নভেম্বর",
+      "mnemonic": "১৯৭২ সালের ৪ নভেম্বর সংবিধান গণপরিষদে গৃহীত হওয়ায় ৪ নভেম্বর বাংলাদেশে সংবিধান দিবস হিসেবে পালিত হয়।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-03",
+      "front": "বাংলাদেশের সংবিধানের মূলনীতি কয়টি?",
+      "back": "৪টি",
+      "mnemonic": "সংবিধানের ৮(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্র পরিচালনার মূলনীতি ৪টি: জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-04",
+      "front": "সংবিধানের কোন অনুচ্ছেদে 'চলাফেরার স্বাধীনতা' উল্লেখ রয়েছে?",
+      "back": "৩৬ নং অনুচ্ছেদ",
+      "mnemonic": "বাংলাদেশ সংবিধানের ৩৬ নং অনুচ্ছেদে নাগরিকদের চলাফেরার স্বাধীনতা (Freedom of Movement) বর্ণিত আছে।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-05",
+      "front": "According to the Constitution of Bangladesh what is the minimum age to become the President? / বাংলাদেশের সংবিধান অনুযায়ী কোনো ব্যক্তিকে রাষ্ট্রপতি হতে হলে তাঁর বয়স কমপক্ষে কত বছর হবে?",
+      "back": "35",
+      "mnemonic": "সংবিধানের ৪৮(৪)(ক) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি নির্বাচিত হওয়ার ন্যূনতম বয়স ৩৫ বছর।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-06",
+      "front": "বাংলাদেশের অ্যাটর্নি জেনারেল পদে নিয়োগ দান করেন কে?",
+      "back": "রাষ্ট্রপতি",
+      "mnemonic": "সংবিধানের ৬৪(১) অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্টের বিচারক হওয়ার যোগ্য কোনো ব্যক্তিকে রাষ্ট্রপতি অ্যাটর্নি জেনারেল পদে নিয়োগ দেন।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-07",
+      "front": "সাধারণ নির্বাচনের কত দিনের মধ্যে সংসদ আহ্বান করতে হয়?",
+      "back": "৩০ দিন",
+      "mnemonic": "সংবিধানের ৭২(২) অনুচ্ছেদ অনুসারে সাধারণ নির্বাচনের ফলাফল ঘোষণার ৩০ দিনের মধ্যে সংসদ আহ্বান করতে হয়।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-08",
+      "front": "কোনটি বাংলাদেশের সর্বোচ্চ আদালত?",
+      "back": "সুপ্রিম কোর্ট",
+      "mnemonic": "সংবিধানের ৯৪(১) অনুচ্ছেদ অনুযায়ী বাংলাদেশ সুপ্রিম কোর্ট হলো বাংলাদেশের সর্বোচ্চ আদালত।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-09",
+      "front": "নির্বাচন কমিশনারের মেয়াদকাল কত?",
+      "back": "৫ বছর",
+      "mnemonic": "সংবিধানের ১১৮(৩) অনুচ্ছেদ অনুযায়ী প্রত্যেক নির্বাচন কমিশনারের পদের মেয়াদ ৫ বছর।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-10",
+      "front": "রেফারেন্ডাম সংক্রান্ত বিধান সংবিধানের কোন অনুচ্ছেদে রয়েছে?",
+      "back": "রেফারেন্ডামের কোনো বিধান নেই",
+      "mnemonic": "সংবিধানের ১৪২ নং অনুচ্ছেদে পূর্বে সাংবিধানিক গণভোটের (Referendum) বিধান ছিল, যা সংবিধান (পঞ্চদশ সংশোধন) আইন, ২০১১-তে রহিত করা হয়।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-11",
+      "front": "বাংলাদেশ সংবিধানের কোন সংশোধনীর মাধ্যমে বাকশাল প্রতিষ্ঠিত হয়েছিল?",
+      "back": "চতুর্থ",
+      "mnemonic": "১৯৭৫ সালের চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা (বাকশাল) প্রবর্তন করা হয়েছিল।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-fc-12",
+      "front": "বাংলাদেশ সংবিধানের কোন সংশোধনী দ্বারা তত্ত্বাবধায়ক সরকার ব্যবস্থা গৃহীত হয়?",
+      "back": "ত্রয়োদশ",
+      "mnemonic": "সংবিধানের ত্রয়োদশ সংশোধনীর (১৯৯৬) মাধ্যমে তত্ত্বাবধায়ক সরকার ব্যবস্থা গৃহীত হয়েছিল।",
+      "tag": "বাংলাদেশের সংবিধান ও সংশোধনী"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "gk-george-bd-05-constitution-q1",
+      "question": "সংবিধান বা শাসনতন্ত্র হচ্ছে—",
+      "options": [
+        "রাষ্ট্রের সাধারণ আইন",
+        "জরুরি আইন",
+        "রাষ্ট্রের মৌলিক আইন",
+        "রাষ্ট্রের বিশেষ আইন"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধান হলো রাষ্ট্র পরিচালনার সর্বোচ্চ ও মৌলিক আইন, যার ওপর ভিত্তি করে রাষ্ট্রের অন্যান্য আইন প্রণীত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় বিশ্ববিদ্যালয় : ০৪-০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q2",
+      "question": "'রাষ্ট্রের পছন্দকৃত জীবন পদ্ধতিই সংবিধান'—উক্তিটি কে করেন?",
+      "options": [
+        "প্লেটো",
+        "এরিস্টটল",
+        "কে. সি. হোয়্যার",
+        "হবস"
+      ],
+      "correctIndex": 1,
+      "explanation": "গ্রিক দার্শনিক এরিস্টটল সংবিধানকে রাষ্ট্র কর্তৃক বেছে নেওয়া জীবনধারা বা জীবন পদ্ধতি হিসেবে সংজ্ঞায়িত করেছেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৮-০৯ / জাতীয় বিশ্ববিদ্যালয় : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q3",
+      "question": "Constitution is the way of life the state has chosen for itself — উক্তিটি কার?",
+      "options": [
+        "Plato",
+        "Aristotle",
+        "S.E Finer",
+        "Wheare"
+      ],
+      "correctIndex": 1,
+      "explanation": "গ্রিক দার্শনিক এরিস্টটল (Aristotle) সংবিধান সম্পর্কে এই বিখ্যাত উক্তিটি করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৪-০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q4",
+      "question": "Which of the following country does not have a written constitution? / কোন দেশটির কোনো লিখিত সংবিধান নেই?",
+      "options": [
+        "India",
+        "Bangladesh",
+        "England",
+        "The USA"
+      ],
+      "correctIndex": 2,
+      "explanation": "ইংল্যান্ড বা যুক্তরাজ্যের সংবিধান অলিখিত, যা প্রথা, রীতিনীতি ও সংসদীয় আইনের ওপর প্রতিষ্ঠিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Titas Gas Transmission & Distribution Co. Ltd. Deputy Asst Engineer : 11"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q5",
+      "question": "বাংলাদেশ সংবিধান দুষ্পরিবর্তনীয় কেন?",
+      "options": [
+        "পরিবর্তন সহজ নয় বলে",
+        "লিখিত আকারে লিপিবদ্ধ বলে",
+        "পরিবর্তনে দক্ষতার অভাব",
+        "নাতিদীর্ঘ বলে"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশের সংবিধান সংশোধনের জন্য জাতীয় সংসদের মোট সদস্যের দুই-তৃতীয়াংশের সমর্থন প্রয়োজন হয়, অর্থাৎ এর পরিবর্তন সহজ নয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সংস্থাপন মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q6",
+      "question": "সাংবিধানিক সার্বভৌমত্বের বৈশিষ্ট্য হলো—",
+      "options": [
+        "লিখিত সংবিধান",
+        "পার্লামেন্ট সংবিধান কর্তৃক সৃষ্ট হবে",
+        "নিরপেক্ষ ও স্বাধীন আদালত থাকবে যা পার্লামেন্ট কর্তৃক পাসকৃত আইনের বৈধতা যাচাই করবে",
+        "সবগুলো সঠিক"
+      ],
+      "correctIndex": 3,
+      "explanation": "লিখিত সংবিধান, সংবিধান কর্তৃক সৃষ্ট পার্লামেন্ট এবং আইনের বৈধতা যাচাইয়ের জন্য স্বাধীন আদালত—সবকটিই সাংবিধানিক সার্বভৌমত্বের বৈশিষ্ট্য।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q7",
+      "question": "পৃথিবীতে বাংলা ভাষায় রচিত সংবিধানের সংখ্যা মোট—",
+      "options": [
+        "একটি",
+        "দুটি",
+        "তিনটি",
+        "চারটি"
+      ],
+      "correctIndex": 0,
+      "explanation": "পৃথিবীতে একমাত্র বাংলাদেশের সংবিধানই মূলত বাংলা ভাষায় রচিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (খ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q8",
+      "question": "Which is the supreme law of Bangladesh? / গণপ্রজাতন্ত্রী বাংলাদেশের সর্বোচ্চ আইন কী?",
+      "options": [
+        "President Order",
+        "Constitution",
+        "Rules of Business",
+        "Supreme Court"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ সংবিধানের ৭(২) অনুচ্ছেদ অনুযায়ী সংবিধান প্রজাতন্ত্রের সর্বোচ্চ আইন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (Public Administration) : 13-14 / প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (পদ্মা) : ১২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q9",
+      "question": "বাংলাদেশের অস্থায়ী সংবিধান আদেশ জারি করেন কে?",
+      "options": [
+        "শেখ মুজিবুর রহমান",
+        "সৈয়দ নজরুল ইসলাম",
+        "খন্দকার মোশতাক",
+        "মোহাম্মদ উল্লাহ"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৭২ সালের ১১ জানুয়ারি রাষ্ট্রপতি শেখ মুজিবুর রহমান বাংলাদেশের অস্থায়ী সংবিধান আদেশ জারি করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (দর্শন বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q10",
+      "question": "বাংলাদেশ গণপরিষদের প্রথম অধিবেশন কত তারিখে শুরু হয়?",
+      "options": [
+        "৭ এপ্রিল, ১৯৭২",
+        "১০ এপ্রিল, ১৯৭২",
+        "৭ এপ্রিল, ১৯৭৩",
+        "১০ এপ্রিল, ১৯৭৩"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৭২ সালের ১০ এপ্রিল বাংলাদেশ গণপরিষদের প্রথম অধিবেশন বসে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বিদ্যুৎ উন্নয়ন বোর্ডের উপ-সহকারী : ১২ / মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ০৯ / প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (IDA-ADB Project) : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q11",
+      "question": "Who was the first Speaker in the Constituent Assembly? / বাংলাদেশ গণপরিষদের প্রথম স্পিকার ছিলেন—",
+      "options": [
+        "Mohammad Ullah",
+        "Shah Abdul Hamid",
+        "Dr. Kamal Hossain",
+        "Maulana Abdur Rashid Tarkabagish"
+      ],
+      "correctIndex": 1,
+      "explanation": "শাহ আবদুল হামিদ বাংলাদেশ গণপরিষদের প্রথম স্পিকার ছিলেন এবং ডেপুটি স্পিকার ছিলেন মোহাম্মদ উল্লাহ।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (Law) : 12-13 / নির্বাচন কমিশন সচিবালয়ে উপজেলা বা থানা নির্বাচন অফিসার : ০৮ / রাবি (ইতিহাস) : ০৮-০৯ / জবি (ঘ ইউনিট) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q12",
+      "question": "বাংলাদেশ গণপরিষদের সংসদ নেতা কে ছিলেন?",
+      "options": [
+        "জনাব তাজউদ্দীন আহমদ",
+        "সৈয়দ নজরুল ইসলাম",
+        "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+        "ক্যাপ্টেন মনসুর আলী"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ গণপরিষদের সংসদ নেতা ছিলেন তৎকালীন প্রধানমন্ত্রী বঙ্গবন্ধু শেখ মুজিবুর রহমান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গণপূর্ত অধিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q13",
+      "question": "How many members were in the committee for drafting the constitution of Bangladesh? / বাংলাদেশ সংবিধান রচনা কমিটির সদস্য ছিলেন কত জন?",
+      "options": [
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "গণপরিষদের ৩৪ জন সদস্য নিয়ে বাংলাদেশের সংবিধান রচনা কমিটি গঠিত হয়েছিল।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Shahjalal Islami Bank Ltd. MTO : 10 / স্বাস্থ্য সহকারী : ১০ / আমদানি-রপ্তানি নির্বাহী অফিসার : ০৭ / কারিগরি ইন্সট্রাক্টর : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q14",
+      "question": "Who was the Chairman of the Committee that drafted the constitution of Bangladesh? / বাংলাদেশের খসড়া সংবিধান প্রণয়ন কমিটির চেয়ারম্যান ছিলেন—",
+      "options": [
+        "Mirza Golam Hafiz",
+        "Barrister Moudud Ahmed",
+        "Dr. Kamal Hossain",
+        "Justice Abu Sayeed Chowdhury"
+      ],
+      "correctIndex": 2,
+      "explanation": "ড. কামাল হোসেন ৩৪ সদস্যবিশিষ্ট বাংলাদেশ সংবিধান প্রণয়ন কমিটির সভাপতি বা চেয়ারম্যান ছিলেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "BRDB Officer : 04 / তথ্য মন্ত্রণালয়ের অধীনে তথ্য অফিসার : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q15",
+      "question": "The female member of 'Bangladesh Constitution Making Committee' is— / বাংলাদেশের সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য কে?",
+      "options": [
+        "Hamida Banu",
+        "Begum Sufia Kamal",
+        "Begum Razia Banu",
+        "Selina Hossain"
+      ],
+      "correctIndex": 2,
+      "explanation": "বেগম রাজিয়া বানু ছিলেন বাংলাদেশের ৩৪ সদস্যবিশিষ্ট সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (International Affairs) : 13-14 / প্রধানমন্ত্রীর কার্যালয়ের সহকারী পরিচালক : ১৩ / বিআরডিবি : ১৩ / আমদানি-রপ্তানি : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q16",
+      "question": "বাংলাদেশের সংবিধান কোন সালে প্রণীত হয়?",
+      "options": [
+        "১৯৭২ সালে",
+        "১৯৭৫ সালে",
+        "১৯৫২ সালে",
+        "১৯৭১ সালে"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৭২ সালের ৪ নভেম্বর বাংলাদেশের সংবিধান গণপরিষদে গৃহীত বা প্রণীত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পরিবার পরিকল্পনা পরিদর্শক ও পরিবার কল্যাণ সহকারী : ১১ / যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q17",
+      "question": "বাংলাদেশের সংবিধান সর্বপ্রথম কোন তারিখে গণপরিষদে উত্থাপিত হয়?",
+      "options": [
+        "১২ অক্টোবর, ১৯৭২ ইং",
+        "১৬ ডিসেম্বর, ১৯৭২ ইং",
+        "২৬ মার্চ, ১৯৭৩ ইং",
+        "১৬ ডিসেম্বর, ১৯৭৩ ইং"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৭২ সালের ১২ অক্টোবর ড. কামাল হোসেন সর্বপ্রথম বাংলাদেশের খসড়া সংবিধান গণপরিষদে উত্থাপন করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "১৪তম বিসিএস / দুদক সহকারী পরিচালক : ১০ / প্রাক-প্রাথমিক (বুড়িগঙ্গা) : ১৩ / প্রাথমিক সহকারী শিক্ষক (তিস্তা) : ১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q18",
+      "question": "When was the Constitution of Bangladesh adopted in the National Parliament of Bangladesh? / বাংলাদেশের সংবিধান কোন তারিখে গণপরিষদে গৃহীত হয়?",
+      "options": [
+        "2 October, 1971",
+        "16 December, 1972",
+        "4 November, 1972",
+        "4 January, 1973"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৭২ সালের ৪ নভেম্বর বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয়।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Janata Bank Ltd. ABO : 15 / JU (Law) : 12-13 / ত্রাণ ও পুনর্বাসন : ০৬ / এলজিইডি : ০৫ / ঢাবি (ঘ) : ০৩-০৪ / খাদ্য পরিদর্শক : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q19",
+      "question": "The Constitution Day of Bangladesh is— / গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখে?",
+      "options": [
+        "১৬ ডিসেম্বর",
+        "২৩ অক্টোবর",
+        "৭ মার্চ",
+        "৪ নভেম্বর"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৯৭২ সালের ৪ নভেম্বর সংবিধান গণপরিষদে গৃহীত হওয়ায় ৪ নভেম্বর বাংলাদেশে সংবিধান দিবস হিসেবে পালিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (আইন অনুষদ) : ১৩-১৪ / ডাক অধিদপ্তরের উপজেলা পোস্ট মাস্টার : ১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q20",
+      "question": "Constitution of the People's Republic of Bangladesh was introduced on— / বাংলাদেশের সংবিধান কবে প্রবর্তিত হয়?",
+      "options": [
+        "25 March, 1971",
+        "25 March, 1972",
+        "16 December, 1971",
+        "16 December, 1972"
+      ],
+      "correctIndex": 3,
+      "explanation": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান ১৯৭২ সালের ১৬ ডিসেম্বর থেকে কার্যকর বা প্রবর্তিত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Karmasangthan Bank AO : 00 / ১০ম বিসিএস / মহা হিসাব নিরীক্ষক জুনিয়র অডিটর : ১৪ / প্রাথমিক প্রধান শিক্ষক : ১২ / সমাজসেবা অফিসার : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q21",
+      "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান কার্যকর হয় কোন তারিখ হতে?",
+      "options": [
+        "জানুয়ারি ১০, ১৯৭৩",
+        "ডিসেম্বর ১৬, ১৯৭২",
+        "নভেম্বর ৪, ১৯৭২",
+        "অক্টোবর ১১, ১৯৭২"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৭২ সালের ১৬ ডিসেম্বর (প্রথম বিজয় দিবসে) বাংলাদেশের সংবিধান কার্যকর হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২০তম বিসিএস / প্রধানমন্ত্রীর কার্যালয়ে সহকারী পরিচালক : ১৫ / এনবিআর : ১৪ / অডিটর : ১৪ / MTBL MTO : 11 / Bank Alfalah MTO : 05"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q22",
+      "question": "বাংলাদেশের সংবিধান গৃহীত হওয়ার সময় রাষ্ট্রপতি কে ছিলেন?",
+      "options": [
+        "জনাব মোহাম্মদ উল্লাহ",
+        "শেখ মুজিবুর রহমান",
+        "বিচারপতি আবু সাঈদ চৌধুরী",
+        "বিচারপতি আহসান উদ্দীন চৌধুরী"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৭২ সালের ৪ নভেম্বর বাংলাদেশের সংবিধান গৃহীত হওয়ার সময় রাষ্ট্রপতি ছিলেন বিচারপতি আবু সাঈদ চৌধুরী।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (সাংবাদিকতা এবং গণমাধ্যম) : ১৩-১৪ / জগন্নাথ বিশ্ববিদ্যালয় (খ ইউনিট) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q23",
+      "question": "বাংলাদেশের প্রথম হস্তলিখিত সংবিধানের মূল লেখক কে?",
+      "options": [
+        "ড. কামাল হোসেন",
+        "আবদুর রউফ",
+        "শাহ আবদুল হামিদ",
+        "মোহাম্মদ উল্লাহ"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের প্রথম হস্তলিখিত মূল সংবিধানের লিপিকার বা মূল লেখক ছিলেন শিল্পী আবদুর রউফ।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (গ ইউনিট) : ১০-১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q24",
+      "question": "বাংলাদেশ সংবিধান গ্রন্থের লিপিকার কে?",
+      "options": [
+        "শিল্পী কামরুল হাসান",
+        "শিল্পী আবদুর রউফ",
+        "আনোয়ারুল হক",
+        "শফিউদ্দিন আহমেদ"
+      ],
+      "correctIndex": 1,
+      "explanation": "৯৩ পাতার হস্তলিখিত সংবিধানটির লিপিকার ছিলেন শিল্পী আবদুর রউফ এবং অঙ্গসজ্জা করেন শিল্পাচার্য জয়নুল আবেদিন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q25",
+      "question": "'Constitutional Law of Bangladesh' — এর রচয়িতা হলেন—",
+      "options": [
+        "মাহমুদুল ইসলাম",
+        "সাহাবুদ্দীন আহমেদ",
+        "ব্যারিস্টার আ. হালিম",
+        "মো. জসিম আলী"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশের প্রখ্যাত আইনজীবী ও সাবেক অ্যাটর্নি জেনারেল মাহমুদুল ইসলাম 'Constitutional Law of Bangladesh' গ্রন্থের রচয়িতা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q26",
+      "question": "Total Parts in the constitution of Bangladesh are— / বাংলাদেশের সংবিধানে কয়টি ভাগ (অধ্যায়) আছে?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশের সংবিধানে মোট ১১টি ভাগ (অধ্যায়), ১৫৩টি অনুচ্ছেদ এবং ৭টি তফসিল রয়েছে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Pubali Bank Ltd. Senior Officer : 12 / ঢাবি (ঘ) : ০৫-০৬ / উপজেলা শিক্ষা অফিসার : ০৫ / রাবি (আইন) : ০৪-০৫ / সহকারী প্রধান শিক্ষক : ০৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q27",
+      "question": "How many sections are there in constitution of Bangladesh? / গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কতটি অনুচ্ছেদ আছে?",
+      "options": [
+        "156",
+        "153",
+        "155",
+        "152"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের মূল সংবিধানে মোট ১৫৩টি অনুচ্ছেদ (Articles) রয়েছে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Krishi Bank Officer : 12 / এলজিইডি জনস্বাস্থ্য : ১৫ / রাবি (ক) : ১৩-১৪ / মাদকদ্রব্য নিয়ন্ত্রণ : ১৩ / রেলওয়ে কমান্ডেন্ট : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q28",
+      "question": "বাংলাদেশ সংবিধানের প্রস্তাবনার ওপর কী লেখা আছে?",
+      "options": [
+        "জনগণই ক্ষমতার মালিক",
+        "সর্বশক্তিমান আল্লাহর ওপর পূর্ণ আস্থা",
+        "বিসমিল্লাহির রাহমানির রাহিম",
+        "সংবিধানই সকল ক্ষমতার উৎস"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ সংবিধানের প্রস্তাবনার (Preamble) শীর্ষে 'বিসমিল্লাহির রাহমানির রাহিম' লেখা রয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পাবলিক সার্ভিস কমিশনে সহকারী পরিচালক : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q29",
+      "question": "বাংলাদেশের সংবিধানের প্রধান বৈশিষ্ট্য কয়টি?",
+      "options": [
+        "১২টি",
+        "১০টি",
+        "৫টি",
+        "১৫টি"
+      ],
+      "correctIndex": 0,
+      "explanation": "পাঠ্যবই ও সাধারণ জ্ঞানের প্রচলিত তথ্য অনুযায়ী বাংলাদেশের সংবিধানের প্রধান বৈশিষ্ট্য ১২টি।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক শিক্ষা অধিদপ্তরের হিসাব সহকারী : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q30",
+      "question": "বাংলাদেশের সাংবিধানিক নাম হলো—",
+      "options": [
+        "গণপ্রজাতন্ত্রী বাংলাদেশ",
+        "বাংলাদেশ",
+        "বাংলাদেশ প্রজাতন্ত্র",
+        "বাংলাদেশ ইসলামী প্রজাতন্ত্র"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১ নং অনুচ্ছেদ অনুযায়ী বাংলাদেশের সাংবিধানিক নাম 'গণপ্রজাতন্ত্রী বাংলাদেশ'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (সিলেট বিভাগ) : ০৫ / রাবি (আইন) : ০৩-০৪ / প্রতিরক্ষা মন্ত্রণালয়ে সাইফার অফিসার : ১৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q31",
+      "question": "বাংলাদেশ একটি—",
+      "options": [
+        "ইসলামী প্রজাতন্ত্র",
+        "গণপ্রজাতন্ত্র",
+        "প্রজাতন্ত্র",
+        "গণতান্ত্রিক প্রজাতন্ত্র"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১ নং অনুচ্ছেদ অনুযায়ী বাংলাদেশ একটি একক, স্বাধীন ও সার্বভৌম প্রজাতন্ত্র, যা 'গণপ্রজাতন্ত্রী বাংলাদেশ' নামে পরিচিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গণমাধ্যম ইনস্টিটিউটের সহকারী পরিচালক : ০৩ / ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০১-০২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q32",
+      "question": "বাংলাদেশের সাংবিধানিক নামের ইংরেজি পাঠ কী?",
+      "options": [
+        "People Republic of Bangladesh",
+        "Bangladesh People's Republic",
+        "The Republic of Bangladesh",
+        "The People's Republic of Bangladesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ইংরেজি পাঠের ১ নং অনুচ্ছেদ অনুযায়ী বাংলাদেশের সাংবিধানিক নাম 'The People's Republic of Bangladesh'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৭-০৮ / চট্টগ্রাম বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q33",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেওয়া হয়েছে?",
+      "options": [
+        "প্রথম",
+        "দ্বিতীয়",
+        "তৃতীয়",
+        "চতুর্থ"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশের সংবিধানের তৃতীয় (৩ নং) অনুচ্ছেদে বলা হয়েছে, 'প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (সমাজকর্ম বিভাগ) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q34",
+      "question": "সংবিধানের কোন অনুচ্ছেদ অনুযায়ী বাংলাদেশের নাগরিকগণ 'বাংলাদেশী' বলিয়া পরিচিত হবেন? / As per which Article of Bangladesh Constitution, the country's citizens are to be referred as 'Bangladeshis'?",
+      "options": [
+        "৬ (১)",
+        "৬ (২)",
+        "৭",
+        "৮"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৬(২) নং অনুচ্ছেদে উল্লেখ আছে, বাংলাদেশের জনগণ জাতি হিসেবে বাঙালি এবং নাগরিকগণ বাংলাদেশী বলিয়া পরিচিত হইবেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৮তম বিসিএস / প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (তিস্তা) : ১০ / JU (International Affairs) : 13-14"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q35",
+      "question": "বাংলাদেশের জাতীয়তা—",
+      "options": [
+        "বাঙালি",
+        "বাংলাদেশী",
+        "উভয়ই",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৬(২) অনুচ্ছেদ অনুসারে নাগরিকত্ব/জাতীয়তা হলো 'বাংলাদেশী' এবং জাতি হিসেবে 'বাঙালি'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সহকারী থানা মাধ্যমিক শিক্ষা কর্মকর্তা : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q36",
+      "question": "'All powers in the Republic belong to the people' is enshrined in the Constitution of Bangladesh by the Article: / 'প্রজাতন্ত্রের সকল ক্ষমতার মালিক জনগণ'—এ ঘোষণাটি বাংলাদেশ সংবিধানের কোন অনুচ্ছেদে উল্লিখিত হয়েছে?",
+      "options": [
+        "5 (2)",
+        "7 (1)",
+        "15 (3)",
+        "29 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৭(১) অনুচ্ছেদে বলা হয়েছে, প্রজাতন্ত্রের সকল ক্ষমতার মালিক জনগণ।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "ICB Senior Officer : 14 / ৩য় বিজেএস (সহকারী জজ) : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q37",
+      "question": "বাংলাদেশের সংবিধানের মূলনীতি কয়টি?",
+      "options": [
+        "১১টি",
+        "৬টি",
+        "৫টি",
+        "৪টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৮(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্র পরিচালনার মূলনীতি ৪টি: জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "১২তম বেসরকারি শিক্ষক নিবন্ধন : ১৫ / বহিরাগমন ও পাসপোর্ট অধিদপ্তরের সহকারী পরিচালক : ১১ / কুমিল্লা বিশ্ববিদ্যালয় : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q38",
+      "question": "বাংলাদেশ সংবিধানের মূলনীতি নয় কোনটি?",
+      "options": [
+        "জাতীয়তাবাদ",
+        "গণতন্ত্র",
+        "সমাজতন্ত্র",
+        "ধর্মনিরপেক্ষতা"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০০৬ সালের পরীক্ষায় পঞ্চম সংশোধনীর কারণে 'ধর্মনিরপেক্ষতা' মূলনীতিতে ছিল না; তবে ২০১১ সালের পঞ্চদশ সংশোধনীর পর এই চারটিই বাংলাদেশের সংবিধানের মূলনীতি।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আবাসন পরিদপ্তরের সহকারী পরিচালক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q39",
+      "question": "১৯৭২ সালের বাংলাদেশের সংবিধানে রাষ্ট্রীয় মূলনীতি—",
+      "options": [
+        "১০টি",
+        "৫টি",
+        "৪টি",
+        "৩টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৭২ সালের মূল সংবিধানে রাষ্ট্র পরিচালনার মূলনীতি ছিল ৪টি—জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বরিশাল বিশ্ববিদ্যালয় (খ ইউনিট) : ১৪-১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q40",
+      "question": "মানুষের মৌলিক চাহিদা কয়টি?",
+      "options": [
+        "৫টি",
+        "৪টি",
+        "৩টি",
+        "৭টি"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১৫(ক) অনুচ্ছেদ অনুযায়ী মানুষের মৌলিক চাহিদা বা জীবনধারণের মৌলিক উপকরণ ৫টি: অন্ন, বস্ত্র, আশ্রয়, শিক্ষা ও চিকিৎসা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (নাট্যকলা ও সঙ্গীত বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q41",
+      "question": "নিম্নলিখিত কোন পদটি বাংলাদেশ সরকার গ্রহণ করেছে?",
+      "options": [
+        "আদিবাসী",
+        "ক্ষুদ্র নৃগোষ্ঠী",
+        "উপজাতি",
+        "পাহাড়ী"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ সরকার ক্ষুদ্র নৃ-তাত্ত্বিক জনগোষ্ঠীর ক্ষেত্রে 'ক্ষুদ্র নৃগোষ্ঠী' পরিভাষাটি আনুষ্ঠানিকভাবে গ্রহণ করেছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (নৃবিজ্ঞান) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q42",
+      "question": "বাংলাদেশের সংবিধানের কত ধারায় শিক্ষার জন্য সাংবিধানিক অঙ্গীকার ব্যক্ত আছে? / Which article of the constitution of Bangladesh establishes the fundamental right to education for all?",
+      "options": [
+        "১৪ নং ধারা",
+        "১৫ নং ধারা",
+        "১৬ নং ধারা",
+        "১৭ নং ধারা"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ১৭ নং অনুচ্ছেদে অবৈতনিক ও বাধ্যতামূলক শিক্ষা নিশ্চিত করার সাংবিধানিক অঙ্গীকার ব্যক্ত করা হয়েছে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "স্বাস্থ্য সহকারী : ১০ / পরিবেশ অধিদপ্তর : ০৬ / Trust Bank Ltd. Asst. Officer : 12"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q43",
+      "question": "বাংলাদেশের সংবিধানের ২১(২) ধারায় বলা হয়েছে \"সকল সময়ে ............ চেষ্টা করা প্রজাতন্ত্রের কর্মে নিযুক্ত প্রত্যেক ব্যক্তির কর্তব্য\"। শূন্যস্থানটি পূরণ কর।",
+      "options": [
+        "জনগণের সেবা করিবার",
+        "রাষ্ট্রের প্রতি আনুগত্য প্রকাশ করিবার",
+        "সরকারের প্রতি আনুগত্য প্রকাশ করা",
+        "সংবিধানের প্রতি আনুগত্য প্রকাশ করা"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ২১(২) অনুচ্ছেদ অনুযায়ী 'সকল সময়ে জনগণের সেবা করিবার চেষ্টা করা প্রজাতন্ত্রের কর্মে নিযুক্ত প্রত্যেক ব্যক্তির কর্তব্য'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "১৮তম বিসিএস / মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রকের কার্যালয়ে গবেষণা কর্মকর্তা : ১৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q44",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণের কথা বলা হয়েছে?",
+      "options": [
+        "৩৭",
+        "১৫",
+        "২২",
+        "১১"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ২২ নং অনুচ্ছেদে বলা হয়েছে, রাষ্ট্রের নির্বাহী অঙ্গসমূহ হইতে বিচার বিভাগের পৃথকীকরণ রাষ্ট্র নিশ্চিত করবেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৮-০৯ / রাবি (নৃবিজ্ঞান) : ০৫-০৬ / টেলিফোন বোর্ডের সহকারী পরিচালক : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q45",
+      "question": "বাংলাদেশের সংবিধানের কোন ধারা বিলুপ্ত করা হয়েছিল?",
+      "options": [
+        "৯",
+        "১০",
+        "১১",
+        "১২"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধান (পঞ্চম সংশোধন) আইন, ১৯৭৯ দ্বারা ১২ নং অনুচ্ছেদ (ধর্মনিরপেক্ষতা) বিলুপ্ত করা হয়েছিল, যা ২০১১ সালে পঞ্চদশ সংশোধনীতে পুনর্বহাল হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "কারিগরি শিক্ষা অধিদপ্তরের অধীনে ইন্সট্রাক্টর (নন টেক) : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q46",
+      "question": "বাংলাদেশ সংবিধানের কোন ভাগে মৌলিক অধিকারের কথা বলা হয়েছে?",
+      "options": [
+        "প্রথম ভাগে",
+        "দ্বিতীয় ভাগে",
+        "তৃতীয় ভাগে",
+        "চতুর্থ ভাগে"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ সংবিধানের তৃতীয় ভাগে (২৬ থেকে ৪৭ক অনুচ্ছেদ) নাগরিকদের মৌলিক অধিকারসমূহ বর্ণিত হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় সংসদ সচিবালয়ে সহকারী গবেষণা অফিসার : ০৫, ০৬ / শ্রম অধিদপ্তরের রেজিস্ট্রার : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q47",
+      "question": "বাংলাদেশের সংবিধানে মৌলিক অধিকারের কতটি আর্টিকেল আছে?",
+      "options": [
+        "১০টি",
+        "১৮টি",
+        "২২টি",
+        "১৫টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ সংবিধানের তৃতীয় ভাগে ২৬ থেকে ৪৭ নং অনুচ্ছেদ পর্যন্ত মোট ২২টি অনুচ্ছেদে (৪৭ক-সহ ২৩টি) মৌলিক অধিকার রয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q48",
+      "question": "Fundamental rights of the citizens as provided in the Bangladesh constitution does not include— / নিচের কোনটি বাংলাদেশের সংবিধানে বর্ণিত মৌলিক অধিকার নয়?",
+      "options": [
+        "Freedom of speech (বাকস্বাধীনতা)",
+        "Freedom of association (সংগঠনের স্বাধীনতা)",
+        "Right to life and liberty (জীবন ও ব্যক্তি স্বাধীনতার অধিকার)",
+        "Right to happiness (সুখের অধিকার)"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাকস্বাধীনতা (৩৯), সংগঠনের স্বাধীনতা (৩৮) ও জীবন ও ব্যক্তিস্বাধীনতা (৩২) মৌলিক অধিকার হলেও 'সুখের অধিকার' বাংলাদেশের সংবিধানে নেই।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "IFIC Bank Ltd. Probationary Officer : 96"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q49",
+      "question": "'সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী'—সংবিধানের কোন অনুচ্ছেদে বর্ণিত আছে?",
+      "options": [
+        "২৭",
+        "২৮",
+        "৩০",
+        "৪৭"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ২৭ নং অনুচ্ছেদে আইনের দৃষ্টিতে সমতা ও আইনের সমান আশ্রয় লাভের অধিকারের কথা বলা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৫তম বিসিএস / ১৪তম বিসিএস / প্রধানমন্ত্রীর কার্যালয়ে সহকারী পরিচালক : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q50",
+      "question": "সংবিধানের কোন অনুচ্ছেদে 'রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী পুরুষের সমান অধিকার লাভ করিবেন' বলা আছে?",
+      "options": [
+        "১০ নং অনুচ্ছেদে",
+        "২১ (২) নং অনুচ্ছেদে",
+        "২৭ নং অনুচ্ছেদে",
+        "২৮ (২) নং অনুচ্ছেদে"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ২৮(২) নং অনুচ্ছেদে রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী ও পুরুষের সমান অধিকারের নিশ্চয়তা দেওয়া হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৭তম বিসিএস / দুদক সহকারী পরিচালক : ১০ / টেলিযোগাযোগ (আইন) : ১৩ / ইবি (বি) : ১৩-১৪ / সাব-রেজিস্ট্রার : ০৩ / পররাষ্ট্র মন্ত্রণালয় : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q51",
+      "question": "সংবিধানের ২৮(২) নং অনুচ্ছেদের বিষয়বস্তু কী?",
+      "options": [
+        "সকল নাগরিক আইনের দৃষ্টিতে সমান",
+        "সর্বস্তরে নারী-পুরুষের সমান অধিকার",
+        "সকল নাগরিকের চাকরি লাভের সুযোগ",
+        "জীবন ও ব্যক্তিস্বাধীনতার অধিকার"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ২৮(২) অনুচ্ছেদের মূল বিষয়বস্তু হলো রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী-পুরুষের সমান অধিকার।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "শ্রম পরিদপ্তরের সহকারী শ্রম পরিচালক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q52",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদ বলে রাষ্ট্র নারী, শিশু বা অনগ্রসর নাগরিকদের অগ্রগতির জন্য বিশেষ বিধান তৈরির ক্ষমতা পায়?",
+      "options": [
+        "২৫ (৭)",
+        "২৮ (৪)",
+        "৪০ (৩)",
+        "৪২"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ২৮(৪) অনুচ্ছেদ অনুযায়ী নারী, শিশু বা অনগ্রসর অংশের অগ্রগতির জন্য রাষ্ট্র বিশেষ বিধান প্রণয়ন করতে পারে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২১তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q53",
+      "question": "সংবিধানের কোন অনুচ্ছেদে সকল নাগরিকের আইনের আশ্রয় লাভের অধিকারের উল্লেখ রয়েছে?",
+      "options": [
+        "২৭ নং অনুচ্ছেদ",
+        "৩১ নং অনুচ্ছেদ",
+        "৩২ নং অনুচ্ছেদ",
+        "৩৩ নং অনুচ্ছেদ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৩১ নং অনুচ্ছেদে সকল নাগরিকের আইনের আশ্রয় লাভের অধিকার (Right to protection of law) উল্লেখ রয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ টেলিভিশন অফিসে রিসার্চ অফিসার : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q54",
+      "question": "মানুষের ব্যক্তিস্বাধীনতা নিরাপত্তার অধিকারকে কোন ধরনের অধিকার বলা হয়?",
+      "options": [
+        "রাজনৈতিক অধিকার",
+        "সামাজিক অধিকার",
+        "মানবাধিকার",
+        "মৌলিক অধিকার"
+      ],
+      "correctIndex": 3,
+      "explanation": "জীবন ও ব্যক্তিস্বাধীনতার অধিকার (অনুচ্ছেদ ৩২) বাংলাদেশ সংবিধানের তৃতীয় ভাগে বর্ণিত একটি মৌলিক অধিকার।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "দুর্নীতি দমন ব্যুরোর সহকারী পরিদর্শক : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q55",
+      "question": "সংবিধানের কোন অনুচ্ছেদে 'চলাফেরার স্বাধীনতা' উল্লেখ রয়েছে?",
+      "options": [
+        "৩৬ নং অনুচ্ছেদ",
+        "৩০ নং অনুচ্ছেদ",
+        "৩৭ নং অনুচ্ছেদ",
+        "৩১ নং অনুচ্ছেদ"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ সংবিধানের ৩৬ নং অনুচ্ছেদে নাগরিকদের চলাফেরার স্বাধীনতা (Freedom of Movement) বর্ণিত আছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q56",
+      "question": "চিন্তা ও বিবেকের স্বাধীনতার বিষয়টি আমাদের সংবিধানের কোন অনুচ্ছেদে বর্ণিত?",
+      "options": [
+        "২৭",
+        "৩০",
+        "৩৯",
+        "৪০"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৩৯ নং অনুচ্ছেদে চিন্তা ও বিবেকের স্বাধীনতা এবং বাক-স্বাধীনতার নিশ্চয়তা দেওয়া হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "খাদ্য অধিদপ্তরে খাদ্য পরিদর্শক : ১১ / ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q57",
+      "question": "বাংলাদেশের প্রত্যেক নাগরিকের সম্পত্তি অর্জন, ধারণ, হস্তান্তর বা অন্যভাবে বিলি-ব্যবস্থা করার অধিকার থাকবে বলে বলা হয়েছে বাংলাদেশ সংবিধানের—",
+      "options": [
+        "৪২ নং অনুচ্ছেদে",
+        "২৫ নং অনুচ্ছেদে",
+        "৩০ নং অনুচ্ছেদে",
+        "২৭ নং অনুচ্ছেদে"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৪২(১) নং অনুচ্ছেদে নাগরিকদের সম্পত্তির অধিকার সম্পর্কে এই বিধান বর্ণিত হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "শ্রম অধিদপ্তরে জনশক্তি, কর্মসংস্থান ও প্রশিক্ষণ ব্যুরো উপসহকারী পরিচালক (শ্রম) : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q58",
+      "question": "বাংলাদেশ সংবিধানের কত ধারায় মৌলিক অধিকার বলবৎকরণ সম্পর্কে বলা আছে?",
+      "options": [
+        "৩৯ ধারা",
+        "৪৩ ধারা",
+        "৪৪ ধারা",
+        "৪৫ ধারা"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৪৪ নং অনুচ্ছেদে মৌলিক অধিকার বলবৎকরণের (Enforcement of fundamental rights) বিধান রয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q59",
+      "question": "মৌলিক অধিকার লঙ্ঘন হলে সংবিধানের কোন ধারায় মামলার ক্ষমতা দেওয়া আছে?",
+      "options": [
+        "ধারা ৪৪ এ",
+        "ধারা ৪৭ এ",
+        "ধারা ১০২ এ",
+        "ধারা ১০৩ এ"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৪৪ নং অনুচ্ছেদ অনুযায়ী এবং ১০২(১) নং অনুচ্ছেদের অধীনে মৌলিক অধিকার লঙ্ঘিত হলে হাইকোর্ট বিভাগে মামলা বা রিট করার ক্ষমতা দেওয়া আছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q60",
+      "question": "বাংলাদেশ সংবিধানের তৃতীয় ভাগের মৌলিক অধিকারসমূহ বলবৎ করার জন্য কোনো সংক্ষুব্ধ ব্যক্তি কোন অনুচ্ছেদ বলে আদালতে আবেদন করতে পারে?",
+      "options": [
+        "৭",
+        "১১",
+        "১০২",
+        "৩১"
+      ],
+      "correctIndex": 2,
+      "explanation": "মৌলিক অধিকারসমূহ বলবৎ করার জন্য সংক্ষুব্ধ ব্যক্তি সংবিধানের ১০২(১) অনুচ্ছেদ অনুযায়ী হাইকোর্ট বিভাগে আবেদন করতে পারেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় রাজস্ব বোর্ড সহকারী রাজস্ব কর্মকর্তা : ১২ / অর্থ মন্ত্রণালয়ের অধীন প্রশাসনিক কর্মকর্তা : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q61",
+      "question": "সংবিধানের কোন অনুচ্ছেদে রিট আবেদন করা যায়?",
+      "options": [
+        "১০১",
+        "১০০",
+        "১০২",
+        "১০৩"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ সংবিধানের ১০২ নং অনুচ্ছেদ অনুযায়ী হাইকোর্ট বিভাগে রিট আবেদন করা যায়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পরিবার পরিকল্পনা অধিদপ্তর হিসাব রক্ষক : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q62",
+      "question": "বাংলাদেশের সংবিধান নাগরিকদের মৌলিক অধিকার নিশ্চিত করার দায়িত্ব দিয়েছে—",
+      "options": [
+        "হাইকোর্ট",
+        "সুপ্রিম কোর্ট",
+        "জজ কোর্ট",
+        "আপিল বিভাগ"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৪৪ ও ১০২ অনুচ্ছেদ অনুসারে মৌলিক অধিকার বলবৎ ও নিশ্চিত করার প্রাথমিক দায়িত্ব সুপ্রিম কোর্টের হাইকোর্ট বিভাগের ওপর ন্যস্ত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (বি ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q63",
+      "question": "জনস্বার্থ রিট মামলার আবেদন কোথায় করা হয়?",
+      "options": [
+        "হাইকোর্ট বিভাগে",
+        "আপিল বিভাগে",
+        "মানবাধিকার কমিশনে",
+        "আইন মন্ত্রণালয়ে"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১০২ অনুচ্ছেদ অনুযায়ী জনস্বার্থ রিটসহ সকল রিট মামলার আবেদন সুপ্রিম কোর্টের হাইকোর্ট বিভাগে করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (এইচ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q64",
+      "question": "ব্যক্তি স্বাধীনতার অন্যতম রক্ষাকবচ হলো—",
+      "options": [
+        "আইন বিভাগ",
+        "বিচার বিভাগ",
+        "শাসন বিভাগ",
+        "গণতন্ত্র"
+      ],
+      "correctIndex": 1,
+      "explanation": "বিচার বিভাগ নাগরিকদের মৌলিক অধিকার ও ব্যক্তিস্বাধীনতার অন্যতম প্রধান রক্ষাকবচ হিসেবে কাজ করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (সি ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q65",
+      "question": "যুদ্ধাপরাধীদের বিচারসংক্রান্ত সংবিধানের অনুচ্ছেদটি হলো—",
+      "options": [
+        "৪৭",
+        "২৫",
+        "৩১",
+        "৭০"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৪৭(৩) নং অনুচ্ছেদে গণহত্যাজনিত অপরাধ, মানবতাবিরোধী অপরাধ বা যুদ্ধাপরাধের বিচারসংক্রান্ত বিধান রয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (সাংবাদিকতা ও গণমাধ্যম) : ১৩-১৪ / চট্টগ্রাম বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q66",
+      "question": "বাংলাদেশের রাষ্ট্রপতি কীভাবে নির্বাচিত হন?",
+      "options": [
+        "জনগণের সরাসরি ভোটে",
+        "জাতীয় সংসদে সদস্যদের ভোটে",
+        "প্রধানমন্ত্রী কর্তৃক",
+        "প্রধান বিচারপতি কর্তৃক"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের সংবিধানের ৪৮(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি জাতীয় সংসদের সদস্যদের ভোটে (পরোক্ষ নির্বাচনে) নির্বাচিত হন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q67",
+      "question": "সংসদীয় পদ্ধতিতে সর্বোচ্চ পদমর্যাদার অধিকারী কে?",
+      "options": [
+        "স্পিকার",
+        "প্রধান বিচারপতি",
+        "প্রধানমন্ত্রী",
+        "রাষ্ট্রপতি"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংসদীয় শাসনব্যবস্থায় রাষ্ট্রের প্রধান এবং সর্বোচ্চ পদমর্যাদার অধিকারী ব্যক্তি হলেন রাষ্ট্রপতি।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (খ ইউনিট) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q68",
+      "question": "সংবিধানের কোন অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতির অভিশংসন (ইমপিচমেন্ট) সম্ভব?",
+      "options": [
+        "৫১ অনুচ্ছেদ",
+        "৫২ অনুচ্ছেদ",
+        "৫৩ অনুচ্ছেদ",
+        "৫৪ অনুচ্ছেদ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৫২ নং অনুচ্ছেদে সংবিধান লঙ্ঘন বা গুরুতর অসদাচরণের অভিযোগে রাষ্ট্রপতিকে অভিশংসনের (Impeachment) বিধান রয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q69",
+      "question": "বাংলাদেশের রাষ্ট্রপতির অভিশংসন করেন কে?",
+      "options": [
+        "সুপ্রিমকোর্ট",
+        "জাতীয় সংসদ",
+        "প্রধানমন্ত্রী",
+        "স্পিকার"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৫২ অনুচ্ছেদ অনুযায়ী জাতীয় সংসদ মোট সদস্য সংখ্যার অন্যূন দুই-তৃতীয়াংশ ভোটে রাষ্ট্রপতিকে অভিশংসন করতে পারে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ঘ-ইউনিট) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q70",
+      "question": "কে প্রধানমন্ত্রীকে নিয়োগ দেন?",
+      "options": [
+        "জনগণ",
+        "জাতীয় সংসদ",
+        "রাষ্ট্রপতি",
+        "মন্ত্রিসভা"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৫৬(৩) অনুচ্ছেদ অনুযায়ী জাতীয় সংসদের সংখ্যাগরিষ্ঠ সদস্যের আস্থাভাজন সংসদ সদস্যকে রাষ্ট্রপতি প্রধানমন্ত্রী পদে নিয়োগ দান করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q71",
+      "question": "প্রধানমন্ত্রীর নিয়োগের বাইরে রাষ্ট্রপতি প্রধানমন্ত্রীর পরামর্শ ব্যতীত কোন কাজ এককভাবে করতে পারেন?",
+      "options": [
+        "প্রধান বিচারপতি নিয়োগ",
+        "প্রধান নির্বাচন কমিশনার নিয়োগ",
+        "অডিটর জেনারেল নিয়োগ",
+        "পাবলিক সার্ভিস কমিশনের চেয়ারম্যান নিয়োগ"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৪৮(৩) অনুচ্ছেদ অনুযায়ী প্রধানমন্ত্রী ও প্রধান বিচারপতি নিয়োগের ক্ষেত্র ব্যতীত রাষ্ট্রপতি প্রধানমন্ত্রীর পরামর্শ অনুযায়ী কার্য করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২১তম বিসিএস / চট্টগ্রাম বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q72",
+      "question": "রাষ্ট্রপতি কোন ধারার বিধানমতে কারো সাথে কোনো পরামর্শ ছাড়াই প্রধান বিচারপতি নিয়োগ দিতে পারেন?",
+      "options": [
+        "৪৪ ধারা",
+        "৭ (১) ধারা",
+        "৪৮ (৩) ধারা",
+        "৭ (২) ধারা"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৪৮(৩) অনুচ্ছেদ মোতাবেক রাষ্ট্রপতি কারো পরামর্শ ছাড়াই এককভাবে প্রধানমন্ত্রী ও প্রধান বিচারপতিকে নিয়োগ দিতে পারেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় সঞ্চয় পরিদপ্তরের সহকারী পরিচালক : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q73",
+      "question": "According to the Constitution of Bangladesh what is the minimum age to become the President? / বাংলাদেশের সংবিধান অনুযায়ী কোনো ব্যক্তিকে রাষ্ট্রপতি হতে হলে তাঁর বয়স কমপক্ষে কত বছর হবে?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৪৮(৪)(ক) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি নির্বাচিত হওয়ার ন্যূনতম বয়স ৩৫ বছর।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Sonali, Janata, Agrani Bank SO : 08 / প্রাথমিক হিসাব সহকারী : ১১ / সওজ উপসহকারী : ১০ / খাদ্য পরিদর্শক : ০৯ / ঢাবি (খ) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q74",
+      "question": "সংবিধান অনুযায়ী বাংলাদেশে প্রধানমন্ত্রী হওয়ার ন্যূনতম বয়স—",
+      "options": [
+        "২৫ বছর",
+        "৩০ বছর",
+        "৩৫ বছর",
+        "৪০ বছর"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংসদ সদস্য হওয়ার ন্যূনতম বয়স ২৫ বছর হওয়ায় প্রধানমন্ত্রী হওয়ার ন্যূনতম বয়সও ২৫ বছর।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বেসামরিক বিমান ও পর্যটন মন্ত্রণালয়ের অধীন প্রশাসনিক কর্মকর্তা : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q75",
+      "question": "Which is the minimum age requirement to be the Prime Minister of Bangladesh? / বাংলাদেশের প্রধানমন্ত্রী হতে হলে ন্যূনতম বয়স কত দরকার?",
+      "options": [
+        "30",
+        "20",
+        "25",
+        "35"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৬৬(১) অনুচ্ছেদ অনুযায়ী সংসদ সদস্য ও প্রধানমন্ত্রী হওয়ার ন্যূনতম বয়স ২৫ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Sonali, Janata & Agrani Bank Officer : 08 / IFIC PO : 04 / ১৮তম বিসিএস / বিআরডিবি : ১৪ / পিইডিপি-৩ : ১২ / স্বাস্থ্য সহকারী : ১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q76",
+      "question": "বাংলাদেশের সংবিধান অনুযায়ী মন্ত্রীদের বয়স কমপক্ষে কত হবে?",
+      "options": [
+        "১৮ বছর",
+        "২৫ বছর",
+        "৩০ বছর",
+        "৩৫ বছর"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধান অনুযায়ী মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রীদের বয়স কমপক্ষে ২৫ বছর হতে হবে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আবহাওয়া অধিদপ্তরের সহকারী আবহাওয়াবিদ : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q77",
+      "question": "বাংলাদেশের জাতীয় সংসদের স্পিকার পদে প্রার্থী হওয়ার জন্য প্রার্থীর বয়স ন্যূনতম কত হওয়া দরকার?",
+      "options": [
+        "পঁচিশ বছর",
+        "চল্লিশ বছর",
+        "ত্রিশ বছর",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংসদ সদস্যদের মধ্য থেকে স্পিকার নির্বাচিত হন বলে স্পিকার হওয়ার ন্যূনতম বয়স পঁচিশ বছর।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় সংসদ সচিবালয়ের অধীনে সহকারী সচিব : ১৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q78",
+      "question": "কোনো ব্যক্তির জাতীয় সংসদের সদস্য হওয়ার জন্য ন্যূনতম বয়স—",
+      "options": [
+        "২৫ বছর",
+        "১৮ বছর",
+        "৩০ বছর",
+        "২০ বছর"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৬৬(১) অনুচ্ছেদ অনুযায়ী বাংলাদেশের নাগরিক এবং ন্যূনতম ২৫ বছর বয়সী ব্যক্তি জাতীয় সংসদের সদস্য হওয়ার যোগ্য।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "কুমিল্লা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৮-০৯ / ইসলামী বিশ্ববিদ্যালয় (খ ইউনিট) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q79",
+      "question": "কার কর্তৃত্বের ওপর আদালতের কোনো এখতিয়ার নেই?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "প্রধান বিচারপতি",
+        "রাষ্ট্রপতি",
+        "সেনাপ্রধান"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৫১ নং অনুচ্ছেদ অনুযায়ী দায়িত্ব পালনকালে রাষ্ট্রপতিকে কোনো আদালতে জবাবদিহি করতে হয় না।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পল্লী বিদ্যুতায়ন বোর্ড : ১৫ / রাবি (ঙ) : ১৩-১৪ / প্রাক-প্রাথমিক (সুরমা) : ১৩ / পিএসসি সহকারী পরিচালক : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q80",
+      "question": "বাংলাদেশের সংবিধানের কত নম্বর অনুচ্ছেদে রাষ্ট্রপতির সাধারণ ক্ষমা সংক্রান্ত বিধান রয়েছে?",
+      "options": [
+        "২৭",
+        "৪৯",
+        "৫২",
+        "৫৪"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৪৯ নং অনুচ্ছেদে রাষ্ট্রপতির ক্ষমা প্রদর্শনের অধিকার (Prerogative of mercy) বর্ণিত হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ই ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q81",
+      "question": "বাংলাদেশের সংবিধান অনুযায়ী প্রধানমন্ত্রী ও অন্যান্য মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রীকে নিয়োগ দান করেন—",
+      "options": [
+        "রাষ্ট্রপতি",
+        "জাতীয় সংসদ",
+        "সুপ্রিম কোর্ট",
+        "সরকারি দল"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৫৬(২) অনুচ্ছেদ অনুসারে রাষ্ট্রপতি প্রধানমন্ত্রী ও অন্যান্য মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রীদিগকে নিয়োগ দান করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (সরকার ও রাজনীতি) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q82",
+      "question": "বাংলাদেশের সংবিধানের কত ধারা মোতাবেক রাষ্ট্রপতি মন্ত্রী ও প্রতিমন্ত্রীর নিযুক্তি দেন?",
+      "options": [
+        "২৫ (১) ধারা",
+        "৫০ ধারা",
+        "৫০ (১) ধারা",
+        "৫৬ (২) ধারা"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৫৬(২) ধারা বা অনুচ্ছেদ মোতাবেক রাষ্ট্রপতি মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রীদের নিয়োগ দেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q83",
+      "question": "বাংলাদেশের মন্ত্রিপরিষদ তাদের কাজকর্মের জন্য কার কাছে দায়ী?",
+      "options": [
+        "রাষ্ট্রপতির কাছে",
+        "জনগণের কাছে",
+        "জাতীয় সংসদের কাছে",
+        "এর কোনোটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৫৫(৩) অনুচ্ছেদ অনুযায়ী মন্ত্রিসভা যৌথভাবে জাতীয় সংসদের নিকট দায়ী থাকে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ইছামতী) : ১০ / পররাষ্ট্র মন্ত্রণালয়ের প্রশাসনিক কর্মকর্তা : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q84",
+      "question": "অনুসৃত নীতি ও কার্যাবলির জন্য বাংলাদেশের কেবিনেট দায়ী থাকে—",
+      "options": [
+        "জনগণের কাছে",
+        "রাষ্ট্রপতির কাছে",
+        "জাতীয় সংসদের কাছে",
+        "প্রধানমন্ত্রীর কাছে"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংসদীয় সরকার ব্যবস্থায় সংবিধানের ৫৫(৩) অনুচ্ছেদ অনুযায়ী কেবিনেট বা মন্ত্রিসভা যৌথভাবে জাতীয় সংসদের কাছে দায়ী থাকে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পাবলিক সার্ভিস কমিশন সচিবালয়ের সহকারী সচিব : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q85",
+      "question": "সংবিধান অনুযায়ী বাংলাদেশে সর্বাধিক কতজনকে Technocrat মন্ত্রী নিয়োগ করা যায়?",
+      "options": [
+        "তিন-দশমাংশ",
+        "দুই-দশমাংশ",
+        "পাঁচ-দশমাংশ",
+        "এক দশমাংশ"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৫৬(২) অনুচ্ছেদ অনুযায়ী মন্ত্রিসভার সদস্যদের সর্বাধিক এক-দশমাংশ সংসদ সদস্য নন এমন ব্যক্তি (টেকনোক্র্যাট মন্ত্রী) হতে পারেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q86",
+      "question": "প্রধানমন্ত্রী তাঁর মন্ত্রিসভার সদস্যদের কত অংশ সদস্য সংসদের বাইরে থেকে নিয়োগ করতে পারেন?",
+      "options": [
+        "এক-দশমাংশ",
+        "এক-শতাংশ",
+        "দুই-দশমাংশ",
+        "কিয়দাংশ"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৫৬(২) অনুচ্ছেদ অনুযায়ী মন্ত্রিসভার অন্যূন নয়-দশমাংশ সংসদ সদস্যদের মধ্য থেকে এবং সর্বাধিক এক-দশমাংশ সংসদের বাইরে থেকে নিয়োগ করা যায়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "দুর্নীতি দমন কমিশনের সহকারী পরিচালক : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q87",
+      "question": "Who is the Supreme Commander of Defence in Bangladesh? / বাংলাদেশ সশস্ত্র বাহিনীর সর্বাধিনায়ক হচ্ছেন—",
+      "options": [
+        "Chief of Army Staff",
+        "President",
+        "Prime Minister",
+        "Chief Advisor"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৬১ নং অনুচ্ছেদ অনুযায়ী বাংলাদেশের প্রতিরক্ষা কর্মবিভাগের সর্বাধিনায়কতা রাষ্ট্রপতির ওপর ন্যস্ত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "RU (Public Admin) : 08-09 / ববি (খ) : ১৪-১৫ / কারা তত্ত্বাবধায়ক : ১৩ / চবি (খ) : ০৭-০৮ / পরিবেশ গবেষণা কর্মকর্তা : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q88",
+      "question": "বাংলাদেশের সংবিধান অনুসারে কে যুদ্ধ ঘোষণা করতে পারেন?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "সামরিক বাহিনী প্রধান",
+        "জাতীয় সংসদ"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৬৩ নং অনুচ্ছেদ অনুযায়ী সংসদের সম্মতি ব্যতীত যুদ্ধ ঘোষণা করা যাবে না।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (খ ইউনিট) : ১৩-১৪ / জগন্নাথ বিশ্ববিদ্যালয় (খ ইউনিট) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q89",
+      "question": "Who is the highest law officer in Bangladesh? / বাংলাদেশ সরকারের প্রধান আইনজীবীকে বলা হয়—",
+      "options": [
+        "Attorney General",
+        "Law Secretary",
+        "Chief Justice",
+        "Law Minister"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৬৪ নং অনুচ্ছেদ অনুযায়ী অ্যাটর্নি জেনারেল বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা বা আইনজীবী।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Pubali Bank Senior Officer : 13 / ববি (খ) : ১৪-১৫ / রাবি (ভূগোল) : ০৭-০৮ / বিআরটিএ মোটর পরিদর্শক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q90",
+      "question": "How many Attorney General(s) does Bangladesh have? / বাংলাদেশে কতজন অ্যাটর্নি জেনারেল আছেন?",
+      "options": [
+        "64",
+        "10",
+        "1",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৬৪ নং অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি বাংলাদেশের জন্য একজন অ্যাটর্নি জেনারেল নিয়োগ করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (Public Administration) : 13-14"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q91",
+      "question": "বাংলাদেশের অ্যাটর্নি জেনারেল পদে নিয়োগ দান করেন কে?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "আইনমন্ত্রী",
+        "স্পিকার"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৬৪(১) অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্টের বিচারক হওয়ার যোগ্য কোনো ব্যক্তিকে রাষ্ট্রপতি অ্যাটর্নি জেনারেল পদে নিয়োগ দেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (বাতিল পরীক্ষা) : ০২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q92",
+      "question": "বাংলাদেশের জাতীয় সংসদ কয় কক্ষ বিশিষ্ট?",
+      "options": [
+        "এক কক্ষ",
+        "দুই বা দ্বিকক্ষ",
+        "তিন কক্ষ",
+        "বহুকক্ষ বিশিষ্ট"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৬৫ নং অনুচ্ছেদ অনুযায়ী বাংলাদেশের আইনসভা 'জাতীয় সংসদ' এককক্ষবিশিষ্ট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৬তম বিসিএস / আবহাওয়া অধিদপ্তরের সহকারী আবহাওয়াবিদ : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q93",
+      "question": "বাংলাদেশের সংবিধানে যে এক কক্ষবিশিষ্ট আইনসভার ব্যবস্থা করা হয়েছে, তার নাম কী?",
+      "options": [
+        "দুর্নীতি দমন কমিশন",
+        "জাতীয় সংসদ",
+        "নির্বাচন কমিশন",
+        "সুপ্রিম কোর্ট"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৬৫(১) অনুচ্ছেদ অনুযায়ী বাংলাদেশের এককক্ষবিশিষ্ট আইনসভার নাম 'জাতীয় সংসদ'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় বিশ্ববিদ্যালয় : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q94",
+      "question": "কে আইন প্রণয়ন করেন?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "বিচার বিভাগ",
+        "আইনসভা",
+        "শাসন বিভাগ"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৬৫(১) অনুচ্ছেদ অনুযায়ী প্রজাতন্ত্রের আইন প্রণয়ন ক্ষমতা আইনসভা অর্থাৎ জাতীয় সংসদের ওপর ন্যস্ত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ঢাকা বিভাগ) : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q95",
+      "question": "বাংলাদেশে কোন ব্যক্তি বা প্রতিষ্ঠান আইন প্রণয়ন করে থাকে?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "জাতীয় সংসদ",
+        "বিচার বিভাগ",
+        "প্রশাসন বিভাগ"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশে আইন প্রণয়নকারী সর্বোচ্চ প্রতিষ্ঠান হলো জাতীয় সংসদ।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "সোনালী ব্যাংক অফিসার (ক্যাশ) : ১৪ / রাবি (আইন) : ০৭-০৮ / পূবালী ব্যাংক জুনিয়র অফিসার : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q96",
+      "question": "দেশের সর্বোচ্চ আইন প্রণয়নকারী কর্তৃপক্ষ কে?",
+      "options": [
+        "আইন বিভাগ",
+        "শাসন বিভাগ",
+        "বিচার বিভাগ",
+        "মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রক"
+      ],
+      "correctIndex": 0,
+      "explanation": "রাষ্ট্রের তিনটি বিভাগের মধ্যে আইন বিভাগ (জাতীয় সংসদ) দেশের সর্বোচ্চ আইন প্রণয়নকারী কর্তৃপক্ষ।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q97",
+      "question": "What is the name of the Parliament of Bangladesh in English? / বাংলাদেশের জাতীয় সংসদের ইংরেজি নাম—",
+      "options": [
+        "Parliament of Bangladesh",
+        "National Parliament",
+        "House of the Nation",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ইংরেজি পাঠের ৬৫(১) অনুচ্ছেদে বাংলাদেশের জাতীয় সংসদকে 'House of the Nation' নামে অভিহিত করা হয়েছে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Probashi Kallyan Bank Officer (Cash) : 14 / মাউশি : ১৩ / ঢাবি (ঘ) : ০৮-০৯ / চবি (ঙ) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q98",
+      "question": "বাংলাদেশের বর্তমান জাতীয় সংসদের সদস্য সংখ্যা কত?",
+      "options": [
+        "৩০০",
+        "৩১০",
+        "৩৪৫",
+        "৩৫০"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রত্যক্ষ ভোটে নির্বাচিত ৩০০ জন এবং ৫০টি সংরক্ষিত মহিলা আসনসহ জাতীয় সংসদের মোট সদস্য সংখ্যা ৩৫০ জন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "উপসহকারী কৃষি কর্মকর্তা : ১১ / উপজেলা পোস্ট মাস্টার : ১০ / ঢাবি (খ) : ০৫-০৬ / প্রাথমিক সহকারী শিক্ষক : ৯০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q99",
+      "question": "Number of reserved seats for women in the National Parliament of Bangladesh is— / বাংলাদেশ জাতীয় সংসদে নারীদের জন্য সংরক্ষিত আসন কয়টি?",
+      "options": [
+        "25",
+        "30",
+        "45",
+        "50"
+      ],
+      "correctIndex": 3,
+      "explanation": "পঞ্চদশ সংশোধনীর মাধ্যমে সংবিধানের ৬৫(৩) অনুচ্ছেদ অনুযায়ী জাতীয় সংসদে নারীদের জন্য সংরক্ষিত আসন ৫০টি করা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "JU (Public Admin) : 13-14 / Dhaka Bank : 11 / Pubali Bank : 10 / Mercantile Bank : 10 / ২০তম ও ১৫তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q100",
+      "question": "In a parliament, there will always be— / সংসদে সবসময় থাকবে—",
+      "options": [
+        "The president (রাষ্ট্রপতি)",
+        "The Leader of the opposition (বিরোধীদলীয় নেতা)",
+        "The MPs (সংসদ সদস্যগণ)",
+        "The Prime Minister (প্রধানমন্ত্রী)"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংসদ গঠিত হয় সংসদ সদস্যদের (MPs বা Member of Parliament) নিয়ে, তাই সংসদে সবসময় সংসদ সদস্যগণ থাকবেন।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank Asst. Director : 01"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q101",
+      "question": "সাংসদের প্রধান কাজ কী?",
+      "options": [
+        "যুতসই আইন প্রণয়ন",
+        "আইনের ব্যাখ্যা দান",
+        "আইনসমূহের প্রয়োগ",
+        "বিচারিক কার্য সম্পাদন"
+      ],
+      "correctIndex": 0,
+      "explanation": "আইনসভার সদস্য বা সাংসদদের প্রধান কাজ হলো রাষ্ট্রের জন্য যুতসই ও উপযোগী আইন প্রণয়ন করা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (ভূগোল ও পরিবেশবিদ্যা বিভাগ) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q102",
+      "question": "একজন সংসদ সদস্য স্পিকারের অনুমতি ছাড়া কত দিন সংসদের বাইরে থাকতে পারবে?",
+      "options": [
+        "৩০ দিন",
+        "৪৫ দিন",
+        "৬০ দিন",
+        "৯০ দিন"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৬৭(১)(খ) অনুচ্ছেদ অনুযায়ী সংসদের অনুমতি না নিয়ে একাদিক্রমে ৯০ বৈঠক দিবস অনুপস্থিত থাকলে সংসদ সদস্যের আসন শূন্য হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ জরিপ অধিদপ্তরের সহকারী সুপারিনটেনডেন্ট অব সার্ভে : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q103",
+      "question": "জাতীয় সংসদে নির্বাচিত কোনো সদস্য একটানা কত দিন অনুপস্থিত থাকলে তার সদস্যপদ বাতিল করার বিধান সংবিধানে রাখা হয়েছে?",
+      "options": [
+        "৩০ দিন",
+        "৬০ দিন",
+        "৯০ দিন",
+        "১২০ দিন"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৬৭(১)(খ) অনুচ্ছেদ অনুযায়ী কোনো সংসদ সদস্য সংসদের অনুমতি ছাড়া একাদিক্রমে ৯০ বৈঠক দিবস অনুপস্থিত থাকলে সদস্যপদ বাতিল হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "নির্বাচন কমিশন সচিবালয়ে উপজেলা/থানা নির্বাচন অফিসার : ০৮ / আবহাওয়া অধিদপ্তর : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q104",
+      "question": "Who calls upon the Assembly of National Parliament of Bangladesh? / বাংলাদেশের জাতীয় সংসদের অধিবেশন আহ্বান করেন কে?",
+      "options": [
+        "President",
+        "Speaker",
+        "Prime Minister",
+        "The members of the parliament"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী সরকারি বিজ্ঞপ্তি দ্বারা রাষ্ট্রপতি জাতীয় সংসদের অধিবেশন আহ্বান, স্থগিত ও ভঙ্গ করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Krishi Bank Officer : 12 / রাবি : ০৭-০৮ / ২৪তম বিসিএস (বাতিল) / পল্লী উন্নয়ন : ১৩ / অডিটর : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q105",
+      "question": "বাংলাদেশ জাতীয় সংসদে কোরাম হয় কত সদস্যের উপস্থিতিতে? / How many members of the Jatiya Sangsad constitute the quorum?",
+      "options": [
+        "৫৭ জন",
+        "৬০ জন",
+        "৬২ জন",
+        "৬৫ জন"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৭৫(২) অনুচ্ছেদ অনুযায়ী সংসদের বৈঠক পরিচালনার জন্য কোরাম গঠনে ন্যূনতম ৬০ জন সদস্যের উপস্থিতি প্রয়োজন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৫তম বিসিএস / ২১তম বিসিএস / ববি : ১৪-১৫ / ঢাবি (ঘ) : ১২-১৩ / Pubali Bank Junior Officer : 13"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q106",
+      "question": "বাংলাদেশে একজন সংসদ সদস্য কত বছরের জন্য নির্বাচিত হন?",
+      "options": [
+        "৪ বছর",
+        "৫ বছর",
+        "৬ বছর",
+        "৭ বছর"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৭২(৩) অনুচ্ছেদ অনুযায়ী প্রথম বৈঠকের তারিখ থেকে ৫ বছর মেয়াদের জন্য জাতীয় সংসদ ও সংসদ সদস্যগণ নির্বাচিত হন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (অবাণিজ্য) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q107",
+      "question": "সংসদের এক অধিবেশনের সমাপ্তি ও পরবর্তী অধিবেশনের বৈঠকের মধ্যে কতদিনের বেশি বিরতি থাকবে না?",
+      "options": [
+        "৩০ দিন",
+        "৪০ দিন",
+        "৫০ দিন",
+        "৬০ দিন"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী সংসদের এক অধিবেশনের সমাপ্তি ও পরবর্তী অধিবেশনের প্রথম বৈঠকের মধ্যে ৬০ দিনের বেশি বিরতি থাকবে না।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গৃহায়ণ ও গণপূর্ত মন্ত্রণালয়ের থানা প্রকৌশলী (সিভিল) : ৯৯ / থানা সহকারী শিক্ষা অফিসার : ৯৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q108",
+      "question": "সংসদের অধিবেশন সমাপ্ত হওয়ার কত দিন পর আবার অধিবেশন ডাকা বাধ্যতামূলক?",
+      "options": [
+        "৯০ দিন",
+        "৬০ দিন",
+        "৭০ দিন",
+        "৮০ দিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী সংসদের এক অধিবেশনের সমাপ্তি ও পরবর্তী অধিবেশনের প্রথম বৈঠকের মধ্যে ৬০ দিনের অতিরিক্ত বিরতি থাকবে না।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক : ১২ / নির্বাচন কমিশন সচিবালয় : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q109",
+      "question": "সাধারণ নির্বাচনের কত দিনের মধ্যে সংসদ আহ্বান করতে হয়?",
+      "options": [
+        "১৫ দিন",
+        "৩০ দিন",
+        "৬০ দিন",
+        "৯০ দিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৭২(২) অনুচ্ছেদ অনুসারে সাধারণ নির্বাচনের ফলাফল ঘোষণার ৩০ দিনের মধ্যে সংসদ আহ্বান করতে হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (চট্টগ্রাম বিভাগ) : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q110",
+      "question": "সংসদে 'casting vote' কী?",
+      "options": [
+        "সংসদের নেত্রীর ভোট",
+        "হুইপের ভোট",
+        "স্পিকারের ভোট",
+        "রাষ্ট্রপতির ভোট"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৭৫(১)(খ) অনুচ্ছেদ অনুযায়ী সংসদে কোনো বিষয়ে পক্ষে ও বিপক্ষে সমসংখ্যক ভোট পড়লে স্পিকার যে নির্ণায়ক ভোট দেন তাকে কাস্টিং ভোট বলে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q111",
+      "question": "জাতীয় সংসদে 'কাউন্টিং ভোট' কী?",
+      "options": [
+        "সংসদ নেতার ভোট",
+        "হুইপের ভোট",
+        "স্পিকারের ভোট",
+        "রাষ্ট্রপতির ভোট"
+      ],
+      "correctIndex": 2,
+      "explanation": "মূল প্রশ্নে 'কাউন্টিং'-এর পরিবর্তে 'কাস্টিং' ভোট হবে; সংসদে সমান ভোটের ক্ষেত্রে স্পিকারের দেওয়া নির্ণায়ক ভোটই কাস্টিং ভোট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৭তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q112",
+      "question": "Who is the president of National Assembly of Bangladesh?",
+      "options": [
+        "Most Senior MP",
+        "Prime Minister",
+        "Speaker",
+        "Chief Whip"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ জাতীয় সংসদের সভাপতি বা প্রিসাইডিং অফিসার হলেন স্পিকার।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "IFIC Bank MTO : 13 / DBBL MTO : 12 / সংস্থাপন মন্ত্রণালয় : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q113",
+      "question": "বাংলাদেশের শাসনতন্ত্রে জাতীয় সংসদে বিভিন্ন মন্ত্রণালয়ের জন্য কটি স্ট্যান্ডিং কমিটি (Standing Committee) গঠন করার বিধান রয়েছে?",
+      "options": [
+        "২০ টি",
+        "৩০ টি",
+        "৩৯ টি",
+        "৫০ টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৭৬ অনুচ্ছেদ অনুযায়ী মন্ত্রণালয়ভিত্তিক স্থায়ী কমিটি গঠিত হয় (প্রশ্নটি ২০০৩ সালের প্রেক্ষাপটে ৩৯টি ছিল; পরবর্তীতে মন্ত্রণালয়ের সংখ্যা বৃদ্ধির সাথে কমিটি সংখ্যা বেড়েছে)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গণমাধ্যম ইনস্টিটিউট সহকারী পরিচালক : ০৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q114",
+      "question": "সংসদের 'বিশেষ অধিকার কমিটি' কোন ধরনের কমিটি?",
+      "options": [
+        "সাংবিধানিক অস্থায়ী কমিটি",
+        "স্পিকারের ইচ্ছায় মাঝে মধ্যে গঠিত কমিটি",
+        "সাংবিধানিক স্থায়ী কমিটি",
+        "বিশেষ পরিস্থিতি মোকাবিলা কমিটি"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৭৬(১)(খ) অনুচ্ছেদ অনুযায়ী সংসদের 'বিশেষ অধিকার-সম্পর্কিত স্থায়ী কমিটি' একটি সাংবিধানিক স্থায়ী কমিটি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "থানা শিক্ষা অফিসার : ১৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q115",
+      "question": "ন্যায়পাল প্রতিষ্ঠানটির উদ্ভব কোথায়?",
+      "options": [
+        "ফিনল্যান্ডে",
+        "নেদারল্যান্ডসে",
+        "আইসল্যান্ডে",
+        "সুইডেনে"
+      ],
+      "correctIndex": 3,
+      "explanation": "বিশ্বের সর্বপ্রথম ন্যায়পাল (Ombudsman) প্রতিষ্ঠানটির উদ্ভব হয় ১৮০৯ সালে সুইডেনে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (সমাজবিজ্ঞান) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q116",
+      "question": "সংবিধানের কত অনুচ্ছেদে 'ন্যায়পাল' নিয়োগের বিধান আছে?",
+      "options": [
+        "৪১নং অনুচ্ছেদে",
+        "৫১নং অনুচ্ছেদে",
+        "৬৬নং অনুচ্ছেদে",
+        "৭৭নং অনুচ্ছেদে"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলাদেশ সংবিধানের ৭৭নং অনুচ্ছেদে সংসদ কর্তৃক আইনের দ্বারা ন্যায়পালের পদ প্রতিষ্ঠার বিধান রয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "আমদানি-রপ্তানি অধিদপ্তর : ০৭ / জাতীয় সংসদ সচিবালয় : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q117",
+      "question": "আমাদের সংবিধানের পঞ্চম ভাগে আইন প্রণয়ন ও অর্থ সংক্রান্ত পদ্ধতি কোন পরিচ্ছেদে লিপিবদ্ধ আছে?",
+      "options": [
+        "দ্বিতীয় পরিচ্ছেদে",
+        "প্রথম পরিচ্ছেদে",
+        "তৃতীয় পরিচ্ছেদে",
+        "উপরের কোনো পরিচ্ছেদই সঠিক নয়"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের পঞ্চম ভাগের দ্বিতীয় পরিচ্ছেদে (অনুচ্ছেদ ৮০-৯২) আইন প্রণয়ন ও অর্থ-সংক্রান্ত পদ্ধতি বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পিএসসি কর্তৃক নির্ধারিত ১২টি পদ : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q118",
+      "question": "সংসদ কর্তৃক গৃহীত বিল সম্মতির জন্য রাষ্ট্রপতির নিকট পেশ করার কত দিনের মধ্যে রাষ্ট্রপতি তাতে সম্মতি দান করবেন?",
+      "options": [
+        "৭ দিন",
+        "১০ দিন",
+        "১৫ দিন",
+        "৩০ দিন"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৮০(৩) অনুচ্ছেদ অনুযায়ী সংসদে গৃহীত বিল পেশ করার ১৫ দিনের মধ্যে রাষ্ট্রপতি তাতে সম্মতি দান করবেন বা পুনর্বিবেচনার জন্য ফেরত পাঠাবেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "থানা শিক্ষা অফিসার : ১১ / গৃহায়ন ও গণপূর্ত মন্ত্রণালয় : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q119",
+      "question": "কার সম্মতি ছাড়া কোনো বিল পাস করা যাবে না?",
+      "options": [
+        "প্রধানমন্ত্রীর",
+        "স্পিকারের",
+        "সচিবের",
+        "রাষ্ট্রপতির"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংসদে গৃহীত কোনো বিল রাষ্ট্রপতির সম্মতি ছাড়া আইনে পরিণত বা পাস হতে পারে না।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q120",
+      "question": "'অর্থ বিল' সম্পর্কিত বিধানাবলী আমাদের সংবিধানের কোন আর্টিকেলে উল্লেখ আছে?",
+      "options": [
+        "৮০ (১)",
+        "৮১ (১)",
+        "৮২",
+        "৮৪ (১)"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৮১(১) অনুচ্ছেদে 'অর্থ বিল'-এর সংজ্ঞা ও বিধানাবলী উল্লেখ করা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পিএসসি কর্তৃক নির্ধারিত ১২টি পদ : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q121",
+      "question": "\"Ordinance\" এর বাংলা কোনটি?",
+      "options": [
+        "যুদ্ধাস্ত্র",
+        "প্রচলিত ধারা",
+        "অধ্যাদেশ",
+        "সাদাসিধা"
+      ],
+      "correctIndex": 2,
+      "explanation": "আইন ও সংবিধানের পরিভাষায় 'Ordinance'-এর বাংলা প্রতিশব্দ হলো 'অধ্যাদেশ'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (খ ইউনিট) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q122",
+      "question": "Who has the authority to issue an ordinance in Bangladesh?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Chief Adviser",
+        "Council of Advisers"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৩ অনুচ্ছেদ অনুযায়ী সংসদ ভেঙে যাওয়া অবস্থায় বা অধিবেশনে না থাকলে রাষ্ট্রপতি অধ্যাদেশ প্রণয়ন ও জারি করতে পারেন।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "UCBL Officer : 11 / জাবি (আইন) : ১২-১৩ / প্রাক-প্রাথমিক : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q123",
+      "question": "সংবিধানের কত ধারা অনুযায়ী দ্রুত বিচার ট্রাইব্যুনাল অধ্যাদেশ ২০০২ করা হয়েছে?",
+      "options": [
+        "৫৫ (৬)",
+        "৯৩ (১)",
+        "৯৩ (২ক)",
+        "৫৬ (৩)"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৩(১) অনুচ্ছেদ বলে রাষ্ট্রপতি যেকোনো অধ্যাদেশ (যেমন দ্রুত বিচার ট্রাইব্যুনাল অধ্যাদেশ ২০০২) জারি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সাব-রেজিস্ট্রার : ০৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q124",
+      "question": "বাংলাদেশের জাতীয় সংসদে উত্থাপিত সরকারি বিল বলতে বোঝায়—",
+      "options": [
+        "কেবলমাত্র মন্ত্রীদের দ্বারা উত্থাপিত বিল",
+        "সরকার দলীয় সংসদ সদস্যগণ কর্তৃক উত্থাপিত বিল",
+        "ক ও খ উভয়টি সঠিক",
+        "সংসদ সদস্যগণ কর্তৃক কেবলমাত্র বৃহস্পতিবারে উত্থাপিত বিল"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংসদের কার্যপ্রণালী বিধি অনুযায়ী কেবল মন্ত্রীদের দ্বারা সংসদে উত্থাপিত বিলকে সরকারি বিল (Government Bill) বলা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q125",
+      "question": "বেসরকারি বিল কাকে বলে?",
+      "options": [
+        "স্পিকার যে বিলকে বেসরকারি বলে ঘোষণা দেন",
+        "সংসদ সদস্যদের উত্থাপিত বিল",
+        "বিরোধী দলের সদস্যদের উত্থাপিত বিল",
+        "রাষ্ট্রপতি কর্তৃক ঘোষিত কোনো বিল"
+      ],
+      "correctIndex": 1,
+      "explanation": "মন্ত্রী ব্যতীত অন্য যেকোনো সংসদ সদস্য কর্তৃক সংসদে উত্থাপিত বিলকে বেসরকারি বিল (Private Member's Bill) বলে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৬তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q126",
+      "question": "জাতীয় সংসদে কত ভোটে সাধারণ আইন পাস হয়?",
+      "options": [
+        "৫০% + ১",
+        "৫৫% + ১",
+        "৬০% + ১",
+        "৭০% + ১"
+      ],
+      "correctIndex": 0,
+      "explanation": "জাতীয় সংসদে উপস্থিত ও ভোটদানকারী সদস্যদের সাধারণ সংখ্যাগরিষ্ঠতা অর্থাৎ ৫০% + ১ ভোটে সাধারণ আইন পাস হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "কারিগরি শিক্ষা জুনিয়র ইন্সট্রাক্টর : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q127",
+      "question": "কোনটি বাংলাদেশের সর্বোচ্চ আদালত?",
+      "options": [
+        "হাইকোর্ট",
+        "সুপ্রিম কোর্ট",
+        "জজ কোর্ট",
+        "আপিল কোর্ট"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৪(১) অনুচ্ছেদ অনুযায়ী বাংলাদেশ সুপ্রিম কোর্ট হলো বাংলাদেশের সর্বোচ্চ আদালত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৬-০৭ / ইবি : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q128",
+      "question": "বাংলাদেশের সুপ্রিম কোর্টের ডিভিশন (বিভাগ) কয়টি?",
+      "options": [
+        "২টি",
+        "৩টি",
+        "৪টি",
+        "৫টি"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ সুপ্রিম কোর্টের ২টি বিভাগ রয়েছে—আপিল বিভাগ এবং হাইকোর্ট বিভাগ।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "সোনালী ব্যাংক অফিসার (ক্যাশ) : ১৪ / ঢাবি (খ) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q129",
+      "question": "বাংলাদেশের সুপ্রিম কোর্ট .......... নিয়ে গঠিত?",
+      "options": [
+        "সুপ্রিম কোর্ট ও হাইকোর্ট",
+        "হাইকোর্ট বিভাগ ও আপিল বিভাগ",
+        "হাইকোর্ট ও জজ কোর্ট",
+        "সুপ্রিম কোর্ট ও হাইকোর্ট বিভাগ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৪(১) অনুচ্ছেদ অনুযায়ী আপিল বিভাগ ও হাইকোর্ট বিভাগ নিয়ে বাংলাদেশ সুপ্রিম কোর্ট গঠিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (খ ইউনিট) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q130",
+      "question": "The constitution of the People's Republic of Bangladesh clearly defined different segments of the Supreme Court. According to the constitution they are called—",
+      "options": [
+        "High Court and Supreme Court",
+        "High Court and Appellate Court",
+        "High Court Division and Appellate Division",
+        "Appellate Division and Supreme Judicial Council"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ৯৪(১) অনুচ্ছেদ অনুসারে সুপ্রিম কোর্টের দুটি বিভাগ হলো হাইকোর্ট বিভাগ (High Court Division) ও আপিল বিভাগ (Appellate Division)।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank Asst. Director : 04"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q131",
+      "question": "Who appoints the Chief Justice of Supreme Court of Bangladesh?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Speaker",
+        "Supreme Judicial Council"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৫(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি বাংলাদেশ সুপ্রিম কোর্টের প্রধান বিচারপতিকে নিয়োগ দান করেন।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Karmasangsthan Bank Officer : 09 / ঢাবি (ঘ) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q132",
+      "question": "বাংলাদেশ সুপ্রিম কোর্টের বিচারপতিদের নিয়োগ দেন কে?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "আইনমন্ত্রী",
+        "স্পিকার",
+        "রাষ্ট্রপতি"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৯৫(১) অনুচ্ছেদ অনুযায়ী প্রধান বিচারপতি ও অন্যান্য বিচারপতিগণ রাষ্ট্রপতি কর্তৃক নিযুক্ত হন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ঙ ইউনিট) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q133",
+      "question": "সুপ্রিম কোর্টের বিচারপতিদের অবসর গ্রহণের বয়স কত বছর?",
+      "options": [
+        "৬০",
+        "৬৫",
+        "৬২",
+        "৬৭"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ৯৬(১) অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্টের কোনো বিচারক ৬৭ বছর পূর্ণ হওয়া পর্যন্ত স্বীয় পদে বহাল থাকেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা সমাজসেবা অফিসার : ০৮ / থানা নির্বাচন অফিসার : ০৮"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q134",
+      "question": "সুপ্রিম জুডিশিয়াল কাউন্সিলের সদস্য কতজন?",
+      "options": [
+        "চারজন",
+        "সাতজন",
+        "নয়জন",
+        "তিনজন"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রধান বিচারপতি ও পরবর্তী দুইজন জ্যেষ্ঠ বিচারপতি অর্থাৎ মোট ৩ জন সদস্য নিয়ে সুপ্রিম জুডিশিয়াল কাউন্সিল গঠিত (মূল বইয়ের মুদ্রণে সঠিক বিকল্পটি অনুপস্থিত ছিল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয়ের সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q135",
+      "question": "কোনো অ্যাডভোকেটকে সুপ্রিম কোর্টের জজ হিসেবে নিযুক্ত করতে হলে সুপ্রিম কোর্টে ন্যূনতম কত বৎসরের অ্যাডভোকেট পেশার অভিজ্ঞতা বাঞ্ছনীয়?",
+      "options": [
+        "৮ বৎসর",
+        "১০ বৎসর",
+        "১২ বৎসর",
+        "১৫ বৎসর"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৯৫(২)(ক) অনুচ্ছেদ অনুসারে সুপ্রিম কোর্টের বিচারক নিয়োগের জন্য সুপ্রিম কোর্টে অন্যূন ১০ বৎসরকাল অ্যাডভোকেট হিসেবে কাজ করার অভিজ্ঞতা প্রয়োজন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "হাইকোর্টের রেজিস্ট্রার : ৯৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q136",
+      "question": "'কোর্ট অব রেকর্ড' বলা হয় কোন আদালতকে?",
+      "options": [
+        "সুপ্রিম কোর্ট",
+        "ম্যাজিস্ট্রেট কোর্ট",
+        "জজ কোর্ট",
+        "হাইকোর্ট"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১০৮ অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্ট 'কোর্ট অব রেকর্ড' হিসেবে গণ্য হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (নৃবিজ্ঞান বিভাগ) : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q137",
+      "question": "বাংলাদেশের সংবিধানের অভিভাবক ও ব্যাখ্যাকারক কে?",
+      "options": [
+        "গণপরিষদ",
+        "সুপ্রিম কোর্ট",
+        "আইন মন্ত্রণালয়",
+        "জাতীয় সংসদ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সাংবিধানিকভাবে বাংলাদেশ সুপ্রিম কোর্ট হলো সংবিধানের অভিভাবক ও চূড়ান্ত ব্যাখ্যাকারক।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পল্লী বিদ্যুতায়ন বোর্ড সহকারী সচিব : ১৫ / রাবি (ঙ) : ১৩-১৪ / দুদক : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q138",
+      "question": "সাংবিধানিকভাবে আইনের ব্যাখ্যা প্রদান করেন কে?",
+      "options": [
+        "জাতীয় সংসদ",
+        "সুপ্রিম কোর্ট",
+        "আইন মন্ত্রণালয়",
+        "আইন কমিশন"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধান ও প্রচলিত আইনের চূড়ান্ত ব্যাখ্যা প্রদানের সাংবিধানিক এখতিয়ার সুপ্রিম কোর্টের ওপর ন্যস্ত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (এইচ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q139",
+      "question": "বাংলাদেশ সংবিধানে প্রশাসনিক ট্রাইব্যুনাল বিষয়টি কোন অনুচ্ছেদে সন্নিবেশিত হয়েছে?",
+      "options": [
+        "১১০",
+        "১১৫",
+        "১১৭",
+        "১২০"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ষষ্ঠ ভাগের তৃতীয় পরিচ্ছেদে ১১৭নং অনুচ্ছেদে প্রশাসনিক ট্রাইব্যুনালসমূহ প্রতিষ্ঠার বিধান রয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৫তম বিসিএস / প্রাক-প্রাথমিক সহকারী শিক্ষক : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q140",
+      "question": "সংবিধানের কত নং অনুচ্ছেদে নির্বাচন কমিশন গঠনের কথা বলা হয়েছে?",
+      "options": [
+        "১১০ নং অনুচ্ছেদে",
+        "১১৫ নং অনুচ্ছেদে",
+        "১১৮ নং অনুচ্ছেদে",
+        "১২৫ নং অনুচ্ছেদে"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের সপ্তম ভাগের ১১৮ নং অনুচ্ছেদে নির্বাচন কমিশন প্রতিষ্ঠা ও গঠনের বিধান বর্ণিত আছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সমাজকল্যাণ অধিদপ্তর সমাজকল্যাণ সংগঠক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q141",
+      "question": "প্রধান নির্বাচন কমিশনার ও অন্যান্য কমিশনারদের কে নিয়োগ করেন?",
+      "options": [
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "পররাষ্ট্রমন্ত্রী",
+        "প্রধান বিচারপতি"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১১৮(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনারদের নিয়োগ দেন।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "রাবি (ব্যবস্থাপনা) : ০৮-০৯ / ইসলামী ব্যাংক : ০৭ / প্রাথমিক শিক্ষক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q142",
+      "question": "বাংলাদেশে নির্বাচন পরিচালনার দায়িত্ব কার ওপর ন্যস্ত?",
+      "options": [
+        "প্রেসিডেন্ট",
+        "প্রধান উপদেষ্টা",
+        "প্রধান নির্বাচন কমিশনার",
+        "পুলিশের ইন্সপেক্টর জেনারেল"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১১৯ অনুচ্ছেদ অনুযায়ী নির্বাচন পরিচালনার দায়িত্ব নির্বাচন কমিশনের ওপর ন্যস্ত, যার প্রধান হলেন প্রধান নির্বাচন কমিশনার।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গণমাধ্যম ইনস্টিটিউট সহকারী পরিচালক : ০৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q143",
+      "question": "নির্বাচন কমিশনের স্থায়িত্বকাল কত বছর?",
+      "options": [
+        "তিন বছর",
+        "পাঁচ বছর",
+        "চার বছর",
+        "ছয় বছর"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১১৮(৩) অনুচ্ছেদ অনুসারে কোনো নির্বাচন কমিশনারের পদের মেয়াদ কার্যভার গ্রহণের তারিখ হতে পাঁচ বছর।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (চট্টগ্রাম বিভাগ) : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q144",
+      "question": "প্রধান নির্বাচন কমিশনারের মেয়াদকাল কত?",
+      "options": [
+        "৪ বৎসর",
+        "৫ বৎসর",
+        "৩ বৎসর",
+        "৭ বৎসর"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রধান নির্বাচন কমিশনার তাঁর কার্যভার গ্রহণের তারিখ থেকে ৫ বৎসরকাল স্বীয় পদে অধিষ্ঠিত থাকেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৫তম বিসিএস / প্রাথমিক প্রধান শিক্ষক : ১২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q145",
+      "question": "নির্বাচন কমিশনারের মেয়াদকাল কত?",
+      "options": [
+        "৪ বছর",
+        "৩ বছর",
+        "৫ বছর",
+        "৭ বছর"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১১৮(৩) অনুচ্ছেদ অনুযায়ী প্রত্যেক নির্বাচন কমিশনারের পদের মেয়াদ ৫ বছর।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় : ০৫-০৬ / পররাষ্ট্র মন্ত্রণালয় : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q146",
+      "question": "বাংলাদেশের কোনো ব্যক্তির ভোটাধিকার প্রাপ্তির ন্যূনতম বয়স কত?",
+      "options": [
+        "১৬ বৎসর",
+        "১৮ বৎসর",
+        "২০ বৎসর",
+        "২১ বৎসর"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১২২(২)(খ) অনুচ্ছেদ অনুসারে ভোটার তালিকায় নামভুক্তির ন্যূনতম বয়স ১৮ বৎসর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২০তম ও ১৯তম বিসিএস / সহকারী রাজস্ব কর্মকর্তা : ১৫ / Sadharan Bima : 09"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q147",
+      "question": "সংবিধানের কোন অনুচ্ছেদে ভোটার তালিকার বিধান বর্ণিত আছে?",
+      "options": [
+        "১২৪ নং অনুচ্ছেদে",
+        "১১৯ নং অনুচ্ছেদে",
+        "১২১ নং অনুচ্ছেদে",
+        "১১৮ নং অনুচ্ছেদে"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১২১ নং অনুচ্ছেদে প্রতিটি নির্বাচনী এলাকার জন্য একটি মাত্র ভোটার তালিকা থাকার বিধান বর্ণিত আছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ টেলিভিশন বিজ্ঞাপন আধিকারিক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q148",
+      "question": "কোনো কারণে সংসদ ভেঙে গেলে পরবর্তী কত দিনের মধ্যে বাংলাদেশে সংসদ নির্বাচন অনুষ্ঠিত হবে?",
+      "options": [
+        "৩০ দিন",
+        "৬০ দিন",
+        "৯০ দিন",
+        "১৮০ দিন"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১২৩(৩)(খ) অনুচ্ছেদ অনুযায়ী মেয়াদ অবসান ব্যতীত অন্য কোনো কারণে সংসদ ভেঙে গেলে পরবর্তী ৯০ দিনের মধ্যে সাধারণ নির্বাচন অনুষ্ঠিত হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা সমাজসেবা অফিসার : ০৮ / অর্থ মন্ত্রণালয় : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q149",
+      "question": "বাংলাদেশে মহাহিসাব নিয়ন্ত্রক ও নিরীক্ষক পদে নিয়োগ দেন কে?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "রাষ্ট্রপতি",
+        "অর্থমন্ত্রী",
+        "ন্যায়পাল"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১২৭(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রক পদে নিয়োগ দান করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আনসার ও ভিডিপি সার্কেল অ্যাডজুট্যান্ট : ১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q150",
+      "question": "Which of the following remains suspended when the emergency provisions are declared in Bangladesh?",
+      "options": [
+        "All government recruitment",
+        "Fundamental principles of State policies",
+        "Fundamental rights of the citizens",
+        "All cultural activities of the citizens"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের নবম-ক ভাগের ১৪১খ ও ১৪১গ অনুচ্ছেদ অনুযায়ী জরুরি অবস্থা ঘোষণার সময় নাগরিকদের মৌলিক অধিকারসমূহ স্থগিত থাকে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (Public Administration) : 13-14"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q151",
+      "question": "Which articles of the Constitution of Bangladesh remain under suspension during the period of emergency?",
+      "options": [
+        "36, 37, 38, 40, 41, 42",
+        "36, 37, 38, 39, 40, 41",
+        "36, 37, 38, 39, 40, 42",
+        "36, 37, 38, 39, 41, 42"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১৪১খ অনুচ্ছেদ অনুযায়ী জরুরি অবস্থা কার্যকর থাকাকালে ৩৬, ৩৭, ৩৮, ৩৯, ৪০ ও ৪২ নং অনুচ্ছেদসমূহ স্থগিত থাকে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Sonali Bank Ltd Senior Officer : 10"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q152",
+      "question": "What is 'Public Service Commission' in Bangla?",
+      "options": [
+        "সরকারি কর্মকমিশন",
+        "জনসেবা কমিশন",
+        "সরকারি চাকরি কমিশন",
+        "জনকল্যাণ কমিশন"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের নবম ভাগের দ্বিতীয় পরিচ্ছেদ অনুযায়ী 'Public Service Commission'-এর বাংলা হলো 'সরকারি কর্মকমিশন'।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (English) : 13-14"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q153",
+      "question": "বাংলাদেশ সরকারি কর্মকমিশনের বিষয়াদি সংবিধানের কোন ভাগে সন্নিবেশিত হয়েছে?",
+      "options": [
+        "নবম ভাগে",
+        "দ্বিতীয় ভাগে",
+        "পঞ্চম ভাগে",
+        "অষ্টম ভাগে"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ সংবিধানের নবম ভাগের দ্বিতীয় পরিচ্ছেদে (অনুচ্ছেদ ১৩৭-১৪১) সরকারি কর্মকমিশন সংক্রান্ত বিধানাবলী সন্নিবেশিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পাবলিক সার্ভিস কমিশন সহকারী পরিচালক : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q154",
+      "question": "বাংলাদেশের সংবিধানের ১৩৭ নং ধারায় প্রতিষ্ঠিত সংস্থা কোনটি?",
+      "options": [
+        "নির্বাচন কমিশন",
+        "আণবিক শক্তি কমিশন",
+        "পরিকল্পনা কমিশন",
+        "বাংলাদেশ সরকারি কর্মকমিশন"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ১৩৭ নং অনুচ্ছেদ অনুসারে বাংলাদেশ সরকারি কর্মকমিশন (পিএসসি) প্রতিষ্ঠিত হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রকল্প বাস্তবায়ন কর্মকর্তা : ০৪ / নির্বাচন কমিশন সহকারী পরিচালক : ৯৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q155",
+      "question": "বাংলাদেশ সরকারি কর্ম কমিশন সংবিধানের কত অনুচ্ছেদ অনুযায়ী গঠিত?",
+      "options": [
+        "১৩৬",
+        "১৩৭",
+        "১৩৮",
+        "১৪০ (২)"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৩৭ অনুচ্ছেদের বিধান অনুযায়ী বাংলাদেশ সরকারি কর্ম কমিশন গঠিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৭তম, ৩১তম ও ২২তম বিসিএস / কুমিল্লা বিশ্ববিদ্যালয় (বিবিএ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q156",
+      "question": "বাংলাদেশের পাবলিক সার্ভিস কমিশনের চেয়ারম্যান ও সদস্যদের কে মনোনীত করেন?",
+      "options": [
+        "প্রধানমন্ত্রী",
+        "রাষ্ট্রপতি",
+        "মন্ত্রিপরিষদ",
+        "জাতীয় সংসদ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৩৮(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি সরকারি কর্মকমিশনের সভাপতি ও অন্যান্য সদস্যকে নিয়োগ বা মনোনীত করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আবহাওয়া অধিদপ্তর সহকারী আবহাওয়াবিদ : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q157",
+      "question": "কোন ঘটনায় মৌলিক অধিকার রহিত হয়?",
+      "options": [
+        "হরতাল",
+        "জরুরি আইন",
+        "অবরোধ",
+        "লক-আউট"
+      ],
+      "correctIndex": 1,
+      "explanation": "দেশে জরুরি অবস্থা বা জরুরি আইন জারি করা হলে সংবিধানের ১৪১গ অনুচ্ছেদ অনুযায়ী মৌলিক অধিকারের বলবৎকরণ স্থগিত বা রহিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (ব্যবস্থাপনা বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q158",
+      "question": "সংবিধানের কোন অনুচ্ছেদে সংবিধান সংশোধনের বিধান আছে?",
+      "options": [
+        "৮০",
+        "৯৩",
+        "১৪২",
+        "১৫০"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের দশম ভাগের ১৪২ নং অনুচ্ছেদে সংবিধানের যেকোনো বিধান সংশোধনের ক্ষমতা ও পদ্ধতি বর্ণিত আছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "৩য় বিজেএস (সহকারী জজ) : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q159",
+      "question": "বাংলাদেশের সংবিধান সংশোধনে মোট সদস্যের কত অংশের সংখ্যাগরিষ্ঠতা প্রয়োজন?",
+      "options": [
+        "এক-তৃতীয়াংশ",
+        "দুই-তৃতীয়াংশ",
+        "তিন-চতুর্থাংশ",
+        "এর কোনোটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৪২ অনুচ্ছেদ অনুযায়ী সংবিধান সংশোধনের জন্য সংসদের মোট সদস্য সংখ্যার অন্যূন দুই-তৃতীয়াংশ ভোটের প্রয়োজন হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পাবলিক সার্ভিস কমিশন সহকারী সচিব : ০৫ / বিআরটিএ : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q160",
+      "question": "সংসদের মোট সদস্য সংখ্যার অন্যূন কত ভোটে গৃহীত না হলে সংবিধানের কোনো বিধান সংশোধন করার জন্য রাষ্ট্রপতির নিকট উপস্থাপিত হবে না?",
+      "options": [
+        "এক-তৃতীয়াংশ",
+        "দুই-তৃতীয়াংশ",
+        "এক-চতুর্থাংশ",
+        "এক-পঞ্চমাংশ"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৪২(১)(ক)(আ) অনুচ্ছেদ অনুযায়ী মোট সদস্য সংখ্যার অন্যূন দুই-তৃতীয়াংশ ভোটে গৃহীত না হলে সংশোধনী বিল রাষ্ট্রপতির নিকট উপস্থাপিত হবে না।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "থানা শিক্ষা অফিসার : ১১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q161",
+      "question": "বাংলাদেশে প্রথম গণভোট অনুষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৭৬",
+        "১৯৭৭",
+        "১৯৭৮",
+        "১৯৭৯"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশে প্রথম গণভোট অনুষ্ঠিত হয় ১৯৭৭ সালের ৩০ মে প্রেসিডেন্ট জিয়াউর রহমানের শাসন বৈধকরণের জন্য।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (রাষ্ট্রবিজ্ঞান বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q162",
+      "question": "বাংলাদেশে সর্বশেষ গণভোট অনুষ্ঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৭৭",
+        "১৯৮১",
+        "১৯৮৮",
+        "১৯৯১"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের দ্বাদশ সংশোধনীর ওপর ভিত্তি করে বাংলাদেশে সর্বশেষ (তৃতীয়) গণভোট অনুষ্ঠিত হয় ১৯৯১ সালের ১৫ সেপ্টেম্বর।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (ক ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q163",
+      "question": "রেফারেন্ডাম সংক্রান্ত বিধান সংবিধানের কোন অনুচ্ছেদে রয়েছে?",
+      "options": [
+        "প্রস্তাবনায়",
+        "১০ নং অনুচ্ছেদে",
+        "৩ নং অনুচ্ছেদে",
+        "রেফারেন্ডামের কোনো বিধান নেই"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ১৪২ নং অনুচ্ছেদে পূর্বে সাংবিধানিক গণভোটের (Referendum) বিধান ছিল, যা সংবিধান (পঞ্চদশ সংশোধন) আইন, ২০১১-তে রহিত করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (এইচ ইউনিট) : ১৪-১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q164",
+      "question": "বাংলাদেশের প্রধানমন্ত্রীকে শপথ বাক্য পাঠ করান—",
+      "options": [
+        "রাষ্ট্রপতি",
+        "স্পিকার",
+        "প্রধান বিচারপতি",
+        "প্রধান নির্বাচন কমিশনার"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের ১৪৮ অনুচ্ছেদ ও তৃতীয় তফসিল অনুযায়ী রাষ্ট্রপতি প্রধানমন্ত্রীকে শপথ বাক্য পাঠ করান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (ফিন্যান্স অ্যান্ড ব্যাংকিং) : ০৪-০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q165",
+      "question": "বাংলাদেশে মন্ত্রিপরিষদকে শপথ পাঠ করান কে?",
+      "options": [
+        "প্রধান বিচারপতি",
+        "রাষ্ট্রপতি",
+        "প্রধানমন্ত্রী",
+        "স্পিকার প্রধান"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৪৮ অনুচ্ছেদ অনুযায়ী প্রধানমন্ত্রী ও মন্ত্রিপরিষদের সকল সদস্যকে রাষ্ট্রপতি শপথ পাঠ করান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাবি (চ ইউনিট) : ১৩-১৪ / প্রবেশন অফিসার : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q166",
+      "question": "বাংলাদেশের সংবিধানে আইনের ব্যাখ্যা দেওয়া আছে কোন অনুচ্ছেদে?",
+      "options": [
+        "১০৭ ধারা",
+        "৮২ ধারা",
+        "১৫২ ধারা",
+        "১৫৩ ধারা"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১৫২ নং অনুচ্ছেদে 'আইন'সহ বিভিন্ন সাংবিধানিক শব্দের ব্যাখ্যা ও সংজ্ঞা দেওয়া হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয় সহকারী পরিচালক : ১৩ / শ্রম অধিদপ্তর : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q167",
+      "question": "বাংলাদেশের সংবিধান ক'টি ভাষায় রচিত?",
+      "options": [
+        "একটি",
+        "দুটি",
+        "তিনটি",
+        "চারটি"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৫৩(২) অনুচ্ছেদ অনুযায়ী বাংলাদেশের সংবিধান বাংলা ও ইংরেজি এই দুটি ভাষায় রচিত (বিরোধের ক্ষেত্রে বাংলা পাঠ প্রাধান্য পায়)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বিআরডিবি : ১৩ / সিএজি অডিটর : ১১ / বিটিভি প্রযোজক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q168",
+      "question": "The constitution of Bangladesh contains articles regarding appointments and service conditions of some institutions, like Public Service Commission (PSC), Election Commission, Ombudsman. These bodies are called—",
+      "options": [
+        "Government bodies",
+        "State owned bodies",
+        "Constitutional bodies",
+        "Public Corporations"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধান দ্বারা সৃষ্ট ও পরিচালিত সরকারি কর্মকমিশন, নির্বাচন কমিশন, ন্যায়পাল ইত্যাদি প্রতিষ্ঠানকে সাংবিধানিক প্রতিষ্ঠান (Constitutional bodies) বলা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Jahangirnagar University (Public Administration) : 13-14"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q169",
+      "question": "Which of the following is a constitutional organization of Bangladesh?",
+      "options": [
+        "University Grants Commission",
+        "Information Commission",
+        "Election Commission",
+        "Bangladesh Bank"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্বাচন কমিশন (Election Commission) সংবিধানের ১১৮ অনুচ্ছেদ অনুযায়ী গঠিত একটি সাংবিধানিক প্রতিষ্ঠান; বাকিগুলো সংবিধিবদ্ধ সংস্থা।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "IFIC Bank MTO : 13 / Mercantile Bank PO : 10 / ঢাবি (খ) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q170",
+      "question": "নিচের কোনটি বাংলাদেশের সাংবিধানিক প্রতিষ্ঠান?",
+      "options": [
+        "জাতীয় মানবাধিকার কমিশন",
+        "বাংলাদেশ আইন কমিশন",
+        "পাবলিক সার্ভিস কমিশন",
+        "বাংলাদেশ তথ্য কমিশন"
+      ],
+      "correctIndex": 2,
+      "explanation": "পাবলিক সার্ভিস কমিশন বা সরকারি কর্মকমিশন সংবিধানের ১৩৭ অনুচ্ছেদ দ্বারা প্রতিষ্ঠিত একটি সাংবিধানিক প্রতিষ্ঠান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় (ই ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q171",
+      "question": "নিচের কোনটি সাংবিধানিক প্রতিষ্ঠান?",
+      "options": [
+        "বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরী কমিশন",
+        "অ্যাটর্নি জেনারেল",
+        "দুর্নীতি দমন কমিশন",
+        "মানবাধিকার কমিশন"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ৬৪ নং অনুচ্ছেদ অনুযায়ী অ্যাটর্নি জেনারেল একটি সাংবিধানিক পদ বা প্রতিষ্ঠান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় বিশ্ববিদ্যালয় (মানবিক শাখা) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q172",
+      "question": "বাংলাদেশ পাবলিক সার্ভিস কমিশন একটি—",
+      "options": [
+        "স্বায়ত্তশাসিত সংস্থা",
+        "সাংবিধানিক সংস্থা",
+        "কর্পোরেট সংস্থা",
+        "আধাস্বায়ত্তশাসিত সংস্থা"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ পাবলিক সার্ভিস কমিশন সংবিধানের ১৩৭ অনুচ্ছেদে বর্ণিত একটি সাংবিধানিক সংস্থা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সহকারী থানা শিক্ষা অফিসার : ১৫ / রাবি (ক) : ১৩-১৪ / কুবি (ঘ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q173",
+      "question": "কোনটি সাংবিধানিক প্রতিষ্ঠান নয়?",
+      "options": [
+        "সরকারি কর্মকমিশন",
+        "জাতীয় মানবাধিকার কমিশন",
+        "নির্বাচন কমিশন",
+        "মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রক"
+      ],
+      "correctIndex": 1,
+      "explanation": "জাতীয় মানবাধিকার কমিশন সংবিধিবদ্ধ আইন দ্বারা গঠিত সংস্থা, এটি সাংবিধানিক প্রতিষ্ঠান নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয় সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q174",
+      "question": "নিচের কোনটি সাংবিধানিক পদ নয়?",
+      "options": [
+        "চেয়ারম্যান, বাংলাদেশ পাবলিক সার্ভিস কমিশন",
+        "সি.এ.জি (মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রক)",
+        "চিফ ইলেকশন কমিশনার",
+        "চেয়ারম্যান, ঢাকা শিক্ষা বোর্ড"
+      ],
+      "correctIndex": 3,
+      "explanation": "ঢাকা শিক্ষা বোর্ডের চেয়ারম্যান কোনো সাংবিধানিক পদ নয়; বাকি তিনটি পদ সংবিধানে বর্ণিত সাংবিধানিক পদ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় রাজস্ব বোর্ড সহকারী রাজস্ব কর্মকর্তা : ১২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q175",
+      "question": "বাংলাদেশের সংবিধান এ পর্যন্ত কতবার সংশোধন করা হয়েছে?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "None of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০১৮ সালের ৮ জুলাই সপ্তদশ সংশোধনী পাস হওয়ায় বর্তমানে সংবিধান মোট ১৭ বার সংশোধিত হয়েছে (২০১৬ সালে বইটি মুদ্রণের সময় সংশোধনী ছিল ১৬টি এবং মূল বইয়ের উত্তর ছিল d)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৩তম বিসিএস / জবি (ঘ) : ১১-১২ / BB AD : 13 / DBBL : 11"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q176",
+      "question": "বাংলাদেশের সংবিধানের প্রথম সংশোধনী কবে গৃহীত হয়?",
+      "options": [
+        "১৯৭২ সালে",
+        "১৯৭৩ সালে",
+        "১৯৭৪ সালে",
+        "১৯৭৫ সালে"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের সংবিধানের প্রথম সংশোধনী ১৯৭৩ সালের ১৫ জুলাই সংসদে গৃহীত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "প্রধানমন্ত্রীর কার্যালয়ে সহকারী পরিচালক : ১৫ / জবি (গ) : ১২-১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q177",
+      "question": "বাংলাদেশের সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য কী ছিল?",
+      "options": [
+        "জরুরি অবস্থা ঘোষণা",
+        "মহিলাদের জন্য সংসদে আসন সংরক্ষণ",
+        "সুপ্রিম কোর্ট প্রতিষ্ঠা",
+        "৯৩ হাজার যুদ্ধবন্দির বিচার অনুষ্ঠান"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের প্রথম সংশোধনীর (১৯৭৩) উদ্দেশ্য ছিল যুদ্ধাপরাধীসহ গণবিরোধীদের বিচার নিশ্চিত করা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২১তম বিসিএস / ইবি (এইচ) : ১৩-১৪ / পিএসসি সহকারী পরিচালক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q178",
+      "question": "জরুরি অবস্থা জারির বিধান সংবিধানে সন্নিবেশিত হয়—",
+      "options": [
+        "প্রথম সংশোধনীতে",
+        "দ্বিতীয় সংশোধনীতে",
+        "তৃতীয় সংশোধনীতে",
+        "চতুর্থ সংশোধনীতে"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৭৩ সালের ২২ সেপ্টেম্বর পাসকৃত দ্বিতীয় সংশোধনীর মাধ্যমে সংবিধানে জরুরি অবস্থা ঘোষণার বিধান সন্নিবেশিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় ঘ ইউনিট : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q179",
+      "question": "বাংলাদেশের সংবিধানের তৃতীয় সংশোধনী কবে গৃহীত হয়?",
+      "options": [
+        "২৩ নভেম্বর, ১৯৭৪",
+        "২২ ডিসেম্বর, ১৯৭২",
+        "১২ জুন, ১৯৭৩",
+        "৪ জুলাই, ১৯৭৪"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ-ভারত সীমান্ত চুক্তি বাস্তবায়নের লক্ষ্যে ১৯৭৪ সালের নভেম্বর মাসে (২৩/২৮ নভেম্বর) তৃতীয় সংশোধনী গৃহীত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা সমাজসেবা অফিসার : ০৬ / কারিগরি শিক্ষা জুনিয়র ইন্সট্রাক্টর : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q180",
+      "question": "বাংলাদেশের সংবিধানের চতুর্থ সংশোধনী জাতীয় সংসদে কোন তারিখে পাস হয়েছিল?",
+      "options": [
+        "২৫ জানুয়ারি, ১৯৭৫",
+        "৬ এপ্রিল, ১৯৭৫",
+        "২০ মার্চ, ১৯৭৪",
+        "২৩ নভেম্বর, ১৯৭৪"
+      ],
+      "correctIndex": 0,
+      "explanation": "সংবিধানের চতুর্থ সংশোধনী ১৯৭৫ সালের ২৫ জানুয়ারি জাতীয় সংসদে পাস হয়েছিল।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয়ের সহকারী শিক্ষক : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q181",
+      "question": "বাংলাদেশ সংবিধানের কোন সংশোধনীর মাধ্যমে বাকশাল প্রতিষ্ঠিত হয়েছিল?",
+      "options": [
+        "চতুর্থ",
+        "একাদশ",
+        "দ্বাদশ",
+        "চতুর্দশ"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৭৫ সালের চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা (বাকশাল) প্রবর্তন করা হয়েছিল।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (খ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q182",
+      "question": "কোন সংশোধনীর মাধ্যমে বাংলাদেশে রাষ্ট্রপতি শাসন ব্যবস্থা চালু করা হয়?",
+      "options": [
+        "তৃতীয়",
+        "চতুর্থ",
+        "পঞ্চম",
+        "দশম"
+      ],
+      "correctIndex": 1,
+      "explanation": "চতুর্থ সংশোধনীর (১৯৭৫) মাধ্যমে সংসদীয় পদ্ধতির পরিবর্তে রাষ্ট্রপতি শাসিত শাসনব্যবস্থা চালু করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (খ-ইউনিট) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q183",
+      "question": "বাংলাদেশ সংবিধানের পঞ্চম সংশোধনী গৃহীত হয়—",
+      "options": [
+        "১৯৭৭ সালে",
+        "১৯৭৮ সালে",
+        "১৯৮০ সালে",
+        "১৯৭৯ সালে"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের পঞ্চম সংশোধনী ১৯৭৯ সালের ৬ এপ্রিল জাতীয় সংসদে গৃহীত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক : ১০ / ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q184",
+      "question": "সংবিধানের কোন সংশোধনীর মাধ্যমে রাষ্ট্র পরিচালনার মূল চারনীতি পরিবর্তন করা হয়?",
+      "options": [
+        "চতুর্থ",
+        "পঞ্চম",
+        "সপ্তম",
+        "অষ্টম"
+      ],
+      "correctIndex": 1,
+      "explanation": "পঞ্চম সংশোধনীর (১৯৭৯) মাধ্যমে রাষ্ট্র পরিচালনার মূলনীতিতে পরিবর্তন আনা হয়েছিল।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (বেলী) : ০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q185",
+      "question": "বাংলাদেশ সংবিধানের পঞ্চম সংশোধনীর বিষয়বস্তু—",
+      "options": [
+        "ইনডেমনিটি বিল",
+        "সংসদীয়",
+        "রাষ্ট্রপতি ব্যবস্থা",
+        "রাষ্ট্রধর্ম"
+      ],
+      "correctIndex": 0,
+      "explanation": "পঞ্চম সংশোধনীর মাধ্যমে ১৯৭৫-১৯৭৯ সালের সামরিক সরকারের সকল কর্মকাণ্ড ও ইনডেমনিটি অধ্যাদেশের বৈধতা দেওয়া হয়েছিল।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ৯৮-৯৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q186",
+      "question": "'বাঙালি জাতীয়তাবাদের' পরিবর্তে 'বাংলাদেশী জাতীয়তাবাদ' প্রবর্তিত হয় সংবিধানের কোন সংশোধনীর মাধ্যমে?",
+      "options": [
+        "চতুর্থ",
+        "পঞ্চম",
+        "ষষ্ঠ",
+        "সপ্তম"
+      ],
+      "correctIndex": 1,
+      "explanation": "পঞ্চম সংশোধনীর (১৯৭৯) মাধ্যমে 'বাঙালি' জাতীয়তাবাদের পরিবর্তে 'বাংলাদেশী' জাতীয়তাবাদ প্রবর্তিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাবি (খ ইউনিট) : ১০-১১ / আমদানি-রপ্তানি অধিদপ্তর : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q187",
+      "question": "কার শাসনামলে সংবিধানের পঞ্চম সংশোধনী বিল পাস হয়?",
+      "options": [
+        "শেখ মুজিবুর রহমান",
+        "জিয়াউর রহমান",
+        "এইচ. এম. এরশাদ",
+        "বেগম খালেদা জিয়া"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রেসিডেন্ট জিয়াউর রহমানের শাসনামলে ১৯৭৯ সালের ৬ এপ্রিল পঞ্চম সংশোধনী বিল পাস হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাবি (সরকার ও রাজনীতি বিভাগ) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q188",
+      "question": "কততম সাংবিধানিক সংশোধনের মাধ্যমে সুপ্রিম কোর্টের বিকেন্দ্রীকরণ করা হয়?",
+      "options": [
+        "৪র্থ সাংবিধানিক সংশোধন",
+        "৮ম সাংবিধানিক সংশোধন",
+        "৬ষ্ঠ সাংবিধানিক সংশোধন",
+        "৭ম সাংবিধানিক সংশোধন"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৮৮ সালের ৮ম সাংবিধানিক সংশোধনীর মাধ্যমে ঢাকার বাইরে হাইকোর্ট বিভাগের ৬টি স্থায়ী বেঞ্চ স্থাপন করে সুপ্রিম কোর্টের বিকেন্দ্রীকরণ করা হয়েছিল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ মন্ত্রণালয় সহকারী পরিচালক (আইন) : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q189",
+      "question": "বাংলাদেশের সংবিধানের অষ্টম সংশোধনীর উদ্দেশ্য ছিল—",
+      "options": [
+        "একদলীয় শাসনব্যবস্থা প্রবর্তন",
+        "বহুদলীয় শাসনব্যবস্থা প্রবর্তন",
+        "সংসদীয় পদ্ধতির সরকার প্রতিষ্ঠা",
+        "ইসলাম ধর্মকে রাষ্ট্রীয় মর্যাদা দেওয়া"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৯৮৮ সালের অষ্টম সংশোধনীর অন্যতম প্রধান উদ্দেশ্য ছিল ইসলাম ধর্মকে বাংলাদেশের রাষ্ট্রধর্মের মর্যাদা দেওয়া।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বিটিভি বিজ্ঞাপন আধিকারিক : ০৬ / সহকারী আবহাওয়াবিদ : ০০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q190",
+      "question": "বাংলাদেশে রাষ্ট্রধর্ম ইসলাম কোন সংশোধনীর মাধ্যমে প্রবর্তন করা হয়?",
+      "options": [
+        "৭ম",
+        "৮ম",
+        "৯ম",
+        "১০ম"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৮৮ সালের ৭ জুন পাসকৃত ৮ম সংশোধনীর মাধ্যমে ইসলামকে বাংলাদেশের রাষ্ট্রধর্ম হিসেবে স্বীকৃতি দেওয়া হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "টেলিযোগাযোগ সহকারী পরিচালক : ১৩ / আইন মন্ত্রণালয় : ০৫ / ইবি : ০৫-০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q191",
+      "question": "ইসলামকে বাংলাদেশের রাষ্ট্রধর্ম ঘোষণা করা হয় কত সালে?",
+      "options": [
+        "১৯৭৬",
+        "১৯৭৭",
+        "১৯৮৭",
+        "১৯৮৮"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৯৮৮ সালের ৭ জুন সংবিধানের অষ্টম সংশোধনীর মাধ্যমে ইসলামকে বাংলাদেশের রাষ্ট্রধর্ম ঘোষণা করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (নৃবিজ্ঞান বিভাগ) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q192",
+      "question": "কোন সালে ঢাকার ইংরেজি বানান Dacca থেকে Dhaka হয়?",
+      "options": [
+        "১৯৮২",
+        "১৯৮৩",
+        "১৯৮০",
+        "১৯৮৪"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৮২ সালের ৫ অক্টোবর সরকারি প্রজ্ঞাপনের মাধ্যমে ঢাকার ইংরেজি বানান Dacca থেকে Dhaka করা হয় (১৯৮৮ সালে অষ্টম সংশোধনীতে এটি সংবিধানে অন্তর্ভুক্ত হয়)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পরিবেশ অধিদপ্তর সহ-পরিচালক : ০৭ / ঢাবি (খ) : ০৪-০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q193",
+      "question": "বাংলাদেশে কবে প্রথম সংসদীয় গণতন্ত্র প্রবর্তন করা হয়?",
+      "options": [
+        "১৯৯১ সালে",
+        "১৯৭২ সালে",
+        "২০০১ সালে",
+        "১৯৮২ সালে"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৭২ সালের মূল সংবিধানের মাধ্যমে বাংলাদেশে সর্বপ্রথম সংসদীয় গণতন্ত্র প্রবর্তিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (আইন বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q194",
+      "question": "বাংলাদেশে সংসদীয় গণতন্ত্রের উত্তরণ ঘটে কখন?",
+      "options": [
+        "৬ আগস্ট, ১৯৯১",
+        "৬ আগস্ট, ১৯৯৯",
+        "৭ আগস্ট, ১৯৯৯",
+        "৮ আগস্ট, ১৯৯৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৯১ সালের ৬ আগস্ট সংবিধানের দ্বাদশ সংশোধনী পাসের মাধ্যমে বাংলাদেশে পুনরায় সংসদীয় গণতন্ত্রের উত্তরণ ঘটে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "স্বরাষ্ট্র মন্ত্রণালয় পুলিশ সহকারী রাসায়নিক : ০২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q195",
+      "question": "বাংলাদেশের সংবিধানের দ্বাদশ সংশোধনীর বিষয়বস্তু কী ছিল?",
+      "options": [
+        "সংসদীয় সরকার ব্যবস্থা",
+        "রাষ্ট্রধর্ম ইসলাম",
+        "তত্ত্বাবধায়ক সরকার",
+        "বহুদলীয় গণতন্ত্র"
+      ],
+      "correctIndex": 0,
+      "explanation": "দ্বাদশ সংশোধনীর (১৯৯১) মূল বিষয়বস্তু ছিল রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসনব্যবস্থার পুনঃপ্রবর্তন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (খ ইউনিট) : ০১-০২"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q196",
+      "question": "বাংলাদেশে রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসন ব্যবস্থা চালু হয় সংবিধানের কত নম্বর সংশোধনীর মাধ্যমে?",
+      "options": [
+        "১০",
+        "১১",
+        "১২",
+        "১৩"
+      ],
+      "correctIndex": 2,
+      "explanation": "সংবিধানের ১২তম (দ্বাদশ) সংশোধনীর মাধ্যমে রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসনব্যবস্থা চালু হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২০তম ও ১৭তম বিসিএস / বাংলাদেশ রেলওয়ে : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q197",
+      "question": "সংবিধানের কোন সংশোধনী দ্বারা বাংলাদেশে উপ-রাষ্ট্রপতির পদ বিলুপ্ত করা হয়?",
+      "options": [
+        "পঞ্চম",
+        "ষষ্ঠ",
+        "একাদশ",
+        "দ্বাদশ"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৯৯১ সালের দ্বাদশ সংশোধনীর মাধ্যমে সংসদীয় সরকার প্রবর্তনের পাশাপাশি উপ-রাষ্ট্রপতি ও উপ-প্রধানমন্ত্রীর পদ বিলুপ্ত করা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "জবি (খ ইউনিট) : ১৩-১৪ / পিএসসি সহকারী সচিব : ০৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q198",
+      "question": "বাংলাদেশের সংবিধানের ত্রয়োদশ সংশোধনীর মূল বিষয় ছিল—",
+      "options": [
+        "বহুদলীয় ব্যবস্থা",
+        "বাকশাল",
+        "তত্ত্বাবধায়ক সরকার",
+        "সংসদে মহিলা আসন"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৯৬ সালের ত্রয়োদশ সংশোধনীর মূল বিষয় ছিল অবাধ ও নিরপেক্ষ নির্বাচনের জন্য নির্দলীয় তত্ত্বাবধায়ক সরকার ব্যবস্থা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সঞ্চয় পরিদপ্তর সহকারী পরিচালক : ০৭ / সাব-রেজিস্ট্রার : ০১"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q199",
+      "question": "বাংলাদেশ সংবিধানের কোন সংশোধনী দ্বারা তত্ত্বাবধায়ক সরকার ব্যবস্থা গৃহীত হয়?",
+      "options": [
+        "পঞ্চম",
+        "নবম",
+        "দ্বাদশ",
+        "ত্রয়োদশ"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংবিধানের ত্রয়োদশ সংশোধনীর (১৯৯৬) মাধ্যমে তত্ত্বাবধায়ক সরকার ব্যবস্থা গৃহীত হয়েছিল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "থানা নির্বাচন অফিসার : ০৮ / বাংলাদেশ রেলওয়ে : ০৭"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q200",
+      "question": "জাতীয় সংসদে তত্ত্বাবধায়ক সরকার বিল পাস হয়—",
+      "options": [
+        "২৫ মার্চ, ১৯৯৬",
+        "২৬ মার্চ, ১৯৯৬",
+        "২৭ মার্চ, ১৯৯৬",
+        "২৮ মার্চ, ১৯৯৬"
+      ],
+      "correctIndex": 2,
+      "explanation": "ষষ্ঠ জাতীয় সংসদে ১৯৯৬ সালের ২৭ মার্চ তত্ত্বাবধায়ক সরকার সংক্রান্ত ত্রয়োদশ সংশোধনী বিল পাস হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাবি (খ) : ১১-১২ / প্রাথমিক প্রধান শিক্ষক : ০৯ / পররাষ্ট্র মন্ত্রণালয় : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q201",
+      "question": "The caretaker system was dissolved by which of the following amendments in the Parliament of Bangladesh?",
+      "options": [
+        "14th",
+        "15th",
+        "16th",
+        "17th"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংবিধানের ১৫তম (পঞ্চদশ) সংশোধনীর (২০১১) মাধ্যমে নির্দলীয় তত্ত্বাবধায়ক সরকার ব্যবস্থা রদ করা হয়েছিল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Krishi Bank SO : 12 / ৩৬তম বিসিএস / জাবি : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q202",
+      "question": "তত্ত্বাবধায়ক সরকারের আইন জাতীয় সংসদে কোন সালে বাতিল করা হয়?",
+      "options": [
+        "২০১০",
+        "২০১১",
+        "২০১২",
+        "২০১৩"
+      ],
+      "correctIndex": 1,
+      "explanation": "২০১১ সালের ৩০ জুন জাতীয় সংসদে পঞ্চদশ সংশোধনী পাসের মাধ্যমে তত্ত্বাবধায়ক সরকারের বিধান বাতিল করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (ঙ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q203",
+      "question": "সংবিধানের কোন সংশোধনীর মাধ্যমে জাতীয় সংসদে সংরক্ষিত মহিলা আসন সংখ্যা ৫০-এ উন্নীত করা হয়?",
+      "options": [
+        "একাদশ",
+        "পঞ্চদশ",
+        "ত্রয়োদশ",
+        "চতুর্দশ"
+      ],
+      "correctIndex": 1,
+      "explanation": "পঞ্চদশ সংশোধনীর (২০১১) মাধ্যমে জাতীয় সংসদে সংরক্ষিত নারী আসন ৪৫ থেকে বাড়িয়ে ৫০-এ উন্নীত করা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সমাজসেবা অফিসার : ১০ / পিএসসি সহকারী সচিব : ০৫ / তথ্য মন্ত্রণালয় : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q204",
+      "question": "চতুর্দশ সংশোধনীর প্রধান বৈশিষ্ট্য কী?",
+      "options": [
+        "সংসদীয় গণতন্ত্র",
+        "রাষ্ট্রপতির শাসন",
+        "একদলীয় শাসন",
+        "মহিলাদের সংরক্ষিত আসন"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০০৪ সালের চতুর্দশ সংশোধনীর প্রধান বৈশিষ্ট্যগুলোর মধ্যে অন্যতম হলো সংসদে মহিলাদের জন্য ৪৫টি সংরক্ষিত আসন পুনঃপ্রবর্তন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় বিশ্ববিদ্যালয় (ব্যবসা) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q205",
+      "question": "চতুর্দশ সংশোধনী বিল পাস হয় কত ভোটে?",
+      "options": [
+        "২২৩",
+        "২২৫",
+        "২২৬",
+        "২২৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "২০০৪ সালের ১৬ মে জাতীয় সংসদে ২২৬-১ ভোটে সংবিধানের চতুর্দশ সংশোধনী বিল পাস হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "নির্বাচন কমিশন থানা/উপজেলা নির্বাচন অফিসার : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q206",
+      "question": "সংবিধানের পঞ্চম সংশোধনী হাইকোর্ট কর্তৃক অবৈধ ঘোষিত হয়—",
+      "options": [
+        "২৯ আগস্ট, ২০০৫",
+        "২৯ সেপ্টেম্বর, ২০০৫",
+        "২৯ অক্টোবর, ২০০৫",
+        "২৯ নভেম্বর, ২০০৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০০৫ সালের ২৯ আগস্ট হাইকোর্ট সংবিধানের পঞ্চম সংশোধনীকে অবৈধ ও অসাংবিধানিক ঘোষণা করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর পরিদর্শক : ১৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q207",
+      "question": "বাংলাদেশের সংবিধানের কততম সংশোধনীটি সুপ্রিম কোর্টের আপিল বিভাগ বাতিল বলে রায় দেন?",
+      "options": [
+        "৯ম সংশোধনী",
+        "৪র্থ সংশোধনী",
+        "৮ম সংশোধনী",
+        "৩য় সংশোধনী"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৮৯ সালে আপিল বিভাগ অষ্টম সংশোধনীর মাধ্যমে হাইকোর্ট বিকেন্দ্রীকরণ সংক্রান্ত ১০০ অনুচ্ছেদ বাতিল ঘোষণা করে (পরবর্তীতে পঞ্চম, সপ্তম, ত্রয়োদশ ও ষোড়শ সংশোধনীও সুপ্রিম কোর্ট কর্তৃক বাতিল ঘোষিত হয়)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সড়ক ও জনপথ উপ-সহকারী প্রকৌশলী : ০৩"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q208",
+      "question": "বাংলাদেশের পদমর্যাদা মানক্রমে বিশ্ববিদ্যালয়ের ভাইস চ্যান্সেলরের স্থান—",
+      "options": [
+        "১৫তম",
+        "১৬তম",
+        "১৭তম",
+        "১৮তম"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশের রাষ্ট্রীয় পদমর্যাদা ক্রমে (Warrant of Precedence) বিশ্ববিদ্যালয়ের উপাচার্য বা ভাইস চ্যান্সেলর ও জাতীয় অধ্যাপকগণের অবস্থান ১৭তম।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ইসলামী বিশ্ববিদ্যালয় (বি ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q209",
+      "question": "Recently Bangladesh agreed in principle to sign the TICFA with the USA. What does TICFA stand for?",
+      "options": [
+        "Trade Impact Cooperation Fact Act",
+        "Trade Impact Coordination Fact Agreement",
+        "Time Investment Cooperation Frame Agreement",
+        "Trade & Investment Cooperation Framework Agreement"
+      ],
+      "correctIndex": 3,
+      "explanation": "TICFA-এর পূর্ণরূপ হলো Trade and Investment Cooperation Framework Agreement (বাণিজ্য ও বিনিয়োগ সহযোগিতা রূপরেখা চুক্তি)।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Pubali Bank SO : 13 / Titas Gas : 11 / Uttara Bank : 09 / DBBL : 09"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q210",
+      "question": "বাংলাদেশ সম্প্রতি যুক্তরাষ্ট্রের সঙ্গে যে বাণিজ্য চুক্তি সম্পাদন করেছে তার নাম—",
+      "options": [
+        "NAFTA",
+        "SAPTA",
+        "GATT",
+        "TICFA"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলাদেশ ও যুক্তরাষ্ট্রের মধ্যে ২০১৩ সালের ২৫ নভেম্বর বাণিজ্য ও বিনিয়োগ সংক্রান্ত TICFA চুক্তি স্বাক্ষরিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (নাটক ও নাট্যতত্ত্ব) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q211",
+      "question": "'টিকফা' চুক্তির দুই পক্ষ—",
+      "options": [
+        "ভারত-বাংলাদেশ",
+        "নেপাল-বাংলাদেশ",
+        "বাংলাদেশ-যুক্তরাষ্ট্র",
+        "বাংলাদেশ-যুক্তরাজ্য"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ ও যুক্তরাষ্ট্র হলো টিকফা (TICFA) চুক্তির দুটি স্বাক্ষরকারী পক্ষ।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (খ ইউনিট) : ১৪-১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q212",
+      "question": "বহুল আলোচিত 'টিকফা' চুক্তির বিষয়—",
+      "options": [
+        "বাণিজ্য ও বিনিয়োগ",
+        "অস্ত্র ও বিনিয়োগ",
+        "যৌথ সামরিক মহড়া ও বাণিজ্য",
+        "সন্ত্রাস দমন ও আর্থিক সাহায্য"
+      ],
+      "correctIndex": 0,
+      "explanation": "টিকফা (TICFA) চুক্তির মূল বিষয় হলো বাংলাদেশ ও যুক্তরাষ্ট্রের মধ্যে দ্বিপাক্ষিক বাণিজ্য ও বিনিয়োগ বৃদ্ধি।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "চট্টগ্রাম বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (ঙ ইউনিট) : ০৯-১০"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q213",
+      "question": "বাংলাদেশ-ভারত-নেপাল-ভুটান সড়ক যোগাযোগ চুক্তি স্বাক্ষরিত হয়েছে—",
+      "options": [
+        "১৫ জুন, ২০১৫",
+        "১৬ জুন, ২০১৫",
+        "১৮ জুন, ২০১৫",
+        "২১ জুন, ২০১৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০১৫ সালের ১৫ জুন ভুটানের থিম্পুতে বাংলাদেশ, ভারত, নেপাল ও ভুটানের (BBIN) মধ্যে যাত্রী ও পণ্যবাহী যান চলাচল চুক্তি স্বাক্ষরিত হয়।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "অগ্রণী ব্যাংক লি. সিনিয়র অফিসার : ১৫"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q214",
+      "question": "বাংলাদেশ CTBT চুক্তি স্বাক্ষর করে কোন তারিখে?",
+      "options": [
+        "২৪ অক্টোবর, ১৯৯৬",
+        "৭ মার্চ, ২০০০",
+        "৮ মে, ১৯৯৯",
+        "১২ নভেম্বর, ১৯৯৮"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ ১৯৯৬ সালের ২৪ অক্টোবর পারমাণবিক অস্ত্র পরীক্ষা নিষিদ্ধকরণ চুক্তি (CTBT) স্বাক্ষর করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "শ্রম পরিদপ্তরের সহকারী শ্রম পরিচালক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q215",
+      "question": "বাংলাদেশ কোন সনে CTBT অনুমোদন করে?",
+      "options": [
+        "১৯৯৯",
+        "২০০০",
+        "২০০১",
+        "২০০২"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ ২০০০ সালের ৮ মার্চ CTBT (Comprehensive Nuclear-Test-Ban Treaty) অনুমোদন করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৫তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q216",
+      "question": "বাংলাদেশ CTBT অনুমোদনকারী কততম দেশ?",
+      "options": [
+        "২৭",
+        "২৮",
+        "২৯",
+        "৩০"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশ বিশ্বের ২৮তম দেশ হিসেবে CTBT চুক্তি অনুমোদন (ratify) করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "নির্বাচন কমিশন জেলা নির্বাচন অফিসার ও সহকারী সচিব : ০৪"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q217",
+      "question": "বাংলাদেশ কত সালে 'হানা' (হিউম্যানিটেরিয়ান অ্যাসিস্ট্যান্স নিডস অ্যাসেসমেন্ট) চুক্তি স্বাক্ষর করে?",
+      "options": [
+        "১৯৯৬",
+        "১৯৯৭",
+        "১৯৯৮",
+        "১৯৯৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ ১৯৯৮ সালের আগস্ট মাসে যুক্তরাষ্ট্রের সাথে HANA (Humanitarian Assistance Needs Assessment) চুক্তি স্বাক্ষর করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পি.এস.সি'র সহকারী পরিচালক : ০৬"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q218",
+      "question": "Extradition Treaty হলো—",
+      "options": [
+        "উত্তর মেরু চুক্তি",
+        "অপরাধী প্রত্যর্পণ চুক্তি",
+        "পরিবেশ দূষণ সংক্রান্ত চুক্তি",
+        "তেল গ্যাস আহরণ চুক্তি"
+      ],
+      "correctIndex": 1,
+      "explanation": "Extradition Treaty বলতে দুই দেশের মধ্যে পলাতক আসামি বা অপরাধী প্রত্যর্পণ সংক্রান্ত চুক্তিকে বোঝায়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (খ ইউনিট) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-05-constitution-q219",
+      "question": "Transfer of foreign fugitive to his home country is—",
+      "options": [
+        "Extradition",
+        "Asylum",
+        "Entente",
+        "Detente"
+      ],
+      "correctIndex": 0,
+      "explanation": "বিদেশি পলাতক আসামিকে তার নিজ দেশে ফেরত পাঠানোকে বা অপরাধী প্রত্যর্পণকে 'Extradition' বলা হয়।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Krishi Bank Officer : 11"
+    }
+  ],
+  "written": []
+}
