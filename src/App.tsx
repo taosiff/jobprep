@@ -5,6 +5,7 @@ import {
   Award,
   Bell,
   BookOpen,
+  BookOpenCheck,
   CalendarDays,
   Compass,
   Download,
@@ -15,6 +16,7 @@ import {
   Upload,
   X,
 } from 'lucide-react';
+import { BanglaTutorBookView } from './components/BanglaTutorBookView';
 import { BlueprintsView } from './components/BlueprintsView';
 import { ChapterReaderView } from './components/ChapterReaderView';
 import { ChapterStudioView } from './components/ChapterStudioView';
@@ -49,6 +51,7 @@ import { loadStudyState, saveStudyState } from './utils/storage';
 
 type NavTab =
   | 'subjects'
+  | 'bangla-book'
   | 'tracker'
   | 'revision'
   | 'revision-sheet'
@@ -81,6 +84,9 @@ function buildHash(r: RouteState): string {
   if (r.tab === 'reader' && r.readerChapterId) {
     return `#/reader/${encodeURIComponent(r.readerChapterId)}`;
   }
+  if (r.tab === 'bangla-book' && r.readerChapterId) {
+    return `#/bangla-book/${encodeURIComponent(r.readerChapterId)}`;
+  }
   return `#/${r.tab}`;
 }
 
@@ -104,7 +110,11 @@ function parseHash(hash: string): Partial<RouteState> {
   if (parts[0] === 'reader' && parts[1]) {
     return { tab: 'reader', readerChapterId: parts[1] };
   }
+  if (parts[0] === 'bangla-book') {
+    return { tab: 'bangla-book', readerChapterId: parts[1] ?? null };
+  }
   const simpleTabs: NavTab[] = [
+    'bangla-book',
     'tracker',
     'revision',
     'revision-sheet',
@@ -636,6 +646,23 @@ export const App: React.FC = () => {
           </button>
 
           <button
+            onClick={() => navigateTo({ tab: 'bangla-book', readerChapterId: null })}
+            className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-[13px] font-medium transition cursor-pointer ${
+              activeTab === 'bangla-book'
+                ? 'bg-emerald-50 text-emerald-900 font-semibold border border-emerald-200/80'
+                : 'text-slate-700 hover:bg-emerald-50/60 hover:text-emerald-900'
+            }`}
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <BookOpenCheck className="h-4 w-4 text-emerald-600" />
+              Bangla Easy Book
+            </span>
+            <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+              12
+            </span>
+          </button>
+
+          <button
             onClick={() => navigateTo({ tab: 'tracker' })}
             className={navItemClass(activeTab === 'tracker')}
           >
@@ -840,6 +867,23 @@ export const App: React.FC = () => {
             Grade-9 Prep BD
           </button>
           <button
+            onClick={() => navigateTo({ tab: 'bangla-book', readerChapterId: null })}
+            className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-[13px] font-medium transition cursor-pointer ${
+              activeTab === 'bangla-book'
+                ? 'bg-emerald-50 text-emerald-900 font-semibold border border-emerald-200/80'
+                : 'text-slate-700 hover:bg-emerald-50/60 hover:text-emerald-900'
+            }`}
+          >
+            <span className="inline-flex items-center gap-2.5">
+              <BookOpenCheck className="h-4 w-4 text-emerald-600" />
+              Bangla Easy Book
+            </span>
+            <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+              12
+            </span>
+          </button>
+
+          <button
             onClick={() => navigateTo({ tab: 'tracker' })}
             className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-1 text-xs font-semibold text-teal-800"
           >
@@ -933,6 +977,41 @@ export const App: React.FC = () => {
               }}
               onMarkLearnedDate={handleMarkLearnedDate}
               onOpenStudio={() => navigateTo({ tab: 'studio' })}
+            />
+          )}
+
+          {activeTab === 'bangla-book' && (
+            <BanglaTutorBookView
+              allChapters={allChapters}
+              activeChapterId={activeReaderChapterId}
+              masteredFlashcardIds={studyState.masteredFlashcardIds}
+              onToggleFlashcardMastered={(cardId) =>
+                setStudyState((prev) => {
+                  const exists = prev.masteredFlashcardIds.includes(cardId);
+                  return {
+                    ...prev,
+                    masteredFlashcardIds: exists
+                      ? prev.masteredFlashcardIds.filter((id) => id !== cardId)
+                      : [...prev.masteredFlashcardIds, cardId],
+                  };
+                })
+              }
+              onSelectChapterId={(chId) => {
+                if (chId) handleMarkOpened([chId], 'study');
+                navigateTo({ tab: 'bangla-book', readerChapterId: chId });
+              }}
+              onStartMcq={(ch) => {
+                handleMarkOpened([ch.id], 'mcq-started');
+                setMcqPreset({
+                  mode: 'mcq',
+                  title: ch.title,
+                  chapterIds: [ch.id],
+                });
+                navigateTo({ tab: 'mcq' });
+              }}
+              onMarkStudiedToday={(chId) =>
+                handleMarkLearnedDate(chId, formatIsoDateLocal())
+              }
             />
           )}
 

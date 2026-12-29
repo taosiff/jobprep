@@ -57,6 +57,26 @@ export interface WrittenQuestion {
   conceptTag?: string;
 }
 
+export interface HardWordBreakdown {
+  word: string;
+  meaning: string;
+  example?: string;
+}
+
+export interface TutorTable {
+  title?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface TutorQA {
+  question: string;
+  shortAnswer: string;
+  simpleExplain: string;
+  trick?: string;
+  table?: TutorTable;
+}
+
 export interface LessonSegment {
   id: string;
   heading?: string;
@@ -64,6 +84,10 @@ export interface LessonSegment {
   simpleBangla: string;
   englishHint?: string;
   hardWords?: { word: string; meaning: string }[];
+  wordBreakdowns?: HardWordBreakdown[];
+  comparisonTable?: TutorTable;
+  memoryTrick?: { formula: string; decode: string };
+  oneLineExamAnswer?: string;
 }
 
 export interface LiteratureLesson {
@@ -77,6 +101,7 @@ export interface LiteratureLesson {
   segments: LessonSegment[];
   glossary: { word: string; meaning: string }[];
   examTakeaways: string[];
+  quickQAs?: TutorQA[];
 }
 
 export interface StudyChapter {
