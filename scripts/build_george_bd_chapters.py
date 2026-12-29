@@ -81,6 +81,79 @@ WAVE_SPECS = [
         "subtitle": "George's MP3 Bangladesh (Old) — সমাজ সংস্কারক, নেতা, নোবেল, বিজ্ঞানী, শিল্পী, প্রথম ও নাগরিক অধিকার",
         "raw_files": ["ch09_a.json", "ch09_b.json"],
         "topic": "বিখ্যাত ব্যক্তি, প্রথম ও সামাজিক সমস্যা",
+        "createdAt": "2026-12-28",
+    },
+    {
+        "id": "gk-george-bd-10-geography-rivers",
+        "title": "১০. ভৌগোলিক অবস্থান, সীমানা, জলবায়ু, ভূ-প্রকৃতি ও নদ-নদী (পৃ. ৩১৩–৩৬৯)",
+        "subtitle": "George's MP3 Bangladesh (Old) — অবস্থান, সীমানা, জলবায়ু, ভূ-প্রকৃতি, নদ-নদী, হাওর, দ্বীপ ও জলপ্রপাত",
+        "raw_files": ["ch10_a.json", "ch10_b.json"],
+        "topic": "ভৌগোলিক অবস্থান, জলবায়ু ও নদ-নদী",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-11-heritage-culture",
+        "title": "১১. ঐতিহাসিক স্থান, নিদর্শন, স্মৃতিসৌধ ও বাঙালির সংস্কৃতি (পৃ. ৩৭০–৪১৯)",
+        "subtitle": "George's MP3 Bangladesh (Old) — ঐতিহাসিক স্থান, প্রত্নতাত্ত্বিক নিদর্শন, স্মৃতিসৌধ, সংস্কৃতি, উৎসব ও স্থাপত্য",
+        "raw_files": ["ch11_a.json", "ch11_b.json"],
+        "topic": "ঐতিহাসিক স্থান, নিদর্শন ও সংস্কৃতি",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-12-resources-industry",
+        "title": "১২. বাংলাদেশের সম্পদ — কৃষি, খনিজ, বনজ, প্রাণি, জলজ, শক্তি ও শিল্প (পৃ. ৪২০–৪৭৯)",
+        "subtitle": "George's MP3 Bangladesh (Old) — কৃষি, বনজ, প্রাণিসম্পদ, খনিজ, জলজ, শক্তি ও শিল্পসম্পদ",
+        "raw_files": ["ch12_a.json", "ch12_b.json"],
+        "topic": "বাংলাদেশের সম্পদ ও শিল্প",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-13-transport-comm",
+        "title": "১৩. পরিবহন ও যোগাযোগ — বিমান, রেল, সড়ক, সেতু, বন্দর ও ডাক (পৃ. ৪৮০–৫০৫)",
+        "subtitle": "George's MP3 Bangladesh (Old) — বিমান, রেল, সড়ক, সেতু, সমুদ্র ও নৌবন্দর এবং ডাক-টেলিযোগাযোগ",
+        "raw_files": ["ch13.json"],
+        "topic": "পরিবহন ও যোগাযোগ ব্যবস্থা",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-14-education-health-sports-media",
+        "title": "১৪. শিক্ষাব্যবস্থা, স্বাস্থ্যসেবা, খেলাধুলা ও গণমাধ্যম (পৃ. ৫০৬–৫৬৭)",
+        "subtitle": "George's MP3 Bangladesh (Old) — শিক্ষা কমিশন, বিশ্ববিদ্যালয়, স্বাস্থ্যসেবা, ক্রীড়া ও গণমাধ্যম",
+        "raw_files": ["ch14_a.json", "ch14_b.json"],
+        "topic": "শিক্ষা, স্বাস্থ্য, খেলাধুলা ও গণমাধ্যম",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-15-defense-forces",
+        "title": "১৫. প্রতিরক্ষা ও সশস্ত্র বাহিনী — সেনা, নৌ, বিমান, BGB, পুলিশ ও RAB (পৃ. ৫৬৮–৫৭৫)",
+        "subtitle": "George's MP3 Bangladesh (Old) — সশস্ত্র বাহিনী, সেনা, নৌ, বিমান, BGB, পুলিশ, আনসার ও RAB",
+        "raw_files": ["ch15.json"],
+        "topic": "প্রতিরক্ষা ও সশস্ত্র বাহিনী",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-16-economy-banking",
+        "title": "১৬. অর্থনীতি, ব্যাংক, বীমা, মুদ্রা, পুঁজিবাজার ও পরিকল্পনা (পৃ. ৫৭৬–৬৪৬)",
+        "subtitle": "George's MP3 Bangladesh (Old) — অর্থনীতি, বাজেট, মুদ্রা, ব্যাংক, বীমা, পুঁজিবাজার ও উন্নয়ন পরিকল্পনা",
+        "raw_files": ["ch16_a.json", "ch16_b.json"],
+        "topic": "অর্থনীতি, ব্যাংক, মুদ্রা ও পরিকল্পনা",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-17-environment-human-dev",
+        "title": "১৭. পরিবেশ দূষণ ও মানব উন্নয়ন — দারিদ্র্য বিমোচন, BARD, RDA ও এনজিও (পৃ. ৬৪৭–৬৫২, ৭০৫–৭১২)",
+        "subtitle": "George's MP3 Bangladesh (Old) — পরিবেশ দূষণ, দারিদ্র্য বিমোচন, BARD, RDA, SDF ও এনজিও",
+        "raw_files": ["ch17.json"],
+        "topic": "পরিবেশ দূষণ ও মানব উন্নয়ন",
+        "createdAt": "2026-12-29",
+    },
+    {
+        "id": "gk-george-bd-18-bcs-preliminary",
+        "title": "১৮. বিসিএস প্রিলিমিনারি প্রশ্নোত্তর — বাংলাদেশ বিষয়াবলি (পৃ. ৬৫৩–৭০৪)",
+        "subtitle": "George's MP3 Bangladesh (Old) — বিগত বিসিএস প্রিলিমিনারি বাংলাদেশ বিষয়াবলি প্রশ্নোত্তর",
+        "raw_files": ["ch18_a.json", "ch18_b.json"],
+        "topic": "বিসিএস প্রিলিমিনারি বাংলাদেশ বিষয়াবলি",
+        "createdAt": "2026-12-29",
     },
 ]
 
@@ -135,6 +208,10 @@ def build_wave() -> None:
     grand_total = 0
     for spec in WAVE_SPECS:
         cid = spec["id"]
+        out_path = OUT_DIR / f"{cid}.json"
+        if cid.startswith(tuple(f"gk-george-bd-{i:02d}-" for i in range(1, 10))) and out_path.exists():
+            print(f"  ✓ Keeping existing {out_path.name}")
+            continue
         present = [RAW_DIR / fn for fn in spec["raw_files"] if (RAW_DIR / fn).exists()]
         if not present:
             print(f"  ⏭️  Skipping {cid} (no raw JSON files found yet)")
@@ -203,7 +280,7 @@ def build_wave() -> None:
             "title": spec["title"],
             "subtitle": f"{spec['subtitle']} ({len(mcqs)} MCQs)",
             "examTakers": ["BPSC", "BIBM", "IBA", "BUET", "GENERAL"],
-            "createdAt": "2026-12-28",
+            "createdAt": spec.get("createdAt", "2026-12-29"),
             "sourceNote": "George's MP3 সাধারণ জ্ঞান ১ম খণ্ড — বাংলাদেশ (George GK.pdf)",
             "notesMarkdown": (
                 f"## {spec['title']}\n\n"

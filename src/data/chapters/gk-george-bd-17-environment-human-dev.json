@@ -1,0 +1,1304 @@
+{
+  "id": "gk-george-bd-17-environment-human-dev",
+  "subject": "gk",
+  "partId": "george-gk-old-bd",
+  "title": "১৭. পরিবেশ দূষণ ও মানব উন্নয়ন — দারিদ্র্য বিমোচন, BARD, RDA ও এনজিও (পৃ. ৬৪৭–৬৫২, ৭০৫–৭১২)",
+  "subtitle": "George's MP3 Bangladesh (Old) — পরিবেশ দূষণ, দারিদ্র্য বিমোচন, BARD, RDA, SDF ও এনজিও (79 MCQs)",
+  "examTakers": [
+    "BPSC",
+    "BIBM",
+    "IBA",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2026-12-29",
+  "sourceNote": "George's MP3 সাধারণ জ্ঞান ১ম খণ্ড — বাংলাদেশ (George GK.pdf)",
+  "notesMarkdown": "## ১৭. পরিবেশ দূষণ ও মানব উন্নয়ন — দারিদ্র্য বিমোচন, BARD, RDA ও এনজিও (পৃ. ৬৪৭–৬৫২, ৭০৫–৭১২)\n\n- **মোট যাচাইকৃত MCQ:** 79টি\n- **উৎস:** George's MP3 সাধারণ জ্ঞান (বাংলাদেশ — পুরাতন সংস্করণ)\n\n**No-MCQ** বাটনে ক্লিক করে ব্যাখ্যাসহ সব প্রশ্ন একসাথে পড়তে পারেন, অথবা নিচের **৩০-MCQ সেট** বা **MCQ** বাটনে পরীক্ষা দিন।",
+  "summaryPoints": [
+    "মোট যাচাইকৃত MCQ: 79টি (৩০-MCQ সেটসহ)।",
+    "উৎস: George's MP3 সাধারণ জ্ঞান (১ম খণ্ড — বাংলাদেশ, পুরাতন সংস্করণ)।",
+    "আমাদের দেশে পরিবেশ দূষণের প্রধান কারণ কোনটি? → দ্রুত জনসংখ্যা বৃদ্ধি",
+    "প্রাকৃতিক পরিবেশ বিনষ্ট হওয়ার জন্য সবচেয়ে বেশি দায়ী কে? → মানুষ",
+    "জনসংখ্যা বৃদ্ধির ফলে ব্যাপকভাবে ক্ষতিগ্রস্ত হচ্ছে কি? → প্রাকৃতিক পরিবেশ",
+    "গাড়ি থেকে নির্গত কালো ধোঁয়ায় যে বিষাক্ত গ্যাস থাকে, তা হল— → কার্বন মনোক্সাইড",
+    "যানবাহনের কালো ধোঁয়া কিভাবে পরিবেশকে দূষিত করে? → বাতাসে কার্বন মনোক্সাইডের পরিমাণ বৃদ্ধি করে",
+    "বায়ু দূষণের জন্য কোন গ্যাস দায়ী? → CO",
+    "বায়ু দূষণের জন্য প্রধানত দায়ী— → কার্বন মনোক্সাইড",
+    "কোন জ্বালানি পোড়ালে সালফার ডাই-অক্সাইড গ্যাস বাতাসে আসে? → ডিজেল"
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-01",
+      "front": "আমাদের দেশে পরিবেশ দূষণের প্রধান কারণ কোনটি?",
+      "back": "দ্রুত জনসংখ্যা বৃদ্ধি",
+      "mnemonic": "বাংলাদেশে পরিবেশ দূষণের প্রধান কারণ হলো দ্রুত জনসংখ্যা বৃদ্ধি।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-02",
+      "front": "বায়ু দূষণের জন্য প্রধানত দায়ী—",
+      "back": "কার্বন মনোক্সাইড",
+      "mnemonic": "কলকারখানা ও যানবাহন থেকে নির্গত কার্বন মনোক্সাইড বায়ু দূষণের জন্য প্রধানত দায়ী।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-03",
+      "front": "Which is the hazardous metallic pollutant in the air of Dhaka city? / ঢাকা শহরের বাতাসে বিপজ্জনক ধাতব দূষণ কোনটি?",
+      "back": "Lead",
+      "mnemonic": "ঢাকা শহরের বাতাসে মাত্রাতিরিক্ত সীসা (Lead)-র উপস্থিতি একটি বিপজ্জনক ধাতব দূষণ হিসেবে চিহ্নিত হয়েছিল।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-04",
+      "front": "বাংলাদেশে পানি সম্পদের চাহিদা কোন খাতে সবচেয়ে বেশি?",
+      "back": "কৃষি",
+      "mnemonic": "কৃষিপ্রধান দেশ হওয়ায় বাংলাদেশে সেচসহ কৃষি খাতেই পানি সম্পদের চাহিদা সবচেয়ে বেশি।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-05",
+      "front": "বাংলাদেশের বৃহত্তম পানি শোধনাগার কোনটি?",
+      "back": "সায়েদাবাদ",
+      "mnemonic": "২০০২ সালে নির্মিত ঢাকার সায়েদাবাদ পানি শোধনাগার বাংলাদেশের বৃহত্তম পানি শোধনাগার।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-06",
+      "front": "বাংলাদেশে আর্সেনিক দূষণ প্রতিক্রিয়া প্রথম কোন জেলায় ধরা পড়ে?",
+      "back": "চাঁপাইনবাবগঞ্জ",
+      "mnemonic": "বাংলাদেশে সর্বপ্রথম ১৯৯৩ সালে চাঁপাইনবাবগঞ্জ জেলার বড়ঘরিয়া ইউনিয়নের ভূগর্ভস্থ পানিতে আর্সেনিকের উপস্থিতি আবিষ্কৃত হয়।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-07",
+      "front": "পরিবেশ রক্ষায় কাজ করে—",
+      "back": "বাপা",
+      "mnemonic": "বাংলাদেশ পরিবেশ আন্দোলন (বাপা বা BAPA) ২০০০ সালে প্রতিষ্ঠিত একটি পরিবেশ রক্ষাকারী নাগরিক সংগঠন।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-08",
+      "front": "বাংলাদেশে কবে থেকে বয়স্ক ভাতা চালু হয়?",
+      "back": "১৯৯৮ সাল",
+      "mnemonic": "১৯৯৭-৯৮ অর্থবছরের আওতায় ১৯৯৮ সালের ৩১ মে বাংলাদেশে প্রথম আনুষ্ঠানিকভাবে বয়স্ক ভাতা চালু হয়।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-09",
+      "front": "The acronym BARD stands for— / BARD-এর পূর্ণরূপ কোনটি?",
+      "back": "Bangladesh Academy for Rural Development",
+      "mnemonic": "BARD-এর পূর্ণরূপ হলো Bangladesh Academy for Rural Development।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-10",
+      "front": "বাংলাদেশ পল্লী উন্নয়ন বোর্ডের পরিচালনা পরিষদের চেয়ারম্যান হলেন?",
+      "back": "মাননীয় মন্ত্রী",
+      "mnemonic": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের মাননীয় মন্ত্রী বাংলাদেশ পল্লী উন্নয়ন বোর্ডের (BRDB) পরিচালনা পরিষদের চেয়ারম্যান।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-11",
+      "front": "কোনটি বৃহৎ এনজিও নয়?",
+      "back": "লাইটহাউস",
+      "mnemonic": "ব্র্যাক, প্রশিকা ও আশা বাংলাদেশের প্রধান ও বৃহৎ এনজিওগুলোর অন্তর্ভুক্ত, যেখানে লাইটহাউস তুলনামূলকভাবে ক্ষুদ্র/আঞ্চলিক পর্যায়ের এনজিও।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-fc-12",
+      "front": "What is the abbreviation of BRAC?",
+      "back": "Bangladesh Rural Advancement Committee",
+      "mnemonic": "BRAC-এর সঠিক পূর্ণরূপ হলো Bangladesh Rural Advancement Committee।",
+      "tag": "পরিবেশ দূষণ ও মানব উন্নয়ন"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q1",
+      "question": "আমাদের দেশে পরিবেশ দূষণের প্রধান কারণ কোনটি?",
+      "options": [
+        "গাছপালা কাটা",
+        "নদী ভরাট",
+        "দ্রুত জনসংখ্যা বৃদ্ধি",
+        "পাহাড় কাটা"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশে পরিবেশ দূষণের প্রধান কারণ হলো দ্রুত জনসংখ্যা বৃদ্ধি।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (নাগালিমস) : ১২ / প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (বরিশাল বিভাগ) : ০৮"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q2",
+      "question": "প্রাকৃতিক পরিবেশ বিনষ্ট হওয়ার জন্য সবচেয়ে বেশি দায়ী কে?",
+      "options": [
+        "কল-কারখানা, যানবাহন",
+        "পশু-পাখি",
+        "কীটপতঙ্গ",
+        "মানুষ"
+      ],
+      "correctIndex": 3,
+      "explanation": "অপরিকল্পিত কর্মকাণ্ডের কারণে প্রাকৃতিক পরিবেশ বিনষ্ট হওয়ার জন্য মানুষই সবচেয়ে বেশি দায়ী।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক : ৯৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q3",
+      "question": "জনসংখ্যা বৃদ্ধির ফলে ব্যাপকভাবে ক্ষতিগ্রস্ত হচ্ছে কি?",
+      "options": [
+        "প্রাকৃতিক পরিবেশ",
+        "সামাজিক পরিবেশ",
+        "বায়বীয় পরিবেশ",
+        "সাংস্কৃতিক পরিবেশ"
+      ],
+      "correctIndex": 0,
+      "explanation": "দ্রুত জনসংখ্যা বৃদ্ধির ফলে বন উজাড়, দূষণ ও অতিরিক্ত সম্পদ আহরণে প্রাকৃতিক পরিবেশ ব্যাপকভাবে ক্ষতিগ্রস্ত হচ্ছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "২৮তম বিসিএস"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q4",
+      "question": "গাড়ি থেকে নির্গত কালো ধোঁয়ায় যে বিষাক্ত গ্যাস থাকে, তা হল—",
+      "options": [
+        "ইথিলিন",
+        "পিরিডিন",
+        "কার্বন মনোক্সাইড",
+        "মিথেন"
+      ],
+      "correctIndex": 2,
+      "explanation": "যানবাহনের নির্গত কালো ধোঁয়ায় বিষাক্ত কার্বন মনোক্সাইড (CO) গ্যাস থাকে, যা রক্তের অক্সিজেন পরিবহন ক্ষমতা হ্রাস করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা ও থানা শিক্ষা অফিসার : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q5",
+      "question": "যানবাহনের কালো ধোঁয়া কিভাবে পরিবেশকে দূষিত করে?",
+      "options": [
+        "বাতাসে কার্বন-ডাই অক্সাইডের পরিমাণ বৃদ্ধি করে",
+        "বাতাসে কার্বন মনোক্সাইডের পরিমাণ বৃদ্ধি করে",
+        "বাতাসে সালফার-ডাই অক্সাইডের পরিমাণ বৃদ্ধি করে",
+        "বাতাসে ফ্লোরাইডের পরিমাণ বৃদ্ধি করে"
+      ],
+      "correctIndex": 1,
+      "explanation": "যানবাহনের কালো ধোঁয়া বাতাসে বিষাক্ত কার্বন মনোক্সাইডের পরিমাণ বৃদ্ধি করে পরিবেশকে দূষিত করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "থানা শিক্ষা অফিসার : ০৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q6",
+      "question": "বায়ু দূষণের জন্য কোন গ্যাস দায়ী?",
+      "options": [
+        "CO",
+        "CO2",
+        "NO2",
+        "NH3"
+      ],
+      "correctIndex": 0,
+      "explanation": "যানবাহন ও কলকারখানার ধোঁয়ায় নির্গত কার্বন মনোক্সাইড (CO) বায়ু দূষণের জন্য প্রধানত দায়ী।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ০৯ / কারিগরি শিক্ষা অধিদপ্তরের অধীনে চীফ ইন্সট্রাক্টর, ননটেক : ০৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q7",
+      "question": "বায়ু দূষণের জন্য প্রধানত দায়ী—",
+      "options": [
+        "অক্সিজেন",
+        "নাইট্রোজেন",
+        "কার্বন মনোক্সাইড",
+        "কার্বন ডাই অক্সাইড"
+      ],
+      "correctIndex": 2,
+      "explanation": "কলকারখানা ও যানবাহন থেকে নির্গত কার্বন মনোক্সাইড বায়ু দূষণের জন্য প্রধানত দায়ী।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "১৩তম শিক্ষক নিবন্ধন ও প্রত্যয়ন (প্রভাষক) : ১৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q8",
+      "question": "কোন জ্বালানি পোড়ালে সালফার ডাই-অক্সাইড গ্যাস বাতাসে আসে?",
+      "options": [
+        "অকটেন",
+        "পেট্রোল",
+        "ডিজেল",
+        "সি.এন.জি"
+      ],
+      "correctIndex": 2,
+      "explanation": "ডিজেল পোড়ালে বাতাসে সালফার ডাই-অক্সাইড (SO2) গ্যাস নির্গত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৬তম বিসিএস / উপজেলা সমাজসেবা অফিসার : ০৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q9",
+      "question": "SMOG হচ্ছে—",
+      "options": [
+        "সিগারেটের ধোঁয়া",
+        "কুয়াশা",
+        "দূষিত বাতাস",
+        "শিশির"
+      ],
+      "correctIndex": 2,
+      "explanation": "SMOG (Smoke + Fog) হলো যান্ত্রিক পরিবহন ও শিল্পকারখানার ধোঁয়া মিশ্রিত এক ধরনের দূষিত বাতাস।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রতিরক্ষা মন্ত্রণালয়ের অধীনে সাইফার অফিসার : ১৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q10",
+      "question": "দুই স্ট্রোকবিশিষ্ট ইঞ্জিনে চার স্ট্রোকবিশিষ্ট ইঞ্জিনের চাইতে বায়ু দূষণ — হয়।",
+      "options": [
+        "কম",
+        "বেশি",
+        "সমান",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "দুই স্ট্রোকবিশিষ্ট ইঞ্জিনে জ্বালানি অসম্পূর্ণভাবে পোড়ে বলে চার স্ট্রোকবিশিষ্ট ইঞ্জিনের তুলনায় বায়ু দূষণ বেশি হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "যোগাযোগ মন্ত্রণালয়ের অধীন বাংলাদেশ রোড ট্রান্সপোর্ট অথরিটির মোটরযান পরিদর্শক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q11",
+      "question": "ঢাকা মহানগরীতে টু-স্ট্রোক যানবাহন চলাচল নিষিদ্ধ করা হয় কবে থেকে?",
+      "options": [
+        "৩১ ডিসেম্বর, ২০০২",
+        "১ জানুয়ারি, ২০০৩",
+        "১ জানুয়ারি, ২০০২",
+        "৩১ ডিসেম্বর, ২০০১"
+      ],
+      "correctIndex": 1,
+      "explanation": "বায়ু দূষণ হ্রাসের লক্ষ্যে ২০০৩ সালের ১ জানুয়ারি থেকে ঢাকা মহানগরীতে টু-স্ট্রোক যানবাহন চলাচল নিষিদ্ধ করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রধানমন্ত্রীর কার্যালয় ও মন্ত্রিপরিষদ কার্যালয়ের প্রশাসনিক কর্মকর্তা : ০৪ / তথ্য মন্ত্রণালয়ের অধীনে সহকারী পরিচালক (গ্রেড-২) : ০৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q12",
+      "question": "বাংলাদেশ কখন টু-স্ট্রোক তিন চাকার বেবিট্যাক্সি বাতিল করে—",
+      "options": [
+        "২০০০ সনে",
+        "২০০১ সনে",
+        "২০০২ সনে",
+        "২০০৩ সনে"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০০৩ সালের ১ জানুয়ারি থেকে ঢাকায় টু-স্ট্রোক তিন চাকার বেবিট্যাক্সি চলাচল বাতিল বা নিষিদ্ধ করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q13",
+      "question": "Which is the hazardous metallic pollutant in the air of Dhaka city? / ঢাকা শহরের বাতাসে বিপজ্জনক ধাতব দূষণ কোনটি?",
+      "options": [
+        "Arsenic",
+        "Carbon",
+        "Zinc",
+        "Lead"
+      ],
+      "correctIndex": 3,
+      "explanation": "ঢাকা শহরের বাতাসে মাত্রাতিরিক্ত সীসা (Lead)-র উপস্থিতি একটি বিপজ্জনক ধাতব দূষণ হিসেবে চিহ্নিত হয়েছিল।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank Asst. Director : 01 / জগন্নাথ বিশ্ববিদ্যালয় (গ ইউনিট) : ১২-১৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q14",
+      "question": "পরিবেশের কোন দূষণের ফলে প্রধানত উচ্চ রক্তচাপ হতে পারে?",
+      "options": [
+        "পানি দূষণ",
+        "মাটি দূষণ",
+        "বায়ু দূষণ",
+        "শব্দ দূষণ"
+      ],
+      "correctIndex": 3,
+      "explanation": "তীব্র শব্দ দূষণের ফলে মানুষের স্নায়ুচাপ বেড়ে উচ্চ রক্তচাপ, হৃদরোগ ও শ্রবণশক্তি হ্রাস পেতে পারে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক : ০৯ / যুব উন্নয়ন অধিদপ্তরের সহকারী পরিচালক : ১১"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q15",
+      "question": "যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে—",
+      "options": [
+        "৭৫ ডিবি",
+        "৯০ ডিবি",
+        "১০৫ ডিবি",
+        "১২০ ডিবি"
+      ],
+      "correctIndex": 2,
+      "explanation": "১০৫ ডেসিবেল (ডিবি)-এর বেশি মাত্রার শব্দ দূষণ হলে মানুষ বধির হয়ে যেতে পারে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "১৭তম বিসিএস / প্রাক-প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (ডেলটা) : ১৪ / প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (শাপলা) : ০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q16",
+      "question": "পলিথিন ব্যবহার নিষিদ্ধ করার বড় কারণ—",
+      "options": [
+        "পানিতে আর্সেনিকের পরিমাণ হ্রাস",
+        "পরিবেশ দূষণ হ্রাস",
+        "ডেঙ্গু জ্বরের প্রকোপ কমানো",
+        "উৎপাদন খরচের আধিক্য"
+      ],
+      "correctIndex": 1,
+      "explanation": "পলিথিন মাটি ও পানিতে পচে না বলে দীর্ঘদিন পরিবেশ দূষণ ঘটায়, তাই পরিবেশ দূষণ হ্রাসের জন্য এটি নিষিদ্ধ করা হয়েছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (নাগালিমস) : ১২ / ডাক ও টেলিযোগাযোগ মন্ত্রণালয়ের হিসাবরক্ষণ কর্মকর্তা : ০৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q17",
+      "question": "বাংলাদেশ সরকার কবে ‘পলিথিন ব্যবহার নিষিদ্ধ’ আইন প্রণয়ন করে?",
+      "options": [
+        "১৯৯৮ সালে",
+        "২০০০ সালে",
+        "২০০২ সালে",
+        "২০০৪ সালে"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশ সরকার ২০০২ সালে পলিথিন শপিং ব্যাগ উৎপাদন, বিপণন ও ব্যবহার নিষিদ্ধ করে আইন প্রণয়ন করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (সুরমা) : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q18",
+      "question": "বাংলাদেশে কবে থেকে পলিথিন শপিং ব্যাগ ব্যবহার ও বাজারজাতকরণ নিষিদ্ধ হয়?",
+      "options": [
+        "১ জানুয়ারি, ২০০২",
+        "১ ফেব্রুয়ারি, ২০০২",
+        "১ মার্চ, ২০০২",
+        "১ জুলাই, ২০০২"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ জানুয়ারি ২০০২ ঢাকা শহরে এবং ১ মার্চ ২০০২ সারাদেশে পলিথিন শপিং ব্যাগ ব্যবহার ও বাজারজাতকরণ নিষিদ্ধ করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সমাজসেবা অধিদপ্তরের উপজেলা সমাজসেবা অফিসার : ০৬ / প্রধানমন্ত্রীর কার্যালয় ও মন্ত্রিপরিষদ কার্যালয়ের প্রশাসনিক কর্মকর্তা : ০৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q19",
+      "question": "বাংলাদেশে পানি সম্পদের চাহিদা কোন খাতে সবচেয়ে বেশি?",
+      "options": [
+        "আবাসিক",
+        "কৃষি",
+        "পরিবহন",
+        "শিল্প"
+      ],
+      "correctIndex": 1,
+      "explanation": "কৃষিপ্রধান দেশ হওয়ায় বাংলাদেশে সেচসহ কৃষি খাতেই পানি সম্পদের চাহিদা সবচেয়ে বেশি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "১৫তম বিসিএস / পূবালী ব্যাংক লি. জুনিয়র অফিসার : ০০"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q20",
+      "question": "পানি দূষণের জন্য দায়ী—",
+      "options": [
+        "শিল্প কারখানার বর্জ্য পদার্থ",
+        "জমি থেকে ভেসে আসা রাসায়নিক সার ও কীটনাশক",
+        "শহর ও গ্রামের ময়লা আবর্জনা",
+        "উপরের সবকয়টিই"
+      ],
+      "correctIndex": 3,
+      "explanation": "শিল্প বর্জ্য, কৃষিজমির রাসায়নিক সার ও কীটনাশক এবং বসতবাড়ির ময়লা-আবর্জনা—সবগুলোই পানি দূষণের জন্য দায়ী।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ টেলিভিশন এবং বিজ্ঞাপন আধিকারিক (গ্রেড-২) : ০৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q21",
+      "question": "What is the main agent that pollutes water? / পানি দূষণের প্রধান কারণ—",
+      "options": [
+        "Man (মানুষ)",
+        "Tree (গাছপালা)",
+        "Beast (পশু)",
+        "Bird (পাখি)"
+      ],
+      "correctIndex": 0,
+      "explanation": "শিল্পবর্জ্য, পয়ঃনিষ্কাশন ও রাসায়নিক ব্যবহারের মাধ্যমে মানুষই পানি দূষণের প্রধান কারণ বা মাধ্যম।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মাধ্যমিক বিদ্যালয় সহকারী শিক্ষক : ৯৮"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q22",
+      "question": "বাংলাদেশের বড় বড় শিল্প কারখানা কোন নদীর তীরে গড়ে উঠেছে?",
+      "options": [
+        "শীতলক্ষ্যা",
+        "মেঘনা",
+        "যমুনা",
+        "ব্রহ্মপুত্র"
+      ],
+      "correctIndex": 0,
+      "explanation": "ঘোড়াশাল থেকে নারায়ণগঞ্জ পর্যন্ত শীতলক্ষ্যা নদীর তীরে বাংলাদেশের বড় বড় শিল্প কারখানা গড়ে উঠেছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পরিবার পরিকল্পনা অধিদপ্তর পরিবারকল্যাণ (FWV) প্রশিক্ষণার্থী : ১৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q23",
+      "question": "বাংলাদেশের কোন নদীর পানি অত্যধিক দূষিত?",
+      "options": [
+        "শীতলক্ষ্যা",
+        "বুড়িগঙ্গা",
+        "তুরাগ",
+        "পশুর"
+      ],
+      "correctIndex": 1,
+      "explanation": "ঢাকার পাশ দিয়ে প্রবাহিত বুড়িগঙ্গা নদীর পানি শিল্প ও নগর বর্জ্যের কারণে অত্যধিক দূষিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "পাবলিক সার্ভিস কমিশন সচিবালয়ে সহকারী সচিব : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q24",
+      "question": "১৮৭৪ সালে ঢাকা শহরে পানি সরবরাহ করার জন্য প্রথম পানি সরবরাহ কার্যক্রম স্থাপিত হয়—",
+      "options": [
+        "সদরঘাটে",
+        "চাঁদনীঘাটে",
+        "পোস্তগোলায়",
+        "শ্যামবাজারে"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৮৭৪ সালে ঢাকার চাঁদনীঘাটে বাংলাদেশের প্রথম পানি শোধনাগার ও পানি সরবরাহ কার্যক্রম স্থাপিত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "১৭তম বিসিএস / বাংলাদেশ রেলওয়ে সহকারী কমান্ডেন্ট : ০০"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q25",
+      "question": "বাংলাদেশের বৃহত্তম পানি শোধনাগার কোনটি?",
+      "options": [
+        "সায়েদাবাদ",
+        "সোনাকান্দা",
+        "চাঁদনীঘাট",
+        "গোদনাইল"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০০২ সালে নির্মিত ঢাকার সায়েদাবাদ পানি শোধনাগার বাংলাদেশের বৃহত্তম পানি শোধনাগার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সাব-রেজিস্ট্রার : ০৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q26",
+      "question": "Which of the following helps in reducing water pollution? / নিচের কোনটি পানি দূষণ কমাতে সহায়তা করে?",
+      "options": [
+        "Eucalyptus",
+        "Water hyacinth",
+        "Salvina",
+        "Lotus"
+      ],
+      "correctIndex": 1,
+      "explanation": "কচুরিপানা (Water hyacinth) পানির ভারী ধাতু ও দূষক পদার্থ শোষণ করে পানি দূষণ কমাতে সহায়তা করে।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Prime Bank Ltd. MTO : 04"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q27",
+      "question": "কচুরিপানা কোন দেশ থেকে বাংলাদেশে এসেছে?",
+      "options": [
+        "মার্কিন যুক্তরাষ্ট্র",
+        "মেক্সিকো",
+        "ব্রাজিল",
+        "ভেনিজুয়েলা"
+      ],
+      "correctIndex": 1,
+      "explanation": "কচুরিপানা বাংলাদেশে এসেছে সুদূর মেক্সিকো থেকে (দক্ষিণ ও মধ্য আমেরিকা অঞ্চল)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "মহা হিসাব নিরীক্ষক ও নিয়ন্ত্রকের কার্যালয়ে গবেষণা কর্মকর্তা : ৯৮"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q28",
+      "question": "বাংলাদেশে পানীয় জলের জন্য অধিকাংশ মানুষ নির্ভর করে—",
+      "options": [
+        "নদীর পানির উপর",
+        "নলকূপের পানির উপর",
+        "বৃষ্টির পানির উপর",
+        "পুকুরের পানির উপর"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের অধিকাংশ মানুষ পানীয় জলের জন্য অগভীর ও গভীর নলকূপের পানির ওপর নির্ভর করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয়ের থানা প্রকৌশলী, সিভিল ইঞ্জিনিয়ারিং : ৯৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q29",
+      "question": "সম্প্রতি বাংলাদেশে কোন ধরনের পানিতে বিপজ্জনক মাত্রার চেয়ে বেশি আর্সেনিক পাওয়া গেছে?",
+      "options": [
+        "নদীর পানি",
+        "বিলের পানি",
+        "অগভীর নলকূপের পানি",
+        "গভীর নলকূপের পানি"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশে প্রধানত অগভীর নলকূপের ভূগর্ভস্থ পানিতে বিপজ্জনক মাত্রার চেয়ে বেশি আর্সেনিক পাওয়া গেছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "আবহাওয়া অধিদপ্তরের অধীন সহকারী আবহাওয়াবিদ : ০০"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q30",
+      "question": "বাংলাদেশের কয়টি জেলার নলকূপের পানিতে মাত্রাতিরিক্ত আর্সেনিক পাওয়া গেছে?",
+      "options": [
+        "৬৩ টি জেলা",
+        "৬১ টি জেলা",
+        "৫১ টি জেলা",
+        "৪৯ টি জেলা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ব্রিটিশ জিওলজিক্যাল সার্ভে ও সরকারি জরিপ অনুযায়ী বাংলাদেশের ৬১টি জেলার নলকূপের পানিতে মাত্রাতিরিক্ত আর্সেনিক শনাক্ত হয়েছিল।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা ও থানা শিক্ষা অফিসার : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q31",
+      "question": "বাংলাদেশে আর্সেনিক দূষণ প্রতিক্রিয়া প্রথম কোন জেলায় ধরা পড়ে?",
+      "options": [
+        "মেহেরপুর",
+        "দিনাজপুর",
+        "কুষ্টিয়া",
+        "চাঁপাইনবাবগঞ্জ"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলাদেশে সর্বপ্রথম ১৯৯৩ সালে চাঁপাইনবাবগঞ্জ জেলার বড়ঘরিয়া ইউনিয়নের ভূগর্ভস্থ পানিতে আর্সেনিকের উপস্থিতি আবিষ্কৃত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "শ্রম ও কর্মসংস্থান মন্ত্রণালয়ের সহকারী প্রধান পরিদর্শক (সাধারণ) : ০৯ / মাধ্যমিক সহকারী শিক্ষক : ০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q32",
+      "question": "বিশ্ব স্বাস্থ্য সংস্থা বাংলাদেশের পানীয় জলে আর্সেনিক প্রতি লিটারে কত পরিমাণের বেশি হলে তা পান করার অনুপযুক্ত বলে ঘোষণা দিয়েছে— / What is the acceptable safe limit of Arsenic per liter of water?",
+      "options": [
+        "0.01 mg",
+        "0.001 mg",
+        "0.05 mg",
+        "0.005 mg"
+      ],
+      "correctIndex": 0,
+      "explanation": "বিশ্ব স্বাস্থ্য সংস্থা (WHO)-এর মান অনুযায়ী প্রতি লিটার পানিতে আর্সেনিকের নিরাপদ সর্বোচ্চ মাত্রা ০.০১ মি.গ্রা. (বাংলাদেশের মান অনুযায়ী ০.০৫ মি.গ্রা.)।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (আন্তর্জাতিক সম্পর্ক বিভাগ) : ১২-১৩ / জগন্নাথ বিশ্ববিদ্যালয় (গ ইউনিট) : ১২-১৩ / তথ্য মন্ত্রণালয়ের সহকারী পরিচালক (গ্রেড-২) : ০৩ / Dutch-Bangla Bank Ltd. Trainee Officer : 10 / Bangladesh Bank Asst. Director : 08"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q33",
+      "question": "Sono Filter is used to rectify which of the harmful element of water?/ সনো ফিল্টার পানির কোন ক্ষতিকর পদার্থ শোধনে ব্যবহৃত হয়?",
+      "options": [
+        "Zinc",
+        "Methane",
+        "Arsenic",
+        "pH"
+      ],
+      "correctIndex": 2,
+      "explanation": "পানি থেকে মাত্রাতিরিক্ত আর্সেনিক (Arsenic) দূর করার জন্য সনো ফিল্টার ব্যবহৃত হয়।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Dhaka Bank Ltd. Recruitment : 10"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q34",
+      "question": "আর্সেনিক দূরীকরণ সনো ফিল্টারের উদ্ভাবক—",
+      "options": [
+        "মোস্তফা জব্বার",
+        "অধ্যাপক আবদুস সালাম",
+        "অধ্যাপক আবুল হুসসাম",
+        "অধ্যাপক আবদুল গণি"
+      ],
+      "correctIndex": 2,
+      "explanation": "২০০৬ সালে বাংলাদেশি বিজ্ঞানী অধ্যাপক ড. আবুল হুসসাম আর্সেনিক দূরীকরণের সনো ফিল্টার আবিষ্কার করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ০৭-০৮"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q35",
+      "question": "দেশজ উপাদান ব্যবহার করে আর্সেনিক মুক্ত করার পদ্ধতির আবিষ্কারক কে?",
+      "options": [
+        "ড. এম. এ. বাসার",
+        "ড. এম. আজাদ",
+        "ড. ইউনুস",
+        "ড. এম. এ. হাসান"
+      ],
+      "correctIndex": 3,
+      "explanation": "দেশজ উপাদান ব্যবহার করে পানি আর্সেনিকমুক্ত করার পদ্ধতির আবিষ্কারক হিসেবে ড. এম. এ. হাসান স্বীকৃত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় সংসদে সচিবালয়ে সহকারী গবেষণা অফিসার : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q36",
+      "question": "বাংলাদেশ কোন সালে জাতীয় পরিবেশ নীতি ঘোষণা করে?",
+      "options": [
+        "২০০২",
+        "২০০৩",
+        "২০০৪",
+        "১৯৯২"
+      ],
+      "correctIndex": 3,
+      "explanation": "বইয়ে উত্তরটি ফাঁকা রাখা হয়েছে এবং অপশনে ভুলবশত ২০০২–২০০৫ ছাপা হয়েছিল; প্রকৃতপক্ষে বাংলাদেশ ১৯৯২ সালে জাতীয় পরিবেশ নীতি ঘোষণা করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (বাগানবিলাস) : ১২ / প্রাথমিক বিদ্যালয় সহকারী শিক্ষক (করতোয়া) : ১২ / প্রাথমিক বিদ্যালয় প্রধান শিক্ষক (ঢাকা বিভাগ) : ০৮"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q37",
+      "question": "পরিবেশ রক্ষায় কাজ করে—",
+      "options": [
+        "বাপা",
+        "ব্লাস্ট",
+        "আশা",
+        "ব্র্যাক"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ পরিবেশ আন্দোলন (বাপা বা BAPA) ২০০০ সালে প্রতিষ্ঠিত একটি পরিবেশ রক্ষাকারী নাগরিক সংগঠন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "উপজেলা একাডেমিক সুপারভাইজার : ১৫ / জগন্নাথ বিশ্ববিদ্যালয় (খ-ইউনিট) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q38",
+      "question": "বাংলাদেশ পরিবেশ বিষয়ক সংগঠনের নাম—",
+      "options": [
+        "তেল গ্যাস রক্ষা কমিটি",
+        "বিইএমএফ",
+        "গ্রামীণ ব্যাংক",
+        "হৃদয়ে বাংলাদেশ"
+      ],
+      "correctIndex": 1,
+      "explanation": "বিইএমএফ (BEMF - Bangladesh Environmental Management Force) বাংলাদেশের একটি পরিবেশ বিষয়ক সংগঠন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (খ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q39",
+      "question": "আমাদের দেশের চরম দরিদ্র কারা?",
+      "options": [
+        "যারা ১৮০৫ কিলো ক্যালরির সমপরিমাণ খাদ্য খায়",
+        "যারা ২২০০ কিলো ক্যালরির সমপরিমাণ খাদ্য খায়",
+        "যারা ২১১২ কিলো ক্যালরির সমপরিমাণ খাদ্য খায়",
+        "যারা ১৮০৫ কিলো ক্যালরির সমপরিমাণ বা তার কম খাদ্য খায়"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রত্যক্ষ ক্যালরি গ্রহণ পদ্ধতি অনুযায়ী দৈনিক জনপ্রতি ১৮০৫ কিলোক্যালরি বা তার কম খাদ্য গ্রহণকারীকে চরম দরিদ্র (Hard Core Poverty) বলা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (অর্থনীতি বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q40",
+      "question": "দারিদ্র্য বিমোচনে কোন কর্মসূচিটি এখনও পর্যন্ত সফল হিসেবে বিবেচিত হয়?",
+      "options": [
+        "ক্ষুদ্রঋণ",
+        "শিক্ষা",
+        "সুশাসন",
+        "স্বাস্থ্য"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশে দারিদ্র্য বিমোচনে ক্ষুদ্রঋণ কর্মসূচি অত্যন্ত সফল ও কার্যকর হিসেবে বিবেচিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "অর্থমন্ত্রণালয়ের সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট/ডাটা এন্ট্রি অপারেটর : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q41",
+      "question": "মানবসম্পদ সূচকে (HDI) বাংলাদেশের তৎকালীন স্থান কত ছিল?",
+      "options": [
+        "১৪৩ তম",
+        "১৪৪ তম",
+        "১৪৬ তম",
+        "১৪২ তম"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘Human Development Report-2015’ অনুযায়ী ১৮৭টি দেশের মধ্যে মানব উন্নয়ন সূচকে (HDI) বাংলাদেশের অবস্থান ছিল ১৪২তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব-রেজিস্ট্রার : ১৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q42",
+      "question": "গ্রামীণ মানুষের কল্যাণে সমাজসেবা অধিদপ্তর পরিচালিত কর্মসূচির নাম কি?",
+      "options": [
+        "বার্ড",
+        "বিআরডিবি",
+        "আরডিএ",
+        "আরএসএস"
+      ],
+      "correctIndex": 3,
+      "explanation": "গ্রামীণ মানুষের কল্যাণে সমাজসেবা অধিদপ্তর পরিচালিত কর্মসূচির নাম আরএসএস (RSS - পল্লী সমাজসেবা কার্যক্রম)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সমাজসেবা অধিদপ্তরের উপসহকারী পরিচালক/সহকারী ব্যবস্থাপক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q43",
+      "question": "বাংলাদেশে কবে থেকে বয়স্ক ভাতা চালু হয়?",
+      "options": [
+        "১৯৯৮ সাল",
+        "১৯৯৭ সাল",
+        "১৯৯৯ সাল",
+        "১৯৯৬ সাল"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৯৭-৯৮ অর্থবছরের আওতায় ১৯৯৮ সালের ৩১ মে বাংলাদেশে প্রথম আনুষ্ঠানিকভাবে বয়স্ক ভাতা চালু হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "৩৬তম বিসিএস / সমাজসেবা অধিদপ্তরের উপজেলা সমাজসেবা অফিসার : ০৬ / কারিগরি শিক্ষা অধিদপ্তরের অধীনে কারিগরি শিক্ষা জুনিয়র ইন্সট্রাক্টর : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q44",
+      "question": "সামাজিক নিরাপত্তা বেষ্টনী কর্মসূচির উদ্দেশ্য কি?",
+      "options": [
+        "জননিরাপত্তা",
+        "দরিদ্রদের নিরাপত্তা",
+        "পুলিশী নিরাপত্তা",
+        "দরিদ্রদের অর্থনৈতিক নিরাপত্তা"
+      ],
+      "correctIndex": 3,
+      "explanation": "ভাতা ও খাদ্যসহায়তার মাধ্যমে পিছিয়ে পড়া ও দরিদ্র জনগোষ্ঠীর অর্থনৈতিক নিরাপত্তা নিশ্চিত করাই সামাজিক নিরাপত্তা বেষ্টনী কর্মসূচির মূল উদ্দেশ্য।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (ঙ ইউনিট) : ১৩-১৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q45",
+      "question": "VGF বলতে বুঝায়—",
+      "options": [
+        "Vulnerable Group Feeding",
+        "Voluntary Group Funding",
+        "Voluntary Group Finding",
+        "Village Group Funding"
+      ],
+      "correctIndex": 0,
+      "explanation": "খাদ্য সাহায্য কর্মসূচির আওতাধীন VGF-এর পূর্ণরূপ হলো Vulnerable Group Feeding।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "বিসিআইসি'র সহকারী ব্যবস্থাপক (প্রশাসন) : ১১ / চট্টগ্রাম বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (ঙ ইউনিট) : ০৭-০৮ / রাজশাহী বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (দর্শন বিভাগ) : ০৫-০৬ / এক্সিম ব্যাংক লি. অফিসার : ০৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q46",
+      "question": "IRDP-এর মানে হচ্ছে—",
+      "options": [
+        "International Rice Development program",
+        "Islamic Rural Development Plan",
+        "Integrated Rural Development Program",
+        "Indian Research and Development Program"
+      ],
+      "correctIndex": 2,
+      "explanation": "IRDP-এর পূর্ণরূপ হলো Integrated Rural Development Program (সমন্বিত পল্লী উন্নয়ন কর্মসূচি), যা বর্তমানে বিআরডিবি নামে পরিচিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় ভর্তি পরীক্ষা (অর্থনীতি বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q47",
+      "question": "বাংলাদেশে মোট কয়টি পল্লী উন্নয়ন একাডেমি আছে?",
+      "options": [
+        "২ টি",
+        "৩ টি",
+        "৪ টি",
+        "৫ টি"
+      ],
+      "correctIndex": 0,
+      "explanation": "বইয়ের তৎকালীন তথ্য অনুযায়ী বাংলাদেশে পল্লী উন্নয়ন একাডেমি ছিল ২টি—কুমিল্লার বার্ড (BARD) ও বগুড়ার আরডিএ (RDA) (পরবর্তীতে বাপার্ডসহ সংখ্যা বৃদ্ধি পেয়েছে)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ঢাকা বিশ্ববিদ্যালয় (ঘ ইউনিট) : ৯৫-৯৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q48",
+      "question": "BARD কোন জেলায় অবস্থিত?",
+      "options": [
+        "কুমিল্লা",
+        "নোয়াখালী",
+        "চট্টগ্রাম",
+        "ভোলা"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি (BARD) কুমিল্লা জেলার কোটবাড়িতে অবস্থিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "খাদ্য অধিদপ্তরের সহকারী উপ-খাদ্য পরিদর্শক : ১২ / চট্টগ্রাম বিশ্ববিদ্যালয় (খ ইউনিট) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q49",
+      "question": "The acronym BARD stands for— / BARD-এর পূর্ণরূপ কোনটি?",
+      "options": [
+        "British Air and Road Department",
+        "Bangladesh Agricultural and Rural Development",
+        "Bangladesh Academy for Rural Development",
+        "Bangladesh Air and Road Department"
+      ],
+      "correctIndex": 2,
+      "explanation": "BARD-এর পূর্ণরূপ হলো Bangladesh Academy for Rural Development।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Bangladesh Bank Asst. Director : 08 / BRDB Officer : 04 / Dhaka Bank Ltd. MTO : 03 / জগন্নাথ বিশ্ববিদ্যালয় (গ ইউনিট) : ১২-১৩ / শ্রম মন্ত্রণালয়ের অধীনে সহকারী শ্রম অফিসার : ০৩ / থানা শিক্ষা অফিসার : ৯৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q50",
+      "question": "Who was the founder of BARD (Bangladesh Academy for Rural Development) at Comilla? / কুমিল্লা বার্ড (BARD)-এর প্রতিষ্ঠাতা কে?",
+      "options": [
+        "মোহাম্মদ আইউব খান",
+        "আখতার হামিদ খান",
+        "আবদুল হামিদ খান ভাসানী",
+        "এম.এ.এম. ফজলুল হক"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৫৯ সালে বিশিষ্ট সমাজবিজ্ঞানী ড. আখতার হামিদ খান কুমিল্লায় BARD প্রতিষ্ঠা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "RAKUB Ltd. Senior Officer : 06 / ২২তম বিসিএস (প্রিলিমিনারি) / আনসার ও ভিডিপি অধিদপ্তরের সার্কেল অ্যাডজুটেন্ট : ১৫ / উপজেলা পল্লী উন্নয়ন কর্মকর্তা : ১৫ / মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের হিসাব সহকারী : ১৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q51",
+      "question": "Who established Bangladesh Academy for Rural Development (BARD)? / বাংলাদেশ পল্লী উন্নয়ন একাডেমি কার উদ্যোগে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "Akhtar Hamid Khan",
+        "Mawlana Bhasani",
+        "Abed Khan",
+        "Mohammad Yunus"
+      ],
+      "correctIndex": 0,
+      "explanation": "আখতার হামিদ খান (Akhtar Hamid Khan)-এর উদ্যোগে বাংলাদেশ পল্লী উন্নয়ন একাডেমি (BARD) প্রতিষ্ঠিত হয়।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Agrani Bank Ltd. Officer : 08 / রাজশাহী বিশ্ববিদ্যালয় (ক ইউনিট) : ১৩-১৪ / ইসলামী বিশ্ববিদ্যালয় (গ ইউনিট) : ১৩-১৪ / বিআরডিবির সহকারী পল্লী উন্নয়ন কর্মকর্তা : ০৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q52",
+      "question": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি প্রতিষ্ঠিত হয়—",
+      "options": [
+        "১৯৫৯ সালে",
+        "১৯৭১ সালে",
+        "১৯৬৮ সালে",
+        "১৯৮৫ সালে"
+      ],
+      "correctIndex": 0,
+      "explanation": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি (BARD) ১৯৫৯ সালে কুমিল্লায় প্রতিষ্ঠিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (অর্থনীতি বিভাগ) : ০৮-০৯"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q53",
+      "question": "BARD কি বিষয়ে গবেষণা করে?",
+      "options": [
+        "পল্লী উন্নয়ন",
+        "পাখি",
+        "শিক্ষা",
+        "জনসংখ্যা"
+      ],
+      "correctIndex": 0,
+      "explanation": "BARD স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের অধীনে পল্লী উন্নয়ন বিষয়ে গবেষণা ও প্রশিক্ষণ পরিচালনা করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বিআরডিবি'র উপজেলা পল্লী উন্নয়ন কর্মকর্তা : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q54",
+      "question": "RDA-এর পূর্ণরূপ—",
+      "options": [
+        "Rajshahi Development Academy",
+        "Rajdhani Development Authority",
+        "Rural Development Academy",
+        "Rural Development Authority"
+      ],
+      "correctIndex": 2,
+      "explanation": "বগুড়ায় ১৯৭৪ সালে প্রতিষ্ঠিত RDA-এর পূর্ণরূপ হলো Rural Development Academy (পল্লী উন্নয়ন একাডেমি)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "রাজশাহী বিশ্ববিদ্যালয় (সমাজকর্ম বিভাগ) : ০৩-০৪"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q55",
+      "question": "বাংলাদেশ পল্লী উন্নয়ন বোর্ডের পরিচালনা পরিষদের চেয়ারম্যান হলেন?",
+      "options": [
+        "সচিব",
+        "মাননীয় প্রতিমন্ত্রী",
+        "মাননীয় মন্ত্রী",
+        "মহাপরিচালক, বিআরডিবি"
+      ],
+      "correctIndex": 2,
+      "explanation": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের মাননীয় মন্ত্রী বাংলাদেশ পল্লী উন্নয়ন বোর্ডের (BRDB) পরিচালনা পরিষদের চেয়ারম্যান।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ পল্লী উন্নয়ন ও সমবায় বিভাগের উপ-আঞ্চলিক ব্যবস্থাপক : ১৩ / বাংলাদেশ পল্লী উন্নয়ন বোর্ডের উপজেলা প্রকল্প কর্মকর্তা : ১৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q56",
+      "question": "জাতীয় সমাজ কল্যাণ পরিষদ গঠিত হয় কোন সালে?",
+      "options": [
+        "১৯৫০ সালে",
+        "১৯৫২ সালে",
+        "১৯৫৪ সালে",
+        "১৯৫৬ সালে"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলাদেশ জাতীয় সমাজকল্যাণ পরিষদ ১৯৫৬ সালে গঠিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সমাজসেবা অধিদপ্তরের উপসহকারী পরিচালক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q57",
+      "question": "এনজিও কি?",
+      "options": [
+        "নন-গভর্নমেন্টাল অফিস",
+        "ন্যাশনাল গভর্নমেন্টাল অর্গানাইজেশন",
+        "ন্যাশনাল গভর্নমেন্টাল অফিস",
+        "নন-গভর্নমেন্টাল অর্গানাইজেশন"
+      ],
+      "correctIndex": 3,
+      "explanation": "এনজিও (NGO)-এর পূর্ণরূপ হলো নন-গভর্নমেন্টাল অর্গানাইজেশন (Non-Government Organisation) বা বেসরকারি সংস্থা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q58",
+      "question": "কোন সময়ে ‘মঙ্গা’ দেখা দেয়?",
+      "options": [
+        "বৈশাখ-আষাঢ়",
+        "শ্রাবণ-ভাদ্র",
+        "ভাদ্র-আশ্বিন-কার্তিক",
+        "পৌষ-মাঘ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ফসল কাটার আগে ভাদ্র-আশ্বিন-কার্তিক (বিশেষত আশ্বিন-কার্তিক) মাসে কর্মহীন মৌসুমে মঙ্গা দেখা দেয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "বাংলাদেশ পল্লী উন্নয়ন বোর্ড (BRDB) এর সহকারী পল্লী উন্নয়ন কর্মকর্তা : ০৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q59",
+      "question": "‘মঙ্গা’ শব্দটি কোন অঞ্চলের সাথে সম্পর্কিত?",
+      "options": [
+        "উত্তরাঞ্চল",
+        "দক্ষিণাঞ্চল",
+        "পার্বত্যাঞ্চল",
+        "পূর্বাঞ্চল"
+      ],
+      "correctIndex": 0,
+      "explanation": "মঙ্গা বলতে বাংলাদেশের উত্তরাঞ্চলের প্রান্তিক জনগোষ্ঠীর আশ্বিন-কার্তিক মাসের মৌসুমি কর্মহীন অবস্থাকে বোঝায় (বইয়ে ৩টি অপশন থাকায় ১টি প্রাসঙ্গিক ভুল অপশন যোগ করা হয়েছে)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "পরিবার পরিকল্পনা অধিদপ্তর অফিস সহকারী কাম কম্পিউটার অপারেটর : ১১"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q60",
+      "question": "এনজিও বিষয়ক ব্যুরো কি?",
+      "options": [
+        "এনজিওদের একটি ক্লাব",
+        "এনজিওদের কাজ নিয়ন্ত্রণকারী একটি সরকারি সংস্থা",
+        "এনজিওদের একটি অঙ্গ সংগঠন",
+        "এনজিওদের একটি আমব্রেলা বডি"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৯৯০ সালে প্রতিষ্ঠিত এনজিও বিষয়ক ব্যুরো হলো বাংলাদেশে পরিচালিত এনজিওদের কার্যক্রম তদারকি ও নিয়ন্ত্রণকারী একটি সরকারি সংস্থা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "অর্থমন্ত্রণালয়ের সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট/ডাটা এন্ট্রি অপারেটর : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q61",
+      "question": "কোনটি বৃহৎ এনজিও নয়?",
+      "options": [
+        "ব্র্যাক",
+        "লাইটহাউস",
+        "প্রশিকা",
+        "আশা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ব্র্যাক, প্রশিকা ও আশা বাংলাদেশের প্রধান ও বৃহৎ এনজিওগুলোর অন্তর্ভুক্ত, যেখানে লাইটহাউস তুলনামূলকভাবে ক্ষুদ্র/আঞ্চলিক পর্যায়ের এনজিও।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "অর্থমন্ত্রণালয়ের সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q62",
+      "question": "BRAC-এর পুরো নাম—",
+      "options": [
+        "Bangladesh Rural And Credit Body",
+        "Bangladesh Rural of Credit Agency",
+        "Bangladesh Rural Advancement Committee",
+        "Bangladesh Road Advancement Corporation"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৯৭২ সালে প্রতিষ্ঠিত BRAC-এর পূর্ণরূপ হলো Bangladesh Rural Advancement Committee।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Sonali, Janata, Agrani and Rupali Bank Ltd. Senior Officer : 00"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q63",
+      "question": "বাংলাদেশের অধিকাংশ এনজিও কোন কর্মসূচি বাস্তবায়ন করে?",
+      "options": [
+        "শিক্ষা",
+        "ক্ষুদ্রঋণ",
+        "স্বাস্থ্য",
+        "সুশাসন"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের অধিকাংশ এনজিও দারিদ্র্য বিমোচনের লক্ষ্যে প্রধানত ক্ষুদ্রঋণ কর্মসূচি বাস্তবায়ন করে থাকে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "অর্থমন্ত্রণালয়ের সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট (ডাটা এন্ট্রি অপারেটর) : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q64",
+      "question": "এনজিও খাতে সচরাচর কোন এপ্রোচে কাজ করা হয়?",
+      "options": [
+        "একক সিদ্ধান্ত",
+        "সকলের অংশগ্রহণমূলক",
+        "ঊর্ধ্বতনের অংশগ্রহণমূলক",
+        "নারীদের অংশগ্রহণমূলক"
+      ],
+      "correctIndex": 1,
+      "explanation": "এনজিও খাতে তৃণমূল পর্যায়ের জনগণসহ সকলের অংশগ্রহণমূলক (Participatory) অ্যাপ্রোচে কাজ করা হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "অর্থমন্ত্রণালয়ের সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট (ডাটা এন্ট্রি অপারেটর) : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q65",
+      "question": "বাংলাদেশের সর্ববৃহৎ এনজিও কোনটি?",
+      "options": [
+        "ব্র্যাক",
+        "গ্রামীণ ব্যাংক",
+        "প্রশিকা",
+        "আশা"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৯৭২ সালে স্যার ফজলে হাসান আবেদ প্রতিষ্ঠিত ব্র্যাক (BRAC) বাংলাদেশের তথা বিশ্বের সর্ববৃহৎ এনজিও।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সমাজসেবা অধিদপ্তরের উপসহকারী পরিচালক : ০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q66",
+      "question": "Which of the following is the largest NGO in the world?/ পৃথিবীর সর্ববৃহৎ এনজিও কোনটি?",
+      "options": [
+        "BRAC",
+        "ASA",
+        "Proshika",
+        "PKSF"
+      ],
+      "correctIndex": 0,
+      "explanation": "কার্যক্রম ও পরিধির দিক থেকে ব্র্যাক (BRAC) বাংলাদেশ তথা পৃথিবীর সর্ববৃহৎ এনজিও।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "EXIM Bank Ltd. Assistant Officer : 10 / DBBL Cash Officer : 09 / Sadharan Bima Corporation Asst Manager : 09"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q67",
+      "question": "What is the abbreviation of BRAC?",
+      "options": [
+        "Bangladesh Advancement Committe",
+        "Bangladesh Rural Advancement Commission",
+        "Bangladesh Rural Advancement Committee",
+        "Bangladesh Rural Advance Committee"
+      ],
+      "correctIndex": 2,
+      "explanation": "BRAC-এর সঠিক পূর্ণরূপ হলো Bangladesh Rural Advancement Committee।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Shahjalal Islami Bank Ltd. Trainee Officer : 10 / Sonali, Janata, Agrani and Rupali Bank Ltd. Senior Officer : 00"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q68",
+      "question": "ব্র্যাক-এর প্রতিষ্ঠাতা কে?",
+      "options": [
+        "ড. মুহম্মদ ইউনূস",
+        "অধ্যাপক মুজাফ্ফর আহমদ",
+        "আইরিন খান",
+        "ফজলে হাসান আবেদ"
+      ],
+      "correctIndex": 3,
+      "explanation": "স্যার ফজলে হাসান আবেদ ১৯৭২ সালে ব্র্যাক (BRAC) প্রতিষ্ঠা করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (খ ইউনিট) : ০৬-০৭"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q69",
+      "question": "Who is the first Bangladeshi to receive the ‘Knight’ award from the Queen of Britain?",
+      "options": [
+        "Dr. Muhammad Yunus",
+        "Fazle Hasan Abed",
+        "Abdullah",
+        "F. R Khan"
+      ],
+      "correctIndex": 1,
+      "explanation": "ফজলে হাসান আবেদ (Fazle Hasan Abed) ব্রিটেনের রানির কাছ থেকে নাইট উপাধি লাভকারী প্রথম বাংলাদেশি।",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Mutual Trust Bank Ltd. MTO : 14"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q70",
+      "question": "স্বাধীন বাংলাদেশের প্রথম ব্যক্তি হিসেবে যিনি ব্রিটেনের নাইট উপাধি লাভ করেন—",
+      "options": [
+        "ফজলে হাসান আবেদ",
+        "ড. মুহাম্মাদ ইউনূস",
+        "বিচারপতি আবু সাঈদ চৌধুরী",
+        "এফ আর খান"
+      ],
+      "correctIndex": 0,
+      "explanation": "ব্র্যাকের প্রতিষ্ঠাতা ফজলে হাসান আবেদ ২০১০ সালে স্বাধীন বাংলাদেশের প্রথম ব্যক্তি হিসেবে ব্রিটেনের নাইট উপাধি লাভ করেন।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জগন্নাথ বিশ্ববিদ্যালয় (ঘ ইউনিট) : ১৪-১৫ / ঢাকা বিশ্ববিদ্যালয় (খ ইউনিট) : ১০-১১"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q71",
+      "question": "২০১৫ সালে ‘World Food Prize’ কে পেয়েছেন?",
+      "options": [
+        "ফ্রাংক ভল্টার স্টেইনমেয়ার",
+        "শাইখ সিরাজ",
+        "কেনেথ কুইন",
+        "স্যার ফজলে হাসান আবেদ"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০১৫ সালে ব্র্যাকের প্রতিষ্ঠাতা স্যার ফজলে হাসান আবেদ বিশ্ব খাদ্য পুরস্কার (World Food Prize) লাভ করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের সাব-রেজিস্ট্রার : ১৬"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q72",
+      "question": "বাংলাদেশের বাইরে ব্র্যাকের কার্যক্রম কোন দেশে চালু আছে?",
+      "options": [
+        "ইথিওপিয়াতে",
+        "সুদানে",
+        "নেপালে",
+        "আফগানিস্তানে"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলাদেশের বাইরে আফগানিস্তান ও শ্রীলঙ্কাসহ বিশ্বের বিভিন্ন দেশে ব্র্যাক তার উন্নয়ন কার্যক্রম পরিচালনা করছে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "ডেন্টাল কলেজ : ০৪-০৫"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q73",
+      "question": "‘কেয়ার’ একটি—",
+      "options": [
+        "বাংলাদেশী এনজিও",
+        "আমেরিকান এনজিও",
+        "কানাডিয়ান এনজিও",
+        "ড্যানিশ এনজিও"
+      ],
+      "correctIndex": 1,
+      "explanation": "কেয়ার (CARE - Co-operation for Assistance and Relief Everywhere) একটি আমেরিকান আন্তর্জাতিক এনজিও।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "সাব-রেজিস্ট্রার : ০৩ / দুর্নীতি দমন ব্যুরোর পরিদর্শক : ০৩"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q74",
+      "question": "এসআইপিপি কি?",
+      "options": [
+        "সোশ্যাল ইনফরমেশন পাওয়ার প্রজেক্ট",
+        "সোশ্যাল ইনফ্রাস্ট্রাকচার প্রজেক্ট প্রোগ্রাম",
+        "সোশ্যাল ইনভেস্টমেন্ট প্রোগ্রাম প্রজেক্ট",
+        "সোশ্যাল ইনফ্রাস্ট্রাকচার পাওয়ার প্রজেক্ট"
+      ],
+      "correctIndex": 2,
+      "explanation": "এসআইপিপি (SIPP)-এর পূর্ণরূপ হলো সোশ্যাল ইনভেস্টমেন্ট প্রোগ্রাম প্রজেক্ট (Social Investment Program Project)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q75",
+      "question": "SDF কত সালে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "২০০১ সালে",
+        "২০০৩ সালে",
+        "১৯৯৯ সালে",
+        "২০০০ সালে"
+      ],
+      "correctIndex": 3,
+      "explanation": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (SDF) ২০০০ সালে প্রতিষ্ঠিত হয়।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q76",
+      "question": "SDF-এর পূর্ণরূপ কি?",
+      "options": [
+        "সার্ক ডেভেলপমেন্ট ফাউন্ডেশন",
+        "সোশ্যাল ডেভেলপমেন্ট ফার্ম",
+        "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন",
+        "সার্ক ডেভেলপমেন্ট ফার্ম"
+      ],
+      "correctIndex": 2,
+      "explanation": "SDF-এর পূর্ণরূপ হলো সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (Social Development Foundation)।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q77",
+      "question": "SDF-এর প্রধান অফিস কোথায়?",
+      "options": [
+        "বগুড়া",
+        "বরিশাল",
+        "ঢাকা",
+        "দিল্লি"
+      ],
+      "correctIndex": 2,
+      "explanation": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (SDF)-এর প্রধান কার্যালয় ঢাকায় অবস্থিত।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q78",
+      "question": "SDF কোন মন্ত্রণালয়ের অধীন?",
+      "options": [
+        "বাণিজ্য",
+        "সমাজকল্যাণ",
+        "অর্থ",
+        "শিল্প"
+      ],
+      "correctIndex": 2,
+      "explanation": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (SDF) অর্থ মন্ত্রণালয়ের অর্থ বিভাগের অধীন একটি স্বায়ত্তশাসিত অলাভজনক সংস্থা।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "জাতীয় রাজস্ব বোর্ডের সহকারী রাজস্ব কর্মকর্তা : ১২"
+    },
+    {
+      "id": "gk-george-bd-17-environment-human-dev-q79",
+      "question": "SDF এর কর্মসূচি বাস্তবায়নে কোথা থেকে অনুদান গ্রহণ করে?",
+      "options": [
+        "বাংলাদেশ ব্যাংক",
+        "এশীয় উন্নয়ন ব্যাংক",
+        "বিশ্বব্যাংক",
+        "ইসলামী উন্নয়ন ব্যাংক"
+      ],
+      "correctIndex": 2,
+      "explanation": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন (SDF) দারিদ্র্য বিমোচন ও সামাজিক উন্নয়ন কর্মসূচি বাস্তবায়নে বিশ্বব্যাংক থেকে সহায়তা/অনুদান গ্রহণ করে।",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "সোশ্যাল ডেভেলপমেন্ট ফাউন্ডেশন-এর আইটি অ্যাসিস্ট্যান্ট : ১২"
+    }
+  ],
+  "written": []
+}
