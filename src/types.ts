@@ -196,11 +196,21 @@ export interface DailyLearningLog {
   written?: WrittenQuestion[];
 }
 
+export interface SavedRevisionSet {
+  id: string; // chapter.id (for full chapter) OR `${chapter.id}::set-01` (for 30-MCQ slice)
+  title: string;
+  subject: SubjectId;
+  chapterId: string;
+  onlyQuestionIds?: string[]; // undefined = all MCQs in chapterId; array = exact 30-MCQ slice
+  addedAt: string; // ISO timestamp
+}
+
 export interface UserStudyState {
   chapterProgress: Record<string, ChapterProgress>;
   examHistory: ExamAttemptRecord[];
   mistakeQuestionIds: string[];
   savedRevisionQuestionIds: string[];
+  savedRevisionSets: SavedRevisionSet[];
   masteredFlashcardIds: string[];
   writtenSubmissions: Record<string, WrittenSubmissionRecord>;
   customChapters: StudyChapter[];

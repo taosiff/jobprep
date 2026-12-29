@@ -4,6 +4,8 @@ import {
   AlertCircle,
   ArrowLeft,
   ArrowRight,
+  BookmarkCheck,
+  BookmarkPlus,
   BookMarked,
   BookOpen,
   Calendar,
@@ -17,7 +19,13 @@ import {
 } from 'lucide-react';
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { SUBJECT_ORDER, SYLLABUS, resourceUrl } from '../data/syllabus';
-import { ChapterProgress, InProgressMcqSession, StudyChapter, SubjectId } from '../types';
+import {
+  ChapterProgress,
+  InProgressMcqSession,
+  SavedRevisionSet,
+  StudyChapter,
+  SubjectId,
+} from '../types';
 import {
   ChapterRevisionStatus,
   buildIcsReminderFile,
@@ -59,6 +67,8 @@ interface SubjectsViewProps {
   onStartChapterWritten: (chapter: StudyChapter) => void;
   onMarkLearnedDate: (chapterId: string, isoDate: string) => void;
   onOpenStudio: () => void;
+  savedRevisionSets: SavedRevisionSet[];
+  onToggleSavedRevisionSet: (item: Omit<SavedRevisionSet, 'addedAt'>) => void;
 }
 
 function getCompletionStyle(progress?: ChapterProgress) {
@@ -177,6 +187,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   onStartChapterWritten,
   onMarkLearnedDate,
   onOpenStudio,
+  savedRevisionSets,
+  onToggleSavedRevisionSet,
 }) => {
   const [selectedGroup, setSelectedGroup] = useState<string>('ALL');
   const [statusFilter, setStatusFilter] = useState<
@@ -185,6 +197,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [editingDateId, setEditingDateId] = useState<string | null>(null);
   const [dateDraft, setDateDraft] = useState<string>(formatIsoDateLocal());
+
+  const savedSetIdSet = useMemo(
+    () => new Set(savedRevisionSets.map((s) => s.id)),
+    [savedRevisionSets]
+  );
 
   const statusById = useMemo(() => {
     const map = new Map<string, ChapterRevisionStatus>();
@@ -231,26 +248,59 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           const setProg = progressMap[pKey];
           const count = setProg?.practiceCount ?? 0;
           const style = getCompletionStyle(setProg);
+          const isSavedSet = savedSetIdSet.has(pKey);
           return (
-            <button
+            <div
               key={setLabel}
-              onClick={() =>
-                onStartCustomMcqSet(
-                  `${chapter.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
-                  [chapter.id],
-                  sliceIds,
-                  pKey
-                )
-              }
-              className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${style.pillClass}`}
+              className={`inline-flex items-stretch rounded-lg border overflow-hidden transition ${
+                isSavedSet
+                  ? 'border-indigo-400 bg-indigo-50/60'
+                  : style.pillClass.split(' hover:')[0]
+              }`}
             >
-              {setLabel} ({startIdx + 1}–{endIdx})
-              {setProg?.inProgressMcq && setProg.inProgressMcq.answeredCount > 0
-                ? ` • ${setProg.inProgressMcq.answeredCount}/${setProg.inProgressMcq.totalCount}`
-                : count > 0
-                ? ` • ${count}×`
-                : ''}
-            </button>
+              <button
+                onClick={() =>
+                  onStartCustomMcqSet(
+                    `${chapter.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                    [chapter.id],
+                    sliceIds,
+                    pKey
+                  )
+                }
+                className={`px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${style.pillClass} border-0 rounded-none`}
+              >
+                {setLabel} ({startIdx + 1}–{endIdx})
+                {setProg?.inProgressMcq && setProg.inProgressMcq.answeredCount > 0
+                  ? ` • ${setProg.inProgressMcq.answeredCount}/${setProg.inProgressMcq.totalCount}`
+                  : count > 0
+                  ? ` • ${count}×`
+                  : ''}
+              </button>
+              <button
+                type="button"
+                title={isSavedSet ? 'Remove this set from Revision' : 'Add this set to Revision'}
+                onClick={() =>
+                  onToggleSavedRevisionSet({
+                    id: pKey,
+                    title: `${chapter.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                    subject: chapter.subject,
+                    chapterId: chapter.id,
+                    onlyQuestionIds: sliceIds,
+                  })
+                }
+                className={`inline-flex items-center justify-center border-l px-1.5 transition cursor-pointer ${
+                  isSavedSet
+                    ? 'border-indigo-300 bg-indigo-600 text-white hover:bg-indigo-700'
+                    : 'border-slate-200 bg-white/80 text-slate-400 hover:bg-indigo-50 hover:text-indigo-700'
+                }`}
+              >
+                {isSavedSet ? (
+                  <BookmarkCheck className="h-3 w-3" />
+                ) : (
+                  <BookmarkPlus className="h-3 w-3" />
+                )}
+              </button>
+            </div>
           );
         })}
       </div>
@@ -418,6 +468,34 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       <Play className="h-3.5 w-3.5" />
                       All MCQ ({chapter.mcqs.length})
                     </button>
+                    {(() => {
+                      const isSavedSet = savedSetIdSet.has(chapter.id);
+                      return (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onToggleSavedRevisionSet({
+                              id: chapter.id,
+                              title: chapter.title,
+                              subject: chapter.subject,
+                              chapterId: chapter.id,
+                            })
+                          }
+                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition cursor-pointer ${
+                            isSavedSet
+                              ? 'border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100'
+                              : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'
+                          }`}
+                        >
+                          {isSavedSet ? (
+                            <BookmarkCheck className="h-3.5 w-3.5 text-indigo-600" />
+                          ) : (
+                            <BookmarkPlus className="h-3.5 w-3.5" />
+                          )}
+                          {isSavedSet ? 'In Revision' : '+ Revision'}
+                        </button>
+                      );
+                    })()}
                   </div>
                 </div>
                 {renderSetsOf30(chapter)}
@@ -1147,6 +1225,35 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                           <Play className="h-3.5 w-3.5" />
                           {cStyle.isInProgress ? 'Resume' : `MCQ (${sliceMcqs.length})`}
                         </button>
+                        {(() => {
+                          const isSavedSet = savedSetIdSet.has(pKey);
+                          return (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                onToggleSavedRevisionSet({
+                                  id: pKey,
+                                  title: `${ch.title} — ${setLabel} (Q${startIdx + 1}–${endIdx})`,
+                                  subject: ch.subject,
+                                  chapterId: ch.id,
+                                  onlyQuestionIds: sliceIds,
+                                })
+                              }
+                              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition cursor-pointer ${
+                                isSavedSet
+                                  ? 'border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100'
+                                  : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'
+                              }`}
+                            >
+                              {isSavedSet ? (
+                                <BookmarkCheck className="h-3.5 w-3.5 text-indigo-600" />
+                              ) : (
+                                <BookmarkPlus className="h-3.5 w-3.5" />
+                              )}
+                              {isSavedSet ? 'In Revision' : '+ Revision'}
+                            </button>
+                          );
+                        })()}
                       </div>
                     </div>
                   );
@@ -1364,6 +1471,34 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                                 <Play className="h-3.5 w-3.5" />
                                 {cStyle.isInProgress ? 'Resume' : 'MCQ'}
                               </button>
+                              {(() => {
+                                const isSavedSet = savedSetIdSet.has(chapter.id);
+                                return (
+                                  <button
+                                    type="button"
+                                    onClick={() =>
+                                      onToggleSavedRevisionSet({
+                                        id: chapter.id,
+                                        title: slot.title,
+                                        subject: chapter.subject,
+                                        chapterId: chapter.id,
+                                      })
+                                    }
+                                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition cursor-pointer ${
+                                      isSavedSet
+                                        ? 'border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100'
+                                        : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'
+                                    }`}
+                                  >
+                                    {isSavedSet ? (
+                                      <BookmarkCheck className="h-3.5 w-3.5 text-indigo-600" />
+                                    ) : (
+                                      <BookmarkPlus className="h-3.5 w-3.5" />
+                                    )}
+                                    {isSavedSet ? 'In Revision' : '+ Revision'}
+                                  </button>
+                                );
+                              })()}
                             </>
                           )}
                           {chapter.written.length > 0 && (

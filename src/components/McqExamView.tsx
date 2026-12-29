@@ -17,6 +17,7 @@ import {
   ExamTakerId,
   InProgressMcqSession,
   McqQuestion,
+  SavedRevisionSet,
   StudyChapter,
   SubjectId,
 } from '../types';
@@ -52,6 +53,8 @@ interface McqExamViewProps {
   onSaveInProgress?: (session: InProgressMcqSession) => void;
   savedRevisionQuestionIds?: string[];
   onToggleSavedRevision?: (questionId: string) => void;
+  savedRevisionSets?: SavedRevisionSet[];
+  onToggleSavedRevisionSet?: (item: Omit<SavedRevisionSet, 'addedAt'>) => void;
   onBackToDashboard: () => void;
 }
 
@@ -64,6 +67,8 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
   onSaveInProgress,
   savedRevisionQuestionIds = [],
   onToggleSavedRevision,
+  savedRevisionSets = [],
+  onToggleSavedRevisionSet,
   onBackToDashboard,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'ALL'>('ALL');
@@ -371,7 +376,37 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          {onToggleSavedRevisionSet && preset && preset.chapterIds.length === 1 && (() => {
+            const setId = preset.progressKey ?? preset.chapterIds[0];
+            const isSavedSet = savedRevisionSets.some((s) => s.id === setId);
+            return (
+              <button
+                type="button"
+                onClick={() =>
+                  onToggleSavedRevisionSet({
+                    id: setId,
+                    title: preset.title,
+                    subject: activePool[0]?.subject ?? 'gk',
+                    chapterId: preset.chapterIds[0],
+                    onlyQuestionIds: preset.onlyQuestionIds,
+                  })
+                }
+                className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${
+                  isSavedSet
+                    ? 'border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100'
+                    : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'
+                }`}
+              >
+                {isSavedSet ? (
+                  <BookmarkCheck className="h-3.5 w-3.5 text-indigo-600" />
+                ) : (
+                  <BookmarkPlus className="h-3.5 w-3.5" />
+                )}
+                {isSavedSet ? 'Set in Revision' : 'Add Set to Revision'}
+              </button>
+            );
+          })()}
           {!isSubmitted && (
             <button
               type="button"
@@ -432,16 +467,48 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
               {resultMetrics.penalty.toFixed(2)}) • Skipped: {resultMetrics.skipped}
             </p>
           </div>
-          <button
-            onClick={() => {
-              setAnswers({});
-              setIsSubmitted(false);
-              setElapsedSec(0);
-            }}
-            className="rounded-xl border border-teal-300 bg-white px-4 py-2 text-xs font-semibold text-teal-800 hover:bg-teal-50 cursor-pointer"
-          >
-            Retake
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            {onToggleSavedRevisionSet && preset && preset.chapterIds.length === 1 && (() => {
+              const setId = preset.progressKey ?? preset.chapterIds[0];
+              const isSavedSet = savedRevisionSets.some((s) => s.id === setId);
+              return (
+                <button
+                  type="button"
+                  onClick={() =>
+                    onToggleSavedRevisionSet({
+                      id: setId,
+                      title: preset.title,
+                      subject: activePool[0]?.subject ?? 'gk',
+                      chapterId: preset.chapterIds[0],
+                      onlyQuestionIds: preset.onlyQuestionIds,
+                    })
+                  }
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
+                    isSavedSet
+                      ? 'border-indigo-300 bg-indigo-600 text-white hover:bg-indigo-700'
+                      : 'border-indigo-300 bg-white text-indigo-800 hover:bg-indigo-50'
+                  }`}
+                >
+                  {isSavedSet ? (
+                    <BookmarkCheck className="h-3.5 w-3.5" />
+                  ) : (
+                    <BookmarkPlus className="h-3.5 w-3.5" />
+                  )}
+                  {isSavedSet ? 'Set Saved for Revision' : 'Add Set to Revision'}
+                </button>
+              );
+            })()}
+            <button
+              onClick={() => {
+                setAnswers({});
+                setIsSubmitted(false);
+                setElapsedSec(0);
+              }}
+              className="rounded-xl border border-teal-300 bg-white px-4 py-2 text-xs font-semibold text-teal-800 hover:bg-teal-50 cursor-pointer"
+            >
+              Retake
+            </button>
+          </div>
         </div>
       )}
 
