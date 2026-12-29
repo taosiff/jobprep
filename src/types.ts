@@ -57,6 +57,28 @@ export interface WrittenQuestion {
   conceptTag?: string;
 }
 
+export interface LessonSegment {
+  id: string;
+  heading?: string;
+  original: string;
+  simpleBangla: string;
+  englishHint?: string;
+  hardWords?: { word: string; meaning: string }[];
+}
+
+export interface LiteratureLesson {
+  kind: 'grammar' | 'prose' | 'poem';
+  title: string;
+  author: string;
+  bookPages: string;
+  authorBioSimple: string;
+  storyOverview: string;
+  centralTheme: string;
+  segments: LessonSegment[];
+  glossary: { word: string; meaning: string }[];
+  examTakeaways: string[];
+}
+
 export interface StudyChapter {
   id: string;
   subject: SubjectId;
@@ -74,6 +96,7 @@ export interface StudyChapter {
   flashcards: FlashcardItem[];
   mcqs: McqQuestion[];
   written: WrittenQuestion[];
+  literatureLesson?: LiteratureLesson;
 }
 
 export interface InProgressMcqSession {
@@ -152,6 +175,7 @@ export interface UserStudyState {
   chapterProgress: Record<string, ChapterProgress>;
   examHistory: ExamAttemptRecord[];
   mistakeQuestionIds: string[];
+  savedRevisionQuestionIds: string[];
   masteredFlashcardIds: string[];
   writtenSubmissions: Record<string, WrittenSubmissionRecord>;
   customChapters: StudyChapter[];

@@ -1,6 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import {
   AlertTriangle,
+  BookmarkCheck,
+  BookmarkPlus,
   CheckCircle2,
   Lightbulb,
   Play,
@@ -24,6 +26,8 @@ interface MistakesBankViewProps {
   onStartMistakeDrill: (questionIds: string[], title: string) => void;
   onRemoveMistake: (questionId: string) => void;
   onClearAllMistakes: () => void;
+  savedRevisionQuestionIds?: string[];
+  onToggleSavedRevision?: (questionId: string) => void;
 }
 
 export const MistakesBankView: React.FC<MistakesBankViewProps> = ({
@@ -32,6 +36,8 @@ export const MistakesBankView: React.FC<MistakesBankViewProps> = ({
   onStartMistakeDrill,
   onRemoveMistake,
   onClearAllMistakes,
+  savedRevisionQuestionIds = [],
+  onToggleSavedRevision,
 }) => {
   const [subjectFilter, setSubjectFilter] = useState<SubjectId | 'ALL'>('ALL');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -203,13 +209,41 @@ export const MistakesBankView: React.FC<MistakesBankViewProps> = ({
                       {q.yearTag && <span className="text-slate-400">• {q.yearTag}</span>}
                     </div>
 
-                    <button
-                      onClick={() => onRemoveMistake(q.id)}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 hover:border-teal-300 hover:text-teal-700 cursor-pointer"
-                    >
-                      <CheckCircle2 className="h-3 w-3" />
-                      Mark Mastered
-                    </button>
+                    <div className="flex items-center gap-1.5">
+                      {onToggleSavedRevision && (() => {
+                        const isSaved = savedRevisionQuestionIds.includes(q.id);
+                        return (
+                          <button
+                            type="button"
+                            onClick={() => onToggleSavedRevision(q.id)}
+                            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                              isSaved
+                                ? 'border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100'
+                                : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-800'
+                            }`}
+                          >
+                            {isSaved ? (
+                              <>
+                                <BookmarkCheck className="h-3 w-3 text-amber-600" />
+                                In Revision
+                              </>
+                            ) : (
+                              <>
+                                <BookmarkPlus className="h-3 w-3" />
+                                Add to Revision
+                              </>
+                            )}
+                          </button>
+                        );
+                      })()}
+                      <button
+                        onClick={() => onRemoveMistake(q.id)}
+                        className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 hover:border-teal-300 hover:text-teal-700 cursor-pointer"
+                      >
+                        <CheckCircle2 className="h-3 w-3" />
+                        Mark Mastered
+                      </button>
+                    </div>
                   </div>
 
                   <p className="text-[15px] font-medium text-slate-900 leading-relaxed">

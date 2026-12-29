@@ -1,6 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import {
   ArrowLeft,
+  BookmarkCheck,
+  BookmarkPlus,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -18,6 +20,8 @@ interface RevisionSheetViewProps {
   chapters: StudyChapter[];
   onStartMcq: () => void;
   onMarkRevisedToday?: () => void;
+  savedRevisionQuestionIds?: string[];
+  onToggleSavedRevision?: (questionId: string) => void;
   onBack: () => void;
 }
 
@@ -39,6 +43,8 @@ export const RevisionSheetView: React.FC<RevisionSheetViewProps> = ({
   chapters,
   onStartMcq,
   onMarkRevisedToday,
+  savedRevisionQuestionIds = [],
+  onToggleSavedRevision,
   onBack,
 }) => {
   const [hideAnswers, setHideAnswers] = useState(false);
@@ -276,9 +282,37 @@ export const RevisionSheetView: React.FC<RevisionSheetViewProps> = ({
                           {String(inChapterIdx).padStart(2, '0')}
                         </span>
                         <div className="flex-1 space-y-1.5">
-                          <p className="text-sm font-medium text-slate-900 leading-relaxed">
-                            {q.question}
-                          </p>
+                          <div className="flex flex-wrap items-start justify-between gap-2">
+                            <p className="text-sm font-medium text-slate-900 leading-relaxed flex-1">
+                              {q.question}
+                            </p>
+                            {onToggleSavedRevision && (() => {
+                              const isSaved = savedRevisionQuestionIds.includes(q.id);
+                              return (
+                                <button
+                                  type="button"
+                                  onClick={() => onToggleSavedRevision(q.id)}
+                                  className={`inline-flex shrink-0 items-center gap-1 rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition cursor-pointer ${
+                                    isSaved
+                                      ? 'border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100'
+                                      : 'border-slate-200 bg-white text-slate-500 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-800'
+                                  }`}
+                                >
+                                  {isSaved ? (
+                                    <>
+                                      <BookmarkCheck className="h-3 w-3 text-amber-600" />
+                                      In Revision
+                                    </>
+                                  ) : (
+                                    <>
+                                      <BookmarkPlus className="h-3 w-3" />
+                                      Add to Revision
+                                    </>
+                                  )}
+                                </button>
+                              );
+                            })()}
+                          </div>
 
                           {!hideAnswers ? (
                             <>

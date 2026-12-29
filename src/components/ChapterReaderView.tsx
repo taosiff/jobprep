@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { StudyChapter } from '../types';
+import { BanglaLessonReader } from './BanglaLessonReader';
 
 interface ChapterReaderViewProps {
   chapter: StudyChapter;
@@ -41,6 +42,19 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
   const currentCard = cards[cardIndex];
   const isMastered = currentCard ? masteredFlashcardIds.includes(currentCard.id) : false;
   const subjMeta = SUBJECT_META[chapter.subject];
+
+  if (chapter.literatureLesson) {
+    return (
+      <BanglaLessonReader
+        chapter={chapter}
+        masteredFlashcardIds={masteredFlashcardIds}
+        onToggleFlashcardMastered={onToggleFlashcardMastered}
+        onStartMcq={onStartMcq}
+        onMarkStudiedToday={onMarkStudiedToday}
+        onBack={onBack}
+      />
+    );
+  }
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">

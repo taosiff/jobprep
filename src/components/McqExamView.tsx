@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
+  BookmarkCheck,
+  BookmarkPlus,
   CheckCircle2,
   Clock,
   Lightbulb,
@@ -48,6 +50,8 @@ interface McqExamViewProps {
   ) => void;
   onRecordWrongAnswer?: (questionId: string) => void;
   onSaveInProgress?: (session: InProgressMcqSession) => void;
+  savedRevisionQuestionIds?: string[];
+  onToggleSavedRevision?: (questionId: string) => void;
   onBackToDashboard: () => void;
 }
 
@@ -58,6 +62,8 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
   onCompleteExam,
   onRecordWrongAnswer,
   onSaveInProgress,
+  savedRevisionQuestionIds = [],
+  onToggleSavedRevision,
   onBackToDashboard,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'ALL'>('ALL');
@@ -461,6 +467,37 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
                   <span>{q.examTaker}</span>
                   {q.yearTag && <span className="text-slate-400">• {q.yearTag}</span>}
                 </div>
+                {onToggleSavedRevision && (() => {
+                  const isSaved = savedRevisionQuestionIds.includes(q.id);
+                  return (
+                    <button
+                      type="button"
+                      onClick={() => onToggleSavedRevision(q.id)}
+                      className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                        isSaved
+                          ? 'border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100'
+                          : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-800'
+                      }`}
+                      title={
+                        isSaved
+                          ? 'Saved in your Revision Queue — click to remove'
+                          : 'Add this MCQ to your Revision Queue until you clear it'
+                      }
+                    >
+                      {isSaved ? (
+                        <>
+                          <BookmarkCheck className="h-3.5 w-3.5 text-amber-600" />
+                          In Revision
+                        </>
+                      ) : (
+                        <>
+                          <BookmarkPlus className="h-3.5 w-3.5" />
+                          Add to Revision
+                        </>
+                      )}
+                    </button>
+                  );
+                })()}
               </div>
 
               <p className="text-[15px] font-medium text-slate-900 leading-relaxed">{q.question}</p>

@@ -447,6 +447,32 @@ export const App: React.FC = () => {
     }));
   };
 
+  const handleToggleSavedRevision = (questionId: string) => {
+    setStudyState((prev) => {
+      const exists = prev.savedRevisionQuestionIds.includes(questionId);
+      return {
+        ...prev,
+        savedRevisionQuestionIds: exists
+          ? prev.savedRevisionQuestionIds.filter((id) => id !== questionId)
+          : [...prev.savedRevisionQuestionIds, questionId],
+      };
+    });
+  };
+
+  const handleRemoveSavedRevision = (questionId: string) => {
+    setStudyState((prev) => ({
+      ...prev,
+      savedRevisionQuestionIds: prev.savedRevisionQuestionIds.filter((id) => id !== questionId),
+    }));
+  };
+
+  const handleClearAllSavedRevision = () => {
+    setStudyState((prev) => ({
+      ...prev,
+      savedRevisionQuestionIds: [],
+    }));
+  };
+
   const handleCompleteMcqExam = (
     record: ExamAttemptRecord,
     correctIds: string[],
@@ -630,11 +656,11 @@ export const App: React.FC = () => {
           >
             <span className="inline-flex items-center gap-2.5">
               <Bell className="h-4 w-4" />
-              Revision (&gt;10d)
+              Revision Queue
             </span>
-            {overdueTotalCount > 0 && (
-              <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
-                {overdueTotalCount}
+            {overdueTotalCount + studyState.savedRevisionQuestionIds.length > 0 && (
+              <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[11px] font-semibold text-indigo-800">
+                {overdueTotalCount + studyState.savedRevisionQuestionIds.length}
               </span>
             )}
           </button>
@@ -953,10 +979,12 @@ export const App: React.FC = () => {
 
           {activeTab === 'revision' && (
             <RevisionView
+              allChapters={allChapters}
               statuses={revisionStatuses}
               dailyLogs={dailyLogs}
               progressMap={studyState.chapterProgress}
               mistakeCount={studyState.mistakeQuestionIds.length}
+              savedRevisionQuestionIds={studyState.savedRevisionQuestionIds}
               reminderThresholdDays={studyState.reminderThresholdDays}
               onStartChapterMcq={(ch) => {
                 handleMarkOpened([ch.id], 'mcq-started');
@@ -986,6 +1014,32 @@ export const App: React.FC = () => {
                 });
                 navigateTo({ tab: 'mcq' });
               }}
+              onStartSavedRevisionMcq={(questionIds) => {
+                setMcqPreset({
+                  mode: 'revision-10d',
+                  title: `Saved Revision Queue (${questionIds.length})`,
+                  chapterIds: [],
+                  onlyQuestionIds: questionIds,
+                });
+                navigateTo({ tab: 'mcq' });
+              }}
+              onReadSavedRevisionSheet={(questionIds) => {
+                const wanted = new Set(questionIds);
+                const virtualChapters = allChapters
+                  .map((ch) => ({
+                    ...ch,
+                    mcqs: ch.mcqs.filter((q) => wanted.has(q.id)),
+                  }))
+                  .filter((ch) => ch.mcqs.length > 0);
+                setRevisionSheetData({
+                  title: `My Saved Revision Queue (${questionIds.length} MCQs)`,
+                  subtitle: 'Manually bookmarked MCQs — stays pinned until you clear them',
+                  chapters: virtualChapters,
+                });
+                navigateTo({ tab: 'revision-sheet' });
+              }}
+              onRemoveSavedRevision={handleRemoveSavedRevision}
+              onClearAllSavedRevision={handleClearAllSavedRevision}
             />
           )}
 
@@ -994,6 +1048,8 @@ export const App: React.FC = () => {
               title={revisionSheetData.title}
               subtitle={revisionSheetData.subtitle}
               chapters={revisionSheetData.chapters}
+              savedRevisionQuestionIds={studyState.savedRevisionQuestionIds}
+              onToggleSavedRevision={handleToggleSavedRevision}
               onMarkRevisedToday={() => {
                 const today = formatIsoDateLocal();
                 for (const c of revisionSheetData.chapters) {
@@ -1059,6 +1115,8 @@ export const App: React.FC = () => {
               }}
               onRemoveMistake={handleRemoveMistake}
               onClearAllMistakes={handleClearAllMistakes}
+              savedRevisionQuestionIds={studyState.savedRevisionQuestionIds}
+              onToggleSavedRevision={handleToggleSavedRevision}
             />
           )}
 
@@ -1070,6 +1128,8 @@ export const App: React.FC = () => {
               onCompleteExam={handleCompleteMcqExam}
               onRecordWrongAnswer={handleRecordWrongAnswer}
               onSaveInProgress={handleSaveInProgressMcq}
+              savedRevisionQuestionIds={studyState.savedRevisionQuestionIds}
+              onToggleSavedRevision={handleToggleSavedRevision}
               onBackToDashboard={navigateBack}
             />
           )}
