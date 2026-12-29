@@ -658,7 +658,7 @@ export const App: React.FC = () => {
               Bangla Easy Book
             </span>
             <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
-              12
+              {allChapters.filter((c) => c.partId === 'bangla-class9-book' && c.literatureLesson).length}
             </span>
           </button>
 
@@ -879,7 +879,7 @@ export const App: React.FC = () => {
               Bangla Easy Book
             </span>
             <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
-              12
+              {allChapters.filter((c) => c.partId === 'bangla-class9-book' && c.literatureLesson).length}
             </span>
           </button>
 

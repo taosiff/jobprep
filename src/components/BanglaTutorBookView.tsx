@@ -157,7 +157,7 @@ export const BanglaTutorBookView: React.FC<BanglaTutorBookViewProps> = ({
         {/* Stat Strip */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {[
-            { label: 'প্রস্তুত পরিচ্ছেদ', value: `${readyChapters.length} / ${slots.length}`, sub: 'পরিচ্ছেদ ১–১২ প্রস্তুত' },
+            { label: 'প্রস্তুত পরিচ্ছেদ', value: `${readyChapters.length} / ${slots.length}`, sub: `${readyChapters.length}টি পরিচ্ছেদ প্রস্তুত` },
             { label: 'বোঝা হয়েছে', value: `${bookStats.doneSegs} / ${bookStats.totalSegs}`, sub: `${overallPct}% অংশ সম্পন্ন` },
             { label: 'শেষ পরিচ্ছেদ', value: `${bookStats.completedChapters}`, sub: '১০০% বোঝা সম্পন্ন' },
             { label: 'অনুশীলনী MCQ', value: `${bookStats.totalMcqs}`, sub: 'Add to Revision সহ' },
