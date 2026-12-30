@@ -36,6 +36,28 @@ const CSE_MASTER_PDF = 'resource/CSE prev questions/BD_9th_Grade_CSE_Exam_Analys
 export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   english: [
     {
+      id: 'english-grammar',
+      label: 'Grammar',
+      banglaLabel: 'ইংরেজি ব্যাকরণ',
+      description:
+        'Topic-wise English Grammar mastery — BCS & IBA previous questions combined with hard exceptions and must-memorize rules',
+      chapters: [
+        {
+          id: 'english-grammar-article',
+          group: 'Parts of Speech & Determiners',
+          title: "01. Article (BCS + Phenom's IBA + Hard Exceptions)",
+          topics: [
+            'A/An Sound Exceptions',
+            'The vs Zero Article',
+            'Primary vs Secondary Purpose',
+            'Geography & Countries',
+            'Hard Idioms & Traps',
+          ],
+          resources: [PHENOM_ENG],
+        },
+      ],
+    },
+    {
       id: 'cliffs-toefl',
       label: 'Cliffs TOEFL',
       description: 'Must-memorize grammar tables (p. 45 Non-Count Nouns, Subjunctive, Redundancy, Prepositions) & Official Practice Tests 1–6',

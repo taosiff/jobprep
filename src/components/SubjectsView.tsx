@@ -226,6 +226,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
 
   const renderSetsOf30 = (chapter: StudyChapter) => {
     const isPrevBank =
+      chapter.partId === 'english-grammar' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
       chapter.partId === 'mp3-international' ||

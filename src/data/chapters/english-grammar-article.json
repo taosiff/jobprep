@@ -1,0 +1,1060 @@
+{
+  "id": "english-grammar-article",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "01. Article (BCS + Phenom's IBA + Hard Exceptions)",
+  "subtitle": "All 14 authentic BCS & Phenom's IBA Article MCQs + deep pattern analysis + 46 hard exceptions & exam-trap MCQs (60 MCQs)",
+  "examTakers": ["BPSC", "IBA", "BIBM", "BUET", "GENERAL"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Combined from 10th–45th BCS English Grammar (6 MCQs) + Phenom's IBA JS English pp. 3–4 (8 MCQs) + 46 high-yield hard exceptions & traps",
+  "notesMarkdown": "## 1. Exam Pattern Analysis (BCS + Phenom's IBA — 14 Real Questions)\n\nAcross all **6 BCS Previous** and **8 Phenom's IBA / Bank** Article questions, examiners repeatedly test **7 core traps** — never random trivia:\n\n| # | Pattern Tested | Source Question Example | Key Takeaway |\n|---|---|---|---|\n| 1 | **Sound vs. Spelling (`a/an`)** | `a unique case` (BCS), `an effective strategy` & `an important field` (Phenom's/NCC Bank) | Always check **pronunciation sound** (`/ju:/`, `/w/` → `a`; vowel sound / silent `h` → `an`). |\n| 2 | **`the + Noun + of` (Specificity)** | `mastering the art of mould-breaking innovation` (Payra Port 2020) | Prepositional phrases starting with `of` usually make the preceding noun specific → `the`. |\n| 3 | **Defining Appositive (`a/an`)** | `forms a patina, a thin green crust` (One Bank SCO 2022) | After a comma, defining an indefinite singular countable noun takes `a/an`, not `the`. |\n| 4 | **Ordinals & Superlatives (`the`)** | `the first port` (BADC 2017), `the longest river` (BCS) | Ordinals (`first, second, last`) & superlatives take `the`. |\n| 5 | **Countries, Rivers & Continents** | `Canada, the USA` (DAE 2011), `The Nile ... in Africa` (BCS) | Single-word countries & continents → `Ø`; `States / Kingdom / Republic / Union` & rivers → `the`. |\n| 6 | **Language vs. Nationality & Class** | `English like the English` (BCS), `The rich are` (BCS) | Language → `Ø`; nationality people & `the + adj` (plural class) → `the` (+ plural verb). |\n| 7 | **Primary Purpose & Word Order** | `went to hospital` (BCS), `in hospital for six weeks` (BCS), `the broken watch` (BWDB 2019), `the parliament` (BPSC 2022) | Institution for primary purpose → `Ø`; modifier order → `article + adj + noun`. |\n\n---\n\n## 2. Hard Exceptions & Must-Memorize Cheat-Sheet\n\n### A. `A` vs. `An` — Sound Exceptions (The #1 Trap!)\n| Rule | Must-Memorize Examples | Common Trap |\n|---|---|---|\n| **Vowel letter, consonant `/ju:/` or `/w/` sound → `a`** | `a unique`, `a university`, `a uniform`, `a union`, `a useful`, `a ubiquitous`, `a European`, `a eulogy`, `a euphemism`, `a ewe`, `a one-eyed man`, `a one-taka note`, `a once-in-a-lifetime` | Never write `an unique`, `an European`, `an one-eyed`! |\n| **Silent `h` → `an`** | `an hour`, `an honest man`, `an heir`, `an heiress`, `an honor`, `an honorable`, `an herb` *(US)* | Compare with sounded `h`: `a hotel`, `a horse`, `a historian` (modern usage prefers `a`). |\n| **Abbreviations starting with vowel *sound* → `an`** | `an MBA`, `an MBBS`, `an LLB`, `an MA`, `an MSc`, `an MP`, `an SP`, `an FRCS`, `an X-ray`, `an NGO`, `an FBI agent`, `an SOS`, `an L-shaped room`, `an F-16`, `an R-rated movie` | Letters whose **name** starts with a vowel sound: **A, E, F, H, I, L, M, N, O, R, S, X**! |\n| **Abbreviations pronounced as a word with consonant sound → `a`** | `a B.A.`, `a BSc`, `a PhD`, `a UNESCO project`, `a NATO member`, `a FIFA official`, `a SAARC summit` | `UNESCO` sounds like *You-nes-co* (`/ju:/`) → **`a UNESCO`**, NOT `an`! |\n\n### B. Primary vs. Secondary Purpose (`Ø` vs. `The`)\n| Place | Primary Purpose (**NO article `Ø`**) | Secondary / Visiting Purpose (**`the`**) |\n|---|---|---|\n| `school / college / university` | Student goes to study: `go to school` | Parent goes to meet teacher: `go to the school` |\n| `hospital` | Patient admitted for treatment: `in hospital` | Friend visiting a patient: `went to the hospital` |\n| `prison / jail` | Criminal jailed: `sent to prison` | Lawyer visiting client: `went to the prison` |\n| `church / mosque / temple` | Worshipper praying: `go to mosque` | Repairman fixing roof: `went to the mosque` |\n| `bed` | Going to sleep: `go to bed` | Sitting/looking for phone: `sat on the bed` |\n| `court` | Legal trial: `appear in court` | Visiting building: `near the court` |\n| `market / sea` | Shopping / sailing: `at sea` | Specific location: `by the sea` |\n\n### C. Geography, Countries, Universities & Wars\n| Always **`the`** | Always **Zero Article (`Ø`)** |\n|---|---|\n| **River names:** `the Nile`, `the Padma`, `the Amazon` | **Continents:** `Africa`, `Asia`, `Europe` |\n| **Seas, oceans, gulfs, canals:** `the Bay of Bengal`, `the Pacific`, `the Suez Canal` | **Single-word countries:** `Bangladesh`, `Canada`, `France`, `Japan` |\n| **Mountain *ranges*:** `the Himalayas`, `the Alps`, `the Andes` | **Single mountain *peaks*:** `Mount Everest`, `K2`, `Keokradong` |\n| **Island *groups*:** `the Andaman Islands`, `the Maldives`, `the Philippines`, `the West Indies` | **Single islands:** `Sandwip`, `Sri Lanka`, `Java`, `St. Martin's Island` |\n| **Deserts:** `the Sahara`, `the Thar`, `the Gobi` | **Single lakes:** `Lake Baikal`, `Lake Superior`, `Kaptai Lake` |\n| **Countries with plural / political noun:** `the USA`, `the UK`, `the Netherlands`, `the Czech Republic`, `the UAE` | **Countries with `New`/direction word:** `New Zealand`, `South Africa`, `North Korea`, `Great Britain` *(classic exception!)* |\n| **Special regions:** `the Punjab`, `the Sudan` (older), `the Gambia`, `the Congo`, `the Deccan`, `the Hague` | **States/cities:** `Florida`, `Dhaka`, `London` |\n| **`the` + Univ. + `of`:** `the University of Dhaka`, `the College of Arts` | **Proper noun first:** `Dhaka University`, `Oxford University` |\n| **Ordinal before war:** `the First World War`, `the Second World War` | **Cardinal after war:** `World War I`, `World War II`, `Chapter Three` |\n\n### D. High-Trap Word Order, Idioms & Grammar Exceptions\n| Pattern | Rule | Hard Example |\n|---|---|---|\n| **Abstract quality inside** | `the + common noun` = inner feeling/quality | `The mother in her rose` / `Check the beast in you` |\n| **Proper noun as common** | `a/an` (like X) • `the` (famous X of place Y) | `You are a Nazrul` • `Kalidas is the Shakespeare of India` |\n| **Double & 'of the two' comparatives** | `the + comp` before *both* clauses or `of the two` | `The more you read, the more you learn` • `She is the wiser of the two` |\n| **Single vs. Two people** | One `the` = 1 person (`is`) • Two `the` = 2 people (`are`) | `The Principal and Secretary is coming` vs `The Principal and the Secretary are coming` |\n| **`so/too/as/how` order** | `so/too/as/how + adj + a/an + noun` | `too difficult a task` • `so honest a man` • `as good a player as` |\n| **`such / what / quite / rather`** | `such/what + a/an + adj + noun` | `such an important field` • `What a pity!` |\n| **`many a`** | `many a + singular noun + singular verb` | `Many a student has failed.` |\n| **`kind / sort / type of`** | Drop `a/an` after `of` in formal exams | `What kind of man is he?` (NOT `a man`) |\n| **Diseases** | Most = `Ø` (`cancer, malaria, fever`); `the measles, the mumps, the flu`; `a headache, a cold, a heart attack` | `She has the measles.` / `He died of cancer.` |\n| **Instruments vs. Sports** | `play the piano/flute/violin` vs `play Ø cricket/football` | `I like playing the piano.` vs `He plays chess.` |\n| **Transport & Media** | `by Ø bus/train/air/phone` vs `on the bus / over the phone` • `watch Ø TV` vs `listen to the radio` | `She came by train.` / `I heard it on the radio.` |\n| **Truth vs. Lie** | `speak the truth` vs `tell a lie` | Never mix them! |\n| **Official titles as complement** | After `elect/appoint/make/choose/become` → `Ø` | `They elected him chairman.` |\n| **`few / a few / the few`** | `few` = almost none • `a few` = some • `the few` = all the specific ones | Same for `little / a little / the little` (uncountable). |\n| **Generic `man` / `woman` / Meals** | `Man is mortal` (`Ø`) • `have breakfast/lunch/dinner` (`Ø`) | Unless modified: `a delicious dinner`, `the dinner we had`. |\n| **Unique celestial & documents** | `the sun, the moon, the earth, the Constitution, the Magna Carta, the Quran` | **Wait:** No `the` before `Heaven, Hell, Parliament` (general), `nature` (general), `society`! |",
+  "summaryPoints": [
+    "Always choose 'a' vs 'an' by PRONUNCIATION SOUND, never spelling letter (a unique, a European, a one-eyed man, a UNESCO vs. an hour, an heir, an MBA, an X-ray, an LLB).",
+    "Use 'the' before specific 'noun + of' phrases, ordinals (the first), superlatives (the longest), rivers, seas, mountain ranges, island groups, deserts, and plural/political-noun countries (the USA, the UK, the Netherlands).",
+    "Use ZERO article (Ø) before languages (English), continents (Africa), single mountain peaks (Mount Everest), single lakes (Lake Baikal), single islands (Sri Lanka), single-word countries, Great Britain, meals, sports, and generic uncountable/abstract nouns.",
+    "Primary purpose = NO article ('in hospital', 'go to school', 'sent to prison', 'go to bed'); secondary/visiting purpose = 'the' ('go to the hospital to visit a friend').",
+    "'The + adjective' denotes a plural class of people ('The rich are', 'the English' = English people) and takes a PLURAL verb; 'the + comparative' is required in 'the more... the more' and 'the better of the two'.",
+    "Watch word-order & idiom traps: 'so/too/as + adj + a/an + noun', 'many a + singular noun + singular verb', 'play the piano' vs 'play cricket', 'speak the truth' vs 'tell a lie', 'by bus' vs 'on the bus', 'watch TV' vs 'listen to the radio'."
+  ],
+  "quickFormulasOrRules": [
+    "A/An Test: Say it aloud! Starts with /ju:/ (unique, European, UNESCO) or /w/ (one) → A • Starts with vowel sound (hour, heir, MBA, X-ray, NGO, LLB) → AN.",
+    "Geography Split: Range/Group/Plural/States/Kingdom/Republic/River/Sea/Desert = THE • Single Peak/Single Island/Single Lake/Continent/Great Britain = Ø.",
+    "Institution Rule: Doing its main job (study/patient/pray/sleep/jail) = Ø • Just visiting/fixing = THE.",
+    "Comparative Rule: 'of the two' → THE + comparative (NOT superlative!) • 'The more..., the more...' → THE on BOTH sides.",
+    "Word-Order Traps: so/too/as/how + adj + A/AN + singular noun | many A + singular noun + singular verb | What kind of + Ø noun.",
+    "Idiom Pairs: speak THE truth vs tell A lie • play THE piano vs play Ø cricket • by Ø bus/train vs on THE bus • watch Ø TV vs on THE radio."
+  ],
+  "flashcards": [
+    {
+      "id": "english-grammar-article-fc-01",
+      "front": "Why do 'unique', 'European', 'eulogy', 'ewe', and 'one-eyed' take 'a' instead of 'an'?",
+      "back": "Because they begin with consonant SOUNDS: /ju:/ (like 'you') or /w/ (like 'won'). Article choice depends on sound, never spelling.",
+      "mnemonic": "Hear 'YOU' or 'WON'? Always put 'A'!",
+      "tag": "A/An Exception"
+    },
+    {
+      "id": "english-grammar-article-fc-02",
+      "front": "Which abbreviations take 'an' vs 'a'?",
+      "back": "AN for abbreviations whose spoken first letter begins with a vowel sound (A, E, F, H, I, L, M, N, O, R, S, X): an MBA, an MP, an LLB, an FRCS, an X-ray, an NGO. A for consonant-sound ones: a B.A., a PhD, a UNESCO, a NATO.",
+      "mnemonic": "Remember letters: A-E-F-H-I-L-M-N-O-R-S-X → AN! (UNESCO sounds like 'YOU' → A!)",
+      "tag": "Abbreviations"
+    },
+    {
+      "id": "english-grammar-article-fc-03",
+      "front": "Silent 'H' words taking 'an'?",
+      "back": "an hour, an honest man, an honor, an honorable person, an heir, an heiress (plus US English 'an herb'). Note: 'a hotel', 'a horse', 'a historian' take 'a'.",
+      "mnemonic": "4H silent family: Hour, Honest, Honor, Heir → AN!",
+      "tag": "Silent H"
+    },
+    {
+      "id": "english-grammar-article-fc-04",
+      "front": "Language vs Nationality ('English' vs 'the English')?",
+      "back": "Language takes NO article ('She speaks English'). Nationality people take 'the' ('like the English'). Same: French/the French, Bangla/the Bengalis.",
+      "mnemonic": "Speak Ø English like THE English!",
+      "tag": "BCS Classic"
+    },
+    {
+      "id": "english-grammar-article-fc-05",
+      "front": "When does 'hospital / school / prison / church / bed' take NO article vs 'the'?",
+      "back": "Primary purpose = Ø (patient in hospital, student at school, criminal in prison, sleeping in bed). Secondary/visiting purpose = THE (visiting the hospital, fixing the school roof).",
+      "mnemonic": "Main job = Ø • Visitor = THE!",
+      "tag": "Zero Article"
+    },
+    {
+      "id": "english-grammar-article-fc-06",
+      "front": "Mountain Ranges vs Single Peaks & Island Groups vs Single Islands?",
+      "back": "Ranges & groups take THE (the Himalayas, the Alps, the Maldives, the Philippines, the West Indies). Single peaks, single islands, single lakes take Ø (Mount Everest, Sri Lanka, Sandwip, Lake Baikal).",
+      "mnemonic": "Plural group = THE • Lone peak/island/lake = Ø!",
+      "tag": "Geography"
+    },
+    {
+      "id": "english-grammar-article-fc-07",
+      "front": "Why 'the USA' and 'the UK', but 'Ø Great Britain' and 'Ø South Africa'?",
+      "back": "Countries containing plural nouns or political words (States, Kingdom, Republic, Union, Emirates) take THE. Single-word countries, directional countries (South Africa, North Korea), New Zealand, and Great Britain take Ø.",
+      "mnemonic": "States/Kingdom/Republic/Plural = THE • Great Britain & New/South/North = Ø!",
+      "tag": "Countries"
+    },
+    {
+      "id": "english-grammar-article-fc-08",
+      "front": "'The University of Dhaka' vs 'Dhaka University'?",
+      "back": "If the phrase starts with 'University/College/School of...', use THE. If the proper noun comes first ('Dhaka University', 'Stetson University'), use NO article.",
+      "mnemonic": "'University OF...' = THE • 'Name University' = Ø!",
+      "tag": "Institutions"
+    },
+    {
+      "id": "english-grammar-article-fc-09",
+      "front": "'The First World War' vs 'World War I'?",
+      "back": "Ordinal number BEFORE the noun takes THE ('the First World War', 'the third chapter'). Cardinal number AFTER the noun takes NO article ('World War I', 'Chapter Three').",
+      "mnemonic": "Ordinal front = THE • Cardinal back = Ø!",
+      "tag": "Numbers"
+    },
+    {
+      "id": "english-grammar-article-fc-10",
+      "front": "How do 'the' and comparatives work with 'of the two'?",
+      "back": "Use 'the + comparative' (NOT superlative!): 'She is the wiser of the two sisters.' Also double comparative: 'The sooner, the better.'",
+      "mnemonic": "2 things = THE + -er (NOT -est)!",
+      "tag": "Comparative"
+    },
+    {
+      "id": "english-grammar-article-fc-11",
+      "front": "'The Secretary and Treasurer is' vs 'The Secretary and the Treasurer are'?",
+      "back": "One 'the' = ONE person holding both posts → singular verb ('is'). Repeated 'the' = TWO different people → plural verb ('are').",
+      "mnemonic": "1 'the' = 1 person (IS) • 2 'the's = 2 people (ARE)!",
+      "tag": "SVA Trap"
+    },
+    {
+      "id": "english-grammar-article-fc-12",
+      "front": "Word order trap with 'so / too / as / how'?",
+      "back": "Put the article BETWEEN adjective and noun: 'so/too/as/how + adj + a/an + singular noun'. Example: 'too difficult a task', 'so honest a man', 'as good a student as you'.",
+      "mnemonic": "so/too/as/how → ADJ FIRST, then A/AN, then NOUN!",
+      "tag": "Word Order"
+    },
+    {
+      "id": "english-grammar-article-fc-13",
+      "front": "Diseases: Ø vs 'the' vs 'a'?",
+      "back": "Most diseases take Ø (cancer, malaria, cholera, diabetes). Exceptions taking THE: the measles, the mumps, the flu, the plague. Singular attacks/aches take A: a headache, a cold, a fever, a heart attack.",
+      "mnemonic": "Measles/Mumps/Flu = THE • Heart attack/Cold/Headache = A • Cancer/Malaria = Ø!",
+      "tag": "Diseases"
+    },
+    {
+      "id": "english-grammar-article-fc-14",
+      "front": "Classic Idiom Pairs: Truth/Lie, Piano/Cricket, TV/Radio?",
+      "back": "speak THE truth vs tell A lie • play THE piano/violin vs play Ø cricket/football • watch Ø TV vs listen to THE radio • go by Ø bus/train vs ride on THE bus.",
+      "mnemonic": "THE truth / A lie • THE piano / Ø cricket • Ø TV / THE radio!",
+      "tag": "Idioms"
+    },
+    {
+      "id": "english-grammar-article-fc-15",
+      "front": "Proper Noun turned Common Noun & Inner Abstract Quality?",
+      "back": "'a Nazrul' = someone talented like Nazrul. 'the Shakespeare of India' = the greatest playwright (Kalidas). 'The mother in her rose' = the motherly affection inside her.",
+      "mnemonic": "Like X = A X • Famous X OF place = THE X • Feeling inside = THE noun!",
+      "tag": "Analytical"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-grammar-article-q1",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "She speaks English like English.",
+        "She speaks the English like English.",
+        "She speaks the English like the English.",
+        "She speaks English like the English."
+      ],
+      "correctIndex": 3,
+      "explanation": "Language names take NO article ('speaks English'), while nationality referring to the people takes 'the' ('like the English').",
+      "mnemonic": "Speak Ø English like THE English.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q2",
+      "question": "He went to ___ hospital because he had ___ heart attack. Use article in the gap.",
+      "options": [
+        "no article, an",
+        "a, an",
+        "no article, a",
+        "the, no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "No article is used before 'hospital' when someone goes there for its primary purpose (medical treatment). 'Heart attack' is a singular countable noun starting with a consonant /h/ sound → 'a'.",
+      "mnemonic": "Patient in Ø hospital; singular attack = A heart attack.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q3",
+      "question": "Which sentence is correct?",
+      "options": [
+        "This is an unique case.",
+        "This is a unique case.",
+        "This is a very unique case.",
+        "This is the most unique case."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Unique' starts with a consonant /ju:/ sound ('you-nique'), so it takes 'a'. Being an absolute adjective, it never takes 'very' or 'most'.",
+      "mnemonic": "Sounds like 'you' (/ju:/) → A unique!",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q4",
+      "question": "Which of the following sentences is the correct one?",
+      "options": [
+        "My father was in hospital during six weeks in summer.",
+        "In summer during six weeks my father was in hospital.",
+        "My father was in a hospital during six weeks in summer.",
+        "My father was in hospital for six weeks during the summer."
+      ],
+      "correctIndex": 3,
+      "explanation": "'In hospital' takes zero article (primary purpose: treatment), 'for six weeks' gives duration, and 'during the summer' takes 'the' before the named specific season period.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q5",
+      "question": "The correct sentence of the following:",
+      "options": [
+        "The Nile is longest river in Africa",
+        "The Nile is longest river in the Africa",
+        "Nile is longest river in Africa",
+        "The Nile is the longest river in Africa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'the' before river names ('The Nile') and superlative adjectives ('the longest'), but NO article before continent names ('Africa').",
+      "mnemonic": "River = THE • Superlative = THE • Continent = Ø.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q6",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The rich is not always happy",
+        "Rich is not always happy",
+        "The rich is not happy always",
+        "The rich are not always happy"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The + adjective' ('The rich') denotes the whole class of rich people, so it is plural and MUST take the plural verb 'are'.",
+      "mnemonic": "The + adj = plural class → plural verb (are).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "BCS Previous"
+    },
+    {
+      "id": "english-grammar-article-q7",
+      "question": "Find the error: \"Food fortification is (a) a effective strategy to (b) increase (c) a regular intake of (d) micronutrients. No error (e)\"",
+      "options": [
+        "(a) a effective → an effective",
+        "(b) increase → increasing",
+        "(c) a regular → the regular",
+        "(d) micronutrients → micronutrient"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Effective' begins with a vowel sound (/ɪ/), so the indefinite article 'a' must be replaced with 'an' ('an effective strategy').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q8",
+      "question": "Find the error: \"Mathematics is such (a) a important field and serves so many of the sciences that it is (b) a prerequisite for (c) shading every scientific discipline.\" [NCC Bank MTO-2019]",
+      "options": [
+        "(a) a important → an important",
+        "(b) a prerequisite → an prerequisite",
+        "(c) shading → shade",
+        "No error"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Important' begins with a vowel sound (/ɪ/), so it requires 'an' ('such an important field'). 'Prerequisite' starts with a consonant /p/ sound, so 'a prerequisite' is correct.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q9",
+      "question": "China's continued economic progress depends on mastering ___ art of mould-breaking innovation. [Payra Port-2020]",
+      "options": [
+        "will",
+        "for",
+        "of",
+        "the"
+      ],
+      "correctIndex": 3,
+      "explanation": "The prepositional phrase 'of mould-breaking innovation' makes 'art' specific and definite, so it requires the definite article 'the'.",
+      "mnemonic": "Specific pattern: THE + noun + OF ...",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q10",
+      "question": "Find the error: \"After being exposed to moist air, copper forms a patina, ___ thin green crust.\" [One Bank SCO-2022]",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "The appositive after the comma defines what kind of thing a patina is in general — not a specific crust — so it takes the indefinite article 'a' ('a thin green crust').",
+      "examTaker": "BIBM",
+      "difficulty": "High",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q11",
+      "question": "Discussions should be held in ___ parliament to address loopholes in the law. [BPSC Asst. Director-2022]",
+      "options": [
+        "on",
+        "the",
+        "all",
+        "any"
+      ],
+      "correctIndex": 1,
+      "explanation": "Here 'parliament' refers to a specific national parliament where the law is debated (not the abstract institution in general), so Phenom's/BPSC keys 'the parliament'.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q12",
+      "question": "Identify the erroneous part: \"I was so angry that I took (a) the watch broken (b) to the jewelers (c) to get my money back.\" [BWDB-2019]",
+      "options": [
+        "so angry → such angry",
+        "the watch broken → the broken watch",
+        "to the jewelers → at the jewelers",
+        "to get my money back → for getting"
+      ],
+      "correctIndex": 1,
+      "explanation": "In English noun-phrase word order, the adjective/participle precedes the noun after the article: 'the + broken + watch' (article + adjective + noun).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q13",
+      "question": "Families are ___ first port of social support. [BADC Asst. Cashier-2017]",
+      "options": [
+        "important",
+        "on",
+        "the",
+        "our"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ordinal numbers like 'first', 'second', 'third', and 'last' always take the definite article 'the' ('the first port').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q14",
+      "question": "He went to ___ and ___. [DAE-2011]",
+      "options": [
+        "the Canada, USA",
+        "Canada, the USA",
+        "the Canada, the USA",
+        "Canada, USA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Single-word countries like 'Canada' take NO article, while countries containing political/plural words like 'States', 'Kingdom', or 'Republic' take 'the' ('the USA', 'the UK').",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Phenom's IBA"
+    },
+    {
+      "id": "english-grammar-article-q15",
+      "question": "He is ___ European, but his wife is ___ Asian.",
+      "options": [
+        "an, an",
+        "a, an",
+        "a, a",
+        "an, a"
+      ],
+      "correctIndex": 1,
+      "explanation": "'European' begins with the consonant /ju:/ sound ('You-ropean') → 'a'. 'Asian' begins with a vowel sound (/eɪ/) → 'an'.",
+      "mnemonic": "A European (/ju:/), AN Asian (/eɪ/).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q16",
+      "question": "They met ___ one-eyed man carrying ___ umbrella.",
+      "options": [
+        "an, an",
+        "an, a",
+        "a, an",
+        "a, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One-eyed' starts with the consonant /w/ sound ('won-eyed') → 'a'. 'Umbrella' starts with the vowel /ʌ/ sound → 'an'.",
+      "mnemonic": "One/Once sound like 'won' (/w/) → always A!",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q17",
+      "question": "The poet delivered ___ eulogy for ___ heir to the throne.",
+      "options": [
+        "an, a",
+        "a, an",
+        "an, an",
+        "a, a"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Eulogy' starts with the consonant /ju:/ sound → 'a'. 'Heir' has a silent 'h' and starts with a vowel sound (/ɛə/) → 'an'.",
+      "mnemonic": "EU words (eulogy, euphemism, European, ewe) = A • Silent H (heir, hour, honest, honor) = AN.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q18",
+      "question": "She bought ___ ewe and kept it in ___ shed for ___ hour.",
+      "options": [
+        "an, a, an",
+        "a, a, a",
+        "a, a, an",
+        "an, a, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Ewe' (female sheep) is pronounced identically to 'you' (/ju:/) → 'a ewe'. 'Hour' has a silent 'h' → 'an hour'.",
+      "mnemonic": "'Ewe' = sounds like 'you' → A ewe!",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q19",
+      "question": "It is ___ euphemism to call ___ honest politician rare.",
+      "options": [
+        "a, an",
+        "an, an",
+        "a, a",
+        "an, a"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Euphemism' starts with the /ju:/ consonant sound → 'a'. 'Honest' has a silent 'h' → 'an'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q20",
+      "question": "My brother is ___ MBA, whereas his friend is ___ B.A. and works for ___ NGO.",
+      "options": [
+        "a, a, a",
+        "an, a, an",
+        "an, an, an",
+        "a, a, an"
+      ],
+      "correctIndex": 1,
+      "explanation": "'M' is pronounced 'em' (vowel sound) → 'an MBA'. 'B' is pronounced 'bee' (/b/) → 'a B.A.'. 'N' is pronounced 'en' (vowel sound) → 'an NGO'.",
+      "mnemonic": "Vowel-sound letters: A-E-F-H-I-L-M-N-O-R-S-X → AN.",
+      "examTaker": "BIBM",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q21",
+      "question": "The doctor recommended ___ X-ray and ___ ultrasound for the patient.",
+      "options": [
+        "a, an",
+        "an, a",
+        "a, a",
+        "an, an"
+      ],
+      "correctIndex": 3,
+      "explanation": "'X' is pronounced 'ex' (vowel sound) → 'an X-ray'. 'Ultrasound' starts with /ʌ/ (vowel sound) → 'an ultrasound'.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q22",
+      "question": "Bangladesh is working closely with ___ UNESCO project and ___ FBI taskforce.",
+      "options": [
+        "an, a",
+        "a, an",
+        "an, an",
+        "a, a"
+      ],
+      "correctIndex": 1,
+      "explanation": "'UNESCO' is pronounced as a word starting with /ju:/ ('You-nes-co') → 'a UNESCO'. 'FBI' is spelled letter-by-letter starting with 'ef' (vowel sound) → 'an FBI'.",
+      "mnemonic": "UNESCO = 'You-nes-co' → A! NATO = 'Nay-to' → A! FBI = 'Ef-bee-eye' → AN!",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q23",
+      "question": "He is ___ LLB graduate and serves as ___ SP in Sylhet.",
+      "options": [
+        "a, a",
+        "an, a",
+        "a, an",
+        "an, an"
+      ],
+      "correctIndex": 3,
+      "explanation": "'L' starts with 'el' (vowel sound) → 'an LLB'. 'S' starts with 'es' (vowel sound) → 'an SP'.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q24",
+      "question": "We are looking for ___ ubiquitous solution inside ___ L-shaped office.",
+      "options": [
+        "an, a",
+        "a, an",
+        "a, a",
+        "an, an"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Ubiquitous' starts with /ju:/ ('you-biq-ui-tous') → 'a'. 'L-shaped' starts with 'el' (/ɛ/) → 'an'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q25",
+      "question": "He will return in ___ hour and ___ half.",
+      "options": [
+        "an, a",
+        "a, a",
+        "an, an",
+        "the, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "Silent 'h' in 'hour' → 'an hour'. Sounded 'h' in 'half' → 'a half' ('an hour and a half' = 1.5 hours).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q26",
+      "question": "Wait! His wife went to ___ school to complain about her son's grades, while her son goes to ___ school daily.",
+      "options": [
+        "no article, the",
+        "the, no article",
+        "the, the",
+        "no article, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "The mother visits for a SECONDARY purpose (meeting teachers) → 'the school'. The son goes for its PRIMARY purpose (studying) → zero article ('to school').",
+      "mnemonic": "Primary purpose = Ø • Secondary/visiting = THE.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q27",
+      "question": "I went to ___ hospital to visit my sick uncle who has been in ___ hospital since Monday.",
+      "options": [
+        "no article, the",
+        "the, the",
+        "the, no article",
+        "a, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "Visiting a patient is a secondary purpose → 'the hospital'. Being admitted as a patient is the primary purpose → 'in hospital' (no article).",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q28",
+      "question": "The thief was sent to ___ prison, and his lawyer later went to ___ prison to meet him.",
+      "options": [
+        "no article, the",
+        "the, no article",
+        "no article, no article",
+        "a, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "A criminal sent to jail is the primary purpose → 'to prison' (Ø). A lawyer visiting is a secondary purpose → 'to the prison'.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q29",
+      "question": "After dinner, he went to ___ bed to sleep, leaving his keys on ___ bed.",
+      "options": [
+        "the, no article",
+        "no article, the",
+        "the, the",
+        "a, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Go to bed' (to sleep = primary purpose) takes no article. Pointing to the physical piece of furniture takes 'the' ('on the bed').",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q30",
+      "question": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "The Mount Everest is the highest peak in Himalayas.",
+        "Mount Everest is the highest peak in the Himalayas.",
+        "Mount Everest is highest peak in the Himalayas.",
+        "The Mount Everest is the highest peak in the Himalayas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Single mountain peaks take NO article ('Mount Everest'), whereas mountain RANGES take 'the' ('the Himalayas', 'the Alps', 'the Andes').",
+      "mnemonic": "Single peak = Ø • Range = THE.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q31",
+      "question": "Choose the correct option: ___ Lake Baikal is deeper than any other lake in ___ Asia.",
+      "options": [
+        "The, the",
+        "No article, no article",
+        "The, no article",
+        "No article, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Single lakes ('Lake Baikal', 'Lake Superior') and continents ('Asia', 'Africa', 'Europe') both take NO article.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q32",
+      "question": "She traveled from ___ Sri Lanka to ___ Maldives.",
+      "options": [
+        "the, no article",
+        "the, the",
+        "no article, no article",
+        "no article, the"
+      ],
+      "correctIndex": 3,
+      "explanation": "Single islands ('Sri Lanka', 'Sandwip', 'Java') take NO article, while island GROUPS/archipelagos ('the Maldives', 'the Philippines', 'the West Indies') take 'the'.",
+      "mnemonic": "Single island = Ø • Island group = THE.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q33",
+      "question": "Which country pair takes the CORRECT articles?",
+      "options": [
+        "the Great Britain and the Netherlands",
+        "Great Britain and Netherlands",
+        "Great Britain and the Netherlands",
+        "the Great Britain and Netherlands"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Great Britain' is a famous exception taking NO article, whereas plural country names like 'the Netherlands' and 'the Philippines' always take 'the'.",
+      "mnemonic": "Great Britain = Ø • The Netherlands / The Philippines = THE.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q34",
+      "question": "He spent two years in ___ Punjab and then moved to ___ South Africa.",
+      "options": [
+        "the, the",
+        "no article, the",
+        "the, no article",
+        "no article, no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Punjab' is a classic regional exception taking 'the'. Countries beginning with a direction word ('South Africa', 'North Korea') take NO article.",
+      "mnemonic": "Special regions: the Punjab, the Deccan, the Congo, the Hague.",
+      "examTaker": "BPSC",
+      "difficulty": "Analytical",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q35",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "She graduated from Dhaka University and studied at University of London.",
+        "She graduated from the Dhaka University and studied at the University of London.",
+        "She graduated from Dhaka University and studied at the University of London.",
+        "She graduated from the Dhaka University and studied at University of London."
+      ],
+      "correctIndex": 2,
+      "explanation": "Proper-noun-first names ('Dhaka University') take NO article, while 'the + University/College + of...' ('the University of London') always takes 'the'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q36",
+      "question": "___ First World War ended in 1918, two decades before ___ World War II began.",
+      "options": [
+        "The, the",
+        "The, no article",
+        "No article, the",
+        "No article, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ordinal number before the noun takes 'the' ('the First World War'), while cardinal number after the noun takes NO article ('World War II', 'Chapter Three').",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q37",
+      "question": "Of the two sisters, Rima is ___ wiser.",
+      "options": [
+        "no article",
+        "a",
+        "the",
+        "most"
+      ],
+      "correctIndex": 2,
+      "explanation": "When comparing TWO items with the pattern 'of the two', use 'the + comparative' ('the wiser'), NOT a superlative ('wisest').",
+      "mnemonic": "'of the two' → THE + comparative (-er).",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q38",
+      "question": "___ more you practice English, ___ more confident you become.",
+      "options": [
+        "A, a",
+        "The, no article",
+        "No article, the",
+        "The, the"
+      ],
+      "correctIndex": 3,
+      "explanation": "Double comparatives ('the + comp..., the + comp...') always require 'the' on BOTH sides.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q39",
+      "question": "___ mother in her could not bear to see the child crying.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correctIndex": 2,
+      "explanation": "When a common noun represents an abstract inner quality or feeling inside a person ('the mother in her', 'the beast in him'), use 'the'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q40",
+      "question": "Bankim Chandra is called ___ Scott of Bengal, and Rafi thinks he is ___ Nazrul.",
+      "options": [
+        "a, the",
+        "the, a",
+        "the, the",
+        "no article, a"
+      ],
+      "correctIndex": 1,
+      "explanation": "When comparing to a specific famous figure using 'of + place', use 'the' ('the Scott of Bengal', 'the Shakespeare of India'). When meaning 'someone like X' without 'of', use 'a/an' ('a Nazrul').",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q41",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The Principal and Secretary are attending the meeting.",
+        "The Principal and the Secretary is attending the meeting.",
+        "The Principal and Secretary is attending the meeting.",
+        "Principal and Secretary is attending the meeting."
+      ],
+      "correctIndex": 2,
+      "explanation": "One 'the' before both titles means ONE person holds both offices → singular verb 'is'. Repeating 'the' ('The Principal and the Secretary') means TWO people → plural verb 'are'.",
+      "examTaker": "BIBM",
+      "difficulty": "High",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q42",
+      "question": "Choose the grammatically CORRECT word order:",
+      "options": [
+        "He is a too honest man to accept a bribe.",
+        "He is too an honest man to accept a bribe.",
+        "He is too honest a man to accept a bribe.",
+        "He is too honest man to accept a bribe."
+      ],
+      "correctIndex": 2,
+      "explanation": "After 'so / too / as / how', the adjective precedes the article: 'so/too/as/how + adj + a/an + singular noun' ('too honest a man').",
+      "mnemonic": "so/too/as/how → ADJ + A/AN + NOUN.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q43",
+      "question": "I have never seen ___ intelligent ___ student before.",
+      "options": [
+        "so, an",
+        "such, an",
+        "so an, no article",
+        "as, a"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pattern with 'such' is 'such + a/an + adjective + singular noun' ('such an intelligent student'). With 'so', it would be 'so intelligent a student'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q44",
+      "question": "Many ___ student ___ failed to solve this tricky exception.",
+      "options": [
+        "a, have",
+        "a, has",
+        "the, has",
+        "no article, has"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Many a' is ALWAYS followed by a singular countable noun and a singular verb ('Many a student has failed').",
+      "mnemonic": "Many A + singular noun + singular verb!",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q45",
+      "question": "Choose the most formal, exam-correct sentence:",
+      "options": [
+        "What kind of a man is he?",
+        "What kind of man is he?",
+        "What a kind of man is he?",
+        "What kind of the man is he?"
+      ],
+      "correctIndex": 1,
+      "explanation": "After 'kind of / sort of / type of / variety of', omit 'a/an' in formal standard English: 'What kind of man is he?'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q46",
+      "question": "He died of ___ malaria, while his younger brother caught ___ measles.",
+      "options": [
+        "no article, no article",
+        "the, no article",
+        "no article, the",
+        "a, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Most diseases take NO article ('malaria', 'cancer', 'cholera', 'diabetes'). Classic exceptions taking 'the' are 'the measles', 'the mumps', 'the flu', and 'the plague'.",
+      "mnemonic": "Measles, Mumps, Flu = THE • Cancer, Malaria, Cholera = Ø.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q47",
+      "question": "My sister loves playing ___ piano, whereas my brother plays ___ cricket.",
+      "options": [
+        "no article, no article",
+        "the, the",
+        "the, no article",
+        "no article, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Musical instruments take 'the' ('play the piano/violin/flute'), while games and sports take NO article ('play cricket/football/chess').",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q48",
+      "question": "Always speak ___ truth and never tell ___ lie.",
+      "options": [
+        "a, the",
+        "the, a",
+        "no article, a",
+        "the, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fixed English collocations: 'speak THE truth' (definite) vs. 'tell A lie' (indefinite).",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q49",
+      "question": "She goes to office by ___ bus, though today I saw her on ___ bus to Motijheel.",
+      "options": [
+        "the, the",
+        "no article, the",
+        "no article, no article",
+        "the, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "After 'by' naming a mode of transport ('by bus', 'by train', 'by air', 'by boat'), use NO article. After 'on/in' indicating a specific vehicle, use 'the' or 'a' ('on the bus').",
+      "examTaker": "BIBM",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q50",
+      "question": "I heard the news on ___ radio because nothing was on ___ TV.",
+      "options": [
+        "the, the",
+        "no article, no article",
+        "no article, the",
+        "the, no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fixed media idiom: 'listen to / hear on THE radio' (takes 'the'), while 'watch / be on TV' (general television) takes NO article.",
+      "mnemonic": "ON THE radio • ON Ø TV!",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q51",
+      "question": "They elected him ___ chairman of the committee unanimously.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "When a unique official title/position follows verbs like 'elect, appoint, make, choose, crown', NO article is used ('elected him chairman / captain / president').",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q52",
+      "question": "___ few friends he has are all loyal and supportive.",
+      "options": [
+        "Few",
+        "A few",
+        "The few",
+        "No article"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The few' means 'not many, but ALL of the specific ones that exist' (here specified by 'he has'). 'Few' is negative (almost none); 'a few' means some.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q53",
+      "question": "___ little knowledge is ___ dangerous thing.",
+      "options": [
+        "The, a",
+        "No article, a",
+        "A, a",
+        "A, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Famous proverb: 'A little' means 'some/small amount' (positive quantity). 'Thing' is singular countable → 'a dangerous thing'.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q54",
+      "question": "___ man is mortal, and ___ sugar on the table is from Kushtia.",
+      "options": [
+        "The, no article",
+        "No article, the",
+        "No article, no article",
+        "A, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Generic 'man' meaning all humankind takes NO article ('Man is mortal'). Uncountable noun 'sugar' becomes specific because of 'on the table' → 'the sugar'.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q55",
+      "question": "We usually have ___ breakfast at 8 AM, but ___ breakfast we had yesterday was delicious.",
+      "options": [
+        "the, the",
+        "no article, no article",
+        "a, the",
+        "no article, the"
+      ],
+      "correctIndex": 3,
+      "explanation": "Meals ('breakfast, lunch, dinner') take NO article when used generally. They take 'the' when specified ('the breakfast we had yesterday') or 'a/an' when modified by an adjective ('a delicious breakfast').",
+      "examTaker": "GENERAL",
+      "difficulty": "Standard",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q56",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He caught me by my hand.",
+        "He caught me by hand.",
+        "He caught me by the hand.",
+        "He caught me by a hand."
+      ],
+      "correctIndex": 2,
+      "explanation": "When referring to a body part after a preposition ('by, on, in') with an object pronoun ('me, him'), English uses 'the' instead of a possessive ('by the hand', 'on the head').",
+      "mnemonic": "verb + person + prep + THE + body part (by the hand / in the eye).",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q57",
+      "question": "Which sentence uses the article INCORRECTLY?",
+      "options": [
+        "The dog is a faithful animal.",
+        "Dogs are faithful animals.",
+        "The dogs are faithful animals.",
+        "A dog is a faithful animal."
+      ],
+      "correctIndex": 2,
+      "explanation": "To make a generic statement about an entire species, use 'The + singular' ('The dog is'), 'A + singular' ('A dog is'), or 'Ø + plural' ('Dogs are'). 'The + plural' refers only to specific dogs.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q58",
+      "question": "The accused finally gave ___ information to ___ police, who took him to ___ court.",
+      "options": [
+        "an, the, no article",
+        "the, the, no article",
+        "a, the, the",
+        "no article, no article, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Information' is uncountable (never 'an/a information') — here specific → 'the information'. 'The police' always takes 'the'. 'To court' for legal trial (primary purpose) takes NO article.",
+      "examTaker": "BIBM",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    },
+    {
+      "id": "english-grammar-article-q59",
+      "question": "Choose the correct option: She has ___ cold and ___ headache, so she is staying away from ___ office.",
+      "options": [
+        "a, a, the",
+        "no article, no article, the",
+        "the, the, no article",
+        "a, no article, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "Idiomatic exceptions: 'have A cold' and 'have A headache' take 'a', even though most major illnesses take Ø. A specific workplace takes 'the office'.",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Hard Exception"
+    },
+    {
+      "id": "english-grammar-article-q60",
+      "question": "Which sentence is 100% grammatically CORRECT?",
+      "options": [
+        "I had such a bad headache that I went to the bed without taking the dinner.",
+        "In the spring, the nature looks beautiful in the Bangladesh.",
+        "The sooner he reads the Magna Carta, the better he will understand the Constitution.",
+        "My uncle is an B.Sc. engineer working in a NGO."
+      ],
+      "correctIndex": 2,
+      "explanation": "Double comparative ('The sooner..., the better') and historical documents ('the Magna Carta', 'the Constitution') both take 'the'. (a) wrongly puts 'the' before 'bed'/'dinner'; (b) wrongly puts 'the' before 'nature'/'Bangladesh'; (d) reverses 'a B.Sc.' and 'an NGO'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "Exam Trap"
+    }
+  ],
+  "written": []
+}
