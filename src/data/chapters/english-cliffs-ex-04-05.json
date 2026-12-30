@@ -1,0 +1,669 @@
+{
+  "id": "english-cliffs-ex-04-05",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 4–5: Articles (p. 51) & Other/Another (p. 53)",
+  "subtitle": "Complete Cliffs TOEFL Exercises 4 & 5 with Official Answer Key",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide (official book exercises & answer key)",
+  "summaryPoints": [
+    "Indefinite Articles a vs. an (pp. 47–48): Use 'a' or 'an' only before singular count nouns; choose based on the initial SOUND of the immediately following word (e.g., a university, a European, an hour, an honor, an essay, an Eskimo village).",
+    "Definite Article 'the' vs. No Article (pp. 48–50): Use 'the' for specific/known nouns, oceans/rivers/seas/plural lakes (the Atlantic Ocean, the Great Lakes), multi-word countries except Great Britain (the United States, the UAE), universities starting with 'University/School/College of...' (the University of Florida, the School of Medicine), historical documents (the Declaration of Independence), and wars except world wars (the Civil War).",
+    "Omit 'the' (pp. 49–50): Do NOT use an article before singular lakes (Lake Erie), mounts (Mount Rushmore), planets (Mars), single-word countries (France, Spain), continents (North America), states (Alaska), meals/school/home in general (breakfast, school), sports (basketball, baseball), academic subjects (English, math), or universities starting with a proper noun (Princeton University, Florida State University).",
+    "Forms of 'other' (pp. 52–53): 'another' + singular count noun (or pronoun) = nonspecific one more; 'the other' + singular/plural/non-count noun = specific remaining one(s); 'other' + plural/non-count noun = nonspecific more; 'others' (nonspecific) and 'the others' (specific) are pronouns that NEVER take a following noun."
+  ],
+  "quickFormulasOrRules": [
+    "a + consonant sound (a university, a whole hour)  ||  an + vowel sound (an hour, an Eskimo, an essay, an expedition)",
+    "THE: Oceans / Plural Lakes / 'University of X' / Multi-word Countries / Historical Docs / Wars (non-World)",
+    "NO ARTICLE: Singular Lakes / Mounts / Planets / Single Countries / States / Continents / Sports / Meals / Subjects",
+    "another + singular noun | the other + singular/plural noun | other + plural/non-count | others / the others = PRONOUNS ONLY (no noun after!)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex0405-01",
+      "front": "How do you choose between 'a' and 'an' when an adjective sits before the noun (p. 48)?",
+      "back": "Look at the initial SOUND of the word immediately following the article: 'an hour' / 'an umbrella', but 'a whole hour' / 'a white umbrella' / 'a university'.",
+      "mnemonic": "Sound of the NEXT word rules: 'a' = consonant sound, 'an' = vowel sound.",
+      "tag": "Cliffs p. 48"
+    },
+    {
+      "id": "fc-ex0405-02",
+      "front": "When do universities and schools take 'the' vs. no article (p. 50)?",
+      "back": "Use 'the' when the name begins with University/College/School (the University of Florida, the School of Medicine). Use NO article when it begins with a proper noun (Princeton University, Florida State University).",
+      "mnemonic": "'School/University OF ...' = THE; 'Proper Noun + University' = NO article.",
+      "tag": "Cliffs p. 50"
+    },
+    {
+      "id": "fc-ex0405-03",
+      "front": "What is the rule for 'the' with lakes, mountains, mounts, and countries (pp. 49–50)?",
+      "back": "USE 'the': plural lakes (the Great Lakes), mountain ranges, oceans (the Atlantic Ocean), multi-word countries except Great Britain (the United States, the UAE). NO article: singular lakes (Lake Erie), mounts (Mount Rushmore), single-word countries (France, Spain), states (Alaska).",
+      "mnemonic": "Plural/Of/Ocean = THE; Singular Lake/Mount/State/1-word Country = NO article.",
+      "tag": "Cliffs pp. 49–50"
+    },
+    {
+      "id": "fc-ex0405-04",
+      "front": "Do you use an article before meals, sports, academic subjects, or possessive adjectives (pp. 49–50)?",
+      "back": "NO article in general statements for meals (breakfast), sports (basketball, baseball), subjects (English, math), or after possessive adjectives (My car).",
+      "mnemonic": "Meals, Sports, Subjects, Possessives = No Article.",
+      "tag": "Cliffs pp. 49–50"
+    },
+    {
+      "id": "fc-ex0405-05",
+      "front": "What is the difference between 'another', 'the other', 'other', 'others', and 'the others' (pp. 52–53)?",
+      "back": "another = nonspecific singular; the other = specific singular/plural/non-count (last or remaining); other = nonspecific + plural/non-count noun; others = nonspecific plural pronoun; the others = specific remaining plural pronoun.",
+      "mnemonic": "'the' = specific/remaining; '-s' (others/the others) = pronoun only, NEVER before a noun!",
+      "tag": "Cliffs pp. 52–53"
+    },
+    {
+      "id": "fc-ex0405-06",
+      "front": "Why is 'the others ones' or 'others countries' always wrong (p. 53)?",
+      "back": "Cliffs TOEFL rule: 'The word other can NEVER be plural if it is followed by a noun' (or 'ones'). Write 'other countries' and 'the other ones'.",
+      "mnemonic": "No '-s' on 'other' when a noun or 'ones' follows!",
+      "tag": "Cliffs p. 53"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-04-05-q1",
+      "question": "Supply the correct article(s): \"Jason's father bought him ____ bicycle that he had wanted for his birthday.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): the. The relative clause 'that he had wanted for his birthday' specifies a particular bicycle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q2",
+      "question": "Supply the correct article(s): \"____ Statue of Liberty was a gift of friendship from ____ France to ____ United States.\"",
+      "options": [
+        "The, no article, the",
+        "The, the, the",
+        "A, no article, the",
+        "The, no article, no article"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): The, ∅, the. Use 'The' for the specific monument (Statue of Liberty), no article for single-word country 'France', and 'the' for multi-word country 'United States'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q3",
+      "question": "Supply the correct article(s): \"Rita is studying ____ English and ____ math this semester.\"",
+      "options": [
+        "the, the",
+        "no article, no article",
+        "an, a",
+        "no article, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): ∅, ∅. General areas of subject matter (English, math) do not take articles (p. 50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q4",
+      "question": "Supply the correct article(s): \"____ judge asked ____ witness to tell ____ truth.\"",
+      "options": [
+        "A, a, the",
+        "The, the, a",
+        "The, the, the",
+        "No article, the, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): The, the, the. Both 'judge' and 'witness' are specific participants in context, and 'tell the truth' is a fixed definite expression.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q5",
+      "question": "Supply the correct article(s): \"Please give me ____ cup of ____ coffee with ____ cream and ____ sugar.\"",
+      "options": [
+        "the, a, no article, no article",
+        "a, the, the, the",
+        "a, no article, a, a",
+        "a, no article, no article, no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): a, ∅, ∅, ∅. 'Cup' is a singular count noun ('a cup'), while 'coffee', 'cream', and 'sugar' are non-count nouns used in a general sense (no article).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q6",
+      "question": "Supply the correct article(s): \"____ big books on ____ table are for my history class.\"",
+      "options": [
+        "The, the",
+        "No article, the",
+        "The, a",
+        "No article, no article"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): The, the. 'Big books' is made specific by 'on the table', and both speaker and listener know which table is meant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q7",
+      "question": "Supply the correct article(s): \"No one in ____ Spanish class knew ____ correct answer to ____ Mrs. Perez's question.\"",
+      "options": [
+        "no article, a, the",
+        "the (or no article), the, no article",
+        "the, a, no article",
+        "a, the, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): the or ∅, the, ∅. 'Spanish class' takes 'the' or no article; 'correct answer' is specific ('the'); and possessive proper nouns ('Mrs. Perez's') take no article.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q8",
+      "question": "Supply the correct article(s): \"My ____ car is four years old, and it still runs well.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): ∅. A possessive determiner ('My') already precedes 'car', so no article can be used.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q9",
+      "question": "Supply the correct article(s): \"When you go to ____ store, please buy ____ bottle of ____ chocolate milk and ____ dozen oranges.\"",
+      "options": [
+        "the, a, no article, a",
+        "a, the, no article, a",
+        "the, a, the, no article",
+        "the, no article, no article, a"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): the, a, ∅, a. 'the store' (known store), 'a bottle' (singular count container), 'chocolate milk' (non-count in general = ∅), and 'a dozen' (singular unit).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q10",
+      "question": "Supply the correct article(s): \"There are only ____ few seats left for ____ tonight's musical at ____ university.\"",
+      "options": [
+        "the, no article, a",
+        "a, no article, the",
+        "a, the, the",
+        "no article, no article, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): a, ∅, the. 'a few seats' (idiomatic positive quantity), 'tonight's musical' (possessive = no article), and 'at the university' (known university).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q11",
+      "question": "Supply the correct article(s): \"John and Marcy went to ____ school yesterday and then studied in ____ library before returning home.\"",
+      "options": [
+        "the, the",
+        "no article, a",
+        "no article, the",
+        "a, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): ∅, the. 'school' takes no article when used in its general/institutional sense (p. 49), while 'the library' refers to the specific library there.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q12",
+      "question": "Supply the correct article(s): \"____ Lake Erie is one of ____ five Great Lakes in ____ North America.\"",
+      "options": [
+        "The, the, no article",
+        "No article, the, the",
+        "The, no article, no article",
+        "no article, the, no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): ∅, the, ∅. Singular lakes (Lake Erie) and continents (North America) take no article; plural lakes (the five Great Lakes) take 'the' (pp. 49–50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q13",
+      "question": "Supply the correct article(s): \"On our trip to ____ Spain, we crossed ____ Atlantic Ocean.\"",
+      "options": [
+        "no article, the",
+        "the, the",
+        "no article, no article",
+        "the, no article"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): ∅, the. Single-word countries (Spain) take no article; oceans (the Atlantic Ocean) take 'the' (pp. 49–50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q14",
+      "question": "Supply the correct article(s): \"____ Mount Rushmore is the site of ____ magnificent tribute to ____ four great American presidents.\"",
+      "options": [
+        "The, a, no article",
+        "no article, a (or the), no article",
+        "No article, a, the",
+        "The, the, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): ∅, a or the, ∅. Mounts (Mount Rushmore) take no article (p. 49); 'tribute' takes 'a' or 'the'; and 'four great American presidents' needs no article.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q15",
+      "question": "Supply the correct article(s): \"What did you eat for ____ breakfast this morning?\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): ∅. Words like breakfast, lunch, and dinner do not take an article unless restricted (p. 49).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q16",
+      "question": "Supply the correct article(s): \"Louie played ____ basketball and ____ baseball at ____ Boys' Club this year.\"",
+      "options": [
+        "the, the, the",
+        "no article, no article, no article",
+        "no article, no article, the",
+        "a, a, the"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): ∅, ∅, the. Sports (basketball, baseball) take no article (p. 50), while 'the Boys' Club' is a specific organization.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q17",
+      "question": "Supply the correct article(s): \"Rita plays ____ violin and her sister plays ____ guitar.\"",
+      "options": [
+        "the (or no article), the (or no article)",
+        "a, a",
+        "the, a",
+        "a, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): the or ∅, the or ∅. Musical instruments after 'play' take 'the' (traditional formal usage) or no article.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q18",
+      "question": "Supply the correct article(s): \"While we were in ____ Alaska, we saw ____ Eskimo village.\"",
+      "options": [
+        "the, an",
+        "no article, an",
+        "no article, a",
+        "the, the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): ∅, an. States (Alaska) take no article (p. 50), and 'Eskimo' starts with a vowel sound, requiring 'an'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q19",
+      "question": "Supply the correct article(s): \"Phil can't go to ____ movies tonight because he has to write ____ essay.\"",
+      "options": [
+        "no article, an",
+        "the, a",
+        "the, an",
+        "the, no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): the, an. 'go to the movies' uses 'the', and 'essay' begins with a vowel sound ('an essay').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q20",
+      "question": "Supply the correct article(s): \"David attended ____ Princeton University.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): ∅. University names beginning with a proper noun (Princeton University) do not take 'the' (p. 50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q21",
+      "question": "Supply the correct article(s): \"Harry has been admitted to ____ School of Medicine at ____ midwestern university.\"",
+      "options": [
+        "the, a",
+        "no article, a",
+        "the, an",
+        "no article, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): the, a. Names starting with 'School of ...' take 'the' (p. 50), whereas 'midwestern university' is an unspecified singular count noun starting with a consonant sound ('a').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 51)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q22",
+      "question": "Supply the correct article(s): \"Mel's grandmother is in ____ hospital, so we went to visit her ____ last night.\"",
+      "options": [
+        "no article, no article",
+        "the, no article",
+        "the, the",
+        "a, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): the, ∅. In American English (Cliffs TOEFL), 'in the hospital' uses 'the', and 'last night' takes no article.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q23",
+      "question": "Supply the correct article(s): \"____ political science class is taking ____ trip to ____ United Arab Emirates in ____ spring.\"",
+      "options": [
+        "No article, a, the, the",
+        "The, a, no article, the",
+        "The (or A), a, the, the",
+        "The, the, the, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): The or A, a, the, the. 'The/A political science class', 'taking a trip', 'the United Arab Emirates' (multi-word country, p. 50), and 'in the spring'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q24",
+      "question": "Supply the correct article(s): \"____ Queen Elizabeth II is ____ monarch of ____ Great Britain.\"",
+      "options": [
+        "The, the, no article",
+        "No article, a, the",
+        "No article, the, the",
+        "no article, the, no article"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): ∅, the, ∅. Titles with proper names (Queen Elizabeth II) take no article; 'the monarch' is unique; and Cliffs TOEFL (p. 50) explicitly lists 'Great Britain' as an exception taking no article.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q25",
+      "question": "Supply the correct article(s): \"____ Declaration of Independence was drawn up in 1776.\"",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "No article"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): The. Historical documents (like the Constitution, the Magna Carta, the Declaration of Independence) take 'the' (p. 50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q26",
+      "question": "Supply the correct article(s): \"Scientists sent ____ expedition to ____ Mars during ____ 1990s.\"",
+      "options": [
+        "a, no article, the",
+        "an, no article, the",
+        "an, the, the",
+        "an, no article, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): an, ∅, the. 'expedition' starts with a vowel sound ('an'); planets like 'Mars' take no article (p. 49); and decades ('the 1990s') take 'the'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q27",
+      "question": "Supply the correct article(s): \"Last night there was ____ bird singing outside my house.\"",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "no article"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): a. 'bird' is a singular count noun introduced for the first time (nonspecific), starting with a consonant sound.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q28",
+      "question": "Supply the correct article(s): \"____ chair that you are sitting in is broken.\"",
+      "options": [
+        "A",
+        "An",
+        "No article",
+        "The"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): The. The clause 'that you are sitting in' identifies a specific chair.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q29",
+      "question": "Supply the correct article(s): \"____ Civil War was fought in ____ United States between 1861 and 1865.\"",
+      "options": [
+        "The, the",
+        "No article, the",
+        "The, no article",
+        "A, the"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): The, the. Wars (except world wars) take 'the' (the Civil War), and 'the United States' takes 'the' (p. 50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q30",
+      "question": "Supply the correct article(s): \"____ Florida State University is smaller than ____ University of Florida.\"",
+      "options": [
+        "The, the",
+        "no article, the",
+        "No article, no article",
+        "The, no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): ∅, the. 'Florida State University' starts with a proper noun (no article), whereas 'the University of Florida' starts with 'University' (uses 'the', p. 50).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 4: Articles (p. 52)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q31",
+      "question": "Fill in the blank with the appropriate form of 'other': \"This pen isn't working. Please give me ____. (singular)\"",
+      "options": [
+        "another / the other (or another one / the other one)",
+        "other",
+        "others",
+        "the others"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): another or the other or another one or the other one. Because the noun is omitted and singular is specified, use 'another (one)' (nonspecific) or 'the other (one)' (specific) — never plural 'others' or bare 'other'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q32",
+      "question": "Fill in the blank with the appropriate form of 'other': \"If you're still thirsty, I'll make ____ pot of coffee.\"",
+      "options": [
+        "other",
+        "another",
+        "others",
+        "the others"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): another. 'pot of coffee' is a singular count noun meaning 'one more' (nonspecific), so 'another' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q33",
+      "question": "Fill in the blank with the appropriate form of 'other': \"This dictionary has a page missing. Please give me ____. (the last one)\"",
+      "options": [
+        "another",
+        "other",
+        "the other",
+        "the others"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): the other. 'The last one' indicates a specific singular remaining dictionary, so 'the other' is used as a pronoun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q34",
+      "question": "Fill in the blank with the appropriate form of 'other': \"He does not need those books. He needs ____. (all the remaining)\"",
+      "options": [
+        "others",
+        "the other",
+        "another",
+        "the others"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): the others. 'All the remaining' plural items (with the noun 'books' omitted) requires the specific plural pronoun 'the others' (p. 53).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q35",
+      "question": "Fill in the blanks with the appropriate forms of 'other': \"There are thirty people in the room. Twenty are from Latin America and ____ are from ____ countries.\"",
+      "options": [
+        "the others, other",
+        "others, other",
+        "the others, others",
+        "the other, other"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): the others, other. The remaining 10 of the 30 people are specific ('the others', pronoun), and 'other' precedes the plural noun 'countries' (never 'others countries').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q36",
+      "question": "Fill in the blanks with the appropriate forms of 'other': \"Six people were in the store. Two were buying meat. ____ was looking at magazines. ____ was eating a candy bar. ____ were walking around looking for more food. (notice the verbs)\"",
+      "options": [
+        "The other, Another, The others",
+        "Another, Another, The others",
+        "Another, The others, Others",
+        "Other, Another, The others"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): Another, Another, The others. Out of 6 people, 2 were buying meat; then 1 ('Another' + singular 'was'), then 1 more ('Another' + singular 'was'), leaving the final 2 ('The others' + plural 'were').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 5: Other (p. 53)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q37",
+      "question": "Fill in the blank with the appropriate form of 'other': \"This glass of milk is sour. ____ glass of milk is sour too.\"",
+      "options": [
+        "Other",
+        "Others",
+        "The other",
+        "The others"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): The other. 'glass of milk' is a singular count noun (specific remaining glass), so 'The other' is correct (while 'other', 'others', and 'the others' cannot precede a singular count noun).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 5: Other (p. 54)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q38",
+      "question": "Fill in the blanks with the appropriate forms of 'other': \"The army was practicing its drills. One group was doing artillery practice. ____ was marching; ____ was at attention; and ____ was practicing combat tactics.\"",
+      "options": [
+        "Other, other, the other",
+        "The others, another, the other",
+        "Another, others, the others",
+        "Another, another, another (or the other)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): Another, another, another or the other. Each verb is singular ('was'), referring to singular groups ('Another'), with the final group being 'another' or 'the other' if it is the last group.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 5: Other (p. 54)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q39",
+      "question": "Fill in the blanks with the appropriate forms of 'other': \"There are seven students from Japan. ____ are from Iran, and ____ are from ____ places.\"",
+      "options": [
+        "Others, the others, other",
+        "Other, the others, other",
+        "Others, others, others",
+        "The others, others, other"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): Others, the others, other. 'Others' (nonspecific plural pronoun) = some more students; 'the others' (specific plural pronoun) = the remaining students; 'other' precedes the plural noun 'places'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 5: Other (p. 54)"
+    },
+    {
+      "id": "english-cliffs-ex-04-05-q40",
+      "question": "Fill in the blank with the appropriate form of 'other': \"We looked at four cars today. The first two were far too expensive, but ____ ones were reasonably priced.\"",
+      "options": [
+        "the others",
+        "the other",
+        "others",
+        "another"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): the other. Because 'ones' follows the blank, 'other' cannot take an -s ('the other ones', p. 53).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 5: Other (p. 54)"
+    }
+  ],
+  "written": []
+}

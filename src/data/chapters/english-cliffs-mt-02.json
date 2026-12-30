@@ -1,0 +1,826 @@
+{
+  "id": "english-cliffs-mt-02",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Mini-Test 2: Grammar Items 15–20 (pp. 160–165)",
+  "subtitle": "50 TOEFL Section II Part B Error-Detection Questions Covering Conditionals, Modals, Comparisons, Adjectives/Adverbs, Nouns as Adjectives & Cause Connectors (Book pp. 160–166)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Mini-Test 2: Grammar Items 15 through 20 (pp. 160–166; Official Answer Key pp. 247–249)",
+  "summaryPoints": [
+    "Conditionals, Wishes & 'As If' (Item 15): Never use 'would' immediately after 'if' or 'was' after 'wish'/'as if' in unreal conditions; pair past unreal 'had + V3' with 'would have + V3', and remember 'would rather that + S2 + past tense' for present contrary-to-fact preferences.",
+    "Modals, 'Used To', & Verb Complements (Items 16–17): Use simple verb form after 'had better', 'would rather', 'have to', 'used to' (past habit), and 'ought to' (keep 'to'); use V-ing after 'be/get used to', infinitives after 'hope'/'would like + obj', 'must have + V3' for past logical conclusions, and 'should have + V3' for unfulfilled past obligations.",
+    "Adjectives vs. Adverbs, Stative Verbs & Nouns as Adjectives (Items 18–19): Nouns functioning as adjectives must be singular (ghost stories, brick patio, five-speed bicycle, ninety-day warranty, language classes; exception: sports car). Linking verbs (feel, taste, look) take adjectives (bad, good), while action verbs and adjectives take adverbs (uncontrollably, densely packed).",
+    "Comparisons, Enough & Cause/Effect Connectors (Item 20): Use 'hot enough' (adj + enough) vs. 'enough supplies' (enough + noun); pair 'so + adj + a + singular noun' or 'such + (a) + adj + noun' with 'that'; use 'because + clause' vs. 'because of + noun phrase'; use 'different from', double comparatives ('the bolder..., the louder...'), superlative for 3+, and never double-mark comparatives ('more sadder') or 'inferior'."
+  ],
+  "quickFormulasOrRules": [
+    "Unreal Past / Wish: If + S + had + V3, S + would have + V3 (NEVER 'if + would') | wish / as if + S + were / had + V3",
+    "Modal & 'Used To' Patterns: had better / would rather / used to + [V1]  ||  be / get used to + [V-ing]  ||  must have + V3 (deduction) vs. should have + V3 (unfulfilled duty)",
+    "Noun-Adjectives & Statives: [singular noun]-adj + noun (five-speed, ninety-day, ghost, brick, language)  ||  feel / taste + adj (not -ly)  ||  adv + adj (densely packed)",
+    "Comparatives & Connectors: [adj] + enough  vs.  enough + [noun]  ||  so + adj + a + sing. noun + that  vs.  such + (a) + adj + noun + that  ||  because + S + V  vs.  because of + NP  ||  different from"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-mt02-01",
+      "front": "What is the rule for 'used to' vs. 'be/get used to'?",
+      "back": "'used to + [simple verb]' expresses a past habit ('used to live'); 'be/get used to + [verb + ing]' means accustomed to ('is used to flying', 'get used to sleeping', 'is used to speaking').",
+      "mnemonic": "No 'be/get' -> V1 (used to live); WITH 'be/get' -> V-ing (is used to flying).",
+      "tag": "Mini-Test 2 • Q15, Q17, Q30, Q41"
+    },
+    {
+      "id": "fc-cl-mt02-02",
+      "front": "When do you use 'must have + V3' vs. 'should have + V3'?",
+      "back": "'must have + V3' expresses a logical conclusion about the past ('did so well... must have rehearsed' = probably rehearsed); 'should have + V3' expresses an unfulfilled past obligation ('should have called... but arrived too late').",
+      "mnemonic": "Must have = logical deduction; Should have = duty NOT done.",
+      "tag": "Mini-Test 2 • Q14, Q21"
+    },
+    {
+      "id": "fc-cl-mt02-03",
+      "front": "How do you avoid 'if + would' and 'wish + was' errors in conditionals?",
+      "back": "NEVER put 'would' immediately after 'if' (use 'had studied' / 'occurred'); NEVER use 'was' after 'wish' (use 'were'). With 'as if' for past unreal ideas, use 'had' ('talked as if she had already been elected').",
+      "mnemonic": "If hates 'would'; Wish hates 'was'.",
+      "tag": "Mini-Test 2 • Q3, Q11, Q13, Q22, Q33, Q40"
+    },
+    {
+      "id": "fc-cl-mt02-04",
+      "front": "What form do nouns take when functioning as adjectives before another noun?",
+      "back": "Always SINGULAR: 'ghost stories', 'five-speed bicycle', 'brick patio', 'ninety-day warranty', 'language classes' (exception: 'sports car').",
+      "mnemonic": "Noun acting as adjective drops its -s (except 'sports car').",
+      "tag": "Mini-Test 2 • Q1, Q5, Q7, Q19, Q29, Q47"
+    },
+    {
+      "id": "fc-cl-mt02-05",
+      "front": "How do 'enough', 'so', and 'such' position themselves around adjectives and nouns?",
+      "back": "Adjective + enough ('hot enough') vs. enough + noun ('enough supplies'). Use 'such + (a) + adj + noun' ('such an enjoyable vacation', 'such interesting plans') or 'so + adj + a + singular count noun' ('so good a game').",
+      "mnemonic": "Adj before enough, noun after; SUCH owns the noun (such a good game).",
+      "tag": "Mini-Test 2 • Q6, Q8, Q9, Q10, Q27, Q45"
+    },
+    {
+      "id": "fc-cl-mt02-06",
+      "front": "What modifiers follow stative linking verbs like 'feel' and 'taste' vs. action verbs or adjectives?",
+      "back": "Stative/linking verbs take ADJECTIVES ('felt bad', 'tasted so good'); action verbs ('sob uncontrollably') and adjectives ('densely packed') take ADVERBS.",
+      "mnemonic": "Linking verb = Adjective; Action verb / Adjective = Adverb (-ly).",
+      "tag": "Mini-Test 2 • Q23, Q31, Q34, Q43, Q50"
+    },
+    {
+      "id": "fc-cl-mt02-07",
+      "front": "What are the key comparison traps in Mini-Test 2?",
+      "back": "1) Multiple number comparative: 'twice as old as' (NOT 'twice older than'); 2) 'as many + noun + as' (NOT 'than'); 3) Double comparative: 'the bolder..., the louder...'; 4) 'different from' (NOT 'than'); 5) Never 'more sadder' or 'the more inferior' ('inferior' is positive-only); 6) Compare like items ('Hal's car' vs. 'Joel's').",
+      "mnemonic": "Twice as...as | Different FROM | Never more + -er or more inferior.",
+      "tag": "Mini-Test 2 • Q18, Q19, Q35, Q36, Q37, Q39, Q44, Q48, Q49"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-mt-02-q1",
+      "question": "Children enjoy (A) [telling and listening] to (B) [ghosts stories], (C) [especially] (D) [on Halloween night].",
+      "options": [
+        "(A) telling and listening",
+        "(B) ghosts stories",
+        "(C) especially",
+        "(D) on Halloween night"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be ghost. Ghost is an adjective in this sentence modifying the noun stories and thus cannot be in the plural form.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q2",
+      "question": "At the rate the clerks were (A) [processing] the applications, Harry figured that it (B) [will take] four hours for (C) [his] (D) [to be reviewed].",
+      "options": [
+        "(A) processing",
+        "(B) will take",
+        "(C) his",
+        "(D) to be reviewed"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be would take. The correct sequence of tenses is were . . . would take.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q3",
+      "question": "No one would have (A) [attended] the lecture if you (B) [told] (C) [the truth about] the (D) [guest speaker].",
+      "options": [
+        "(A) attended",
+        "(B) told",
+        "(C) the truth about",
+        "(D) guest speaker"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be had told. This is a past unreal condition. Would have attended . . . had told.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q4",
+      "question": "We had better (A) [to review] this chapter (B) [carefully] because we will have (C) [some] questions (D) [on it on our] test tomorrow.",
+      "options": [
+        "(A) to review",
+        "(B) carefully",
+        "(C) some",
+        "(D) on it on our"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be review. Had better + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q5",
+      "question": "(A) [The] little boy's mother bought (B) [him] a (C) [five-speeds] racing bicycle (D) [for his] birthday.",
+      "options": [
+        "(A) The",
+        "(B) him",
+        "(C) five-speeds",
+        "(D) for his"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be five-speed. Five-speed is an adjective modifying the noun bicycle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q6",
+      "question": "(A) [Despite] the time of the year, (B) [yesterday's] temperature was (C) [enough hot] (D) [to turn on] the air conditioning.",
+      "options": [
+        "(A) Despite",
+        "(B) yesterday's",
+        "(C) enough hot",
+        "(D) to turn on"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be hot enough. Adjective + enough.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q7",
+      "question": "(A) [The Andersons] (B) [just had] an enclosed (C) [bricks patio] built (D) [after fighting off] the insects for two months.",
+      "options": [
+        "(A) The Andersons",
+        "(B) just had",
+        "(C) bricks patio",
+        "(D) after fighting off"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be brick. Brick is an adjective in this sentence modifying the noun patio.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q8",
+      "question": "Danny spent (A) [such enjoyable] vacation in Europe this summer (B) [that he] plans (C) [to return] as soon as he (D) [saves enough money].",
+      "options": [
+        "(A) such enjoyable",
+        "(B) that he",
+        "(C) to return",
+        "(D) saves enough money"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be such an enjoyable. Such + (a) + adjective + singular count noun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q9",
+      "question": "(A) [Although] the quantity (B) [was] small, we had (C) [supplies enough] to finish (D) [the] experiment.",
+      "options": [
+        "(A) Although",
+        "(B) was",
+        "(C) supplies enough",
+        "(D) the"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be enough supplies. Enough + noun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q10",
+      "question": "Kurt had (A) [so interesting] and creative (B) [plans] that everyone (C) [wanted] to work (D) [on] his committee.",
+      "options": [
+        "(A) so interesting",
+        "(B) plans",
+        "(C) wanted",
+        "(D) on"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be such. Such + adjective + noun (noun = plans).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q11",
+      "question": "If Rudy (A) [would have studied] German (B) [in college], he would not have found (C) [the scientific] terminology (D) [so difficult to understand].",
+      "options": [
+        "(A) would have studied",
+        "(B) in college",
+        "(C) the scientific",
+        "(D) so difficult to understand"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be had studied. NEVER use would immediately after if.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q12",
+      "question": "I have to (A) [depositing] this money in (B) [my checking] account or else the check I (C) [just wrote] (D) [will bounce].",
+      "options": [
+        "(A) depositing",
+        "(B) my checking",
+        "(C) just wrote",
+        "(D) will bounce"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be deposit. Have to + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q13",
+      "question": "We wish today (A) [was] sunny (B) [so that] we (C) [could spend] the day (D) [in the country] communing with nature.",
+      "options": [
+        "(A) was",
+        "(B) so that",
+        "(C) could spend",
+        "(D) in the country"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be were. NEVER use was after the verb wish.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q14",
+      "question": "Paul did (A) [so] well in his speech today (B) [that] he (C) [should have rehearsed] it many times (D) [this past week].",
+      "options": [
+        "(A) so",
+        "(B) that",
+        "(C) should have rehearsed",
+        "(D) this past week"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be must have rehearsed. This is a logical conclusion in the past (meaning \"probably rehearsed\").",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q15",
+      "question": "Bess is used (A) [to fly] after (B) [having crossed] the continent (C) [many times] during the (D) [past decade].",
+      "options": [
+        "(A) to fly",
+        "(B) having crossed",
+        "(C) many times",
+        "(D) past decade"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be to flying. Be used to + [verb + ing].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q16",
+      "question": "Our Spanish professor would like (A) [us] (B) [spending] more time (C) [in the] laboratory (D) [practicing] our pronunciation.",
+      "options": [
+        "(A) us",
+        "(B) spending",
+        "(C) in the",
+        "(D) practicing"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be to spend. Would like + (complement) + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q17",
+      "question": "Sam used to (A) [living] in Oklahoma, (B) [but] his company (C) [had him transferred] to (D) [a better position] in Georgia.",
+      "options": [
+        "(A) living",
+        "(B) but",
+        "(C) had him transferred",
+        "(D) a better position"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be live. Used to + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q18",
+      "question": "The bolder (A) [the matador's] display (B) [in the arena] became, (C) [louder] the audience expressed (D) [its] approval of his presentation.",
+      "options": [
+        "(A) the matador's",
+        "(B) in the arena",
+        "(C) louder",
+        "(D) its"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be the louder. This is a double comparative (\"the bolder the . . . display, the louder . . . its approval\").",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q19",
+      "question": "Hal's new (A) [sports] car (B) [costs] (C) [much more] than his (D) [friend Joel].",
+      "options": [
+        "(A) sports",
+        "(B) costs",
+        "(C) much more",
+        "(D) friend Joel"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be his friend Joel's. The original sentence makes an illogical comparison (comparing the car with Joel). What should be compared are Hal's sports car with Joel's sports car. NOTE: Sports car is an exception to the rule calling for a singular adjective before a noun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q20",
+      "question": "Max would rather (A) [to be fishing] (B) [from this boat] in the lake (C) [than] sitting (D) [at his desk] in the office.",
+      "options": [
+        "(A) to be fishing",
+        "(B) from this boat",
+        "(C) than",
+        "(D) at his desk"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be be fishing. Would rather + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q21",
+      "question": "Sally (A) [must have called] her sister last night, but she (B) [arrived] home (C) [too late] to call (D) [her].",
+      "options": [
+        "(A) must have called",
+        "(B) arrived",
+        "(C) too late",
+        "(D) her"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be should have called. This is an unfulfilled past obligation (meaning \"she did not call\").",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q22",
+      "question": "If a crisis (A) [would occur], (B) [those unfamiliar] with (C) [the] procedures would not know (D) [how to handle] the situation.",
+      "options": [
+        "(A) would occur",
+        "(B) those unfamiliar",
+        "(C) the",
+        "(D) how to handle"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be occurred. NEVER use would immediately after if.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q23",
+      "question": "(A) [Standing among] so many strangers, (B) [the frightened] child began (C) [to sob] (D) [uncontrollable].",
+      "options": [
+        "(A) Standing among",
+        "(B) the frightened",
+        "(C) to sob",
+        "(D) uncontrollable"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be uncontrollably. An adverb must modify the verb sob, not an adjective. (How did the child sob?)",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q24",
+      "question": "The teacher (A) [tried to make] the classes enjoyable experiences for the students (B) [so] they (C) [would take a greater] interest (D) [in the] subject.",
+      "options": [
+        "(A) tried to make",
+        "(B) so",
+        "(C) would take a greater",
+        "(D) in the"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be so that. Use so that + result clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q25",
+      "question": "Whenever students asked (A) [for help] or guidance, the counselor (B) [would advise] (C) [them or refer them] to someone who (D) [will].",
+      "options": [
+        "(A) for help",
+        "(B) would advise",
+        "(C) them or refer them",
+        "(D) will"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be would. The sequence of tenses should be would advise . . . would.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q26",
+      "question": "Anybody (A) [who plans] (B) [to attend] the meeting (C) [ought send] a short note (D) [to the] chairperson.",
+      "options": [
+        "(A) who plans",
+        "(B) to attend",
+        "(C) ought send",
+        "(D) to the"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be ought to send. Ought to + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q27",
+      "question": "The teachers and the administrators are having (A) [such difficult] time (B) [agreeing] on a contract for (C) [the forthcoming year] that the teachers (D) [may go on strike].",
+      "options": [
+        "(A) such difficult",
+        "(B) agreeing",
+        "(C) the forthcoming year",
+        "(D) may go on strike"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be such a difficult time. Such + (a) + adjective + singular count noun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q28",
+      "question": "Mary (A) [usually arrives] (B) [at the office] at nine o'clock, but (C) [because] the storm, she was two hours (D) [late].",
+      "options": [
+        "(A) usually arrives",
+        "(B) at the office",
+        "(C) because",
+        "(D) late"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be because of. Because of + noun (phrase).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q29",
+      "question": "Our new television (A) [came] with a (B) [ninety-days warranty] (C) [on all] electrical (D) [components].",
+      "options": [
+        "(A) came",
+        "(B) ninety-days warranty",
+        "(C) on all",
+        "(D) components"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be ninety-day warranty. Ninety-day is functioning as an adjective of the noun warranty.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q30",
+      "question": "It is (A) [difficult] to get used (B) [to sleep] in a tent after (C) [having] a soft, comfortable bed (D) [to lie on].",
+      "options": [
+        "(A) difficult",
+        "(B) to sleep",
+        "(C) having",
+        "(D) to lie on"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be to sleeping. Get used to + [verb + ing].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q31",
+      "question": "The director felt (A) [badly] about (B) [not giving] Mary the position (C) [that] she (D) [had sought] with his company.",
+      "options": [
+        "(A) badly",
+        "(B) not giving",
+        "(C) that",
+        "(D) had sought"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be bad. Feel is a stative (linking) verb and is modified by an adjective, not an adverb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q32",
+      "question": "Tom and Mark hope (A) [go] skiing (B) [in the mountains] this weekend (C) [if the weather] (D) [permits].",
+      "options": [
+        "(A) go",
+        "(B) in the mountains",
+        "(C) if the weather",
+        "(D) permits"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be to go. Hope + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q33",
+      "question": "(A) [The] political candidate talked as if she (B) [has] already (C) [been elected] (D) [to the] presidency.",
+      "options": [
+        "(A) The",
+        "(B) has",
+        "(C) been elected",
+        "(D) to the"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be had. As if indicates an unreal (contrary-to-fact) idea. Use the same rule as for a past unreal condition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q34",
+      "question": "The salad tasted (A) [so well] that my brother (B) [returned] to the (C) [salad bar] for (D) [another helping].",
+      "options": [
+        "(A) so well",
+        "(B) returned",
+        "(C) salad bar",
+        "(D) another helping"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be so good. Taste is a stative (linking) verb and is modified by an adjective, not an adverb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q35",
+      "question": "(A) [Even though] she (B) [looks] very young, she is twice (C) [older than] my (D) [twenty-year-old] sister.",
+      "options": [
+        "(A) Even though",
+        "(B) looks",
+        "(C) older than",
+        "(D) twenty-year-old"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be as old as. This is a multiple number comparative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q36",
+      "question": "(A) [Despite] his (B) [smiling] face, the (C) [second-place contestant] is (D) [more sadder than] the winner.",
+      "options": [
+        "(A) Despite",
+        "(B) smiling",
+        "(C) second-place contestant",
+        "(D) more sadder than"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be sadder than. It is not correct to use more + adjective + er at the same time.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q37",
+      "question": "I do not believe that I (A) [have ever seen] as many expensive cars (B) [than] (C) [were] in (D) [that shopping center].",
+      "options": [
+        "(A) have ever seen",
+        "(B) than",
+        "(C) were",
+        "(D) that shopping center"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be as. As many + adjective + noun + as.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q38",
+      "question": "(A) [The] members of the orchestra (B) [had to arrived] an hour (C) [prior to the performance] (D) [for a short] rehearsal.",
+      "options": [
+        "(A) The",
+        "(B) had to arrived",
+        "(C) prior to the performance",
+        "(D) for a short"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be had to arrive. Have to + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q39",
+      "question": "We thought our cameras were (A) [the same], but (B) [his is] different (C) [than] the one that I (D) [bought].",
+      "options": [
+        "(A) the same",
+        "(B) his is",
+        "(C) than",
+        "(D) bought"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be from. The correct idiom is different from.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q40",
+      "question": "If Monique had not attended (A) [the] conference, she (B) [never would meet] her old friend Dan, (C) [whom] she (D) [had not seen] in years.",
+      "options": [
+        "(A) the",
+        "(B) never would meet",
+        "(C) whom",
+        "(D) had not seen"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be never would have met or would never have met. This is a past unreal condition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q41",
+      "question": "(A) [Having lived] here (B) [for] seven years, my friend is used to (C) [speak] English with (D) [all her] classmates.",
+      "options": [
+        "(A) Having lived",
+        "(B) for",
+        "(C) speak",
+        "(D) all her"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be speaking. Be used to + [verb + ing].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q42",
+      "question": "No one in our office (A) [wants] to drive to work any more (B) [because of] there (C) [are] always traffic jams (D) [at rush hour].",
+      "options": [
+        "(A) wants",
+        "(B) because of",
+        "(C) are",
+        "(D) at rush hour"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be because. Because + sentence.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q43",
+      "question": "That novel is (A) [definitely] a (B) [dense-packed] narrative, but (C) [one which requires] a vast knowledge of cultural background or (D) [an] excellent encyclopedia.",
+      "options": [
+        "(A) definitely",
+        "(B) dense-packed",
+        "(C) one which requires",
+        "(D) an"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be densely packed. Use an adverb (densely) to modify an adjective (packed). (How is it packed?)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q44",
+      "question": "Louise is (A) [the more] capable (B) [of the] three girls (C) [who have] tried out for the part (D) [in the play].",
+      "options": [
+        "(A) the more",
+        "(B) of the",
+        "(C) who have",
+        "(D) in the play"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be the most. Use the superlative with more than two.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q45",
+      "question": "They (A) [played] (B) [so good game] of tennis last night (C) [that] they surprised (D) [their] audience.",
+      "options": [
+        "(A) played",
+        "(B) so good game",
+        "(C) that",
+        "(D) their"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be so good a game or such a good game. Cause/effect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q46",
+      "question": "I would rather (A) [that] they (B) [do not travel] during (C) [the bad] weather, but they insist that (D) [they must return] home today.",
+      "options": [
+        "(A) that",
+        "(B) do not travel",
+        "(C) the bad",
+        "(D) they must return"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be did not. Subject1 + would rather that + subject2 + [verb in past tense]. The sentence is contrary to fact. They are traveling during the bad weather.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q47",
+      "question": "(A) [Among us] students are (B) [many foreigners] (C) [who] attend (D) [languages] classes at the south campus.",
+      "options": [
+        "(A) Among us",
+        "(B) many foreigners",
+        "(C) who",
+        "(D) languages"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be language. Language is functioning as an adjective modifying the noun classes and cannot be plural.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q48",
+      "question": "My book is different (A) [than] (B) [yours because mine] has a vocabulary section (C) [at the] bottom of each page, and (D) [yours has one] in the back.",
+      "options": [
+        "(A) than",
+        "(B) yours because mine",
+        "(C) at the",
+        "(D) yours has one"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be from. The correct idiom is different from.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q49",
+      "question": "That product that you (A) [bought] at the lower price is (B) [the more inferior] to the (C) [one] that we sell at a (D) [slightly] higher price.",
+      "options": [
+        "(A) bought",
+        "(B) the more inferior",
+        "(C) one",
+        "(D) slightly"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be inferior. This adjective can be used in only the positive form, not the comparative or superlative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    },
+    {
+      "id": "english-cliffs-mt-02-q50",
+      "question": "After a (A) [carefully] investigation, we (B) [soon discovered] that the house (C) [was] (D) [infested with] termites.",
+      "options": [
+        "(A) carefully",
+        "(B) soon discovered",
+        "(C) was",
+        "(D) infested with"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be careful. This should be an adjective because it is modifying the noun investigation. (What kind of investigation was it?)",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 2 (pp. 160–165)"
+    }
+  ],
+  "written": []
+}

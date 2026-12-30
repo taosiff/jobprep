@@ -1,0 +1,2436 @@
+{
+  "id": "english-cliffs-ex-54-57",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 54–57: Problem Vocabulary, Confusing Words, Prepositions & Verbal Idioms (pp. 267–288)",
+  "subtitle": "Cliffs TOEFL Exercises 54–57: Commonly Misused Words, Confusingly Related Words, Use of Prepositions & Verbal Idioms (157 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Problem Vocabulary and Prepositions: Exercises 54–57 (pp. 267–289) & Official Answer Key (pp. 297–298)",
+  "summaryPoints": [
+    "Commonly Misused Words (Ex 54, pp. 267–268): Distinguish homophones and near-homophones by grammar and meaning — angel/angle, your/you're, cite/sight/site, who's/whose, custom/costume, whether/weather, descent/decent, to/too/two, desert/dessert, their/there/they're, latter/later, than/then, loose/lose, stationery/stationary, passed/past, quit/quiet/quite, peace/piece, principle/principal.",
+    "Confusingly Related Words (Ex 55, pp. 275–276): Master high-frequency TOEFL traps such as affect (verb) vs. effect (noun/verb), device (noun) vs. devise (verb), advice (noun) vs. advise (verb), liquidate vs. liquefy, formerly vs. formally, already vs. all ready, elicit vs. illicit, sensitive vs. sensible, immigrant vs. emigrant, number (count) vs. quantity (non-count), beside (next to) vs. besides (in addition to), persecute vs. prosecute, credible/creditable/credulous, useless vs. helpless, detract vs. distract, and imaginative vs. imaginary.",
+    "Use of Prepositions (Ex 56, pp. 283–284): Prepositional usage depends on time/place precision (at 9:30 / at 520 Volusia Ave. / at night / at a motel vs. in the morning / in July / in Daytona Beach / in a room vs. on the beach / on the corner of) and fixed idiomatic expressions (from time to time, out of town/order, in no time at all, by far, by accident, in place of, for the most part, in hopes of, of course, off and on, all of a sudden, caught in the act).",
+    "Verbal Idioms (Ex 57, pp. 287–289): Two- and three-word phrasal verbs carry idiomatic meanings unrelated to their individual words and must match the sentence's tense and voice — e.g., care for (like), do away with (eliminate), drop out of (quit), break off (end), hold up (rob), draw up (draft), figure out (interpret), come down with (become ill), look after (care for), pass out (distribute / faint), put off (postpone), run into (meet by accident), bring up (raise), turn in (submit), watch out for (be careful of)."
+  ],
+  "quickFormulasOrRules": [
+    "Misused Pairs: stationery = paper ('e' for envelope) | stationary = fixed ('a' for anchored); loose (adj) vs. lose (verb); principle = rule | principal = chief/head; affect (verb) vs. effect (result)",
+    "Confusable Vocab: number + plural count noun vs. quantity + non-count noun; between (2) vs. among (3+); beside (next to) vs. besides (in addition to); all ready (prepared) vs. already (before now)",
+    "Time & Place Prepositions: AT + exact clock time / street number + avenue / night; ON + day/date / corner of two streets / beach; IN + month/year/city / morning/afternoon/evening / enclosure",
+    "High-Yield Idioms: in time (early enough) vs. on time (punctual); in the end (finally) vs. at first (initially); out of order/town; in hopes of + V-ing; run into (person) vs. run across (thing)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex54-57-1",
+      "front": "How do you distinguish 'Stationary' vs. 'Stationery' and 'Principle' vs. 'Principal'?",
+      "back": "'Stationary' (adj) = fixed in one place; 'Stationery' (noun) = writing paper. 'Principle' (noun) = fundamental rule or law; 'Principal' (adj/noun) = main, chief, or school head.",
+      "mnemonic": "stationEry = Envelopes/paper; principLE = ruLE.",
+      "tag": "Ex 54 (pp. 267–268)"
+    },
+    {
+      "id": "fc-ex54-57-2",
+      "front": "What is the difference between 'All ready' vs. 'Already' and 'Beside' vs. 'Besides'?",
+      "back": "'All ready' = completely prepared ('all ready to leave'); 'Already' = prior to the present time. 'Beside' = next to ('beside the plates'); 'Besides' = in addition to ('besides geology').",
+      "mnemonic": "Two words 'all ready' = all prepared; 'Beside' = by the side of.",
+      "tag": "Ex 55 (pp. 269, 275–276)"
+    },
+    {
+      "id": "fc-ex54-57-3",
+      "front": "Compare 'Sensitive', 'Sensible', 'Creditable', 'Credible', and 'Credulous'.",
+      "back": "'Sensitive' = easily hurt/affected; 'Sensible' = showing good judgment. 'Creditable' = worthy of praise; 'Credible' = believable; 'Credulous' = gullible.",
+      "mnemonic": "sensiBLE = reasonaBLE; creditABLE = praise-worthy; credULOUS = gULLible.",
+      "tag": "Ex 55 (pp. 270, 275–276)"
+    },
+    {
+      "id": "fc-ex54-57-4",
+      "front": "Compare 'Imaginary' vs. 'Imaginative', 'Useless' vs. 'Helpless', and 'Detract' vs. 'Distract'.",
+      "back": "'Imaginary' = unreal/fictional; 'Imaginative' = creative. 'Useless' = unserviceable (things, e.g., flashlight); 'Helpless' = unable to act (people). 'Detract from' = lessen value; 'Distract' = break concentration.",
+      "mnemonic": "imaginATIVE = creATIVE; dEtract = lEssen value.",
+      "tag": "Ex 55 (pp. 270–272, 276)"
+    },
+    {
+      "id": "fc-ex54-57-5",
+      "front": "When do you use 'in' vs. 'on' vs. 'at' for addresses, corners, and times of day?",
+      "back": "Use 'at' for exact address ('at 520 Volusia Ave.') and 'at night' / 'at 9:30'; 'on' for a street alone or 'on the corner of' two streets; 'in' for cities ('in Daytona Beach') and 'in the morning/afternoon/evening'.",
+      "mnemonic": "AT = exact point/night; ON = street/corner/surface; IN = city/month/enclosure.",
+      "tag": "Ex 56 (pp. 279–284)"
+    },
+    {
+      "id": "fc-ex54-57-6",
+      "front": "Contrast 'in time' vs. 'on time' and 'by car' vs. 'in/on the car/bus'.",
+      "back": "'In time' = early enough before something happens ('in time to buy popcorn'); 'On time' = punctual for a schedule. Mode of travel without an article uses 'by' ('by car/train'); with an article/determiner use 'in a car' or 'on the bus/plane/train'.",
+      "mnemonic": "BY + bare transport (by car); IN/ON + article + transport.",
+      "tag": "Ex 56 (pp. 279–283)"
+    },
+    {
+      "id": "fc-ex54-57-7",
+      "front": "What are the dual meanings of 'pass out', 'hold up', and 'call on' in Cliffs TOEFL?",
+      "back": "'Pass out' = distribute (hand out) OR faint. 'Hold up' = rob at gunpoint, endure, OR delay/stop traffic. 'Call on' = ask someone to do something OR visit.",
+      "mnemonic": "Pass out = hand out / faint; Hold up = rob / delay; Call on = ask / visit.",
+      "tag": "Ex 57 (pp. 284–289)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-54-57-q1",
+      "question": "Choose the correct word to complete the sentence: \"A beautiful (___) adorned their Christmas tree.\"",
+      "options": [
+        "angle",
+        "angels",
+        "ankle",
+        "angel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'angel' (a spiritual being/ornament). 'Angle' is a geometric corner or viewpoint.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q2",
+      "question": "Choose the correct word to complete the sentence: \"I have (___) notes here, but I cannot find mine.\"",
+      "options": [
+        "you're",
+        "yours",
+        "you",
+        "your"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'your' (possessive adjective modifying 'notes'). 'You're' is the contraction of 'you are'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q3",
+      "question": "Choose the correct word to complete the sentence: \"The rescuers were a welcome (___) for those trapped on the snow-covered mountain.\"",
+      "options": [
+        "sigh",
+        "site",
+        "cite",
+        "sight"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'sight' (something seen). 'Cite' means to quote/reference, and 'site' means a location.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q4",
+      "question": "Choose the correct word to complete the sentence: \"(___) supposed to supply the refreshments for tonight's meeting?\"",
+      "options": [
+        "Who",
+        "Whom",
+        "Whose",
+        "Who's"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'Who's' (contraction of 'Who is' before 'supposed'). 'Whose' is the possessive pronoun/adjective.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q5",
+      "question": "Choose the correct word to complete the sentence: \"It is a (___) in the United States to eat turkey on Thanksgiving.\"",
+      "options": [
+        "consume",
+        "custom",
+        "customs",
+        "costume"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'custom' (a traditional practice). 'Costume' is special clothing worn for an event or play.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q6",
+      "question": "Choose the correct word to complete the sentence: \"(___) we drive or fly depends on the length of our vacation.\"",
+      "options": [
+        "Weather",
+        "Whither",
+        "Wether",
+        "Whether"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'Whether' (conjunction introducing alternatives). 'Weather' refers to atmospheric conditions.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q7",
+      "question": "Choose the correct word to complete the sentence: \"Pasquale is of French (___), but his cousin is English.\"",
+      "options": [
+        "descent",
+        "decent",
+        "descend",
+        "dissent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'descent' (ancestry/origin). 'Decent' means proper or respectable; 'dissent' means disagreement.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q8",
+      "question": "Choose the correct word to complete the sentence: \"Dr. Hipple will not be coming (___) the meeting because he has (___) many papers to grade.\"",
+      "options": [
+        "two, too",
+        "to, two",
+        "to, too",
+        "too, to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'to, too'. Use preposition 'to' for direction ('coming to the meeting') and adverb 'too' meaning excessively ('too many').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q9",
+      "question": "Choose the correct word to complete the sentence: \"Although my mother never eats (___), I prefer something sweet.\"",
+      "options": [
+        "desert",
+        "dessert",
+        "deserts",
+        "assert"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'dessert' (sweet course at the end of a meal). 'Desert' is an arid region or to abandon.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q10",
+      "question": "Choose the correct word to complete the sentence: \"I guess (___) not interested because we have not heard from them.\"",
+      "options": [
+        "theirs",
+        "their",
+        "they're",
+        "there"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'they're' (contraction of 'they are' needed as subject + verb). 'Their' is possessive; 'there' indicates location.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q11",
+      "question": "Choose the correct word to complete the sentence: \"Doris and Marge teach kindergarten; the (___) works in Putnam.\"",
+      "options": [
+        "late",
+        "lately",
+        "latter",
+        "later"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'latter' (the second of two mentioned people, i.e., Marge). 'Later' refers to a subsequent time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q12",
+      "question": "Choose the correct word to complete the sentence: \"Isaac Asimov's science books are more easily understood (___) most scientists'.\"",
+      "options": [
+        "then",
+        "as",
+        "than",
+        "that"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'than' (conjunction used in unequal comparisons after 'more easily'). 'Then' indicates time sequence.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q13",
+      "question": "Choose the correct word to complete the sentence: \"The fender on Sean's bike came (___) and had to be tightened.\"",
+      "options": [
+        "loose",
+        "lose",
+        "loss",
+        "lost"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'loose' (adjective meaning not tight/detached). 'Lose' is a verb meaning to misplace or fail to win.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q14",
+      "question": "Choose the correct word to complete the sentence: \"Nobody had any (___), so we had to use notebook paper to write the letter.\"",
+      "options": [
+        "stationary",
+        "station",
+        "stationed",
+        "stationery"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'stationery' (noun: writing paper and envelopes). 'Stationary' is an adjective meaning fixed/not moving.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q15",
+      "question": "Choose the correct word to complete the sentence: \"The hikers had (___) many hours waiting to be rescued.\"",
+      "options": [
+        "pass",
+        "passed",
+        "passing",
+        "past"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'passed' (past participle of the verb 'pass' after 'had'). 'Past' is a noun, adjective, or preposition, never a verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q16",
+      "question": "Choose the correct word to complete the sentence: \"Lisa had to (___) eating apples after the orthodontist put braces on her teeth.\"",
+      "options": [
+        "quit",
+        "quiet",
+        "quite",
+        "quits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'quit' (verb meaning to stop). 'Quiet' means silent/calm; 'quite' means completely or rather.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q17",
+      "question": "Choose the correct word to complete the sentence: \"After any war, the world desires a lasting (___).\"",
+      "options": [
+        "piece",
+        "peace",
+        "appease",
+        "pace"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'peace' (freedom from war/tranquility). 'Piece' means a portion or fragment.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q18",
+      "question": "Choose the correct word to complete the sentence: \"Albert Einstein expressed his (___) of relativity.\"",
+      "options": [
+        "principle",
+        "principally",
+        "principals",
+        "principal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'principle' (a fundamental scientific rule or law). 'Principal' means main/chief or a school head.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q19",
+      "question": "Choose the correct word to complete the sentence: \"Marcia was (___) tired after the long walk to class.\"",
+      "options": [
+        "quietly",
+        "quiet",
+        "quite",
+        "quit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'quite' (adverb meaning rather/somewhat). 'Quiet' means without noise; 'quit' means stop.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q20",
+      "question": "Choose the correct word to complete the sentence: \"You must remember to (___) your references when you write a paper.\"",
+      "options": [
+        "cite",
+        "sight",
+        "side",
+        "site"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'cite' (verb meaning to quote or acknowledge a source). 'Site' is a location; 'sight' is vision.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 54: Commonly Misused Words (pp. 267–268)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q21",
+      "question": "Choose the word that accurately completes the sentence: \"Betty's insulting remark greatly (___) Kurt, who is a very sensitive person.\"",
+      "options": [
+        "effective",
+        "affected",
+        "effected",
+        "afflicted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'affected' (verb: influenced or produced an emotional change in). 'Effected' means brought about/accomplished.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q22",
+      "question": "Choose the word that accurately completes the sentence: \"Detroit manufacturers hope to develop an easily attachable (___) for the carburetor to improve gas mileage.\"",
+      "options": [
+        "device",
+        "advise",
+        "advice",
+        "devise"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'device' (noun: an invention or mechanism). 'Devise' is a verb meaning to invent or plan.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q23",
+      "question": "Choose the word that accurately completes the sentence: \"While doing the experiment, we asked the lab technician's (___).\"",
+      "options": [
+        "advising",
+        "advise",
+        "advice",
+        "advised"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'advice' (noun needed after possessive 'technician's'). 'Advise' is a verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q24",
+      "question": "Choose the word that accurately completes the sentence: \"After declaring bankruptcy, the company was forced to (___) its assets.\"",
+      "options": [
+        "liquidate",
+        "liquefy",
+        "liquid",
+        "liquor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'liquidate' (eliminate or convert assets into cash to settle debts). 'Liquefy' means to melt into a liquid state.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q25",
+      "question": "Choose the word that accurately completes the sentence: \"Keith's company's headquarters were (___) located in Philadelphia.\"",
+      "options": [
+        "former",
+        "formal",
+        "formerly",
+        "formally"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'formerly' (adverb meaning previously). 'Formally' means officially or in formal attire.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q26",
+      "question": "Choose the word that accurately completes the sentence: \"(___) attention must be given to the questions at the end of each chapter.\"",
+      "options": [
+        "Special",
+        "Specially",
+        "Especially",
+        "Especial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Special' (adjective modifying the noun 'attention'). 'Especially' is an adverb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q27",
+      "question": "Choose the word that accurately completes the sentence: \"George was (___) those students selected to participate in the debate.\"",
+      "options": [
+        "between",
+        "amidst",
+        "beside",
+        "among"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'among' (used for three or more entities: 'those students'). 'Between' is used for two entities.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q28",
+      "question": "Choose the word that accurately completes the sentence: \"They were (___) to leave when a telegram arrived.\"",
+      "options": [
+        "already",
+        "all ready",
+        "almost",
+        "altogether"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'all ready' (completely prepared to do something). 'Already' is an adverb meaning prior to the present time.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q29",
+      "question": "Choose the word that accurately completes the sentence: \"By asking many questions, the instructor tried to (___) information from the students.\"",
+      "options": [
+        "illicit",
+        "elicit",
+        "implicit",
+        "explicit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'elicit' (verb meaning to draw out or evoke). 'Illicit' is an adjective meaning unlawful.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q30",
+      "question": "Choose the word that accurately completes the sentence: \"You should not say things that might make a highly (___) person upset.\"",
+      "options": [
+        "sensible",
+        "sensitive",
+        "sensed",
+        "senseless"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'sensitive' (easily hurt or affected by outside influences). 'Sensible' means having good judgment.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q31",
+      "question": "Choose the word that accurately completes the sentence: \"The United States is a \"melting pot,\" a land of (___).\"",
+      "options": [
+        "emigrants",
+        "immigrate",
+        "immigrants",
+        "emigrate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'immigrants' (people who come into a new country to settle). 'Emigrants' are those who leave their own country.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q32",
+      "question": "Choose the word that accurately completes the sentence: \"A large (___) of whales beached and died last year because of ear problems.\"",
+      "options": [
+        "quantity",
+        "amount",
+        "deal",
+        "number"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'number' (used with plural count nouns like 'whales'). 'Quantity' and 'amount' are used with non-count nouns.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q33",
+      "question": "Choose the word that accurately completes the sentence: \"When Louise set the table, she placed the silverware (___) the plates.\"",
+      "options": [
+        "aside",
+        "against",
+        "besides",
+        "beside"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'beside' (preposition meaning next to). 'Besides' means in addition to; 'aside' means to one side.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q34",
+      "question": "Choose the word that accurately completes the sentence: \"Mark is (___) enough to swim close to shore.\"",
+      "options": [
+        "helpless",
+        "sensitive",
+        "credulous",
+        "sensible"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'sensible' (having good judgment/practical). 'Sensitive' means easily affected or touchy.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q35",
+      "question": "Choose the word that accurately completes the sentence: \"In 1969 the astronauts who landed on the moon collected (___) of rocks and soil.\"",
+      "options": [
+        "samplers",
+        "examples",
+        "exemplars",
+        "samples"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'samples' (representative parts of a whole). 'Examples' are things used to illustrate or prove a point.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q36",
+      "question": "Choose the word that accurately completes the sentence: \"Maria has been working very (___) on her thesis.\"",
+      "options": [
+        "harden",
+        "hard",
+        "harder",
+        "hardly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'hard' (adverb meaning with great effort). 'Hardly' means barely or scarcely.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q37",
+      "question": "Choose the word that accurately completes the sentence: \"The government will (___) the guilty parties for polluting the waters.\"",
+      "options": [
+        "precede",
+        "proceed",
+        "persecute",
+        "prosecute"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'prosecute' (bring legal suit against or enforce the law). 'Persecute' means to harass or torture cruelly.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q38",
+      "question": "Choose the word that accurately completes the sentence: \"Every time Mariela travels with her children, she carries (___) baggage.\"",
+      "options": [
+        "excessive",
+        "access",
+        "excess",
+        "exceed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'excess' (adjective meaning extra/surplus). 'Access' is a noun meaning availability or entrance.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q39",
+      "question": "Choose the word that accurately completes the sentence: \"Dante's (___) literary masterpieces are read in universities across the country.\"",
+      "options": [
+        "immortal",
+        "immoral",
+        "moral",
+        "mortal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'immortal' (incapable of dying; enduring forever). 'Immoral' means unethical or evil.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q40",
+      "question": "Choose the word that accurately completes the sentence: \"An explanation will (___) each section of the test.\"",
+      "options": [
+        "prosecute",
+        "precede",
+        "proceed",
+        "exceed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'precede' (to come before). 'Proceed' means to continue an action.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q41",
+      "question": "Choose the word that accurately completes the sentence: \"Eric's courageous rescue of the drowning child was a (___) deed.\"",
+      "options": [
+        "credible",
+        "incredible",
+        "creditable",
+        "credulous"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'creditable' (worthy of praise). 'Credulous' means gullible; 'credible' means believable.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q42",
+      "question": "Choose the word that accurately completes the sentence: \"Perry's spare flashlight was (___) the night of the storm because the batteries were corroded.\"",
+      "options": [
+        "useful",
+        "useless",
+        "helpless",
+        "usable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'useless' (worthless/unserviceable, used for inanimate objects). 'Helpless' means unable to remedy a situation (usually animate).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q43",
+      "question": "Choose the word that accurately completes the sentence: \"The gaudy decorations in the hall (___) from the beauty of the celebration.\"",
+      "options": [
+        "attracted",
+        "distracted",
+        "retracted",
+        "detracted"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'detracted' ('detract from' = take away from or lessen the value of). 'Distracted' means diverted mental concentration.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q44",
+      "question": "Choose the word that accurately completes the sentence: \"Everything (___) our swimwear is packed and ready to go.\"",
+      "options": [
+        "besides",
+        "excess",
+        "except",
+        "accept"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'except' (preposition meaning excluding). 'Accept' is a verb meaning to receive willingly.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q45",
+      "question": "Choose the word that accurately completes the sentence: \"\"Your essay is very (___) and worthy of an 'A' grade,\" said Mrs. Jameson to her student.\"",
+      "options": [
+        "imagined",
+        "imagination",
+        "imaginative",
+        "imaginary"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'imaginative' (showing great creativity and imagination). 'Imaginary' means unreal/existing only in imagination.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 55: Confusingly Related Words (pp. 275–276)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q46",
+      "question": "Choose the correct preposition for blank (1): \"Passage (Blank 1): ____ the summer, we went (2) the beach every day.\"",
+      "options": [
+        "Since",
+        "On",
+        "At",
+        "During"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'During' (followed by a noun indicating time/duration: 'the summer').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q47",
+      "question": "Choose the correct preposition for blank (2): \"Passage (Blank 2): (1) the summer, we went ____ the beach every day.\"",
+      "options": [
+        "to",
+        "on",
+        "at",
+        "from"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'to' (indicates direction/destination after 'went').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q48",
+      "question": "Choose the correct preposition for blank (3): \"Passage (Blank 3): We stayed ____ a lovely motel right (4) the beach.\"",
+      "options": [
+        "from",
+        "by",
+        "to",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'at' (general location: 'stayed at a motel').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q49",
+      "question": "Choose the correct preposition for blank (4): \"Passage (Blank 4): We stayed (3) a lovely motel right ____ the beach.\"",
+      "options": [
+        "in",
+        "through",
+        "into",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'on' (idiomatic: 'on the beach', meaning situated along/adjacent to the beach).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q50",
+      "question": "Choose the correct preposition for blank (5): \"Passage (Blank 5): ____ the morning we would get up (6) 9:30, have breakfast...\"",
+      "options": [
+        "At",
+        "In",
+        "To",
+        "On"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'In' (parts of the day take 'in': 'in the morning').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q51",
+      "question": "Choose the correct preposition for blank (6): \"Passage (Blank 6): (5) the morning we would get up ____ 9:30, have breakfast...\"",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'at' (specific clock time: 'at 9:30').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q52",
+      "question": "Choose the correct preposition for blank (7): \"Passage (Blank 7): ...and then spend four hours ____ the pool (8) all the other guests.\"",
+      "options": [
+        "on",
+        "for",
+        "to",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'in' (acceptable alternatives in key: at, around, near; 'in the pool').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q53",
+      "question": "Choose the correct preposition for blank (8): \"Passage (Blank 8): ...and then spend four hours (7) the pool ____ all the other guests.\"",
+      "options": [
+        "at",
+        "with",
+        "in",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'with' (accompaniment: 'with all the other guests').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q54",
+      "question": "Choose the correct preposition for blank (9): \"Passage (Blank 9): ____ 1:00 we would have lunch (10) our room.\"",
+      "options": [
+        "Since",
+        "At",
+        "In",
+        "On"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'At' (specific time of day: 'At 1:00').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q55",
+      "question": "Choose the correct preposition for blank (10): \"Passage (Blank 10): (9) 1:00 we would have lunch ____ our room.\"",
+      "options": [
+        "by",
+        "to",
+        "on",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'in' (inside an enclosure/room: 'in our room').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q56",
+      "question": "Choose the correct preposition for blank (11): \"Passage (Blank 11): ____ lunch we would eat something light like sandwiches and fruit.\"",
+      "options": [
+        "To",
+        "At",
+        "For",
+        "In"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'For' (standard expression for meals: 'For lunch').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q57",
+      "question": "Choose the correct preposition for blank (12): \"Passage (Blank 12): ____ the afternoon we would return (13) the pool area...\"",
+      "options": [
+        "For",
+        "At",
+        "On",
+        "In"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'In' (acceptable alternative in key: 'During'; 'in the afternoon').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q58",
+      "question": "Choose the correct preposition for blank (13): \"Passage (Blank 13): (12) the afternoon we would return ____ the pool area and sit (14) the sun (15) a while.\"",
+      "options": [
+        "in",
+        "at",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'to' ('return to' indicates movement back toward a place).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q59",
+      "question": "Choose the correct preposition for blank (14): \"Passage (Blank 14): ...and sit ____ the sun (15) a while.\"",
+      "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'in' (idiomatic: 'sit in the sun').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q60",
+      "question": "Choose the correct preposition for blank (15): \"Passage (Blank 15): ...and sit (14) the sun ____ a while.\"",
+      "options": [
+        "since",
+        "during",
+        "in",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'for' (duration expression: 'for a while').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q61",
+      "question": "Choose the correct preposition for blank (16): \"Passage (Blank 16): ____ night we would take long walks (17) the beach...\"",
+      "options": [
+        "In",
+        "For",
+        "On",
+        "At"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'At' (unlike morning/afternoon/evening, 'night' takes 'at': 'At night').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q62",
+      "question": "Choose the correct preposition for blank (17): \"Passage (Blank 17): (16) night we would take long walks ____ the beach...\"",
+      "options": [
+        "at",
+        "from",
+        "in",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'on' (acceptable alternative in key: 'along'; 'walks on the beach').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q63",
+      "question": "Choose the correct preposition for blank (18): \"Passage (Blank 18): ...or visit some friends who lived ____ 520 Volusia Avenue (19) Daytona Beach.\"",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'at' (exact street number + street name takes 'at': 'at 520 Volusia Avenue').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q64",
+      "question": "Choose the correct preposition for blank (19): \"Passage (Blank 19): ...who lived (18) 520 Volusia Avenue ____ Daytona Beach.\"",
+      "options": [
+        "to",
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'in' (cities/towns take 'in': 'in Daytona Beach').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q65",
+      "question": "Choose the correct preposition for blank (20): \"Passage (Blank 20): Many people from ____ (21) town stayed (22) that motel.\"",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "outside"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'out' (first part of the idiom 'out of town' = away from town).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q66",
+      "question": "Choose the correct preposition for blank (21): \"Passage (Blank 21): Many people from (20) ____ town stayed (22) that motel.\"",
+      "options": [
+        "of",
+        "in",
+        "from",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'of' (second part of the idiom 'out of town').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q67",
+      "question": "Choose the correct preposition for blank (22): \"Passage (Blank 22): Many people from (20) (21) town stayed ____ that motel.\"",
+      "options": [
+        "at",
+        "into",
+        "on",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'at' (general location: 'stayed at that motel').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q68",
+      "question": "Choose the correct preposition for blank (23): \"Passage (Blank 23): Like us, they had been coming ____ that same motel (24) 1975.\"",
+      "options": [
+        "to",
+        "for",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'to' (direction toward a place: 'coming to that same motel').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q69",
+      "question": "Choose the correct preposition for blank (24): \"Passage (Blank 24): Like us, they had been coming (23) that same motel ____ 1975.\"",
+      "options": [
+        "during",
+        "from",
+        "for",
+        "since"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'since' (starting point in time with present/past perfect continuous: 'since 1975').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q70",
+      "question": "Choose the correct preposition for blank (25): \"Passage (Blank 25): Most ____ them were (26) Ohio.\"",
+      "options": [
+        "of",
+        "in",
+        "among",
+        "from"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'of' (partitive expression: 'Most of them').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q71",
+      "question": "Choose the correct preposition for blank (26): \"Passage (Blank 26): Most (25) them were ____ Ohio.\"",
+      "options": [
+        "at",
+        "out",
+        "from",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'from' (origin/home state: 'were from Ohio').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q72",
+      "question": "Choose the correct preposition for blank (27): \"Passage (Blank 27): ____ time (28) time we would eat out (29) a nice restaurant...\"",
+      "options": [
+        "By",
+        "At",
+        "In",
+        "From"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'From' (idiom: 'From time to time' = occasionally).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q73",
+      "question": "Choose the correct preposition for blank (28): \"Passage (Blank 28): (27) time ____ time we would eat out (29) a nice restaurant...\"",
+      "options": [
+        "at",
+        "by",
+        "to",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'to' (completes the idiom 'From time to time').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q74",
+      "question": "Choose the correct preposition for blank (29): \"Passage (Blank 29): (27) time (28) time we would eat out ____ a nice restaurant...\"",
+      "options": [
+        "on",
+        "to",
+        "by",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'at' (general location/establishment: 'eat out at a nice restaurant').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q75",
+      "question": "Choose the correct preposition for blank (30): \"Passage (Blank 30): ...where we did not have to wait long ____ the waitress to serve us.\"",
+      "options": [
+        "on",
+        "for",
+        "at",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'for' ('wait for' someone/something).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q76",
+      "question": "Choose the correct preposition for blank (31): \"Passage (Blank 31): ____ July it is usually very crowded, but this year (32) least...\"",
+      "options": [
+        "On",
+        "In",
+        "At",
+        "For"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'In' (acceptable alternative in key: 'During'; months take 'in': 'In July').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q77",
+      "question": "Choose the correct preposition for blank (32): \"Passage (Blank 32): ...but this year ____ least, it was not as crowded as (33) the past.\"",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'at' (fixed expression: 'at least' = at the minimum).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q78",
+      "question": "Choose the correct preposition for blank (33): \"Passage (Blank 33): ...it was not as crowded as ____ the past.\"",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'in' (fixed expression: 'in the past').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q79",
+      "question": "Choose the correct preposition for blank (34): \"Passage (Blank 34): Once ____ a while we went (35) the movies (36) the theater...\"",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'in' (fixed idiom: 'Once in a while' = occasionally).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q80",
+      "question": "Choose the correct preposition for blank (35): \"Passage (Blank 35): Once (34) a while we went ____ the movies (36) the theater...\"",
+      "options": [
+        "in",
+        "on",
+        "to",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'to' (idiomatic destination: 'went to the movies').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q81",
+      "question": "Choose the correct preposition for blank (36): \"Passage (Blank 36): Once (34) a while we went (35) the movies ____ the theater (37) the corner...\"",
+      "options": [
+        "at",
+        "on",
+        "from",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'at' (general venue: 'at the theater').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q82",
+      "question": "Choose the correct preposition for blank (37): \"Passage (Blank 37): ...the theater ____ the corner (38) Las Olas Boulevard and Castillo Avenue.\"",
+      "options": [
+        "on",
+        "from",
+        "in",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'on' (corner of two streets takes 'on': 'on the corner of ...').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q83",
+      "question": "Choose the correct preposition for blank (38): \"Passage (Blank 38): ...the theater (37) the corner ____ Las Olas Boulevard and Castillo Avenue.\"",
+      "options": [
+        "between",
+        "in",
+        "of",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'of' ('on the corner of [Street A] and [Street B]').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q84",
+      "question": "Choose the correct preposition for blank (39): \"Passage (Blank 39): We arrived there ____ no time (40) all (41) car.\"",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'in' (fixed idiom: 'in no time at all' = in a very short time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q85",
+      "question": "Choose the correct preposition for blank (40): \"Passage (Blank 40): We arrived there (39) no time ____ all (41) car.\"",
+      "options": [
+        "at",
+        "in",
+        "for",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'at' (completes 'in no time at all').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q86",
+      "question": "Choose the correct preposition for blank (41): \"Passage (Blank 41): We arrived there (39) no time (40) all ____ car.\"",
+      "options": [
+        "on",
+        "by",
+        "with",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'by' (mode of transportation without determiner: 'by car').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q87",
+      "question": "Choose the correct preposition for blank (42): \"Passage (Blank 42): We sat ____ the middle (43) the theater, (44) the twelfth row.\"",
+      "options": [
+        "in",
+        "by",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (fixed expression: 'in the middle').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q88",
+      "question": "Choose the correct preposition for blank (43): \"Passage (Blank 43): We sat (42) the middle ____ the theater, (44) the twelfth row.\"",
+      "options": [
+        "at",
+        "from",
+        "in",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'of' ('in the middle of the theater').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q89",
+      "question": "Choose the correct preposition for blank (44): \"Passage (Blank 44): We sat (42) the middle (43) the theater, ____ the twelfth row.\"",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (seating rows take 'in': 'in the twelfth row').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q90",
+      "question": "Choose the correct preposition for blank (45): \"Passage (Blank 45): The movie started ____ 7:00 sharp, so we got there just (46) time...\"",
+      "options": [
+        "on",
+        "at",
+        "by",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'at' (specific clock time: 'at 7:00 sharp').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q91",
+      "question": "Choose the correct preposition for blank (46): \"Passage (Blank 46): ...so we got there just ____ time to buy some popcorn and find our seat.\"",
+      "options": [
+        "on",
+        "in",
+        "for",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'in' ('in time' = early enough to do something before an event; 'on time' = punctual).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q92",
+      "question": "Choose the correct preposition for blank (47): \"Passage (Blank 47): ____ first, I thought I would not enjoy it, but (48) the end...\"",
+      "options": [
+        "At",
+        "In",
+        "On",
+        "By"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'At' (fixed expression: 'At first' = initially).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q93",
+      "question": "Choose the correct preposition for blank (48): \"Passage (Blank 48): (47) first, I thought I would not enjoy it, but ____ the end, it turned (49) to be...\"",
+      "options": [
+        "at",
+        "by",
+        "on",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'in' (fixed expression: 'in the end' = eventually/finally, contrasted with 'at first').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q94",
+      "question": "Choose the correct preposition for blank (49): \"Passage (Blank 49): ...it turned ____ to be a very interesting movie.\"",
+      "options": [
+        "on",
+        "out",
+        "up",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'out' (verbal idiom 'turn out' = prove to be / result in being).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q95",
+      "question": "Choose the correct preposition for blank (50): \"Passage (Blank 50): ____ the whole, it was an enjoyable evening.\"",
+      "options": [
+        "At",
+        "In",
+        "On",
+        "For"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'On' (fixed expression: 'On the whole' = in general).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q96",
+      "question": "Choose the correct preposition for blank (51): \"Passage (Blank 51): We decided to get a Coke ____ (52) the machine...\"",
+      "options": [
+        "out",
+        "off",
+        "away",
+        "from"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'out' (first word of 'out of the machine').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q97",
+      "question": "Choose the correct preposition for blank (52): \"Passage (Blank 52): We decided to get a Coke (51) ____ the machine...\"",
+      "options": [
+        "in",
+        "of",
+        "at",
+        "from"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'of' (second word of 'out of the machine').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q98",
+      "question": "Choose the correct preposition for blank (53): \"Passage (Blank 53): ...but unfortunately it was ____ (54) order.\"",
+      "options": [
+        "off",
+        "away",
+        "not",
+        "out"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'out' (first word of 'out of order' = not functioning).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q99",
+      "question": "Choose the correct preposition for blank (54): \"Passage (Blank 54): ...but unfortunately it was (53) ____ order.\"",
+      "options": [
+        "on",
+        "from",
+        "of",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'of' (second word of 'out of order').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q100",
+      "question": "Choose the correct preposition for blank (55): \"Passage (Blank 55): So ____ place (56) the Coke, we decided to get some ice cream...\"",
+      "options": [
+        "on",
+        "in",
+        "by",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'in' (first word of 'in place of' = instead of).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q101",
+      "question": "Choose the correct preposition for blank (56): \"Passage (Blank 56): So (55) place ____ the Coke, we decided to get some ice cream...\"",
+      "options": [
+        "from",
+        "of",
+        "to",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'of' (completes 'in place of').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q102",
+      "question": "Choose the correct preposition for blank (57): \"Passage (Blank 57): ...we decided to get some ice cream ____ the Dairy Isle...\"",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'at' (general commercial location: 'at the Dairy Isle').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q103",
+      "question": "Choose the correct preposition for blank (58): \"Passage (Blank 58): ...which was located ____ the corner (59) Harper Ave. and Washington St.\"",
+      "options": [
+        "by",
+        "on",
+        "from",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'on' (acceptable alternative in key: 'at'; 'on the corner of').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q104",
+      "question": "Choose the correct preposition for blank (59): \"Passage (Blank 59): ...which was located (58) the corner ____ Harper Ave. and Washington St.\"",
+      "options": [
+        "between",
+        "at",
+        "of",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'of' ('on the corner of Harper Ave. and Washington St.').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q105",
+      "question": "Choose the correct preposition for blank (60): \"Passage (Blank 60): ____ returning (61) our motel, I decided to finish reading my novel.\"",
+      "options": [
+        "Before",
+        "During",
+        "Until",
+        "After"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'After' (acceptable alternative in key: 'Upon'; 'After returning...').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q106",
+      "question": "Choose the correct preposition for blank (61): \"Passage (Blank 61): (60) returning ____ our motel, I decided to finish reading my novel.\"",
+      "options": [
+        "for",
+        "at",
+        "in",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'to' ('returning to our motel').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q107",
+      "question": "Choose the correct preposition for blank (62): \"Passage (Blank 62): It is ____ far the most exciting book that Victoria Holt has ever written.\"",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'by' (fixed expression with superlatives: 'by far' = considerably).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q108",
+      "question": "Choose the correct preposition for blank (63): \"Passage (Blank 63): ____ the most part, her book deals (64) a group (65) archeologists...\"",
+      "options": [
+        "At",
+        "In",
+        "On",
+        "For"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'For' (fixed expression: 'For the most part' = mainly).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q109",
+      "question": "Choose the correct preposition for blank (64): \"Passage (Blank 64): (63) the most part, her book deals ____ a group (65) archeologists...\"",
+      "options": [
+        "about",
+        "with",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'with' ('deals with' = is concerned with / treats the subject of).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q110",
+      "question": "Choose the correct preposition for blank (65): \"Passage (Blank 65): ...her book deals (64) a group ____ archeologists...\"",
+      "options": [
+        "with",
+        "from",
+        "of",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'of' ('a group of archeologists').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q111",
+      "question": "Choose the correct preposition for blank (66): \"Passage (Blank 66): ...who went ____ Egypt (67) hopes (68) discovering some pharaoh's tomb.\"",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'to' (destination after 'went': 'went to Egypt').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q112",
+      "question": "Choose the correct preposition for blank (67): \"Passage (Blank 67): ...who went (66) Egypt ____ hopes (68) discovering some pharaoh's tomb.\"",
+      "options": [
+        "in",
+        "on",
+        "with",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (fixed expression: 'in hopes of' = hoping to).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q113",
+      "question": "Choose the correct preposition for blank (68): \"Passage (Blank 68): ...in hopes ____ discovering some pharaoh's tomb.\"",
+      "options": [
+        "to",
+        "about",
+        "of",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'of' (completes 'in hopes of + gerund').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q114",
+      "question": "Choose the correct preposition for blank (69): \"Passage (Blank 69): ____ accident they uncovered a plot to smuggle the treasures (70) (71) Egypt.\"",
+      "options": [
+        "On",
+        "In",
+        "At",
+        "By"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'By' (fixed expression: 'By accident' = unintentionally).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q115",
+      "question": "Choose the correct preposition for blank (70): \"Passage (Blank 70): ...a plot to smuggle the treasures ____ (71) Egypt.\"",
+      "options": [
+        "out",
+        "from",
+        "off",
+        "away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'out' (first word of 'out of Egypt').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q116",
+      "question": "Choose the correct preposition for blank (71): \"Passage (Blank 71): ...a plot to smuggle the treasures (70) ____ Egypt.\"",
+      "options": [
+        "from",
+        "in",
+        "to",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'of' (second word of 'out of Egypt').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q117",
+      "question": "Choose the correct preposition for blank (72): \"Passage (Blank 72): ____ course the archeologists got (73) touch (74) the authorities...\"",
+      "options": [
+        "By",
+        "On",
+        "Of",
+        "In"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'Of' (fixed expression: 'Of course' = certainly).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q118",
+      "question": "Choose the correct preposition for blank (73): \"Passage (Blank 73): (72) course the archeologists got ____ touch (74) the authorities...\"",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (fixed idiom: 'get in touch with').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q119",
+      "question": "Choose the correct preposition for blank (74): \"Passage (Blank 74): (72) course the archeologists got (73) touch ____ the authorities...\"",
+      "options": [
+        "of",
+        "to",
+        "with",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'with' (completes 'get in touch with').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q120",
+      "question": "Choose the correct preposition for blank (75): \"Passage (Blank 75): ...who had heard some rumors about smuggling off and ____.\"",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'on' (fixed expression: 'off and on' = intermittently).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q121",
+      "question": "Choose the correct preposition for blank (76): \"Passage (Blank 76): All ____ a sudden, one day the police showed up...\"",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'of' (fixed expression: 'All of a sudden' = suddenly).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q122",
+      "question": "Choose the correct preposition for blank (77): \"Passage (Blank 77): ...and caught them ____ the act and arrested them.\"",
+      "options": [
+        "in",
+        "at",
+        "by",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (fixed idiom: 'caught them in the act').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 56: Use of Prepositions (pp. 283–284)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q123",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Louis doesn't [like] peas unless they're mixed in with something else.\"",
+      "options": [
+        "care for",
+        "count on",
+        "pick out",
+        "look after"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'care for' (means 'like' in negative/interrogative contexts).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q124",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Because of the shortage of funds, we will have to [eliminate] all extracurricular activities.\"",
+      "options": [
+        "drop out of",
+        "give up",
+        "break off",
+        "do away with"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'do away with' (eliminate, get rid of).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q125",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Many teenagers [quit] school before graduation and regret it later.\"",
+      "options": [
+        "drop out of",
+        "break off",
+        "put off",
+        "check out of"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'drop out of' (withdraw from school or a program).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q126",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Mike and Mary Ellen will be very happy when they [finish] writing their book.\"",
+      "options": [
+        "keep on",
+        "give up",
+        "get through",
+        "get by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'get through' (finish/complete).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q127",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Marsha was so upset by her fiancé's disloyalty that she [ended] their engagement.\"",
+      "options": [
+        "held up",
+        "broke off",
+        "turned in",
+        "put off"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'broke off' (past tense of 'break off' = end).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q128",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The local convenience store was [robbed] last night and $225 was taken.\"",
+      "options": [
+        "picked out",
+        "broken off",
+        "held up",
+        "turned in"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'held up' (past participle of 'hold up' = rob at gunpoint).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q129",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Thomas Jefferson was one of the men responsible for [writing] the Declaration of Independence.\"",
+      "options": [
+        "pointing out",
+        "drawing up",
+        "finding out",
+        "figuring out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'drawing up' (gerund after 'for' of 'draw up' = draft/write a formal document).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q130",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"I am trying to [interpret] this writing, but it is not easy.\"",
+      "options": [
+        "look into",
+        "figure out",
+        "find out",
+        "point out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'figure out' (solve, decipher, interpret).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q131",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"[Continue] driving at 55 miles per hour if you want to save gasoline and prevent accidents.\"",
+      "options": [
+        "Keep on",
+        "Give up",
+        "Hold on",
+        "Put off"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Keep on' (imperative form = continue).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q132",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Mrs. Davis [asked] me to serve as chairman of the entertainment committee.\"",
+      "options": [
+        "called on",
+        "went along with",
+        "counted on",
+        "came along with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'called on' (past tense of 'call on' = ask someone to do something).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q133",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Pete promised to [stop] smoking immediately.\"",
+      "options": [
+        "pass out",
+        "break off",
+        "give up",
+        "put off"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'give up' (stop, cease a habit).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q134",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The police are [approaching] the robbers' hideout.\"",
+      "options": [
+        "coming down with",
+        "watching out for",
+        "checking up on",
+        "closing in on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'closing in on' (drawing nearer, approaching).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q135",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"María Elena will [take care of] the neighbors' children while they attend the school meeting.\"",
+      "options": [
+        "watch out for",
+        "look after",
+        "take over for",
+        "look into"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'look after' (care for, watch over).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q136",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Joey [became ill] with the measles just before his scout troop went to camp.\"",
+      "options": [
+        "came along with",
+        "ran into",
+        "dropped out of",
+        "came down with"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'came down with' (past tense of 'come down with' = become ill with). Note: 'with' is already in the sentence or replaced seamlessly; official key is 'came down with'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q137",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Mrs. Lastinger will [substitute] for the history teacher who is out of town.\"",
+      "options": [
+        "fill in",
+        "count on",
+        "get by",
+        "see about"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'fill in' ('fill in for' = substitute for).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q138",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The mountain climbers [grasped] the rope tightly to avoid falling.\"",
+      "options": [
+        "kept on",
+        "held on to",
+        "picked out",
+        "held up"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'held on to' (past tense of 'hold on to' = grasp, maintain grip).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q139",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"We plan to [investigate] the possibility of spending a week at the seashore.\"",
+      "options": [
+        "look after",
+        "see about",
+        "figure out",
+        "look into"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'look into' (investigate, examine).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q140",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"My mother [distributed] candy to the children last Halloween.\"",
+      "options": [
+        "brought up",
+        "passed out",
+        "turned in",
+        "picked out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'passed out' (past tense of 'pass out' = distribute).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q141",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The manager said we had to [leave] the motel no later than noon.\"",
+      "options": [
+        "get out of",
+        "check out of",
+        "drop out of",
+        "do away with"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'check out of' (leave a hotel/motel officially).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q142",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Mike just [discovered] that his passport had expired three months previously.\"",
+      "options": [
+        "figured out",
+        "found out",
+        "ran across",
+        "pointed out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'found out' (past tense of 'find out' = discover).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q143",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"When buying apples, remember to [select] only the firm, red ones.\"",
+      "options": [
+        "check out",
+        "try out",
+        "pick out",
+        "point out"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'pick out' (select, choose).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q144",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"We were counting on a raise in pay, but we'll have to [manage] without it.\"",
+      "options": [
+        "get up",
+        "get through",
+        "go along",
+        "get by"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'get by' (manage to survive).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q145",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Rita will [accompany] her sister to the Skating Palace on Saturday night.\"",
+      "options": [
+        "go along with",
+        "take over for",
+        "come along with",
+        "close in on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'come along with' (accompany).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q146",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The tour guide [indicated] the historical monuments of the city.\"",
+      "options": [
+        "picked out",
+        "pointed out",
+        "found out",
+        "brought up"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'pointed out' (past tense of 'point out' = indicate).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q147",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"I knew I could [rely on] them to get the job done.\"",
+      "options": [
+        "keep on",
+        "count on",
+        "hold on to",
+        "call on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'count on' (depend on, rely on).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q148",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The dance had to be [postponed] because of the bad weather.\"",
+      "options": [
+        "called off",
+        "put off",
+        "broken off",
+        "turned in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'put off' (past participle = postponed).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q149",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"I [accidently met] an old friend in the shopping center last week.\"",
+      "options": [
+        "came along with",
+        "ran across",
+        "called on",
+        "ran into"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'ran into' (past tense of 'run into' = meet someone by accident; 'run across' is used for finding objects).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q150",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"The manager said he would [consider] hiring another secretary to take care of the backlog of work.\"",
+      "options": [
+        "see about",
+        "talk over",
+        "count on",
+        "look after"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'see about' (consider, attend to).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q151",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Last night Mr. Robbins [raised] the issue of student parking on city streets.\"",
+      "options": [
+        "got up",
+        "held up",
+        "drew up",
+        "brought up"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'brought up' (past tense of 'bring up' = raise/initiate a topic).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q152",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Henry was so upset at the sight of his injured daughter that he [fainted].\"",
+      "options": [
+        "passed out",
+        "broke off",
+        "gave up",
+        "turned in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'passed out' (past tense of 'pass out' = faint/lose consciousness).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q153",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Before making a decision on the project, the board of directors decided to [discuss] the matter.\"",
+      "options": [
+        "talk over",
+        "bring up",
+        "figure out",
+        "look into"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'talk over' (discuss).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q154",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"Procter and Gamble is [testing] a new product and has sent everyone a sample.\"",
+      "options": [
+        "drawing up",
+        "trying out",
+        "checking out",
+        "picking out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'trying out' (present participle of 'try out' = test).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q155",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"All budget proposals had to be [submitted] by last Friday.\"",
+      "options": [
+        "handed out",
+        "turned in",
+        "drawn up",
+        "put off"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'turned in' (past participle of 'turn in' = submit).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q156",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"What time did you [awaken] this morning?\"",
+      "options": [
+        "get by",
+        "come down",
+        "turn in",
+        "get up"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'get up' (arise/awaken).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    },
+    {
+      "id": "english-cliffs-ex-54-57-q157",
+      "question": "Choose the verbal idiom (with correct tense/form) that replaces the bracketed phrase: \"[Be careful of] speeding cars when you cross the street.\"",
+      "options": [
+        "Watch out for",
+        "Close in on",
+        "Do away with",
+        "Drop out of"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Watch out for' (be cautious or alert regarding).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 57: Verbal Idioms (pp. 287–289)"
+    }
+  ],
+  "written": []
+}

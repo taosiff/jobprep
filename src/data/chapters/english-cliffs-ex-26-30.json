@@ -1,0 +1,981 @@
+{
+  "id": "english-cliffs-ex-26-30",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 26–30: Adjectives, Adverbs, Linking Verbs & Comparisons (pp. 136–148)",
+  "subtitle": "Cliffs TOEFL Exercises 26–30: Adjective vs. Adverb, Copulative Verbs, Equal/Unequal/Double Comparisons & Superlatives (60 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 26–30 (pp. 135–150) & Official Answer Key (p. 246)",
+  "summaryPoints": [
+    "Adjectives vs. Adverbs (Ex 26, p. 135): Adjectives modify nouns ('fluent French', 'intense novel'); adverbs modify verbs, adjectives, or other adverbs ('speak Spanish fluently', 'figure accurately'). Irregular adverbs like 'fast' and 'soon' NEVER take '-ly'.",
+    "Linking (Copulative) Verbs (Ex 27, pp. 136–138): Verbs such as 'be, become, remain, stay, appear, seem, sound, feel, look, smell, taste' take predicate ADJECTIVES ('tastes good', 'remained calm', 'sounds terrible'). When 'feel, look, smell, taste' take a direct object, they become active and take ADVERBS ('looked quickly at the sketches').",
+    "Equal & Unequal Comparisons (Ex 28–29, pp. 138–145): Use 'as + adj/adv + as' (or 'so ... as' in negatives), 'the same + (noun) + as', and 'different FROM' (never 'different than'). One-syllable and '-y' adjectives take '-er/-est'; multi-syllable adjectives and those ending in '-ed, -ful, -ing, -ish, -ous' take 'more/most' (never double comparatives like 'more prettier').",
+    "Special Comparative Rules (Ex 30, pp. 145–150): Use 'number multiple + as much/many as' (never 'twice more than'); pair 'no sooner' with 'than' (never 'when'); balance double comparatives ('The colder ..., the sicker ...'); use comparative for 2 entities ('the prettier of the two') and superlative for 3+ ('the farthest of the three')."
+  ],
+  "quickFormulasOrRules": [
+    "Linking verb (no object) + ADJECTIVE  |  Active verb (+ object) + ADVERB",
+    "Equal: as + adj/adv + as  |  the same (noun) as  |  different FROM (never than)",
+    "Multiple: twice/three times + as + much/many + (noun) + as  (NEVER 'twice more than')",
+    "Double Comparative: The + comp + S + V, the + comp + S + V  |  No sooner ... THAN"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex26-30-1",
+      "front": "Why is 'speak fluent French' correct while 'speak Spanish fluently' is also correct?",
+      "back": "In 'fluent French', 'fluent' precedes and modifies the noun 'French' (adjective). In 'speak Spanish fluently', 'fluently' modifies the verb 'speak' (adverb answering how).",
+      "mnemonic": "Before a noun = Adj ('fluent French'); after object modifying verb = Adv ('speak ... fluently').",
+      "tag": "Ex 26 (p. 135)"
+    },
+    {
+      "id": "fc-ex26-30-2",
+      "front": "When do 'feel, look, smell, taste' take an adjective vs. an adverb?",
+      "back": "Without a direct object they are linking verbs -> take an ADJECTIVE ('soup tastes good'). With a direct object they are active verbs -> take an ADVERB ('looked quickly at the sketches').",
+      "mnemonic": "No object = Linking + Adj | Has object = Active + Adv.",
+      "tag": "Ex 27 (pp. 136–138)"
+    },
+    {
+      "id": "fc-ex26-30-3",
+      "front": "Which preposition must follow 'different', and which word follows 'the same'?",
+      "back": "'different FROM' (never 'different than') and 'the same ... AS'.",
+      "mnemonic": "Different FROM | The same AS.",
+      "tag": "Ex 29 (pp. 139, 145)"
+    },
+    {
+      "id": "fc-ex26-30-4",
+      "front": "Which adjective suffixes ALWAYS take 'more/most' rather than '-er/-est'?",
+      "back": "Adjectives ending in -ed, -ful, -ing, -ish, and -ous (e.g., more talented, more colorful, more famous) — plus nearly all three-syllable adjectives.",
+      "mnemonic": "-ed, -ful, -ing, -ish, -ous -> ALWAYS 'more / most'!",
+      "tag": "Ex 28 & 30 (p. 140)"
+    },
+    {
+      "id": "fc-ex26-30-5",
+      "front": "How do you express '2x cost' in Cliffs TOEFL grammar?",
+      "back": "'twice as much as' (NEVER 'twice more than'). Formula: number multiple + as + much/many + (noun) + as.",
+      "mnemonic": "Twice AS much AS — NEVER 'twice more than'!",
+      "tag": "Ex 30 (pp. 145, 150)"
+    },
+    {
+      "id": "fc-ex26-30-6",
+      "front": "Why is 'the prettier of the two' right instead of 'the prettiest of the two'?",
+      "back": "2 entities ALWAYS use the comparative ('the + comparative + of the two'); 3 or more entities use the superlative ('of the three/four').",
+      "mnemonic": "2 entities -> 'the' + comparative | 3+ entities -> 'the' + superlative.",
+      "tag": "Ex 30 (pp. 148, 150)"
+    },
+    {
+      "id": "fc-ex26-30-7",
+      "front": "What two rules govern 'No sooner' and double comparatives ('The colder...')?",
+      "back": "1) 'No sooner' + auxiliary + S + V + THAN (never 'when'). 2) Double comparatives require 'THE + comparative' in BOTH clauses ('The colder..., the sicker...').",
+      "mnemonic": "No sooner ... THAN | The + comp ..., the + comp ...",
+      "tag": "Ex 30 (pp. 146, 150)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-26-30-q1",
+      "question": "Rita plays the violin _____.",
+      "options": [
+        "good",
+        "well",
+        "goodly",
+        "betterly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: well. 'Well' is an adverb modifying the action verb 'plays' (answering how Rita plays); 'good' is an adjective.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q2",
+      "question": "That is an _____ novel.",
+      "options": [
+        "intense",
+        "intensely",
+        "intensity",
+        "intensively"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: intense. An adjective ('intense') is required to modify the noun 'novel'. 'Intensely' is an adverb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q3",
+      "question": "The sun is shining _____.",
+      "options": [
+        "bright",
+        "brightly",
+        "brightful",
+        "brightness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: brightly. An adverb ('brightly') is required to modify the verb 'is shining' (how the sun is shining).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q4",
+      "question": "The girls speak _____ French.",
+      "options": [
+        "fluently",
+        "fluency",
+        "fluent",
+        "fluentness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: fluent. Here the word precedes and modifies the noun 'French', so the adjective 'fluent' is required.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q5",
+      "question": "The boys speak Spanish _____.",
+      "options": [
+        "fluent",
+        "fluently",
+        "fluency",
+        "fluentness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: fluently. Placed after the direct object 'Spanish', the word modifies the verb 'speak' (how they speak), requiring the adverb 'fluently'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q6",
+      "question": "The table has a _____ surface.",
+      "options": [
+        "smoothly",
+        "smoothness",
+        "smooth",
+        "smoothlyness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: smooth. An adjective ('smooth') is required to modify the noun 'surface'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q7",
+      "question": "We must figure our income tax returns _____.",
+      "options": [
+        "accurate",
+        "accuracy",
+        "accurateness",
+        "accurately"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: accurately. An adverb ('accurately') is needed to modify the verb 'figure' (how we must figure our returns).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q8",
+      "question": "We don't like to drink _____ tea.",
+      "options": [
+        "bitterly",
+        "bitter",
+        "bitterness",
+        "bitterful"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: bitter. An adjective ('bitter') is required to modify the noun 'tea'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q9",
+      "question": "The plane will arrive _____.",
+      "options": [
+        "soon",
+        "soonly",
+        "soonerly",
+        "soonness"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: soon. 'Soon' is already an irregular adverb (no -ly suffix); 'soonly' is not a standard English word.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q10",
+      "question": "He had an accident because he was driving too _____.",
+      "options": [
+        "fastly",
+        "fastness",
+        "fast",
+        "fastful"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: fast. 'Fast' serves as both adjective and adverb; 'fastly' does not exist in standard English.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 26: Adjectives and Adverbs (p. 135)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q11",
+      "question": "Your cold sounds _____.",
+      "options": [
+        "terribly",
+        "terrible",
+        "terribleness",
+        "more terribly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: terrible. 'Sounds' is a linking (copulative) verb here connecting 'Your cold' to a predicate adjective, so 'terrible' (adjective) is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 137)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q12",
+      "question": "The pianist plays very _____.",
+      "options": [
+        "good",
+        "well",
+        "goodly",
+        "niceness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: well. 'Plays' is an action verb (not a linking verb), so it must be modified by the adverb 'well'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 137)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q13",
+      "question": "The food in the restaurant always tastes _____.",
+      "options": [
+        "well",
+        "goodly",
+        "good",
+        "bestly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: good. 'Tastes' has no direct object here, so it functions as a linking verb and takes the predicate adjective 'good'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 137)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q14",
+      "question": "The campers remained _____ despite the thunderstorm.",
+      "options": [
+        "calmly",
+        "calmness",
+        "more calmly",
+        "calm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: calm. 'Remain' is a linking verb, so it is followed by the predicate adjective 'calm' rather than an adverb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 137)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q15",
+      "question": "They became _____ after eating the contaminated food.",
+      "options": [
+        "sickly",
+        "sick",
+        "sickness",
+        "sicklily"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: sick. 'Become' is a linking verb requiring a predicate adjective ('sick'); note that 'sickly' here would be the wrong form tested against 'sick'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 137)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q16",
+      "question": "Professor Calandra looked _____ at the students' sketches.",
+      "options": [
+        "quick",
+        "quickly",
+        "quickness",
+        "quickerly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: quickly. Here 'looked at' takes an object ('the students' sketches'), making 'look' an active transitive verb modified by the adverb 'quickly'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 138)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q17",
+      "question": "Paco was working _____ on the project.",
+      "options": [
+        "diligent",
+        "diligence",
+        "diligently",
+        "most diligent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: diligently. 'Was working' is an action verb modified by the adverb 'diligently'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 138)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q18",
+      "question": "Paul protested _____ about the new proposals.",
+      "options": [
+        "vehement",
+        "vehemence",
+        "vehemently",
+        "more vehement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: vehemently. 'Protested' is an action verb, so it requires the adverb 'vehemently'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 138)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q19",
+      "question": "Our neighbors appeared _____ after their vacation.",
+      "options": [
+        "relaxed",
+        "relaxedly",
+        "relaxation",
+        "relaxingly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: relaxed. 'Appeared' functions as a linking verb connecting 'Our neighbors' with the predicate adjective 'relaxed'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 138)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q20",
+      "question": "The music sounded too _____ to be classical.",
+      "options": [
+        "noisily",
+        "noise",
+        "noisy",
+        "noisiness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: noisy. 'Sounded' is a linking verb here, so it takes the predicate adjective 'noisy', not the adverb 'noisily'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 27: Linking (Copulative) Verbs (p. 138)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q21",
+      "question": "John and his friends left _____ (soon) as the professor had finished his lecture.",
+      "options": [
+        "sooner",
+        "as soon",
+        "soonest",
+        "more soon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: as soon. The second 'as' clues an equal comparison: 'as + adverb + as' -> 'as soon as'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q22",
+      "question": "His job is _____ (important) than his friend's.",
+      "options": [
+        "importanter",
+        "as important",
+        "more important",
+        "most important"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: more important. 'Than' signals an unequal comparison, and three-syllable 'important' takes 'more' rather than '-er'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q23",
+      "question": "He plays the guitar _____ (well) as Andrés Segovia.",
+      "options": [
+        "better",
+        "as good",
+        "as well",
+        "best"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: as well. The clue 'as' requires the equal comparison 'as + adverb + as', and 'plays' (action verb) takes the adverb 'well'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q24",
+      "question": "A new house is much _____ (expensive) than an older one.",
+      "options": [
+        "more expensive",
+        "most expensive",
+        "expensiver",
+        "as expensive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: more expensive. 'Than' clues an unequal comparison, and multi-syllable 'expensive' forms its comparative with 'more' (intensified by 'much').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q25",
+      "question": "Last week was _____ (hot) as this week.",
+      "options": [
+        "hotter",
+        "more hot",
+        "hottest",
+        "as hot"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: as hot. The trailing 'as' signals an equal comparison using 'as + adjective + as' -> 'as hot as'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q26",
+      "question": "Martha is _____ (talented) than her cousin.",
+      "options": [
+        "talentedest",
+        "more talented",
+        "talenteder",
+        "as talented"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: more talented. Adjectives ending in '-ed' (and multi-syllable adjectives) form the comparative with 'more' before 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q27",
+      "question": "Bill's descriptions are _____ (colorful) than his wife's.",
+      "options": [
+        "colorfuler",
+        "as colorful",
+        "more colorful",
+        "most colorful"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: more colorful. Adjectives ending in '-ful' always use 'more' (never '-er') in unequal comparisons with 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 144)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q28",
+      "question": "Nobody is _____ (happy) than María Elena.",
+      "options": [
+        "more happy",
+        "happier",
+        "happiest",
+        "more happier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: happier. Two-syllable adjectives ending in consonant + '-y' change 'y' to 'i' and add '-er' before 'than'. Never use 'more happier'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q29",
+      "question": "The boys felt _____ (bad) than the girls about losing the game.",
+      "options": [
+        "badder",
+        "more bad",
+        "worse",
+        "worst"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: worse. 'Bad' has an irregular comparative form: 'worse' (never 'badder' or 'more bad').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q30",
+      "question": "A greyhound runs _____ (fast) than a Chihuahua.",
+      "options": [
+        "faster",
+        "more fast",
+        "more faster",
+        "fastest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: faster. 'Fast' is one of the few adverbs that take '-er' ('faster', 'quicker', 'sooner', 'later') before 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 28: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q31",
+      "question": "The Empire State Building is taller _____ the Statue of Liberty.",
+      "options": [
+        "as",
+        "from",
+        "than",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: than. Unequal comparatives ('taller') are followed by 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q32",
+      "question": "California is farther from New York _____ Pennsylvania.",
+      "options": [
+        "than",
+        "from",
+        "as",
+        "like"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: than. 'Farther' is an unequal comparative requiring 'than' to introduce the second entity ('Pennsylvania').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q33",
+      "question": "His assignment is different _____ mine.",
+      "options": [
+        "than",
+        "as",
+        "from",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: from. In formal TOEFL grammar, the correct preposition after 'different' is 'from' ('different from', never 'different than').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q34",
+      "question": "Louie reads more quickly _____ his sisters.",
+      "options": [
+        "as",
+        "than",
+        "from",
+        "like"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: than. The comparative adverb 'more quickly' must be followed by 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q35",
+      "question": "No animal is so big _____ King Kong.",
+      "options": [
+        "than",
+        "from",
+        "like",
+        "as"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: as. Negative equal comparisons may use 'so + adjective + as' ('so big as').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q36",
+      "question": "That report is less impressive _____ the government's.",
+      "options": [
+        "from",
+        "as",
+        "than",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: than. Unequal comparisons with 'less + adjective' are followed by 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q37",
+      "question": "Sam wears the same shirt _____ his teammates.",
+      "options": [
+        "as",
+        "than",
+        "from",
+        "like"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: as. The equal comparison pattern is 'the same + (noun) + as'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q38",
+      "question": "Dave paints much more realistically _____ his professor.",
+      "options": [
+        "from",
+        "as",
+        "than",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: than. 'Much more realistically' is an intensified unequal comparative followed by 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q39",
+      "question": "The twins have less money at the end of the month _____ they have at the beginning.",
+      "options": [
+        "as",
+        "than",
+        "from",
+        "like"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: than. 'Less + non-count noun' forms an unequal comparison and takes 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q40",
+      "question": "Her sports car is different _____ Nancy's.",
+      "options": [
+        "than",
+        "as",
+        "to",
+        "from"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: from. Always pair 'different' with 'from' (never 'different than').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 29: Comparisons (p. 145)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q41",
+      "question": "Of the four dresses, I like the red one _____.",
+      "options": [
+        "better",
+        "best",
+        "more better",
+        "goodest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: best. Comparing three or more entities ('four dresses') requires the superlative degree ('best').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q42",
+      "question": "Phil is the _____ person we know.",
+      "options": [
+        "happier",
+        "more happy",
+        "happiest",
+        "most happiest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: happiest. Comparing among all people we know (three or more) requires the superlative ('the happiest').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q43",
+      "question": "Pat's car is _____ than Dan's.",
+      "options": [
+        "faster",
+        "fastest",
+        "more faster",
+        "most fast"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: faster. Comparing two cars with 'than' requires the comparative form ('faster').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q44",
+      "question": "This is the _____ ice cream I have had in a long time.",
+      "options": [
+        "creamier",
+        "creamiest",
+        "more creamy",
+        "most creamiest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: creamiest. 'The ... I have had in a long time' compares one item against all others experienced, requiring the superlative ('creamiest').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q45",
+      "question": "This poster is _____ than the one in the hall.",
+      "options": [
+        "colorfuler",
+        "most colorful",
+        "more colorful",
+        "colorfulest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: more colorful. Adjectives ending in '-ful' take 'more' (never '-er') in the comparative before 'than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q46",
+      "question": "Does Fred feel _____ today than he did yesterday?",
+      "options": [
+        "weller",
+        "gooder",
+        "better",
+        "best"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: better. Both 'good' and 'well' have the irregular comparative 'better' (never 'weller').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q47",
+      "question": "This vegetable soup tastes very _____.",
+      "options": [
+        "good",
+        "well",
+        "betterly",
+        "goodly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: good. 'Tastes' is a linking verb here with no direct object, so it takes the adjective 'good'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q48",
+      "question": "While trying to balance the baskets on her head, the woman walked _____ than her daughter.",
+      "options": [
+        "awkwarder",
+        "more awkwardly",
+        "most awkwardly",
+        "more awkwarder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: more awkwardly. Adverbs are compared using 'more' + adverb (not '-er'), and 'walked' takes the adverb 'awkwardly'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 149)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q49",
+      "question": "Jane is the _____ athletic of all the women.",
+      "options": [
+        "less",
+        "lesser",
+        "least",
+        "more least"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: least. 'Of all the women' indicates three or more entities, requiring the superlative 'least'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q50",
+      "question": "My cat is the _____ of the two.",
+      "options": [
+        "prettier",
+        "prettiest",
+        "more prettier",
+        "most prettiest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: prettier. When comparing exactly two entities ('of the two'), use 'the + comparative' ('the prettier'), never the superlative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q51",
+      "question": "This summary is _____ of the pair.",
+      "options": [
+        "the best",
+        "the better",
+        "best",
+        "more better"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: the better. 'Of the pair' indicates two entities, so use 'the + comparative' ('the better').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q52",
+      "question": "Your heritage is different _____ mine.",
+      "options": [
+        "than",
+        "as",
+        "from",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: from. Always use 'different from' rather than 'different than'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q53",
+      "question": "This painting is _____ than the one in the other gallery.",
+      "options": [
+        "least impressive",
+        "less impressive",
+        "lesser impressive",
+        "more less impressive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: less impressive. Comparing two items with 'than' requires the comparative 'less impressive'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q54",
+      "question": "The colder the weather gets, _____ I feel.",
+      "options": [
+        "sicker",
+        "the sicker",
+        "sickest",
+        "the sickest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: the sicker. Double comparatives require 'the + comparative' at the start of both clauses: 'The colder ..., the sicker ...'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q55",
+      "question": "No sooner had he received the letter _____ he called Maria.",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "as"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: than. 'No sooner' at the beginning of a sentence must be paired with 'than' (never 'when') to introduce the second clause.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q56",
+      "question": "A mink coat costs _____ a sable coat.",
+      "options": [
+        "twice more than",
+        "twice as much as",
+        "two times more than",
+        "twice as many as"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: twice as much as. Number-multiple comparisons use 'number multiple + as + much/many + as' (never 'twice more than'), and cost/money is non-count ('much').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q57",
+      "question": "Jim has as _____ opportunities to play tennis as I.",
+      "options": [
+        "little",
+        "few",
+        "less",
+        "much"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: few. 'Opportunities' is a plural countable noun, so 'as + few + noun + as' is required ('little' is for non-count nouns).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q58",
+      "question": "That recipe calls for _____ more sugar than mine does.",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "very"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: much. 'Sugar' is non-count and 'more' is a comparative; unequal comparatives are intensified by 'much' or 'far' (never 'many' or 'very').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q59",
+      "question": "The museum is the _____ away of the three buildings.",
+      "options": [
+        "farther",
+        "farthest",
+        "more far",
+        "most farthest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: farthest. Comparing three buildings requires the superlative degree ('the farthest').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    },
+    {
+      "id": "english-cliffs-ex-26-30-q60",
+      "question": "George Washington is _____ than John Jay.",
+      "options": [
+        "famouser",
+        "more famous",
+        "most famous",
+        "more famouser"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: more famous. Adjectives ending in '-ous' form their comparative with 'more' (never '-er').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 30: Comparisons (p. 150)"
+    }
+  ],
+  "written": []
+}

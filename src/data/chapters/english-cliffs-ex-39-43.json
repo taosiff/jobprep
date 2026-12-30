@@ -1,0 +1,826 @@
+{
+  "id": "english-cliffs-ex-39-43",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 39–43: Subjunctive, Inclusives, Know How, Concession & Problem Verbs (pp. 184–194)",
+  "subtitle": "Cliffs TOEFL Exercises 39–43: Subjunctive, Correlative Inclusives, Know/Know How, Clauses of Concession & Transitive/Intransitive Problem Verbs (50 Official Items)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Items 25–29 & Exercises 39–43 (pp. 183–195) & Official Answer Key (pp. 251–252)",
+  "summaryPoints": [
+    "Subjunctive (Item 25 / Ex 39, pp. 183–185): Verbs of urging/commanding (advise, demand, insist, move, prefer, propose, recommend, require, stipulate, suggest, urge) and impersonal adjectives (important, mandatory, necessary, obligatory, proposed, recommended, required, suggested, urgent, imperative) take 'that + subject + [verb in simple form]' (never 'should' or past/3rd-person inflection).",
+    "Inclusives (Item 26 / Ex 40, pp. 185–188): 'Not only . . . but also', 'both . . . and', and 'as well as' join grammatically parallel structures (noun + noun, adj + adj, verb + verb). Never mix 'both' with 'as well as'; with 'S1, as well as S2,', the verb agrees with S1.",
+    "Know vs. Know How (Item 27 / Ex 41, pp. 188–189): Use 'know how + [verb in infinitive]' to express skill or ability to do something; use 'know' alone before a noun, prepositional phrase, or 'that'-clause.",
+    "Clauses of Concession & Problem Verbs (Items 28–29 / Ex 42–43, pp. 189–195): Prepositions 'despite' and 'in spite of' take a noun phrase (never 'despite of' or a full clause), whereas 'although / even though / though' take 'subject + verb'. Distinguish intransitive 'rise/rose/risen', 'lie/lay/lain', 'sit/sat/sat' (NO complement) from transitive 'raise/raised/raised', 'lay/laid/laid', 'set/set/set' (MUST have a complement)."
+  ],
+  "quickFormulasOrRules": [
+    "Subjunctive: S + verb / it + be + adj + THAT + S + [V1 simple form] (no 'should', no -s, no past tense; e.g., 'be abolished', 'he call')",
+    "Inclusives: not only X but also Y  |  both X and Y  |  X as well as Y  (strict parallelism; NEVER 'both ... as well as')",
+    "Know / Know How: S + know how + [to + V1]  ||  S + know + [noun / prep phrase / (that) clause]",
+    "Concession & Problem Verbs: despite / in spite of + NP  vs.  although / even though / though + S + V  ||  Intransitive (no obj): rise, lie, sit  |  Transitive (+ obj): raise, lay, set"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex39-43-1",
+      "front": "What verb form follows 'that' after subjunctive triggers like 'demanded', 'urgent', 'stipulated', or 'propose'?",
+      "back": "The simple (base) form of the verb (V1) regardless of tense or subject — e.g., 'demanded that the student leave', 'stipulated that the rule be abolished' (no 'should', no '-s', no past tense).",
+      "mnemonic": "Subjunctive 'that' = bare V1 (even 'be' instead of 'is/was').",
+      "tag": "Ex 39 (pp. 183–185)"
+    },
+    {
+      "id": "fc-ex39-43-2",
+      "front": "What happens if 'that' is omitted after 'advise' ('I advise you...')?",
+      "back": "Use the infinitive: 'I advise you to take...' (or keep 'that' with simple form: 'I advise that you take...'). Note: 'want' is NOT a subjunctive verb.",
+      "mnemonic": "Advise + that + S + V1  OR  Advise + Obj + to V1.",
+      "tag": "Ex 39 (pp. 183, 185)"
+    },
+    {
+      "id": "fc-ex39-43-3",
+      "front": "What are the three inclusive patterns and the classic 'both' trap?",
+      "back": "'Not only ... but also', 'both ... and', and '... as well as ...' must connect parallel grammatical units. NEVER combine 'both' with 'as well as' or 'not only ... but also' with trailing 'as well'.",
+      "mnemonic": "Pairs are locked: Not only/But also, Both/And, X as well as Y.",
+      "tag": "Ex 40 (pp. 185–188)"
+    },
+    {
+      "id": "fc-ex39-43-4",
+      "front": "When do you use 'know how' vs. 'know'?",
+      "back": "'Know how' + infinitive ('to + V1') expresses ability/skill ('know how to ski'). 'Know' alone takes a noun, prepositional phrase, or sentence ('knew about the robbery', 'knew that...').",
+      "mnemonic": "Know HOW + to V1 (skill); Know + noun/prep/that-clause (fact).",
+      "tag": "Ex 41 (pp. 188–189)"
+    },
+    {
+      "id": "fc-ex39-43-5",
+      "front": "How do 'despite / in spite of' differ grammatically from 'although / even though / though'?",
+      "back": "'Despite' and 'in spite of' are prepositions followed by a NOUN PHRASE (never 'despite of'). 'Although', 'even though', and 'though' are conjunctions followed by SUBJECT + VERB.",
+      "mnemonic": "Despite (no 'of') / In spite of + NP  |  Although / Even though + S + V.",
+      "tag": "Ex 42 (pp. 189–191)"
+    },
+    {
+      "id": "fc-ex39-43-6",
+      "front": "Distinguish the principal parts of LIE (intransitive) vs. LAY (transitive).",
+      "back": "LIE (repose, no object): lie – lay – lain – lying. LAY (put/place + object): lay – laid – laid – laying. Remember: prepositional phrases ('on the bed') are NOT complements.",
+      "mnemonic": "pLAce = LAY/LAID (+ object); recLIne = LIE/LAY/LAIN (no object).",
+      "tag": "Ex 43 (pp. 191–195)"
+    },
+    {
+      "id": "fc-ex39-43-7",
+      "front": "Distinguish RISE vs. RAISE and SIT vs. SET.",
+      "back": "Intransitive (no complement): rise–rose–risen, sit–sat–sat. Transitive (must take complement): raise–raised–raised, set–set–set.",
+      "mnemonic": "rIse & sIt = Intransitive (no obj); rAise & sEt = take a complEment.",
+      "tag": "Ex 43 (pp. 191–195)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-39-43-q1",
+      "question": "Choose the grammatically correct revision: \"The teacher demanded that the student left the room.\"",
+      "options": [
+        "The teacher demanded that the student leave the room.",
+        "The teacher demanded that the student leaves the room.",
+        "The teacher demanded that the student should leave the room.",
+        "No error (the sentence is already correct)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'The teacher demanded that the student leave the room.' Subjunctive verbs like 'demand' follow 'that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 184)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q2",
+      "question": "Choose the grammatically correct revision: \"It was urgent that he called her immediately.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "It was urgent that he call her immediately.",
+        "It was urgent that he calls her immediately.",
+        "It was urgent that he would call her immediately."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'It was urgent that he call her immediately.' Impersonal expressions ('it + be + urgent + that') require the simple form of the verb ('call'), regardless of past tense 'was'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 184)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q3",
+      "question": "Choose the grammatically correct revision: \"It was very important that we delay discussion.\"",
+      "options": [
+        "It was very important that we delayed discussion.",
+        "It was very important that we should delayed discussion.",
+        "No error (the sentence is already correct).",
+        "It was very important we delayed discussion."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'Correct.' After 'It was very important that', the verb 'delay' is already in the required simple subjunctive form.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 184)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q4",
+      "question": "Choose the grammatically correct revision: \"She intends to move that the committee suspends discussion on this issue.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "She intends to move that the committee suspended discussion on this issue.",
+        "She intends to move the committee suspend discussion on this issue.",
+        "She intends to move that the committee suspend discussion on this issue."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'She intends to move that the committee suspend discussion on this issue.' 'Move' (in the parliamentary sense) triggers the subjunctive: 'that + subject + simple form (suspend)'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 184)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q5",
+      "question": "Choose the grammatically correct revision: \"The king decreed that the new laws took effect the following month.\"",
+      "options": [
+        "The king decreed that the new laws take effect the following month.",
+        "The king decreed that the new laws takes effect the following month.",
+        "The king decreed that the new laws would took effect the following month.",
+        "No error (the sentence is already correct)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'The king decreed that the new laws take effect the following month.' 'Decree' takes 'that + subject + simple form (take)'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q6",
+      "question": "Choose the grammatically correct revision: \"I propose that you should stop this rally.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "I propose that you stop this rally.",
+        "I propose that you stopped this rally.",
+        "I propose you stopping this rally."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'I propose that you stop this rally.' In formal American English (TOEFL standard), omit 'should' after 'propose that' and use the simple verb 'stop'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q7",
+      "question": "Choose the grammatically correct revision: \"I advise you take the prerequisites before registering for this course.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "I advise that you took the prerequisites before registering for this course.",
+        "I advise that you take the prerequisites before registering for this course.",
+        "I advise you taking the prerequisites before registering for this course."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'I advise that you take the prerequisites before registering for this course' OR 'I advise you to take the prerequisites before registering for this course.' 'That' must appear for the subjunctive; if 'that' is omitted, use the infinitive 'to take'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q8",
+      "question": "Choose the grammatically correct revision: \"His father prefers that he attends a different university.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "His father prefers that he attended a different university.",
+        "His father prefers he attend a different university.",
+        "His father prefers that he attend a different university."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'His father prefers that he attend a different university.' 'Prefer' requires 'that + subject + simple form (attend)', without third-person '-s'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q9",
+      "question": "Choose the grammatically correct revision: \"The faculty stipulated that the rule be abolished.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "The faculty stipulated that the rule is abolished.",
+        "The faculty stipulated that the rule was abolished.",
+        "The faculty stipulated that the rule would be abolished."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Correct.' 'Stipulate' takes the subjunctive 'that + subject + simple form', and 'be' is the simple form of 'to be'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q10",
+      "question": "Choose the grammatically correct revision: \"She urged that we found another alternative.\"",
+      "options": [
+        "No error (the sentence is already correct).",
+        "She urged that we find another alternative.",
+        "She urged that we finds another alternative.",
+        "She urged us find another alternative."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'She urged that we find another alternative.' 'Urge' requires 'that + subject + simple form (find)', not past tense 'found'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 39: Subjunctive (p. 185)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q11",
+      "question": "Julia speaks __________ Spanish but also French.",
+      "options": [
+        "both",
+        "as well as",
+        "not only",
+        "neither"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'not only'. The correlative conjunction pair is 'not only . . . but also'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 187)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q12",
+      "question": "She bought the yellow sweater __________ the beige skirt.",
+      "options": [
+        "not only",
+        "both",
+        "but also",
+        "as well as"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'as well as'. With a single connector joining two noun phrases ('the yellow sweater' and 'the beige skirt'), use 'as well as'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 187)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q13",
+      "question": "They have houses __________ in the country and in the city.",
+      "options": [
+        "both",
+        "not only",
+        "as well as",
+        "either"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'both'. The correlative pair is 'both . . . and', joining two parallel prepositional phrases.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q14",
+      "question": "He is not only industrious __________ ingenious.",
+      "options": [
+        "as well as",
+        "but also",
+        "and",
+        "both"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'but also'. It completes the correlative pair 'not only . . . but also' joining two adjectives.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q15",
+      "question": "Her children have American cousins __________ Spanish ones.",
+      "options": [
+        "both",
+        "but also",
+        "as well as",
+        "not only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'as well as'. It joins the two parallel noun phrases ('American cousins' and 'Spanish ones').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q16",
+      "question": "Their European tour includes __________ Germany and Austria but also Switzerland.",
+      "options": [
+        "both",
+        "as well as",
+        "either",
+        "not only"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'not only'. The second half 'but also Switzerland' requires 'not only' before 'Germany and Austria'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q17",
+      "question": "He bandaged the arm both tightly __________ quickly.",
+      "options": [
+        "and",
+        "as well as",
+        "but also",
+        "or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'and'. 'Both' pairs exclusively with 'and' (never 'as well as').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q18",
+      "question": "Clark not only practices law __________ teaches it.",
+      "options": [
+        "and",
+        "but also",
+        "as well as",
+        "both"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'but also'. It pairs with 'not only' to join the two parallel verb phrases ('practices law' and 'teaches it').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q19",
+      "question": "Tom Tryon was a playwright __________ an actor.",
+      "options": [
+        "both",
+        "not only",
+        "as well as",
+        "but also"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'as well as'. It joins the two parallel nouns ('a playwright' and 'an actor').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q20",
+      "question": "The bride's bouquet included roses __________ orchids.",
+      "options": [
+        "both",
+        "but also",
+        "not only",
+        "as well as"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'as well as'. It connects the two parallel nouns ('roses' and 'orchids').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 40: Inclusives (p. 188)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q21",
+      "question": "The fourth graders __________ to multiply.",
+      "options": [
+        "know how",
+        "know",
+        "knows how",
+        "knowing how"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'know how'. Expressing skill/ability before an infinitive ('to multiply') requires 'know how'; plural 'fourth graders' takes 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q22",
+      "question": "How many people here __________ to ski?",
+      "options": [
+        "know",
+        "know how",
+        "knows how",
+        "knowing how"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'know how'. Followed by the infinitive 'to ski' and plural subject 'How many people', use 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q23",
+      "question": "We __________ about Mary's engagement to James.",
+      "options": [
+        "know how",
+        "knows",
+        "know",
+        "knowing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'know'. Before a prepositional phrase ('about Mary's engagement'), use 'know', not 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q24",
+      "question": "The chemistry students __________ the formula for salt.",
+      "options": [
+        "know how",
+        "knows",
+        "are knowing",
+        "know"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'know'. Before a noun phrase ('the formula for salt'), use 'know', not 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q25",
+      "question": "Although he has been driving for fifteen years, he doesn't __________ to change a tire properly.",
+      "options": [
+        "know how",
+        "know",
+        "knows how",
+        "knew how"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'know how'. After 'doesn't', use the base form 'know how' before the infinitive 'to change'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q26",
+      "question": "Leon __________ that his friends would react to his proposition.",
+      "options": [
+        "knew how",
+        "knew",
+        "know",
+        "knows how"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'knew'. 'Know' (not 'know how') is followed by a 'that'-clause; 'would react' requires past tense 'knew'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q27",
+      "question": "Nobody __________ to get to the turnpike yesterday.",
+      "options": [
+        "knew",
+        "know how",
+        "knew how",
+        "knows how"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'knew how'. 'Yesterday' requires past tense, and the infinitive 'to get' requires 'knew how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q28",
+      "question": "The owner of the store was away, but she __________ about the robbery.",
+      "options": [
+        "knew how",
+        "know",
+        "knows",
+        "knew"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'knew'. 'Was away' indicates past tense, and the prepositional phrase 'about the robbery' takes 'knew' without 'how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q29",
+      "question": "We __________ to type before we entered the university.",
+      "options": [
+        "knew how",
+        "knew",
+        "know how",
+        "knowing how"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'knew how'. 'Before we entered' puts the action in the past, and the infinitive 'to type' requires 'knew how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q30",
+      "question": "He doesn't __________ to dance, but he tries.",
+      "options": [
+        "know",
+        "know how",
+        "knows how",
+        "knew how"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'know how'. Following 'doesn't' and preceding the infinitive 'to dance', use 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 41: Know/Know How (p. 189)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q31",
+      "question": "Rewrite the sentence incorporating \"although\": \"Despite her dislike for coffee, she drank it to keep herself warm.\"",
+      "options": [
+        "Although her dislike for coffee, she drank it to keep herself warm.",
+        "Although she dislikes coffee, she drank it to keep herself warm.",
+        "Although she disliked coffee, she drank it to keep herself warm.",
+        "Although of her dislike for coffee, she drank it to keep herself warm."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'Although she disliked coffee, she drank it to keep herself warm.' 'Although' must be followed by a full subject + verb clause in matching past tense.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q32",
+      "question": "Rewrite the sentence incorporating \"in spite of\": \"Mary will take a plane, even though she dislikes flying.\"",
+      "options": [
+        "Mary will take a plane in spite of she dislikes flying.",
+        "Mary will take a plane despite of her dislike of flying.",
+        "Mary will take a plane in spite her dislike of flying.",
+        "Mary will take a plane in spite of her dislike of flying."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'Mary will take a plane in spite of her dislike of flying.' 'In spite of' is a preposition and must be followed by a noun phrase, not a clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q33",
+      "question": "Rewrite the sentence incorporating \"although\": \"In spite of Marcy's sadness at losing the contest, she managed to smile.\"",
+      "options": [
+        "Although Marcy was sad after losing the contest, she managed to smile.",
+        "Although Marcy's sadness at losing the contest, she managed to smile.",
+        "Although of Marcy's sadness at losing the contest, she managed to smile.",
+        "Although Marcy is sad after losing the contest, she managed to smile."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Although Marcy was sad after losing the contest, she managed to smile.' 'Although' requires a clause ('Marcy was sad') matching the past tense of 'managed'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q34",
+      "question": "Rewrite the sentence incorporating \"despite\": \"We took many pictures though the sky was cloudy.\"",
+      "options": [
+        "We took many pictures despite of the cloudy sky.",
+        "We took many pictures despite the cloudy sky.",
+        "We took many pictures despite the sky was cloudy.",
+        "We took many pictures in despite of the cloudy sky."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'We took many pictures despite the cloudy sky.' 'Despite' (never 'despite of') is a preposition and takes a noun phrase.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q35",
+      "question": "Rewrite the sentence incorporating \"even though\": \"Despite her poor memory, the old woman told interesting stories to the children.\"",
+      "options": [
+        "Even though her poor memory, the old woman told interesting stories to the children.",
+        "Even though of her poor memory, the old woman told interesting stories to the children.",
+        "Even though she had a poor memory, the old woman told interesting stories to the children.",
+        "Even though she has a poor memory, the old woman told interesting stories to the children."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'Even though she had a poor memory, the old woman told interesting stories to the children.' 'Even though' takes a subject + verb clause in past tense to match 'told'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q36",
+      "question": "Rewrite the sentence incorporating \"in spite of\": \"Though he has been absent frequently, he has managed to pass the test.\"",
+      "options": [
+        "In spite of he has been absent frequently, he has managed to pass the test.",
+        "In spite his frequent absences, he has managed to pass the test.",
+        "Despite of his frequent absences, he has managed to pass the test.",
+        "In spite of his frequent absences, he has managed to pass the test."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'In spite of his frequent absences, he has managed to pass the test.' Convert the clause into a noun phrase after 'in spite of'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q37",
+      "question": "Rewrite the sentence incorporating \"though\": \"Nancy told me the secret, despite having promised not to do so.\"",
+      "options": [
+        "Nancy told me the secret though she had promised not to do so.",
+        "Nancy told me the secret though her promise not to do so.",
+        "Nancy told me the secret though of her promise not to do so.",
+        "Nancy told me the secret despite she had promised not to do so."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'Nancy told me the secret though she had promised not to do so.' 'Though' introduces a full clause ('she had promised...') rather than a noun phrase.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q38",
+      "question": "Rewrite the sentence incorporating \"even though\": \"We plan to buy a ticket for the drawing although we know we will not win a prize.\"",
+      "options": [
+        "We plan to buy a ticket for the drawing even though our knowledge that we will not win a prize.",
+        "We plan to buy a ticket for the drawing even though we know we will not win a prize.",
+        "We plan to buy a ticket for the drawing even though of knowing we will not win a prize.",
+        "We plan to buy a ticket for the drawing despite we know we will not win a prize."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'We plan to buy a ticket for the drawing even though we know we will not win a prize.' Both 'although' and 'even though' are subordinate conjunctions taking 'subject + verb'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q39",
+      "question": "Rewrite the sentence incorporating \"even though\": \"In spite of the high prices, my daughters insist on going to the movies every Saturday.\"",
+      "options": [
+        "Even though the high prices, my daughters insist on going to the movies every Saturday.",
+        "Even though of the high prices, my daughters insist on going to the movies every Saturday.",
+        "Even though the prices are high, my daughters insist on going to the movies every Saturday.",
+        "Even though high prices, my daughters insist on going to the movies every Saturday."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'Even though the prices are high, my daughters insist on going to the movies every Saturday.' 'Even though' must introduce a clause with a subject and verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q40",
+      "question": "Rewrite the sentence incorporating \"in spite of\": \"He ate the chocolate cake even though he is on a diet.\"",
+      "options": [
+        "He ate the chocolate cake in spite of he is on a diet.",
+        "He ate the chocolate cake in spite his diet.",
+        "He ate the chocolate cake despite of his diet.",
+        "He ate the chocolate cake in spite of his diet."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'He ate the chocolate cake in spite of his diet.' 'In spite of' requires a noun phrase ('his diet').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 42: Clauses of Concession (p. 191)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q41",
+      "question": "You will see on the map that the Public Auditorium __________ north of the lake.",
+      "options": [
+        "lies",
+        "lays",
+        "laid",
+        "lain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'lies'. There is no complement ('north of the lake' is an adverbial phrase of location), so use the intransitive verb 'lie' ('lies').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q42",
+      "question": "My dog loves to __________ in the sun.",
+      "options": [
+        "set",
+        "sit",
+        "sat",
+        "setting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'sit'. 'In the sun' is a prepositional phrase, not a complement, so the intransitive verb 'sit' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q43",
+      "question": "The delivery boy __________ the groceries on the table.",
+      "options": [
+        "lay",
+        "lain",
+        "laid",
+        "lied"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'laid' (complement = 'the groceries'). Because there is a direct object, use the transitive past form 'laid' (from 'lay–laid–laid').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q44",
+      "question": "After the heavy rain, the water in the lake __________ another two feet.",
+      "options": [
+        "raised",
+        "risen",
+        "raise",
+        "rose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'rose'. 'Another two feet' is an adverbial measure, not a direct object; use the intransitive past form 'rose' (from 'rise–rose–risen').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q45",
+      "question": "The paper hangers decided to __________ the picture a few more inches.",
+      "options": [
+        "raise",
+        "rise",
+        "rose",
+        "raised"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'raise' (complement = 'the picture'). A transitive verb is required after 'to' when there is an object.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q46",
+      "question": "He was exhausted so he decided to __________ down for a little while.",
+      "options": [
+        "lay",
+        "lie",
+        "laid",
+        "lain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'lie'. There is no complement after 'down', so use the intransitive verb 'lie'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q47",
+      "question": "The workers were __________ cement for the patio when it began to rain.",
+      "options": [
+        "lying",
+        "laid",
+        "laying",
+        "lain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'laying' (complement = 'cement'). Transitive 'lay' takes '-ing' after 'were' when a direct object ('cement') follows.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q48",
+      "question": "The soldier __________ the flag when he heard the bugle blow.",
+      "options": [
+        "rose",
+        "risen",
+        "raise",
+        "raised"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'raised' (complement = 'the flag'). Because 'the flag' is the direct object, use transitive 'raised'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q49",
+      "question": "In chemistry class, we learned that hot air __________.",
+      "options": [
+        "rises",
+        "raises",
+        "rise",
+        "risen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'rises'. There is no complement, and general scientific truths take the present tense of the intransitive verb: 'rises'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    },
+    {
+      "id": "english-cliffs-ex-39-43-q50",
+      "question": "They tried to __________ the explosives carefully on the floor.",
+      "options": [
+        "sit",
+        "set",
+        "sat",
+        "sitting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'set' (complement = 'the explosives'). With a direct object ('the explosives'), use the transitive verb 'set'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 43: Problem Verbs (p. 195)"
+    }
+  ],
+  "written": []
+}

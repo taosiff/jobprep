@@ -1,0 +1,681 @@
+{
+  "id": "english-cliffs-ex-12-15",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 12–15: Verbs as Complements, Infinitive/Gerund, Pronouns & Need (pp. 83–91)",
+  "subtitle": "Cliffs TOEFL Exercises 12–15: Pronouns, Infinitives vs. Gerunds, Possessives Before Gerunds & Verb Need (60 Official Items)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 12–15 (pp. 83–92) & Official Answer Key (p. 241)",
+  "summaryPoints": [
+    "Subject vs. Complement Pronouns (Ex 12, p. 83): Use subject forms (I, he, she, we) as subjects and after 'be' ('Isn't she...?'), and complement/object forms (me, him, her, us) after verbs and prepositions ('with him', 'between you and me', 'for us teachers'). Never use 'hisself' or 'theirselves'.",
+    "Infinitive vs. Gerund Complements (Ex 13, pp. 84–89): Verbs such as decide, refuse, pretend, hope, and agree take 'to + V1'; verbs such as appreciate and risk take V-ing; adjectives (difficult, eager, anxious, ready) take 'to + V1'; prepositions—including 'to' in 'look forward to'—ALWAYS take V-ing.",
+    "Pronouns Before Infinitives vs. Gerunds (Ex 14, pp. 89–90): Before an infinitive complement, use the object/complement form ('expecting us to go', 'asked me to call'); before a gerund, use the possessive adjective or possessive noun ('his calling', 'our leaving', 'George's losing', 'the defense attorney's calling').",
+    "The Verb Need (Ex 15, pp. 90–92): Animate subjects take 'need + to V1' ('James needs to see'); inanimate subjects take either 'need + V-ing' ('my hair needs cutting') or 'need + to be + V3' ('need to be watered')."
+  ],
+  "quickFormulasOrRules": [
+    "Preposition (with, between, for) + Object Pronoun (me, him, her, us)",
+    "Verb/Preposition + Possessive (my/your/his/our/Noun's) + Gerund [V-ing]",
+    "look forward to / approve of / interested in / excuse for + Gerund [V-ing]",
+    "Animate + need + [to + V1]  |  Inanimate + need + [V-ing] OR [to be + V3]"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex12-15-1",
+      "front": "What pronoun case follows prepositions like 'between', 'with', and 'for' (e.g., 'between you and ___', 'for ___ teachers')?",
+      "back": "Complement/object pronoun: 'between you and me', 'with him', 'for us teachers'.",
+      "mnemonic": "Prepositions ALWAYS take object pronouns (me, him, her, us).",
+      "tag": "Ex 12 (p. 83)"
+    },
+    {
+      "id": "fc-ex12-15-2",
+      "front": "How do you choose between 'We/Us' in '___ girls are going' vs. 'for ___ teachers'?",
+      "back": "Remove the noun! 'We are going' (subject -> We girls); 'for us' (object of preposition -> for us teachers).",
+      "mnemonic": "Drop the noun to test the pronoun case!",
+      "tag": "Ex 12 (p. 83)"
+    },
+    {
+      "id": "fc-ex12-15-3",
+      "front": "Which reflexive pronoun forms are ALWAYS incorrect in standard English?",
+      "back": "'hisself' and 'theirselves' (always use 'himself' and 'themselves').",
+      "mnemonic": "Him + self = himself; Them + selves = themselves.",
+      "tag": "Ex 12 (p. 82–83)"
+    },
+    {
+      "id": "fc-ex12-15-4",
+      "front": "Why is 'She is looking forward to returning' correct instead of 'to return'?",
+      "back": "In 'look forward to', 'to' is a preposition, not an infinitive marker, so it must be followed by a gerund (V-ing).",
+      "mnemonic": "look forward to / object to / confess to + V-ing!",
+      "tag": "Ex 13 (p. 86, 89)"
+    },
+    {
+      "id": "fc-ex12-15-5",
+      "front": "What form of pronoun/noun comes directly before a gerund vs. before an infinitive?",
+      "back": "Possessive before a gerund ('our leaving', 'John's being'); complement/object form before an infinitive ('us to go', 'Henry to call').",
+      "mnemonic": "Possessive + V-ing | Object + to V1.",
+      "tag": "Ex 14 (pp. 89–90)"
+    },
+    {
+      "id": "fc-ex12-15-6",
+      "front": "What are the two valid ways to complete 'My hair needs ___ (cut)'?",
+      "back": "'needs cutting' (V-ing) OR 'needs to be cut' (to be + V3), because 'hair' is an inanimate subject.",
+      "mnemonic": "Thing + needs + V-ing / to be V3.",
+      "tag": "Ex 15 (p. 91)"
+    },
+    {
+      "id": "fc-ex12-15-7",
+      "front": "Which possessive adjective agrees with 'everyone' in traditional Cliffs TOEFL grammar?",
+      "back": "Singular 'his' ('Everyone has to do his own research'), not plural 'their'.",
+      "mnemonic": "Everyone/Everybody = singular -> his.",
+      "tag": "Ex 12 (p. 83)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-12-15-q1",
+      "question": "I go to school with _____ every day.",
+      "options": ["he", "him", "his", "himself"],
+      "correctIndex": 1,
+      "explanation": "The pronoun is the object of the preposition 'with', so the complement/object form 'him' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q2",
+      "question": "I see _____ at the Union every Friday.",
+      "options": ["she", "hers", "her", "herself"],
+      "correctIndex": 2,
+      "explanation": "'Her' is the direct object of the verb 'see'. A reflexive pronoun ('herself') would only be used if the subject and object were the same person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q3",
+      "question": "She speaks to _____ every morning.",
+      "options": ["we", "our", "ourselves", "us"],
+      "correctIndex": 3,
+      "explanation": "Following the preposition 'to', use the object pronoun 'us'. ('Ourselves' would require 'we' as the subject.)",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q4",
+      "question": "Isn't _____ a nice person?",
+      "options": ["she", "her", "hers", "herself"],
+      "correctIndex": 0,
+      "explanation": "In a question with the linking verb 'is' ('She is a nice person'), the subject pronoun 'she' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q5",
+      "question": "_____ is going to New York on vacation.",
+      "options": ["Him", "He", "His", "Himself"],
+      "correctIndex": 1,
+      "explanation": "As the subject of the verb 'is going', the subject pronoun 'He' must be used.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q6",
+      "question": "_____ and John gave the money to the boy.",
+      "options": ["Her", "Hers", "She", "Herself"],
+      "correctIndex": 2,
+      "explanation": "In a compound subject ('___ and John'), both parts must be in the subject form: 'She and John'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q7",
+      "question": "_____ record is scratched and _____ is too.",
+      "options": ["Yours, mine", "Your, my", "Yours, my", "Your, mine"],
+      "correctIndex": 3,
+      "explanation": "Before the noun 'record', use the possessive adjective 'Your'; standing alone without a noun, use the possessive pronoun 'mine'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q8",
+      "question": "I hurt _____ leg.",
+      "options": ["my", "mine", "the", "me"],
+      "correctIndex": 0,
+      "explanation": "In standard English, a possessive adjective ('my') is used before parts of the body ('my leg'), rather than the definite article 'the'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q9",
+      "question": "John bought _____ a new coat.",
+      "options": ["herself", "himself", "hisself", "him"],
+      "correctIndex": 1,
+      "explanation": "When the masculine singular subject ('John') performs an action for himself, use 'himself'. ('Hisself' is always incorrect.)",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q10",
+      "question": "_____ girls are going camping over the weekend.",
+      "options": ["Us", "Our", "We", "Ourselves"],
+      "correctIndex": 2,
+      "explanation": "The pronoun is the subject of 'are going' ('We are going'). An appositive noun ('girls') does not change the subject case 'We'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q11",
+      "question": "Mr. Jones cut _____ shaving.",
+      "options": ["hisself", "him", "his", "himself"],
+      "correctIndex": 3,
+      "explanation": "Because Mr. Jones is both the subject and the object of 'cut', the reflexive pronoun 'himself' is needed. 'Hisself' is never standard.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q12",
+      "question": "We like _____ new car very much.",
+      "options": ["our", "ours", "us", "ourselves"],
+      "correctIndex": 0,
+      "explanation": "Before the noun phrase 'new car', the possessive adjective 'our' (not the possessive pronoun 'ours') is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q13",
+      "question": "The dog bit _____ on the leg.",
+      "options": ["she", "her", "hers", "herself"],
+      "correctIndex": 1,
+      "explanation": "The pronoun is the direct object of the verb 'bit', requiring the object form 'her'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q14",
+      "question": "John _____ went to the meeting.",
+      "options": ["he", "him", "himself", "hisself"],
+      "correctIndex": 2,
+      "explanation": "The reflexive pronoun 'himself' is used right after the subject 'John' for emphasis (meaning John personally/alone).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q15",
+      "question": "You'll stick _____ with the pins if you are not careful.",
+      "options": ["you", "your", "yours", "yourself"],
+      "correctIndex": 3,
+      "explanation": "When the subject ('You') and the object of the verb ('stick') are the same person, use the reflexive pronoun 'yourself'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q16",
+      "question": "Mary and _____ would rather go to the movies.",
+      "options": ["I", "me", "my", "myself"],
+      "correctIndex": 0,
+      "explanation": "In a compound subject ('Mary and ___'), use the subject pronoun 'I'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q17",
+      "question": "Everyone has to do _____ own research.",
+      "options": ["their", "his", "them", "theirs"],
+      "correctIndex": 1,
+      "explanation": "Under Cliffs TOEFL rules, indefinite pronouns such as 'everyone' are grammatically singular and take the singular possessive 'his'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q18",
+      "question": "Just between you and _____, I don't like this food.",
+      "options": ["I", "my", "me", "myself"],
+      "correctIndex": 2,
+      "explanation": "'Between' is a preposition; every pronoun in its compound object ('you and ___') must be in the object case ('me').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q19",
+      "question": "Monday is a holiday for _____ teachers.",
+      "options": ["we", "our", "ourselves", "us"],
+      "correctIndex": 3,
+      "explanation": "After the preposition 'for', use the object pronoun 'us' ('for us', even with the appositive noun 'teachers').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q20",
+      "question": "_____ car does not go as fast as _____.",
+      "options": ["Her, ours", "Hers, ours", "Her, our", "Hers, our"],
+      "correctIndex": 0,
+      "explanation": "Use the possessive adjective 'Her' before the noun 'car', and the standalone possessive pronoun 'ours' at the end of the comparison.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 12: Pronouns (p. 83)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q21",
+      "question": "The teacher decided _____ the paper.",
+      "options": ["accepting", "to accept", "accept", "to accepting"],
+      "correctIndex": 1,
+      "explanation": "'Decide' is always followed by an infinitive ('to + verb') when its complement is a verb: 'decided to accept'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q22",
+      "question": "They appreciate _____ this information.",
+      "options": ["to have", "have", "having", "to having"],
+      "correctIndex": 2,
+      "explanation": "'Appreciate' is always followed by a gerund (V-ing): 'appreciate having'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q23",
+      "question": "His father doesn't approve of his _____ to Europe.",
+      "options": ["to go", "go", "went", "going"],
+      "correctIndex": 3,
+      "explanation": "'Approve of' is a verb + preposition expression, and any verb following a preposition must be in the gerund form ('going').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q24",
+      "question": "We found it very difficult _____ a decision.",
+      "options": ["to reach", "reaching", "reach", "reached"],
+      "correctIndex": 0,
+      "explanation": "'Difficult' is in Cliffs TOEFL's list of adjectives always followed by the infinitive ('to reach'), never by a gerund.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q25",
+      "question": "Donna is interested in _____ a bar.",
+      "options": ["to open", "opening", "open", "to opening"],
+      "correctIndex": 1,
+      "explanation": "'Interested in' is an adjective + preposition phrase; after the preposition 'in', use the gerund 'opening'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q26",
+      "question": "George has no intention of _____ the city now.",
+      "options": ["to leave", "leave", "leaving", "left"],
+      "correctIndex": 2,
+      "explanation": "'Intention of' is a noun + preposition phrase; the verb following the preposition 'of' must be the gerund 'leaving'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q27",
+      "question": "We are eager _____ to school in the fall.",
+      "options": ["returning", "return", "to returning", "to return"],
+      "correctIndex": 3,
+      "explanation": "'Eager' is an adjective always followed by the infinitive ('to return').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q28",
+      "question": "You would be better off _____ this car.",
+      "options": ["buying", "to buy", "buy", "bought"],
+      "correctIndex": 0,
+      "explanation": "'Be better off' is listed among verb + preposition expressions that take a gerund complement: 'better off buying'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q29",
+      "question": "She refused _____ the gift.",
+      "options": ["accepting", "to accept", "accept", "to accepting"],
+      "correctIndex": 1,
+      "explanation": "'Refuse' is always followed by the infinitive ('to accept') when its complement is a verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q30",
+      "question": "Mary regrets _____ the one to have to tell him.",
+      "options": ["to be", "be", "being", "to being"],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: 'being'. 'Regret' takes the gerund 'being' here because she is expressing sorrow about a present/existing role.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q31",
+      "question": "George pretended _____ sick yesterday.",
+      "options": ["being", "be", "been", "to be"],
+      "correctIndex": 3,
+      "explanation": "'Pretend' is always followed by the infinitive ('to be').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q32",
+      "question": "Carlos hopes _____ his thesis this year.",
+      "options": ["to finish", "finishing", "finish", "finished"],
+      "correctIndex": 0,
+      "explanation": "'Hope' is always followed by the infinitive ('to finish').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 88)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q33",
+      "question": "They agreed _____ early.",
+      "options": ["leaving", "to leave", "leave", "left"],
+      "correctIndex": 1,
+      "explanation": "'Agree' is always followed by the infinitive ('to leave').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q34",
+      "question": "Helen was anxious _____ her family about her promotion.",
+      "options": ["telling", "tell", "to tell", "to telling"],
+      "correctIndex": 2,
+      "explanation": "'Anxious' is in Cliffs TOEFL's list of adjectives always followed by the infinitive ('to tell').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q35",
+      "question": "We are not ready _____ this research at this time.",
+      "options": ["stopping", "stop", "to stopping", "to stop"],
+      "correctIndex": 3,
+      "explanation": "'Ready' is an adjective always followed by the infinitive ('to stop').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q36",
+      "question": "Henry shouldn't risk _____ so fast.",
+      "options": ["driving", "to drive", "drive", "drove"],
+      "correctIndex": 0,
+      "explanation": "'Risk' is always followed by the gerund (V-ing): 'risk driving'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q37",
+      "question": "He demands _____ what is going on.",
+      "options": ["knowing", "to know", "know", "to knowing"],
+      "correctIndex": 1,
+      "explanation": "'Demand' is always followed by the infinitive ('to know').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q38",
+      "question": "She is looking forward to _____ to her country.",
+      "options": ["return", "to return", "returning", "returned"],
+      "correctIndex": 2,
+      "explanation": "In 'looking forward to', the word 'to' is a preposition, NOT part of an infinitive; therefore, the gerund 'returning' is required.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q39",
+      "question": "There is no excuse for _____ the room in this condition.",
+      "options": ["to leave", "leave", "left", "leaving"],
+      "correctIndex": 3,
+      "explanation": "'Excuse for' is a noun + preposition phrase; after the preposition 'for', use the gerund 'leaving'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q40",
+      "question": "Gerald returned to his home after _____ the game.",
+      "options": ["leaving", "to leave", "leave", "left"],
+      "correctIndex": 0,
+      "explanation": "'After' functions as a preposition here; any verb directly following a preposition must be in the gerund form ('leaving').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 13: Verbs as Complements (p. 89)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q41",
+      "question": "Richard is expecting _____ to go to class tomorrow.",
+      "options": ["our", "us", "we", "ours"],
+      "correctIndex": 1,
+      "explanation": "'Expect' takes an indirect object before an infinitive ('to go'), so the complement/object pronoun 'us' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q42",
+      "question": "You shouldn't rely on _____ calling you in the morning.",
+      "options": ["him", "he", "his", "himself"],
+      "correctIndex": 2,
+      "explanation": "Before the gerund 'calling', a pronoun must appear in its possessive form: 'his calling'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q43",
+      "question": "They don't approve of _____ leaving early.",
+      "options": ["us", "we", "ours", "our"],
+      "correctIndex": 3,
+      "explanation": "'Leaving' is a gerund after 'approve of', so the preceding pronoun must be the possessive adjective 'our'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q44",
+      "question": "George asked _____ to call him last night.",
+      "options": ["me", "my", "I", "mine"],
+      "correctIndex": 0,
+      "explanation": "With an infinitive complement ('to call'), the preceding pronoun must be in the complement/object form: 'me'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q45",
+      "question": "We understand _____ having to leave early.",
+      "options": ["him", "his", "he", "himself"],
+      "correctIndex": 1,
+      "explanation": "Because 'having' is a gerund, the preceding pronoun must take the possessive form 'his'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q46",
+      "question": "John resented _____ losing the paper.",
+      "options": ["George", "Georges", "George's", "for George"],
+      "correctIndex": 2,
+      "explanation": "'Resent' is followed by a gerund ('losing'), and a noun directly preceding a gerund must be in the possessive form: \"George's\".",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q47",
+      "question": "We object to _____ calling the extra witness.",
+      "options": [
+        "the defense attorney",
+        "the defense attorneys",
+        "for the defense attorney",
+        "the defense attorney's"
+      ],
+      "correctIndex": 3,
+      "explanation": "After 'object to', 'calling' is a gerund; therefore, the noun preceding it must be possessive: \"the defense attorney's\".",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q48",
+      "question": "We are expecting _____ to call us.",
+      "options": ["Henry", "Henry's", "Henrys", "for Henry"],
+      "correctIndex": 0,
+      "explanation": "Before the infinitive 'to call', the noun takes its ordinary complement form ('Henry'), NOT the possessive form.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q49",
+      "question": "They are looking forward to _____ visiting them.",
+      "options": ["us", "our", "we", "ours"],
+      "correctIndex": 1,
+      "explanation": "'Looking forward to' takes the gerund 'visiting', so the pronoun before the gerund must be possessive: 'our'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q50",
+      "question": "Susan regrets _____ being in trouble.",
+      "options": ["John", "Johns", "John's", "of John"],
+      "correctIndex": 2,
+      "explanation": "Before the gerund 'being', the noun must appear in the possessive form: \"John's\".",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 14: Pronouns with Verbs as Complements (p. 90)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q51",
+      "question": "It's too hot and my hair needs _____ (cut).",
+      "options": ["to cut", "cut", "to cutting", "cutting"],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: 'cutting or to be cut'. Because 'my hair' is an inanimate subject, 'need' takes a gerund ('cutting') or 'to be + past participle' ('to be cut').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 15: Need (p. 91)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q52",
+      "question": "The flowers need to be _____ (water).",
+      "options": ["watered", "water", "watering", "to water"],
+      "correctIndex": 0,
+      "explanation": "'The flowers' is an inanimate subject followed by 'need to be', which must be completed with the past participle 'watered'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 91)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q53",
+      "question": "James needs _____ (see) a doctor soon.",
+      "options": ["seeing", "to see", "see", "to be seen"],
+      "correctIndex": 1,
+      "explanation": "Because 'James' is an animate being, 'need' is followed by the infinitive: 'needs to see'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 91)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q54",
+      "question": "Mary will need _____ (make) a new dress for the party.",
+      "options": ["making", "make", "to make", "made"],
+      "correctIndex": 2,
+      "explanation": "'Mary' is an animate subject, so 'will need' takes the infinitive 'to make'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q55",
+      "question": "His piano needs _____ (tune).",
+      "options": ["to tune", "tune", "tuned", "tuning"],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: 'tuning or to be tuned'. Because 'His piano' is an inanimate subject, 'need' takes the gerund 'tuning' (or 'to be tuned', not a plain past participle).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q56",
+      "question": "You will need _____ (be) here at eight.",
+      "options": ["to be", "being", "be", "been"],
+      "correctIndex": 0,
+      "explanation": "With the animate subject 'You', 'will need' is followed by the infinitive 'to be'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q57",
+      "question": "The squeaky door needs to be _____ (oil).",
+      "options": ["oil", "oiled", "oiling", "to oil"],
+      "correctIndex": 1,
+      "explanation": "'The squeaky door' is inanimate; after 'needs to be', supply the past participle 'oiled'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q58",
+      "question": "I need _____ (go) shopping this afternoon.",
+      "options": ["going", "go", "to go", "gone"],
+      "correctIndex": 2,
+      "explanation": "With the animate subject 'I', 'need' takes the infinitive 'to go'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q59",
+      "question": "They need _____ (study) harder for that test.",
+      "options": ["studying", "study", "studied", "to study"],
+      "correctIndex": 3,
+      "explanation": "With the animate subject 'They', 'need' takes the infinitive 'to study'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    },
+    {
+      "id": "english-cliffs-ex-12-15-q60",
+      "question": "The house needs to be _____ (paint) soon.",
+      "options": ["painted", "paint", "painting", "to paint"],
+      "correctIndex": 0,
+      "explanation": "'The house' is an inanimate subject; after 'needs to be', supply the past participle 'painted'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 15: Need (p. 92)"
+    }
+  ],
+  "written": []
+}

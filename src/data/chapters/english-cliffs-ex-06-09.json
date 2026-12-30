@@ -1,0 +1,469 @@
+{
+  "id": "english-cliffs-ex-06-09",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 6–9: Verb Tenses — Present, Past, Present Perfect & Past Perfect (pp. 58–66)",
+  "subtitle": "Cliffs TOEFL Exercises 6, 7, 8 & 9 • Stative Verbs, Interrupted Past, Present Perfect vs Simple Past & Past Perfect Sequences",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Item 5 (Verb Tenses, pp. 57–68): Exercises 6–9 & Official Answer Key (p. 240)",
+  "summaryPoints": [
+    "Simple Present vs Present Progressive (pp. 57–58): Use Simple Present for habitual actions and stative verbs (know, believe, hear, see, smell, wish, understand, hate, love, like, want, sound, have, need, appear, seem, taste, own); use Present Progressive for actions happening right now or planned future time.",
+    "Simple Past vs Past Progressive (pp. 59–61): Use Simple Past for a completed action at a specific past time; use Past Progressive for an ongoing action at a specific past time, two simultaneous ongoing past actions (while), or an ongoing background action interrupted by a Simple Past event (when).",
+    "Present Perfect vs Simple Past (pp. 61–65): Use Present Perfect (has/have + V3) for indefinite past time, repeated past actions, or actions continuing from the past into the present (for/since, already/yet); use Simple Past whenever a definite past time marker (last night, yesterday, at ten o'clock this morning) appears.",
+    "Past Perfect vs Simple Past (pp. 65–68): When two actions occurred in the past, use Past Perfect (had + V3) for the 1st (earlier) action and Simple Past for the 2nd (later) action, especially with before, after, and when."
+  ],
+  "quickFormulasOrRules": [
+    "Stative Verbs (know, believe, smell, hate, have, own, etc.) → Simple Present / Simple Past (almost never progressive)",
+    "Interrupted Past: subject₁ + was/were + V-ing + when + subject₂ + Simple Past",
+    "Present Perfect: has/have + V3 (indefinite time, for/since, already/yet)  vs  Simple Past (yesterday, last night, specific past time)",
+    "Past Perfect Sequence: 1st action = had + V3 (after + had V3, Simple Past  ||  had V3 + before + Simple Past)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-ex0609-01",
+      "front": "List the 18 stative verbs on Cliffs p. 57 that almost never take progressive (-ing) forms.",
+      "back": "know, believe, hear, see, smell, wish, understand, hate, love, like, want, sound, have, need, appear, seem, taste, own.",
+      "mnemonic": "Senses, mind, feelings, possession (smell, believe, hate, have, own) = Simple tense even with 'now'!",
+      "tag": "Cliffs p. 57"
+    },
+    {
+      "id": "fc-cl-ex0609-02",
+      "front": "When can Present Progressive (am/is/are + V-ing) express future time (Cliffs p. 58)?",
+      "back": "When a definite future time is stated for a planned action, e.g., 'We are eating dinner at seven o'clock tonight' or 'They are driving to school tomorrow.'",
+      "mnemonic": "Planned future + time word (tonight/tomorrow) → am/is/are + V-ing.",
+      "tag": "Cliffs p. 58"
+    },
+    {
+      "id": "fc-cl-ex0609-03",
+      "front": "How do 'when' and 'while' signal Past Progressive vs Simple Past (Cliffs pp. 59–60)?",
+      "back": "'When' introduces the interrupting Simple Past action (subject₁ + was/were V-ing + when + subject₂ + Simple Past). 'While' usually links two simultaneous Past Progressive actions.",
+      "mnemonic": "When = short interrupt (V2); While = long parallel (was/were V-ing).",
+      "tag": "Cliffs pp. 59–60"
+    },
+    {
+      "id": "fc-cl-ex0609-04",
+      "front": "What is the key difference between 'for' and 'since' with Present Perfect (Cliffs p. 62)?",
+      "back": "Use 'for' + duration of time (for thirty-five years, for five hours). Use 'since' + beginning point in time (since 1975, since January).",
+      "mnemonic": "For = length of time; Since = starting point.",
+      "tag": "Cliffs p. 62"
+    },
+    {
+      "id": "fc-cl-ex0609-05",
+      "front": "How are 'already' and 'yet' used in Present Perfect sentences (Cliffs pp. 62–63)?",
+      "back": "'Already' is used in affirmative sentences (usually between has/have and V3, or at the end). 'Yet' is used at the end of negative sentences and questions (or as 'has/have + yet + infinitive').",
+      "mnemonic": "Already = Affirmative; Yet = Negative / Question.",
+      "tag": "Cliffs pp. 62–63"
+    },
+    {
+      "id": "fc-cl-ex0609-06",
+      "front": "How do 'before' and 'after' determine Past Perfect vs Simple Past (Cliffs pp. 65–66)?",
+      "back": "'After' + Past Perfect (1st action), Simple Past (2nd action). Past Perfect (1st action) + 'before' + Simple Past (2nd action).",
+      "mnemonic": "Earlier action ALWAYS gets 'had + V3'!",
+      "tag": "Cliffs pp. 65–66"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-06-09-q1",
+      "question": "Something __________ (smell) very good.",
+      "options": ["is smelling", "smells", "smell", "are smelling"],
+      "correctIndex": 1,
+      "explanation": "'Smell' is a stative verb (Cliffs p. 57) that takes the simple present rather than progressive, and singular 'something' requires 'smells'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q2",
+      "question": "We __________ (eat) dinner at seven o'clock tonight.",
+      "options": ["eat", "eats", "are eating", "is eating"],
+      "correctIndex": 2,
+      "explanation": "Present progressive ('are eating') is used to indicate a planned future action ('at seven o'clock tonight') (Cliffs p. 58).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q3",
+      "question": "He __________ (practice) the piano every day.",
+      "options": ["practices", "is practicing", "practice", "are practicing"],
+      "correctIndex": 0,
+      "explanation": "'Every day' signals a regular or habitual action, which requires the simple present: 'He practices' (Cliffs p. 57).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q4",
+      "question": "They __________ (drive) to school tomorrow.",
+      "options": ["drive", "drives", "is driving", "are driving"],
+      "correctIndex": 3,
+      "explanation": "Present progressive ('are driving') expresses a planned future action with 'tomorrow' (Cliffs p. 58).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q5",
+      "question": "I __________ (believe) you.",
+      "options": ["am believing", "believe", "believes", "is believing"],
+      "correctIndex": 1,
+      "explanation": "'Believe' is a stative verb (Cliffs p. 57) and is not used in the progressive; with 'I', use 'believe'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q6",
+      "question": "Maria __________ (have) a cold.",
+      "options": ["is having", "have", "has", "are having"],
+      "correctIndex": 2,
+      "explanation": "'Have' (in the sense of possessing an illness/cold) is a stative verb (Cliffs p. 57), so third-person singular 'Maria' takes 'has'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q7",
+      "question": "Jorge __________ (swim) right now.",
+      "options": ["is swimming", "swims", "swim", "are swimming"],
+      "correctIndex": 0,
+      "explanation": "'Right now' indicates present time with a non-stative action verb, requiring present progressive: 'is swimming' (Cliffs p. 58).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q8",
+      "question": "John __________ (hate) smoke.",
+      "options": ["is hating", "hate", "are hating", "hates"],
+      "correctIndex": 3,
+      "explanation": "'Hate' is a stative verb (Cliffs p. 57) and uses simple present; singular 'John' takes 'hates'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q9",
+      "question": "Jill always __________ (get) up at 6:00 A.M.",
+      "options": ["is getting", "gets", "get", "are getting"],
+      "correctIndex": 1,
+      "explanation": "'Always' denotes a habitual action, requiring the simple present: 'gets' (Cliffs p. 57).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q10",
+      "question": "Jerry __________ (mow) the lawn now.",
+      "options": ["mows", "mow", "is mowing", "are mowing"],
+      "correctIndex": 2,
+      "explanation": "'Now' with an active verb ('mow') requires the present progressive: 'is mowing' (Cliffs p. 58).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 6: Simple Present and Present Progressive (p. 58)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q11",
+      "question": "Gene __________ (eat) dinner when his friend called.",
+      "options": ["was eating", "ate", "were eating", "eats"],
+      "correctIndex": 0,
+      "explanation": "An ongoing past action interrupted by another past action ('when his friend called') takes the past progressive: 'was eating' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q12",
+      "question": "While Maria was cleaning the apartment, her husband __________ (sleep).",
+      "options": ["sleeps", "were sleeping", "is sleeping", "was sleeping"],
+      "correctIndex": 3,
+      "explanation": "Two simultaneous ongoing actions in the past connected by 'while' take the past progressive: 'was sleeping' (preferred by Cliffs TOEFL p. 240; 'slept' is also possible per p. 60).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q13",
+      "question": "At three o'clock this morning, Eleanor __________ (study).",
+      "options": ["studied", "was studying", "were studying", "studies"],
+      "correctIndex": 1,
+      "explanation": "An action occurring at a specific moment in the past ('At three o'clock this morning') uses the past progressive: 'was studying' (Cliffs p. 60).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q14",
+      "question": "When Mark arrived, the Johnsons __________ (have) dinner, but they stopped in order to talk to him.",
+      "options": ["had", "was having", "were having", "are having"],
+      "correctIndex": 2,
+      "explanation": "An action in progress when interrupted by a simple past event ('When Mark arrived') takes past progressive; plural 'the Johnsons' takes 'were having' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q15",
+      "question": "John __________ (go) to France last year.",
+      "options": ["went", "was going", "goes", "has gone"],
+      "correctIndex": 0,
+      "explanation": "A completed action at one specific time in the past ('last year') requires the simple past: 'went' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q16",
+      "question": "When the teacher __________ (enter) the room, the students were talking.",
+      "options": ["was entering", "enters", "were entering", "entered"],
+      "correctIndex": 3,
+      "explanation": "In the pattern 'when + subject₁ + simple past, subject₂ + past progressive', the interrupting action uses simple past: 'entered' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q17",
+      "question": "While Joan was writing the report, Henry __________ (look) for more information.",
+      "options": ["looks", "was looking", "were looking", "is looking"],
+      "correctIndex": 1,
+      "explanation": "For two simultaneous actions in the past with 'while', Cliffs TOEFL prefers past progressive in both clauses: 'was looking' (p. 240; 'looked' is also noted as possible on p. 60).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q18",
+      "question": "We __________ (see) this movie last night.",
+      "options": ["were seeing", "have seen", "saw", "see"],
+      "correctIndex": 2,
+      "explanation": "A completed action at a definite past time ('last night') requires the simple past: 'saw' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q19",
+      "question": "At one time, Mr. Roberts __________ (own) this building.",
+      "options": ["owned", "was owning", "owns", "were owning"],
+      "correctIndex": 0,
+      "explanation": "'Own' is a stative verb (p. 57) describing a completed past state ('At one time'), so it takes the simple past: 'owned'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q20",
+      "question": "Jose __________ (write) a letter to his family when his pencil __________ (break).",
+      "options": ["wrote, was breaking", "wrote, broke", "was writing, was breaking", "was writing, broke"],
+      "correctIndex": 3,
+      "explanation": "The ongoing background action takes past progressive ('was writing'), and the interrupting action after 'when' takes simple past ('broke') (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 7: Simple Past Tense and Past Progressive (p. 61)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q21",
+      "question": "John __________ (write) his report last night.",
+      "options": ["has written", "wrote", "have written", "writes"],
+      "correctIndex": 1,
+      "explanation": "Because 'last night' specifies a definite completed time in the past, simple past ('wrote') is required rather than present perfect (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q22",
+      "question": "Bob __________ (see) this movie before.",
+      "options": ["saw", "have seen", "has seen", "sees"],
+      "correctIndex": 2,
+      "explanation": "An action that happened at an indefinite time in the past ('before', without a specific past date/time) takes the present perfect: 'has seen' (Cliffs p. 61, 64).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q23",
+      "question": "Jorge __________ (read) the newspaper already.",
+      "options": ["has read", "read", "have read", "is reading"],
+      "correctIndex": 0,
+      "explanation": "'Already' in an affirmative sentence with an unspecified past time calls for the present perfect: 'has read' (Cliffs pp. 62–63).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q24",
+      "question": "Mr. Johnson __________ (work) in the same place for thirty-five years, and he is not planning to retire yet.",
+      "options": ["worked", "have worked", "works", "has worked"],
+      "correctIndex": 3,
+      "explanation": "An action that began in the past and continues into the present ('for thirty-five years' + not planning to retire yet) uses present perfect: 'has worked' (Cliffs p. 62).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q25",
+      "question": "We __________ (begin; negative) to study for the test yet.",
+      "options": ["did not begin", "have not begun", "has not begun", "had not begun"],
+      "correctIndex": 1,
+      "explanation": "Negative sentences ending in 'yet' use the present perfect pattern 'subject + has/have + not + V3 ... yet': 'have not begun' (or 'haven't begun') (Cliffs p. 63, 240).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q26",
+      "question": "George __________ (go) to the store at ten o'clock this morning.",
+      "options": ["has gone", "have gone", "went", "goes"],
+      "correctIndex": 2,
+      "explanation": "'At ten o'clock this morning' identifies one specific past time, so simple past ('went') is required (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q27",
+      "question": "Joan __________ (travel) around the world.",
+      "options": ["has traveled", "traveled", "have traveled", "travels"],
+      "correctIndex": 0,
+      "explanation": "Because no specific past time is stated (indefinite time in the past), present perfect ('has traveled') is used (Cliffs p. 61).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q28",
+      "question": "Betty __________ (write) a letter last night.",
+      "options": ["has written", "have written", "writes", "wrote"],
+      "correctIndex": 3,
+      "explanation": "The specific past time marker 'last night' requires the simple past: 'wrote' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q29",
+      "question": "Guillermo __________ (call) his employer yesterday.",
+      "options": ["has called", "called", "have called", "calls"],
+      "correctIndex": 1,
+      "explanation": "'Yesterday' marks a definite completed past time, requiring simple past: 'called' (Cliffs p. 59).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q30",
+      "question": "We __________ (see; negative) this movie yet.",
+      "options": ["did not see", "has not seen", "have not seen", "do not see"],
+      "correctIndex": 2,
+      "explanation": "Negative sentences with 'yet' take the present perfect: 'have not seen' (or 'haven't seen') (Cliffs p. 63, 240).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 8: Present Perfect and Simple Past (p. 65)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q31",
+      "question": "The policeman read the suspect his rights after he __________ (arrest) him.",
+      "options": ["had arrested", "arrested", "has arrested", "was arresting"],
+      "correctIndex": 0,
+      "explanation": "In the pattern 'subject + simple past + after + subject + past perfect', the earlier action (arresting) takes past perfect: 'had arrested' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q32",
+      "question": "After John __________ (wash) his clothes, he began to study.",
+      "options": ["washed", "has washed", "was washing", "had washed"],
+      "correctIndex": 3,
+      "explanation": "Following the formula 'after + subject + past perfect, subject + simple past', the first action takes 'had washed' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q33",
+      "question": "George __________ (wait) for one hour before the bus came.",
+      "options": ["waited", "had waited", "has waited", "waits"],
+      "correctIndex": 1,
+      "explanation": "With 'before + simple past', the earlier action takes past perfect: 'had waited' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q34",
+      "question": "Maria __________ (enter) the university after she had graduated from the community college.",
+      "options": ["had entered", "has entered", "entered", "was entering"],
+      "correctIndex": 2,
+      "explanation": "Graduating ('had graduated') happened first, so entering the university happened second and takes simple past: 'entered' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q35",
+      "question": "Jeannette __________ (wash) the pipettes after she had completed the experiment.",
+      "options": ["washed", "had washed", "has washed", "was washing"],
+      "correctIndex": 0,
+      "explanation": "Completing the experiment ('had completed') was the first action; washing the pipettes was the second action and takes simple past: 'washed' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q36",
+      "question": "Jane sent a letter to her university after she __________ (receive) her scholarship check.",
+      "options": ["received", "has received", "receives", "had received"],
+      "correctIndex": 3,
+      "explanation": "Receiving the check happened before sending the letter ('after + subject + past perfect'), so it requires 'had received' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q37",
+      "question": "After the stewardesses had served lunch to the passengers, they __________ (sit) down.",
+      "options": ["had sat", "sat", "have sat", "were sitting"],
+      "correctIndex": 1,
+      "explanation": "The 'after' clause already holds the past perfect ('had served'), so the subsequent main-clause action takes simple past: 'sat' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q38",
+      "question": "The car __________ (flip) ten times before it landed on its roof.",
+      "options": ["flipped", "has flipped", "had flipped", "was flipping"],
+      "correctIndex": 2,
+      "explanation": "The flipping occurred before the car landed ('subject + past perfect + before + subject + simple past'), requiring 'had flipped' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q39",
+      "question": "We corrected our papers after we __________ (take) the quiz.",
+      "options": ["had taken", "took", "have taken", "were taking"],
+      "correctIndex": 0,
+      "explanation": "Taking the quiz preceded correcting the papers, so the 'after' clause requires past perfect: 'had taken' (Cliffs p. 66).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    },
+    {
+      "id": "english-cliffs-ex-06-09-q40",
+      "question": "John __________ (live) in Miami for one year when his parents came to visit.",
+      "options": ["lived", "has lived", "lives", "had lived"],
+      "correctIndex": 3,
+      "explanation": "A state continuing for a duration in the past up to a second past event ('when his parents came to visit') uses the past perfect: 'had lived' (Cliffs p. 67).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 9: Past Perfect and Simple Past (p. 68)"
+    }
+  ],
+  "written": []
+}

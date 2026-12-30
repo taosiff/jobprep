@@ -1,0 +1,376 @@
+{
+  "id": "english-cliffs-ex-10-11",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 10–11: Subject-Verb Agreement & Pronouns (pp. 70–77)",
+  "subtitle": "Cliffs TOEFL Exercises 10 & 11 • Prepositional Phrases, Accompanied By, Indefinite Singulars, Either/Neither, Collective Nouns, A/The Number Of & Pronouns Intro",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Item 6 (Subject-Verb Agreement, pp. 68–78) & Item 7 (Pronouns Intro, pp. 78–79): Exercises 10–11 & Official Answer Key (p. 240)",
+  "summaryPoints": [
+    "Subject Separated from Verb (pp. 68–70): Prepositional phrases (of, on, in) and parenthetical expressions ('together with, along with, accompanied by, as well as') NEVER affect the number of the verb; match the verb solely to the main subject.",
+    "Always-Singular Indefinites & Gerund Subjects (pp. 71, 74): Everybody/everyone/everything, anybody/anyone/anything, somebody/someone/something, nobody/no one/nothing, each/every + singular noun, either/neither (alone), and gerund subjects ([verb + ing]) ALWAYS take singular verbs.",
+    "Correlatives, Collective Nouns & Number Expressions (pp. 72–77): With 'neither...nor / either...or', the verb agrees with the nearer noun; 'a number of + plural noun' takes a plural verb while 'the number of + plural noun' takes a singular verb; collective nouns (committee, crowd, jury, army, pack of dogs) and always-plural nouns with 'a pair of' take singular verbs; existential 'there' agrees with the true subject after the verb.",
+    "Subject vs Complement Pronouns (pp. 78–79): Use subject pronouns (I, you, he, she, it, we, they) in subject position, after 'be', and after 'than, as, that'; use complement pronouns (me, you, him, her, it, us, them) after verbs and prepositions."
+  ],
+  "quickFormulasOrRules": [
+    "Subject + [prepositional phrase / along with / as well as / accompanied by] + Verb → Verb agrees ONLY with Subject",
+    "Neither/Either + N₁ + nor/or + N₂ → Verb agrees with N₂ (the nearer noun)",
+    "A number of + Plural Noun + PLURAL Verb  ||  The number of + Plural Noun + SINGULAR Verb",
+    "Always-plural tools/clothes (glasses, jeans, pants, scissors) → PLURAL verb unless preceded by 'a pair of' (SINGULAR verb)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-ex1011-01",
+      "front": "Do 'together with, along with, accompanied by, as well as' make a singular subject plural (Cliffs p. 69)?",
+      "back": "No. Only 'and' creates a compound plural subject. Expressions like 'along with', 'accompanied by', and 'as well as' have NO effect on the verb.",
+      "mnemonic": "Comma-set phrases (along with / as well as) = invisible to the verb!",
+      "tag": "Cliffs pp. 69–70"
+    },
+    {
+      "id": "fc-cl-ex1011-02",
+      "front": "Which indefinite pronouns ALWAYS take singular verbs in formal English (Cliffs p. 71)?",
+      "back": "anybody, anyone, anything, nobody, no one, nothing, somebody, someone, something, everybody, everyone, everything, each + singular noun, every + singular noun, and either/neither (without or/nor).",
+      "mnemonic": "Every/Some/Any/No + body/one/thing + Each = ALWAYS Singular.",
+      "tag": "Cliffs p. 71"
+    },
+    {
+      "id": "fc-cl-ex1011-03",
+      "front": "How do 'neither...nor' and 'either...or' determine verb number (Cliffs pp. 72–73)?",
+      "back": "The verb agrees with the noun closer to it (after 'nor' or 'or'): singular noun → singular verb; plural noun → plural verb.",
+      "mnemonic": "Proximity rule: look ONLY after 'or'/'nor'!",
+      "tag": "Cliffs pp. 72–73"
+    },
+    {
+      "id": "fc-cl-ex1011-04",
+      "front": "Contrast 'a number of' vs 'the number of' + plural noun (Cliffs p. 75).",
+      "back": "'A number of + plural noun' (= many) takes a PLURAL verb. 'The number of + plural noun' (= total count) takes a SINGULAR verb.",
+      "mnemonic": "A number = Are (plural); The number = Is (singular).",
+      "tag": "Cliffs p. 75"
+    },
+    {
+      "id": "fc-cl-ex1011-05",
+      "front": "How do collective nouns and animal-group nouns behave in SVA (Cliffs pp. 74–75)?",
+      "back": "Committee, jury, crowd, army, family, team, and group nouns like 'a pack of wild dogs' are usually SINGULAR when acting as one unit.",
+      "mnemonic": "One unit (committee/crowd/jury/army/pack) → Singular verb.",
+      "tag": "Cliffs pp. 74–75"
+    },
+    {
+      "id": "fc-cl-ex1011-06",
+      "front": "How do 'glasses/jeans' vs 'a pair of jeans' and 'there is/there are' work (Cliffs pp. 76–77)?",
+      "back": "Glasses, jeans, pants, scissors are ALWAYS plural ('Your glasses were...'), unless preceded by 'a pair of' ('A pair of jeans was...'). With 'there', the verb matches the true subject after the verb.",
+      "mnemonic": "'A pair of' = 1 pair (singular); 'there' looks forward to the post-verb subject.",
+      "tag": "Cliffs pp. 76–77"
+    },
+    {
+      "id": "fc-cl-ex1011-07",
+      "front": "When do you use Subject Pronouns vs Complement Pronouns (Cliffs pp. 78–79)?",
+      "back": "Subject pronouns (I, he, she, we, they) go in subject position, after 'be' ('It was she'), and after 'than, as, that'. Complement pronouns (me, him, her, us, them) follow verbs or prepositions.",
+      "mnemonic": "Subject / after BE / than-as-that → Subject pronoun; Verb / Prep → Complement pronoun.",
+      "tag": "Cliffs pp. 78–79"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-10-11-q1",
+      "question": "John, along with twenty friends, __________ planning a party.",
+      "options": ["are", "is", "were", "have been"],
+      "correctIndex": 1,
+      "explanation": "'Along with twenty friends' does not change the number of the singular subject 'John', so the singular verb 'is' is required (Cliffs pp. 69–70).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q2",
+      "question": "The picture of the soldiers __________ back many memories.",
+      "options": ["bring", "are bringing", "brings", "have brought"],
+      "correctIndex": 2,
+      "explanation": "The subject is singular 'The picture' (not 'the soldiers' in the prepositional phrase), so it takes the singular verb 'brings' (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q3",
+      "question": "The quality of these recordings __________ not very good.",
+      "options": ["is", "are", "were", "have been"],
+      "correctIndex": 0,
+      "explanation": "Ignore the prepositional phrase 'of these recordings'; the singular subject 'The quality' requires 'is' (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q4",
+      "question": "If the duties of these officers __________ reduced, there will not be enough time to finish the project.",
+      "options": ["isn't", "wasn't", "hasn't been", "aren't"],
+      "correctIndex": 3,
+      "explanation": "The main subject is plural 'the duties' (not singular), so the plural verb 'aren't' is required (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q5",
+      "question": "The effects of cigarette smoking __________ been proven to be extremely harmful.",
+      "options": ["has", "have", "is", "was"],
+      "correctIndex": 1,
+      "explanation": "The subject is plural 'The effects' (ignoring 'of cigarette smoking'), so the plural auxiliary 'have' is required (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q6",
+      "question": "The use of credit cards in place of cash __________ increased rapidly in recent years.",
+      "options": ["have", "are", "has", "were"],
+      "correctIndex": 2,
+      "explanation": "The true subject is singular 'The use' (prepositional phrases 'of credit cards' and 'in place of cash' have no effect), so use 'has' (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q7",
+      "question": "Advertisements on television __________ becoming more competitive than ever before.",
+      "options": ["are", "is", "was", "has been"],
+      "correctIndex": 0,
+      "explanation": "The subject is plural 'Advertisements' (ignoring 'on television'), so the plural verb 'are' is required (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q8",
+      "question": "Living expenses in this country, as well as in many others, __________ at an all-time high.",
+      "options": ["is", "was", "has been", "are"],
+      "correctIndex": 3,
+      "explanation": "The subject is plural 'Living expenses' ('in this country' and 'as well as in many others' do not change the subject), so use 'are' (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q9",
+      "question": "Mr. Jones, accompanied by several members of the committee, __________ proposed some changes of the rules.",
+      "options": ["have", "has", "are", "were"],
+      "correctIndex": 1,
+      "explanation": "'Accompanied by several members...' has no effect on the singular subject 'Mr. Jones', so singular 'has' is required (Cliffs pp. 69–70).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q10",
+      "question": "The levels of intoxication __________ from subject to subject.",
+      "options": ["varies", "is varying", "vary", "has varied"],
+      "correctIndex": 2,
+      "explanation": "The subject is plural 'The levels' (ignoring 'of intoxication'), so the plural verb 'vary' is required (Cliffs p. 69).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 10: Subject-Verb Agreement (p. 70)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q11",
+      "question": "Neither Bill nor Mary __________ going to the play tonight.",
+      "options": ["is", "are", "were", "have been"],
+      "correctIndex": 0,
+      "explanation": "In 'neither...nor', the verb agrees with the noun after 'nor'; 'Mary' is singular, so use 'is' (Cliffs p. 73).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q12",
+      "question": "Anything __________ better than going to another movie tonight.",
+      "options": ["are", "were", "have been", "is"],
+      "correctIndex": 3,
+      "explanation": "'Anything' is on the list of indefinite pronouns that ALWAYS take a singular verb: 'is' (Cliffs p. 71).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q13",
+      "question": "Skating __________ becoming more popular every day.",
+      "options": ["are", "is", "were", "have been"],
+      "correctIndex": 1,
+      "explanation": "When a sentence begins with a gerund ([verb + ing] = 'Skating'), the verb must be singular: 'is' (Cliffs p. 74).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q14",
+      "question": "A number of reporters __________ at the conference yesterday.",
+      "options": ["was", "is", "were", "has been"],
+      "correctIndex": 2,
+      "explanation": "'A number of + plural noun' takes a plural verb, and 'yesterday' sets past tense → 'were' (Cliffs p. 75).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q15",
+      "question": "Everybody who __________ a fever must go home immediately.",
+      "options": ["has", "have", "are having", "were having"],
+      "correctIndex": 0,
+      "explanation": "'Everybody' always takes a singular verb, so the relative clause uses singular 'has' (Cliffs p. 71).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q16",
+      "question": "Your glasses __________ on the bureau last night.",
+      "options": ["was", "is", "has been", "were"],
+      "correctIndex": 3,
+      "explanation": "'Glasses' (eyeglasses) is always plural unless preceded by 'a pair of', so it takes plural 'were' (Cliffs p. 76).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q17",
+      "question": "There __________ some people at the meeting last night.",
+      "options": ["was", "were", "is", "has been"],
+      "correctIndex": 1,
+      "explanation": "With existential 'there', the verb agrees with the subject following the verb ('some people' = plural) → 'were' (Cliffs pp. 76–77).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q18",
+      "question": "The committee __________ already reached a decision.",
+      "options": ["have", "are", "has", "were"],
+      "correctIndex": 2,
+      "explanation": "'The committee' is a collective noun acting as a single unit, so it takes the singular verb 'has' (Cliffs p. 74).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q19",
+      "question": "A pair of jeans __________ in the washing machine this morning.",
+      "options": ["was", "were", "are", "have been"],
+      "correctIndex": 0,
+      "explanation": "Although 'jeans' alone is plural, 'a pair of jeans' is singular and takes the singular verb 'was' (Cliffs p. 76).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q20",
+      "question": "Each student __________ answered the first three questions.",
+      "options": ["have", "are", "were", "has"],
+      "correctIndex": 3,
+      "explanation": "'Each + singular noun' ALWAYS takes a singular verb: 'has' (Cliffs p. 71).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q21",
+      "question": "Either John or his wife __________ breakfast each morning.",
+      "options": ["make", "makes", "are making", "have made"],
+      "correctIndex": 1,
+      "explanation": "With 'either...or', the verb agrees with the nearer noun ('his wife' = singular), requiring 'makes' (Cliffs p. 73).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q22",
+      "question": "After she had perused the material, the secretary decided that everything __________ in order.",
+      "options": ["were", "are", "was", "have been"],
+      "correctIndex": 2,
+      "explanation": "'Everything' ALWAYS takes a singular verb, and the past-tense reporting verb 'decided' requires 'was' (Cliffs p. 71).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q23",
+      "question": "The crowd at the basketball game __________ wild with excitement.",
+      "options": ["was", "were", "are", "have been"],
+      "correctIndex": 0,
+      "explanation": "'The crowd' is a collective noun treated as a single unit, so it takes the singular verb 'was' (Cliffs p. 74).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q24",
+      "question": "A pack of wild dogs __________ frightened all the ducks away.",
+      "options": ["have", "are", "were", "has"],
+      "correctIndex": 3,
+      "explanation": "Animal-group nouns such as 'a pack of wild dogs' mean 'group' and are considered singular, taking 'has' (Cliffs p. 75).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q25",
+      "question": "The jury __________ trying to reach a decision.",
+      "options": ["are", "is", "were", "have been"],
+      "correctIndex": 1,
+      "explanation": "'The jury' is a collective noun acting as one body, so it takes the singular verb 'is' (Cliffs p. 74).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q26",
+      "question": "The army __________ eliminated this section of the training test.",
+      "options": ["have", "are", "has", "were"],
+      "correctIndex": 2,
+      "explanation": "'The army' is a collective noun acting as a single institution, so it takes singular 'has' (Cliffs p. 74).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q27",
+      "question": "The number of students who have withdrawn from class this quarter __________ appalling.",
+      "options": ["is", "are", "were", "have been"],
+      "correctIndex": 0,
+      "explanation": "'The number of + plural noun' takes a SINGULAR verb ('is'); do not be misled by 'students' or the relative clause verb 'have withdrawn' (Cliffs pp. 75–76).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q28",
+      "question": "There __________ been too many interruptions in this class.",
+      "options": ["has", "is", "was", "have"],
+      "correctIndex": 3,
+      "explanation": "After existential 'there', the true subject is plural 'too many interruptions', requiring the plural auxiliary 'have' (Cliffs pp. 76–77).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 77)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q29",
+      "question": "Every elementary school teacher __________ to take this examination.",
+      "options": ["have", "has", "are", "were"],
+      "correctIndex": 1,
+      "explanation": "'Every + singular noun' ALWAYS takes a singular verb: 'has' (Cliffs p. 71).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 78)"
+    },
+    {
+      "id": "english-cliffs-ex-10-11-q30",
+      "question": "Neither Jill nor her parents __________ seen this movie before.",
+      "options": ["has", "is", "have", "was"],
+      "correctIndex": 2,
+      "explanation": "With 'neither...nor', the verb agrees with the nearer noun after 'nor'; 'her parents' is plural, so 'have' is required (Cliffs p. 73).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 11: Subject-Verb Agreement (p. 78)"
+    }
+  ],
+  "written": []
+}

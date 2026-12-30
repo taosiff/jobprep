@@ -1,0 +1,899 @@
+{
+  "id": "english-cliffs-mt-05-06",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Mini-Test 5 & 6: Problem Vocabulary & Prepositions (pp. 289–296)",
+  "subtitle": "55 Official Cliffs TOEFL Questions (Mini-Test 5: 30 Vocabulary/Idiom Items + Mini-Test 6: 25 Section II Part B Error-Detection Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Mini-Test 5 (pp. 291–292) & Mini-Test 6 (pp. 293–296); Official Answer Key (pp. 298–299)",
+  "summaryPoints": [
+    "Mini-Test 5 Part 1 — Problem Vocabulary & Prepositions (Q1–Q15, p. 291): Tests commonly confused pairs (device/devise, costumes/customs, later/latter, prosecuted/persecuted, lose/loose, all ready/already, quite/quiet, samples/examples, too/to, accept/except) and fixed prepositional collocations (prejudice toward, participate in, fear of).",
+    "Mini-Test 5 Part 2 — Verbal Idioms (Q16–Q30, p. 292): Tests recognition of two- and three-word phrasal verbs matching underlined synonyms — count on (depend on), pass out (distribute / faint), keep on (continue), hold up (rob), put off (postpone), get along (manage), call on (ask), break off (terminate), find out (discover), drop out of (quit), turn in (submit), care for (like), and point out (indicate).",
+    "Mini-Test 6 — Error Detection (Q31–Q55 / MT6 Q1–Q25, pp. 293–296): Tests TOEFL Section II Part B error identification combining misused/confusing vocabulary (all ready vs. already, helpless vs. useless, lately vs. late, customs vs. costumes, lose vs. loose, imaginary vs. imaginative, successive vs. consecutive, formally vs. formerly) with preposition collocation errors.",
+    "Preposition & Gerund Collocations (Mini-Test 6): Master exact pairings tested repeatedly in MT6 — preposition + gerund ('in representing', 'interested in purchasing', 'dispensed with reading'), 'According to', 'wait for' (vs. 'wait on'), 'look after' (vs. 'look over'), 'deprived of', 'participating in', 'related to', 'figure out', 'on the corner', 'depending on', 'insisted on', 'Admittance to', and 'known for'."
+  ],
+  "quickFormulasOrRules": [
+    "Gerund after Preposition: in representing | interested in purchasing | dispensed with reading  (NEVER prep + bare verb or infinitive after 'interested')",
+    "Exact Collocations: participate IN | deprived OF | related TO | depend ON | insist ON | admittance TO | known FOR | prejudice TOWARD | fear OF",
+    "Confused Words in MT5–6: devise (V) vs. device (N); lose (V) vs. loose (Adj); late (tardy) vs. lately (recently); formally (officially) vs. formerly (previously); consecutive (uninterrupted days) vs. successive (separate events)",
+    "Idiom Precision: wait FOR (await) vs. wait ON (serve); look AFTER (care for) vs. look OVER (inspect); figure OUT (calculate) vs. figure ON (expect); on the corner OF (streets)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-mt05-06-1",
+      "front": "What is the difference between 'wait for' and 'wait on', and between 'look after' and 'look over'?",
+      "back": "'Wait for' = await someone/something ('a job waiting for him'). 'Wait on' = serve customers. 'Look after' = take care of ('look after plants'). 'Look over' = inspect/examine briefly.",
+      "mnemonic": "Wait FOR = await; Look AFTER = care for.",
+      "tag": "Mini-Test 6 • Q6, Q7"
+    },
+    {
+      "id": "fc-mt05-06-2",
+      "front": "Which preposition follows 'interested', 'deprived', 'related', 'depend', 'insist', 'admittance', and 'known'?",
+      "back": "interested IN (+ V-ing), deprived OF, related TO, depend ON, insist ON, admittance TO, known FOR (reason/fame).",
+      "mnemonic": "Interested IN, Deprived OF, Related TO, Depend/Insist ON, Admittance TO, Known FOR.",
+      "tag": "Mini-Test 6 • Q8, Q11, Q16, Q18–20, Q24–25"
+    },
+    {
+      "id": "fc-mt05-06-3",
+      "front": "Why are 'Consecutive' and 'Successive' distinguished in Mini-Test 6 Q22?",
+      "back": "'Consecutive' indicates an uninterrupted sequence ('three consecutive days: May 15, 16, and 17'). 'Successive' indicates a series of separate events (e.g., two successive Olympic Games).",
+      "mnemonic": "Consecutive = continuous calendar sequence; Successive = separate events in order.",
+      "tag": "Mini-Test 6 • Q22"
+    },
+    {
+      "id": "fc-mt05-06-4",
+      "front": "Distinguish 'Late' vs. 'Lately' and 'Formally' vs. 'Formerly'.",
+      "back": "'Late' (adj/adv) = not punctual ('arrives late'); 'Lately' (adv) = recently. 'Formally' = officially / in formal attire; 'Formerly' = previously ('formerly from Pennsylvania').",
+      "mnemonic": "lateLY = recentLY; formerLY = previousLY.",
+      "tag": "Mini-Test 6 • Q5, Q23"
+    },
+    {
+      "id": "fc-mt05-06-5",
+      "front": "What verb form follows 'in', 'interested in', and 'dispensed with'?",
+      "back": "A gerund (V-ing): 'in representing' (not 'in represent'), 'interested in purchasing' (not 'to purchase'), 'dispensed with reading' (not 'to reading').",
+      "mnemonic": "Preposition + V-ing (never bare V1 or 'to V1').",
+      "tag": "Mini-Test 6 • Q2, Q16, Q17"
+    },
+    {
+      "id": "fc-mt05-06-6",
+      "front": "Compare 'Devise' vs. 'Device', 'Costumes' vs. 'Customs', and 'Helpless' vs. 'Useless'.",
+      "back": "'Devise' = verb (invent); 'Device' = noun (gadget). 'Costumes' = outfits; 'Customs' = traditions. 'Useless' = ineffective/pointless (action/object); 'Helpless' = unable to help oneself (person).",
+      "mnemonic": "deviSe = verb; costUme = sUit; UseLess = pointless.",
+      "tag": "Mini-Test 5 Q1–2; Mini-Test 6 Q3, Q13"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-mt-05-06-q1",
+      "question": "Select the correct word(s) to complete the sentence: \"Scientists are trying to (___) an inexpensive substitute for gasoline.\"",
+      "options": [
+        "device",
+        "advice",
+        "advise",
+        "devise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'devise' (verb meaning to invent or create after 'trying to'). 'Device' is a noun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q2",
+      "question": "Select the correct word(s) to complete the sentence: \"On Halloween night, most children dress in (___) and go from house to house asking for treats.\"",
+      "options": [
+        "costumes",
+        "customs",
+        "custom",
+        "consumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'costumes' (special outfits worn for Halloween). 'Customs' refers to cultural traditions.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q3",
+      "question": "Select the correct word(s) to complete the sentence: \"Mr. Miller's prejudice (___) his neighbors caused him to be ostracized.\"",
+      "options": [
+        "against of",
+        "toward",
+        "into",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'toward' ('prejudice toward' someone).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q4",
+      "question": "Select the correct word(s) to complete the sentence: \"(___) geology, Herman is studying math, French, and literature.\"",
+      "options": [
+        "Except",
+        "Besides",
+        "Aside",
+        "Beside"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'Besides' (preposition meaning 'in addition to'). 'Beside' means next to.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q5",
+      "question": "Select the correct word(s) to complete the sentence: \"Melanie said that she would arrive (___) than the rest of us.\"",
+      "options": [
+        "later",
+        "latter",
+        "lately",
+        "late"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'later' (comparative adverb of time before 'than'). 'Latter' refers to the second of two mentioned items.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q6",
+      "question": "Select the correct word(s) to complete the sentence: \"Despite his sore muscle, Paul planned on participating (___) the Olympic skating.\"",
+      "options": [
+        "in",
+        "at",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'in' (verb + preposition collocation: 'participate in').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q7",
+      "question": "Select the correct word(s) to complete the sentence: \"A fear (___) closed-in areas is called claustrophobia.\"",
+      "options": [
+        "at",
+        "of",
+        "with",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'of' ('fear' takes 'of' or 'for', here 'fear of').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q8",
+      "question": "Select the correct word(s) to complete the sentence: \"After being apprehended, all hijackers are (___).\"",
+      "options": [
+        "prosecuted",
+        "persecuted",
+        "proceeded",
+        "preceded"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'prosecuted' (charged and tried in a legal process). 'Persecuted' means harassed or tortured.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q9",
+      "question": "Select the correct word(s) to complete the sentence: \"Mitzi didn't (___) any time in applying for the teaching position in math.\"",
+      "options": [
+        "lose",
+        "lost",
+        "loose",
+        "loss"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'lose' (verb meaning waste/miss after 'didn't'). 'Loose' is an adjective meaning not tight.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q10",
+      "question": "Select the correct word(s) to complete the sentence: \"The letters were (___) for mailing when we realized that we had written the wrong addresses on the envelopes.\"",
+      "options": [
+        "altogether",
+        "already",
+        "all right",
+        "all ready"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'all ready' (completely prepared). 'Already' means prior to this time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q11",
+      "question": "Select the correct word(s) to complete the sentence: \"This report is (___) complete and needs no revision.\"",
+      "options": [
+        "quietly",
+        "quiet",
+        "quit",
+        "quite"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'quite' (adverb meaning completely). 'Quiet' means silent; 'quit' means stop.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q12",
+      "question": "Select the correct word(s) to complete the sentence: \"Professor Baker teaches the same number of hours per week as Professor Jones, but the (___) always looks more tired.\"",
+      "options": [
+        "late",
+        "latest",
+        "later",
+        "latter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'latter' (the second of two people mentioned, Professor Jones). 'Later' refers to time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q13",
+      "question": "Select the correct word(s) to complete the sentence: \"Ms. Davis asked us to help pass (___) some free (___).\"",
+      "options": [
+        "up, examples",
+        "out, samples",
+        "out, examples",
+        "up, samples"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'out, samples' ('pass out' = distribute; 'samples' = representative parts/free items).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q14",
+      "question": "Select the correct word(s) to complete the sentence: \"Julie's skirt will be (___) (___) for her sister to wear.\"",
+      "options": [
+        "too, loose",
+        "to, lose",
+        "to, loose",
+        "too, lose"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'too, loose' ('too' = excessively; 'loose' = adjective meaning not tight).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q15",
+      "question": "Select the correct word(s) to complete the sentence: \"Even though Marlon Brando had won an Oscar, he refused to (___) it at the presentation ceremonies.\"",
+      "options": [
+        "except",
+        "access",
+        "excess",
+        "accept"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'accept' (verb meaning to receive what is offered). 'Except' is a preposition meaning excluding.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q16",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Louis was [depending on] the Pittsburgh Steelers to win the championship.\"",
+      "options": [
+        "picking out",
+        "calling on",
+        "holding on to",
+        "counting on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'counting on' (relying on, depending on).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q17",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Dr. Clements [distributed] the materials at the deans' conference.\"",
+      "options": [
+        "brought up",
+        "turned in",
+        "picked out",
+        "passed out"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'passed out' (distributed / handed out).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q18",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Archeologists [continue] searching for buried Egyptian treasures.\"",
+      "options": [
+        "keep on",
+        "give up",
+        "do away with",
+        "put off"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'keep on' (continue).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q19",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Four armed men [robbed] the bank last week and escaped with an undetermined amount of cash.\"",
+      "options": [
+        "pointed out",
+        "held up",
+        "broke off",
+        "ran into"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'held up' (robbed at gunpoint).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q20",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"We had to [postpone] the meeting because too many people had the flu.\"",
+      "options": [
+        "turn in",
+        "break off",
+        "put off",
+        "drop out of"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'put off' (postpone).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q21",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"When Karen became ill, her colleagues had to [manage] without her.\"",
+      "options": [
+        "take off",
+        "get up",
+        "get along",
+        "give up"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'get along' (manage to cope/survive; synonymous with 'get by').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q22",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"The department chairman [asked] his staff to help with the registration.\"",
+      "options": [
+        "counted on",
+        "saw about",
+        "looked into",
+        "called on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'called on' (asked/requested).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q23",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"If we [terminate] our relations with that country, we'll have to find another supplier of raw materials.\"",
+      "options": [
+        "do away with",
+        "break off",
+        "draw up",
+        "put off"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'break off' (end/terminate).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q24",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"After arriving at the check-in counter, Dennis [discovered] that he was in the wrong airport.\"",
+      "options": [
+        "pointed out",
+        "figured out",
+        "checked out",
+        "found out"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'found out' (discovered).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q25",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Kevin [quit] the engineering program because he found it too difficult.\"",
+      "options": [
+        "dropped out of",
+        "came down with",
+        "checked out of",
+        "held on to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official key: 'dropped out of' (quit/withdrew from an academic program).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q26",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"The gasoline fumes caused Mike to [faint].\"",
+      "options": [
+        "give up",
+        "pass out",
+        "turn in",
+        "break off"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'pass out' (faint/lose consciousness).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q27",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"The baseball game had to be [postponed] because of the inclement weather.\"",
+      "options": [
+        "called on",
+        "held up",
+        "put off",
+        "put on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'put off' (postponed).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q28",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"All bids for the project had to be [submitted] by November 1.\"",
+      "options": [
+        "drawn up",
+        "passed out",
+        "picked out",
+        "turned in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official key: 'turned in' (submitted).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q29",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"Because she is so tall, Sandy doesn't [like] high-heeled shoes.\"",
+      "options": [
+        "watch out for",
+        "pick out",
+        "care for",
+        "look after"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official key: 'care for' (like).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q30",
+      "question": "Choose the verbal idiom that means the same as the bracketed word(s): \"My adviser [indicated] numerous errors in my proposal and told me to rewrite it.\"",
+      "options": [
+        "figured out",
+        "pointed out",
+        "brought up",
+        "found out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official key: 'pointed out' (indicated/highlighted).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 5 (pp. 291–292)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q31",
+      "question": "(A) [Even though] the girls have (B) [all ready] visited St. Augustine, (C) [they] want (D) [to return to] the Castillo de San Marcos.",
+      "options": [
+        "(A) Even though",
+        "(B) all ready",
+        "(C) they",
+        "(D) to return to"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'already'. 'Already' (adverb) indicates an action completed prior to the present; 'all ready' means completely prepared.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q32",
+      "question": "(A) [As a result of] his inconsistency (B) [in represent] his constituents, the senator was not (C) [reelected] (D) [to the state legislature].",
+      "options": [
+        "(A) As a result of",
+        "(B) in represent",
+        "(C) reelected",
+        "(D) to the state legislature"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'in representing'. A preposition ('in') must be followed by a gerund (V-ing), never a bare verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q33",
+      "question": "(A) [Knowing that] it would be (B) [helpless] to continue (C) [working] for a nearly bankrupt company, Louise decided to go away and find (D) [another type] of employment.",
+      "options": [
+        "(A) Knowing that",
+        "(B) helpless",
+        "(C) working",
+        "(D) another type"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'useless'. 'Helpless' describes an inability to act (usually animate); 'useless' describes an ineffective or pointless course of action.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q34",
+      "question": "(A) [Excepting for] (B) [the] graduate students, (C) [everyone] will have (D) [to take] the tests on the same day.",
+      "options": [
+        "(A) Excepting for",
+        "(B) the",
+        "(C) everyone",
+        "(D) to take"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'Except for' (or 'Except'). 'Excepting' is not used in this prepositional construction.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q35",
+      "question": "John (A) [always] arrives (B) [lately] for his chemistry class even though he (C) [leaves] his dormitory (D) [in plenty of time].",
+      "options": [
+        "(A) always",
+        "(B) lately",
+        "(C) leaves",
+        "(D) in plenty of time"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'late'. 'Late' is both an adjective and an adverb meaning tardy/not punctual; 'lately' means recently.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q36",
+      "question": "Soon after Mel (A) [has finished] his thesis, he will (B) [leave] for Boston, (C) [where] he has a job waiting (D) [on him].",
+      "options": [
+        "(A) has finished",
+        "(B) leave",
+        "(C) where",
+        "(D) on him"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'for him'. The idiom 'wait for' means to await someone; 'wait on' means to serve (as a waiter).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q37",
+      "question": "The Nelsons asked (A) [us] to (B) [look over] their plants for them while they were (C) [away] (D) [on vacation].",
+      "options": [
+        "(A) us",
+        "(B) look over",
+        "(C) away",
+        "(D) on vacation"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'look after' (or 'take care of'). 'Look over' means to examine/inspect briefly, whereas 'look after' means to care for.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q38",
+      "question": "(A) [The] refugees are very much (B) [upset] because they (C) [have been] (D) [deprived to] their homeland and their families.",
+      "options": [
+        "(A) The",
+        "(B) upset",
+        "(C) have been",
+        "(D) deprived to"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'deprived of'. The verb 'deprive' collocates with the preposition 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q39",
+      "question": "(A) [According] the weatherman, (B) [there is] a fifty percent chance of rain (C) [forecast] for today and a greater chance for (D) [over the weekend].",
+      "options": [
+        "(A) According",
+        "(B) there is",
+        "(C) forecast",
+        "(D) over the weekend"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'According to'. The prepositional phrase requires 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q40",
+      "question": "(A) [The] athlete was disqualified (B) [from] the tournament (C) [for] participating (D) [at] an illegal demonstration.",
+      "options": [
+        "(A) The",
+        "(B) from",
+        "(C) for",
+        "(D) at"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'in'. The verb 'participate' takes the preposition 'in' ('participating in').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q41",
+      "question": "My English teacher said we (A) [should write] another composition for tomorrow (B) [related for] our experience (C) [at] last (D) [week's] workshop.",
+      "options": [
+        "(A) should write",
+        "(B) related for",
+        "(C) at",
+        "(D) week's"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'related to'. The adjective/participle 'related' collocates with 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q42",
+      "question": "If it (A) [had not been] for the computerized register tape (B) [from the grocery] store, I (C) [never] would have been able to (D) [figure on] my expenditures.",
+      "options": [
+        "(A) had not been",
+        "(B) from the grocery",
+        "(C) never",
+        "(D) figure on"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'figure out' (calculate/determine). 'Figure on' means to expect or rely on.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q43",
+      "question": "Eric and his sister (A) [won first prize] for the (B) [most] elaborate (C) [customs] they had worn to (D) [the Halloween] party.",
+      "options": [
+        "(A) won first prize",
+        "(B) most",
+        "(C) customs",
+        "(D) the Halloween"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'costumes'. 'Costumes' are outfits worn for a party or play; 'customs' are traditional practices.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q44",
+      "question": "Our new office building (A) [will be located] downtown (B) [in the corner] (C) [of] Euclid Avenue (D) [and] East Ninth Street.",
+      "options": [
+        "(A) will be located",
+        "(B) in the corner",
+        "(C) of",
+        "(D) and"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'on the corner'. An outdoor intersection of two streets takes 'on the corner of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q45",
+      "question": "(A) [After checking out] the motor and the carburetor (B) [for problems], Jesse found that the noise (C) [was caused] by a (D) [lose] fan belt.",
+      "options": [
+        "(A) After checking out",
+        "(B) for problems",
+        "(C) was caused",
+        "(D) lose"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'loose' (adjective meaning not tight). 'Lose' is a verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q46",
+      "question": "The customer (A) [said he] was interested (B) [to purchase] (C) [a] CD/ROM reader (D) [for] his office.",
+      "options": [
+        "(A) said he",
+        "(B) to purchase",
+        "(C) a",
+        "(D) for"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'in purchasing'. 'Interested' takes the preposition 'in' + gerund ('interested in purchasing').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q47",
+      "question": "(A) [Because the committee was anxious] to attend the celebration, (B) [the] president dispensed (C) [to reading] the (D) [minutes].",
+      "options": [
+        "(A) Because the committee was anxious",
+        "(B) the",
+        "(C) to reading",
+        "(D) minutes"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'with reading'. The phrasal verb is 'dispense with' (do away with / skip).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q48",
+      "question": "(A) [Scientists] were (B) [interested about] the radioactivity (C) [emanating] (D) [from] the nuclear power plant.",
+      "options": [
+        "(A) Scientists",
+        "(B) interested about",
+        "(C) emanating",
+        "(D) from"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'interested in'. The adjective 'interested' takes 'in', not 'about'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q49",
+      "question": "The coach was (A) [depending for] his team (B) [to win] the game (C) [so that] they would have a chance to play (D) [in the Super Bowl].",
+      "options": [
+        "(A) depending for",
+        "(B) to win",
+        "(C) so that",
+        "(D) in the Super Bowl"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'depending on'. The verb 'depend' collocates with 'on'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q50",
+      "question": "Because it was (A) [faster], John (B) [insisted in] (C) [my taking] the plane to Miami (D) [instead of] the train.",
+      "options": [
+        "(A) faster",
+        "(B) insisted in",
+        "(C) my taking",
+        "(D) instead of"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'insisted on'. The verb 'insist' takes the preposition 'on', not 'in'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q51",
+      "question": "His (A) [highly] (B) [imaginary] composition won (C) [the] judges' approval and (D) [the first prize] in the high school essay contest.",
+      "options": [
+        "(A) highly",
+        "(B) imaginary",
+        "(C) the",
+        "(D) the first prize"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'imaginative' (creative, showing great imagination). 'Imaginary' means unreal or nonexistent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q52",
+      "question": "The spring conference (A) [will be held] (B) [in] Milwaukee on three (C) [successive] days, (D) [namely] May 15, 16, and 17.",
+      "options": [
+        "(A) will be held",
+        "(B) in",
+        "(C) successive",
+        "(D) namely"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'consecutive'. 'Consecutive' indicates an uninterrupted sequence (May 15, 16, 17); 'successive' indicates a series of separate events.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q53",
+      "question": "Although Clyde is (A) [formally] from Pennsylvania, he finds (B) [difficult] (C) [to get used to] the cold winters we (D) [are having].",
+      "options": [
+        "(A) formally",
+        "(B) difficult",
+        "(C) to get used to",
+        "(D) are having"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'formerly' (previously/originally). 'Formally' means officially or in formal dress.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q54",
+      "question": "(A) [Admittance for] the inauguration (B) [ceremonies] was only (C) [by] special invitation (D) [of the committee].",
+      "options": [
+        "(A) Admittance for",
+        "(B) ceremonies",
+        "(C) by",
+        "(D) of the committee"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'Admittance to'. The noun 'admittance' collocates with 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    },
+    {
+      "id": "english-cliffs-mt-05-06-q55",
+      "question": "Paris (A) [has been] well (B) [known about] (C) [its] famous monuments, beautiful music, and wonderful restaurants (D) [for over] one hundred years.",
+      "options": [
+        "(A) has been",
+        "(B) known about",
+        "(C) its",
+        "(D) for over"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'known for'. 'Known for' indicates the reason/attribute for which something is famous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 6 (pp. 293–296)"
+    }
+  ],
+  "written": []
+}

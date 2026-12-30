@@ -1,0 +1,626 @@
+{
+  "id": "english-cliffs-ex-16-20",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 16–20: Embedded Questions, Tag Questions, Affirmative & Negative Agreement (pp. 96–102)",
+  "subtitle": "Cliffs TOEFL Exercises 16–20: Embedded Question Word Order, Tag Questions, So/Too & Either/Neither Agreement (50 Official Items)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 16–20 (pp. 94–101) & Official Answer Key (pp. 241–242)",
+  "summaryPoints": [
+    "Embedded Questions (Ex 16, pp. 94–96): When a question is embedded inside a statement or another question, use statement word order (question word + subject + verb) with NO auxiliary inversion ('Do you know how tall John is?'). Exception: subject questions ('who will be elected') keep normal order.",
+    "Tag Questions (Ex 17, pp. 97–98): Repeat the same auxiliary (or do/does/did if none), keep the same tense and subject pronoun (or pseudo-subject 'there'/'it'), and reverse polarity. Watch contractions: \"She's been\" = \"She has been\" -> \"hasn't she?\".",
+    "Affirmative Agreement (Ex 18, pp. 98–100): Use 'and + subject + aux/be/do + too' or 'and + so + aux/be/do + subject'. When 'have' is a main verb ('He has an appointment'), standard American English uses 'do/does/did' ('and so do I'); when 'have' is an auxiliary ('She has written'), use 'have/has' ('and so have her friends').",
+    "Negative Agreement (Ex 19–20, pp. 100–101): Use 'either' with a negative auxiliary ('and he doesn't either') OR 'neither' with a positive auxiliary ('and neither did Tim'). Never combine 'neither' with a negative verb."
+  ],
+  "quickFormulasOrRules": [
+    "Embedded Question: main clause + Q-word + Subject + Verb (no 'do/does/did' inversion)",
+    "Tag Question: [+] statement, [-] tag?  |  [-] statement, [+] tag?  (She's been -> hasn't she?)",
+    "Affirmative: ... and + [S + aux/be/do + too]  OR  [so + aux/be/do + S]",
+    "Negative: ... and + [S + neg aux/be + either]  OR  [neither + pos aux/be + S]"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex16-20-1",
+      "front": "What word order rule governs embedded questions like 'How tall is John? Do you know ___?'",
+      "back": "Question word + subject + verb: 'Do you know how tall John is?' (Do NOT invert 'is' before 'John'.)",
+      "mnemonic": "Embedded = Q-word + S + V (statement order, NO inversion).",
+      "tag": "Ex 16 (pp. 94–96)"
+    },
+    {
+      "id": "fc-ex16-20-2",
+      "front": "In 'How much will it cost? The mechanic told me ___', why does 'will' change to 'would'?",
+      "back": "Sequence of tenses after past-tense reporting verb 'told me': 'how much it would cost to repair the car'.",
+      "mnemonic": "Past main verb ('told') -> 'will' shifts to 'would' + S + V.",
+      "tag": "Ex 16 (p. 96)"
+    },
+    {
+      "id": "fc-ex16-20-3",
+      "front": "What is the tag question for \"She's been studying English for two years, ___?\"",
+      "back": "\"hasn't she?\" — because \"She's been\" is the contraction of \"She has been\", not \"She is\".",
+      "mnemonic": "'s + V3 ('s been) = HAS -> hasn't!",
+      "tag": "Ex 17 (pp. 97–98)"
+    },
+    {
+      "id": "fc-ex16-20-4",
+      "front": "What is the tag question for \"There's an exam tomorrow, ___?\" vs. \"There aren't any peaches left, ___?\"",
+      "back": "\"isn't there?\" and \"are there?\" — keep the pseudo-subject 'there' (never change it to 'it' or 'they').",
+      "mnemonic": "There is -> isn't there? | There aren't -> are there?",
+      "tag": "Ex 17 (pp. 97–98)"
+    },
+    {
+      "id": "fc-ex16-20-5",
+      "front": "Compare: 'He has an early appointment, and so ___ I' vs. 'She has already written..., and so ___ her friends.'",
+      "back": "1) 'do' ('has' is a main verb meaning possesses -> use 'do' in American English); 2) 'have' ('has written' is auxiliary -> repeat 'have').",
+      "mnemonic": "Main verb have -> do/does/did | Aux have + V3 -> have/has!",
+      "tag": "Ex 18 (p. 100)"
+    },
+    {
+      "id": "fc-ex16-20-6",
+      "front": "How do 'either' and 'neither' differ in negative agreement?",
+      "back": "Subject + NEGATIVE aux + 'either' ('he doesn't either') vs. 'neither' + POSITIVE aux + subject ('neither did Tim').",
+      "mnemonic": "Neg + either  vs.  Neither + Pos (never double negative!).",
+      "tag": "Ex 19–20 (pp. 100–101)"
+    },
+    {
+      "id": "fc-ex16-20-7",
+      "front": "Why is 'neither are her supervisors' used after 'That scientist isn't too happy'?",
+      "back": "The verb in the agreement clause must agree in number with its OWN subject ('her supervisors' = plural -> 'are').",
+      "mnemonic": "Match tense to first clause, match singular/plural to NEW subject!",
+      "tag": "Ex 20 (p. 101)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-16-20-q1",
+      "question": "Who will be elected president? I'm not sure _____.",
+      "options": [
+        "who will be elected president",
+        "will who be elected president",
+        "who president will be elected",
+        "whom will be elected president"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because 'who' functions as the subject of the embedded question, there is no change in word order: 'who will be elected president'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q2",
+      "question": "Whose book is it? They haven't discovered _____.",
+      "options": [
+        "whose book is it",
+        "whose book it is",
+        "is whose book it",
+        "whom book it is"
+      ],
+      "correctIndex": 1,
+      "explanation": "In an embedded question, the question phrase ('whose book') is followed by subject + verb: 'whose book it is'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q3",
+      "question": "How much will it cost to repair the car? The mechanic told me _____.",
+      "options": [
+        "how much would it cost to repair the car",
+        "how much will it cost to repair the car",
+        "how much it would cost to repair the car",
+        "how much did it cost to repair the car"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: 'how much it would cost to repair the car'. Use embedded statement order (subject 'it' before verb) and shift 'will' to 'would' after the past-tense verb 'told'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q4",
+      "question": "How was the murder committed? The police are still trying to decide _____.",
+      "options": [
+        "how was the murder committed",
+        "how committed the murder was",
+        "how did the murder commit",
+        "how the murder was committed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Embedded questions require statement word order (question word + subject + verb): 'how the murder was committed'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q5",
+      "question": "How tall is John? Do you know _____?",
+      "options": [
+        "how tall John is",
+        "how tall is John",
+        "how John is tall",
+        "how is tall John"
+      ],
+      "correctIndex": 0,
+      "explanation": "Even when embedded inside another question ('Do you know...?'), the embedded part uses subject + verb order: 'how tall John is'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q6",
+      "question": "How well does she play the guitar? You can't imagine _____.",
+      "options": [
+        "how well does she play the guitar",
+        "how well she plays the guitar",
+        "how well she play the guitar",
+        "how well does she plays the guitar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Drop the question auxiliary 'does' in the embedded statement and inflect the third-person singular verb: 'how well she plays the guitar'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q7",
+      "question": "When will the next exam take place? Do you know _____?",
+      "options": [
+        "when will the next exam take place",
+        "when does the next exam take place",
+        "when the next exam will take place",
+        "when the next exam take place"
+      ],
+      "correctIndex": 2,
+      "explanation": "Place the subject ('the next exam') before the auxiliary and main verb ('will take place'): 'when the next exam will take place'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q8",
+      "question": "Where did they spend their vacation? Angela told me _____.",
+      "options": [
+        "where did they spend their vacation",
+        "where they did spent their vacation",
+        "where spent they their vacation",
+        "where they spent their vacation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Omit the question auxiliary 'did' and use the past-tense verb after the subject: 'where they spent their vacation'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q9",
+      "question": "Why are they buying a new house? I don't know _____.",
+      "options": [
+        "why they are buying a new house",
+        "why are they buying a new house",
+        "why they buying a new house",
+        "why do they buying a new house"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use question word + subject + auxiliary/verb: 'why they are buying a new house'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q10",
+      "question": "How long does the class last? The catalog doesn't say _____.",
+      "options": [
+        "how long does the class last",
+        "how long the class lasts",
+        "how long the class last",
+        "how long did the class lasts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remove the question auxiliary 'does' and add '-s' to the singular verb: 'how long the class lasts'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 16: Embedded Questions (p. 96)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q11",
+      "question": "You're going to school tomorrow, _____?",
+      "options": ["are you", "isn't it", "aren't you", "don't you"],
+      "correctIndex": 2,
+      "explanation": "The main clause is affirmative with 'are' ('You're' = 'You are'), so the tag uses negative 'aren't' and the subject pronoun 'you'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q12",
+      "question": "Gary signed the petition, _____?",
+      "options": ["did he", "wasn't he", "doesn't he", "didn't he"],
+      "correctIndex": 3,
+      "explanation": "There is no auxiliary in the affirmative simple-past clause ('signed'), so use 'didn't' + subject pronoun 'he'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q13",
+      "question": "There's an exam tomorrow, _____?",
+      "options": ["isn't there", "isn't it", "is there", "aren't there"],
+      "correctIndex": 0,
+      "explanation": "'There is' contains the pseudo-subject 'there', which must be repeated in the tag: 'isn't there'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q14",
+      "question": "Beverly will be attending the university in September, _____?",
+      "options": ["will she", "won't she", "wouldn't she", "isn't she"],
+      "correctIndex": 1,
+      "explanation": "Repeat the affirmative auxiliary 'will' in negative contracted form ('won't') with the pronoun 'she' for Beverly.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q15",
+      "question": "She's been studying English for two years, _____?",
+      "options": ["isn't she", "has she", "hasn't she", "doesn't she"],
+      "correctIndex": 2,
+      "explanation": "Here \"She's been\" is the contraction of \"She has been\", so the auxiliary is 'has' -> negative tag \"hasn't she\".",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q16",
+      "question": "It sure is sunny today, _____?",
+      "options": ["is it", "doesn't it", "aren't it", "isn't it"],
+      "correctIndex": 3,
+      "explanation": "The affirmative main clause uses the verb 'is' and subject 'It', giving the negative tag \"isn't it\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q17",
+      "question": "He should stay in bed, _____?",
+      "options": ["shouldn't he", "should he", "doesn't he", "wouldn't he"],
+      "correctIndex": 0,
+      "explanation": "Repeat the modal auxiliary 'should' in negative form with the subject 'he': \"shouldn't he\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q18",
+      "question": "You can't play tennis today, _____?",
+      "options": ["can't you", "can you", "do you", "could you"],
+      "correctIndex": 1,
+      "explanation": "Because the main clause is negative ('can't'), the tag question must be affirmative with the same modal: 'can you'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q19",
+      "question": "There aren't any peaches left, _____?",
+      "options": ["aren't there", "are they", "are there", "isn't there"],
+      "correctIndex": 2,
+      "explanation": "Negative 'There aren't' takes an affirmative tag preserving the pseudo-subject 'there': 'are there'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q20",
+      "question": "We've seen that movie, _____?",
+      "options": ["have we", "didn't we", "don't we", "haven't we"],
+      "correctIndex": 3,
+      "explanation": "\"We've\" stands for \"We have\" (present perfect auxiliary 'have'), so the tag is \"haven't we\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 17: Tag Questions (p. 98)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q21",
+      "question": "Rose likes to fly, and her brother _____ too.",
+      "options": ["does", "is", "do", "did"],
+      "correctIndex": 0,
+      "explanation": "Simple present main verb 'likes' takes 'do/does' in affirmative agreement; singular subject 'her brother' requires 'does'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q22",
+      "question": "They will leave at noon, and I _____ too.",
+      "options": ["do", "will", "am", "would"],
+      "correctIndex": 1,
+      "explanation": "When a compound verb has an auxiliary ('will leave'), repeat the same auxiliary ('will') in the agreement clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q23",
+      "question": "He has an early appointment, and so _____ I.",
+      "options": ["have", "am", "do", "does"],
+      "correctIndex": 2,
+      "explanation": "Here 'has' is a main verb (not an auxiliary), so standard American English requires 'do/does'—and with subject 'I', the correct form is 'do'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q24",
+      "question": "She has already written her composition, and so _____ her friends.",
+      "options": ["has", "do", "are", "have"],
+      "correctIndex": 3,
+      "explanation": "'Has written' uses 'has' as an auxiliary verb; repeat the auxiliary adjusted to the plural subject 'her friends' -> 'have'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q25",
+      "question": "Their plane is arriving at nine o'clock, and so _____ mine.",
+      "options": ["is", "does", "will", "are"],
+      "correctIndex": 0,
+      "explanation": "The main clause uses the auxiliary 'is' ('is arriving'); with singular subject 'mine' (= my plane), repeat 'is'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q26",
+      "question": "I should go grocery shopping this afternoon, and so _____ my neighbor.",
+      "options": ["does", "should", "is", "would"],
+      "correctIndex": 1,
+      "explanation": "Repeat the modal auxiliary 'should' from 'should go': 'and so should my neighbor'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q27",
+      "question": "We like to swim in the pool, and they _____ too.",
+      "options": ["are", "does", "do", "did"],
+      "correctIndex": 2,
+      "explanation": "With the simple present main verb 'like' and plural subject 'they', use the auxiliary 'do'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q28",
+      "question": "Our Spanish teacher loves to travel, and so _____ we.",
+      "options": ["does", "are", "did", "do"],
+      "correctIndex": 3,
+      "explanation": "Simple present main verb 'loves' calls for 'do/does'; the plural subject 'we' requires 'do'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q29",
+      "question": "He has lived in Mexico for five years, and you _____ too.",
+      "options": ["have", "has", "do", "are"],
+      "correctIndex": 0,
+      "explanation": "In 'has lived', 'has' is the present perfect auxiliary; matching the subject 'you' gives 'have'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q30",
+      "question": "I must write them a letter, and she _____ too.",
+      "options": ["does", "must", "is", "has"],
+      "correctIndex": 1,
+      "explanation": "Repeat the modal auxiliary 'must' in the affirmative agreement clause: 'and she must too'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 18: Affirmative Agreement (p. 100)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q31",
+      "question": "The children shouldn't take that medicine, and _____ should she.",
+      "options": ["either", "so", "neither", "too"],
+      "correctIndex": 2,
+      "explanation": "When the agreement clause has a positive auxiliary before the subject ('___ should she') matching a negative first clause, use 'neither'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q32",
+      "question": "We don't plan to attend the concert, and _____ do they.",
+      "options": ["either", "so", "too", "neither"],
+      "correctIndex": 3,
+      "explanation": "Use 'neither + positive auxiliary + subject' ('neither do they') to express negative agreement with 'don't plan'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q33",
+      "question": "I don't like tennis, and he doesn't _____.",
+      "options": ["either", "neither", "so", "too"],
+      "correctIndex": 0,
+      "explanation": "Because the second clause already contains a negative auxiliary ('doesn't'), use 'either' at the end (never 'neither', which would be a double negative).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q34",
+      "question": "She didn't see anyone she knew, and _____ did Tim.",
+      "options": ["either", "neither", "so", "too"],
+      "correctIndex": 1,
+      "explanation": "Use 'neither' before the positive auxiliary 'did' and subject 'Tim' to match the negative clause ('didn't see').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q35",
+      "question": "The Yankees couldn't play due to the bad weather, and _____ could the Angels.",
+      "options": ["either", "so", "neither", "too"],
+      "correctIndex": 2,
+      "explanation": "'Neither + positive auxiliary (could) + subject (the Angels)' correctly mirrors the negative statement ('couldn't play').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q36",
+      "question": "Mary can't type well, and her sister can't _____.",
+      "options": ["neither", "so", "too", "either"],
+      "correctIndex": 3,
+      "explanation": "With a negative auxiliary ('can't') in the second clause, use 'either' at the end.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q37",
+      "question": "I'm not interested in reading that book, and _____ is she.",
+      "options": ["neither", "either", "so", "too"],
+      "correctIndex": 0,
+      "explanation": "Use 'neither + positive be (is) + subject (she)' for negative agreement with 'I'm not'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q38",
+      "question": "They won't have to work on weekends, and we won't _____.",
+      "options": ["neither", "either", "so", "too"],
+      "correctIndex": 1,
+      "explanation": "'Subject + negative auxiliary (won't) + either' is the required negative-agreement structure.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q39",
+      "question": "I can't stand listening to that music, and she can't _____.",
+      "options": ["neither", "so", "either", "too"],
+      "correctIndex": 2,
+      "explanation": "Following the negative modal 'can't', use 'either' to avoid a double negative.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q40",
+      "question": "Michael doesn't speak English, and his family doesn't _____.",
+      "options": ["neither", "so", "too", "either"],
+      "correctIndex": 3,
+      "explanation": "After the negative auxiliary 'doesn't', use 'either' at the end of the clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 19: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q41",
+      "question": "That scientist isn't too happy with the project, and neither _____ her supervisors.",
+      "options": ["are", "is", "aren't", "do"],
+      "correctIndex": 0,
+      "explanation": "After 'neither', use a positive verb of 'be' matching the plural subject 'her supervisors': 'are'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q42",
+      "question": "We can't study in the library, and they _____ either.",
+      "options": ["can", "can't", "don't", "aren't"],
+      "correctIndex": 1,
+      "explanation": "Before 'either', repeat the modal from 'can't study' in its negative form: \"can't\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q43",
+      "question": "I haven't worked there long, and neither _____ you.",
+      "options": ["haven't", "do", "have", "did"],
+      "correctIndex": 2,
+      "explanation": "With 'neither', use the positive form of the present perfect auxiliary 'have' to agree with 'you': 'neither have you'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q44",
+      "question": "You didn't pay the rent, and she _____ either.",
+      "options": ["did", "doesn't", "wasn't", "didn't"],
+      "correctIndex": 3,
+      "explanation": "Before 'either', keep the same past-tense negative auxiliary as 'didn't pay': \"didn't\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q45",
+      "question": "They didn't want anything to drink, and neither _____ we.",
+      "options": ["did", "didn't", "do", "were"],
+      "correctIndex": 0,
+      "explanation": "After 'neither', use the positive past-tense auxiliary 'did': 'neither did we'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q46",
+      "question": "John shouldn't run so fast, and neither _____ you.",
+      "options": ["shouldn't", "should", "do", "would"],
+      "correctIndex": 1,
+      "explanation": "After 'neither', repeat the modal 'should' in its positive form: 'neither should you'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q47",
+      "question": "The students won't accept the dean's decision, and the faculty _____ either.",
+      "options": ["will", "don't", "won't", "wouldn't"],
+      "correctIndex": 2,
+      "explanation": "Before 'either', repeat the negative future auxiliary from 'won't accept': \"won't\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q48",
+      "question": "Your class hasn't begun yet, and neither _____ mine.",
+      "options": ["hasn't", "have", "is", "has"],
+      "correctIndex": 3,
+      "explanation": "After 'neither', use the positive singular auxiliary 'has' matching 'mine' (= my class): 'neither has mine'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q49",
+      "question": "She couldn't attend the lecture, and her sister _____ either.",
+      "options": ["couldn't", "could", "didn't", "can't"],
+      "correctIndex": 0,
+      "explanation": "Before 'either', retain the same negative modal auxiliary from 'couldn't attend': \"couldn't\".",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    },
+    {
+      "id": "english-cliffs-ex-16-20-q50",
+      "question": "He didn't know the answer, and neither _____ I.",
+      "options": ["didn't", "did", "do", "was"],
+      "correctIndex": 1,
+      "explanation": "After 'neither', use the positive past auxiliary 'did': 'neither did I'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 20: Negative Agreement (p. 101)"
+    }
+  ],
+  "written": []
+}

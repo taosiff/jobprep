@@ -1,0 +1,831 @@
+{
+  "id": "english-cliffs-ex-49-53",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 49–53: Redundancy, Parallelism, Direct/Indirect Objects & Inversion (pp. 220–229)",
+  "subtitle": "Cliffs TOEFL Exercises 49–53: Redundancy, Parallel Structure, Direct/Indirect Object Transformation & Fronted Adverbial Inversion (50 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Style in Written English & Exercises 49–53 (pp. 219–228) & Official Answer Key (pp. 256–258)",
+  "summaryPoints": [
+    "Redundancy (Ex 49, pp. 219–221): Never pair words that repeat the same meaning—cut 'forward' after advance/proceed/progress, 'back' after return/revert, 'again' after repeat, 'together' after join/compete, 'new' after innovation, 'performance' after matinee, 'two' after twins, and pick one of 'same/identical' or 'sufficient/enough'.",
+    "Parallel Structure (Ex 50, pp. 221–223): Items in a series joined by 'and/or' must share the exact same grammatical form—matching nouns with nouns, adjectives with adjectives, adverbs with adverbs, gerunds with gerunds, prepositional phrases with prepositional phrases, and matching verb tenses (unless time words differ).",
+    "Direct & Indirect Object Transformation (Ex 51–52, pp. 224–227): Use either 'S + V + DO + for/to + IO' OR 'S + V + IO + DO' (never put 'to/for' before IO when IO precedes DO, and never put IO + DO when both objects are pronouns like 'gave it to us'). Note: 'introduce' and 'mention' always require 'to' and cannot drop the preposition.",
+    "Adverbials at the Beginning of a Sentence (Ex 53, pp. 227–228): Fronting negative or restrictive adverbials ('hardly', 'rarely', 'seldom', 'never', 'only + ...') triggers mandatory subject-auxiliary inversion: 'Adverbial + Auxiliary (do/does/did/had/have/has/modal) + Subject + Verb'."
+  ],
+  "quickFormulasOrRules": [
+    "Redundancy Blacklist: advance/proceed/progress (NO forward) | return/revert (NO back) | repeat (NO again) | join/compete (NO together) | new innovation | matinee performance | two twins | same identical | sufficient enough",
+    "Parallelism: X, Y, and Z must match in part of speech & tense (V1/V2/V-ing, Adj, Adv, Noun Phrase, Prep Phrase)",
+    "Object Order: S + V + DO + {to / for} + IO  <=>  S + V + IO + DO (NO prep; if both pronouns -> DO + to/for + IO)",
+    "Negative/Restrictive Inversion: {Hardly / Rarely / Seldom / Never / Only ...} + Auxiliary + Subject + Base/Main Verb"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex49-53-1",
+      "front": "Which word combinations are ALWAYS redundant in Cliffs TOEFL Style questions?",
+      "back": "advance/proceed/progress forward; return/revert back; sufficient enough; compete together; join together; repeat again; new innovations; matinee performance; same identical; two twins; the time when; the place where; reason ... because (use 'reason ... that').",
+      "mnemonic": "Cut the built-in meaning: re- = again, twin = two, matinee = afternoon show.",
+      "tag": "Ex 49 (pp. 219–221)"
+    },
+    {
+      "id": "fc-ex49-53-2",
+      "front": "What does Parallel Structure require in a list or series?",
+      "back": "Every item joined by coordinating conjunctions must match grammatically: all nouns, all adjectives, all adverbs, all gerunds ('V-ing'), all prepositional phrases, or all verbs in the same tense (unless explicit time markers indicate different times).",
+      "mnemonic": "Like joins like: never mix a clause ('and they get dirty') into a gerund/noun/adjective list.",
+      "tag": "Ex 50 (pp. 221–223)"
+    },
+    {
+      "id": "fc-ex49-53-3",
+      "front": "What are the two valid object patterns for verbs like GIVE, SEND, BUY, MAKE, and TEACH?",
+      "back": "(1) S + V + Direct Object + {to / for} + Indirect Object ('sent the letter to us'). (2) S + V + Indirect Object + Direct Object ('sent us the letter'). NEVER put 'to/for' before the IO when it precedes the DO.",
+      "mnemonic": "IO first = NO prep ('sent us the book'); DO first = PREP required ('sent the book to us').",
+      "tag": "Ex 51–52 (pp. 224–227)"
+    },
+    {
+      "id": "fc-ex49-53-4",
+      "front": "Which verbs take 'TO' vs. 'FOR' in DO + prep + IO transformations, and which cannot transform?",
+      "back": "Transfer/communication verbs ('give, lend, owe, pass, read, sell, send, show, teach, write') take TO; benefit/creation verbs ('build, buy, draw, find, make, paint') take FOR. 'Introduce' and 'mention' ALWAYS use 'to' and cannot drop the preposition.",
+      "mnemonic": "Direction/Recipient = TO; Benefit/Creation = FOR; Introduce/Mention = TO only.",
+      "tag": "Ex 52 (pp. 224–227)"
+    },
+    {
+      "id": "fc-ex49-53-5",
+      "front": "What happens when both the direct object and indirect object are pronouns?",
+      "back": "Use Pattern 1 ONLY: 'S + V + DO + to/for + IO' (e.g., 'They gave it to us' — NEVER 'They gave us it').",
+      "mnemonic": "Two pronouns? Put the preposition between them ('it to us').",
+      "tag": "Ex 51–52 (p. 225)"
+    },
+    {
+      "id": "fc-ex49-53-6",
+      "front": "What grammar rule applies when 'hardly', 'rarely', 'seldom', 'never', or 'only...' begins a sentence?",
+      "back": "Mandatory subject-auxiliary inversion: Adverbial + Auxiliary ('do/does/did/have/has/had/will/can') + Subject + Verb. If there is no auxiliary in the original simple tense, insert 'do/does/did' and revert the main verb to base form.",
+      "mnemonic": "Negative/Only up front -> Question word order (Aux + S + V)!",
+      "tag": "Ex 53 (pp. 227–228)"
+    },
+    {
+      "id": "fc-ex49-53-7",
+      "front": "How should you eliminate incorrect answers in TOEFL Part A Style questions?",
+      "back": "Check four filters in order: (1) faulty grammar (SVA, modifiers, sequence of tenses, pronoun reference, parallelism), (2) wordiness/redundancy (avoid 'in a thoughtful manner' for 'thoughtfully' or duplicate meanings), (3) improper vocabulary/prepositions, and (4) slang ('really' = very, 'bunch' = many, '-wise').",
+      "mnemonic": "Grammar -> Conciseness -> Exact Vocab -> Zero Slang.",
+      "tag": "Style Elimination (pp. 229–230)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-49-53-q1",
+      "question": "Identify the redundant word that should be removed from this sentence: \"After Jill had shown Tim how to insert the paper once, she repeated the operation again.\"",
+      "options": [
+        "again",
+        "once",
+        "operation",
+        "paper"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Repeat' already means 'to do or say again', so 'again' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 220)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q2",
+      "question": "Identify the redundant word that should be removed from this sentence: \"The twins have the same identical birthmarks on their backs.\"",
+      "options": [
+        "twins",
+        "identical",
+        "birthmarks",
+        "backs"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The same' and 'identical' mean the exact same thing; remove 'identical' (or use 'identical' without 'the same').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 220)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q3",
+      "question": "Identify the redundant word that should be removed from this sentence: \"I think we have sufficient enough information to write the report.\"",
+      "options": [
+        "information",
+        "write",
+        "enough",
+        "report"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Sufficient' and 'enough' are identical in meaning; use only one of them (removing 'enough' or 'sufficient').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 220)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q4",
+      "question": "Identify the redundant word that should be removed from this sentence: \"When the roads became too slippery, we decided to return back to the cabin and wait for the storm to subside.\"",
+      "options": [
+        "slippery",
+        "cabin",
+        "subside",
+        "back"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Return' already means 'to go back', so 'back' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 220)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q5",
+      "question": "Identify the redundant word that should be removed from this sentence: \"Nobody could get out of work early enough to attend the matinee performance.\"",
+      "options": [
+        "performance",
+        "early",
+        "enough",
+        "attend"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 'matinee' by definition is an afternoon performance, so 'performance' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q6",
+      "question": "Identify the redundant word that should be removed from this sentence: \"The mountain climbers proceeded forward on their long trek up the side of the mountain.\"",
+      "options": [
+        "climbers",
+        "forward",
+        "long",
+        "trek"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Proceed' already means 'to move in a forward direction', so 'forward' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q7",
+      "question": "Identify the redundant word that should be removed from this sentence: \"Rita and her sister competed together in the musical talent show.\"",
+      "options": [
+        "sister",
+        "musical",
+        "together",
+        "talent"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Compete' already means 'to take part in a contest against others', so 'together' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q8",
+      "question": "Identify the redundant word that should be removed from this sentence: \"I think that we should come up with a new innovation for doing this job.\"",
+      "options": [
+        "think",
+        "doing",
+        "job",
+        "new"
+      ],
+      "correctIndex": 3,
+      "explanation": "An 'innovation' is by definition a new idea or method, so 'new' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q9",
+      "question": "Identify the redundant word that should be removed from this sentence: \"The minister joined the bride and groom together in holy wedlock.\"",
+      "options": [
+        "together",
+        "minister",
+        "bride",
+        "holy"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Join' already means 'to bring together' or 'put together', so 'together' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q10",
+      "question": "Identify the redundant word that should be removed from this sentence: \"My cousins love to play with the two twins from across the street.\"",
+      "options": [
+        "cousins",
+        "two",
+        "across",
+        "street"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Twins' means 'two brothers or sisters', so 'two' is redundant.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 49: Redundancy (p. 221)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q11",
+      "question": "Choose the revision that makes all items grammatically parallel: \"The puppy stood up slowly, wagged its tail, blinking its eyes, and barked.\"",
+      "options": [
+        "The puppy stood up slowly, wagging its tail, blinking its eyes, and barked.",
+        "The puppy stood up slowly, wagged its tail, blinked its eyes, and barked.",
+        "The puppy stood up slowly, wagged its tail, to blink its eyes, and barked.",
+        "The puppy stood up slowly, wagged its tail, had blinked its eyes, and barked."
+      ],
+      "correctIndex": 1,
+      "explanation": "All four coordinated predicates must be parallel simple past verbs: 'stood up', 'wagged', 'blinked', and 'barked'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q12",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Ecologists are trying to preserve our environment for future generations by protecting the ozone layer, purifying the air, and have replanted the trees that have been cut down.\"",
+      "options": [
+        "Ecologists are trying to preserve our environment for future generations by protecting the ozone layer, purifying the air, and to replant the trees that have been cut down.",
+        "Ecologists are trying to preserve our environment for future generations by protecting the ozone layer, purifying the air, and replant the trees that have been cut down.",
+        "Ecologists are trying to preserve our environment for future generations by protecting the ozone layer, purifying the air, and replanting the trees that have been cut down.",
+        "Ecologists are trying to preserve our environment for future generations by protecting the ozone layer, purifying the air, and they replant the trees that have been cut down."
+      ],
+      "correctIndex": 2,
+      "explanation": "Objects of the preposition 'by' must all be parallel gerund phrases ('verb + ing'): 'protecting...', 'purifying...', and 'replanting...'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q13",
+      "question": "Choose the revision that makes all items grammatically parallel: \"The chief of police demanded from his assistants an orderly investigation, a well-written report, and that they work hard.\"",
+      "options": [
+        "The chief of police demanded from his assistants an orderly investigation, a well-written report, and to work hard.",
+        "The chief of police demanded from his assistants an orderly investigation, a well-written report, and working hard.",
+        "The chief of police demanded from his assistants an orderly investigation, a well-written report, and they worked hard.",
+        "The chief of police demanded from his assistants an orderly investigation, a well-written report, and hard work."
+      ],
+      "correctIndex": 3,
+      "explanation": "The list must consist entirely of parallel noun phrases (adjective + noun): 'an orderly investigation', 'a well-written report', and 'hard work'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q14",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Marcia is a scholar, an athlete, and artistic.\"",
+      "options": [
+        "Marcia is a scholar, an athlete, and an artist.",
+        "Marcia is a scholar, an athlete, and paints artistically.",
+        "Marcia is a scholar, an athlete, and she is artistic.",
+        "Marcia is a scholar, an athlete, and art."
+      ],
+      "correctIndex": 0,
+      "explanation": "Items in the series must all be nouns naming roles: 'a scholar', 'an athlete', and 'an artist'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q15",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Slowly and with care, the museum director removed the Ming vase from the shelf and placed it on the display pedestal.\"",
+      "options": [
+        "Slowly and careful, the museum director removed the Ming vase from the shelf and placed it on the display pedestal.",
+        "Slowly and carefully, the museum director removed the Ming vase from the shelf and placed it on the display pedestal.",
+        "Slow and carefully, the museum director removed the Ming vase from the shelf and placed it on the display pedestal.",
+        "Slowly and caring, the museum director removed the Ming vase from the shelf and placed it on the display pedestal."
+      ],
+      "correctIndex": 1,
+      "explanation": "Two manner modifiers joined by 'and' should both be parallel adverbs: 'Slowly and carefully'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q16",
+      "question": "Choose the revision that makes all items grammatically parallel: \"The farmer plows the fields, plants the seeds, and will harvest the crop.\"",
+      "options": [
+        "The farmer plows the fields, plants the seeds, and harvesting the crop.",
+        "The farmer plows the fields, plants the seeds, and to harvest the crop.",
+        "The farmer plows the fields, plants the seeds, and harvests the crop.",
+        "The farmer plows the fields, planted the seeds, and harvests the crop."
+      ],
+      "correctIndex": 2,
+      "explanation": "All three actions in the habitual series should be parallel simple present verbs: 'plows', 'plants', and 'harvests'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q17",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Abraham Lincoln was a good president and was self-educated, hard-working, and always told the truth.\"",
+      "options": [
+        "Abraham Lincoln was a good president—self-educated, hard-working, and telling the truth.",
+        "Abraham Lincoln was a good president—self-educated, hard-working, and honesty.",
+        "Abraham Lincoln was a good president—self-educated, hard-working, and to tell the truth.",
+        "Abraham Lincoln was a good president—self-educated, hard-working, and honest."
+      ],
+      "correctIndex": 3,
+      "explanation": "The series describing Lincoln must consist entirely of parallel adjectives: 'self-educated', 'hard-working', and 'honest'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q18",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Children love playing in the mud, running through puddles, and they get very dirty.\"",
+      "options": [
+        "Children love playing in the mud, running through puddles, and getting very dirty.",
+        "Children love playing in the mud, running through puddles, and to get very dirty.",
+        "Children love playing in the mud, running through puddles, and get very dirty.",
+        "Children love playing in the mud, running through puddles, and got very dirty."
+      ],
+      "correctIndex": 0,
+      "explanation": "All three complements of 'love' must be parallel gerund phrases ('verb + ing'): 'playing...', 'running...', and 'getting...'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q19",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Collecting stamps, playing chess, and to mount beautiful butterflies are Derrick's hobbies.\"",
+      "options": [
+        "Collecting stamps, playing chess, and mount beautiful butterflies are Derrick's hobbies.",
+        "Collecting stamps, playing chess, and mounting beautiful butterflies are Derrick's hobbies.",
+        "To collect stamps, playing chess, and mounting beautiful butterflies are Derrick's hobbies.",
+        "Collecting stamps, playing chess, and the mounting of beautiful butterflies are Derrick's hobbies."
+      ],
+      "correctIndex": 1,
+      "explanation": "All three subjects must be parallel gerund phrases ('verb + ing + noun'): 'Collecting stamps', 'playing chess', and 'mounting beautiful butterflies'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q20",
+      "question": "Choose the revision that makes all items grammatically parallel: \"Despite America's affluence, many people are without jobs, on welfare, and have a lot of debts.\"",
+      "options": [
+        "Despite America's affluence, many people are without jobs, on welfare, and owing a lot of debts.",
+        "Despite America's affluence, many people are without jobs, on welfare, and having a lot of debts.",
+        "Despite America's affluence, many people are without jobs, on welfare, and in debt.",
+        "Despite America's affluence, many people are without jobs, on welfare, and indebtedly."
+      ],
+      "correctIndex": 2,
+      "explanation": "All three predicates following 'are' must be parallel prepositional phrases: 'without jobs', 'on welfare', and 'in debt'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 50: Parallel Structure (p. 223)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q21",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"Mary showed the photographs to me.\"",
+      "options": [
+        "Mary showed to me the photographs.",
+        "Mary showed I the photographs.",
+        "Mary showed me the photographs.",
+        "Mary showed for me the photographs."
+      ],
+      "correctIndex": 2,
+      "explanation": "When the indirect object ('me') immediately follows the verb, omit the preposition 'to': 'showed me the photographs'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q22",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"I'll send the books to you next week.\"",
+      "options": [
+        "I'll send to you the books next week.",
+        "I'll send for you the books next week.",
+        "I'll send the books you next week.",
+        "I'll send you the books next week."
+      ],
+      "correctIndex": 3,
+      "explanation": "Place indirect object 'you' directly after 'send' and drop 'to': 'send you the books'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q23",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"My sister sent a game to my daughter for her birthday.\"",
+      "options": [
+        "My sister sent my daughter a game for her birthday.",
+        "My sister sent to my daughter a game for her birthday.",
+        "My sister sent for my daughter a game for her birthday.",
+        "My sister sent a game my daughter for her birthday."
+      ],
+      "correctIndex": 0,
+      "explanation": "Place indirect object 'my daughter' directly after 'sent' with no preposition before it.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q24",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"He brought the telegram to her this morning.\"",
+      "options": [
+        "He brought to her the telegram this morning.",
+        "He brought her the telegram this morning.",
+        "He brought she the telegram this morning.",
+        "He brought the telegram her this morning."
+      ],
+      "correctIndex": 1,
+      "explanation": "Place object pronoun 'her' directly after 'brought' and omit 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q25",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"The author gave an autographed copy of his book to his friend.\"",
+      "options": [
+        "The author gave to his friend an autographed copy of his book.",
+        "The author gave for his friend an autographed copy of his book.",
+        "The author gave his friend an autographed copy of his book.",
+        "The author gave an autographed copy of his book his friend."
+      ],
+      "correctIndex": 2,
+      "explanation": "Place indirect object 'his friend' immediately after 'gave' and eliminate 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q26",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"They wrote a letter to us.\"",
+      "options": [
+        "They wrote to us a letter.",
+        "They wrote we a letter.",
+        "They wrote a letter us.",
+        "They wrote us a letter."
+      ],
+      "correctIndex": 3,
+      "explanation": "Place object pronoun 'us' directly after 'wrote' and drop 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q27",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"Louie drew a lovely picture for his mother.\"",
+      "options": [
+        "Louie drew his mother a lovely picture.",
+        "Louie drew for his mother a lovely picture.",
+        "Louie drew to his mother a lovely picture.",
+        "Louie drew a lovely picture his mother."
+      ],
+      "correctIndex": 0,
+      "explanation": "Place indirect object 'his mother' directly after 'drew' and eliminate 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q28",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"She made a bookcase for her cousin.\"",
+      "options": [
+        "She made for her cousin a bookcase.",
+        "She made her cousin a bookcase.",
+        "She made to her cousin a bookcase.",
+        "She made a bookcase her cousin."
+      ],
+      "correctIndex": 1,
+      "explanation": "Place indirect object 'her cousin' immediately after 'made' and eliminate 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q29",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"That teacher taught grammar to us last year.\"",
+      "options": [
+        "That teacher taught to us grammar last year.",
+        "That teacher taught we grammar last year.",
+        "That teacher taught us grammar last year.",
+        "That teacher taught grammar us last year."
+      ],
+      "correctIndex": 2,
+      "explanation": "Place object pronoun 'us' directly after 'taught' and drop 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q30",
+      "question": "Rewrite the sentence placing the indirect object immediately after the verb and eliminating the preposition: \"Mary handed the tray to her brother.\"",
+      "options": [
+        "Mary handed to her brother the tray.",
+        "Mary handed for her brother the tray.",
+        "Mary handed the tray her brother.",
+        "Mary handed her brother the tray."
+      ],
+      "correctIndex": 3,
+      "explanation": "Place indirect object 'her brother' immediately after 'handed' and omit 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 51: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q31",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"John owes his friend the money.\"",
+      "options": [
+        "John owes the money for his friend.",
+        "John owes the money his friend.",
+        "John owes to his friend the money.",
+        "John owes the money to his friend."
+      ],
+      "correctIndex": 3,
+      "explanation": "Place direct object 'the money' after 'owes' and supply 'to' before 'his friend' ('owe something to someone').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q32",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"My friends sent me a bouquet of flowers while I was in the hospital.\"",
+      "options": [
+        "My friends sent a bouquet of flowers to me while I was in the hospital.",
+        "My friends sent a bouquet of flowers for me while I was in the hospital.",
+        "My friends sent a bouquet of flowers to I while I was in the hospital.",
+        "My friends sent to me a bouquet of flowers while I was in the hospital."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Send' takes 'to' when the direct object comes first: 'sent a bouquet of flowers to me'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q33",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"The clerk sold us the records.\"",
+      "options": [
+        "The clerk sold the records for us.",
+        "The clerk sold the records to us.",
+        "The clerk sold the records to we.",
+        "The clerk sold to us the records."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sell' takes 'to' before the indirect object when the direct object precedes it: 'sold the records to us'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 226)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q34",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"They found him a good, inexpensive car.\"",
+      "options": [
+        "They found a good, inexpensive car to him.",
+        "They found a good, inexpensive car for he.",
+        "They found a good, inexpensive car for him.",
+        "They found for him a good, inexpensive car."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Find' takes 'for' (meaning on someone's behalf) when the direct object comes first: 'found ... for him'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q35",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"Picasso painted his wife a beautiful portrait.\"",
+      "options": [
+        "Picasso painted a beautiful portrait to his wife.",
+        "Picasso painted a beautiful portrait his wife.",
+        "Picasso painted for his wife a beautiful portrait.",
+        "Picasso painted a beautiful portrait for his wife."
+      ],
+      "correctIndex": 3,
+      "explanation": "'Paint' takes 'for' when the direct object precedes the indirect object: 'painted a beautiful portrait for his wife'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q36",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"My father read us the newspaper article.\"",
+      "options": [
+        "My father read the newspaper article to us.",
+        "My father read the newspaper article for us.",
+        "My father read the newspaper article to we.",
+        "My father read to us the newspaper article."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Read' takes 'to' when directed to a listener after the direct object: 'read the newspaper article to us'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q37",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"Pass me the salt, please.\"",
+      "options": [
+        "Pass the salt for me, please.",
+        "Pass the salt to me, please.",
+        "Pass the salt to I, please.",
+        "Pass to me the salt, please."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Pass' takes 'to' before the recipient when the direct object comes first: 'Pass the salt to me, please.'",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q38",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"She bought him a red jacket.\"",
+      "options": [
+        "She bought a red jacket to him.",
+        "She bought a red jacket for he.",
+        "She bought a red jacket for him.",
+        "She bought for him a red jacket."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Buy' takes 'for' before the beneficiary when the direct object comes first: 'bought a red jacket for him'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q39",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"The girls couldn't wait to show us the bicycles.\"",
+      "options": [
+        "The girls couldn't wait to show the bicycles for us.",
+        "The girls couldn't wait to show the bicycles to we.",
+        "The girls couldn't wait to show to us the bicycles.",
+        "The girls couldn't wait to show the bicycles to us."
+      ],
+      "correctIndex": 3,
+      "explanation": "'Show' takes 'to' when the direct object precedes the indirect object: 'show the bicycles to us'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q40",
+      "question": "Rewrite the sentence placing the direct object immediately after the verb and supplying the correct preposition: \"The construction crew built them a house in four weeks.\"",
+      "options": [
+        "The construction crew built a house for them in four weeks.",
+        "The construction crew built a house to them in four weeks.",
+        "The construction crew built a house for they in four weeks.",
+        "The construction crew built for them a house in four weeks."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Build' takes 'for' before the beneficiary when the direct object comes first: 'built a house for them'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 52: Transformation of Direct and Indirect Object (p. 227)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q41",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"Jorge rarely forgets to do his homework.\"",
+      "options": [
+        "Rarely does Jorge forget to do his homework.",
+        "Rarely Jorge forgets to do his homework.",
+        "Rarely forgets Jorge to do his homework.",
+        "Rarely does Jorge forgets to do his homework."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fronting negative/restrictive adverbial 'Rarely' triggers subject-auxiliary inversion: 'Rarely + does + Jorge + forget'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q42",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"Jane can finish this work only by staying up all night.\"",
+      "options": [
+        "Only by staying up all night Jane can finish this work.",
+        "Only by staying up all night can Jane finish this work.",
+        "Only by staying up all night does Jane can finish this work.",
+        "Only by staying up all night can finish Jane this work."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fronting 'Only by staying up all night' requires inverting modal 'can' before subject 'Jane'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q43",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"Henry had hardly started working when he realized that he needed to go to the library.\"",
+      "options": [
+        "Hardly Henry had started working when he realized that he needed to go to the library.",
+        "Hardly did Henry started working when he realized that he needed to go to the library.",
+        "Hardly had Henry started working when he realized that he needed to go to the library.",
+        "Hardly had started Henry working when he realized that he needed to go to the library."
+      ],
+      "correctIndex": 2,
+      "explanation": "Fronting 'Hardly' in past perfect inverts auxiliary 'had' before subject 'Henry': 'Hardly had Henry started...'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q44",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"We have never heard so moving a rendition as this one.\"",
+      "options": [
+        "Never we have heard so moving a rendition as this one.",
+        "Never do we have heard so moving a rendition as this one.",
+        "Never have heard we so moving a rendition as this one.",
+        "Never have we heard so moving a rendition as this one."
+      ],
+      "correctIndex": 3,
+      "explanation": "Fronting 'Never' in present perfect inverts auxiliary 'have' before subject 'we': 'Never have we heard...'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q45",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"Maria seldom missed a football game when she was in the United States.\"",
+      "options": [
+        "Seldom did Maria miss a football game when she was in the United States.",
+        "Seldom Maria missed a football game when she was in the United States.",
+        "Seldom did Maria missed a football game when she was in the United States.",
+        "Seldom does Maria miss a football game when she was in the United States."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fronting 'Seldom' with simple past 'missed' requires auxiliary 'did' + subject + base verb 'miss'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q46",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"We will be able to buy the car only with a bank loan.\"",
+      "options": [
+        "Only with a bank loan we will be able to buy the car.",
+        "Only with a bank loan will we be able to buy the car.",
+        "Only with a bank loan do we will be able to buy the car.",
+        "Only with a bank loan will be able we to buy the car."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fronting 'Only with a bank loan' requires inverting auxiliary 'will' before subject 'we'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q47",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"We rarely watch television during the week.\"",
+      "options": [
+        "Rarely we watch television during the week.",
+        "Rarely watch we television during the week.",
+        "Rarely do we watch television during the week.",
+        "Rarely are we watch television during the week."
+      ],
+      "correctIndex": 2,
+      "explanation": "Fronting 'Rarely' with simple present 'watch' requires 'do' + subject 'we' + base verb 'watch'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q48",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"He has never played a better game than he has today.\"",
+      "options": [
+        "Never he has played a better game than he has today.",
+        "Never did he played a better game than he has today.",
+        "Never has played he a better game than he has today.",
+        "Never has he played a better game than he has today."
+      ],
+      "correctIndex": 3,
+      "explanation": "Fronting 'Never' in present perfect inverts 'has' before subject 'he': 'Never has he played...'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q49",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"This professor seldom lets his students leave class early.\"",
+      "options": [
+        "Seldom does this professor let his students leave class early.",
+        "Seldom this professor lets his students leave class early.",
+        "Seldom does this professor lets his students leave class early.",
+        "Seldom lets this professor his students leave class early."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fronting 'Seldom' with simple present 'lets' requires 'does' + subject + base verb 'let'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    },
+    {
+      "id": "english-cliffs-ex-49-53-q50",
+      "question": "Rewrite the sentence by placing the adverbial at the beginning with correct inversion: \"Jennifer had hardly entered the room when she felt the presence of another person.\"",
+      "options": [
+        "Hardly Jennifer had entered the room when she felt the presence of another person.",
+        "Hardly had Jennifer entered the room when she felt the presence of another person.",
+        "Hardly did Jennifer entered the room when she felt the presence of another person.",
+        "Hardly had entered Jennifer the room when she felt the presence of another person."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fronting 'Hardly' in past perfect inverts auxiliary 'had' before subject 'Jennifer'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 53: Adverbials at the Beginning of a Sentence (p. 228)"
+    }
+  ],
+  "written": []
+}

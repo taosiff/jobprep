@@ -1,0 +1,609 @@
+{
+  "id": "english-cliffs-ex-01-03",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 1–3: Subject/Verb, Count/Non-Count Nouns & Determiners (pp. 43–48)",
+  "subtitle": "Complete Cliffs TOEFL Exercises 1, 2 & 3 with Official Answer Key",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide (official book exercises & answer key)",
+  "summaryPoints": [
+    "Sentence Structure (pp. 41–44): Every English sentence requires a subject and a verb; a complement (noun/noun phrase answering what? or whom?) cannot begin with a preposition, and a modifier (time, place, or manner) cannot separate the verb from its complement.",
+    "Count vs. Non-Count Nouns (pp. 44–46): Count nouns can be pluralized and preceded by 'one' or 'a(n)'; non-count nouns (e.g., news, geography, atmosphere, water, food, soap, soup, money, hydrogen) cannot be pluralized in their usual meaning.",
+    "Irregular Count Plurals & -s Traps (pp. 45–46): Memorize person/people and tooth/teeth (count), while nouns ending in -s like news, physics, mathematics, economics, politics, measles, and mumps are non-count and take singular verbs.",
+    "Count vs. Non-Count Determiners (p. 45): Use many, a(n), these/those, (a) few, fewer...than with count nouns; use much, (a) little, less...than with non-count nouns; and use the, some, any, this/that, a lot of, more...than with either."
+  ],
+  "quickFormulasOrRules": [
+    "Subject + Verb (+ Complement [what?/whom?]) (+ Modifier [where? / how? / when? — time usually comes last])",
+    "Count Determiners: many | (a) few | fewer ... than | these / those | a(n) | a large/great number of",
+    "Non-Count Determiners: much | (a) little | less ... than | this / that | a large amount of",
+    "Shared Determiners: the | some | any | none | a lot of | more ... than"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex0103-01",
+      "front": "What distinguishes a complement from a modifier in Cliffs TOEFL (pp. 42–43)?",
+      "back": "A complement is a noun/noun phrase completing the verb and answering what? or whom? (never starts with a preposition). A modifier tells when?, where?, or how? and is often a prepositional phrase or adverb.",
+      "mnemonic": "Complement = What/Whom (no prep); Modifier = Where/How/When.",
+      "tag": "Cliffs pp. 42–43"
+    },
+    {
+      "id": "fc-ex0103-02",
+      "front": "In what order do modifiers appear if a sentence has more than one (p. 42)?",
+      "back": "A modifier of time usually comes last (after place or manner). Also, a prepositional-phrase modifier cannot sit between the verb and its complement.",
+      "mnemonic": "Verb + Complement + Place/Manner + Time (Time goes last).",
+      "tag": "Cliffs pp. 42–43"
+    },
+    {
+      "id": "fc-ex0103-03",
+      "front": "How do you test whether an unfamiliar noun is count or non-count (p. 46)?",
+      "back": "Check if you can say 'one ___' or 'a ___' in its usual meaning (e.g., 'one book' = count; 'one money' is invalid = non-count). Non-count nouns can never be plural in usual usage.",
+      "mnemonic": "The 'One / A ___' test.",
+      "tag": "Cliffs p. 46"
+    },
+    {
+      "id": "fc-ex0103-04",
+      "front": "Which Exercise 2 nouns are count vs. non-count despite tricky appearances (pp. 45–46)?",
+      "back": "Count: television, car, person (plural: people), pencil, tooth (plural: teeth), cup, minute. Non-count: news (ends in -s!), geography, atmosphere, water, food, soap, soup, money, hydrogen.",
+      "mnemonic": "News ends in -s but is SINGULAR non-count; person/tooth have irregular plurals.",
+      "tag": "Cliffs p. 46"
+    },
+    {
+      "id": "fc-ex0103-05",
+      "front": "When do you use 'few/a few/fewer' vs. 'little/a little/less' (p. 45)?",
+      "back": "Use (a) few and fewer with plural count nouns (a few people, fewer students). Use (a) little and less with non-count nouns (a little salt, less coffee).",
+      "mnemonic": "Few/Fewer = Count; Little/Less = Non-Count.",
+      "tag": "Cliffs p. 45"
+    },
+    {
+      "id": "fc-ex0103-06",
+      "front": "Which demonstratives pair only with singular/non-count vs. plural count nouns (p. 45)?",
+      "back": "'this' and 'that' go with singular count or non-count nouns (this water). 'these' and 'those' go ONLY with plural count nouns (those cards).",
+      "mnemonic": "This/That = Singular/Non-Count; These/Those = Plural Count only.",
+      "tag": "Cliffs p. 45"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-01-03-q1",
+      "question": "Identify the subject, verb, complement, and modifier in: \"George is cooking dinner tonight.\"",
+      "options": [
+        "George (subject) / is cooking (verb phrase) / dinner (complement) / tonight (modifier of time)",
+        "George (subject) / is (verb) / cooking dinner (complement) / tonight (modifier of time)",
+        "George (subject) / is cooking (verb phrase) / dinner tonight (complement)",
+        "George (subject) / is cooking (verb phrase) / dinner (modifier of manner) / tonight (complement)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 238): George (subject) / is cooking (verb phrase) / dinner (complement — answers 'what?') / tonight (modifier of time — answers 'when?').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q2",
+      "question": "Identify the subject, verb, complement, and modifier in: \"Henry and Marcia have visited the president.\"",
+      "options": [
+        "Henry (subject) / and Marcia have visited (verb phrase) / the president (complement)",
+        "Henry and Marcia (subject) / have visited (verb phrase) / the president (complement)",
+        "Henry and Marcia (subject) / have (verb) / visited the president (complement)",
+        "Henry and Marcia (subject) / have visited (verb phrase) / the president (modifier of place)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 238): Henry and Marcia (compound subject) / have visited (verb phrase) / the president (complement — answers 'whom?'). There is no modifier.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q3",
+      "question": "Identify the subject, verb, complement, and modifier in: \"We can eat lunch in this restaurant today.\"",
+      "options": [
+        "We (subject) / can eat (verb phrase) / lunch in this restaurant (complement) / today (modifier of time)",
+        "We (subject) / can eat (verb phrase) / lunch (complement) / in this restaurant today (modifier of time)",
+        "We (subject) / can eat (verb phrase) / lunch (complement) / in this restaurant (modifier of place) / today (modifier of time)",
+        "We (subject) / can (verb) / eat lunch (complement) / in this restaurant (modifier of place) / today (modifier of time)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 238): We (subject) / can eat (verb phrase) / lunch (complement) / in this restaurant (modifier of place) / today (modifier of time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q4",
+      "question": "Identify the subject, verb, complement, and modifier in: \"Pat should have bought gasoline yesterday.\"",
+      "options": [
+        "Pat (subject) / should have (verb phrase) / bought gasoline (complement) / yesterday (modifier of time)",
+        "Pat (subject) / should have bought (verb phrase) / gasoline yesterday (complement)",
+        "Pat (subject) / should have bought (verb phrase) / gasoline (modifier of manner) / yesterday (modifier of time)",
+        "Pat (subject) / should have bought (verb phrase) / gasoline (complement) / yesterday (modifier of time)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 238): Pat (subject) / should have bought (verb phrase) / gasoline (complement) / yesterday (modifier of time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q5",
+      "question": "Identify the subject, verb, complement, and modifier in: \"Trees grow.\"",
+      "options": [
+        "Trees (subject) / grow (verb)",
+        "Trees (subject) / grow (complement)",
+        "Trees (complement) / grow (verb)",
+        "Trees (subject) / grow (verb) / (implied modifier of manner)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 238): Trees (subject) / grow (verb). As Cliffs TOEFL notes (pp. 42–43), not every sentence requires a complement or modifier.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q6",
+      "question": "Identify the subject, verb, complement, and modifier in: \"It was raining at seven o'clock this morning.\"",
+      "options": [
+        "It (subject) / was (verb) / raining (complement) / at seven o'clock this morning (modifier of time)",
+        "It (subject) / was raining (verb phrase) / at seven o'clock this morning (modifier of time)",
+        "It (subject) / was raining (verb phrase) / at seven o'clock (modifier of place) / this morning (modifier of time)",
+        "It (subject) / was raining (verb phrase) / at seven o'clock this morning (complement)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 238): It (subject) / was raining (verb phrase) / at seven o'clock this morning (modifier of time). There is no complement because a complement cannot begin with a preposition.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q7",
+      "question": "Identify the subject, verb, complement, and modifier in: \"She opened a checking account at the bank last week.\"",
+      "options": [
+        "She (subject) / opened (verb) / a checking account at the bank (complement) / last week (modifier of time)",
+        "She (subject) / opened (verb) / a checking (complement) / account at the bank (modifier of place) / last week (modifier of time)",
+        "She (subject) / opened (verb) / a checking account (complement) / at the bank (modifier of place) / last week (modifier of time)",
+        "She (subject) / opened (verb) / a checking account (complement) / at the bank last week (modifier of place)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 238): She (subject) / opened (verb) / a checking account (complement) / at the bank (modifier of place) / last week (modifier of time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q8",
+      "question": "Identify the subject, verb, complement, and modifier in: \"Harry is washing dishes right now.\"",
+      "options": [
+        "Harry (subject) / is (verb) / washing dishes (complement) / right now (modifier of time)",
+        "Harry (subject) / is washing (verb phrase) / dishes right now (complement)",
+        "Harry (subject) / is washing (verb phrase) / dishes (modifier of place) / right now (modifier of time)",
+        "Harry (subject) / is washing (verb phrase) / dishes (complement) / right now (modifier of time)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 238): Harry (subject) / is washing (verb phrase) / dishes (complement) / right now (modifier of time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q9",
+      "question": "Identify the subject, verb, complement, and modifier in: \"She opened her book.\"",
+      "options": [
+        "She (subject) / opened (verb) / her book (complement)",
+        "She (subject) / opened her (verb phrase) / book (complement)",
+        "She (subject) / opened (verb) / her book (modifier of manner)",
+        "She (subject) / opened (verb) / her (complement) / book (modifier of place)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 238): She (subject) / opened (verb) / her book (complement — noun phrase answering 'what?').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q10",
+      "question": "Identify the subject, verb, complement, and modifier in: \"Paul, William, and Mary were watching television a few minutes ago.\"",
+      "options": [
+        "Paul, William, and Mary (subject) / were (verb) / watching television (complement) / a few minutes ago (modifier of time)",
+        "Paul, William, and Mary (subject) / were watching (verb phrase) / television (complement) / a few minutes ago (modifier of time)",
+        "Paul, William, and Mary (subject) / were watching (verb phrase) / television a few minutes ago (complement)",
+        "Paul, William, and Mary (subject) / were watching (verb phrase) / television (modifier of place) / a few minutes ago (modifier of time)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 238): Paul, William, and Mary (compound subject) / were watching (verb phrase) / television (complement) / a few minutes ago (modifier of time).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 1: Subject, Verb, Complement, and Modifier (pp. 43–44)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q11",
+      "question": "Classify the noun \"television\" according to its usual meaning (Exercise 2, item 1/16):",
+      "options": [
+        "Count noun — can be counted and take a(n), many, or plural -s (e.g., two televisions)",
+        "Non-count noun — cannot be pluralized or preceded by a/an",
+        "Count noun — can only be used with much and a little",
+        "Non-count noun — always requires a container word to be used"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): television (count). In its usual meaning as a device, you can say 'a television' or 'two televisions'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q12",
+      "question": "Classify the noun \"car\" according to its usual meaning (Exercise 2, item 2/16):",
+      "options": [
+        "Non-count noun — cannot be preceded by 'one' or 'a'",
+        "Count noun — can be counted and take a(n), many, or plural -s (e.g., two cars)",
+        "Non-count noun — pairs only with less and much",
+        "Count noun — has an irregular plural form with no -s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): car (count). You can count cars: 'one car, two cars'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q13",
+      "question": "Classify the noun \"news\" according to its usual meaning (Exercise 2, item 3/16):",
+      "options": [
+        "Count noun — plural because it ends in -s; takes 'many'",
+        "Count noun — singular or plural depending on context; takes 'a'",
+        "Non-count noun — ends in -s but is not plural; cannot take a/an or many",
+        "Count noun — irregular plural like 'people'"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): news (non-count). Cliffs TOEFL (pp. 45–46) explicitly warns that although 'news' ends in -s, it is a singular non-count noun (use 'much news', never 'a news' or 'many news').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q14",
+      "question": "Classify the noun \"geography\" according to its usual meaning (Exercise 2, item 4/16):",
+      "options": [
+        "Count noun — can take 'a', 'many', or 'a few'",
+        "Count noun — pluralizes as 'geographies' in everyday reference to the subject",
+        "Non-count noun — pairs with 'these' and 'fewer'",
+        "Non-count noun — cannot be counted with 'one' or 'a' in its usual meaning"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): geography (non-count). Academic subjects/fields of study are non-count nouns.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q15",
+      "question": "Classify the noun \"atmosphere\" according to its usual meaning (Exercise 2, item 5/16):",
+      "options": [
+        "Non-count noun — treated as non-count in its usual meaning",
+        "Count noun — regularly takes 'many' and 'several'",
+        "Count noun — always used in the plural form 'atmospheres'",
+        "Non-count noun — takes 'these' and 'a few'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): atmosphere (non-count). In its usual meaning (surrounding air/mood), it is classified as a non-count noun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q16",
+      "question": "Classify the noun \"person\" according to its usual meaning (Exercise 2, item 6/16):",
+      "options": [
+        "Non-count noun — cannot be counted",
+        "Count noun — takes a(n) and has the irregular plural 'people'",
+        "Count noun — forms its usual plural by adding -es",
+        "Non-count noun — pairs with 'much' and 'a little'"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): person (count). Cliffs TOEFL (pp. 44–45) lists person–people as an irregular count noun ('one person, two people').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q17",
+      "question": "Classify the noun \"water\" according to its usual meaning (Exercise 2, item 7/16):",
+      "options": [
+        "Count noun — you can say 'one water, two waters' in standard grammar",
+        "Count noun — pairs with 'these' and 'few'",
+        "Non-count noun — cannot be counted directly without a container (e.g., glass of water)",
+        "Non-count noun — takes 'many' in questions and negatives"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): water (non-count). Liquids like water cannot be counted directly (use 'this water', 'much water', or a countable container like 'two glasses of water').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q18",
+      "question": "Classify the noun \"pencil\" according to its usual meaning (Exercise 2, item 8/16):",
+      "options": [
+        "Non-count noun — cannot take 'a' or plural -s",
+        "Non-count noun — pairs with 'a little' and 'less'",
+        "Count noun — cannot be preceded by numbers like 'two' or 'three'",
+        "Count noun — can be counted and pluralized (e.g., a pencil, two pencils)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): pencil (count). You can say 'one pencil, two pencils'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q19",
+      "question": "Classify the noun \"food\" according to its usual meaning (Exercise 2, item 9/16):",
+      "options": [
+        "Non-count noun — listed in Cliffs TOEFL's non-count noun box for usual meaning",
+        "Count noun — always takes 'many' and 'a few' in general statements",
+        "Count noun — requires plural -s whenever used as a subject",
+        "Non-count noun — pairs with 'fewer' and 'those'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): food (non-count). Cliffs TOEFL (p. 45) places 'food' in the non-count noun list (only becoming count when specifically indicating different types of food, p. 46).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q20",
+      "question": "Classify the noun \"tooth\" according to its usual meaning (Exercise 2, item 10/16):",
+      "options": [
+        "Non-count noun — cannot be counted",
+        "Count noun — has the irregular plural 'teeth'",
+        "Count noun — pluralizes regularly as 'tooths'",
+        "Non-count noun — takes 'much' and 'a large amount of'"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): tooth (count). Cliffs TOEFL (p. 45) highlights 'tooth–teeth' among the irregular count nouns to memorize.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q21",
+      "question": "Classify the noun \"soap\" according to its usual meaning (Exercise 2, item 11/16):",
+      "options": [
+        "Count noun — you say 'a soap, two soaps' in usual usage",
+        "Count noun — pairs with 'many' and 'fewer'",
+        "Non-count noun — listed in Cliffs TOEFL's non-count noun box (countable only via container/unit like 'a bar of soap')",
+        "Non-count noun — always takes a plural verb"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): soap (non-count). 'soap' is explicitly listed in Cliffs TOEFL's non-count nouns table on p. 45.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q22",
+      "question": "Classify the noun \"soup\" according to its usual meaning (Exercise 2, item 12/16):",
+      "options": [
+        "Count noun — takes 'a' and 'many' without a container word",
+        "Count noun — pluralizes as 'soups' in standard counting",
+        "Non-count noun — takes 'these' and 'a large number of'",
+        "Non-count noun — cannot be counted directly without a container (e.g., bowl of soup)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): soup (non-count). Like liquids/substances, 'soup' is non-count in its usual meaning.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q23",
+      "question": "Classify the noun \"cup\" according to its usual meaning (Exercise 2, item 13/16):",
+      "options": [
+        "Count noun — can be counted and pluralized (e.g., one cup, two cups)",
+        "Non-count noun — cannot take 'a' or numbers",
+        "Non-count noun — pairs with 'a little' and 'less'",
+        "Count noun — has an irregular plural form"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): cup (count). You can say 'one cup, two cups'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q24",
+      "question": "Classify the noun \"money\" according to its usual meaning (Exercise 2, item 14/16):",
+      "options": [
+        "Count noun — you can say 'one money, two moneys'",
+        "Non-count noun — cannot take 'one'/'a' or plural -s; pairs with 'much' and 'a little'",
+        "Count noun — pairs with 'many' and 'a few'",
+        "Non-count noun — always takes a plural verb"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): money (non-count). Cliffs TOEFL (pp. 45–46) emphasizes that you cannot say 'one money' and must use non-count determiners like 'much money'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q25",
+      "question": "Classify the noun \"hydrogen\" according to its usual meaning (Exercise 2, item 15/16):",
+      "options": [
+        "Count noun — takes 'a' and 'many'",
+        "Count noun — regularly pluralized as 'hydrogens'",
+        "Non-count noun — chemical elements/gases cannot be counted in usual meaning",
+        "Non-count noun — takes 'fewer' and 'those'"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): hydrogen (non-count). Gases and chemical substances are non-count nouns in their usual meaning.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q26",
+      "question": "Classify the noun \"minute\" according to its usual meaning (Exercise 2, item 16/16):",
+      "options": [
+        "Non-count noun — all time words are non-count",
+        "Non-count noun — cannot take 'a' or plural -s",
+        "Count noun — pairs with 'much' and 'a little'",
+        "Count noun — units of time like 'minute' can be counted (e.g., a few minutes)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Key (p. 239): minute (count). While 'time' (duration) is non-count, specific units of time like 'minute', 'hour', and 'day' are count nouns ('one minute, two minutes').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 2: Count and Non-Count Nouns (p. 46)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q27",
+      "question": "Choose the correct determiner: \"He doesn't have ____ money.\"",
+      "options": [
+        "many",
+        "much",
+        "a few",
+        "fewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): much. 'Money' is a non-count noun, and 'much' is used with non-count nouns (especially in negatives and questions).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q28",
+      "question": "Choose the correct determiner: \"I would like ____ salt on my vegetables.\"",
+      "options": [
+        "a few",
+        "a little",
+        "many",
+        "fewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): a little. 'Salt' is a non-count noun, which pairs with '(a) little' rather than '(a) few'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q29",
+      "question": "Choose the correct determiner: \"She bought ____ cards last night.\"",
+      "options": [
+        "that",
+        "this",
+        "those",
+        "much"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Key (p. 239): those. 'Cards' is a plural count noun, so it requires the plural demonstrative 'those' (not singular 'that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q30",
+      "question": "Choose the correct determiner: \"There are ____ students in this room than in the next room.\"",
+      "options": [
+        "less",
+        "fewer",
+        "much",
+        "little"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): fewer. 'Students' is a plural count noun, which requires 'fewer ... than' (whereas 'less ... than' is used for non-count nouns).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q31",
+      "question": "Choose the correct determiner: \"There is ____ bad news on television tonight.\"",
+      "options": [
+        "too many",
+        "too much",
+        "a few",
+        "fewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): too much. 'News' is a non-count noun (notice the singular verb 'is'), so it takes 'too much', not 'too many'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q32",
+      "question": "Choose the correct determiner: \"I do not want ____ water.\"",
+      "options": [
+        "these",
+        "this",
+        "those",
+        "many"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): this. 'Water' is a non-count noun, which can take 'this' or 'that' (never plural 'these' or 'those').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q33",
+      "question": "Choose the correct determiner: \"This is ____ information to learn.\"",
+      "options": [
+        "too many",
+        "too much",
+        "many",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): too much. 'Information' is a non-count noun (p. 45), so it requires 'too much'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q34",
+      "question": "Choose the correct determiner: \"A ____ people left early.\"",
+      "options": [
+        "few",
+        "little",
+        "much",
+        "less"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Key (p. 239): few. 'People' is the irregular plural of the count noun 'person' (p. 45), so it takes 'A few'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q35",
+      "question": "Choose the correct determiner: \"Would you like ____ coffee than this?\"",
+      "options": [
+        "fewer",
+        "less",
+        "many",
+        "few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): less. 'Coffee' is a non-count noun, so 'less ... than' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    },
+    {
+      "id": "english-cliffs-ex-01-03-q36",
+      "question": "Choose the correct determiner: \"This jacket costs ____.\"",
+      "options": [
+        "too many",
+        "too much",
+        "fewer",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Key (p. 239): too much. Cost/price refers to money, which is a non-count concept ('costs too much').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 3: Determiners (p. 47)"
+    }
+  ],
+  "written": []
+}

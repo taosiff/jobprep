@@ -1,0 +1,1131 @@
+{
+  "id": "english-cliffs-ex-21-25",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 21–25: Conditionals, Used To, Would Rather & Modals + Perfective (pp. 119–134)",
+  "subtitle": "Cliffs TOEFL Exercises 21–25: Conditionals, As If/As Though, Hope/Wish, Used To, Would Rather & Modals + Perfective (70 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 21–25 (pp. 122–133) & Official Answer Key (p. 245)",
+  "summaryPoints": [
+    "Conditionals, As If/Though & Hope/Wish (Ex 21, pp. 115–123): Real future conditionals take simple present in the if-clause + will/can/may/must + V1; present unreal takes simple past ('were' for be) + would/could/might + V1; past unreal takes past perfect (or inverted 'Had + S + V3') + would/could/might + have + V3. 'Wish' never takes present-tense verbs or auxiliaries.",
+    "Used To vs. Be/Get Used To (Ex 22, pp. 123–125): 'used to + V1' expresses a past habit ('He used to eat at five'), whereas 'be/get used to + [verb + ing]' means be/become accustomed to ('I was used to eating at noon').",
+    "Would Rather (Ex 23, pp. 125–127): With 1 subject, use 'would rather + (not) + V1' (present) and 'would rather + (not) + have + V3' (past). With 2 subjects ('would rather that'), use simple past for present contrary-to-fact ('studied') and past perfect for past contrary-to-fact ('had not arrived').",
+    "Modals + Perfective (Ex 24–25, pp. 128–133): Always use 'modal + have + V3' (never 'has' or 'had'). 'must + have + V3' expresses a past logical conclusion (never past obligation—use 'had to'); 'should + have + V3' expresses an unfulfilled past obligation; 'could/may/might + have + V3' expresses past possibility."
+  ],
+  "quickFormulasOrRules": [
+    "Conditionals: Real = If + V1 ... will/can/may + V1 | Unreal Pres = If + V2(were) ... would + V1 | Unreal Past = If/Had + S + V3 ... would have + V3",
+    "Used To: S + used to + V1 (past habit)  vs.  S + be/get + used to + V-ing (accustomed to)",
+    "Would Rather: 1 Subj: V1 (pres) / have + V3 (past)  |  2 Subj (that): V1 (subjunctive) / V2 (pres unreal) / had + V3 (past unreal)",
+    "Modals + Perfective: must have V3 (past logical deduction) | should have V3 (unfulfilled past duty) | could/may/might have V3 (past possibility)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex21-25-1",
+      "front": "What are the three main conditional patterns (and inverted past unreal) in Cliffs TOEFL?",
+      "back": "Real future: If + V1, will/can/may + V1. Present unreal: If + V2 ('were' for be), would/could/might + V1. Past unreal: If + had + V3 (or Had + S + V3), would/could/might + have + V3.",
+      "mnemonic": "If + V1 -> will | If + V2/were -> would | If/Had + V3 -> would have V3.",
+      "tag": "Ex 21 (pp. 115–123)"
+    },
+    {
+      "id": "fc-ex21-25-2",
+      "front": "How do 'hope' and 'wish' differ grammatically, and how does 'as if / as though' work?",
+      "back": "'Hope' takes normal indicative tenses for real possibilities; 'wish' is contrary to fact and NEVER takes present tenses/auxiliaries (use would/could+V1 for future, V2/were for present, had+V3 for past). Unreal 'as if/as though' takes V2/were after present verbs and had+V3 after past verbs.",
+      "mnemonic": "Hope = real (any tense) | Wish & unreal As If = shift back (no present!).",
+      "tag": "Ex 21 (pp. 119–123)"
+    },
+    {
+      "id": "fc-ex21-25-3",
+      "front": "When does 'used to' take V1 vs. [verb + ing]?",
+      "back": "Use V1 when 'used to' stands alone as a past habit ('He used to swim'). Use [verb + ing] when preceded by 'be' or 'get' ('He is/got used to swimming').",
+      "mnemonic": "used to + V1 (habit) | be/get used to + V-ing (accustomed).",
+      "tag": "Ex 22 (pp. 123–125)"
+    },
+    {
+      "id": "fc-ex21-25-4",
+      "front": "How does 'would rather' change between 1 subject and 2 subjects ('would rather that')?",
+      "back": "1 subject: V1 (present) or have + V3 (past); negate with 'not' before the verb. 2 subjects ('that'): V1 (present subjunctive), V2 (present contrary to fact), or had + V3 (past contrary to fact); negate contrary-to-fact with didn't + V1 / hadn't + V3.",
+      "mnemonic": "1 Subj: V1 / have V3 | 2 Subj unreal: V2 (now) / had V3 (past).",
+      "tag": "Ex 23 (pp. 125–127)"
+    },
+    {
+      "id": "fc-ex21-25-5",
+      "front": "How do 'must + have + V3' and 'should + have + V3' differ in meaning?",
+      "back": "'must + have + V3' ONLY expresses a logical conclusion about the past ('It must have rained'). 'should + have + V3' expresses an unfulfilled past obligation ('He should have renewed his visa'). For past obligation fulfilled or required, use 'had to'.",
+      "mnemonic": "must have V3 = past deduction | should have V3 = missed past duty.",
+      "tag": "Ex 24 (pp. 131–133)"
+    },
+    {
+      "id": "fc-ex21-25-6",
+      "front": "What is the only valid form of a modal + perfective, and what does 'could/may/might + have + V3' mean?",
+      "back": "Always 'modal + have + [past participle]' (NEVER 'has' or 'had' right after a modal). 'could/may/might + have + V3' indicates a past possibility.",
+      "mnemonic": "Modal + HAVE + V3 (never 'modal + had') -> could/may/might = past maybe.",
+      "tag": "Ex 25 (pp. 131, 133)"
+    },
+    {
+      "id": "fc-ex21-25-7",
+      "front": "Why does 'Alexis failed the exam. He ___ (study; negative) enough' take 'must not have studied' instead of 'should not have studied'?",
+      "back": "Because 'should not have studied' would mean studying was wrong! 'must not have studied' is a logical conclusion: he probably did not study enough.",
+      "mnemonic": "Failed exam -> deduction ('must not have studied'), not prohibition!",
+      "tag": "Ex 24 (p. 133)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-21-25-q1",
+      "question": "Henry talks to his dog as if it _____ (understand) him.",
+      "options": [
+        "understood",
+        "understands",
+        "had understood",
+        "will understand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'understood' or 'could understand'. Present verb ('talks') + 'as if' (contrary to fact in the present) requires simple past tense ('understood') or 'could understand'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q2",
+      "question": "If they had left the house earlier, they _____ (be; negative) so late getting to the airport that they could not check their baggage.",
+      "options": [
+        "were not",
+        "would not have been",
+        "would not be",
+        "had not been"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'would not have been'. Past unreal conditional: if + subject + past perfect ('had left') ... + would/could/might + not + have + past participle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q3",
+      "question": "If I finish the dress before Saturday, I _____ (give) it to my sister for her birthday.",
+      "options": [
+        "would give",
+        "gave",
+        "will give",
+        "would have given"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'will give'. Real future conditional: if + subject + simple present ('finish') ... + will/can/may/must + simple verb.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q4",
+      "question": "If I had seen the movie, I _____ (tell) you about it last night.",
+      "options": [
+        "would tell",
+        "will tell",
+        "had told",
+        "would have told"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'would have told'. Past unreal conditional: if + past perfect ('had seen') ... + would + have + past participle ('would have told').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q5",
+      "question": "Had Bob not interfered in his sister's marital problems, there _____ (be) peace between them.",
+      "options": [
+        "would have been",
+        "would be",
+        "will be",
+        "had been"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'would have been'. Inverted past unreal conditional ('Had Bob not interfered' = 'If Bob had not interfered') takes 'would have + past participle' in the result clause.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q6",
+      "question": "He would give you the money if he _____ (have) it.",
+      "options": [
+        "has",
+        "had",
+        "had had",
+        "would have"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'had'. Present unreal conditional: subject + would + simple verb ('would give') + if + subject + simple past ('had').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q7",
+      "question": "I wish they _____ (stop) making so much noise so that I could concentrate.",
+      "options": [
+        "will stop",
+        "stop",
+        "would stop",
+        "have stopped"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'would stop'. Future/present wish for someone else to change behavior uses subject + wish + (that) + subject + would + simple verb ('would stop').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q8",
+      "question": "She would call you immediately if she _____ (need) help.",
+      "options": [
+        "needs",
+        "will need",
+        "would need",
+        "needed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'needed'. Present/future unreal conditional: subject + would + simple verb ('would call') + if + subject + simple past ('needed').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q9",
+      "question": "Had they arrived at the sale early, they _____ (find) better selection.",
+      "options": [
+        "would have found",
+        "would find",
+        "will find",
+        "had found"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'would have found'. Inverted past unreal conditional ('Had they arrived') requires 'would have + past participle' ('would have found').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q10",
+      "question": "We hope that you _____ (enjoy) the party last night.",
+      "options": [
+        "had enjoyed",
+        "enjoyed",
+        "would enjoy",
+        "enjoy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'enjoyed'. Unlike 'wish', the verb 'hope' indicates something that possibly happened and can take normal indicative tenses; 'last night' calls for simple past ('enjoyed').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q11",
+      "question": "If you have enough time, please _____ (paint) the chair before you leave.",
+      "options": [
+        "painted",
+        "will paint",
+        "paint",
+        "to paint"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'paint'. Real conditional command form: if + subject + simple present ('have') ... + imperative simple verb ('paint').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q12",
+      "question": "We could go for a drive if today _____ (be) Saturday.",
+      "options": [
+        "was",
+        "is",
+        "had been",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'were'. In present unreal conditionals, the past tense of 'be' is always 'were' (never 'was').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q13",
+      "question": "If she wins the prize, it will be because she _____ (write) very well.",
+      "options": [
+        "writes",
+        "wrote",
+        "would write",
+        "will write"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'writes'. Real condition with simple present ('wins') and future result ('will be') expresses a general fact/habitual ability in the because-clause with simple present ('writes').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q14",
+      "question": "Mike wished that the editors _____ (permit) him to copy some of their material.",
+      "options": [
+        "will permit",
+        "would permit",
+        "permit",
+        "have permitted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'would permit' or 'had permitted'. After 'wished' (contrary to fact), 'wish' cannot take present-tense forms; use 'would permit' (future wish) or 'had permitted' (past wish).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q15",
+      "question": "Joel wished that he _____ (spend) his vacation on the Gulf Coast next year.",
+      "options": [
+        "can spend",
+        "spends",
+        "could spend",
+        "had spent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'could spend'. Future wish ('next year') uses could/would + simple verb; 'wish' can never be followed by a present-tense auxiliary like 'can'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q16",
+      "question": "I _____ (accept) if they invite me to the party.",
+      "options": [
+        "would accept",
+        "accepted",
+        "would have accepted",
+        "will accept"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'will accept'. Real future conditional: simple present in the if-clause ('invite') pairs with 'will + simple verb' in the main clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q17",
+      "question": "If your mother _____ (buy) that car for you, will you be happy?",
+      "options": [
+        "buys",
+        "bought",
+        "will buy",
+        "would buy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'buys'. Real future conditional uses simple present ('buys' for singular 'your mother') in the if-clause alongside 'will you be' in the main clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 122)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q18",
+      "question": "If he _____ (decide) earlier, he could have left on the afternoon flight.",
+      "options": [
+        "decided",
+        "had decided",
+        "would decide",
+        "would have decided"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'had decided'. Past unreal conditional: main clause 'could have left' requires past perfect ('had decided') in the if-clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q19",
+      "question": "Had we known your address, we _____ (write) you a letter.",
+      "options": [
+        "would write",
+        "will write",
+        "would have written",
+        "had written"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'would have written'. Inverted past unreal conditional ('Had we known') requires 'would have + past participle' ('would have written').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q20",
+      "question": "If the roofer doesn't come soon, the rain _____ (leak) inside.",
+      "options": [
+        "leaks",
+        "would leak",
+        "would have leaked",
+        "will leak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'will leak' or 'may leak'. Real future conditional: simple present ('doesn't come') in the if-clause pairs with 'will/may + simple verb'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q21",
+      "question": "Because Rose did so poorly on the exam, she wishes that she _____ (study) harder last night.",
+      "options": [
+        "had studied",
+        "studied",
+        "would study",
+        "has studied"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'had studied'. Past wish ('last night') requires past perfect ('had studied') after 'wish'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q22",
+      "question": "My dog always wakes me up if he _____ (hear) strange noises.",
+      "options": [
+        "heard",
+        "hears",
+        "will hear",
+        "would hear"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'hears'. Habitual real condition ('always wakes') uses simple present in both clauses ('hears').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q23",
+      "question": "If you _____ (see) Mary today, please ask her to call me.",
+      "options": [
+        "saw",
+        "will see",
+        "see",
+        "would see"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'see'. Real conditional with imperative ('please ask') uses simple present ('see') in the if-clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q24",
+      "question": "If he _____ (get) the raise, it will be because he does a good job.",
+      "options": [
+        "got",
+        "will get",
+        "would get",
+        "gets"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'gets'. Real future conditional: simple present ('gets') in the if-clause pairs with 'will be' in the result clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q25",
+      "question": "The teacher will not accept our work if we _____ (turn) it in late.",
+      "options": [
+        "turn",
+        "turned",
+        "will turn",
+        "would turn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'turn'. Real future conditional uses simple present ('turn') in the if-clause with 'will not accept' in the main clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q26",
+      "question": "Mrs. Wood always talks to her tenth-grade students as though they _____ (be) adults.",
+      "options": [
+        "are",
+        "were",
+        "was",
+        "had been"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'were'. Present verb ('talks') + 'as though' (contrary to fact) requires simple past; for 'be', always use 'were' (never 'was').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q27",
+      "question": "If he had left already, he _____ (call) us.",
+      "options": [
+        "would call",
+        "will call",
+        "would have called",
+        "called"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'would have called'. Past unreal conditional: if + past perfect ('had left') pairs with 'would have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q28",
+      "question": "If they had known him, they _____ (talk) to him.",
+      "options": [
+        "would talk",
+        "will talk",
+        "had talked",
+        "would have talked"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'would have talked'. Past unreal conditional: if + past perfect ('had known') pairs with 'would have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q29",
+      "question": "He would understand it if you _____ (explain) it to him more slowly.",
+      "options": [
+        "explained",
+        "explain",
+        "will explain",
+        "would explain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'explained'. Present unreal conditional: 'would understand' in the main clause requires simple past ('explained') in the if-clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q30",
+      "question": "I could understand the French teacher if she _____ (speak) more slowly.",
+      "options": [
+        "speaks",
+        "spoke",
+        "will speak",
+        "would speak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'spoke'. Present unreal conditional: 'could understand' in the main clause requires simple past ('spoke') in the if-clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 21: Conditional Sentences (p. 123)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q31",
+      "question": "I was used to _____ (eat) at noon when I started school.",
+      "options": [
+        "eat",
+        "ate",
+        "eating",
+        "eaten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'eating'. Pattern: subject + be + used to + [verb + ing] ('was used to eating' = was accustomed to eating).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q32",
+      "question": "He used to _____ (eat) dinner at five o'clock.",
+      "options": [
+        "eating",
+        "ate",
+        "to eat",
+        "eat"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'eat'. Past time habit without 'be'/'get': subject + used to + [verb in simple form] ('used to eat').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q33",
+      "question": "When I was young, I used to _____ (swim) every day.",
+      "options": [
+        "swim",
+        "swimming",
+        "swam",
+        "swum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'swim'. Past time habit without 'be'/'get': subject + used to + [verb in simple form] ('used to swim').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q34",
+      "question": "He used to _____ (like) her, but he doesn't anymore.",
+      "options": [
+        "liking",
+        "like",
+        "liked",
+        "to like"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'like'. Past time habit without 'be'/'get': subject + used to + [verb in simple form] ('used to like').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q35",
+      "question": "Don't worry. Some day you will get used to _____ (speak) English.",
+      "options": [
+        "speak",
+        "spoke",
+        "speaking",
+        "spoken"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'speaking'. Pattern: subject + get + used to + [verb + ing] ('get used to speaking' = become accustomed to speaking).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q36",
+      "question": "Alvaro can't get used to _____ (study).",
+      "options": [
+        "study",
+        "studied",
+        "to study",
+        "studying"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'studying'. Pattern: subject + get + used to + [verb + ing] ('get used to studying').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q37",
+      "question": "He used to _____ (dance) every night, but now he studies.",
+      "options": [
+        "dance",
+        "dancing",
+        "danced",
+        "to dance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'dance'. Past time habit without 'be'/'get': subject + used to + [verb in simple form] ('used to dance').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q38",
+      "question": "Adam is used to _____ (sleep) late on weekends.",
+      "options": [
+        "sleep",
+        "sleeping",
+        "slept",
+        "to sleep"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'sleeping'. Pattern: subject + be + used to + [verb + ing] ('is used to sleeping' = is accustomed to sleeping).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 124)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q39",
+      "question": "Chieko is used to _____ (eat) American food now.",
+      "options": [
+        "eat",
+        "ate",
+        "eating",
+        "eaten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'eating'. Pattern: subject + be + used to + [verb + ing] ('is used to eating').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 125)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q40",
+      "question": "She finally got used to _____ (eat) our food.",
+      "options": [
+        "eat",
+        "ate",
+        "to eat",
+        "eating"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'eating'. Pattern: subject + get + used to + [verb + ing] ('got used to eating').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 22: Used To (p. 125)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q41",
+      "question": "We would rather _____ (stay) home tonight.",
+      "options": [
+        "stay",
+        "stayed",
+        "to stay",
+        "staying"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'stay'. One subject, present/future time: subject + would rather + [verb in simple form] ('would rather stay').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q42",
+      "question": "Mr. Jones would rather _____ (stay) home last night.",
+      "options": [
+        "stay",
+        "have stayed",
+        "stayed",
+        "had stayed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'have stayed'. One subject, past time ('last night'): subject + would rather + have + [verb in past participle] ('would rather have stayed').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q43",
+      "question": "The policeman would rather _____ (work) on Saturday than on Sunday.",
+      "options": [
+        "worked",
+        "to work",
+        "work",
+        "have worked"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'work'. One subject, present/future preference: subject + would rather + [verb in simple form] ('would rather work').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q44",
+      "question": "Maria would rather that we _____ (study) more than we do.",
+      "options": [
+        "study",
+        "had studied",
+        "would study",
+        "studied"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'studied'. Two subjects, present contrary to fact ('than we do' implies we do not study enough): subject1 + would rather that + subject2 + [simple past tense].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q45",
+      "question": "George would rather _____ (study; negative) tonight.",
+      "options": [
+        "not study",
+        "didn't study",
+        "not to study",
+        "don't study"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'not study'. One subject, negative present/future: simply place 'not' before the simple verb ('would rather not study').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q46",
+      "question": "The photographer would rather _____ (have) more light.",
+      "options": [
+        "had",
+        "have",
+        "having",
+        "to have"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'have'. One subject, present preference: subject + would rather + [verb in simple form] ('would rather have').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q47",
+      "question": "The photographer would rather that we _____ (stand) closer together than we are standing.",
+      "options": [
+        "stand",
+        "had stood",
+        "stood",
+        "are standing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'stood'. Two subjects, present contrary to fact ('than we are standing'): subject1 + would rather that + subject2 + [simple past tense] ('stood').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q48",
+      "question": "Carmen would rather _____ (cook; negative) for the entire family.",
+      "options": [
+        "didn't cook",
+        "not to cook",
+        "not have cooked",
+        "not cook"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'not cook'. One subject, negative present: place 'not' directly before the simple verb ('would rather not cook').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q49",
+      "question": "She would rather that you _____ (arrive; negative) last night.",
+      "options": [
+        "had not arrived",
+        "did not arrive",
+        "not arrive",
+        "would not arrive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'had not arrived'. Two subjects, past time ('last night') contrary to fact: subject1 + would rather that + subject2 + past perfect negative ('had not arrived').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q50",
+      "question": "John would rather _____ (sleep) than worked last night.",
+      "options": [
+        "sleep",
+        "have slept",
+        "slept",
+        "had slept"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'have slept'. One subject, past time ('last night'): subject + would rather + have + [verb in past participle] ('would rather have slept').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 23: Would Rather (p. 127)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q51",
+      "question": "Henri was deported for having an expired visa. He _____ (have) his visa renewed.",
+      "options": [
+        "must have had",
+        "should have",
+        "should have had",
+        "must had"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'should have had'. Unfulfilled past obligation (he was supposed to renew his visa, but did not) requires 'should + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 132)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q52",
+      "question": "Julietta was absent for the first time yesterday. She _____ (be) sick.",
+      "options": [
+        "should have been",
+        "must be",
+        "would have been",
+        "must have been"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'must have been'. Logical conclusion about a past event (she was probably sick) uses 'must + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 132)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q53",
+      "question": "The photos are black. The X-rays at the airport _____ (damage) them.",
+      "options": [
+        "must have damaged",
+        "should have damaged",
+        "must damage",
+        "could damage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'must have damaged'. Logical conclusion about a past event (the X-rays probably damaged them) requires 'must + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 132)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q54",
+      "question": "Blanca got a parking ticket. She _____ (park; negative) in a reserved spot, since she had no permit.",
+      "options": [
+        "must not have parked",
+        "should not have parked",
+        "should not park",
+        "must not park"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'should not have parked'. Past obligation not to do something (she did park there, which was wrong) uses 'should not + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 132)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q55",
+      "question": "Carmencita did very well on the exam. She _____ (study) very hard.",
+      "options": [
+        "should have studied",
+        "must study",
+        "must have studied",
+        "had to study"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'must have studied'. Logical conclusion in the past (she probably studied very hard) uses 'must + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q56",
+      "question": "Jeanette did very badly on the exam. She _____ (study) harder.",
+      "options": [
+        "must have studied",
+        "should study",
+        "must studied",
+        "should have studied"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'should have studied'. Unfulfilled past obligation (she did not study hard enough) uses 'should + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q57",
+      "question": "German called us as soon as his wife had her baby. He _____ (be) very proud.",
+      "options": [
+        "must have been",
+        "should have been",
+        "must be",
+        "had to be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'must have been'. Logical conclusion about a past state (he was probably very proud) uses 'must + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q58",
+      "question": "Eve had to pay $5.00 because she wrote a bad check. She _____ (deposit) her money before she wrote a check.",
+      "options": [
+        "must have deposited",
+        "should have deposited",
+        "should deposit",
+        "must deposit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'should have deposited'. Unfulfilled past obligation (she failed to deposit her money first) uses 'should + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q59",
+      "question": "John isn't here yet. He _____ (forget) about our meeting.",
+      "options": [
+        "should have forgotten",
+        "must forget",
+        "must have forgotten",
+        "had forgotten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'must have forgotten'. Logical conclusion about a past action explaining a present result ('isn't here yet') uses 'must + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q60",
+      "question": "Alexis failed the exam. He _____ (study; negative) enough.",
+      "options": [
+        "should not have studied",
+        "must not study",
+        "should not study",
+        "must not have studied"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'must not have studied'. Logical conclusion about the past (he probably did not study enough) uses 'must not + have + past participle'. (Compare #6: 'should have studied harder' vs. negative 'must not have studied enough'.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 24: Must/Should + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q61",
+      "question": "If I had a bicycle, _____ ride it every day.",
+      "options": [
+        "I would",
+        "I will",
+        "I can",
+        "I may"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'I would'. Printed choices: (I would/I will). Present unreal conditional ('If I had') requires 'would' in the main clause, not 'will'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q62",
+      "question": "George _____ on a trip to Chicago if he had had time.",
+      "options": [
+        "would go",
+        "would have gone",
+        "will go",
+        "had gone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'would have gone'. Printed choices: (would have gone/would go). Past unreal conditional ('if he had had time') requires 'would + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q63",
+      "question": "Marcela didn't come to class yesterday. She _____ an accident.",
+      "options": [
+        "will have had",
+        "should have had",
+        "may have had",
+        "may had"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'may have had'. Printed choices: (will have had/may have had). Past possibility ('yesterday') uses could/may/might + have + past participle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q64",
+      "question": "John didn't do his homework, so the teacher became very angry. John _____ his homework.",
+      "options": [
+        "must have done",
+        "should do",
+        "would have done",
+        "should have done"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'should have done'. Printed choices: (must have done/should have done). Unfulfilled past obligation (we know he didn't do it) requires 'should + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q65",
+      "question": "Sharon was supposed to be here at nine o'clock. She _____ about our meeting.",
+      "options": [
+        "must have forgotten",
+        "must forget",
+        "should have forgotten",
+        "must have forgot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'must have forgotten'. Printed choices: (must forget/must have forgotten). Logical conclusion about a past action uses 'must + have + past participle' ('forgotten').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q66",
+      "question": "Where do you think Juan is today? I have no idea. He _____ late.",
+      "options": [
+        "should have slept",
+        "may have slept",
+        "must sleep",
+        "might slept"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'may have slept'. Printed choices: (should have slept/may have slept). 'I have no idea' signals uncertainty/possibility in the past, requiring 'may + have + past participle'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q67",
+      "question": "George missed class today. He _____ an accident.",
+      "options": [
+        "might had had",
+        "should have had",
+        "might have had",
+        "might has had"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs Key: 'might have had'. Printed choices: (might have had/might had had). A modal is always followed by the simple form 'have' (never 'has' or 'had') + past participle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q68",
+      "question": "Robert arrived without his book. He _____ it.",
+      "options": [
+        "would have lost",
+        "should have lost",
+        "could lost",
+        "could have lost"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs Key: 'could have lost'. Printed choices: (could have lost/would have lost). Past possibility uses could/may/might + have + past participle ('could have lost').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q69",
+      "question": "Thomas received a warning for speeding. He _____ so fast.",
+      "options": [
+        "shouldn't have driven",
+        "should have driven",
+        "mustn't have driven",
+        "shouldn't drive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs Key: 'shouldn't have driven'. Printed choices: (should have driven/shouldn't have driven). Negative past obligation (he drove too fast, which he was supposed NOT to do).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    },
+    {
+      "id": "english-cliffs-ex-21-25-q70",
+      "question": "Henry's car stopped on the highway. It _____ out of gas.",
+      "options": [
+        "may run",
+        "may have run",
+        "should have run",
+        "may have ran"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs Key: 'may have run'. Printed choices: (may run/may have run). Past possibility explaining why the car 'stopped' requires 'may + have + past participle' ('run').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 25: Modals + Perfective (p. 133)"
+    }
+  ],
+  "written": []
+}

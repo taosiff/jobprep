@@ -1,0 +1,1131 @@
+{
+  "id": "english-cliffs-ex-44-48",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 44–48: Style — Say/Tell, Pronoun Antecedents, Dangling Modifiers & Participles (pp. 205–218)",
+  "subtitle": "Cliffs TOEFL Exercises 44–48: Sequence of Tenses, Say vs. Tell, Pronoun Antecedents, Illogical Participial Modifiers & Participles as Adjectives (70 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Style in Written English & Exercises 44–48 (pp. 204–218) & Official Answer Key (pp. 254–256)",
+  "summaryPoints": [
+    "Sequence of Tenses (Ex 44, pp. 204–206): A past-tense main verb ('said', 'thought', 'heard', 'knew') cannot be followed by a present-tense verb or future modal ('will', 'can', 'may') in a dependent clause; shift to simple past, past progressive, 'would/could/might', or past perfect.",
+    "Say vs. Tell (Ex 45, pp. 207–209): Use 'tell' when an indirect object (person spoken to) is mentioned or before fixed nouns ('a story', 'a joke', 'a secret', 'a lie', 'the truth', '(the) time'); use 'say' when there is no indirect object.",
+    "Antecedents of Pronouns & One/You Consistency (Ex 46, pp. 209–212): Every pronoun must match a single, clear noun of the same person and number before it. Collective singulars ('faculty', 'club') cannot take 'they'; never shift from 'one' to 'you' or 'they'.",
+    "Dangling Participles & Participial Adjectives (Ex 47–48, pp. 212–218): The noun immediately following an introductory participial phrase must be the logical subject performing (or passively receiving) that participle's action. As modifiers, '[verb + ing]' shows the noun causes/performs the action; '[verb + ed/en]' shows the noun receives it."
+  ],
+  "quickFormulasOrRules": [
+    "Sequence of Tenses: Main = Past -> Dependent = Past / Past Prog / would, could, might + V1 / Past Perfect (NO present forms)",
+    "Say vs. Tell: S + say + (that) + S + V  |  S + tell + Indirect Obj + (that) + S + V  |  tell + {a story, a joke, a secret, a lie, the truth, (the) time}",
+    "Pronoun Clarity: Replace ambiguous 'he/she/they/it' with a concrete noun or reorder the clause; keep 'one -> one/he' and 'you -> you' consistent",
+    "Participial Modifiers & Adjectives: (Prep) + [V-ing / Having + V3] ..., [Logical Subject] + V  |  V-ing = active/cause  vs.  V-ed/V3 = passive/receiver"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex44-48-1",
+      "front": "What verb forms can follow a past-tense main clause in formal TOEFL sequence of tenses?",
+      "back": "Only past forms: (1) simple past or past progressive, (2) 'would', 'could', or 'might' + V1, or (3) past perfect. NEVER use present tense, 'will', 'can', or 'may' after a past main verb.",
+      "mnemonic": "Past main verb locks the gate against all present forms and will/can/may.",
+      "tag": "Ex 44 (pp. 204–206)"
+    },
+    {
+      "id": "fc-ex44-48-2",
+      "front": "When must you use TELL instead of SAY?",
+      "back": "Use TELL whenever there is an indirect object (the listener, e.g., 'told us that...') OR before the six fixed nouns: a story, a joke, a secret, a lie, the truth, (the) time. Use SAY when no indirect object follows.",
+      "mnemonic": "Listener present or Story/Joke/Secret/Lie/Truth/Time -> TELL; no listener -> SAY.",
+      "tag": "Ex 45 (pp. 207–209)"
+    },
+    {
+      "id": "fc-ex44-48-3",
+      "front": "Why is 'Henry was denied admission to graduate school because they...' incorrect?",
+      "back": "'Graduate school' (like 'country club', 'faculty', 'politics') is singular, so plural 'they' has no grammatical antecedent. Supply a plural noun such as 'the members' or 'the publishers'.",
+      "mnemonic": "Collective noun != plural pronoun; name the people ('the members')!",
+      "tag": "Ex 46 (pp. 209–211)"
+    },
+    {
+      "id": "fc-ex44-48-4",
+      "front": "What is the rule for impersonal pronouns ONE and YOU?",
+      "back": "If a sentence starts with 'one', continue with 'one', 'one's', 'he', or 'his' (never 'you' or 'they'). If it starts with 'you', continue with 'you' or 'your'.",
+      "mnemonic": "One -> One/He; You -> You (never mix 3rd and 2nd person).",
+      "tag": "Pronouns (pp. 211–212)"
+    },
+    {
+      "id": "fc-ex44-48-5",
+      "front": "How do you spot and fix an illogical (dangling) participial modifier?",
+      "back": "Check the noun immediately after the comma: it MUST be the logical doer of an active participle ('Plunging into the water, the lifeguard...') or the logical receiver of a passive participle ('Attacked by a mob, the boy...').",
+      "mnemonic": "Comma test: ask 'Who did the -ing verb?'—that exact noun must sit right after the comma.",
+      "tag": "Ex 47 (pp. 212–216)"
+    },
+    {
+      "id": "fc-ex44-48-6",
+      "front": "When do you use a present participle (-ing) vs. past participle (-ed/-en) as an adjective?",
+      "back": "Use '-ing' when the modified noun performs or causes the action ('crying children', 'boring movie', 'frightening noises'). Use '-ed/-en' when the noun receives the action ('broken dishes', 'bored students', 'frightened hostages').",
+      "mnemonic": "-ing = Doer/Causer; -ed/-en = Receiver.",
+      "tag": "Ex 48 (pp. 216–218)"
+    },
+    {
+      "id": "fc-ex44-48-7",
+      "front": "When do you use 'Having + past participle' instead of plain '[verb + ing]' in a participial phrase?",
+      "back": "Use 'Having + V3' (or 'Having been + V3' for passive) when the participial action happened BEFORE the main verb ('Having wandered for days, the hikers discovered...'). Plain 'V-ing' usually indicates simultaneous action.",
+      "mnemonic": "Having + V3 = earlier action; V-ing = same-time action.",
+      "tag": "Ex 47 (pp. 213–215)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-44-48-q1",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"He says that he will finish the project by May.\"",
+      "options": [
+        "He said that he would finish the project by May.",
+        "He said that he will finish the project by May.",
+        "He says that he would finish the project by May.",
+        "He said that he finished the project by May."
+      ],
+      "correctIndex": 0,
+      "explanation": "When the main clause changes from present ('says') to past ('said'), future 'will' in the dependent clause must shift to 'would' (no present/future modal can follow a past main verb).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q2",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"Mark thinks he is going to win the award.\"",
+      "options": [
+        "Mark thought he is going to win the award.",
+        "Mark thought he was going to win the award.",
+        "Mark thinks he was going to win the award.",
+        "Mark thought he had gone to win the award."
+      ],
+      "correctIndex": 1,
+      "explanation": "Changing 'thinks' to past 'thought' requires the dependent 'be going to' to shift to past 'was going to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q3",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"I hear that Kate has accepted a new position at the East Side Clinic.\"",
+      "options": [
+        "I heard that Kate has accepted a new position at the East Side Clinic.",
+        "I heard that Kate would accept a new position at the East Side Clinic.",
+        "I heard that Kate had accepted a new position at the East Side Clinic.",
+        "I hear that Kate had accepted a new position at the East Side Clinic."
+      ],
+      "correctIndex": 2,
+      "explanation": "With a past main verb ('heard'), an action completed earlier shifts from present perfect ('has accepted') to past perfect ('had accepted').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q4",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"Steve says that he will make the dessert for the party.\"",
+      "options": [
+        "Steve said that he will make the dessert for the party.",
+        "Steve said that he can make the dessert for the party.",
+        "Steve says that he would make the dessert for the party.",
+        "Steve said that he would make the dessert for the party."
+      ],
+      "correctIndex": 3,
+      "explanation": "Past main verb 'said' requires 'will make' to become 'would make' in the dependent clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q5",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"Lou tells his friends that they are good tennis players.\"",
+      "options": [
+        "Lou told his friends that they were good tennis players.",
+        "Lou told his friends that they are good tennis players.",
+        "Lou tells his friends that they were good tennis players.",
+        "Lou told his friends that they would be good tennis players."
+      ],
+      "correctIndex": 0,
+      "explanation": "Past main verb 'told' requires simultaneous dependent 'are' to shift to simple past 'were'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q6",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"I realize that they are older than they look.\"",
+      "options": [
+        "I realized that they are older than they look.",
+        "I realized that they were older than they looked.",
+        "I realized that they were older than they look.",
+        "I realized that they are older than they looked."
+      ],
+      "correctIndex": 1,
+      "explanation": "No present form can follow a past main verb ('realized'); both 'are' and 'look' shift to past ('were' ... 'looked').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q7",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"Mary Ellen says that she eats three well-balanced meals every day.\"",
+      "options": [
+        "Mary Ellen said that she eats three well-balanced meals every day.",
+        "Mary Ellen said that she will eat three well-balanced meals every day.",
+        "Mary Ellen said that she ate three well-balanced meals every day.",
+        "Mary Ellen says that she ate three well-balanced meals every day."
+      ],
+      "correctIndex": 2,
+      "explanation": "Changing 'says' to 'said' requires the dependent simple present 'eats' to become simple past 'ate'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q8",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"The student is asking the professor when the class will do the next experiment.\"",
+      "options": [
+        "The student was asking the professor when the class will do the next experiment.",
+        "The student asked the professor when the class will do the next experiment.",
+        "The student is asking the professor when the class would do the next experiment.",
+        "The student was asking the professor when the class would do the next experiment."
+      ],
+      "correctIndex": 3,
+      "explanation": "Present progressive 'is asking' shifts to past progressive 'was asking', and 'will do' shifts to 'would do'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q9",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"We hope that you can play tennis later.\"",
+      "options": [
+        "We hoped that you could play tennis later.",
+        "We hoped that you can play tennis later.",
+        "We hope that you could play tennis later.",
+        "We hoped that you may play tennis later."
+      ],
+      "correctIndex": 0,
+      "explanation": "Past main verb 'hoped' requires modal 'can' to shift to 'could'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q10",
+      "question": "Change the main clause to past tense and adjust the dependent clause properly: \"We know that you may move to France next year.\"",
+      "options": [
+        "We knew that you may move to France next year.",
+        "We knew that you might move to France next year.",
+        "We know that you might move to France next year.",
+        "We knew that you will move to France next year."
+      ],
+      "correctIndex": 1,
+      "explanation": "Past main verb 'knew' requires modal 'may' to shift to 'might'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 44: Sequence of Tenses (p. 206)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q11",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Harvey _______ he would take us on a picnic today.\"",
+      "options": [
+        "told",
+        "said",
+        "says",
+        "tells"
+      ],
+      "correctIndex": 1,
+      "explanation": "No indirect object follows the verb, and 'would take' signals past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q12",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Pete _______ the children some funny stories now.\"",
+      "options": [
+        "is saying",
+        "told",
+        "is telling",
+        "says"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Tell' is required before 'stories' (and with indirect object 'the children'), and 'now' signals present progressive -> 'is telling'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q13",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Who _______ you that he was going to New York?\"",
+      "options": [
+        "said",
+        "tells",
+        "says",
+        "told"
+      ],
+      "correctIndex": 3,
+      "explanation": "There is an indirect object ('you'), and 'was going' signals past tense -> 'told'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q14",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"When did you _______ Mary that the party would be?\"",
+      "options": [
+        "tell",
+        "say",
+        "told",
+        "said"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auxiliary 'did' takes the base form, and indirect object 'Mary' requires 'tell'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q15",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"My sister _______ us that it had snowed in her town last week.\"",
+      "options": [
+        "said",
+        "told",
+        "tells",
+        "says"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indirect object 'us' requires 'tell', and 'had snowed' signals past tense -> 'told'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q16",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"No one in the second grade class could _______ time.\"",
+      "options": [
+        "say",
+        "told",
+        "tell",
+        "said"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fixed idiom 'tell time' requires 'tell' (base form after modal 'could').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q17",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"The comedian always _______ his friends funny jokes when he is at a party.\"",
+      "options": [
+        "says",
+        "told",
+        "is saying",
+        "tells"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indirect object 'his friends' + noun 'jokes' requires 'tell'; 'always' and 'is' signal simple present -> 'tells'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q18",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"What time did you _______ that the lecture had begun?\"",
+      "options": [
+        "say",
+        "tell",
+        "said",
+        "told"
+      ],
+      "correctIndex": 0,
+      "explanation": "No indirect object precedes the 'that'-clause, and auxiliary 'did' takes the base form -> 'say'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q19",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Who _______ that we are having an exam tomorrow?\"",
+      "options": [
+        "tells",
+        "says",
+        "said",
+        "told"
+      ],
+      "correctIndex": 1,
+      "explanation": "No indirect object appears, and 'are having' indicates present tense -> 'says'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q20",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"The judge instructed the witness to _______ the whole truth about the accident.\"",
+      "options": [
+        "say",
+        "told",
+        "tell",
+        "said"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fixed collocation 'tell the truth' requires 'tell' after infinitive marker 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q21",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"The little boy _______ a lie about not eating the cookies before lunch.\"",
+      "options": [
+        "said",
+        "tells",
+        "says",
+        "told"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fixed collocation 'tell a lie' requires 'tell' (past tense 'told' for a past event).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q22",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Hamlet _______, \"To be or not to be, that is the question.\"\"",
+      "options": [
+        "said",
+        "told",
+        "says",
+        "tells"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct quotation without an indirect object takes 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q23",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Our teacher _______ that we would not have any homework during the vacation.\"",
+      "options": [
+        "told",
+        "said",
+        "says",
+        "tells"
+      ],
+      "correctIndex": 1,
+      "explanation": "No indirect object is present, and 'would not have' requires past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q24",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Because he could not _______ time, the boy arrived home very late one evening.\"",
+      "options": [
+        "say",
+        "told",
+        "tell",
+        "said"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fixed idiom 'tell time' follows modal 'could not' -> 'tell'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q25",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"I saw my friend in the library and _______ that I had wanted to talk to him.\"",
+      "options": [
+        "told",
+        "say",
+        "tell",
+        "said"
+      ],
+      "correctIndex": 3,
+      "explanation": "No indirect object follows the verb, and 'saw' / 'had wanted' require past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q26",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Shaun _______ that he had already seen the movie.\"",
+      "options": [
+        "said",
+        "told",
+        "says",
+        "tells"
+      ],
+      "correctIndex": 0,
+      "explanation": "No indirect object is present, and 'had seen' signals past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q27",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Larry _______ that his friends would be going camping next week.\"",
+      "options": [
+        "told",
+        "said",
+        "says",
+        "tells"
+      ],
+      "correctIndex": 1,
+      "explanation": "No indirect object is present, and 'would be going' requires past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q28",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"James _______ that he has already done his homework.\"",
+      "options": [
+        "tells",
+        "said",
+        "says",
+        "told"
+      ],
+      "correctIndex": 2,
+      "explanation": "No indirect object is present, and 'has already done' allows present tense -> 'says'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 208)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q29",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"I wonder who _______ that blondes had more fun.\"",
+      "options": [
+        "told",
+        "says",
+        "tells",
+        "said"
+      ],
+      "correctIndex": 3,
+      "explanation": "No indirect object is present, and 'had' signals past tense -> 'said'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 209)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q30",
+      "question": "Choose the correct form of say or tell to complete the sentence: \"Never _______ a secret to a person who spreads gossip.\"",
+      "options": [
+        "tell",
+        "say",
+        "said",
+        "told"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation 'tell a secret' in an imperative sentence requires base form 'tell'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 45: Say/Tell (p. 209)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q31",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"The dispute between the faculty and the administration was not resolved until they got better working conditions.\"",
+      "options": [
+        "The dispute between the faculty and the administration was not resolved until it got better working conditions.",
+        "The dispute between the faculty and the administration was not resolved until them got better working conditions.",
+        "The dispute between the faculty and the administration was not resolved until the faculty members got better working conditions.",
+        "The dispute between the faculty and the administration was not resolved until they were getting better working conditions."
+      ],
+      "correctIndex": 2,
+      "explanation": "Both 'faculty' and 'administration' are singular collective units, so plural 'they' lacks a plural antecedent; replacing 'they' with 'the faculty members' (or 'the faculty') removes the ambiguity.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 210)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q32",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Ellen spotted her friend as she walked toward the Student Union.\"",
+      "options": [
+        "Ellen spotted her friend as her walked toward the Student Union.",
+        "Ellen spotted her friend as they walked toward the Student Union.",
+        "Ellen, walking toward the Student Union, spotted her as a friend.",
+        "As Ellen walked toward the Student Union, she spotted her friend."
+      ],
+      "correctIndex": 3,
+      "explanation": "In the original sentence, 'she' could refer to either Ellen or her friend; placing 'Ellen' first in the adverbial clause makes 'she' clearly refer to Ellen.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 210)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q33",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Foreigners are easily impressed by the bullfighters as they march into the arena.\"",
+      "options": [
+        "When the bullfighters march into the arena, foreigners are easily impressed.",
+        "Foreigners are easily impressed by the bullfighters as he marches into the arena.",
+        "As they march into the arena, foreigners are easily impressed by the bullfighters.",
+        "Foreigners, marching into the arena, are easily impressed by them."
+      ],
+      "correctIndex": 0,
+      "explanation": "'They' could ambiguously refer to either 'foreigners' or 'the bullfighters'; stating 'When the bullfighters march into the arena' eliminates the unclear pronoun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 210)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q34",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"In their spare time, many great books have been written about the famous Greek and Roman heroes.\"",
+      "options": [
+        "In their spare time, many great books were written about the famous Greek and Roman heroes.",
+        "In their spare time, authors have written many great books about the famous Greek and Roman heroes.",
+        "In its spare time, many great books have been written about the famous Greek and Roman heroes.",
+        "In their spare time, the famous Greek and Roman heroes have written many great books."
+      ],
+      "correctIndex": 1,
+      "explanation": "The possessive 'their' has no antecedent in the passive sentence; supplying the noun 'authors' gives 'their' a clear plural antecedent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 210)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q35",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Dr. Byrd's book was accepted for publication because they thought it would be beneficial to students.\"",
+      "options": [
+        "Dr. Byrd's book was accepted for publication because he thought it would be beneficial to students.",
+        "Dr. Byrd's book was accepted for publication because they thought the book would be beneficial.",
+        "Dr. Byrd's book was accepted for publication because the publishers thought it would be beneficial to students.",
+        "Dr. Byrd's book was accepted for publication because it thought it would be beneficial to students."
+      ],
+      "correctIndex": 2,
+      "explanation": "Plural 'they' has no antecedent in the first clause; replacing 'they' with 'the publishers' supplies a clear subject.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 210)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q36",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Bob and Helen hate flying because they make too much noise.\"",
+      "options": [
+        "Bob and Helen hate flying because it makes too much noise.",
+        "Bob and Helen hate flying because flying makes too much noise for them.",
+        "Bob and Helen hate flying because they are too noisy.",
+        "Bob and Helen hate flying because planes make too much noise."
+      ],
+      "correctIndex": 3,
+      "explanation": "In the original sentence, 'they' grammatically points back to 'Bob and Helen' instead of planes; naming 'planes' resolves the missing antecedent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 211)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q37",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Casey was not admitted to the country club because they thought he was not socially acceptable.\"",
+      "options": [
+        "Casey was not admitted to the country club because the members thought he was not socially acceptable.",
+        "Casey was not admitted to the country club because it thought he was not socially acceptable.",
+        "Casey was not admitted to the country club because he thought they were not socially acceptable.",
+        "Casey was not admitted to the country club because they felt he was unacceptable."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Country club' is singular, so plural 'they' has no antecedent; replacing 'they' with 'the members' fixes the pronoun error.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 211)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q38",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"Mary loves touring the country by train because it is so interesting.\"",
+      "options": [
+        "Mary loves touring the country by train because they are so interesting.",
+        "Mary loves touring the country by train because the countryside is so interesting.",
+        "Mary loves touring the country by train because she is so interesting.",
+        "Mary loves touring the country by train because it are so interesting."
+      ],
+      "correctIndex": 1,
+      "explanation": "'It' is ambiguous—it could refer to 'touring', 'the country', or 'train'; replacing 'it' with 'the countryside' makes the meaning unambiguous.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 211)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q39",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"The colonel was decorated for bravery, having fought them off.\"",
+      "options": [
+        "The colonel was decorated for bravery, having fought him off.",
+        "The colonel was decorated for bravery, having fought it off.",
+        "The colonel was decorated for bravery, having fought off the enemy soldiers.",
+        "The colonel was decorated for bravery, having fought off they."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Them' has no plural antecedent in the sentence; supplying a specific noun such as 'the enemy soldiers' fixes the missing antecedent.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 211)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q40",
+      "question": "Choose the revision that gives every pronoun a clear antecedent: \"The children were frightened because they made such eerie sounds.\"",
+      "options": [
+        "The children were frightened because it made such eerie sounds.",
+        "The children were frightened because them made such eerie sounds.",
+        "The children were frightened because themselves made such eerie sounds.",
+        "The children were frightened because the animals made such eerie sounds."
+      ],
+      "correctIndex": 3,
+      "explanation": "In the original sentence, 'they' points back to 'the children' rather than whatever made the sounds; replacing 'they' with a specific noun like 'the animals' clarifies the meaning.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 46: Antecedents of Pronouns (p. 211)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q41",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Being thoroughly dissatisfied with the picture, it was hidden in the closet.\"",
+      "options": [
+        "Being thoroughly dissatisfied with the picture, the closet hid it.",
+        "Being thoroughly dissatisfied with the picture, it was hid in the closet.",
+        "Having been dissatisfied with the picture, it was hidden in the closet.",
+        "Being thoroughly dissatisfied with the picture, Mary hid it in the closet."
+      ],
+      "correctIndex": 3,
+      "explanation": "The noun immediately following the introductory participial phrase must be the person who was dissatisfied ('Mary'), not 'it' (the picture).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q42",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Seeing the advancing army, all valuables were hidden under the stairwell.\"",
+      "options": [
+        "Seeing the advancing army, the family hid the valuables under the stairwell.",
+        "Seeing the advancing army, the stairwell hid all valuables.",
+        "Seeing the advancing army, all valuables hid under the stairwell.",
+        "To see the advancing army, all valuables were hidden under the stairwell."
+      ],
+      "correctIndex": 0,
+      "explanation": "Valuables cannot 'see' an army; an animate subject ('the family') must appear immediately after the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q43",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Plunging into the water, the drowning child was rescued.\"",
+      "options": [
+        "Plunging into the water, the drowning child rescued himself.",
+        "Plunging into the water, the lifeguard rescued the drowning child.",
+        "Plunging into the water, the rescue was made of the drowning child.",
+        "Having plunged into the water, the drowning child was rescued."
+      ],
+      "correctIndex": 1,
+      "explanation": "The lifeguard—not the drowning child—performed the action of 'plunging into the water' to make the rescue, so 'the lifeguard' must follow the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q44",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Criticizing the defendant for his cruel behavior, the sentence was handed down by the judge.\"",
+      "options": [
+        "Criticizing the defendant for his cruel behavior, the sentence was handed down.",
+        "Criticizing the defendant for his cruel behavior, his cruel sentence was handed down by the judge.",
+        "Criticizing the defendant for his cruel behavior, the judge handed down the sentence.",
+        "Having criticized the defendant for his cruel behavior, the sentence was handed down by the judge."
+      ],
+      "correctIndex": 2,
+      "explanation": "'The judge' (not 'the sentence') did the criticizing, so the main clause must begin with 'the judge'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q45",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"After painting the car, it was given to the man's wife by the man.\"",
+      "options": [
+        "After painting the car, the man's wife was given it by the man.",
+        "After painting the car, it was given by the man to his wife.",
+        "After having painted the car, it was given to the man's wife.",
+        "After painting the car, the man gave it to his wife."
+      ],
+      "correctIndex": 3,
+      "explanation": "'The man' painted the car, so 'the man' must immediately follow the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q46",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Being an early riser, it was easy for Edna to adjust to her company's new summer schedule.\"",
+      "options": [
+        "Being an early riser, Edna adjusted easily to her company's new summer schedule.",
+        "Being an early riser, her company's new summer schedule was easy for Edna to adjust to.",
+        "Being an early riser, adjusting to her company's new summer schedule was easy for Edna.",
+        "Being an early riser, it was adjusted easily by Edna to her company's new summer schedule."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dummy 'it' is not an early riser; 'Edna' must immediately follow the participial phrase.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q47",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"After winning the tennis match, the victory made Nancy jump for joy.\"",
+      "options": [
+        "After winning the match, jumping for joy was caused by the victory for Nancy.",
+        "After winning the match, Nancy jumped for joy.",
+        "After winning the match, the victory made Nancy to jump for joy.",
+        "Having won the match, the victory made Nancy jump for joy."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Nancy' (not 'the victory') won the match, so 'Nancy' must be the subject immediately following the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q48",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Having wandered through the mountain passes for days, an abandoned shack where they could take shelter was discovered by the hikers.\"",
+      "options": [
+        "Having wandered through the mountain passes for days, an abandoned shack was discovered by the hikers.",
+        "Having wandered through the mountain passes for days, shelter was discovered in an abandoned shack by the hikers.",
+        "Having wandered through the mountain passes for days, the hikers discovered an abandoned shack where they could take shelter.",
+        "Wandering through the mountain passes for days, an abandoned shack where they could take shelter was discovered."
+      ],
+      "correctIndex": 2,
+      "explanation": "'The hikers' wandered through the mountain passes, so 'the hikers' must immediately follow the comma in active voice.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q49",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Being very protective of its young, all those who approach the nest are attacked by the mother eagle.\"",
+      "options": [
+        "Being very protective of its young, the nest is protected when all those approach are attacked by the mother eagle.",
+        "Being very protective of its young, all those who approach the nest attack the mother eagle.",
+        "Being very protective of its young, those approaching the nest are attacked by the mother eagle.",
+        "Being very protective of its young, the mother eagle attacks all those who approach the nest."
+      ],
+      "correctIndex": 3,
+      "explanation": "'The mother eagle' is protective of its young, so 'the mother eagle' must immediately follow the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q50",
+      "question": "Correct the illogical (dangling) participial modifier in the sentence: \"Before playing ball, a two-minute period of silence was observed by the baseball players for their recently deceased teammate.\"",
+      "options": [
+        "Before playing ball, the baseball players observed a two-minute silence for their recently deceased teammate.",
+        "Before playing ball, a two-minute silence was observed for their recently deceased teammate by the baseball players.",
+        "Before playing ball, their recently deceased teammate was observed with a two-minute silence.",
+        "Before having played ball, a two-minute period of silence was observed by the baseball players."
+      ],
+      "correctIndex": 0,
+      "explanation": "'The baseball players' played ball, so 'the baseball players' must be the subject after the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 47: Illogical Participial Modifiers (p. 216)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q51",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ dishes lay on the floor.\"",
+      "options": [
+        "broken",
+        "breaking",
+        "broke",
+        "break"
+      ],
+      "correctIndex": 0,
+      "explanation": "The dishes received the action of breaking (passive sense: 'dishes that had been broken'), so use past participle 'broken'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q52",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ children were given a blanket for warmth.\"",
+      "options": [
+        "trembled",
+        "trembling",
+        "tremble",
+        "trembles"
+      ],
+      "correctIndex": 1,
+      "explanation": "The children were performing the action ('children who were trembling'), so use present participle 'trembling'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q53",
+      "question": "Choose the correct participial adjective to complete the sentence: \"Compassionate friends tried to console the _______ children.\"",
+      "options": [
+        "cried",
+        "cry",
+        "crying",
+        "cries"
+      ],
+      "correctIndex": 2,
+      "explanation": "The children were performing the action of crying ('children who were crying'), so use present participle 'crying'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q54",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ tennis match caused a great deal of excitement.\"",
+      "options": [
+        "interested",
+        "interest",
+        "interests",
+        "interesting"
+      ],
+      "correctIndex": 3,
+      "explanation": "The match caused interest in the spectators, so use present participle 'interesting'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q55",
+      "question": "Choose the correct participial adjective to complete the sentence: \"When James noticed the _______ building, he notified the fire department immediately.\"",
+      "options": [
+        "burning",
+        "burnt",
+        "burn",
+        "burns"
+      ],
+      "correctIndex": 0,
+      "explanation": "The building was actively on fire at that moment ('building that was burning'), so use present participle 'burning'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q56",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ passengers jumped into the lifeboats when notified that the ship was sinking.\"",
+      "options": [
+        "exciting",
+        "excited",
+        "excite",
+        "excites"
+      ],
+      "correctIndex": 1,
+      "explanation": "The passengers experienced/received excitement, so use past participle 'excited'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q57",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ Mona Lisa is on display in the Louvre in Paris.\"",
+      "options": [
+        "smiled",
+        "smile",
+        "smiling",
+        "smiles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mona Lisa performs the action of smiling ('she is smiling'), so use present participle 'smiling'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q58",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The wind made such _______ noises that the children ran to their parents' room.\"",
+      "options": [
+        "frightened",
+        "frighten",
+        "frightens",
+        "frightening"
+      ],
+      "correctIndex": 3,
+      "explanation": "The noises caused fright in the children, so use present participle 'frightening'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q59",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ hostages only wanted to be left alone.\"",
+      "options": [
+        "frightened",
+        "frightening",
+        "frighten",
+        "frightens"
+      ],
+      "correctIndex": 0,
+      "explanation": "The hostages received the feeling of fright, so use past participle 'frightened'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q60",
+      "question": "Choose the correct participial adjective to complete the sentence: \"We saw the _______ army from across town.\"",
+      "options": [
+        "advanced",
+        "advancing",
+        "advance",
+        "advances"
+      ],
+      "correctIndex": 1,
+      "explanation": "The army was actively moving forward ('army that was advancing'), so use present participle 'advancing'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q61",
+      "question": "Choose the correct participial adjective to complete the sentence: \"Mrs. Harris's _______ smile let us know that our speeches were well done.\"",
+      "options": [
+        "approved",
+        "approve",
+        "approving",
+        "approves"
+      ],
+      "correctIndex": 2,
+      "explanation": "The smile expressed/conveyed approval, so use present participle 'approving'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q62",
+      "question": "Choose the correct participial adjective to complete the sentence: \"Our representative presented the _______ plan to the public.\"",
+      "options": [
+        "approving",
+        "approve",
+        "approves",
+        "approved"
+      ],
+      "correctIndex": 3,
+      "explanation": "The plan had been approved (passive receiver of approval), so use past participle 'approved'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q63",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ wind of the hurricane damaged the waterfront property.\"",
+      "options": [
+        "blowing",
+        "blown",
+        "blew",
+        "blow"
+      ],
+      "correctIndex": 0,
+      "explanation": "The wind was performing the action of blowing, so use present participle 'blowing'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q64",
+      "question": "Choose the correct participial adjective to complete the sentence: \"We were going to see the movie at the Center Theater, but our friends told us it was a _______ movie.\"",
+      "options": [
+        "bored",
+        "boring",
+        "bore",
+        "bores"
+      ],
+      "correctIndex": 1,
+      "explanation": "The movie causes boredom in viewers, so use present participle 'boring'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q65",
+      "question": "Choose the correct participial adjective to complete the sentence: \"Mary's _______ service comes every Wednesday.\"",
+      "options": [
+        "cleaned",
+        "clean",
+        "cleaning",
+        "cleans"
+      ],
+      "correctIndex": 2,
+      "explanation": "The service performs cleaning, so use 'cleaning'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q66",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The _______ shoes were placed in the sun to dry.\"",
+      "options": [
+        "cleaning",
+        "clean",
+        "cleans",
+        "cleaned"
+      ],
+      "correctIndex": 3,
+      "explanation": "The shoes had been cleaned (receiver of the action), so use past participle 'cleaned'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q67",
+      "question": "Choose the correct participial adjective to complete the sentence: \"We could not open the _______ door without a key.\"",
+      "options": [
+        "locked",
+        "locking",
+        "lock",
+        "locks"
+      ],
+      "correctIndex": 0,
+      "explanation": "The door had been locked (passive state), so use past participle 'locked'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q68",
+      "question": "Choose the correct participial adjective to complete the sentence: \"As we entered the _______ room, I noticed my cousins.\"",
+      "options": [
+        "crowding",
+        "crowded",
+        "crowd",
+        "crowds"
+      ],
+      "correctIndex": 1,
+      "explanation": "The room was filled with people (passive state 'crowded'), so use past participle 'crowded'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q69",
+      "question": "Choose the correct participial adjective to complete the sentence: \"Dr. Jameson told my brother to elevate his _______ foot.\"",
+      "options": [
+        "ached",
+        "ache",
+        "aching",
+        "aches"
+      ],
+      "correctIndex": 2,
+      "explanation": "The foot was actively hurting ('foot that was aching'), so use present participle 'aching'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    },
+    {
+      "id": "english-cliffs-ex-44-48-q70",
+      "question": "Choose the correct participial adjective to complete the sentence: \"The police towed away the _______ cars because they were blocking the entrance.\"",
+      "options": [
+        "parking",
+        "park",
+        "parks",
+        "parked"
+      ],
+      "correctIndex": 3,
+      "explanation": "The cars had been parked by drivers (passive receiver), so use past participle 'parked'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 48: Participles as Adjectives (p. 218)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,826 @@
+{
+  "id": "english-cliffs-ex-35-38",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 35–38: Passive Voice, Causative Verbs & Relative Clauses (pp. 169–180)",
+  "subtitle": "Cliffs TOEFL Exercises 35–38: Active-to-Passive Voice Transformations, Causative Verbs (Have/Get/Make/Let/Help), Relative Clauses & Relative Clause Reduction (50 Official Items)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 35–38 (pp. 167–181; Official Answer Key pp. 249–251)",
+  "summaryPoints": [
+    "Passive Voice (Ex 35, pp. 167–170): Move the active complement to subject position, match auxiliary agreement to the new subject, insert the proper form of 'be' matching the active verb tense (is/are, is/are being, was/were being, has/have been, had been, modal + be, modal + have been), and follow with the past participle (V3).",
+    "Causative Verbs (Ex 36, pp. 170–174): Use 'have + person + V1', 'get + person + to + V1', and 'have/get + thing + V3' (passive causative). 'Make' and 'let' always take [complement + V1], while 'help' usually takes V1 (or infinitive).",
+    "Relative Clauses (Ex 37, pp. 174–179): Use 'that/which' for things ('that' preferred in restrictive clauses; 'which' ONLY in nonrestrictive clauses set off by commas), 'who' (subject: who + verb) vs. 'whom' (object: whom + noun/clause or preposition + whom), and 'whose' for possession. Never keep a duplicate pronoun inside the relative clause.",
+    "Relative Clause Reduction (Ex 38, pp. 180–181): In restrictive clauses, omit the relative pronoun and 'be' (plus auxiliaries) before passive participles ('the man chosen'), prepositional phrases ('the papers on the table'), and progressive participles ('the girl drinking coffee'); in nonrestrictive clauses, omit pronoun + 'be' before noun phrases ('John's wife, a professor')."
+  ],
+  "quickFormulasOrRules": [
+    "Passive Voice: New Subject + [be / being / been in active tense] + V3 (+ by agent)",
+    "Causatives: have + person + V1 | get + person + [to + V1] | have/get + thing + V3 | make/let + obj + V1 | help + obj + V1",
+    "Relative Pronouns: ... who + verb ...  ||  ... whom + noun/pronoun ...  ||  prep + whom  ||  ... whose + noun ...  ||  nonrestrictive (commas): which / who / whom / whose (NEVER that)",
+    "Clause Reduction: Omit [who/which/that + be/have been] before V3 (passive), Prepositional Phrase, or V-ing (progressive), and before appositive Noun Phrases"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex35-38-1",
+      "front": "How do progressive tenses and modal perfects convert into passive voice?",
+      "back": "Present/Past Progressive: am/is/are/was/were + BEING + V3 ('are being called', 'was being developed'). Modal + Perfect: modal + HAVE + BEEN + V3 ('will have been received').",
+      "mnemonic": "Continuous keeps BEING; Perfect keeps BEEN; Modal stays before BE/HAVE.",
+      "tag": "Ex 35 (pp. 168–170)"
+    },
+    {
+      "id": "fc-ex35-38-2",
+      "front": "What is the key difference between active 'have' and active 'get' in causatives?",
+      "back": "Active 'have' + person + SIMPLE FORM ('is having the students write'), whereas active 'get' + person + INFINITIVE ('got Marvin to type', 'get the Dean to sign').",
+      "mnemonic": "Have someone DO vs. Get someone TO DO.",
+      "tag": "Ex 36 (p. 171)"
+    },
+    {
+      "id": "fc-ex35-38-3",
+      "front": "When do both 'have' and 'get' take a past participle (V3)?",
+      "back": "In passive causatives when the complement receives the action (usually a thing): 'had her car repaired', 'got our house painted', 'got his transcripts sent', 'getting her hair cut'.",
+      "mnemonic": "Have/Get + THING + V3 (done BY someone).",
+      "tag": "Ex 36 (pp. 171–172)"
+    },
+    {
+      "id": "fc-ex35-38-4",
+      "front": "What verb form follows 'make', 'let', and 'help'?",
+      "back": "'Make' and 'let' take [complement + simple form V1] ('made Juan leave', 'let Al leave'). 'Help' usually takes [complement + V1] ('help Janet find') and can also take an infinitive.",
+      "mnemonic": "Make / Let + Obj + V1 (no 'to'!).",
+      "tag": "Ex 36 (pp. 172–174)"
+    },
+    {
+      "id": "fc-ex35-38-5",
+      "front": "How do you choose between 'who', 'whom', and 'whose' in formal written English?",
+      "back": "Use 'who' before a verb (subject), 'whom' before a subject + verb or after a preposition ('to whom you spoke'), and 'whose' to replace a possessive noun ('whose grades', 'whose leg').",
+      "mnemonic": "who + V | whom + S + V (or prep + whom) | whose + Noun.",
+      "tag": "Ex 37 (pp. 176–179)"
+    },
+    {
+      "id": "fc-ex35-38-6",
+      "front": "When is 'that' forbidden in a relative clause, and what happens to two-word verb prepositions?",
+      "back": "NEVER use 'that' in a nonrestrictive clause set off by commas (use 'which': 'This book, which I found last week, ...'). In two-word verbs like 'look for', the preposition stays with the verb ('that I have been looking for').",
+      "mnemonic": "Comma kills 'that' (use 'which'); phrasal verbs keep their preposition.",
+      "tag": "Ex 37 (p. 177)"
+    },
+    {
+      "id": "fc-ex35-38-7",
+      "front": "In what 4 situations can you omit the relative pronoun + 'be' (or 'have been') to reduce a relative clause?",
+      "back": "1) Passive voice ('the man chosen', 'students counted'); 2) Prepositional phrases ('papers on the table'); 3) Progressive verbs ('girl drinking coffee'); 4) Nonrestrictive appositive noun phrases ('John's wife, a professor').",
+      "mnemonic": "Drop [who/which/that + be/have been] before V3, Prep Phrase, V-ing, or Appositive.",
+      "tag": "Ex 38 (pp. 180–181)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-35-38-q1",
+      "question": "Change from active to passive voice: \"Somebody calls the president every day.\"",
+      "options": [
+        "The president is called (by somebody) every day.",
+        "The president was called (by somebody) every day.",
+        "The president is being called (by somebody) every day.",
+        "The president has been called (by somebody) every day."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The president is called (by somebody) every day.\" Simple present active ('calls') becomes simple present passive (is + V3).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q2",
+      "question": "Change from active to passive voice: \"John is calling the other members.\"",
+      "options": [
+        "The other members is being called by John.",
+        "The other members are being called by John.",
+        "The other members are called by John.",
+        "The other members were being called by John."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"The other members are being called by John.\" Present progressive active ('is calling') with plural new subject ('the other members') uses 'are being + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q3",
+      "question": "Change from active to passive voice: \"Martha was delivering the documents to the department.\"",
+      "options": [
+        "The documents was being delivered to the department by Martha.",
+        "The documents were delivered to the department by Martha.",
+        "The documents were being delivered to the department by Martha.",
+        "The documents are being delivered to the department by Martha."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"The documents were being delivered to the department by Martha.\" Past progressive active with plural subject ('the documents') requires 'were being + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q4",
+      "question": "Change from active to passive voice: \"The other members have repealed the amendment.\"",
+      "options": [
+        "The amendment have been repealed by the other members.",
+        "The amendment had been repealed by the other members.",
+        "The amendment was repealed by the other members.",
+        "The amendment has been repealed by the other members."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"The amendment has been repealed by the other members.\" Present perfect active with singular new subject ('the amendment') uses 'has been + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q5",
+      "question": "Change from active to passive voice: \"The delegates had received the information before the recess.\"",
+      "options": [
+        "The information had been received by the delegates before the recess.",
+        "The information has been received by the delegates before the recess.",
+        "The information was being received by the delegates before the recess.",
+        "The information had received by the delegates before the recess."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The information had been received by the delegates before the recess.\" Past perfect active becomes 'had been + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q6",
+      "question": "Change from active to passive voice: \"The teacher should buy the supplies for this class.\"",
+      "options": [
+        "The supplies for this class should been bought by the teacher.",
+        "The supplies for this class should be bought by the teacher.",
+        "The supplies for this class should be buying by the teacher.",
+        "The supplies for this class should have been bought by the teacher."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"The supplies for this class should be bought by the teacher.\" Modal + simple verb becomes 'modal + be + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q7",
+      "question": "Change from active to passive voice: \"Somebody will call Mr. Watson tonight.\"",
+      "options": [
+        "Mr. Watson will called (by somebody) tonight.",
+        "Mr. Watson will have been called (by somebody) tonight.",
+        "Mr. Watson will be called (by somebody) tonight.",
+        "Mr. Watson would be called (by somebody) tonight."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"Mr. Watson will be called (by somebody) tonight.\" Future modal 'will + V1' becomes 'will + be + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q8",
+      "question": "Change from active to passive voice: \"The fire has caused considerable damage.\"",
+      "options": [
+        "Considerable damage have been caused by the fire.",
+        "Considerable damage had been caused by the fire.",
+        "Considerable damage is being caused by the fire.",
+        "Considerable damage has been caused by the fire."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"Considerable damage has been caused by the fire.\" 'Damage' is a singular non-count noun, so present perfect passive uses 'has been caused'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q9",
+      "question": "Change from active to passive voice: \"The company was developing a new procedure before the bankruptcy hearings began.\"",
+      "options": [
+        "A new procedure was being developed by the company before the bankruptcy hearings began.",
+        "A new procedure was developed by the company before the bankruptcy hearings began.",
+        "A new procedure is being developed by the company before the bankruptcy hearings began.",
+        "A new procedure had been developed by the company before the bankruptcy hearings began."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"A new procedure was being developed by the company before the bankruptcy hearings began.\" Past progressive active with singular new subject uses 'was being + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q10",
+      "question": "Change from active to passive voice: \"John will have received the papers by tomorrow.\"",
+      "options": [
+        "The papers will be received by John by tomorrow.",
+        "The papers will have been received by John by tomorrow.",
+        "The papers will have received by John by tomorrow.",
+        "The papers would have been received by John by tomorrow."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"The papers will have been received by John by tomorrow.\" Modal + perfect active ('will have received') becomes 'modal + have + been + V3'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 35: Passive Voice (p. 170)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q11",
+      "question": "The teacher made Juan _____ (leave) the room.",
+      "options": [
+        "leave",
+        "to leave",
+        "leaving",
+        "left"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"leave\". Causative 'make' can be followed only by an active clause with the verb in simple form: subject + make + complement + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q12",
+      "question": "Toshiko had her car _____ (repair) by a mechanic.",
+      "options": [
+        "repair",
+        "repaired",
+        "to repair",
+        "repairing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"repaired\". Passive causative: subject + have + complement (thing: her car) + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q13",
+      "question": "Ellen got Marvin _____ (type) her paper.",
+      "options": [
+        "type",
+        "typed",
+        "to type",
+        "typing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"to type\". Active causative with 'get': subject + get + complement (person: Marvin) + [verb in infinitive].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q14",
+      "question": "I made Jane _____ (call) her friend on the telephone.",
+      "options": [
+        "to call",
+        "called",
+        "calling",
+        "call"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"call\". Subject + make + complement + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q15",
+      "question": "We got our house _____ (paint) last week.",
+      "options": [
+        "painted",
+        "paint",
+        "to paint",
+        "painting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"painted\". Passive causative: subject + get + complement (thing: our house) + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q16",
+      "question": "Dr. Byrd is having the students _____ (write) a composition.",
+      "options": [
+        "to write",
+        "write",
+        "written",
+        "writing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"write\". Active causative with 'have': subject + have + complement (person: the students) + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q17",
+      "question": "The policemen made the suspect _____ (lie) on the ground.",
+      "options": [
+        "to lie",
+        "lain",
+        "lie",
+        "lying"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"lie\". Subject + make + complement + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q18",
+      "question": "Mark got his transcripts _____ (send) to the university.",
+      "options": [
+        "send",
+        "to send",
+        "sending",
+        "sent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"sent\". Passive causative: subject + get + complement (thing: his transcripts) + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q19",
+      "question": "Maria is getting her hair _____ (cut) tomorrow.",
+      "options": [
+        "cut",
+        "to cut",
+        "cutting",
+        "cutted"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"cut\". Passive causative: subject + get + complement (thing: her hair) + [verb in past participle] ('cut' has identical simple/past/past participle forms).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q20",
+      "question": "We will have to get the Dean _____ (sign) this form.",
+      "options": [
+        "sign",
+        "to sign",
+        "signed",
+        "signing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"to sign\". Active causative with 'get': subject + get + complement (person: the Dean) + [verb in infinitive].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q21",
+      "question": "The teacher let Al _____ (leave) the classroom.",
+      "options": [
+        "to leave",
+        "left",
+        "leave",
+        "leaving"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"leave\". Subject + let + complement + [verb in simple form].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q22",
+      "question": "Maria got Ed _____ (wash) the pipettes.",
+      "options": [
+        "wash",
+        "washed",
+        "washing",
+        "to wash"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"to wash\". Active causative with 'get': subject + get + complement (person: Ed) + [verb in infinitive].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q23",
+      "question": "She always has her car _____ (fix) by the same mechanic.",
+      "options": [
+        "fixed",
+        "fix",
+        "to fix",
+        "fixing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"fixed\". Passive causative: subject + have + complement (thing: her car) + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q24",
+      "question": "Gene got his book _____ (publish) by a subsidy publisher.",
+      "options": [
+        "publish",
+        "published",
+        "to publish",
+        "publishing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"published\". Passive causative: subject + get + complement (thing: his book) + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q25",
+      "question": "We have to help Janet _____ (find) her keys.",
+      "options": [
+        "finding",
+        "found",
+        "find",
+        "finds"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"find\". 'Help' is usually followed by the simple form of the verb (subject + help + complement + [verb in simple form]).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 36: Causative Verbs (p. 174)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q26",
+      "question": "Combine into a single sentence with a relative clause: \"The last record [the record was produced by this company] became a gold record.\"",
+      "options": [
+        "The last record that was produced by this company became a gold record.",
+        "The last record who was produced by this company became a gold record.",
+        "The last record whose was produced by this company became a gold record.",
+        "The last record that it was produced by this company became a gold record."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The last record that (which) was produced by this company became a gold record.\" Use 'that' (or 'which') for things and omit the duplicate noun/pronoun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q27",
+      "question": "Combine into a single sentence with a relative clause: \"Checking accounts [the checking accounts require a minimum balance] are very common now.\"",
+      "options": [
+        "Checking accounts who require a minimum balance are very common now.",
+        "Checking accounts that require a minimum balance are very common now.",
+        "Checking accounts whom require a minimum balance are very common now.",
+        "Checking accounts that they require a minimum balance are very common now."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"Checking accounts that (which) require a minimum balance are very common now.\" Use 'that' (or 'which') for things in a restrictive clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q28",
+      "question": "Combine into a single sentence with a relative clause: \"The professor [you spoke to the professor yesterday] is not here today.\"",
+      "options": [
+        "The professor to who you spoke yesterday is not here today.",
+        "The professor that you spoke to him yesterday is not here today.",
+        "The professor to whom you spoke yesterday is not here today.",
+        "The professor whose you spoke to yesterday is not here today."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"The professor to whom you spoke yesterday is not here today.\" Because 'the professor' is the complement of the preposition 'to', move 'to' before 'whom' in formal written English.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q29",
+      "question": "Combine into a single sentence with a relative clause: \"John [John's grades are the highest in the school] has received a scholarship.\"",
+      "options": [
+        "John, who grades are the highest in the school, has received a scholarship.",
+        "John, whom grades are the highest in the school, has received a scholarship.",
+        "John, whose his grades are the highest in the school, has received a scholarship.",
+        "John, whose grades are the highest in the school, has received a scholarship."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"John, whose grades are the highest in the school, has received a scholarship.\" Use 'whose' to indicate possession in a nonrestrictive clause set off by commas.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q30",
+      "question": "Combine into a single sentence with a relative clause: \"Felipe bought a camera. The camera has three lenses.\"",
+      "options": [
+        "Felipe bought a camera that has three lenses.",
+        "Felipe bought a camera who has three lenses.",
+        "Felipe bought a camera whom has three lenses.",
+        "Felipe bought a camera that it has three lenses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"Felipe bought a camera that (which) has three lenses.\" Use 'that' (or 'which') to replace 'The camera'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q31",
+      "question": "Combine into a single sentence with a relative clause: \"Frank is the man. We are going to nominate Frank for the office of treasurer.\"",
+      "options": [
+        "Frank is the man which we are going to nominate for the office of treasurer.",
+        "Frank is the man whom we are going to nominate for the office of treasurer.",
+        "Frank is the man whom we are going to nominate him for the office of treasurer.",
+        "Frank is the man whose we are going to nominate for the office of treasurer."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"Frank is the man whom we are going to nominate for the office of treasurer.\" Because 'Frank' is in the complement position ('nominate Frank'), formal written English uses 'whom'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q32",
+      "question": "Combine into a single sentence with a relative clause: \"The doctor is with a patient. The patient's leg was broken in an accident.\"",
+      "options": [
+        "The doctor is with a patient who leg was broken in an accident.",
+        "The doctor is with a patient whom leg was broken in an accident.",
+        "The doctor is with a patient whose leg was broken in an accident.",
+        "The doctor is with a patient whose his leg was broken in an accident."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"The doctor is with a patient whose leg was broken in an accident.\" Replace possessive 'The patient's' with 'whose'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q33",
+      "question": "Combine into a single sentence with a relative clause: \"Jane is the woman. Jane is going to China next year.\"",
+      "options": [
+        "Jane is the woman whom is going to China next year.",
+        "Jane is the woman which is going to China next year.",
+        "Jane is the woman who she is going to China next year.",
+        "Jane is the woman who is going to China next year."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"Jane is the woman who is going to China next year.\" 'Jane' is in subject position before the verb 'is going', so use 'who'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q34",
+      "question": "Combine into a single sentence with a relative clause: \"Janet wants a typewriter. The typewriter self-corrects.\"",
+      "options": [
+        "Janet wants a typewriter that self-corrects.",
+        "Janet wants a typewriter who self-corrects.",
+        "Janet wants a typewriter whom self-corrects.",
+        "Janet wants a typewriter that it self-corrects."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"Janet wants a typewriter that (which) self-corrects.\"",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q35",
+      "question": "Combine into a single sentence with a relative clause: \"This book [I found the book last week] contains some useful information.\"",
+      "options": [
+        "This book, that I found last week, contains some useful information.",
+        "This book, which I found last week, contains some useful information.",
+        "This book, who I found last week, contains some useful information.",
+        "This book, which I found it last week, contains some useful information."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"This book, which I found last week, contains some useful information.\" Because the noun 'This book' is already specific, the clause is nonrestrictive (set off by commas) and MUST use 'which', never 'that'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q36",
+      "question": "Combine into a single sentence with a relative clause: \"Mr. Bryant [Mr. Bryant's team has lost the game] looks very sad.\"",
+      "options": [
+        "Mr. Bryant, who team has lost the game, looks very sad.",
+        "Mr. Bryant, whom team has lost the game, looks very sad.",
+        "Mr. Bryant, whose team has lost the game, looks very sad.",
+        "Mr. Bryant, whose his team has lost the game, looks very sad."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"Mr. Bryant, whose team has lost the game, looks very sad.\" Use 'whose' for possessive 'Mr. Bryant's' in a nonrestrictive clause.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q37",
+      "question": "Combine into a single sentence with a relative clause: \"James wrote an article. The article indicated that he disliked the president.\"",
+      "options": [
+        "James wrote an article who indicated that he disliked the president.",
+        "James wrote an article whom indicated that he disliked the president.",
+        "James wrote an article that it indicated that he disliked the president.",
+        "James wrote an article that indicated that he disliked the president."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"James wrote an article that (which) indicated that he disliked the president.\"",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q38",
+      "question": "Combine into a single sentence with a relative clause: \"The director of the program [the director graduated from Harvard University] is planning to retire next year.\"",
+      "options": [
+        "The director of the program, who graduated from Harvard University, is planning to retire next year.",
+        "The director of the program, that graduated from Harvard University, is planning to retire next year.",
+        "The director of the program, whom graduated from Harvard University, is planning to retire next year.",
+        "The director of the program, which graduated from Harvard University, is planning to retire next year."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The director of the program, who graduated from Harvard University, is planning to retire next year.\" Nonrestrictive subject clause referring to a person requires 'who' (never 'that' or 'whom').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q39",
+      "question": "Combine into a single sentence with a relative clause: \"This is the book. I have been looking for this book all year.\"",
+      "options": [
+        "This is the book who I have been looking for all year.",
+        "This is the book that I have been looking for all year.",
+        "This is the book that I have been looking for it all year.",
+        "This is the book whose I have been looking for all year."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"This is the book that (which) I have been looking for all year.\" Because 'look for' is a two-word verb, the preposition 'for' remains with the verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q40",
+      "question": "Combine into a single sentence with a relative clause: \"William [William's brother is a lawyer] wants to become a judge.\"",
+      "options": [
+        "William, who brother is a lawyer, wants to become a judge.",
+        "William, whom brother is a lawyer, wants to become a judge.",
+        "William, whose brother is a lawyer, wants to become a judge.",
+        "William, whose his brother is a lawyer, wants to become a judge."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"William, whose brother is a lawyer, wants to become a judge.\" Replace possessive 'William's' with 'whose'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 37: Relative Clauses (p. 179)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q41",
+      "question": "Reduce the relative clause: \"George is the man who was chosen to represent the committee at the convention.\"",
+      "options": [
+        "George is the man chosen to represent the committee at the convention.",
+        "George is the man choosing to represent the committee at the convention.",
+        "George is the man who chosen to represent the committee at the convention.",
+        "George is the man was chosen to represent the committee at the convention."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"George is the man chosen to represent the committee at the convention.\" Before a passive relative clause ('who was chosen'), omit 'who was' and keep the past participle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q42",
+      "question": "Reduce the relative clause: \"All of the money that was accepted has already been released.\"",
+      "options": [
+        "All of the money accepting has already been released.",
+        "All of the money accepted has already been released.",
+        "All of the money that accepted has already been released.",
+        "All of the money was accepted has already been released."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"All of the money accepted has already been released.\" Omit 'that was' before the passive past participle 'accepted'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q43",
+      "question": "Reduce the relative clause: \"The papers that are on the table belong to Patricia.\"",
+      "options": [
+        "The papers being on the table belong to Patricia.",
+        "The papers that on the table belong to Patricia.",
+        "The papers on the table belong to Patricia.",
+        "The papers are on the table belong to Patricia."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"The papers on the table belong to Patricia.\" Before a prepositional phrase ('on the table'), omit 'that are'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q44",
+      "question": "Reduce the relative clause: \"The man who was brought to the police station confessed to the crime.\"",
+      "options": [
+        "The man bringing to the police station confessed to the crime.",
+        "The man who brought to the police station confessed to the crime.",
+        "The man was brought to the police station confessed to the crime.",
+        "The man brought to the police station confessed to the crime."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"The man brought to the police station confessed to the crime.\" Omit 'who was' before the passive past participle 'brought'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q45",
+      "question": "Reduce the relative clause: \"The girl who is drinking coffee is Mary Allen.\"",
+      "options": [
+        "The girl drinking coffee is Mary Allen.",
+        "The girl drunk coffee is Mary Allen.",
+        "The girl is drinking coffee is Mary Allen.",
+        "The girl who drinking coffee is Mary Allen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The girl drinking coffee is Mary Allen.\" Before a progressive verb structure ('who is drinking'), omit 'who is'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q46",
+      "question": "Reduce the relative clause: \"John's wife, who is a professor, has written several papers on this subject.\"",
+      "options": [
+        "John's wife, being a professor, has written several papers on this subject.",
+        "John's wife, a professor, has written several papers on this subject.",
+        "John's wife, who a professor, has written several papers on this subject.",
+        "John's wife, is a professor, has written several papers on this subject."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"John's wife, a professor, has written several papers on this subject.\" In a nonrestrictive clause before a noun phrase, omit 'who is' and keep the appositive noun phrase.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q47",
+      "question": "Reduce the relative clause: \"The man who is talking to the policeman is my uncle.\"",
+      "options": [
+        "The man talked to the policeman is my uncle.",
+        "The man is talking to the policeman is my uncle.",
+        "The man talking to the policeman is my uncle.",
+        "The man who talking to the policeman is my uncle."
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Cliffs TOEFL key: \"The man talking to the policeman is my uncle.\" Omit 'who is' before the progressive participle 'talking'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q48",
+      "question": "Reduce the relative clause: \"The book that is on the top shelf is the one that I need.\"",
+      "options": [
+        "The book being on the top shelf is the one I need.",
+        "The book is on the top shelf is the one I need.",
+        "The book that on the top shelf is the one I need.",
+        "The book on the top shelf is the one I need."
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Cliffs TOEFL key: \"The book on the top shelf is the one I need.\" Omit 'that is' before the prepositional phrase 'on the top shelf' (and optionally omit 'that' in the object relative clause 'the one I need').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q49",
+      "question": "Reduce the relative clause: \"The number of students who have been counted is quite high.\"",
+      "options": [
+        "The number of students counted is quite high.",
+        "The number of students counting is quite high.",
+        "The number of students been counted is quite high.",
+        "The number of students have been counted is quite high."
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Cliffs TOEFL key: \"The number of students counted is quite high.\" Omit the relative pronoun 'who' along with 'have been' before the passive past participle 'counted'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    },
+    {
+      "id": "english-cliffs-ex-35-38-q50",
+      "question": "Reduce the relative clause: \"Leo Evans, who is a doctor, eats in this restaurant every day.\"",
+      "options": [
+        "Leo Evans, being a doctor, eats in this restaurant every day.",
+        "Leo Evans, a doctor, eats in this restaurant every day.",
+        "Leo Evans, who a doctor, eats in this restaurant every day.",
+        "Leo Evans, is a doctor, eats in this restaurant every day."
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Cliffs TOEFL key: \"Leo Evans, a doctor, eats in this restaurant every day.\" In a nonrestrictive clause before a noun phrase, omit 'who is'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 38: Relative Clause Reduction (pp. 180–181)"
+    }
+  ],
+  "written": []
+}

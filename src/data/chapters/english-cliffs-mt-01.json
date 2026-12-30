@@ -1,0 +1,827 @@
+{
+  "id": "english-cliffs-mt-01",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Mini-Test 1: Grammar Items 3–14 (pp. 105–109)",
+  "subtitle": "50 TOEFL Section II Part B Error-Detection Questions Covering Nouns, Pronouns, Verbs, Agreement & Negation (Book pp. 105–112)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Mini-Test 1: Grammar Items 3 through 14 (pp. 105–112; Answer Key pp. 242–244)",
+  "summaryPoints": [
+    "Subject-Verb Agreement & Count/Non-Count Nouns (Items 3–4, 6): Gerund subjects take singular verbs (Buying clothes is...); non-count nouns like time, homework, and coffee take singular determiners (too much, a little, that) and never plural ones (too many, a few, those).",
+    "Verb Tenses & Aspect (Item 5): Use simple past with specific past time markers (last night), past perfect (had + V3) for the earlier of two past actions, simple present for stative/linking verbs (smells), and past progressive (was/were + V-ing) for interrupted actions.",
+    "Pronouns & Gerund/Infinitive Patterns (Items 7, 11–13): Use subject pronouns after be (It was he; ...and I) and possessive adjectives before gerunds (your leaving, his going). Know verbs taking gerunds (enjoy, think of, preposition + V-ing) vs. infinitives (decide, persuade + object + to + V1, negative indirect command not to + V1).",
+    "Agreement, Tag Questions & Negation (Items 8–10, 14): Affirmative agreement uses 'so + aux + S' or 'S + aux + too'; negative agreement uses 'neither + aux + S' or 'S + neg-aux + either'. Tag questions mirror the main auxiliary and use 'there' when 'there' is the subject; never pair negative 'hardly' with 'can't' or 'never'.",
+    "Word Order & Embedded Questions (Items 3, 14): Standard English order is Subject + Verb + Complement + Modifier of Place + Modifier of Time; embedded questions use Question Word + Subject + Verb (no do/does/did inversion)."
+  ],
+  "quickFormulasOrRules": [
+    "Word Order: Subject + Verb + Complement + Place + Time (e.g., 'called our friends in Boston yesterday'; 'outdoors last night')",
+    "Embedded Question: Main Clause + Question Word + Subject + Verb (e.g., 'when we have to submit', 'how much the car costs')",
+    "Gerund vs. Infinitive: Preposition / Enjoy / Think of + [V-ing] (with possessive adj: your leaving, his going) || Decide / Persuade + Obj + [to + V1] || Indirect Neg Command: [not to + V1]",
+    "Agreement & Negation: Affirmative = 'so + aux + S' / 'S + aux + too' || Negative = 'neither + aux + S' / 'S + neg-aux + either' || 'hardly' = negative (never combine with 'not' or 'never')"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-mt01-01",
+      "front": "What verb number follows a gerund [verb + ing] subject like 'Buying clothes...'?",
+      "back": "Always SINGULAR ('Buying clothes IS often a very time-consuming practice').",
+      "mnemonic": "Gerund subject = singular 'it' → IS/WAS.",
+      "tag": "Mini-Test 1 • Q1"
+    },
+    {
+      "id": "fc-cl-mt01-02",
+      "front": "How do you form an embedded question inside a statement?",
+      "back": "Question Word + Subject + Verb (NO auxiliary inversion: 'is when we have to submit', 'how much the car costs').",
+      "mnemonic": "Embedded = Statement Order (QW + S + V).",
+      "tag": "Mini-Test 1 • Q5, Q44"
+    },
+    {
+      "id": "fc-cl-mt01-03",
+      "front": "What is the standard order for complements and place/time modifiers?",
+      "back": "Subject + Verb + Complement + Place + Time ('called our friends in Boston yesterday'; 'were playing outdoors last night').",
+      "mnemonic": "P before T: Place then Time, never Time before Complement.",
+      "tag": "Mini-Test 1 • Q7, Q29, Q30"
+    },
+    {
+      "id": "fc-cl-mt01-04",
+      "front": "What pronoun form is required before a gerund [verb + ing] and after the verb 'be'?",
+      "back": "Possessive adjective before a gerund ('your leaving', 'his going'); Subject pronoun after 'be' ('It was he', 'were George, Betty, Jill, and I').",
+      "mnemonic": "Gerund owns its subject (Possessive); 'Be' equals Subject.",
+      "tag": "Mini-Test 1 • Q17, Q23, Q43, Q50"
+    },
+    {
+      "id": "fc-cl-mt01-05",
+      "front": "How do 'a/an' work with 'honest' and 'university'?",
+      "back": "Use 'an' before a vowel SOUND ('an honest man' — silent h) and 'a' before a consonant SOUND ('a university' — /y/ sound).",
+      "mnemonic": "Sound, not spelling: an (h)onest, a (y)university.",
+      "tag": "Mini-Test 1 • Q34, Q38"
+    },
+    {
+      "id": "fc-cl-mt01-06",
+      "front": "How do you avoid double negatives with 'hardly' and form negative indirect commands?",
+      "back": "'Hardly' is already negative: use 'can hardly' (not 'can't hardly') and 'hardly ever' (not 'hardly never'). Negative indirect commands use 'not to + V1' (ordered the suspect not to remove).",
+      "mnemonic": "Hardly = negative (no can't/never); Indirect 'Don't' → 'not to'.",
+      "tag": "Mini-Test 1 • Q37, Q40, Q42"
+    },
+    {
+      "id": "fc-cl-mt01-07",
+      "front": "What are the affirmative and negative agreement formulas, and tag questions with 'There'?",
+      "back": "Affirmative: 'so + aux + S' or 'S + aux + too' (never 'does so'). Negative: 'neither + aux + S' or 'S + neg-aux + either'. Tag with 'There's...': repeat 'there' ('isn't there?').",
+      "mnemonic": "So/Neither invert (aux + S); There in subject → there in tag.",
+      "tag": "Mini-Test 1 • Q6, Q19, Q35, Q36, Q45, Q47"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-mt-01-q1",
+      "question": "Buying clothes (A) [are] often (B) [a very time-consuming] practice (C) [because those clothes] that a person likes (D) [are rarely the ones] that fit him or her.",
+      "options": [
+        "(A) are",
+        "(B) a very time-consuming",
+        "(C) because those clothes",
+        "(D) are rarely the ones"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be is. Use a singular verb when a [verb + ing] (gerund phrase: Buying clothes) is the subject.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q2",
+      "question": "(A) [Because] they had spent (B) [too many] time (C) [considering] the new contract, the students (D) [lost the opportunity to lease] the apartment.",
+      "options": [
+        "(A) Because",
+        "(B) too many",
+        "(C) considering",
+        "(D) lost the opportunity to lease"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be too much. As used in this sentence, time is a non-count noun.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q3",
+      "question": "(A) [These] televisions are (B) [all too expensive] for (C) [we to buy] at (D) [this time], but perhaps we will return later.",
+      "options": [
+        "(A) These",
+        "(B) all too expensive",
+        "(C) we to buy",
+        "(D) this time"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be us (us to buy). It is the object of the preposition for.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q4",
+      "question": "After she (A) [had bought] (B) [himself] a new automobile, (C) [she sold] (D) [her] bicycle.",
+      "options": [
+        "(A) had bought",
+        "(B) himself",
+        "(C) she sold",
+        "(D) her"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be herself. The subject is she; the reflexive pronoun must agree with the subject.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q5",
+      "question": "The next (A) [important] question we (B) [have to decide] is when (C) [do we have to] (D) [submit] the proposal.",
+      "options": [
+        "(A) important",
+        "(B) have to decide",
+        "(C) do we have to",
+        "(D) submit"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be we have to (forming 'when we have to'). This is an embedded question; question word + subject + verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q6",
+      "question": "George (A) [has not] completed (B) [the assignment] (C) [yet], and Maria (D) [hasn't neither].",
+      "options": [
+        "(A) has not",
+        "(B) the assignment",
+        "(C) yet",
+        "(D) hasn't neither"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be hasn't either. Negative agreement follows Subject + auxiliary (negative) + either.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q7",
+      "question": "John decided (A) [to buy] (B) [in the morning a new car], but (C) [in the afternoon] (D) [he changed his mind].",
+      "options": [
+        "(A) to buy",
+        "(B) in the morning a new car",
+        "(C) in the afternoon",
+        "(D) he changed his mind"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be a new car in the morning. Word order is Subject/verb/complement/modifier.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q8",
+      "question": "(A) [Some of the plants] in this store require very (B) [little care], but this one needs (C) [much more sunlight] than the (D) [others ones].",
+      "options": [
+        "(A) Some of the plants",
+        "(B) little care",
+        "(C) much more sunlight",
+        "(D) others ones"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be the others or the other ones (replacing 'others ones' after 'the' with 'others' or 'other ones'). Other is an adjective when it appears before a noun and cannot be plural.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q9",
+      "question": "After George (A) [had returned] (B) [to his house], (C) [he] (D) [was reading] a book.",
+      "options": [
+        "(A) had returned",
+        "(B) to his house",
+        "(C) he",
+        "(D) was reading"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be read. Use the simple past with the past perfect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q10",
+      "question": "(A) [Many] theories on conserving the purity of water (B) [has been] proposed, but (C) [not one has] been (D) [as widely accepted] as this one.",
+      "options": [
+        "(A) Many",
+        "(B) has been",
+        "(C) not one has",
+        "(D) as widely accepted"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be have been. Have been agrees with the plural subject many theories.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q11",
+      "question": "(A) [The food] that Mark (B) [is cooking] in the kitchen (C) [is smelling] (D) [delicious].",
+      "options": [
+        "(A) The food",
+        "(B) is cooking",
+        "(C) is smelling",
+        "(D) delicious"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be smells. Use the simple present tense for present time with stative (linking) verbs.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q12",
+      "question": "After John (A) [eaten] dinner, (B) [he wrote] (C) [several letters] and (D) [went to bed].",
+      "options": [
+        "(A) eaten",
+        "(B) he wrote",
+        "(C) several letters",
+        "(D) went to bed"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be had eaten. Use the past perfect for the past action that happened first.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q13",
+      "question": "The manager (A) [has finished] (B) [working] (C) [on the report] last night, and now she will begin (D) [to write] the other proposal.",
+      "options": [
+        "(A) has finished",
+        "(B) working",
+        "(C) on the report",
+        "(D) to write"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be finished. Use the simple past because last night is a specific time in the past.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q14",
+      "question": "(A) [Because] Sam and Michelle (B) [had done] all of the work (C) [theirselves], they were (D) [unwilling to give] the results to Joan.",
+      "options": [
+        "(A) Because",
+        "(B) had done",
+        "(C) theirselves",
+        "(D) unwilling to give"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be themselves. Theirselves is NEVER correct.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q15",
+      "question": "Daniel said that (A) [if he had to] do (B) [another] homework tonight, he (C) [would not be able] (D) [to attend] the concert.",
+      "options": [
+        "(A) if he had to",
+        "(B) another",
+        "(C) would not be able",
+        "(D) to attend"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be any more. Another cannot be used with non-count nouns such as homework.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q16",
+      "question": "After (A) [to take] the medication, (B) [the patient] (C) [became drowsy] and more (D) [manageable].",
+      "options": [
+        "(A) to take",
+        "(B) the patient",
+        "(C) became drowsy",
+        "(D) manageable"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be taking. Use the gerund [verb + ing] after a preposition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q17",
+      "question": "We insist on (A) [you] (B) [leaving] the meeting (C) [before] any (D) [further outbursts] take place.",
+      "options": [
+        "(A) you",
+        "(B) leaving",
+        "(C) before",
+        "(D) further outbursts"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be your. Use the possessive adjective before the gerund.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q18",
+      "question": "It (A) [has] been (B) [a long time] (C) [since] we have talked to John, (D) [isn't it]?",
+      "options": [
+        "(A) has",
+        "(B) a long time",
+        "(C) since",
+        "(D) isn't it"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be hasn't it. The auxiliary in the main sentence is has.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q19",
+      "question": "Henry objects to (A) [our buying] this house (B) [without the approval] (C) [of our attorney], and (D) [John does so].",
+      "options": [
+        "(A) our buying",
+        "(B) without the approval",
+        "(C) of our attorney",
+        "(D) John does so"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be John does too or so does John. See the affirmative agreement rule.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q20",
+      "question": "Rita enjoyed (A) [to be] (B) [able to meet] (C) [several] members of Congress during (D) [her vacation].",
+      "options": [
+        "(A) to be",
+        "(B) able to meet",
+        "(C) several",
+        "(D) her vacation"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be being. Enjoy + gerund.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q21",
+      "question": "(A) [After being] indicted (B) [for] his part in a bank robbery, (C) [the reputed] mobster decided (D) [find] another attorney.",
+      "options": [
+        "(A) After being",
+        "(B) for",
+        "(C) the reputed",
+        "(D) find"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be to find. Decide + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q22",
+      "question": "Harry's advisor persuaded (A) [his taking] several courses (B) [which] did (C) [not involve] (D) [much knowledge of mathematics].",
+      "options": [
+        "(A) his taking",
+        "(B) which",
+        "(C) not involve",
+        "(D) much knowledge of mathematics"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be him to take. Persuade + complement pronoun + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q23",
+      "question": "(A) [The only] teachers (B) [who were] required (C) [to attend] the meeting were George, Betty, Jill, and (D) [me].",
+      "options": [
+        "(A) The only",
+        "(B) who were",
+        "(C) to attend",
+        "(D) me"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be I. Use subject pronouns after the verb be.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q24",
+      "question": "The work performed (A) [by these officers] (B) [are] not (C) [worth our paying] (D) [them any longer].",
+      "options": [
+        "(A) by these officers",
+        "(B) are",
+        "(C) worth our paying",
+        "(D) them any longer"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be is. Is agrees with the singular subject the work.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q25",
+      "question": "(A) [The] president went (B) [fishing] (C) [after] he (D) [has finished] with the conferences.",
+      "options": [
+        "(A) The",
+        "(B) fishing",
+        "(C) after",
+        "(D) has finished"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be had finished. There were two actions in the past. First he finished the conference, then he went fishing.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q26",
+      "question": "Peter and Tom (A) [plays] (B) [tennis] every (C) [afternoon] with (D) [Mary and me].",
+      "options": [
+        "(A) plays",
+        "(B) tennis",
+        "(C) afternoon",
+        "(D) Mary and me"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be play. Play (the plural form of the verb) agrees with the plural subject Peter and Tom.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q27",
+      "question": "There (A) [were] a time that I (B) [used to swim] five laps every (C) [day], but now I do not (D) [have enough time].",
+      "options": [
+        "(A) were",
+        "(B) used to swim",
+        "(C) day",
+        "(D) have enough time"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be was. The singular was agrees with the singular subject a time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q28",
+      "question": "He (A) [was drink] (B) [a cup] of coffee (C) [when] the telephone (D) [rang].",
+      "options": [
+        "(A) was drink",
+        "(B) a cup",
+        "(C) when",
+        "(D) rang"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be was drinking. This is the past progressive: {was/were} + [verb + ing].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q29",
+      "question": "We (A) [called] (B) [yesterday our friends in Boston] (C) [to tell] (D) [them about] the reunion that we are planning.",
+      "options": [
+        "(A) called",
+        "(B) yesterday our friends in Boston",
+        "(C) to tell",
+        "(D) them about"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be our friends in Boston yesterday. Word order is Subject/verb/complement/modifier.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q30",
+      "question": "The children (A) [were playing] (B) [last night outdoors] when it (C) [began] (D) [to rain very hard].",
+      "options": [
+        "(A) were playing",
+        "(B) last night outdoors",
+        "(C) began",
+        "(D) to rain very hard"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be outdoors last night. Modifier of place + modifier of time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q31",
+      "question": "(A) [Those] homework that your teacher (B) [assigned] is due (C) [on Tuesday] unless you (D) [have made] prior arrangements to turn it in late.",
+      "options": [
+        "(A) Those",
+        "(B) assigned",
+        "(C) on Tuesday",
+        "(D) have made"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be that. Homework is a non-count noun and cannot be used with the plural those.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q32",
+      "question": "Please (A) [give me] (B) [a few] coffee and (C) [some donuts] (D) [if you have any] left.",
+      "options": [
+        "(A) give me",
+        "(B) a few",
+        "(C) some donuts",
+        "(D) if you have any"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be a little. Coffee is a non-count noun and cannot be used with few.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q33",
+      "question": "(A) [There are] ten (B) [childs] playing in the yard near her house, but (C) [your child] is not (D) [among them].",
+      "options": [
+        "(A) There are",
+        "(B) childs",
+        "(C) your child",
+        "(D) among them"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be children. The plural of child is children.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q34",
+      "question": "(A) [People] respected George Washington (B) [because] he was (C) [a honest man], and he turned out to be (D) [one of our greatest] military leaders.",
+      "options": [
+        "(A) People",
+        "(B) because",
+        "(C) a honest man",
+        "(D) one of our greatest"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be an honest man. Use the article an before words beginning with a vowel sound.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q35",
+      "question": "He isn't (A) [driving] to (B) [the] convention (C) [in March], and (D) [neither they are].",
+      "options": [
+        "(A) driving",
+        "(B) the",
+        "(C) in March",
+        "(D) neither they are"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be neither are they or they aren't either. See the rule for negative agreement.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q36",
+      "question": "Catherine is (A) [studying] (B) [law] (C) [at the university], and (D) [so does John].",
+      "options": [
+        "(A) studying",
+        "(B) law",
+        "(C) at the university",
+        "(D) so does John"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be so is John. Is agrees with the auxiliary is in the main sentence.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q37",
+      "question": "The company (A) [has] (B) [so little] money (C) [that it] (D) [can't hardly] operate anymore.",
+      "options": [
+        "(A) has",
+        "(B) so little",
+        "(C) that it",
+        "(D) can't hardly"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be can hardly. Hardly is negative and is always used with a positive verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q38",
+      "question": "(A) [My cousin] attends (B) [an university] in the Midwest which (C) [specializes] (D) [in astronomy].",
+      "options": [
+        "(A) My cousin",
+        "(B) an university",
+        "(C) specializes",
+        "(D) in astronomy"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be a university. The article a is used before words that begin with a consonant sound.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q39",
+      "question": "The students (A) [were] (B) [interested] (C) [in take] a field trip to The National History Museum, but they (D) [were not able to raise] enough money.",
+      "options": [
+        "(A) were",
+        "(B) interested",
+        "(C) in take",
+        "(D) were not able to raise"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be in taking. Use the gerund after a preposition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q40",
+      "question": "(A) [Because] they (B) [have moved] away, they (C) [hardly never] go (D) [to the beach] anymore.",
+      "options": [
+        "(A) Because",
+        "(B) have moved",
+        "(C) hardly never",
+        "(D) to the beach"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be hardly ever. Hardly is a negative word and cannot be used with another negative.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q41",
+      "question": "(A) [Us students] (B) [would rather not attend] night classes in the summer, but (C) [we] often (D) [have to].",
+      "options": [
+        "(A) Us students",
+        "(B) would rather not attend",
+        "(C) we",
+        "(D) have to"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be we (We students). We students is the subject of the sentence.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q42",
+      "question": "The policeman ordered (A) [the suspect] (B) [to don't remove] (C) [his hands] (D) [from the] hood of the car.",
+      "options": [
+        "(A) the suspect",
+        "(B) to don't remove",
+        "(C) his hands",
+        "(D) from the"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be not to remove. See the rule for negative indirect commands.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q43",
+      "question": "It was (A) [him] (B) [who] came running (C) [into the classroom] (D) [with the news].",
+      "options": [
+        "(A) him",
+        "(B) who",
+        "(C) into the classroom",
+        "(D) with the news"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be he. Use subject pronouns after the verb be.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q44",
+      "question": "(A) [My brother] doesn't care how much (B) [does the car cost] (C) [because] (D) [he is going to buy] it anyway.",
+      "options": [
+        "(A) My brother",
+        "(B) does the car cost",
+        "(C) because",
+        "(D) he is going to buy"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be the car costs. This is an embedded question; question word + subject + verb.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q45",
+      "question": "(A) [Mary and her sister] (B) [studied] biology (C) [last year], and (D) [so does Jean].",
+      "options": [
+        "(A) Mary and her sister",
+        "(B) studied",
+        "(C) last year",
+        "(D) so does Jean"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be so did Jean. Did agrees in tense (past) with the main sentence verb studied.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q46",
+      "question": "Pete had (A) [already saw] that musical (B) [before] he (C) [read] the reviews (D) [about it].",
+      "options": [
+        "(A) already saw",
+        "(B) before",
+        "(C) read",
+        "(D) about it"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be already seen (seen). This is past perfect: Had + [verb in past participle].",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q47",
+      "question": "There's (A) [a] (B) [new] Oriental restaurant (C) [in town], (D) [isn't it]?",
+      "options": [
+        "(A) a",
+        "(B) new",
+        "(C) in town",
+        "(D) isn't it"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be isn't there. When there appears in the subject position of a sentence, it is also used in the tag question.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q48",
+      "question": "The government (A) [has] decided (B) [voting] (C) [on the resolution] now (D) [rather] than next month.",
+      "options": [
+        "(A) has",
+        "(B) voting",
+        "(C) on the resolution",
+        "(D) rather"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be to vote. Decide + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q49",
+      "question": "The professor (A) [is] thinking (B) [to go] to the conference (C) [on aerodynamics] (D) [next month].",
+      "options": [
+        "(A) is",
+        "(B) to go",
+        "(C) on aerodynamics",
+        "(D) next month"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be of going. Think of or think about + [verb + ing]; NEVER use think + infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    },
+    {
+      "id": "english-cliffs-mt-01-q50",
+      "question": "His father (A) [does not] approve of (B) [him to go] to the banquet (C) [without dressing] (D) [formally].",
+      "options": [
+        "(A) does not",
+        "(B) him to go",
+        "(C) without dressing",
+        "(D) formally"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be his going. Use a possessive adjective and gerund after a preposition.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 1 (pp. 105–109)"
+    }
+  ],
+  "written": []
+}

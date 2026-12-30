@@ -1,0 +1,676 @@
+{
+  "id": "english-cliffs-mt-04",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Mini-Test 4: Stylistic Problems (pp. 231–237)",
+  "subtitle": "40 TOEFL Section II Questions (15 Part A Structure + 25 Part B Error Detection) Covering Parallel Structure, Dangling Participles, Pronoun Antecedents, Sequence of Tenses, Redundancy, Wordiness & Formal Usage (Book pp. 231–237)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Mini-Test 4: Stylistic Problems (pp. 231–237; Official Answer Key pp. 258–262)",
+  "summaryPoints": [
+    "Parallel Structure & Modifier Matching (Q12–13, Q16, Q19, Q22, Q25, Q30, Q32, Q39): Items in a series or joined by coordinating conjunctions must share identical grammatical forms—nouns with nouns (grammar, rhetoric, history, and poetry), adjectives with adjectives (open, warm, and welcoming), adverbs with adverbs (gracefully and stylishly), and matching verb/participle tenses (stopped, ticketed, and fined; had dressed and eaten; were standing . . . watching).",
+    "Dangling Participles & Pronoun Antecedents (Q1, Q6, Q8–9, Q33, Q37): An introductory participial phrase (Having been asked..., Having finished...) must be immediately followed after the comma by the person/subject performing or receiving that action (Dr. Casagrande, the detectives, he). Every pronoun (it, they, their, its) must have a clear, number-matched antecedent in the sentence.",
+    "Sequence of Tenses, Inversion & Indirect Objects (Q2–5, Q7, Q10–11, Q17–18, Q20–21, Q23, Q27–28, Q31, Q34): Maintain consistent tense sequence (refused . . . would; had arrived . . . told . . . would be leaving; come . . . will discuss) and past perfect for the earlier past event (had had an accident). Fronted restrictive adverbials require inversion (Only with hard work will...; Never before have...; Only because... did...). With indirect objects, omit 'to/for' before the object (tell her professors, offer Mr. Armstrong the position), and when both objects are pronouns use 'direct object + to + indirect object' (them to us).",
+    "Redundancy, Wordiness, Slang & Problem Vocabulary (Q3, Q14–15, Q24, Q26, Q29, Q35–36, Q38, Q40): Eliminate redundant pairings (return . . . back, sufficient enough, join together, repeat again, advance forward, revert back) and verbose padding (Being that he was -> Being; who were screaming and who were burning -> screaming burn victims). Avoid informal slang/coinages (a bunch of, financewise) and distinguish phrasal verbs (let up = diminish vs. let out = dismiss)."
+  ],
+  "quickFormulasOrRules": [
+    "Dangling Participle Fix: [Having + V3 / Having been + V3], [Logical Subject immediately after comma] + [Verb] (never passive 'it was delivered' or 'some notes were prepared')",
+    "Adverbial Inversion: [Only with / Only because / Never before] + [Auxiliary] + [Subject] + [Main Verb] (e.g., 'Only with hard work will Mr. Forbes...', 'Never before have so many people been...')",
+    "Indirect Object Order: Verb + IO + DO (no 'to/for': 'owes the government twenty million dollars', 'offered Mr. Armstrong the position')  ||  Two Pronouns: Verb + DO + to + IO ('told them to us')",
+    "Conciseness & Redundancy Kills: DROP 'back' (return/revert), 'together' (join), 'again' (repeat), 'forward' (advance), 'enough' (with sufficient), and 'that he was' (after 'Being')"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-mt04-01",
+      "front": "How do you fix a dangling participle at the start of a sentence (e.g., 'Having finished...', 'Having been asked...')?",
+      "back": "Place the logical subject (the person performing/receiving the participle's action) IMMEDIATELY after the comma: 'Having been asked to speak..., Dr. Casagrande prepared...'; 'Having finished lunch, the detectives began...'; 'Having finished his term paper..., he delivered it...'.",
+      "mnemonic": "Comma kisses the doer: Participle phrase, [Doer] + verb.",
+      "tag": "Mini-Test 4 • Q6, Q9, Q33"
+    },
+    {
+      "id": "fc-cl-mt04-02",
+      "front": "What sentence-opening rule triggers 'auxiliary + subject + verb' inversion?",
+      "back": "When a negative or restrictive adverbial begins the sentence: 'Only with hard work will Mr. Forbes...', 'Never before have so many people been...', 'Only because it was interesting work did Jerome...'.",
+      "mnemonic": "Fronted Never / Only = Auxiliary before Subject.",
+      "tag": "Mini-Test 4 • Q2, Q7, Q11"
+    },
+    {
+      "id": "fc-cl-mt04-03",
+      "front": "What are the indirect-object rules for 'tell/say', 'owe/offer', and two pronouns?",
+      "back": "1) 'Tell' takes direct IO without 'to' ('told her professors'); 'say' cannot be followed directly by a person. 2) When IO precedes DO, drop 'to/for' ('owes the government twenty million dollars', 'offered Mr. Armstrong the position'). 3) Two pronouns MUST be DO + to + IO ('told them to us', NEVER 'told us them').",
+      "mnemonic": "IO before DO drops 'to'; TWO pronouns flip to 'them to us'.",
+      "tag": "Mini-Test 4 • Q3, Q4, Q5, Q10, Q34"
+    },
+    {
+      "id": "fc-cl-mt04-04",
+      "front": "Which six redundant pairs appear in Mini-Test 4?",
+      "back": "1) return ... back -> return; 2) sufficient enough -> sufficient; 3) join together -> join; 4) repeat ... again -> repeat; 5) advance forward -> advance; 6) revert back -> revert.",
+      "mnemonic": "Re- (return, repeat, revert) already means 'back/again'; join = together; advance = forward.",
+      "tag": "Mini-Test 4 • Q3, Q14, Q26, Q29, Q35, Q36"
+    },
+    {
+      "id": "fc-cl-mt04-05",
+      "front": "How is parallel structure tested across Parts A and B of Mini-Test 4?",
+      "back": "Match every item in form: nouns ('grammar, rhetoric, history, and poetry'; 'stereo, safety devices, air conditioning, and low gas mileage'), adjectives ('open, warm, and welcoming'), adverbs ('gracefully and stylishly'), past participles ('stopped, ticketed, and fined'), and verb tenses ('react ... receive ... display'; 'were standing ... watching'; 'had dressed and eaten').",
+      "mnemonic": "Same slot = same grammatical part of speech & tense.",
+      "tag": "Mini-Test 4 • Q13, Q16, Q19, Q22, Q25, Q30, Q32, Q39"
+    },
+    {
+      "id": "fc-cl-mt04-06",
+      "front": "What pronoun-antecedent and slang errors are tested in Mini-Test 4?",
+      "back": "1) Never use 'it', 'they', or 'their' without a clear matching antecedent (Q1, Q8, Q9), and match singular nouns with singular possessives ('the sleepy little village with ITS...', Q37). 2) Avoid slang/nonstandard words in formal English: 'a bunch of' (use 'many'), 'financewise' (never add '-wise' as slang).",
+      "mnemonic": "No orphan pronouns; village = ITS; drop 'a bunch of' and '-wise'.",
+      "tag": "Mini-Test 4 • Q1, Q8, Q9, Q15, Q37, Q38"
+    },
+    {
+      "id": "fc-cl-mt04-07",
+      "front": "What is the difference between 'let up' and 'let out', and 'safe device' vs. 'safety device'?",
+      "back": "'Let up' means to diminish/stop (e.g., rain let up), whereas 'let out' means to dismiss. A 'safe device' is a device that is safe, whereas a 'safety device' is a device that makes something else safe.",
+      "mnemonic": "Rain lets UP (diminishes); class lets OUT (dismisses).",
+      "tag": "Mini-Test 4 • Q13, Q40"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-mt-04-q1",
+      "question": "The defendant refused to answer the prosecutor's questions __________ .",
+      "options": [
+        "because he was afraid it would incriminate him",
+        "for fear that they will incriminate him",
+        "because he was afraid that his answers would incriminate him",
+        "fearing that he will be incriminated by it"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) is correct. (A) is a style error: there is no antecedent for the pronoun 'it'. (B) has 2 style errors: 'refused . . . will' is an incorrect sequence of tenses, and there is no antecedent for 'they'. (D) has 2 style errors: incorrect sequence of tenses ('refused . . . will') and no antecedent for 'it'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q2",
+      "question": "__________ will Mr. Forbes be able to regain control of the company.",
+      "options": [
+        "With hard work",
+        "In spite of his hard work",
+        "Only if he works hardly",
+        "Only with hard work"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) is correct. (A) and (B) are style errors: because the structure of the sentence is auxiliary + subject + verb ('will Mr. Forbes be'), the sentence must begin with a negative/restrictive adverbial. (C) is a vocabulary error: 'hardly' means 'almost not' (Cliffs notes: 'Hardly means \"almost.\"'), not 'with great effort'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q3",
+      "question": "Mrs. Walker has returned __________ .",
+      "options": [
+        "a wallet back to its original owner",
+        "to its original owner the wallet",
+        "the wallet to its originally owner",
+        "the wallet to its original owner"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) is correct. (A) is a style error: it is redundant to say 'return . . . back'. (B) is a grammar error: when the indirect object precedes the direct object, no preposition ('to') is possible. (C) is a grammar error: 'originally' is an adverb and cannot modify the noun 'owner'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q4",
+      "question": "The hospital owes __________ for the construction of the new wing.",
+      "options": [
+        "the government twenty million dollars",
+        "for the government twenty million dollars",
+        "to the government twenty million dollars",
+        "twenty millions of dollars to the government"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) is correct. (B) and (C) are incorrect because it is not correct to use a preposition ('for' or 'to') when the indirect object precedes the direct object. (D) has 2 grammar errors: when 'million' is preceded by a number, it cannot be plural, and when 'million' is preceded by a number and followed by a noun, the preposition 'of' is incorrect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q5",
+      "question": "Maria __________ that she could not attend classes next week.",
+      "options": [
+        "told to her professors",
+        "said her professors",
+        "told her professors",
+        "is telling her professors"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) is correct. (A) is a grammar error: 'tell' must be followed directly by the indirect object; there can be no preposition ('to'). (B) is a grammar error: it is not correct to follow the verb 'say' with the name of a person or people. (D) is a grammar error: 'is telling . . . could' is an incorrect sequence of tenses.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q6",
+      "question": "Having been asked to speak at the convention, __________ .",
+      "options": [
+        "some notes were prepared for Dr. Casagrande",
+        "Dr. Casagrande prepared some notes",
+        "the convention members were pleased to hear Dr. Casagrande",
+        "some notes were prepared by Dr. Casagrande"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) is correct. (A), (C), and (D) are style errors because they contain dangling participles: Dr. Casagrande is the subject of 'having been asked', and thus his name must immediately follow the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q7",
+      "question": "__________ so many people been out of work as today.",
+      "options": [
+        "More than ever before",
+        "Never before have",
+        "In the past, there never have",
+        "Formerly, there never were"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) is correct: adverbial + auxiliary + subject + verb ('Never before have so many people been...'). (A) is a grammar error because the only verb in the sentence is a past participle ('been') and (A) contains no auxiliary verb. (C) uses incorrect word order. (D) uses incorrect word order, and 'were' cannot be followed by the participle 'been'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q8",
+      "question": "The artist was asked to show some paintings at the contest because __________ .",
+      "options": [
+        "he painted very good",
+        "they believed he painted well",
+        "of their belief that he was an good artist",
+        "the judges had been told of his talents"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) is correct. (A) is a grammar error: 'good' is an adjective and cannot modify the verb 'painted'; it should be 'well'. (B) is a style error: the pronoun 'they' has no antecedent. (C) has style and grammar errors: 'their' has no antecedent, and 'an' cannot precede a word beginning with a consonant sound ('good').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q9",
+      "question": "Having finished lunch, __________ .",
+      "options": [
+        "the detectives began to discuss the case",
+        "the case was discussed again by the detectives",
+        "they discussed the case",
+        "a bunch of detectives discussed the case"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) is correct. (B) is a style error containing a dangling participle: 'the detectives' is the subject of 'having finished' and must immediately follow the comma. (C) is a style error: the pronoun 'they' has no antecedent. (D) is a style error: 'a bunch of' is slang and not appropriate in formal English.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q10",
+      "question": "Ms. Sierra offered __________ because she had faith in his capabilities.",
+      "options": [
+        "to Mr. Armstrong the position",
+        "Mr. Armstrong the position",
+        "the position for Mr. Armstrong",
+        "Mr. Armstrong to the position"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) is correct. (A) is a grammar error: it is not correct to use a preposition ('to') when the indirect object precedes the direct object. (C) is a grammar error: 'for' is the wrong preposition ('offer something to somebody'). (D) uses incorrect word order.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q11",
+      "question": "__________ did Jerome accept the job.",
+      "options": [
+        "Only because it was interesting work",
+        "Because it was interesting work",
+        "Only because it was interested work",
+        "The work was interesting"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) is correct. (B) is a style error: because the construction is auxiliary + subject + verb ('did Jerome accept'), the sentence must begin with a restrictive adverbial ('Only because...'). (C) is a grammar error: 'interested' should be 'interesting'. (D) is a style error using incorrect word order.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q12",
+      "question": "__________ were slowly lowered to the ground for medical attention.",
+      "options": [
+        "The victims who were screaming and who were burning",
+        "The screaming burn victims",
+        "The screamed burnt victims",
+        "The victims who were burning screamed"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) is correct. (A) is a style error: it is verbose, using too many unnecessary words (repeating 'who were'). (C) is a grammar error: 'screamed' should be 'screaming'. (D) is a grammar error: the conjugated verb 'screamed' immediately before the verb 'were' is not possible.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q13",
+      "question": "This car has many features including __________ .",
+      "options": [
+        "stereo, safety devices, air condition, and it saves gas",
+        "good music, safe devices, air conditioning, and gas",
+        "stereo, safety devices, air conditioned, and good gas",
+        "stereo, safety devices, air conditioning, and low gas mileage"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) is correct. (A) has improper word choice ('air conditioning') and 'and it saves gas' is not parallel. (B) has improper word choice: 'good music' does not mean 'stereo'; a 'safe device' is safe, whereas a 'safety device' makes something else safe; 'gas' is not a feature. (C) uses 'air conditioned' (improper word choice) and 'good gas' instead of 'low gas mileage'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q14",
+      "question": "The proposal was tabled __________ that it would be helpful.",
+      "options": [
+        "temporarily because there was not sufficient evidence",
+        "because for the time being there were not sufficient evidence",
+        "because at the present time there was not sufficient evidence",
+        "temporarily because there was not sufficient enough evidence"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) is correct. (B) is a grammar error: 'were' is plural and 'evidence' is non-count. (C) is a style error: 'at the present time' is not correct because the sentence is in the past. (D) is a style error: 'sufficient' and 'enough' have the same meaning and when used together are redundant.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q15",
+      "question": "Adams was dismissed from his position __________ .",
+      "options": [
+        "because his financial records were improperly",
+        "because financewise he kept poor records",
+        "for keeping improper financial records",
+        "for keep financial records that were improper"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) is correct. (A) is a grammar error: 'improperly' is an adverb and cannot modify the noun 'records' (nor serve as a predicate adjective). (B) is a style error: 'financewise' is not correct in formal English. (D) has grammar and style errors: 'for keeping' is required (preposition + [verb + ing]), and 'improper financial records' is much more concise than 'financial records that were improper'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q16",
+      "question": "(A) [Some] Italian scholars (B) [stressed] (C) [the study of] grammar, rhetoric, (D) [learning about history], and poetry.",
+      "options": [
+        "(A) Some",
+        "(B) stressed",
+        "(C) the study of",
+        "(D) learning about history"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'history'. 'History' maintains parallel structure: noun, noun, noun, noun (grammar, rhetoric, history, and poetry).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q17",
+      "question": "When the tank car (A) [carried] the (B) [toxic] gas derailed, the firemen (C) [tried] to isolate the village (D) [from] all traffic.",
+      "options": [
+        "(A) carried",
+        "(B) toxic",
+        "(C) tried",
+        "(D) from"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'carrying'. Use the present participle because the subject ('the tank car') was actively involved in the action (carrying the toxic gas).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q18",
+      "question": "While the boys were (A) [ice skating], they (B) [slip] on the thin ice and (C) [fell] (D) [into] the deep water.",
+      "options": [
+        "(A) ice skating",
+        "(B) slip",
+        "(C) fell",
+        "(D) into"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'slipped'. The correct sequence of tenses is 'were . . . slipped' (and parallel with 'fell').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q19",
+      "question": "If motorists do (A) [not observe] (B) [the] traffic regulations, (C) [they] will be stopped, ticketed, and (D) [have to pay a fine].",
+      "options": [
+        "(A) not observe",
+        "(B) the",
+        "(C) they",
+        "(D) have to pay a fine"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'fined'. For parallel structure after 'will be', all past participles are required (stopped, ticketed, and fined).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q20",
+      "question": "Fred, who usually conducts (A) [the choir rehearsals], did not (B) [show up] last night because he (C) [had] an accident (D) [on his way to the practice].",
+      "options": [
+        "(A) the choir rehearsals",
+        "(B) show up",
+        "(C) had",
+        "(D) on his way to the practice"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'had had'. The past perfect should be used because the accident happened before he failed to show up.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q21",
+      "question": "(A) [A short time] before her operation (B) [last] month, Mrs. Carlyle (C) [dreams] of her daughter who (D) [lives overseas].",
+      "options": [
+        "(A) A short time",
+        "(B) last",
+        "(C) dreams",
+        "(D) lives overseas"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'dreamed'. Use past tense because it happened last month.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q22",
+      "question": "The atmosphere (A) [in Andalucia] is open, warm, and (B) [gives a welcome feeling] to all (C) [who] have (D) [the good] fortune to visit there.",
+      "options": [
+        "(A) in Andalucia",
+        "(B) gives a welcome feeling",
+        "(C) who",
+        "(D) the good"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'welcoming'. For parallel structure, all adjectives are required ('open, warm, and welcoming').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q23",
+      "question": "(A) [Now that] they have (B) [successfully] passed the TOEFL, the students (C) [were] ready (D) [to begin] their classes at the university.",
+      "options": [
+        "(A) Now that",
+        "(B) successfully",
+        "(C) were",
+        "(D) to begin"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'are'. 'Now that' (and 'have passed') indicates present time.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q24",
+      "question": "Being (A) [that he was] a good swimmer, John jumped (B) [into] the water and (C) [rescued] the (D) [drowning] child.",
+      "options": [
+        "(A) that he was",
+        "(B) into",
+        "(C) rescued",
+        "(D) drowning"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be Ø (omit 'that he was'). The wording is verbose; the sentence should read: 'Being a good swimmer . . .'",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q25",
+      "question": "Some (A) [of the] people were (B) [standing] in the street (C) [watched] the parade, while (D) [others] were singing songs.",
+      "options": [
+        "(A) of the",
+        "(B) standing",
+        "(C) watched",
+        "(D) others"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'watching'. 'Were standing . . . watching' is the correct parallel structure.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q26",
+      "question": "(A) [The] carpenters tried to (B) [join together] the pieces (C) [of the] broken beam, but (D) [found it impossible] to do.",
+      "options": [
+        "(A) The",
+        "(B) join together",
+        "(C) of the",
+        "(D) found it impossible"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'join'. It is redundant to say 'join together'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q27",
+      "question": "As soon as Pete (A) [had arrived], he told (B) [us] that he (C) [will be leaving] for London tomorrow after (D) [the] board meeting.",
+      "options": [
+        "(A) had arrived",
+        "(B) us",
+        "(C) will be leaving",
+        "(D) the"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'would be leaving'. The correct sequence of tenses is 'told . . . would be'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q28",
+      "question": "In Rome, Venice, and (A) [other] cities, (B) [there developed] an intellectual movement called humanism, which (C) [is] the (D) [basis of] the Renaissance.",
+      "options": [
+        "(A) other",
+        "(B) there developed",
+        "(C) is",
+        "(D) basis of"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'was'. 'Was' (past) is the correct sequence of tenses because the sentence is in the past ('developed').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q29",
+      "question": "(A) [The] teacher repeated the assignment (B) [again] for the students, (C) [since they] had difficulty understanding what to do after he (D) [had explained] it the first time.",
+      "options": [
+        "(A) The",
+        "(B) again",
+        "(C) since they",
+        "(D) had explained"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be Ø (omit 'again'). It is redundant to say 'repeat again'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q30",
+      "question": "(A) [The way we react] to other people, the educational training we (B) [received], and the knowledge we display are all (C) [part] of our (D) [cultural heritage].",
+      "options": [
+        "(A) The way we react",
+        "(B) received",
+        "(C) part",
+        "(D) cultural heritage"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'receive'. For parallel structure, 'react . . . receive . . . display' (all present tense) is required.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q31",
+      "question": "(A) [When] you come after class this afternoon, we (B) [discussed] (C) [the] possibility of (D) [your] writing a research paper.",
+      "options": [
+        "(A) When",
+        "(B) discussed",
+        "(C) the",
+        "(D) your"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'will discuss'. The correct sequence of tenses is 'come . . . will discuss'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q32",
+      "question": "Mantovani (A) [conducted] the orchestra gracefully and (B) [with style] (C) [to the delight] of his (D) [appreciative] audience.",
+      "options": [
+        "(A) conducted",
+        "(B) with style",
+        "(C) to the delight",
+        "(D) appreciative"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'stylishly'. Parallel structure requires 'gracefully' (adverb) . . . 'stylishly' (adverb).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q33",
+      "question": "Having (A) [finished] his term paper (B) [before the] deadline, (C) [it was delivered] to the professor (D) [before] the class.",
+      "options": [
+        "(A) finished",
+        "(B) before the",
+        "(C) it was delivered",
+        "(D) before"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'he delivered it'. A person is the subject of the verb 'having finished', and thus that person must appear immediately after the comma.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q34",
+      "question": "(A) [After learning] all the details (B) [about the project], the contractor told (C) [us them] at the (D) [planning meeting].",
+      "options": [
+        "(A) After learning",
+        "(B) about the project",
+        "(C) us them",
+        "(D) planning meeting"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'them to us'. Two pronouns cannot take the order of indirect object + direct object.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q35",
+      "question": "The new student's progress (A) [advanced forward] with (B) [such] speed (C) [that all] his teachers (D) [were amazed].",
+      "options": [
+        "(A) advanced forward",
+        "(B) such",
+        "(C) that all",
+        "(D) were amazed"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'advanced'. It is redundant to say 'advance forward'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q36",
+      "question": "After Mr. Peabody (A) [had died], the money from his estate reverted (B) [back] to the company (C) [which] he (D) [had served] as president for ten years.",
+      "options": [
+        "(A) had died",
+        "(B) back",
+        "(C) which",
+        "(D) had served"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be Ø (omit 'back'). It is redundant to say 'revert back'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q37",
+      "question": "In the distance (A) [could be seen] the (B) [sleepy] little village with (C) [their] (D) [closely clustered adobe houses] and red, clay-tile roofs.",
+      "options": [
+        "(A) could be seen",
+        "(B) sleepy",
+        "(C) their",
+        "(D) closely clustered adobe houses"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'its'. 'Village' is singular, so the possessive pronoun must also be singular.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q38",
+      "question": "(A) [Although] the weather was not perfect, (B) [a bunch of] people (C) [turned out] (D) [for the annual] parade.",
+      "options": [
+        "(A) Although",
+        "(B) a bunch of",
+        "(C) turned out",
+        "(D) for the annual"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'many'. 'A bunch of' is slang and inappropriate in formal written English.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q39",
+      "question": "After she had dressed and (A) [ate] breakfast, Lucy (B) [rushed off] (C) [to her] office for a meeting (D) [with] her accountant.",
+      "options": [
+        "(A) ate",
+        "(B) rushed off",
+        "(C) to her",
+        "(D) with"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'eaten'. Parallel structure requires 'had dressed and eaten'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    },
+    {
+      "id": "english-cliffs-mt-04-q40",
+      "question": "(A) [After] the rain had (B) [let out], the Mitchells (C) [continued] (D) [their hike] up the mountain.",
+      "options": [
+        "(A) After",
+        "(B) let out",
+        "(C) continued",
+        "(D) their hike"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'let up'. 'Let up' means \"to diminish\"; 'let out' means \"to dismiss.\"",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 4 (pp. 231–237)"
+    }
+  ],
+  "written": []
+}

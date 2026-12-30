@@ -1,0 +1,826 @@
+{
+  "id": "english-cliffs-mt-03",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Mini-Test 3: Grammar Items 21–29 (pp. 196–201)",
+  "subtitle": "50 TOEFL Section II Part B Error-Detection Questions Covering Causatives, Passive Voice, Relative Clauses, Subjunctive, Inclusives, Know/Know How, Concession & Problem Verbs (Book pp. 196–203)",
+  "examTakers": ["IBA", "BIBM", "BUET", "BPSC"],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Mini-Test 3: Grammar Items 21 through 29 (pp. 196–203; Official Answer Key pp. 252–254)",
+  "summaryPoints": [
+    "Causatives & Verb Complements (Item 21 / Q5, Q8, Q11, Q20, Q25, Q26, Q45, Q50): 'Make', 'let', and active 'have + person' take [verb in simple form] ('let... make', 'had him rewrite', 'made him rewrite'). 'Get + person', 'permit', 'allow', 'encourage', and 'able' take an infinitive ('to read', 'to enter', 'to work', 'to find').",
+    "Passive Voice, Relative Clauses & 'That' Clauses (Items 22–24 / Q16, Q18, Q22–23, Q27–28, Q31, Q33–34, Q36, Q39, Q41, Q43, Q46, Q48): Distinguish active vs. passive voice ('should have informed Janis', 'were destroyed', 'has been canceled'). Use 'who/whom' for people, 'which' (never 'that') in nonrestrictive clauses, and 'whose' for possession; verbs like 'mention' and 'state' require 'that' before a noun clause, and a sentence beginning with 'that' must have two clauses and two verbs.",
+    "Subjunctive, Inclusives & Know/Know How (Items 25–27 / Q1–4, Q6, Q10, Q12, Q14–15, Q19, Q21, Q24, Q29): Subjunctive verbs and impersonal expressions take 'that + S + [V1 simple form]' (never 'should' or '-s'). Use 'not only ... but also' (never trailing 'as well') and 'both ... and' (never 'both ... as well as'). Use 'know how + infinitive' for skills vs. 'know + noun/clause' for facts.",
+    "Concession & Problem Verbs (Items 28–29 / Q7, Q9, Q13, Q17, Q30, Q32, Q35, Q37–38, Q40, Q42, Q44, Q47, Q49): 'Despite' (never 'despite of') and 'in spite of' take noun phrases; 'although' takes a full clause. Use intransitive 'rise/rose/risen', 'lie/lay/lain', 'sit/sat/sat' when there is no direct object, and transitive 'raise/raised', 'lay/laid', 'set/set' when a complement follows."
+  ],
+  "quickFormulasOrRules": [
+    "Causatives: have + person + V1  |  make/let + Obj + V1  |  get/allow/permit/encourage + Obj + to V1",
+    "Subjunctive & Inclusives: demand/command/require/suggest/important + that + S + V1  ||  not only ... but also (no 'as well')  |  both ... and",
+    "Concession & Know: despite / in spite of + NP  vs.  although + S + V  ||  know how + to V1  vs.  know + noun / that-clause",
+    "Problem Verbs: NO complement -> rise, lie, sit (rose, lay, sat; risen, lain, sat)  ||  WITH complement -> raise, lay, set (raised, laid, set)"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-cl-mt03-01",
+      "front": "Which causative/permission verbs take a bare verb (V1) vs. an infinitive (to + V1)?",
+      "back": "Bare V1: 'let', 'make', and active 'have + person' ('let her make', 'made him rewrite', 'had him rewrite'). Infinitive (to + V1): 'get + person', 'permit', 'allow', 'encourage', 'able' ('got his sister to read', 'allowed us to enter', 'able to find').",
+      "mnemonic": "Let / Make / Have(+person) = bare V1; Get / Allow / Permit / Encourage = TO + V1.",
+      "tag": "Mini-Test 3 • Q5, Q8, Q11, Q20, Q25–26, Q45, Q50"
+    },
+    {
+      "id": "fc-cl-mt03-02",
+      "front": "How do you spot subjunctive traps in error-detection questions?",
+      "back": "Look for 'recommend/command/suggest/require/important + that + S + [verb]': the verb MUST be bare simple form (no 'should', no '-s'). Also watch for missing 'that' ('commanded that the Officers' Club be...').",
+      "mnemonic": "Subjunctive trigger + THAT + S + bare V1.",
+      "tag": "Mini-Test 3 • Q2, Q4, Q10, Q14, Q15"
+    },
+    {
+      "id": "fc-cl-mt03-03",
+      "front": "What are the two most common Inclusive conjunction errors in Mini-Test 3?",
+      "back": "1) Mixing 'both' with 'as well as' (must be 'both ... and' or omit 'both'). 2) Adding redundant 'as well' at the end of 'not only ... but also' (or writing 'but too').",
+      "mnemonic": "Both + AND (never as well as); Not only + BUT ALSO (never + as well).",
+      "tag": "Mini-Test 3 • Q1, Q6, Q19, Q24, Q29"
+    },
+    {
+      "id": "fc-cl-mt03-04",
+      "front": "When is 'know how' wrong in Mini-Test 3?",
+      "back": "'Know how' is wrong before a noun ('knew the procedures') or a 'that'-clause ('Did you know that...?'). Conversely, 'know' without 'how' is wrong before an infinitive ('know how to prepare').",
+      "mnemonic": "Know HOW + to V1; Know + noun / that-clause.",
+      "tag": "Mini-Test 3 • Q3, Q12, Q21"
+    },
+    {
+      "id": "fc-cl-mt03-05",
+      "front": "What are the three classic Clauses of Concession traps in Mini-Test 3?",
+      "back": "1) 'Despite of' (never add 'of' to 'despite'). 2) 'In spite' missing 'of'. 3) 'Although' followed by a noun phrase ('Although her severe pain', 'Although the danger...') instead of a full clause.",
+      "mnemonic": "Despite (NO 'of') + NP  |  In spite OF + NP  |  Although + S + V.",
+      "tag": "Mini-Test 3 • Q7, Q13, Q32, Q40, Q47"
+    },
+    {
+      "id": "fc-cl-mt03-06",
+      "front": "How do you solve 'lie/lay', 'rise/raise', and 'sit/set' items on TOEFL?",
+      "back": "Check for a direct-object complement right after the verb (prepositional phrases do NOT count): no complement -> 'sit', 'lie/lying', 'rise/risen'; with complement ('the flag', 'the rent', 'the plant', 'her test score') -> 'raising/raise', 'set'.",
+      "mnemonic": "Prep phrase ≠ object! No obj -> sit/lie/rise; Has obj -> set/lay/raise.",
+      "tag": "Mini-Test 3 • Q9, Q17, Q30, Q35, Q37–38, Q42, Q44, Q49"
+    },
+    {
+      "id": "fc-cl-mt03-07",
+      "front": "What relative pronoun and 'that'-clause rules are tested in Mini-Test 3?",
+      "back": "Use 'who/whom' for people (never 'which'); use 'which' (never 'that') after a comma in nonrestrictive clauses; use 'whose' (never 'of whom the') for possession. 'Mention' and 'state' require 'that' before a clause, and a sentence starting with 'That' as subject clause must have TWO verbs.",
+      "mnemonic": "Comma + which (not that); whose + noun; That-subject clause needs 2 verbs.",
+      "tag": "Mini-Test 3 • Q18, Q31, Q34, Q36, Q39, Q43, Q46, Q48"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-mt-03-q1",
+      "question": "(A) [Writers] (B) [like] William Shakespeare and Edgar Allan Poe (C) [are] not only prolific (D) [but too interesting].",
+      "options": [
+        "(A) Writers",
+        "(B) like",
+        "(C) are",
+        "(D) but too interesting"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'but also interesting'. The correlative conjunction pair is 'not only . . . but also'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q2",
+      "question": "James's counselor recommended that (A) [he should take] a foreign language (B) [in his] freshman year instead (C) [of waiting] until (D) [the following year].",
+      "options": [
+        "(A) he should take",
+        "(B) in his",
+        "(C) of waiting",
+        "(D) the following year"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'he take'. Subjunctive pattern: 'recommend + that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q3",
+      "question": "Although Mark (A) [has been cooking] for many years, he (B) [still] doesn't (C) [know] to prepare French foods (D) [in the traditional manner].",
+      "options": [
+        "(A) has been cooking",
+        "(B) still",
+        "(C) know",
+        "(D) in the traditional manner"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'know how'. Expressing skill before an infinitive requires 'know how + [verb in infinitive]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q4",
+      "question": "It is most important that (A) [he] (B) [speaks] to (C) [the] dean before (D) [leaving] for his vacation.",
+      "options": [
+        "(A) he",
+        "(B) speaks",
+        "(C) the",
+        "(D) leaving"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'speak'. Impersonal subjunctive rule: 'It is important that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q5",
+      "question": "(A) [Visitors] were not permitted (B) [entering] the park after dark (C) [because of] the lack (D) [of] security and lighting.",
+      "options": [
+        "(A) Visitors",
+        "(B) entering",
+        "(C) because of",
+        "(D) of"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'to enter'. 'Permit' takes the infinitive ('permitted to enter').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q6",
+      "question": "I need (A) [both] (B) [fine] brown sugar as well (C) [as] powdered sugar (D) [to bake] a Hawaiian cake.",
+      "options": [
+        "(A) both",
+        "(B) fine",
+        "(C) as",
+        "(D) to bake"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be omitted (∅). It is redundant and incorrect to use 'both . . . as well as' in the same sentence.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q7",
+      "question": "(A) [In spite] Nellie's fear of heights, she decided (B) [to fly] with a group of her classmates (C) [to the Bahamas] during (D) [the] spring recess.",
+      "options": [
+        "(A) In spite",
+        "(B) to fly",
+        "(C) to the Bahamas",
+        "(D) the"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'In spite of' or 'Despite'. The preposition requires 'of' when using 'in spite'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q8",
+      "question": "Let Nancy and (A) [her] (B) [to make] all the plans for the party, and you and I (C) [will provide] (D) [the refreshments] and entertainment.",
+      "options": [
+        "(A) her",
+        "(B) to make",
+        "(C) will provide",
+        "(D) the refreshments"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'make'. The causative verb 'let' takes the simple form of the verb ('let + object + [verb in simple form]').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q9",
+      "question": "After (A) [rising] the flag (B) [to commemorate] (C) [the holiday], the mayor gave (D) [a long speech].",
+      "options": [
+        "(A) rising",
+        "(B) to commemorate",
+        "(C) the holiday",
+        "(D) a long speech"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'raising'. Because there is a direct object complement ('the flag'), use the transitive verb 'raise' ('raising').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q10",
+      "question": "(A) [The] general commanded (B) [the Officers' Club] be (C) [off limits] to (D) [the new] recruits.",
+      "options": [
+        "(A) The",
+        "(B) the Officers' Club",
+        "(C) off limits",
+        "(D) the new"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'that the Officers' Club'. 'Command' triggers the subjunctive and must include 'that': 'command + that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q11",
+      "question": "Louie got his sister (A) [read] his class assignment, and then asked her (B) [to write] the report (C) [for him because] he did not have (D) [enough time].",
+      "options": [
+        "(A) read",
+        "(B) to write",
+        "(C) for him because",
+        "(D) enough time"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'to read'. Causative 'get + person' requires an infinitive ('to read').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q12",
+      "question": "Marcy said that she (A) [knew how] the procedures for doing the experiment, but when we began (B) [to work] in the laboratory, she found (C) [that] she was (D) [mistaken].",
+      "options": [
+        "(A) knew how",
+        "(B) to work",
+        "(C) that",
+        "(D) mistaken"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'knew'. Use 'know' (without 'how') before a noun phrase ('the procedures'); 'know how' is used before a verb in the infinitive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q13",
+      "question": "(A) [News] of Charles Lindbergh's famous transatlantic flight in 1927 (B) [spread] rapidly (C) [despite of] the lack of (D) [an] international communication system.",
+      "options": [
+        "(A) News",
+        "(B) spread",
+        "(C) despite of",
+        "(D) an"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'despite' or 'in spite of'. Never combine 'despite' with 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q14",
+      "question": "It (A) [was] suggested that Pedro (B) [studies] the material (C) [more thoroughly] before (D) [attempting to pass] the exam.",
+      "options": [
+        "(A) was",
+        "(B) studies",
+        "(C) more thoroughly",
+        "(D) attempting to pass"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'study'. Subjunctive pattern: 'It was suggested that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q15",
+      "question": "The piano teacher requires (A) [that] her student (B) [practices] at least (C) [forty-five minutes] every day (D) [in preparation for] next week's recital.",
+      "options": [
+        "(A) that",
+        "(B) practices",
+        "(C) forty-five minutes",
+        "(D) in preparation for"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'practice'. Subjunctive pattern: 'require + that + subject + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q16",
+      "question": "Marie's cousin is (A) [studied] law (B) [at] (C) [one of the] ivy-league universities (D) [in the East].",
+      "options": [
+        "(A) studied",
+        "(B) at",
+        "(C) one of the",
+        "(D) in the East"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'studying'. The sentence is active voice in the present progressive: 'be + [verb + ing]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q17",
+      "question": "If you (A) [set] (B) [in that position] for too long, (C) [you may get] a cramp (D) [in your leg].",
+      "options": [
+        "(A) set",
+        "(B) in that position",
+        "(C) you may get",
+        "(D) in your leg"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'sit'. There is no complement in the sentence ('in that position' is a prepositional phrase), so use the intransitive verb 'sit'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q18",
+      "question": "The president mentioned (A) [to] the cabinet members (B) [he] was going (C) [to negotiate] a new treaty (D) [with the foreign minister].",
+      "options": [
+        "(A) to",
+        "(B) he",
+        "(C) to negotiate",
+        "(D) with the foreign minister"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'that he'. After the verb 'mention', one must use 'that' to introduce the noun clause.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q19",
+      "question": "The conquerors stole not only (A) [the] gold and silver (B) [that were needed] to replenish the (C) [badly] depleted treasury but also the supplies that were vital to the colonists (D) [as well].",
+      "options": [
+        "(A) the",
+        "(B) that were needed",
+        "(C) badly",
+        "(D) as well"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be omitted (∅). It is redundant to use 'as well' after 'not only . . . but also'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q20",
+      "question": "(A) [Despite] the roadblock, the police allowed (B) [us enter] the restricted area (C) [to search] (D) [for our friends].",
+      "options": [
+        "(A) Despite",
+        "(B) us enter",
+        "(C) to search",
+        "(D) for our friends"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'us to enter'. The verb 'allow' takes an infinitive ('allow + object + to + verb').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q21",
+      "question": "Did you (A) [know how] that the actors' strike (B) [will delay] the beginning (C) [of the new] television season and (D) [cause the] cancellation of many contracts?",
+      "options": [
+        "(A) know how",
+        "(B) will delay",
+        "(C) of the new",
+        "(D) cause the"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'know'. Before a sentence ('that'-clause), use 'know', not 'know how'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q22",
+      "question": "We should (A) [have been informed] Janis (B) [about] the change in plans (C) [regarding] our (D) [weekend trip] to the mountains.",
+      "options": [
+        "(A) have been informed",
+        "(B) about",
+        "(C) regarding",
+        "(D) weekend trip"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'have informed'. The sentence is in the active voice (we are informing Janis), whereas 'should have been informed' is passive.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q23",
+      "question": "When we arrived (A) [at the] store (B) [to purchase] the dishwasher (C) [advertise] in the newspaper, we learned that all the dishwashers had (D) [been sold].",
+      "options": [
+        "(A) at the",
+        "(B) to purchase",
+        "(C) advertise",
+        "(D) been sold"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'advertised' or 'that had been advertised'. This is a reduced relative clause in the passive voice.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q24",
+      "question": "That manufacturer is not only (A) [raising] his prices (B) [but] also (C) [decreasing] the production of his product (D) [as well].",
+      "options": [
+        "(A) raising",
+        "(B) but",
+        "(C) decreasing",
+        "(D) as well"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be omitted (∅). It is redundant to use 'as well' after 'not only . . . but also'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q25",
+      "question": "The director encouraged them (A) [work] in committees (B) [to plan] (C) [a more effective] advertising campaign (D) [for the new] product.",
+      "options": [
+        "(A) work",
+        "(B) to plan",
+        "(C) a more effective",
+        "(D) for the new"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'to work'. 'Encourage' requires an infinitive ('encourage + object + to + verb').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q26",
+      "question": "Jason's professor had him (A) [to rewrite] his thesis (B) [many times] before (C) [allowing him] to present (D) [it to the committee].",
+      "options": [
+        "(A) to rewrite",
+        "(B) many times",
+        "(C) allowing him",
+        "(D) it to the committee"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'rewrite'. Active causative: 'have + person complement + [verb in simple form]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q27",
+      "question": "Mr. Harris will (A) [be divided] (B) [the] biology class (C) [into two sections] to prevent (D) [overcrowding] in his classroom.",
+      "options": [
+        "(A) be divided",
+        "(B) the",
+        "(C) into two sections",
+        "(D) overcrowding"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'divide'. The sentence is in the active voice (Mr. Harris divides the class), whereas 'will be divided' is passive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q28",
+      "question": "(A) [Hundreds of] houses and (B) [other] buildings (C) [were destroying] by the (D) [raging] tropical storm which later developed into a hurricane.",
+      "options": [
+        "(A) Hundreds of",
+        "(B) other",
+        "(C) were destroying",
+        "(D) raging"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'were destroyed'. The houses and buildings received the action ('by the raging tropical storm'), requiring passive voice.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q29",
+      "question": "Maribel (A) [has registered] for both the afternoon anthropology class (B) [as well as] (C) [the] (D) [evening sociology lecture].",
+      "options": [
+        "(A) has registered",
+        "(B) as well as",
+        "(C) the",
+        "(D) evening sociology lecture"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'and'. The correlative pair is 'both . . . and' (never 'both . . . as well as').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q30",
+      "question": "Food prices have (A) [raised] (B) [so rapidly] in the past few months (C) [that] some families have been (D) [forced to alter their eating habits].",
+      "options": [
+        "(A) raised",
+        "(B) so rapidly",
+        "(C) that",
+        "(D) forced to alter their eating habits"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'risen'. There is no complement after the verb, so use the intransitive past participle 'risen' ('rise–rose–risen').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q31",
+      "question": "The man, (A) [of whom the] red car is (B) [parked] in front (C) [of our house], (D) [is a] prominent physician in this town.",
+      "options": [
+        "(A) of whom the",
+        "(B) parked",
+        "(C) of our house",
+        "(D) is a"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'whose'. Use the possessive relative pronoun 'whose' ('whose red car').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q32",
+      "question": "(A) [Although] her severe pain, Pat decided (B) [to come] to the meeting (C) [so that] there (D) [would be] a quorum.",
+      "options": [
+        "(A) Although",
+        "(B) to come",
+        "(C) so that",
+        "(D) would be"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'In spite of' or 'Despite'. 'Although' must be followed by a sentence (subject + verb); 'in spite of / despite' is followed by a noun phrase ('her severe pain').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q33",
+      "question": "The proposal (A) [has repealed] after a (B) [thirty-minute] discussion and (C) [a number] of objections (D) [to its failure] to include our district.",
+      "options": [
+        "(A) has repealed",
+        "(B) thirty-minute",
+        "(C) a number",
+        "(D) to its failure"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'was repealed' or 'has been repealed'. 'The proposal' cannot repeal anything itself, so passive voice is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q34",
+      "question": "He is the (A) [only] candidate (B) [who] the faculty members voted (C) [not to retain] (D) [on the list] of eligible replacements for Professor Kotey.",
+      "options": [
+        "(A) only",
+        "(B) who",
+        "(C) not to retain",
+        "(D) on the list"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'whom'. Use the complement relative pronoun 'whom' ('... they voted not to retain him').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q35",
+      "question": "(A) [In spite] of the (B) [tenants' objections], the apartment manager decided (C) [to rise] the rent (D) [by forty dollars] per month.",
+      "options": [
+        "(A) In spite",
+        "(B) tenants' objections",
+        "(C) to rise",
+        "(D) by forty dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'to raise'. There is a direct object complement ('the rent'), so use the transitive verb 'raise'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q36",
+      "question": "This class, (A) [that] is a (B) [prerequisite for] microbiology, is (C) [so difficult] that I (D) [would rather drop it].",
+      "options": [
+        "(A) that",
+        "(B) prerequisite for",
+        "(C) so difficult",
+        "(D) would rather drop it"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'which'. This is a nonrestrictive relative clause (set off by commas) and must use 'which', never 'that'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q37",
+      "question": "The doctor (A) [told Mr. Anderson that], (B) [because of] his severe cramps, he should (C) [lay] in bed (D) [for a few] days.",
+      "options": [
+        "(A) told Mr. Anderson that",
+        "(B) because of",
+        "(C) lay",
+        "(D) for a few"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'lie'. There is no complement in this sentence ('in bed' is a prepositional phrase), so use the intransitive verb 'lie'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q38",
+      "question": "If you had (A) [sat] the plant (B) [in a cooler] location, (C) [the leaves] would not (D) [have burned].",
+      "options": [
+        "(A) sat",
+        "(B) in a cooler",
+        "(C) the leaves",
+        "(D) have burned"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'set'. Because there is a direct object complement ('the plant'), use the transitive verb 'set'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q39",
+      "question": "Dr. Harder, (A) [which] is the professor for this class, (B) [will be] absent (C) [this week] because (D) [of illness].",
+      "options": [
+        "(A) which",
+        "(B) will be",
+        "(C) this week",
+        "(D) of illness"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'who'. 'Which' is used with things; 'who' must be used with people ('Dr. Harder').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q40",
+      "question": "(A) [Despite of] a language barrier, (B) [humans] have managed to communicate (C) [with others] through sign language, (D) [in which] certain motions stand for letters, words, or ideas.",
+      "options": [
+        "(A) Despite of",
+        "(B) humans",
+        "(C) with others",
+        "(D) in which"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'Despite' or 'In spite of'. 'Despite' is never followed by 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q41",
+      "question": "This class (A) [has canceled] (B) [because] (C) [too few] students (D) [had registered] before registration closed.",
+      "options": [
+        "(A) has canceled",
+        "(B) because",
+        "(C) too few",
+        "(D) had registered"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'has been canceled'. Because 'this class' receives the action, passive voice is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q42",
+      "question": "After Allan (A) [had searched] (B) [for] twenty minutes, he realized that his jacket had been (C) [laying] on the table (D) [the entire time].",
+      "options": [
+        "(A) had searched",
+        "(B) for",
+        "(C) laying",
+        "(D) the entire time"
+      ],
+      "correctIndex": 2,
+      "explanation": "(C) should be 'lying'. There is no complement in this sentence, so use the intransitive participle 'lying'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q43",
+      "question": "The problems that (A) [discovered] (B) [since] the initial research (C) [had been completed] caused the committee members (D) [to table] the proposal temporarily.",
+      "options": [
+        "(A) discovered",
+        "(B) since",
+        "(C) had been completed",
+        "(D) to table"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'were discovered'. Since 'that' is kept (not reduced), the passive verb 'were discovered' is required.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q44",
+      "question": "The doctor suggested that he (A) [lay] (B) [in bed] for (C) [several] days as a precaution against (D) [further damage] to the tendons.",
+      "options": [
+        "(A) lay",
+        "(B) in bed",
+        "(C) several",
+        "(D) further damage"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'lie'. There is no complement in this sentence, and subjunctive 'suggested that he' requires the simple intransitive form 'lie'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q45",
+      "question": "Dr. Alvarez was (A) [displeased] because the student (B) [had turned in an unacceptable] report, (C) [so] he made him (D) [to rewrite] it.",
+      "options": [
+        "(A) displeased",
+        "(B) had turned in an unacceptable",
+        "(C) so",
+        "(D) to rewrite"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'rewrite'. The causative verb 'make' takes [verb in simple form] ('made him rewrite it').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q46",
+      "question": "The projector director (A) [stated] he believed (B) [it was necessary] (C) [to study] the proposals for several more months (D) [before making a decision].",
+      "options": [
+        "(A) stated",
+        "(B) it was necessary",
+        "(C) to study",
+        "(D) before making a decision"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'stated that he'. In formal written English, verbs like 'state' must be followed by 'that' ('state that...').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q47",
+      "question": "(A) [Although] the danger that he might (B) [be injured], Boris (C) [bravely entered] the burning house in order to save (D) [the youngster].",
+      "options": [
+        "(A) Although",
+        "(B) be injured",
+        "(C) bravely entered",
+        "(D) the youngster"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be 'In spite of' or 'Despite'. 'The danger (that he might be injured)' is a noun phrase with an attached relative clause, whereas 'although' must be followed by a full sentence.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q48",
+      "question": "(A) [That] these students (B) [have improved] their grades (C) [because of their] (D) [participation in] the test review class.",
+      "options": [
+        "(A) That",
+        "(B) have improved",
+        "(C) because of their",
+        "(D) participation in"
+      ],
+      "correctIndex": 0,
+      "explanation": "(A) should be omitted (∅). If a sentence begins with 'that' as a noun-clause subject, it must contain two clauses and thus two verbs; here there is only one verb ('have improved').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q49",
+      "question": "(A) [Despite Martha's attempts] (B) [to rise] her test score, she did not receive (C) [a high enough] score (D) [to be accepted] by the law school.",
+      "options": [
+        "(A) Despite Martha's attempts",
+        "(B) to rise",
+        "(C) a high enough",
+        "(D) to be accepted"
+      ],
+      "correctIndex": 1,
+      "explanation": "(B) should be 'to raise'. There is a direct object complement ('her test score'), requiring the transitive verb 'raise'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    },
+    {
+      "id": "english-cliffs-mt-03-q50",
+      "question": "(A) [That] Mr. Jones is not prepared to teach this course is not (B) [doubted]; however, at this late date (C) [it is not likely that] we will be (D) [able finding] a replacement.",
+      "options": [
+        "(A) That",
+        "(B) doubted",
+        "(C) it is not likely that",
+        "(D) able finding"
+      ],
+      "correctIndex": 3,
+      "explanation": "(D) should be 'able to find'. The adjective 'able' is followed by an infinitive ('able + to + verb').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Mini-Test 3 (pp. 196–201)"
+    }
+  ],
+  "written": []
+}

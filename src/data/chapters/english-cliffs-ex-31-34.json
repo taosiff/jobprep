@@ -1,0 +1,749 @@
+{
+  "id": "english-cliffs-ex-31-34",
+  "subject": "english",
+  "partId": "cliffs-toefl",
+  "title": "Ex 31–34: Nouns as Adjectives, Enough, Because/Because Of & So/Such (pp. 151–158)",
+  "subtitle": "Cliffs TOEFL Exercises 31–34: Singular Noun Modifiers, Enough Placement, Cause Connectors & So/Such Cause-Effect Formulas (45 Official Items)",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BUET",
+    "BPSC"
+  ],
+  "createdAt": "2026-12-30",
+  "sourceNote": "Cliffs TOEFL Preparation Guide — Grammar Review Exercises 31–34 (pp. 150–159) & Official Answer Key (pp. 246–247)",
+  "summaryPoints": [
+    "Nouns Functioning as Adjectives (Ex 31, pp. 150–151): When a noun modifies another noun ('language teachers', 'brick houses'), it is ALWAYS singular—even when modifying a plural noun. Number-noun modifiers are always hyphenated and singular ('twelve-story building', '16-ounce cans', 'five-shelf bookcase').",
+    "Position of Enough (Ex 32, pp. 152–153): 'Enough' follows adjectives and adverbs ('fast enough', 'soon enough', 'slowly enough') but precedes nouns ('enough people', 'enough French', 'enough flour').",
+    "Because vs. Because Of (Ex 33, pp. 153–155): 'Because' is a conjunction and MUST be followed by a complete clause (subject + conjugated verb). 'Because of' (like 'due to') is a preposition and is followed ONLY by a noun or noun phrase (no conjugated verb).",
+    "Cause & Effect with So / Such (Ex 34, pp. 156–159): Use 'so + adj/adv + that', 'so + many/few/much/little + noun + that', or 'so + adj + a + singular count noun + that' ('so good a time'). Use 'such + a + adj + singular count noun + that' ('such a nice day') or 'such + adj + plural/non-count noun + that' ('such wonderful memories')."
+  ],
+  "quickFormulasOrRules": [
+    "Noun Modifier: ALWAYS singular; Number-Noun: hyphenated + singular ('79-piece tool set', '16-ounce cans')",
+    "Enough: [Adjective / Adverb] + enough  |  enough + [Noun]",
+    "Cause: because + [Subject + Verb]  |  because of + [Noun Phrase (NO verb)]",
+    "Result: so + adj/adv + that  |  so + adj + a + sing. noun + that  |  such + (a) + adj + noun + that"
+  ],
+  "flashcards": [
+    {
+      "id": "fc-ex31-34-1",
+      "front": "Why is 'two 16-ounce cans of tomatoes' right even though 'cans' is plural?",
+      "back": "Nouns functioning as adjectives before another noun are ALWAYS singular, and number-noun combinations are hyphenated ('16-ounce', 'five-shelf', 'twelve-story').",
+      "mnemonic": "Noun-as-Adj = ALWAYS singular + hyphenated with numbers!",
+      "tag": "Ex 31 (pp. 150–151)"
+    },
+    {
+      "id": "fc-ex31-34-2",
+      "front": "What is the placement rule for 'enough'?",
+      "back": "'Enough' goes AFTER adjectives and adverbs ('fast enough', 'hard enough') and BEFORE nouns ('enough time', 'enough French').",
+      "mnemonic": "Adj/Adv + enough  |  enough + Noun.",
+      "tag": "Ex 32 (pp. 152–153)"
+    },
+    {
+      "id": "fc-ex31-34-3",
+      "front": "How do you decide instantly between 'because' and 'because of'?",
+      "back": "Check for a conjugated verb after the blank: Subject + Verb -> 'because'; Noun/Noun Phrase only -> 'because of' (interchangeable with 'due to').",
+      "mnemonic": "Verb present = because | Noun phrase only = because of.",
+      "tag": "Ex 33 (pp. 153–155)"
+    },
+    {
+      "id": "fc-ex31-34-4",
+      "front": "Compare '___ good a time' vs. '___ a nice day' before 'that'.",
+      "back": "'so good a time' (article 'a' AFTER the adjective -> 'so + adj + a + noun') vs. 'such a nice day' (article 'a' BEFORE the adjective -> 'such + a + adj + noun').",
+      "mnemonic": "so + adj + a + noun  vs.  such + a + adj + noun!",
+      "tag": "Ex 34 (pp. 157, 159)"
+    },
+    {
+      "id": "fc-ex31-34-5",
+      "front": "Can 'so' be used before 'adj + plural noun' like '___ wonderful memories that...'?",
+      "back": "NO! Use 'such' ('such wonderful memories that...'). 'So' can only precede a noun when paired with 'many, few, much, little' ('so few students', 'so many people').",
+      "mnemonic": "so + many/few/much/little + noun  |  such + adj + plural/non-count noun!",
+      "tag": "Ex 34 (pp. 156–159)"
+    },
+    {
+      "id": "fc-ex31-34-6",
+      "front": "Why is 'so' required in 'There were ___ few students registered that...'?",
+      "back": "'Few' is one of the four intensive quantifiers (many, few, much, little) that ALWAYS take 'so'—never 'such'—before a noun + 'that'.",
+      "mnemonic": "many / few / much / little -> ALWAYS 'so', NEVER 'such'!",
+      "tag": "Ex 34 (pp. 156, 159)"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-cliffs-ex-31-34-q1",
+      "question": "Sam's new apartment is in a building which has twelve stories.\nSam's new apartment is in a _____ building.",
+      "options": [
+        "twelve-stories",
+        "twelve-story",
+        "twelve stories",
+        "twelve story's"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: twelve-story. A noun functioning as an adjective before another noun is always singular, and number-noun modifiers are hyphenated ('twelve-story').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q2",
+      "question": "We teach languages.\nWe are _____ teachers.",
+      "options": [
+        "languages",
+        "language",
+        "language's",
+        "languages'"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: language. When a noun ('language') functions as an adjective modifying another noun ('teachers'), it must be in the singular form.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q3",
+      "question": "My parents saw a play in three acts last night.\nMy parents saw a _____ play last night.",
+      "options": [
+        "three-acts",
+        "three acts",
+        "three-act",
+        "three-acted"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: three-act. Number-noun combinations modifying a noun ('play') are hyphenated and always keep the noun singular ('three-act').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q4",
+      "question": "The manager said that the sale would last for two days.\nThe manager said that it would be a _____ sale.",
+      "options": [
+        "two-day",
+        "two-days",
+        "two days",
+        "two-days'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: two-day. As a pre-noun adjective modifying 'sale', the number-noun compound is hyphenated and singular ('two-day').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q5",
+      "question": "Hal bought a tool set containing 79 pieces.\nHal bought a _____ tool set.",
+      "options": [
+        "79-pieces",
+        "79 pieces",
+        "79-piece",
+        "79-pieced"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: 79-piece. Number-noun adjectives modifying 'tool set' must be hyphenated and singular ('79-piece').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q6",
+      "question": "Margie has a bookcase with five shelves.\nMargie has a _____ bookcase.",
+      "options": [
+        "five-shelves",
+        "five shelves",
+        "five-shelve",
+        "five-shelf"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: five-shelf. The singular form of 'shelves' is 'shelf', and the compound modifier is hyphenated ('five-shelf').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q7",
+      "question": "I need two cans of tomatoes that weigh 16 ounces each.\nI need two _____ cans of tomatoes.",
+      "options": [
+        "16-ounces",
+        "16-ounce",
+        "16 ounces",
+        "16-ounce's"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: 16-ounce. Even though 'cans' is plural ('two cans'), the noun modifier before 'cans' remains singular and hyphenated ('16-ounce').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q8",
+      "question": "I'm looking for a pressure cooker that holds six quarts.\nI'm looking for a _____ pressure cooker.",
+      "options": [
+        "six-quarts",
+        "six quarts",
+        "six-quart",
+        "six-quarted"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: six-quart. Number-noun modifiers are always hyphenated and singular ('six-quart').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q9",
+      "question": "He is a specialist at building houses made of bricks.\nHe is a specialist at building _____ houses.",
+      "options": [
+        "brick",
+        "bricks",
+        "bricky",
+        "brick's"
+      ],
+      "correctIndex": 0,
+      "explanation": "Official Answer: brick. 'Brick' functions as an adjective modifying 'houses', so it must appear in the singular ('brick houses').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q10",
+      "question": "Mrs. Jansen just bought her daughter a bicycle with ten speeds.\nMrs. Jansen just bought her daughter a _____ bicycle.",
+      "options": [
+        "ten-speeds",
+        "ten speeds",
+        "ten-speeded",
+        "ten-speed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: ten-speed. Number-noun modifiers preceding a noun ('bicycle') are hyphenated and singular ('ten-speed').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 31: Nouns Functioning as Adjectives (p. 151)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q11",
+      "question": "There were not _____ to have the meeting.",
+      "options": [
+        "people enough",
+        "enough people",
+        "enough of people",
+        "peoples enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: enough people. When modifying a noun ('people'), 'enough' precedes the noun: 'enough + noun'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q12",
+      "question": "Allen has learned _____ to study in France next year.",
+      "options": [
+        "French enough",
+        "enough French",
+        "enough of French",
+        "Frenchly enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: enough French. 'French' is a noun here (the French language), so 'enough' precedes it: 'enough French'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q13",
+      "question": "Do you have _____ to talk now?",
+      "options": [
+        "time enough",
+        "enough of time",
+        "enough time",
+        "times enough"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: enough time. 'Time' is a noun, so 'enough' comes before it ('enough time').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q14",
+      "question": "She drove _____ to win the race.",
+      "options": [
+        "enough fast",
+        "fast enough",
+        "enough fastly",
+        "fastly enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: fast enough. 'Fast' is an adverb modifying 'drove', so 'enough' must follow it: 'adverb + enough'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q15",
+      "question": "Mike will graduate from law school _____ to join his father's firm.",
+      "options": [
+        "enough soon",
+        "soon enough",
+        "soonly enough",
+        "enough sooner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: soon enough. 'Soon' is an adverb, and 'enough' follows adjectives and adverbs ('soon enough').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q16",
+      "question": "We arrived _____ to have some coffee before class began.",
+      "options": [
+        "enough early",
+        "early enough",
+        "earliest enough",
+        "enough earlier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: early enough. Because 'early' is an adverb modifying 'arrived', 'enough' follows it ('early enough').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q17",
+      "question": "It has rained _____ to flood the low-lying areas.",
+      "options": [
+        "enough hard",
+        "hardly enough",
+        "hard enough",
+        "enough hardly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: hard enough. 'Hard' is an adverb modifying 'has rained', so 'enough' follows it ('hard enough').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q18",
+      "question": "You should type _____ that you will not make an error.",
+      "options": [
+        "enough slowly",
+        "slow enough",
+        "enough slow",
+        "slowly enough"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: slowly enough. 'Slowly' is an adverb modifying 'type', so 'enough' follows it ('slowly enough').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q19",
+      "question": "He has just _____ to bake that loaf of bread.",
+      "options": [
+        "flour enough",
+        "enough flour",
+        "enough of flour",
+        "flours enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: enough flour. 'Flour' is a non-count noun, so 'enough' precedes the noun ('enough flour').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q20",
+      "question": "There are _____ for each student to have one.",
+      "options": [
+        "books enough",
+        "enough of books",
+        "enough books",
+        "book enough"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: enough books. 'Books' is a plural noun, so 'enough' precedes it ('enough books').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 32: Enough (p. 153)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q21",
+      "question": "It was difficult to deliver the letter _____ the sender had written the wrong address on the envelope.",
+      "options": [
+        "because of",
+        "because",
+        "due",
+        "despite of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because. It is followed by a full clause with subject ('the sender') and conjugated verb ('had written'), so 'because' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q22",
+      "question": "We decided to leave early _____ the party was boring.",
+      "options": [
+        "because of",
+        "because",
+        "therefore",
+        "despite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because. A complete clause ('the party was boring') follows the blank, requiring the conjunction 'because'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q23",
+      "question": "Rescue attempts were temporarily halted _____ the bad weather.",
+      "options": [
+        "because",
+        "because of",
+        "so that",
+        "although"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because of. Only a noun phrase ('the bad weather', with no verb) follows the blank, requiring 'because of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q24",
+      "question": "They visited their friends often _____ they enjoyed their company.",
+      "options": [
+        "because of",
+        "because",
+        "due to",
+        "instead of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because. A full subject + verb clause ('they enjoyed their company') follows the blank, so 'because' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q25",
+      "question": "Paul cannot go to the football game _____ his grades.",
+      "options": [
+        "because",
+        "so that",
+        "because of",
+        "although"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: because of. 'His grades' is a noun phrase without a verb, so the preposition 'because of' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q26",
+      "question": "Marcella was awarded a scholarship _____ her superior scholastic ability.",
+      "options": [
+        "because",
+        "since that",
+        "because of",
+        "so that"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: because of. 'Her superior scholastic ability' is a noun phrase (no conjugated verb), requiring 'because of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q27",
+      "question": "Nobody ventured outdoors _____ the hurricane warnings.",
+      "options": [
+        "because",
+        "because of",
+        "despite of",
+        "so that"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because of. Only a noun phrase ('the hurricane warnings') follows the blank, so 'because of' is correct.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q28",
+      "question": "We plan to spend our vacation in the mountains _____ the air is purer there.",
+      "options": [
+        "because of",
+        "due to",
+        "because",
+        "regardless of"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: because. A full clause ('the air is purer there') follows, requiring the conjunction 'because'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q29",
+      "question": "We have to drive around the bay _____ the bridge was destroyed in the storm.",
+      "options": [
+        "because of",
+        "due to",
+        "despite",
+        "because"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: because. The blank introduces a full clause with subject ('the bridge') and verb ('was destroyed'), so 'because' is required.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q30",
+      "question": "The chickens have died _____ the intense heat.",
+      "options": [
+        "because",
+        "because of",
+        "so that",
+        "even though"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: because of. 'The intense heat' is a noun phrase with no verb, requiring 'because of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 33: Because/Because Of (p. 155)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q31",
+      "question": "The sun shone _____ brightly that Maria had to put on her sunglasses.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: so. Formula: 'so + adverb + that' ('so brightly that'). Never use 'such' or 'very/too' in this 'that' result construction.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q32",
+      "question": "Dean was _____ a powerful swimmer that he always won the races.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: such. Formula: 'such + a + adjective + singular count noun + that' ('such a powerful swimmer that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q33",
+      "question": "There were _____ few students registered that the class was cancelled.",
+      "options": [
+        "such",
+        "very",
+        "so",
+        "too"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: so. Intensive modifier formula: 'so + many/few + plural count noun + that' ('so few students ... that').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q34",
+      "question": "We had _____ wonderful memories of that place that we decided to return.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: such. Formula: 'such + adjective + plural count noun + that' ('such wonderful memories ... that'). It is NOT possible to use 'so' here.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q35",
+      "question": "We had _____ good a time at the party that we hated to leave.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: so. Notice the article 'a' comes AFTER the adjective ('good a time'): 'so + adjective + a + singular count noun + that'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q36",
+      "question": "The benefit was _____ great a success that the promoters decided to repeat it.",
+      "options": [
+        "such",
+        "very",
+        "too",
+        "so"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: so. Because 'a' follows the adjective ('great a success'), the formula is 'so + adjective + a + singular count noun + that'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q37",
+      "question": "It was _____ a nice day that we decided to go to the beach.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: such. Because 'a' precedes the adjective ('a nice day'), the formula is 'such + a + adjective + singular count noun + that'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q38",
+      "question": "Jane looked _____ sick that the nurse told her to go home.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: so. Formula: 'so + adjective + that' ('so sick that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q39",
+      "question": "Those were _____ difficult assignments that we spent two weeks finishing them.",
+      "options": [
+        "so",
+        "very",
+        "such",
+        "too"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: such. Formula: 'such + adjective + plural count noun + that' ('such difficult assignments that'). 'So' cannot precede adjective + plural noun directly.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q40",
+      "question": "Ray called at _____ an early hour that we weren't awake yet.",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: such. 'An' precedes the adjective ('an early hour'), matching 'such + a/an + adjective + singular count noun + that'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q41",
+      "question": "The book looked _____ interesting that he decided to read it.",
+      "options": [
+        "such",
+        "very",
+        "too",
+        "so"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: so. Formula: 'so + adjective + that' ('so interesting that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q42",
+      "question": "He worked _____ carefully that it took him a long time to complete the project.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: so. Formula: 'so + adverb + that' ('so carefully that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q43",
+      "question": "We stayed in the sun for _____ a long time that we became sunburned.",
+      "options": [
+        "so",
+        "very",
+        "too",
+        "such"
+      ],
+      "correctIndex": 3,
+      "explanation": "Official Answer: such. 'A' precedes the adjective ('a long time'), fitting 'such + a + adjective + singular count noun + that'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q44",
+      "question": "There were _____ many people on the bus that we decided to walk.",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Official Answer: so. Intensive modifier formula: 'so + many + plural count noun + that' ('so many people ... that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    },
+    {
+      "id": "english-cliffs-ex-31-34-q45",
+      "question": "The program was _____ entertaining that nobody wanted to miss it.",
+      "options": [
+        "such",
+        "very",
+        "so",
+        "too"
+      ],
+      "correctIndex": 2,
+      "explanation": "Official Answer: so. Formula: 'so + adjective + that' ('so entertaining that').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Exercise 34: So/Such (p. 159)"
+    }
+  ],
+  "written": []
+}
