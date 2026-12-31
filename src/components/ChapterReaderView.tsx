@@ -11,6 +11,8 @@ import {
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { StudyChapter } from '../types';
 import { BanglaLessonReader } from './BanglaLessonReader';
+import { MathAnalysisPanel } from './MathAnalysisPanel';
+import { SimpleMarkdown } from './SimpleMarkdown';
 import { VisualPhraseDeck } from './VisualPhraseDeck';
 
 interface ChapterReaderViewProps {
@@ -74,6 +76,30 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
         onMarkStudiedToday={onMarkStudiedToday}
         onBack={onBack}
       />
+    );
+  }
+
+  if (chapter.id === 'math-bcs-vs-iba-master-guide') {
+    return (
+      <div className="mx-auto max-w-5xl space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <button
+            onClick={onBack}
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            Back to {subjMeta.label}
+          </button>
+          <button
+            onClick={() => onMarkStudiedToday(chapter.id)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+          >
+            <CheckCircle2 className="h-3.5 w-3.5 text-teal-600" />
+            Log Studied Today
+          </button>
+        </div>
+        <MathAnalysisPanel guideChapter={chapter} />
+      </div>
     );
   }
 
@@ -145,6 +171,15 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
             alt={chapter.title}
             className="max-h-96 rounded-xl border border-slate-200 object-contain bg-slate-50"
           />
+        </div>
+      )}
+
+      {chapter.notesMarkdown && chapter.notesMarkdown.trim().length > 0 && (
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+            Study Notes &amp; Analysis
+          </h2>
+          <SimpleMarkdown content={chapter.notesMarkdown} />
         </div>
       )}
 

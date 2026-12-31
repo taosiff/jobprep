@@ -816,12 +816,12 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       id: 'math-bcs-vs-iba-guide',
       label: 'BCS vs. IBA Math Guide',
       banglaLabel: 'পার্থক্য বিশ্লেষণ ও প্রস্তুতির রোডম্যাপ',
-      description: 'Real weightage analysis of 561 BCS (10th–50th) vs 154 IBA Recent Qs, 8-week dual study roadmap, 15 formula cards & 20 mixed diagnostic MCQs',
+      description: 'Real weightage analysis of 561 BCS (10th–50th) vs 154 IBA Recent Qs, core differences, interactive 8-week dual roadmap & 15 formula shortcuts',
       chapters: [
         {
           id: 'math-bcs-vs-iba-master-guide',
           title: 'BCS vs. IBA Math — Complete Analysis & 8-Week Dual Study Guide',
-          topics: ['Topic Weightage', 'BCS vs IBA Differences', '8-Week Roadmap', 'Formula Shortcuts', 'Diagnostic Quiz'],
+          topics: ['Topic Weightage', 'BCS vs IBA Differences', '8-Week Roadmap', 'Formula Shortcuts'],
           resources: [BCS_MATH_PDF, IBA_MATH_PDF],
         },
       ],

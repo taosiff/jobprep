@@ -52,8 +52,9 @@ for (const file of files) {
   }
   const hasMcqs = Array.isArray(data.mcqs) && data.mcqs.length > 0;
   const hasWritten = Array.isArray(data.written) && data.written.length > 0;
-  if (!hasMcqs && !hasWritten) {
-    fail(`${file}: Each chapter must contain at least 1 MCQ or 1 Written question`);
+  const hasGuide = typeof data.notesMarkdown === 'string' && data.notesMarkdown.trim().length > 100;
+  if (!hasMcqs && !hasWritten && !hasGuide) {
+    fail(`${file}: Each chapter must contain at least 1 MCQ, 1 Written question, or study guide notes`);
   }
 
   if (Array.isArray(data.mcqs)) {

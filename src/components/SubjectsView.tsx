@@ -33,6 +33,7 @@ import {
 } from '../utils/revisionEngine';
 import { classifyProgress } from './TrackerView';
 import { CseAnalysisPanel } from './CseAnalysisPanel';
+import { MathAnalysisPanel } from './MathAnalysisPanel';
 
 export type HubId = 'petrobangla-prev' | 'buet-nondept-prev';
 
@@ -399,7 +400,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <CompletionLegend />
         <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
           {(
@@ -1130,6 +1131,15 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
         </div>
       </div>
 
+      {activePart.id === 'math-bcs-vs-iba-guide' ? (
+        <MathAnalysisPanel
+          guideChapter={partBuiltChapters[0]}
+          allChapters={statuses.map((s) => s.chapter)}
+          onStartChapterMcq={onStartChapterMcq}
+          onOpenChapterReader={onOpenChapterReader}
+        />
+      ) : (
+        <>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <CompletionLegend />
         <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
@@ -1657,6 +1667,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           );
         })}
       </div>
+      )}
+        </>
       )}
     </div>
   );
