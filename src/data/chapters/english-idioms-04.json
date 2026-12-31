@@ -1,0 +1,870 @@
+{
+  "id": "english-idioms-04",
+  "subject": "english",
+  "partId": "english-idioms",
+  "heroImageUrl": "visuals/idioms-money-animals.jpg",
+  "title": "Set 04: Phrases Based on Obscure Facts (Cont.) & Phrases Based on Stories and Events (pp. 31–40)",
+  "subtitle": "Visual Idioms & Phrases — 30 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 31–40)",
+  "summaryPoints": [
+    "Pages 31–36 finish Lesson 3 (Phrases Based on Obscure Facts) with 16 everyday idioms drawn from Mafia lore, horse teeth, Roman conquests, church pipe organs, secret invisible ink, accounting reports, and Masonic questioning.",
+    "Pages 36–40 cover Lesson 4 (Phrases Based on Stories and Events) with 14 vivid idioms rooted in Coleridge's Ancient Mariner, Don Quixote, Yiddish folktales, the Beatles, Darwin's evolution debate, Abraham Lincoln's assassination, and Shakespeare's Othello.",
+    "Notice the two calendar/color idioms on pages 32–33: 'once in a blue moon' means very rarely, while a 'red letter day' means a happy holiday or special day worth celebrating.",
+    "Notice how many Lesson 4 idioms come from famous people or fictional characters: 'Fifth Beatle' (Pete Best), 'Name will be Mudd' (Dr. Samuel Mudd), 'Battling windmills' (Don Quixote), and 'Smart Alec' (Dr. Smart-Allick)."
+  ],
+  "quickFormulasOrRules": [
+    "Color Clue Rule: 'Paint the town red' = go out and celebrate wildly; 'Red letter day' = a special celebratory day marked in red on calendars; 'Once in a blue moon' = happens almost never.",
+    "Body & Age Rule: 'Long in the tooth' = getting old (receding horse gums make teeth look longer); 'Wet behind the ears' = young and inexperienced (newborns dry behind the ears last).",
+    "Story-Link Rule: For Lesson 4 idioms, recall the 1-line story first — Don Quixote fighting fake windmill dragons ('battling windmills'), or the sailor forced to wear a dead seabird ('albatross around your neck') — and the exact meaning pops right back."
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-04-fc-01",
+      "front": "Kiss of death",
+      "back": "Something that guarantees future failure or ruin (ব্যর্থতা বা পতনের পূর্বাভাস বা কারণ).",
+      "mnemonic": "A Mafia boss's kiss on the cheek meant the receiver's time was up.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-fc-02",
+      "front": "Pull out all the stops",
+      "back": "Make every possible effort and use every advantage (সর্বাত্মক চেষ্টা করা বা সব শক্তি কাজে লাগানো).",
+      "mnemonic": "Pulling out every airflow knob ('stop') on a church organ so all pipes blast at full power.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-fc-03",
+      "front": "Read between the lines",
+      "back": "Understand the hidden or implied meaning, not just the literal words (অন্তর্নিহিত বা অপ্রকাশিত অর্থ বুঝে নেওয়া).",
+      "mnemonic": "Old secret messages written in lemon-juice invisible ink in the blank spaces between regular lines.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-fc-04",
+      "front": "Wet behind the ears",
+      "back": "Naive, young, and inexperienced (অনভিজ্ঞ ও কাঁচা বয়সের হওয়া).",
+      "mnemonic": "A newborn baby dries everywhere first except the tiny crease right behind its ears.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-fc-05",
+      "front": "Albatross around your neck",
+      "back": "A heavy burden of guilt, shame, or stigma from a past mistake (অতীতের ভুলের গ্লানি বা বোঝা বয়ে বেড়ানো).",
+      "mnemonic": "In Coleridge's poem, a sailor who killed a lucky albatross had to wear the dead bird around his neck.",
+      "tag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-fc-06",
+      "front": "Battling windmills",
+      "back": "Fighting pointless battles or imaginary enemies with full seriousness (কাল্পনিক শত্রুর বিরুদ্ধে বা বৃথা লড়াই করা).",
+      "mnemonic": "Don Quixote charging bravely at spinning farm windmills because he imagined they were giant dragons.",
+      "tag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-fc-07",
+      "front": "Pie in the sky",
+      "back": "An unrealistic dream or fantasy that will never happen (আকাশকুসুম কল্পনা বা অবাস্তব স্বপ্ন).",
+      "mnemonic": "A sarcastic union song promising poor workers 'pie in the sky' only after they die.",
+      "tag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-fc-08",
+      "front": "Wearing your heart on your sleeve",
+      "back": "Showing all your feelings and emotions openly (মনের আবেগ ও অনুভূতি প্রকাশ্যে দেখানো).",
+      "mnemonic": "Pinning a bright red heart onto your shirt sleeve where everyone walking by can see it.",
+      "tag": "Phrases Based on Stories and Events"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-04-vc-01",
+      "term": "Kiss of death",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Something that leads directly to future failure or ruin",
+      "banglaMeaning": "ব্যর্থতার পূর্বাভাস বা ধ্বংসের কারণ হওয়া",
+      "simpleExplanation": "An action, event, or decision that seems small or friendly at first, yet guarantees something will fail soon after. Origin: Popularized by Mafia stories where a boss kissing someone's cheek marked them for death—echoing the ancient Roman story of Judas identifying Jesus with a kiss.",
+      "example": "Even a hint by the central bank that interest rates may rise is like a kiss of death to the stock market.",
+      "memoryPicture": "A scary movie boss smiling and tapping a red 'X' stamp right after a cheek kiss, sealing a doomed plan.",
+      "visualSceneIcon": "💋"
+    },
+    {
+      "id": "english-idioms-04-vc-02",
+      "term": "Long in the tooth",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Getting old or past one's prime",
+      "banglaMeaning": "বয়স বেড়ে যাওয়া বা পুরোনো হয়ে পড়া",
+      "simpleExplanation": "A polite, playful way to say a person, car, or idea is getting quite old. Origin: Just like 'Don't look a gift horse in the mouth,' buyers checked a horse's age by its teeth—as horses grow older, their gums pull back, making their teeth look much longer.",
+      "example": "Daddy needs a new car; the old one is getting a bit long in the tooth.",
+      "memoryPicture": "An old cartoon horse grinning wide with extra-tall teeth beside a worn-out vintage car.",
+      "visualSceneIcon": "🐴"
+    },
+    {
+      "id": "english-idioms-04-vc-03",
+      "term": "Paint the town red",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Go out and party or celebrate wildly",
+      "banglaMeaning": "আনন্দে মেতে ওঠা বা হইহুল্লোড় করে উৎসব করা",
+      "simpleExplanation": "Going out to restaurants, parties, or streets to celebrate with huge energy and excitement. Origin: Comes from ancient Roman soldiers who fiercely washed the walls of newly conquered cities in red and celebrated wildly—later softened to mean a lively night of celebration.",
+      "example": "At the end of final exams, college students traditionally go out to paint the town red.",
+      "memoryPicture": "Friends cheering with bright red paintbrushes and confetti under glowing city streetlights after finals.",
+      "visualSceneIcon": "🎉"
+    },
+    {
+      "id": "english-idioms-04-vc-04",
+      "term": "Pardon my French",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Excuse my rude or strong language",
+      "banglaMeaning": "আমার রূঢ় বা অভদ্র ভাষা ক্ষমা করবেন",
+      "simpleExplanation": "A quick joke people say right before or after using a swear word or blunt remark, pretending the rude word is just a foreign language. Origin: English speakers long ago jokingly called rough slang 'French' to soften an awkward apology.",
+      "example": "Pardon my French, but if the neighbours don't like the purple colour I painted the house, they can mind their own business!",
+      "memoryPicture": "Someone clapping a hand over their mouth and holding up a tiny French dictionary after blurting out a blunt remark.",
+      "visualSceneIcon": "🙊"
+    },
+    {
+      "id": "english-idioms-04-vc-05",
+      "term": "Once in a blue moon",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Happening very rarely, almost never",
+      "banglaMeaning": "খুবই কদাচিৎ বা কালেভদ্রে ঘটা",
+      "simpleExplanation": "Something that occurs only on super rare occasions. Origin: Having two full moons in the same calendar month is very rare—the Maine Farmers' Almanac used to print the first full moon in red ink and the rare second one in blue ink, calling it a 'blue moon.'",
+      "example": "The post office regularly delays my parcels, but bills fail to arrive only once in a blue moon.",
+      "memoryPicture": "A glowing bright-blue full moon shining alone in a dark starry sky above a rare calendar date.",
+      "visualSceneIcon": "🌕"
+    },
+    {
+      "id": "english-idioms-04-vc-06",
+      "term": "Pull out all the stops",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Make every possible effort and use all available help",
+      "banglaMeaning": "সর্বাত্মক চেষ্টা করা বা সব উপায় কাজে লাগানো",
+      "simpleExplanation": "Giving 100% effort with nothing held back so you succeed. Origin: Church pipe organs have sliding knobs called 'stops' that block or open air to the pipes—pulling out all the stops lets every pipe blast at maximum volume.",
+      "example": "You have been out of work for over a year; it is time to pull out all the stops and start applying everywhere.",
+      "memoryPicture": "An organist yanking every wooden knob open at once as thunderous music shakes the whole hall.",
+      "visualSceneIcon": "🎹"
+    },
+    {
+      "id": "english-idioms-04-vc-07",
+      "term": "Raining cats and dogs",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Raining very heavily; a torrential downpour",
+      "banglaMeaning": "মুষলধারে বৃষ্টি হওয়া",
+      "simpleExplanation": "A heavy, nonstop rainstorm where water pours down hard from the sky. Origin: While no single origin is proven, old European stories linked stormy rain to animals tumbling from thatched roofs or flooded streets during severe downpours.",
+      "example": "We decided to cancel our weekend trip because it was raining cats and dogs that day.",
+      "memoryPicture": "Tiny cartoon umbrellas popping open while comical little cats and dogs parachute down in a heavy monsoon.",
+      "visualSceneIcon": "🌧️"
+    },
+    {
+      "id": "english-idioms-04-vc-08",
+      "term": "Read between the lines",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Understand the hidden meaning that is not directly spoken",
+      "banglaMeaning": "কথার আড়ালের আসল বা অপ্রকাশিত অর্থ বোঝা",
+      "simpleExplanation": "Paying attention to what someone truly implies rather than only their surface words. Origin: Spies used invisible ink (like lemon juice) to write secret notes in the blank spaces between normal ink lines; heating the paper revealed the hidden message between the lines.",
+      "example": "If your friend says 'I am a bit busy all year,' you need to read between the lines—they are not coming.",
+      "memoryPicture": "Holding a candle under a regular letter so glowing secret words appear right between the written lines.",
+      "visualSceneIcon": "🔍"
+    },
+    {
+      "id": "english-idioms-04-vc-09",
+      "term": "Red letter day",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A very happy, memorable day or holiday worth celebrating",
+      "banglaMeaning": "স্মরণীয় ও আনন্দের দিন বা উৎসবের দিন",
+      "simpleExplanation": "A special day of joy, celebration, or big success that you never forget. Origin: Traditional wall calendars printed regular working days in black ink and marked holidays and festival days in bright red ink.",
+      "example": "The day world hunger is finally solved will be a red letter day for all humanity.",
+      "memoryPicture": "A giant calendar page where one date is circled in glowing red ink with fireworks popping out of it.",
+      "visualSceneIcon": "📅"
+    },
+    {
+      "id": "english-idioms-04-vc-10",
+      "term": "Sell yourself short",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Underestimate your own talent or lack confidence in yourself",
+      "banglaMeaning": "নিজের যোগ্যতাকে ছোট করে দেখা বা আত্মবিশ্বাসের অভাব থাকা",
+      "simpleExplanation": "Believing you are less capable than you really are, or accepting less credit than you deserve. Origin: Comes from 'short selling' on the stock market—selling shares you expect will fall in price; so selling yourself short means betting on your own decline.",
+      "example": "Don't sell yourself short—you are actually a very talented speaker.",
+      "memoryPicture": "A bright student putting a tiny discount price tag on their own trophy.",
+      "visualSceneIcon": "🏷️"
+    },
+    {
+      "id": "english-idioms-04-vc-11",
+      "term": "Sucking hind tit",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Getting the smallest, worst, or unfair share",
+      "banglaMeaning": "ন্যায্য অংশ থেকে বঞ্চিত হওয়া বা সবার শেষে কম পাওয়া",
+      "simpleExplanation": "Being stuck at the back of the line and receiving less than everyone else. Origin: On farms, mother dogs or pigs have rows of teats; the backmost ('hind') pair gives the least milk, so the weakest pup stuck at the rear never gets a fair share.",
+      "example": "For years after Windows 95 launched, smaller computer makers felt they were sucking hind tit in the market.",
+      "memoryPicture": "A tiny puppy stuck at the very back of the feeding line while bigger pups get the big bowls up front.",
+      "visualSceneIcon": "🐕"
+    },
+    {
+      "id": "english-idioms-04-vc-12",
+      "term": "The bottom line",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "The final result, main point, or net outcome",
+      "banglaMeaning": "মূল কথা, চূড়ান্ত ফলাফল বা সারমর্ম",
+      "simpleExplanation": "Skipping all the extra talk to focus on what truly matters in the end. Origin: Accounting reports (like Income Statements) list many positive and negative numbers column by column, and the very bottom line shows the final net profit or loss.",
+      "example": "I don't need a long speech about office perks—just give me the bottom line: how much does the job pay?",
+      "memoryPicture": "A long financial sheet with a thick glowing yellow highlight drawn strictly across the very last line at the bottom.",
+      "visualSceneIcon": "📊"
+    },
+    {
+      "id": "english-idioms-04-vc-13",
+      "term": "The cold shoulder",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "An unfriendly, rude, or unwelcoming reception",
+      "banglaMeaning": "উদাসীন বা শীতল আচরণ করা, পাত্তা না দেওয়া",
+      "simpleExplanation": "Deliberately ignoring someone or treating them coldly so they feel unwelcome. Origin: Beef shoulder is a tough, less tasty cut of meat—historically, serving a guest cold beef shoulder was a blunt hint that they were not welcome in your house.",
+      "example": "I asked my old acquaintance to lend me some money, but I was met with the cold shoulder.",
+      "memoryPicture": "Someone turning their icy, snow-covered shoulder away from a guest holding a plate of cold leftovers.",
+      "visualSceneIcon": "🥶"
+    },
+    {
+      "id": "english-idioms-04-vc-14",
+      "term": "The third degree",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Long, intense, and sharp questioning",
+      "banglaMeaning": "কঠোর ও দীর্ঘ জেরা বা প্রশ্নবাণে জর্জরিত করা",
+      "simpleExplanation": "Questioning someone relentlessly like a detective interrogating a suspect under bright lights. Origin: Comes from the Masonic Lodge's three ranks—to reach the highest 'Third Degree' (Master Mason), candidates faced an intense, frightening, and exhausting questioning ordeal.",
+      "example": "Whenever I return home late at night, my parents give me the third degree about where I was.",
+      "memoryPicture": "A single bright desk lamp shining on a nervous person while three serious judges fire non-stop questions.",
+      "visualSceneIcon": "🔦"
+    },
+    {
+      "id": "english-idioms-04-vc-15",
+      "term": "Wet behind the ears",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Naive, young, and lacking real-world experience",
+      "banglaMeaning": "অনভিজ্ঞ, কাঁচা বা সহজ-সরল হওয়া",
+      "simpleExplanation": "Being brand new at something and easy to fool because you haven't learned the ropes yet. Origin: Newborn babies (and young animals) are covered in birth fluid; protected creases like the spot behind the ears take the longest to dry, so still being wet there meant newly born.",
+      "example": "Typically, first-time car buyers are wet behind the ears when negotiating with experienced salespeople.",
+      "memoryPicture": "A tiny newborn chick or baby still having glistening water drops tucked right behind its ears.",
+      "visualSceneIcon": "🐣"
+    },
+    {
+      "id": "english-idioms-04-vc-16",
+      "term": "Widow's peak",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A natural V-shaped point in the hairline on the forehead",
+      "banglaMeaning": "কপালের মাঝখানে ইংরেজি 'V' আকৃতির চুলের রেখা",
+      "simpleExplanation": "A distinct downward V-point formed by hair growing in the middle of the forehead. Origin: When a person lay flat in an open coffin, their hair fell backward and clearly revealed the V-shaped peak—and folklore linked the shape to the pointed black hoods worn by widows.",
+      "example": "When I was young my hairline formed a sharp widow's peak, though now my forehead is much wider.",
+      "memoryPicture": "A neat V-shaped triangle of hair pointing right toward the bridge of a person's nose like an arrow.",
+      "visualSceneIcon": "💇"
+    },
+    {
+      "id": "english-idioms-04-vc-17",
+      "term": "Albatross around your neck",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "A heavy burden of shame or guilt from a past wrong deed",
+      "banglaMeaning": "অতীতের ভুল বা পাপের গ্লানিময় বোঝা বয়ে বেড়ানো",
+      "simpleExplanation": "A painful mistake or stigma that keeps haunting you everywhere you go. Origin: From Samuel Taylor Coleridge's poem 'The Rime of the Ancient Mariner'—when a sailor shot a lucky albatross and the ship got stuck without wind ('becalmed'), his crew hung the dead seabird around his neck as punishment.",
+      "example": "You have a choice: put that job firing behind you or wear it like an albatross around your neck.",
+      "memoryPicture": "A weary sailor standing on a still ship with a giant white seabird hanging heavy from a rope around his neck.",
+      "visualSceneIcon": "🕊️"
+    },
+    {
+      "id": "english-idioms-04-vc-18",
+      "term": "Battling windmills",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Fighting pointless battles or imaginary enemies seriously",
+      "banglaMeaning": "অর্থহীন লড়াই বা কাল্পনিক শত্রুর বিরুদ্ধে যুদ্ধ করা",
+      "simpleExplanation": "Wasting all your energy trying to defeat a problem that isn't real or cannot be changed (also called 'tilting at windmills'). Origin: In Cervantes' famous novel 'Don Quixote,' the daydreaming knight mistakes giant spinning windmills for evil dragons and charges at them with his lance.",
+      "example": "She wastes her efforts battling windmills, trying every day to make her stubborn brother tidy his messy desk.",
+      "memoryPicture": "A funny knight in rusty armor riding a skinny horse and poking a wooden spear at a spinning farm windmill.",
+      "visualSceneIcon": "🌬️"
+    },
+    {
+      "id": "english-idioms-04-vc-19",
+      "term": "Between a rock and a hard place",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Trapped with two bad choices and no good alternative",
+      "banglaMeaning": "দুই দিকের বিপদের মাঝে পড়া বা উভয় সংকটে পড়া",
+      "simpleExplanation": "Being stuck in a tough spot where every option available hurts you. Picture being squeezed tightly between a giant boulder on one side and a solid stone cliff on the other—there is no easy way out.",
+      "example": "He is caught between a rock and a hard place: either pay a huge fine or lose his driving license.",
+      "memoryPicture": "A hiker squeezed flat between a huge rolling boulder on the left and a rigid brick wall on the right.",
+      "visualSceneIcon": "🪨"
+    },
+    {
+      "id": "english-idioms-04-vc-20",
+      "term": "Bread is buttered",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Knowing who or what supports your success and acting accordingly",
+      "banglaMeaning": "নিজের স্বার্থ বা সুবিধা কোথায় তা ভালোভাবে বোঝা",
+      "simpleExplanation": "From 'knowing which side your bread is buttered on'—meaning you stay loyal and polite to the person or place that gives you money and comfort. Origin: Linked to a humorous Yiddish folktale about the Wise Men of Chelm, who argued for a week over why a dropped slice of bread landed butter-side up!",
+      "example": "Whenever her boss asks for extra help, she agrees happily because she knows which side her bread is buttered on.",
+      "memoryPicture": "A golden slice of toast glowing with rich yellow butter on top while someone carefully holds the good side up.",
+      "visualSceneIcon": "🍞"
+    },
+    {
+      "id": "english-idioms-04-vc-21",
+      "term": "Draw the line",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Set a clear limit that must not be crossed",
+      "banglaMeaning": "সুস্পষ্ট সীমা নির্ধারণ করা বা এর বেশি ছাড় না দেওয়া",
+      "simpleExplanation": "Deciding the exact boundary of what you will tolerate—and refusing to let anyone go past it without consequences. Origin: Comes from ancient references (including the Psalms and old duels) to 'drawing a line in the sand' to warn enemies: 'Proceed no further.'",
+      "example": "I don't mind lending small change, but I draw the line at giving away my monthly rent money.",
+      "memoryPicture": "Someone dragging a thick stick across beach sand to draw a glowing border line with a 'STOP HERE' sign.",
+      "visualSceneIcon": "➖"
+    },
+    {
+      "id": "english-idioms-04-vc-22",
+      "term": "Fifth Beatle",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Someone who missed out on a huge chance at success or fame",
+      "banglaMeaning": "সুবর্ণ সুযোগ হারানো ব্যক্তি বা সফল দলের পাদপ্রদীপের আড়ালে থাকা সদস্য",
+      "simpleExplanation": "Someone closely tied to a huge success story who ended up left out right before the big breakthrough. Origin: First joked about Beatles manager Brian Epstein, and famously fits Pete Best—the original drummer dropped for Ringo Starr right before the Beatles conquered the world.",
+      "example": "He had a chance to buy Microsoft shares for 50 cents in 1980 and said no; he has felt like the fifth Beatle ever since.",
+      "memoryPicture": "Four smiling rockstars stepping onto a bright stadium stage while a fifth friend watches through the locked backstage door.",
+      "visualSceneIcon": "🎸"
+    },
+    {
+      "id": "english-idioms-04-vc-23",
+      "term": "I'll be a monkey's uncle",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "An exclamation of total disbelief, skepticism, or surprise",
+      "banglaMeaning": "চরম বিস্ময় বা অবিশ্বাস প্রকাশ করা (তাই নাকি!)",
+      "simpleExplanation": "A playful way to say 'I can't believe that's true!' or 'Well, I am completely shocked!' Origin: When Charles Darwin published 'The Descent of Man,' critics mocked his claim that humans and apes shared an ancestor by scoffing, 'If that's true, I'll be a monkey's uncle!'",
+      "example": "If our slow team actually finishes the entire project by Friday, I'll be a monkey's uncle!",
+      "memoryPicture": "A shocked person dropping their glasses while a cute little monkey in a tie waves and calls them 'Uncle!'",
+      "visualSceneIcon": "🐒"
+    },
+    {
+      "id": "english-idioms-04-vc-24",
+      "term": "Katy bar the door",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Lock up fast and brace yourself because trouble is coming",
+      "banglaMeaning": "বিপদ আসছে দেখে দ্রুত দরজা বন্ধ করা বা সতর্ক হওয়া",
+      "simpleExplanation": "A warning to hurry and shut everything tight before something unwanted bursts in or gets out. Origin: From D. G. Rossetti's 1881 poem 'The King's Tragedy,' where brave Catherine Douglas thrust her own arm across a doorway to bar out assassins attacking Scotland's King James I.",
+      "example": "When the strict tax inspector comes down the street, it's Katy bar the door!",
+      "memoryPicture": "Someone slamming heavy wooden bolts across a front door while storm clouds gather right outside the window.",
+      "visualSceneIcon": "🚪"
+    },
+    {
+      "id": "english-idioms-04-vc-25",
+      "term": "Name will be Mudd",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Your reputation will be ruined and disgraced",
+      "banglaMeaning": "সুনাম নষ্ট হওয়া বা কলঙ্কিত হওয়া",
+      "simpleExplanation": "Also heard as 'your name is mud,' meaning everyone will lose respect for you after a scandal. Origin: Popularly tied to Dr. Samuel Mudd, the doctor who set the broken leg of John Wilkes Booth after Booth shot President Abraham Lincoln—even though Mudd claimed he didn't know, he was sent to prison.",
+      "example": "If word gets out that you cheated on the final exam, your name will be Mudd across the whole campus.",
+      "memoryPicture": "A shiny brass nameplate getting splashed completely brown with thick sticky mud.",
+      "visualSceneIcon": "🪧"
+    },
+    {
+      "id": "english-idioms-04-vc-26",
+      "term": "Pie in the sky",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "An impossible dream or empty fantasy",
+      "banglaMeaning": "আকাশকুসুম কল্পনা বা অবাস্তব স্বপ্ন",
+      "simpleExplanation": "A hopeful promise or daydream that sounds sweet but has zero chance of actually happening. Origin: From a 1911 union parody of a hymn: 'Work and pray, live on hay, You'll get pie in the sky when you die'—mocking hollow promises of future rewards.",
+      "example": "He plans to become a billionaire next year without working a day, but everyone says it's pie in the sky.",
+      "memoryPicture": "A giant hot cherry pie floating high up among fluffy white clouds far out of anyone's reach.",
+      "visualSceneIcon": "🥧"
+    },
+    {
+      "id": "english-idioms-04-vc-27",
+      "term": "Salad days",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Carefree, inexperienced youth or a golden time of early promise",
+      "banglaMeaning": "যৌবনের সোনালি ও অনভিজ্ঞ দিনগুলো",
+      "simpleExplanation": "Your fresh, energetic, early days when everything felt exciting and full of promise, even if you were still naive. Origin: Coined by Shakespeare in 'Antony and Cleopatra' ('My salad days, when I was green in judgment'), comparing green youth to fresh green salad leaves.",
+      "example": "The carefree salad days for the tiny startup ended once big competitors entered the market.",
+      "memoryPicture": "A bright bowl of crisp green spring leaves glowing under warm morning sunlight.",
+      "visualSceneIcon": "🥗"
+    },
+    {
+      "id": "english-idioms-04-vc-28",
+      "term": "Skeletons in the closet",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Embarrassing or shameful secrets hidden from the past",
+      "banglaMeaning": "অতীতের লজ্জাজনক বা গোপন কেলেঙ্কারি লুকিয়ে রাখা",
+      "simpleExplanation": "Dark or embarrassing facts from your past that you keep locked away so nobody finds out. Picture someone smiling politely in their living room while nervously holding shut a rattling wardrobe door full of old secrets.",
+      "example": "Every time an election begins, reporters dig to see which candidate has skeletons in the closet.",
+      "memoryPicture": "A neat bedroom closet door slightly ajar, with a bony cartoon hand peeking out from behind winter coats.",
+      "visualSceneIcon": "💀"
+    },
+    {
+      "id": "english-idioms-04-vc-29",
+      "term": "Smart Alec",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Someone who makes cheeky, witty, and sarcastic remarks",
+      "banglaMeaning": "পাকামো করে কথা বলা বা ব্যঙ্গাত্মক খোঁচা দেওয়া ব্যক্তি",
+      "simpleExplanation": "An annoying know-it-all who always snaps back with sarcastic wisecracks to look clever. Origin: Linked to Dr. Smart-Allick, a cheeky character in British humorist J. B. Morton's stories 'The New Boy at Narkover' (as well as 19th-century con-man Alec Hoag).",
+      "example": "Listen, smart Alec—my new haircut is none of your business!",
+      "memoryPicture": "A smirking classmate leaning back in a chair with finger-guns and a sarcastic speech bubble popping over his head.",
+      "visualSceneIcon": "😏"
+    },
+    {
+      "id": "english-idioms-04-vc-30",
+      "term": "Wearing your heart on your sleeve",
+      "category": "Phrases Based on Stories and Events",
+      "simpleMeaning": "Showing all your emotions and feelings openly",
+      "banglaMeaning": "নিজের মনের সব আবেগ-অনুভূতি প্রকাশ্যে তুলে ধরা",
+      "simpleExplanation": "Letting everyone easily see when you are happy, hurt, or in love instead of hiding your feelings. Origin: Famous from Shakespeare's play 'Othello,' where sneaky Iago says 'I will wear my heart upon my sleeve'—pretending to be totally open in order to win Othello's trust.",
+      "example": "Some moments call for wearing your heart on your sleeve, while in tough negotiations you need to stay calm.",
+      "memoryPicture": "A glowing red paper heart pinned clearly onto the outside sleeve of a denim jacket for the whole street to see.",
+      "visualSceneIcon": "❤️"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-04-q1",
+      "question": "A sudden hike in raw material taxes proved to be the 'kiss of death' for several small factories. What does 'kiss of death' mean?",
+      "options": [
+        "A warm welcome given by rival companies",
+        "Something that guarantees future failure or ruin",
+        "A temporary delay before strong profits return",
+        "An unexpected loan offered by a bank"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Kiss of death' refers to a warning sign or event that leads directly to future failure—inspired by Mafia stories where a boss's kiss signaled doom.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q2",
+      "question": "Why does 'long in the tooth' mean getting old?",
+      "options": [
+        "Older sailors used long whale-tooth knives on ships",
+        "Old clocks had long tooth-shaped pendulums",
+        "As a horse ages, its gums recede so its teeth look longer",
+        "Elderly scholars wrote with long ivory pens"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Long in the tooth' comes from judging a horse's age by checking its mouth: receding gums make an older horse's teeth appear noticeably longer.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q3",
+      "question": "After passing the BCS written exam, Tariq and his friends went out to 'paint the town red'. What did they do?",
+      "options": [
+        "Celebrated enthusiastically in lively restaurants and streets",
+        "Volunteered to repaint the local bus station",
+        "Argued loudly with neighbours about noise",
+        "Stayed quietly at home studying for the viva"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Paint the town red' means going out to party and celebrate with tremendous energy and enthusiasm.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q4",
+      "question": "When a speaker says 'Pardon my French' right before or after a blunt remark, what are they doing?",
+      "options": [
+        "Translating a poem from Paris into English",
+        "Asking forgiveness for using foul or rude language",
+        "Complaining about high restaurant prices",
+        "Inviting the listener to speak more softly"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Pardon my French' is a lighthearted apology meaning 'excuse my foul or blunt language.'",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q5",
+      "question": "Our cousin lives abroad, so he visits Dhaka only 'once in a blue moon'. How often does he visit?",
+      "options": [
+        "Every full moon night without fail",
+        "Twice every single month",
+        "Only on rare occasions",
+        "Only during heavy winter fog"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Once in a blue moon' means very rarely—derived from the rare occurrence of two full moons in the same month, with the second printed in blue in the Maine Farmers' Almanac.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q6",
+      "question": "To win the scholarship, Nabila decided to 'pull out all the stops' in her final semester. What does this idiom mean?",
+      "options": [
+        "Drop optional courses to save energy",
+        "Pause every project until the next year",
+        "Ask someone else to write her essays",
+        "Make every possible effort and use all available advantages"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Pull out all the stops' comes from pipe organs, where pulling out every airflow stop lets all pipes play at maximum power—meaning to give your full, all-out effort.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q7",
+      "question": "Which idiom correctly describes a sudden, torrential downpour that forces you to cancel an outdoor picnic?",
+      "options": [
+        "Raining cats and dogs",
+        "Red letter day",
+        "Once in a blue moon",
+        "The cold shoulder"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Raining cats and dogs' means raining very heavily (a torrential downpour).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q8",
+      "question": "The manager's email sounded polite, yet if you 'read between the lines', he was warning us about layoffs. What does 'read between the lines' mean?",
+      "options": [
+        "Check every spelling mistake carefully",
+        "Understand what is implied rather than explicitly stated",
+        "Skip every second paragraph to save time",
+        "Rewrite a document using larger spacing"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Read between the lines' means grasping the hidden or implied message—from old secret writing in invisible ink hidden between ordinary ink lines.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q9",
+      "question": "The day our university team won the international robotics trophy was a 'red letter day'. Why is it called that?",
+      "options": [
+        "Trophies are always wrapped in red paper",
+        "Urgent warning notices are typed in red font",
+        "Calendars traditionally mark holidays and joyful days in red ink",
+        "Losers must sign a red ledger book"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 'red letter day' is a holiday or memorable cause for celebration, named after traditional calendars that printed special feast days and holidays in red ink.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q10",
+      "question": "You scored top marks in mock tests, so stop 'selling yourself short' before the interview! What are you being told to stop doing?",
+      "options": [
+        "Asking for too high a starting salary",
+        "Leaving the interview room too quickly",
+        "Bragging loudly about past awards",
+        "Lacking confidence and undervaluing your own abilities"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sell yourself short' means lacking confidence in your own abilities—from short selling stocks when betting that their value will decline.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q11",
+      "question": "What does the blunt farm-origin idiom 'sucking hind tit' mean?",
+      "options": [
+        "Not getting a fair share compared to others",
+        "Working overtime for double pay",
+        "Refusing to share secrets with friends",
+        "Winning first place effortlessly"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Sucking hind tit' means receiving an unfair or tiny share—from nursing mammals whose rear-most ('hind') teats provide the least milk.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q12",
+      "question": "After hearing ten minutes of sales pitches, the director asked, 'What is the bottom line?' What did she want?",
+      "options": [
+        "The full list of every employee's birthday",
+        "The final conclusion or essential net result",
+        "A decorative border at the end of the slide",
+        "The background story of how the company began"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The bottom line' means the end result or conclusion—from accounting reports where the very bottom line shows the final net profit or loss.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q13",
+      "question": "When Rashed asked his former partner for advice, he was met with 'the cold shoulder'. How did his former partner react?",
+      "options": [
+        "Served him an expensive warm dinner",
+        "Greeted him with hugs and enthusiasm",
+        "Gave him an unfriendly, unwelcoming reception",
+        "Lent him money without asking questions"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The cold shoulder' means an unfriendly or indifferent reception—originating from serving an undesirable cut of cold beef shoulder to unwelcome guests.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q14",
+      "question": "Every time Samira stays out past midnight, her older brother gives her 'the third degree'. What does he do?",
+      "options": [
+        "Hands her a university honor certificate",
+        "Lets her sleep without asking anything",
+        "Turns down the room heater to freezing",
+        "Subjects her to lengthy, sharp questioning"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The third degree' means lengthy and pointed questioning—originally from the intense ordeal of questioning required to attain the third rank (Master Mason) in a Masonic Lodge.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q15",
+      "question": "The new intern is still 'wet behind the ears', so guide him gently through his first client call. What does 'wet behind the ears' mean?",
+      "options": [
+        "Naive and inexperienced",
+        "Caught in a sudden rainstorm",
+        "Exhausted from swimming too long",
+        "Extremely clever and experienced"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Wet behind the ears' means naive and inexperienced—because a newborn baby dries almost everywhere before the protected spot right behind its ears.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q16",
+      "question": "Which term describes a natural V-shaped point in a person's hairline at the center of the forehead?",
+      "options": [
+        "Smart Alec",
+        "Widow's peak",
+        "Cold shoulder",
+        "Bottom line"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 'widow's peak' is a V-shaped hairline on the forehead, traditionally noticed when hair fell backward over the head in open coffins or framed by pointed mourning hoods.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-04-q17",
+      "question": "That failed business deal became an 'albatross around his neck' for the rest of his career. What does this phrase mean?",
+      "options": [
+        "A lucky charm that brings sudden wealth",
+        "A cozy scarf worn during sea voyages",
+        "A lasting burden of shame or stigma from a past deed",
+        "A promotion awarded for brave leadership"
+      ],
+      "correctIndex": 2,
+      "explanation": "An 'albatross around your neck' is a heavy burden of stigma or guilt from a past mistake—from Coleridge's 'The Rime of the Ancient Mariner,' where a sailor had to wear the dead bird he killed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q18",
+      "question": "Which famous novel gave us the idiom 'battling windmills', meaning fighting pointless battles or imaginary enemies?",
+      "options": [
+        "Othello by William Shakespeare",
+        "The King's Tragedy by D. G. Rossetti",
+        "The Descent of Man by Charles Darwin",
+        "Don Quixote by Miguel de Cervantes"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Battling windmills' comes from 'Don Quixote,' whose delusional hero mistakes spinning windmills for ferocious dragons he must fight.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q19",
+      "question": "Caught 'between a rock and a hard place', Farida had to choose between paying heavy overtime penalties or missing the client launch. What situation was she in?",
+      "options": [
+        "Having no good alternatives; stuck between two bad options",
+        "Choosing easily between two fantastic job offers",
+        "Hiking peacefully through rocky mountains",
+        "Postponing a simple task until tomorrow"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Between a rock and a hard place' means being trapped in a dilemma with no pleasant or good alternative.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q20",
+      "question": "He always agrees with the strict sponsor because he knows where his 'bread is buttered'. What does he know?",
+      "options": [
+        "How to bake fresh loaves every morning",
+        "Where his financial support, advantage, or enrichment lies",
+        "Which bakery sells the cheapest snacks",
+        "How to hide mistakes from coworkers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Knowing where your 'bread is buttered' (which side your bread is buttered on) means understanding who or what enriches and benefits you.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q21",
+      "question": "I usually forgive minor lateness, but I 'draw the line' at forging signatures. What does 'draw the line' mean?",
+      "options": [
+        "Sketch a quick map on paper",
+        "Accept every mistake silently",
+        "Set a strict limit that cannot be crossed without action",
+        "Delay taking a decision indefinitely"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Draw the line' means defining a threshold that cannot be crossed without action or retaliation—shortened from 'drawing a line in the sand.'",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q22",
+      "question": "Why is Pete Best often called the original 'Fifth Beatle'?",
+      "options": [
+        "He designed the cover art for five albums",
+        "He played five different instruments simultaneously",
+        "He bought five shares of Beatles music rights",
+        "He was replaced right before the band's massive success, missing out on the glory"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 'Fifth Beatle' is someone who missed out on a huge opportunity for success—originally applied to manager Brian Epstein and especially drummer Pete Best, replaced by Ringo Starr just before global fame.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q23",
+      "question": "'If he passes the bar exam without reading a single book, I'll be a monkey's uncle!' What does this idiom express?",
+      "options": [
+        "Strong disbelief, skepticism, or surprise",
+        "Deep fondness for wildlife",
+        "Calm agreement with a logical plan",
+        "Fear of speaking in public"
+      ],
+      "correctIndex": 0,
+      "explanation": "'I'll be a monkey's uncle' expresses disbelief or surprise—originally a sarcastic quip mocking Darwin's theory of human-ape common ancestry.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q24",
+      "question": "When auditors arrive unannounced at the branch, it's 'Katy bar the door'! What does 'Katy bar the door' mean?",
+      "options": [
+        "Open every gate wide for a grand welcome",
+        "Quickly lock up and brace yourself before unwanted trouble arrives",
+        "Take a relaxing afternoon nap",
+        "Invite neighbours over for tea"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Katy bar the door' means quickly locking the door before something unwanted gets in (or out)—from Rossetti's poem about Catherine Douglas barring a door with her arm to protect King James I.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q25",
+      "question": "If the leak traces back to you, your 'name will be Mudd'. What will happen to you?",
+      "options": [
+        "You will win a journalism prize",
+        "You will be sent to work on a farm",
+        "Your reputation will be completely ruined",
+        "Everyone will forget your mistake quickly"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Name will be Mudd' (your name is mud) means your reputation will be ruined—linked in popular history to Dr. Samuel Mudd, who treated Abraham Lincoln's assassin John Wilkes Booth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q26",
+      "question": "Building a luxury resort on Mars by next year is pure 'pie in the sky'. What does 'pie in the sky' mean?",
+      "options": [
+        "A delicious dessert served on airplanes",
+        "A guaranteed financial investment",
+        "A sudden windfall from relatives",
+        "An unachievable dream or empty fantasy"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Pie in the sky' means an unachievable dream or fantasy—originating from a Trade Union parody mocking promises of heavenly rewards after earthly suffering.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q27",
+      "question": "During her 'salad days' as a rookie reporter, she covered small local fairs before moving to national politics. What were her 'salad days'?",
+      "options": [
+        "Her time of youthful inexperience, freshness, and early promise",
+        "Her strict diet during summer training",
+        "Her final years right before retirement",
+        "Her hardest period of financial debt"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Salad days' refers to youthful inexperience and early promise—coined by Shakespeare in 'Antony and Cleopatra' ('when I was green in judgment').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q28",
+      "question": "Before appointing a new cabinet minister, investigators checked whether he had any 'skeletons in the closet'. What were they looking for?",
+      "options": [
+        "Old medical textbooks stored in offices",
+        "Shameful or embarrassing secrets hidden from his past",
+        "Antique furniture inherited from grandparents",
+        "Unfinished homework from university"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Skeletons in the closet' means embarrassing or shameful things someone tries to hide about their past.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q29",
+      "question": "Stop acting like a 'Smart Alec' every time someone asks an honest question! What kind of person is a 'Smart Alec'?",
+      "options": [
+        "A shy student who rarely speaks in class",
+        "A generous mentor who explains calmly",
+        "Someone who constantly makes cheeky, witty, and sarcastic comments",
+        "A brilliant scientist who invents helpful tools"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 'Smart Alec' is someone who makes wisecrack, witty, and sarcastic comments—named after Dr. Smart-Allick in J. B. Morton's humorous stories.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    },
+    {
+      "id": "english-idioms-04-q30",
+      "question": "Unlike people who hide their emotions, Anika always 'wears her heart on her sleeve'. What does she do?",
+      "options": [
+        "Paints little red shapes on her uniforms",
+        "Pretends to agree while secretly plotting",
+        "Refuses to talk about personal matters",
+        "Shows all her feelings and emotions openly"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Wearing your heart on your sleeve' means showing all your emotions and feelings openly—famously spoken in Shakespeare's 'Othello' by Iago.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Stories and Events"
+    }
+  ],
+  "written": []
+}

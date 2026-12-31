@@ -510,6 +510,32 @@ export const App: React.FC = () => {
     }));
   };
 
+  const handleToggleVisualCardFinished = (cardId: string) => {
+    setStudyState((prev) => {
+      const exists = prev.finishedVisualCardIds.includes(cardId);
+      return {
+        ...prev,
+        finishedVisualCardIds: exists
+          ? prev.finishedVisualCardIds.filter((id) => id !== cardId)
+          : [...prev.finishedVisualCardIds, cardId],
+      };
+    });
+  };
+
+  const handleSetVisualCardsFinished = (cardIds: string[], finished: boolean) => {
+    setStudyState((prev) => {
+      const idSet = new Set(prev.finishedVisualCardIds);
+      for (const id of cardIds) {
+        if (finished) idSet.add(id);
+        else idSet.delete(id);
+      }
+      return {
+        ...prev,
+        finishedVisualCardIds: Array.from(idSet),
+      };
+    });
+  };
+
   const handleCompleteMcqExam = (
     record: ExamAttemptRecord,
     correctIds: string[],
@@ -1011,6 +1037,7 @@ export const App: React.FC = () => {
               onOpenStudio={() => navigateTo({ tab: 'studio' })}
               savedRevisionSets={studyState.savedRevisionSets}
               onToggleSavedRevisionSet={handleToggleSavedRevisionSet}
+              finishedVisualCardIds={studyState.finishedVisualCardIds}
             />
           )}
 
@@ -1291,6 +1318,7 @@ export const App: React.FC = () => {
             <ChapterReaderView
               chapter={activeReaderChapter}
               masteredFlashcardIds={studyState.masteredFlashcardIds}
+              finishedVisualCardIds={studyState.finishedVisualCardIds}
               onToggleFlashcardMastered={(cardId) =>
                 setStudyState((prev) => {
                   const exists = prev.masteredFlashcardIds.includes(cardId);
@@ -1302,6 +1330,8 @@ export const App: React.FC = () => {
                   };
                 })
               }
+              onToggleVisualCardFinished={handleToggleVisualCardFinished}
+              onSetVisualCardsFinished={handleSetVisualCardsFinished}
               onStartMcq={(ch) => {
                 handleMarkOpened([ch.id], 'mcq-started');
                 setMcqPreset({

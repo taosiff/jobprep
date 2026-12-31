@@ -1,0 +1,844 @@
+{
+  "id": "english-idioms-03",
+  "subject": "english",
+  "partId": "english-idioms",
+  "title": "Set 03: Phrases from Various Sources & Phrases Based on Obscure Facts (pp. 21–30)",
+  "subtitle": "Visual Idioms & Phrases — 29 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 21–30)",
+  "heroImageUrl": "visuals/idioms-money-animals.jpg",
+  "summaryPoints": [
+    "Pages 21–23 finish Lesson 2 (Phrases from Various Sources) with 8 everyday idioms rooted in police warnings, church bells, rope beds, blacksmithing, Roman arenas, and salt.",
+    "Pages 24–30 begin Lesson 3 (Phrases Based on Obscure Facts) with 21 colorful idioms drawn from 12-hour clocks, steam boilers, stage magic, tailors, horses, and accounting ink.",
+    "Notice the two paired money idioms on page 30: 'in the black' (making profit, written in black ink) versus 'in the red' (losing money, written in red ink).",
+    "Notice the two salt idioms on page 23: 'with a grain of salt' (doubt/caution, from salt as an antidote) versus 'worth its salt' (skilled/deserving pay, from Roman salt salary)."
+  ],
+  "quickFormulasOrRules": [
+    "Salt Trap Rule: 'With a grain of salt' = listen with doubt/skepticism; 'Worth its salt' = competent and deserving its pay (salary).",
+    "Color Accounting Rule: Black ink = profit ('in the black'); Red ink = debt/loss ('in the red'). Think traffic light: red warns of danger/loss.",
+    "Reverse-Truth Idioms: 'Break a leg' actually wishes good luck (to fool evil sprites), while a 'back-handed compliment' sounds nice on the surface but secretly insults."
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-03-fc1",
+      "front": "Reading the riot act",
+      "back": "To complain, scold, or warn someone loudly and angrily (তীব্রভাবে ভর্ৎসনা বা অভিযোগ করা)",
+      "mnemonic": "British police literally read the Riot Act aloud to noisy crowds before arresting them.",
+      "tag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-fc2",
+      "front": "Strike while the iron is hot",
+      "back": "Act quickly before a good opportunity disappears (সুযোগ থাকতে দ্রুত পদক্ষেপ নেওয়া / ঝোপ বুঝে কোপ মারা)",
+      "mnemonic": "A blacksmith must hammer red-hot iron right away before it cools and hardens.",
+      "tag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-fc3",
+      "front": "With a grain of salt",
+      "back": "Accept with healthy doubt, caution, and skepticism (সংশয় বা সন্দেহ নিয়ে গ্রহণ করা)",
+      "mnemonic": "Ancient people took food with a pinch of salt as an antidote in case it held poison.",
+      "tag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-fc4",
+      "front": "At the eleventh hour",
+      "back": "At the very last moment right before a deadline (শেষ মুহূর্তে)",
+      "mnemonic": "On a 12-hour clock, hour 11 is the final hour right before the 12 o'clock deadline.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-fc5",
+      "front": "Back-handed compliment",
+      "back": "A remark that looks like praise but actually insults or puts someone down (প্রশংসার ছলে খোঁচা বা অপমান)",
+      "mnemonic": "Like a sneaky backhand swing from the left ('sinister') side—sounds sweet, hits hard.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-fc6",
+      "front": "Cold turkey",
+      "back": "To quit a habit or addiction suddenly and completely (হঠাৎ করে কোনো অভ্যাস পুরোপুরি ছেড়ে দেওয়া)",
+      "mnemonic": "Sudden withdrawal gave people pale goosebump skin just like a plucked cold turkey.",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-fc7",
+      "front": "Don't look a gift horse in the mouth",
+      "back": "Do not complain about or find faults in a free gift (বিনা মূল্যে পাওয়া উপহারের খুঁত না ধরা)",
+      "mnemonic": "People check a horse's teeth to judge its age and worth—rude to do on a free gift!",
+      "tag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-fc8",
+      "front": "In the black vs. In the red",
+      "back": "In the black = making profit (লাভে থাকা); In the red = losing money / in debt (লোকসানে বা ঋণে থাকা)",
+      "mnemonic": "Accountants wrote profits in black ink and losses in red ink.",
+      "tag": "Phrases Based on Obscure Facts"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-03-v1",
+      "term": "Reading the riot act",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "To scold, warn, or complain to someone loudly and angrily.",
+      "banglaMeaning": "কড়া ভাষায় তিরস্কার করা বা রাগত স্বরে অভিযোগ করা",
+      "simpleExplanation": "It means giving someone a loud, angry lecture to make them stop doing something wrong. Origin: In old Britain, police officers ('Bobbies') literally had to read aloud an official law called the Riot Act to an unruly crowd before they could break it up or arrest people—much like reading Miranda Rights today.",
+      "example": "Upset about his neighbours' loud music at 3:00 am, Davis knocked on the door and proceeded to read the riot act.",
+      "memoryPicture": "A stern policeman holding up a giant scroll and shouting a final warning at a noisy midnight party.",
+      "visualSceneIcon": "📜"
+    },
+    {
+      "id": "english-idioms-03-v2",
+      "term": "Rings a bell",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "To sound familiar or trigger a memory in your mind.",
+      "banglaMeaning": "চেনা চেনা লাগা বা পুরোনো স্মৃতি মনে করিয়ে দেওয়া",
+      "simpleExplanation": "When a name, face, or fact feels familiar even if you cannot recall every detail, it 'rings a bell'. Origin: Before modern clocks or electric sirens, large church bells played one clear, unmistakable note heard from miles away to remind townspeople that school, church, or a big event was starting.",
+      "example": "I don't remember meeting him, but the name John Smith rings a bell.",
+      "memoryPicture": "A tiny golden bell inside your brain chiming 'Ding!' the instant you hear a familiar name.",
+      "visualSceneIcon": "🔔"
+    },
+    {
+      "id": "english-idioms-03-v3",
+      "term": "Rule of thumb",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "A practical, rough-and-ready guideline that works most of the time, though not always exact.",
+      "banglaMeaning": "অভিজ্ঞতাভিত্তিক সাধারণ নিয়ম (যা বেশিরভাগ ক্ষেত্রে কার্যকর)",
+      "simpleExplanation": "It means a handy everyday rule based on experience rather than strict science or exact measurement. Origin: Long ago, builders, tailors, and farmers used the width or first joint of their thumb as a quick, rough ruler (roughly one inch) when they had no measuring tape nearby.",
+      "example": "As a rule of thumb, plant tomato seeds three inches deep.",
+      "memoryPicture": "A gardener pressing a thumb into dark soil like a built-in pocket ruler to measure where to drop a seed.",
+      "visualSceneIcon": "👍"
+    },
+    {
+      "id": "english-idioms-03-v4",
+      "term": "Sleep tight",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "To sleep deeply, comfortably, and well.",
+      "banglaMeaning": "সুনিদ্রা যাওয়া বা আরামে গভীর ঘুম ঘুমানো",
+      "simpleExplanation": "A warm, friendly way of wishing someone a great night's rest. Origin: Before metal bed springs were invented, wooden bed frames used crisscross ropes to hold up the mattress. If the ropes became loose, the mattress sagged uncomfortably—so pulling the bed ropes tight gave you a cozy, restful sleep.",
+      "example": "Good night, sleep tight.",
+      "memoryPicture": "Cozy ropes pulled drum-tight under a fluffy mattress so a sleeper rests peacefully without sinking.",
+      "visualSceneIcon": "🛏️"
+    },
+    {
+      "id": "english-idioms-03-v5",
+      "term": "Strike while the iron is hot",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "Act immediately while a golden opportunity is still open.",
+      "banglaMeaning": "সুযোগ থাকতে দ্রুত কাজ সেরে নেওয়া (ঝোপ বুঝে কোপ মারা)",
+      "simpleExplanation": "It means taking action right away instead of waiting until it is too late. Origin: Blacksmiths heat iron in a roaring fire until it glows red-hot and turns soft enough to shape. They must hammer it quickly because once the iron cools down, it turns hard and brittle and can no longer be shaped.",
+      "example": "If you want the job, you need to strike while the iron is hot.",
+      "memoryPicture": "Sparks flying as a blacksmith's hammer hits a glowing orange iron bar right out of the furnace.",
+      "visualSceneIcon": "🔨"
+    },
+    {
+      "id": "english-idioms-03-v6",
+      "term": "Thumbs up",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "To show strong approval, support, or praise.",
+      "banglaMeaning": "অনুমোদন বা সম্মতি দেওয়া, পছন্দ করা",
+      "simpleExplanation": "Giving something a 'thumbs up' means saying yes, praising it, or approving of it. Origin: In ancient Rome's Colosseum, when a gladiator won a fight, spectators used thumb gestures to vote on whether the defeated fighter should live or die—today the upward thumb means clear approval.",
+      "example": "If Siskel and Ebert give the movie two thumbs up, it is probably pretty good.",
+      "memoryPicture": "A roaring stadium crowd raising giant thumbs high in the air to cheer and approve.",
+      "visualSceneIcon": "👏"
+    },
+    {
+      "id": "english-idioms-03-v7",
+      "term": "With a grain of salt",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "To listen or believe with healthy doubt, caution, and skepticism.",
+      "banglaMeaning": "সংশয় বা সন্দেহের দৃষ্টিতে দেখা, পুরোপুরি বিশ্বাস না করা",
+      "simpleExplanation": "When someone exaggerates or stretches the truth, you take their words 'with a grain of salt'—meaning you don't swallow everything blindly. Origin: Long ago, salt was rare and believed to heal and protect against poison, so cautious people took questionable food or drink with a tiny grain of salt as preventive medicine.",
+      "example": "Dave has been known to stretch the truth a bit. Take what he says with a grain of salt.",
+      "memoryPicture": "Sprinkling a tiny pinch of salt onto a tall story before tasting it, just to stay safe from exaggeration.",
+      "visualSceneIcon": "🧂"
+    },
+    {
+      "id": "english-idioms-03-v8",
+      "term": "Worth its salt",
+      "category": "Phrases from Various Sources",
+      "simpleMeaning": "Competent, capable, and deserving of respect or pay.",
+      "banglaMeaning": "যোগ্য, দক্ষ বা নিজের পারিশ্রমিকের উপযুক্ত",
+      "simpleExplanation": "Someone (or something) 'worth its salt' is genuinely skilled and does the job well. Origin: Before refrigerators existed, salt was priceless for keeping food fresh, so it was used like money. Roman soldiers received a salt allowance—from Latin 'salarium' (of salt), which gave us the word 'salary'. So being worth your salt means earning your pay.",
+      "example": "Not to worry about your new suit, any detergent worth its salt can remove blood stains.",
+      "memoryPicture": "A Roman soldier proudly holding a bag of white salt crystals as his hard-earned monthly paycheck.",
+      "visualSceneIcon": "💰"
+    },
+    {
+      "id": "english-idioms-03-v9",
+      "term": "At the eleventh hour",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Right before an important deadline, at the very last possible moment.",
+      "banglaMeaning": "একেবারে শেষ মুহূর্তে বা চূড়ান্ত সময়ের ঠিক আগে",
+      "simpleExplanation": "It means bringing up a problem, rescue, or decision just before time runs out. Origin: On a standard 12-hour clock, 12 noon and 12 midnight act as big deadlines (ending morning or ending the day). Hour 11 is the very last hour before 12—just as World War I famously ended at the 11th hour of the 11th day of the 11th month.",
+      "example": "I had given up after trying for days to get tickets to a sold out show, then at the eleventh hour a friend calls to tell me he has tickets.",
+      "memoryPicture": "A ticking wall clock at 11:55 with someone rushing through the door right before midnight strikes.",
+      "visualSceneIcon": "🕚"
+    },
+    {
+      "id": "english-idioms-03-v10",
+      "term": "Back-handed compliment",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A remark that sounds like praise at first, but secretly insults or puts you down.",
+      "banglaMeaning": "প্রশংসার ছলে খোঁচা বা সূক্ষ্ম অপমান",
+      "simpleExplanation": "It is fake praise with a hidden sting inside—like saying 'You look so much better when you actually try!' Origin: 'Back-handed' relates to left-handed (like a right-handed tennis player hitting a backhand from the left side). Since Latin 'sinistra' meant 'left' (giving us 'sinister'), back-handed came to mean indirect, sneaky, or two-faced.",
+      "example": "They gave me a back-handed compliment when they said I was smart for a girl.",
+      "memoryPicture": "Someone handing you a shiny rose with one hand while hiding a sharp pin behind the petals.",
+      "visualSceneIcon": "🌹"
+    },
+    {
+      "id": "english-idioms-03-v11",
+      "term": "Bleed like a stuck pig",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To bleed very heavily and rapidly.",
+      "banglaMeaning": "প্রচণ্ডভাবে বা অঝোরে রক্তক্ষরণ হওয়া",
+      "simpleExplanation": "A vivid expression used when a cut or wound loses a huge amount of blood very quickly. Origin: On old farms, a pig prepared for slaughter had its throat pierced ('stuck') with a sharp knife or spike, cutting the major neck vein so it bled fast.",
+      "example": "Handle that straight razor carefully. If you cut yourself, you will bleed like a stuck pig.",
+      "memoryPicture": "A red warning drop splashing dramatically from a tiny razor nick—reminding you to handle sharp blades carefully.",
+      "visualSceneIcon": "🩸"
+    },
+    {
+      "id": "english-idioms-03-v12",
+      "term": "Blow off some steam",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To relax, drop strict formalities, or release built-up stress and frustration.",
+      "banglaMeaning": "মন হালকা করা, জমে থাকা চাপ বা রাগ ঝেড়ে ফেলা",
+      "simpleExplanation": "It means unwinding or doing something fun to let out pent-up tension after hard work. Origin: Steam boilers in old heating systems and trains build up intense pressure inside. Safety valves called 'blow-off valves' open to vent extra steam so the boiler doesn't explode—just like relaxing keeps you from burning out.",
+      "example": "He is a true workaholic who has misguided priorities; when he wants to blow off some steam he comes to work on Saturday wearing blue jeans.",
+      "memoryPicture": "An old steam train whistling loudly and puffing white clouds into the sky to release pressure.",
+      "visualSceneIcon": "🚂"
+    },
+    {
+      "id": "english-idioms-03-v13",
+      "term": "Blowing smoke",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Boasting, bluffing, or talking big without any real plan or truth behind it.",
+      "banglaMeaning": "ফাঁকা বুলি ছাড়া, চাপা মারা বা ধোঁকা দেওয়ার চেষ্টা করা",
+      "simpleExplanation": "If someone keeps making flashy promises or bragging without intending to follow through, they are 'blowing smoke'. Origin: Stage magicians puff smoke across the stage to blur your vision and hide their sleight-of-hand tricks (also related to 'smoke and mirrors').",
+      "example": "Do you really want to buy this car or are you just blowing smoke?",
+      "memoryPicture": "A flashy magician waving a wand behind thick grey smoke to hide an empty top hat.",
+      "visualSceneIcon": "🎩"
+    },
+    {
+      "id": "english-idioms-03-v14",
+      "term": "Brand spanking new",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Completely new, fresh, and never used before.",
+      "banglaMeaning": "একদম নতুন, আনকোরা ও অব্যবহৃত",
+      "simpleExplanation": "It emphasizes that something just arrived and has zero wear or scratches. Origin: Doctors traditionally gave newborn babies a gentle spank right after birth to help them start crying and breathing—so 'spanking new' meant as fresh and brand-new as a baby just born.",
+      "example": "What you really need is a brand spanking new Porsche turbo.",
+      "memoryPicture": "A gleaming sports car fresh off the showroom floor with shiny ribbons and zero miles on the clock.",
+      "visualSceneIcon": "✨"
+    },
+    {
+      "id": "english-idioms-03-v15",
+      "term": "Break a leg",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A friendly wish of good luck—especially before a performance or big moment.",
+      "banglaMeaning": "শুভকামনা জানানো বা 'ভালো করো' বলা (বিশেষত মঞ্চ বা পরীক্ষার আগে)",
+      "simpleExplanation": "Even though the words sound awful, saying 'Break a leg!' actually means 'Do wonderfully!' Origin: People used to believe mischievous spirits ('sprites') ruined good wishes by making the opposite happen. Theater performers said the bad-sounding opposite as reverse psychology to trick the sprites into bringing good luck!",
+      "example": "Break a leg in your game today.",
+      "memoryPicture": "A smiling actor stepping onto a spotlight stage while tiny confused sprites scratch their heads backstage.",
+      "visualSceneIcon": "🎭"
+    },
+    {
+      "id": "english-idioms-03-v16",
+      "term": "Bust your balls",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To nag, pester, or pressure someone harshly to break their confidence or spirit.",
+      "banglaMeaning": "মনোবল ভেঙে দেওয়ার জন্য ক্রমাগত বিরক্ত বা হয়রানি করা",
+      "simpleExplanation": "An informal slang phrase meaning to give someone a very hard time or relentlessly push them. Origin: On farms, one rough way to tame a fierce young bull into a calm steer was crushing its testicles instead of cutting them—and in slang, nonstop harassment is compared to breaking someone's fighting spirit.",
+      "example": "When I ask you if you settled that dispute with the IRS, I am not just trying to bust your balls. I am trying to help.",
+      "memoryPicture": "A strict coach blowing a whistle inches from a tired runner's ear, pushing them without a break.",
+      "visualSceneIcon": "😤"
+    },
+    {
+      "id": "english-idioms-03-v17",
+      "term": "Cat bird seat",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A top, highly advantaged position where you have the upper hand.",
+      "banglaMeaning": "সর্বোচ্চ সুবিধাজনক অবস্থান বা সবকিছু হাতের মুঠোয় থাকা",
+      "simpleExplanation": "Being in the 'cat bird seat' (often written 'catbird seat') means sitting in total control with the best advantage over everyone else. Origin: Mockingbirds are often called catbirds because of their cat-like call, and they love perching at the very highest branch of a tree with a clear view of everything below.",
+      "example": "Some might describe Bill Gates as sitting in the cat bird seat.",
+      "memoryPicture": "A clever bird perched on the topmost crown of a tall oak tree looking calmly over the whole forest.",
+      "visualSceneIcon": "🐦"
+    },
+    {
+      "id": "english-idioms-03-v18",
+      "term": "Chew the fat",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To chat casually and leisurely about unimportant everyday things.",
+      "banglaMeaning": "অবসর সময়ে খোশগল্প করা বা আড্ডা দেওয়া",
+      "simpleExplanation": "It means hanging out with friends and having a relaxed, unhurried talk just to pass the time. Origin: Inuit people used to chew tough pieces of whale blubber almost like chewing gum because it took a long time to dissolve, helping pass the time while chatting; other cultures chewed bacon fat in the same relaxed way.",
+      "example": "Sit down, have a beer, and let's chew the fat.",
+      "memoryPicture": "Two old friends leaning back on a porch, smiling and chatting slowly for hours like chewing gum.",
+      "visualSceneIcon": "💬"
+    },
+    {
+      "id": "english-idioms-03-v19",
+      "term": "Cold turkey",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To quit a habit or addiction abruptly and completely all at once.",
+      "banglaMeaning": "ধীরে ধীরে নয়, বরং হঠাৎ করেই কোনো বদভ্যাস পুরোপুরি ত্যাগ করা",
+      "simpleExplanation": "Instead of cutting down slowly, going 'cold turkey' means stopping right away on day one. Origin: When people suddenly stopped using narcotics or tobacco, withdrawal caused pale skin and goosebumps—making their skin look just like a plucked, cold turkey.",
+      "example": "You will not lose weight until you give up chocolate, and I suggest you go cold turkey.",
+      "memoryPicture": "Someone slamming a jar of chocolates shut and tossing the key away in one bold move.",
+      "visualSceneIcon": "🦃"
+    },
+    {
+      "id": "english-idioms-03-v20",
+      "term": "Crocodile tears",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Fake tears or pretend sorrow used to trick or manipulate people.",
+      "banglaMeaning": "মায়াকান্না বা মানুষকে ধোঁকা দেওয়ার জন্য ভান করা কান্না",
+      "simpleExplanation": "It describes someone pretending to cry or feel sorry when they really don't care at all. Origin: People once believed crocodiles shed tears that ran down into their mouths to moisten their food so it was easier to swallow—meaning the tears weren't real grief at all, just preparation to eat their prey!",
+      "example": "OJ gave his testimony through crocodile tears.",
+      "memoryPicture": "A grinning green crocodile wiping away giant fake teardrops right before snapping its jaws.",
+      "visualSceneIcon": "🐊"
+    },
+    {
+      "id": "english-idioms-03-v21",
+      "term": "Cut from the same cloth",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Very similar in character, habits, or behavior.",
+      "banglaMeaning": "একই ধাঁচে গড়া বা স্বভাব-চরিত্রে একদম এক রকম",
+      "simpleExplanation": "Two people 'cut from the same cloth' act, think, or behave almost identically. Origin: When a tailor sews a suit, both the jacket and the trousers must be cut from the exact same bolt of fabric so their shade and weave match perfectly—because different fabric batches can vary slightly.",
+      "example": "You and your father are cut from the same cloth; fat, drunk, and stupid is no way to go through life, son.",
+      "memoryPicture": "A tailor cutting a matching jacket and pair of pants side-by-side from one single roll of blue fabric.",
+      "visualSceneIcon": "✂️"
+    },
+    {
+      "id": "english-idioms-03-v22",
+      "term": "Don't look a gift horse in the mouth",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Do not criticize, inspect for flaws, or complain about a free gift.",
+      "banglaMeaning": "বিনা মূল্যে পাওয়া উপহারের দোষ-ত্রুটি বা মূল্য বিচার কোরো না",
+      "simpleExplanation": "It reminds you to be grateful when someone gives you something free, even if it isn't fancy. Origin: A horse's gums pull back ('recede') as it grows older, showing longer teeth. Buyers checked a horse's mouth to judge its age and worth—so checking a free gifted horse's teeth right away was rude and ungrateful.",
+      "example": "Okay, so the '72 Gremlin grandma gave you is not your idea of a babe magnet, but it was free - so don't look a gift horse in the mouth.",
+      "memoryPicture": "Someone opening a wrapped horse present and pulling its lips open with a magnifying glass while the giver frowns.",
+      "visualSceneIcon": "🎁"
+    },
+    {
+      "id": "english-idioms-03-v23",
+      "term": "Face the music",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To bravely accept the truth and deal with the consequences of your actions.",
+      "banglaMeaning": "সত্য বা নিজের কাজের পরিণতি ও শাস্তি মাথা পেতে মেনে নেওয়া",
+      "simpleExplanation": "It means owning up to what happened instead of hiding or making excuses. Origin: In the old British military, when a soldier was court-martialed and dismissed, a military drum band played aloud as he marched out—forcing him literally to 'face the music' (which also gave us 'drummed out of the military').",
+      "example": "It's time to face the music on your donut addiction.",
+      "memoryPicture": "A soldier standing tall in front of a booming row of snare drums without running away.",
+      "visualSceneIcon": "🥁"
+    },
+    {
+      "id": "english-idioms-03-v24",
+      "term": "Hell's half acre",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A long, rough, exhausting search or frustrating trip.",
+      "banglaMeaning": "অত্যন্ত দীর্ঘ, কষ্টকর ও বিরক্তিকর যাত্রা বা খোঁজাখুঁজি",
+      "simpleExplanation": "Searching 'all over hell's half acre' means trekking everywhere through annoying obstacles to find something. Origin: Hell's Half Acre is a real 4.5-mile lava field west of Idaho Falls, Idaho, packed with jagged cracks, holes, and crags that look surreal and make crossing it slow and exhausting.",
+      "example": "I looked all over hell's half acre trying to find a left handed monkey wrench.",
+      "memoryPicture": "A weary hiker scrambling across miles of sharp, cracked black lava rocks looking for one tiny wrench.",
+      "visualSceneIcon": "🌋"
+    },
+    {
+      "id": "english-idioms-03-v25",
+      "term": "High on the hog",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "To live luxuriously, lavishly, and spend extravagantly.",
+      "banglaMeaning": "খুব বিলাসবহুলভাবে ও দেদারসে খরচ করে জীবনযাপন করা",
+      "simpleExplanation": "Living 'high on the hog' means enjoying the finest, most expensive food, clothes, and comforts. Origin: On a pig ('hog'), the tenderest, choicest cuts of meat come from the upper ('high') side, eaten by rich people—while poor people and servants got the cheaper lower parts like pig's feet ('low on the hog').",
+      "example": "If you choose to live high on the hog, you will be low in the wallet.",
+      "memoryPicture": "A royal banquet table stacked with top-shelf treats while an empty wallet sighs nearby.",
+      "visualSceneIcon": "👑"
+    },
+    {
+      "id": "english-idioms-03-v26",
+      "term": "Horse of a different colour",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "A completely different matter, topic, or situation from what was just discussed.",
+      "banglaMeaning": "সম্পূর্ণ ভিন্ন বিষয় বা একেবারে আলাদা ব্যাপার",
+      "simpleExplanation": "You use this when something looks similar at first, or is in the same conversation, yet turns out to be totally different. Origin: Horses are registered at birth with their coat color written on their papers. When sold, if the live horse's color doesn't match the papers, people suspect it is an entirely different horse!",
+      "example": "Bush and Reagan are both credible, but Clinton is a horse of a different colour.",
+      "memoryPicture": "A bright purple horse walking next to three plain brown horses—impossible to confuse with the rest!",
+      "visualSceneIcon": "🐎"
+    },
+    {
+      "id": "english-idioms-03-v27",
+      "term": "Horse sense",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Practical, everyday common sense and sound judgment.",
+      "banglaMeaning": "বাস্তববুদ্ধি বা সাধারণ কাণ্ডজ্ঞান",
+      "simpleExplanation": "It means smart, down-to-earth thinking that passes the test of reasonableness—no fancy degree needed. Origin: Horses are intelligent animals that naturally act sensibly and avoid obvious dangers like steep drops or falls, inspiring the phrase 'horse sense' for reliable common sense.",
+      "example": "If you are going to spend your time working anyway, it only makes horse sense to get a high paying job.",
+      "memoryPicture": "A smart trail horse calmly stopping at the edge of a cliff while the rider nods in approval.",
+      "visualSceneIcon": "🧠"
+    },
+    {
+      "id": "english-idioms-03-v28",
+      "term": "In the black",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Making money, profitable, and free from debt.",
+      "banglaMeaning": "লাভজনক অবস্থায় থাকা বা মুনাফা করা",
+      "simpleExplanation": "When a person or business earns more than it spends, it is operating 'in the black'. Origin: Standard accounting practice is to write positive numbers (profits and earnings) in black ink, while losses are written in red ink—so black ink means healthy finances!",
+      "example": "Live below your means and you will always be running in the black.",
+      "memoryPicture": "An accountant smiling as neat black-ink numbers climb upward on a crisp ledger page.",
+      "visualSceneIcon": "📈"
+    },
+    {
+      "id": "english-idioms-03-v29",
+      "term": "In the red",
+      "category": "Phrases Based on Obscure Facts",
+      "simpleMeaning": "Losing money, spending more than earned, or being in debt.",
+      "banglaMeaning": "লোকসানে থাকা বা ঋণের বোঝায় পড়া",
+      "simpleExplanation": "It is the exact opposite of 'in the black'—meaning your bank balance is negative or your business is losing money. Origin: Accountants historically recorded negative numbers and losses in bright red ink so they stood out sharply against black-ink profits and wouldn't be misread.",
+      "example": "Putting kids through college is sure to put you in the red.",
+      "memoryPicture": "A glowing red minus sign flashing on a ledger sheet next to an empty piggy bank.",
+      "visualSceneIcon": "📉"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-03-q1",
+      "question": "After the upstairs tenants blasted music at 3:00 am, the landlord knocked on their door and 'read the riot act'. What did the landlord do?",
+      "options": [
+        "Complained and lectured them loudly with anger",
+        "Handed them a copy of the city noise law silently",
+        "Joined their party to calm the neighbours",
+        "Asked them politely to turn up the bass"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Reading the riot act' means complaining or lecturing loudly and angrily—from British police ('Bobbies') literally reading the Riot Act aloud before dispersing or arresting a crowd.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q2",
+      "question": "What does the idiom 'rings a bell' mean?",
+      "options": [
+        "To announce the end of a school period",
+        "To ring an alarm during an emergency",
+        "To make a loud disturbance in public",
+        "To sound familiar or spark a memory"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Rings a bell' means sounding familiar or triggering a memory—inspired by large church bells whose clear note reminded townspeople of events before modern clocks existed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q3",
+      "question": "Which statement best defines a 'rule of thumb'?",
+      "options": [
+        "A strict scientific formula with zero exceptions",
+        "A legal punishment written in ancient law",
+        "A basic practical rule that usually works, though not always exact",
+        "An unfair decision made without checking facts"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 'rule of thumb' is a handy, basic guideline that is usually—but not always—correct, coming from the habit of using the thumb as a rough everyday ruler.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q4",
+      "question": "Why did the phrase 'sleep tight' originally mean 'sleep well'?",
+      "options": [
+        "Soldiers had to wrap blankets tightly around their boots in winter",
+        "Tightly pulled ropes under old bed frames kept the mattress firm and comfortable",
+        "Tight wooden shutters blocked out moonlight at night",
+        "Watchmen tied the front door tight against thieves"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sleep tight' means 'sleep well'. Before box springs, old bed frames used ropes pulled tight to support the mattress; if the ropes sagged, sleep was uncomfortable.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q5",
+      "question": "The scholarship deadline closes tonight, so you must 'strike while the iron is hot'. What does the idiom advise?",
+      "options": [
+        "Wait patiently until conditions become calmer",
+        "Argue fiercely with the selection committee",
+        "Delay your application until next semester",
+        "Act quickly while the opportunity is still available"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Strike while the iron is hot' means acting quickly while the chance is still open—just as a blacksmith must hammer red-hot iron before it cools and becomes brittle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q6",
+      "question": "If the committee gives your project proposal two 'thumbs up', what has it done?",
+      "options": [
+        "Given strong approval",
+        "Rejected the budget immediately",
+        "Postponed the vote indefinitely",
+        "Demanded a full rewrite"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Thumbs up' means giving approval, tracing back to Roman Colosseum spectators signaling whether a defeated gladiator should be spared.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q7",
+      "question": "Rafi often exaggerates his stories, so you should take his claims 'with a grain of salt'. What does this mean?",
+      "options": [
+        "Memorize every word he says carefully",
+        "Share his news with everyone immediately",
+        "Accept his story with healthy doubt and caution",
+        "Offer him food before questioning him"
+      ],
+      "correctIndex": 2,
+      "explanation": "'With a grain of salt' means viewing a claim with skepticism and caution—from the old belief that taking a pinch of salt protected against possible poison.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q8",
+      "question": "Any software engineer 'worth their salt' can debug this issue quickly. What does 'worth its/their salt' mean?",
+      "options": [
+        "Overpriced and difficult to hire",
+        "Competent, skilled, and deserving of pay",
+        "Willing to work completely for free",
+        "Obsessed with minor details"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Worth its salt' means competent and capable—from Roman soldiers receiving salt allowances ('salarium', the root of 'salary'), so being worth your salt meant earning your pay.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases from Various Sources"
+    },
+    {
+      "id": "english-idioms-03-q9",
+      "question": "Our sponsor withdrew 'at the eleventh hour', leaving us scrambling before tomorrow's launch. When did the sponsor withdraw?",
+      "options": [
+        "Early in the planning stage",
+        "At exactly 11:00 am every morning",
+        "Eleven days after the event ended",
+        "Right before the important deadline, at the last moment"
+      ],
+      "correctIndex": 3,
+      "explanation": "'At the eleventh hour' means right before an important deadline—from the 11th hour being the final hour before 12 noon or 12 midnight on a 12-hour clock.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q10",
+      "question": "Saying 'You speak English surprisingly well for someone from a small town' is an example of a:",
+      "options": [
+        "Rule of thumb",
+        "Horse of a different colour",
+        "Back-handed compliment",
+        "Cat bird seat"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 'back-handed compliment' sounds like praise on the surface but carries an insult or put-down underneath.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q11",
+      "question": "What does the phrase 'bleed like a stuck pig' mean?",
+      "options": [
+        "To bleed very heavily and rapidly",
+        "To complain loudly over a tiny scratch",
+        "To pretend to be hurt for sympathy",
+        "To faint at the sight of needles"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Bleed like a stuck pig' means to bleed heavily—originating from farm slaughter where cutting a pig's jugular vein caused rapid bleeding.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q12",
+      "question": "After three weeks of intense exam prep, Farhan went to play cricket to 'blow off some steam'. What did he want to do?",
+      "options": [
+        "Start an argument with his teammates",
+        "Relax, drop formalities, and release built-up stress",
+        "Repair a broken steam engine at the field",
+        "Study even harder during the weekend"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Blow off some steam' means relaxing and releasing pent-up pressure—just like safety valves on steam boilers vent excess steam so the boiler won't explode.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q13",
+      "question": "He keeps bragging that he will buy three luxury cars next week, but everyone knows he is just 'blowing smoke'. What is he doing?",
+      "options": [
+        "Practicing magic tricks for a charity show",
+        "Secretly saving money in a bank account",
+        "Giving honest financial advice",
+        "Boasting without being able or intending to back it up"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Blowing smoke' means boasting or talking big to mislead people without real intent—like magicians using smoke to conceal trickery.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q14",
+      "question": "Choose the accurate meaning of 'brand spanking new':",
+      "options": [
+        "Slightly damaged during shipping",
+        "Repainted to hide old scratches",
+        "Completely new and unused",
+        "Famous across the entire country"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Brand spanking new' means completely new and unused—derived from the traditional gentle spank given to newborn babies right after delivery.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q15",
+      "question": "Before Nadia walked onto the stage for her debate finals, her coach smiled and said, 'Break a leg!' What did the coach mean?",
+      "options": [
+        "Good luck and perform well",
+        "Be careful not to trip on the stairs",
+        "Cancel the debate if you feel nervous",
+        "Speak faster than your opponent"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Break a leg' is a wish of good luck (especially for performers)—originally using reverse psychology so mischievous spirits ('sprites') wouldn't spoil a direct good wish.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q16",
+      "question": "In informal English, what does 'bust your balls' mean?",
+      "options": [
+        "To reward someone generously for hard work",
+        "To harass or pressure someone persistently to break their spirit",
+        "To lose equipment during a sports match",
+        "To avoid difficult responsibilities"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Bust your balls' means harassing or pushing someone relentlessly with the intent to break their spirit or confidence.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q17",
+      "question": "With three job offers on the table, Tanvir is sitting in the 'cat bird seat'. What does this mean?",
+      "options": [
+        "He is trapped in a confusing dilemma",
+        "He is sitting quietly without any influence",
+        "He is in a highly advantaged, top position",
+        "He is about to lose all three opportunities"
+      ],
+      "correctIndex": 2,
+      "explanation": "Being in the 'cat bird seat' means holding a highly advantaged position—named after the mockingbird ('catbird') that perches at the very top of a tree.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q18",
+      "question": "Whenever old classmates meet at the tea stall, they love to 'chew the fat' for hours. What do they do?",
+      "options": [
+        "Debate strict economic policies",
+        "Eat heavy fried snacks silently",
+        "Complain angrily about the waiter",
+        "Talk casually about unimportant everyday things"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Chew the fat' means chatting casually about unimportant things to pass the time—from the old practice of chewing tough blubber or bacon fat while talking.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q19",
+      "question": "If a doctor tells a patient to quit sugar 'cold turkey', what should the patient do?",
+      "options": [
+        "Quit sugar abruptly and completely at once",
+        "Replace sugar with turkey meat at dinner",
+        "Reduce sugar by 10% every month",
+        "Eat sweets only during cold weather"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Cold turkey' means quitting a habit abruptly—inspired by the pale goosebump skin (resembling a plucked cold turkey) seen during sudden withdrawal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q20",
+      "question": "Nobody believed the corrupt manager's apology because he was clearly shedding 'crocodile tears'. What are crocodile tears?",
+      "options": [
+        "Tears of deep, genuine regret",
+        "Phony tears shed to manipulate or deceive others",
+        "Tears caused by slicing onions in the kitchen",
+        "Happy tears after winning a prize"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Crocodile tears' are fake tears meant to manipulate or exploit—from the old myth that crocodiles cried only to wet their prey while swallowing it.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q21",
+      "question": "Both sisters react calmly under pressure and never panic—they are truly 'cut from the same cloth'. What does this idiom mean?",
+      "options": [
+        "They always buy identical outfits",
+        "They work together as fashion designers",
+        "They are very similar in character and behavior",
+        "They constantly disagree on small matters"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Cut from the same cloth' means being very similar in behavior or character—just as a tailor cuts jacket and trousers from the same roll of cloth for an exact match.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q22",
+      "question": "Your uncle gave you his old bicycle for free, so 'don't look a gift horse in the mouth'. What does this proverb warn against?",
+      "options": [
+        "Being critical or ungrateful about a free gift",
+        "Riding an unfamiliar bicycle too fast",
+        "Refusing to pay for bicycle repairs",
+        "Giving expensive gifts to relatives"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Don't look a gift horse in the mouth' warns you not to criticize or inspect a free gift for flaws—just as checking a horse's teeth to judge its worth would be rude if the horse was a gift.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q23",
+      "question": "You missed three project deadlines; now it is time to 'face the music'. What must you do?",
+      "options": [
+        "Attend a celebratory concert with your team",
+        "Blame your teammates for the delay",
+        "Resign quietly before anyone notices",
+        "Accept the truth and face the consequences"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Face the music' means accepting the truth and facing unpleasant consequences—originating from British military courts-martial where a drum squad played as the soldier was dismissed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q24",
+      "question": "When someone says they searched 'all over hell's half acre' for a missing key, what are they describing?",
+      "options": [
+        "A quick five-minute glance on their desk",
+        "A long, rough, and frustrating search or trip",
+        "A pleasant picnic in a green park",
+        "A peaceful walk around a quiet library"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Hell's half acre' refers to a long, frustrating trip or search—named after Hell's Half Acre, a jagged, hard-to-cross 4.5-mile lava field in Idaho.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q25",
+      "question": "After winning the lottery, he started living 'high on the hog', buying designer suits and dining at five-star hotels daily. How is he living?",
+      "options": [
+        "Carefully and frugally on a tight budget",
+        "On a remote farm raising livestock",
+        "Extravagantly and luxuriously",
+        "Secretly saving every penny"
+      ],
+      "correctIndex": 2,
+      "explanation": "'High on the hog' means living extravagantly—from the upper, choicest cuts of pork reserved for the wealthy while poorer people ate the lower cuts.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q26",
+      "question": "Managing a small shop is one thing, but running a nationwide bank is 'a horse of a different colour'. What does the idiom mean?",
+      "options": [
+        "An easier task with fewer rules",
+        "An identical job with a different title",
+        "A traditional business from the past",
+        "A completely different subject or situation"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Horse of a different colour' means something completely unlike the subject at hand—from horse registration papers not matching the horse's actual coat color.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q27",
+      "question": "It only makes 'horse sense' to carry an umbrella when dark storm clouds fill the sky. What is 'horse sense'?",
+      "options": [
+        "Practical common sense and sound judgment",
+        "Stubborn refusal to listen to advice",
+        "Advanced academic theory",
+        "Blind luck in dangerous situations"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Horse sense' means reasonable, practical common sense—named after intelligent horses that sensibly avoid danger such as steep drops.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q28",
+      "question": "By cutting unnecessary office expenses, the startup finished the quarter 'in the black'. What is the company's financial status?",
+      "options": [
+        "Facing heavy bankruptcy",
+        "Making money and earning a profit",
+        "Shutting down operations temporarily",
+        "Borrowing emergency loans"
+      ],
+      "correctIndex": 1,
+      "explanation": "'In the black' means making money / operating at a profit—from standard accounting where positive earnings are recorded in black ink.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    },
+    {
+      "id": "english-idioms-03-q29",
+      "question": "Overspending on credit cards every month is sure to put you 'in the red'. What does 'in the red' mean?",
+      "options": [
+        "Earning a steady bonus",
+        "Being admired by investors",
+        "Investing safely in government bonds",
+        "Losing money or falling into debt"
+      ],
+      "correctIndex": 3,
+      "explanation": "'In the red' means losing money or owing debt—from the accounting custom of writing negative numbers and losses in red ink.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Phrases Based on Obscure Facts"
+    }
+  ],
+  "written": []
+}

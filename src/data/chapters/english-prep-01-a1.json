@@ -1,0 +1,1225 @@
+{
+  "id": "english-prep-01-a1",
+  "subject": "english",
+  "partId": "english-prepositions",
+  "heroImageUrl": "visuals/prepositions-guide-a-g.jpg",
+  "title": "Set 01: A (Abide–Ambition)",
+  "subtitle": "Visual Appropriate Prepositions — 42 Letter 'A' entries with simple plain-word explanations, Bangla meanings, memory pictures & exam MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Some Important Appropriate Prepositions (A–Z PDF)",
+  "summaryPoints": [
+    "Rule vs. Place & Person vs. Thing: Use 'abide by' for rules and 'abide in' for a place; 'agree with' a person, 'agree on' a point, and 'agree to' a proposal.",
+    "Full of vs. Exist Inside: 'Abound with' puts the container first (Rivers abound with fish), while 'abound in' puts the abundant item first (Fish abound in rivers).",
+    "Noun vs. Adjective Shifts: Notice how word forms flip prepositions — 'affection for' (noun) vs 'affectionate to/towards' (adj); 'ambition for' (noun) vs 'ambitious of' (adj).",
+    "Staying Away & Staying Safe: 'Abstain from', 'absent from', 'aloof from', and 'alienated from' all use 'from' to show distance or separation."
+  ],
+  "quickFormulasOrRules": [
+    "Agree Triangle: Agree WITH (person) • Agree ON (topic/point) • Agree TO (proposal/plan).",
+    "Admit Contrast: 'Admit of' = leave room for (no excuse); 'Admit into' = enter a room/place; 'Admit to' = enroll in a class/institution.",
+    "Noun → Adj Flips: Ambition FOR ↔ Ambitious OF | Affection FOR ↔ Affectionate TO/TOWARDS | Alternate WITH ↔ Alternative TO.",
+    "Cause vs. Worry: 'Alarmed at/by' reacts to sudden news, while 'alarmed for' worries about someone's safety."
+  ],
+  "flashcards": [
+    {
+      "id": "english-prep-01-a1-fc-01",
+      "front": "Abide by vs. Abide in",
+      "back": "Abide by = obey (rules/laws); Abide in = live/stay in (a place).",
+      "mnemonic": "Stand BY a rulebook; live IN a house.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-01-a1-fc-02",
+      "front": "Abound with vs. Abound in",
+      "back": "Place + abounds WITH + things; Things + abound IN + place.",
+      "mnemonic": "Basket filled WITH apples ↔ Apples swimming IN basket.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-01-a1-fc-03",
+      "front": "Agree with / on / to",
+      "back": "With = a person; On = a point/matter; To = a proposal/offer.",
+      "mnemonic": "Stand WITH a friend ON a stage pointing TO a plan.",
+      "tag": "High-Yield Trio"
+    },
+    {
+      "id": "english-prep-01-a1-fc-04",
+      "front": "Admit of vs. Admit to / into",
+      "back": "Admit of = allow/permit (no excuse); Admit into = enter a room; Admit to = enroll in class.",
+      "mnemonic": "Room INTO, School TO, Excuse OF.",
+      "tag": "Confusable Trio"
+    },
+    {
+      "id": "english-prep-01-a1-fc-05",
+      "front": "Afflicted with vs. Afflicted at",
+      "back": "Afflicted with = suffering from a disease; Afflicted at = saddened by bad news/death.",
+      "mnemonic": "Carry fever WITH you; cry AT a sad moment.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-01-a1-fc-06",
+      "front": "Alien to vs. Alienated from",
+      "back": "Alien to = unfamiliar/unnatural to someone's nature; Alienated from = separated/cut off from a friend.",
+      "mnemonic": "Stranger TO a planet; pushed away FROM a friend.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-01-a1-fc-07",
+      "front": "Allied with vs. Allied to",
+      "back": "Allied with = teamed up with (a country/partner); Allied to = similar in nature to (another thing).",
+      "mnemonic": "Friends march WITH each other; cousins look similar TO each other.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-01-a1-fc-08",
+      "front": "Ambition for vs. Ambitious of",
+      "back": "Ambition (noun) takes FOR; Ambitious (adjective) takes OF.",
+      "mnemonic": "A hunger FOR fame (noun) vs Full OF drive (adjective).",
+      "tag": "Noun vs. Adjective"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-prep-01-a1-vc-01",
+      "term": "Abide by / in",
+      "prepositionHighlight": "by, in",
+      "category": "Letter A",
+      "simpleMeaning": "Obey a rule; live in a place",
+      "banglaMeaning": "মেনে চলা (by) / বসবাস করা (in)",
+      "simpleExplanation": "Use 'abide by' when you follow or obey a rule, law, or promise. Use 'abide in' when you mean living or staying in a city or home.",
+      "example": "Students should abide by the rules of the school. His uncle abides in London.",
+      "memoryPicture": "Picture a student standing neatly BY a school rulebook, while his uncle sips tea IN a London flat.",
+      "visualSceneIcon": "📜"
+    },
+    {
+      "id": "english-prep-01-a1-vc-02",
+      "term": "Abstain from",
+      "prepositionHighlight": "from",
+      "category": "Letter A",
+      "simpleMeaning": "Hold back and avoid something",
+      "banglaMeaning": "বিরত থাকা",
+      "simpleExplanation": "Use 'abstain from' when you choose to stay away from a habit, food, drink, or voting. 'From' shows pulling yourself away from it.",
+      "example": "We should abstain from smoking.",
+      "memoryPicture": "Picture someone pushing a cigarette away FROM their face with both hands.",
+      "visualSceneIcon": "🚭"
+    },
+    {
+      "id": "english-prep-01-a1-vc-03",
+      "term": "Abound with / in",
+      "prepositionHighlight": "with, in",
+      "category": "Letter A",
+      "simpleMeaning": "Be full of; exist in huge numbers",
+      "banglaMeaning": "পর্যাপ্ত বা ভরপুর থাকা",
+      "simpleExplanation": "Use 'abound with' when the place comes first (rivers abound with fish). Use 'abound in' when the plentiful thing comes first (fish abound in rivers).",
+      "example": "Our rivers abound with fish. Fish abound in our rivers.",
+      "memoryPicture": "Picture a river overflowing WITH silver fish, and those fish swimming happily IN the river.",
+      "visualSceneIcon": "🐟"
+    },
+    {
+      "id": "english-prep-01-a1-vc-04",
+      "term": "Absent from",
+      "prepositionHighlight": "from",
+      "category": "Letter A",
+      "simpleMeaning": "Not present at a place",
+      "banglaMeaning": "অনুপস্থিত থাকা",
+      "simpleExplanation": "Always pair 'absent' with 'from' to show which class, meeting, or place someone stayed away from.",
+      "example": "He was absent from school.",
+      "memoryPicture": "Picture an empty desk missing FROM the morning classroom roll call.",
+      "visualSceneIcon": "🪑"
+    },
+    {
+      "id": "english-prep-01-a1-vc-05",
+      "term": "Accused of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Blamed or charged with a crime",
+      "banglaMeaning": "অভিযুক্ত",
+      "simpleExplanation": "Use 'accused of' before the crime, fault, or wrongdoing someone is blamed for. Never use 'for' or 'with' here.",
+      "example": "He was accused of theft.",
+      "memoryPicture": "Picture a pointing finger in court holding a label stamped 'OF THEFT'.",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-06",
+      "term": "Accustomed to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Used to; familiar by habit",
+      "banglaMeaning": "অভ্যস্ত",
+      "simpleExplanation": "Use 'accustomed to' when a routine or lifestyle feels normal to you. After 'to', use a noun or verb-ing.",
+      "example": "I am accustomed to such a life.",
+      "memoryPicture": "Picture slipping your feet effortlessly inTO a pair of worn, comfortable old shoes.",
+      "visualSceneIcon": "👟"
+    },
+    {
+      "id": "english-prep-01-a1-vc-07",
+      "term": "Acquainted with",
+      "prepositionHighlight": "with",
+      "category": "Letter A",
+      "simpleMeaning": "Knowing someone or something slightly",
+      "banglaMeaning": "পরিচিত",
+      "simpleExplanation": "Use 'acquainted with' when you know a person, place, or topic. 'With' connects the two people or things who know each other.",
+      "example": "I am acquainted with him.",
+      "memoryPicture": "Picture two people shaking hands WITH polite smiles after being introduced.",
+      "visualSceneIcon": "🤝"
+    },
+    {
+      "id": "english-prep-01-a1-vc-08",
+      "term": "Acquit (someone) of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Declare not guilty and free",
+      "banglaMeaning": "খালাস বা দোষমুক্ত করা",
+      "simpleExplanation": "Just like 'accused of', 'acquit' takes 'of' before the charge. You accuse someone OF a crime, and the judge acquits them OF the charge.",
+      "example": "I acquit you of the charge.",
+      "memoryPicture": "Picture a judge banging a gavel and ripping the tag 'OF THE CHARGE' in half.",
+      "visualSceneIcon": "🔨"
+    },
+    {
+      "id": "english-prep-01-a1-vc-09",
+      "term": "Accompanied by",
+      "prepositionHighlight": "by",
+      "category": "Letter A",
+      "simpleMeaning": "Going somewhere together with someone",
+      "banglaMeaning": "সঙ্গী হওয়া বা সাথে যাওয়া",
+      "simpleExplanation": "Use 'accompanied by' when a person goes along with another person as a companion.",
+      "example": "He went to Dhaka accompanied by his father.",
+      "memoryPicture": "Picture a boy walking side BY side with his father on a train platform to Dhaka.",
+      "visualSceneIcon": "🚶"
+    },
+    {
+      "id": "english-prep-01-a1-vc-10",
+      "term": "According to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Following or matching someone's words",
+      "banglaMeaning": "অনুসারে বা অনুযায়ী",
+      "simpleExplanation": "Use 'according to' before a rule, report, or person's advice to show you followed it. Note: never say 'according to me' for your own opinion—use 'in my opinion'.",
+      "example": "He worked according to my advice.",
+      "memoryPicture": "Picture a checklist pointing straight TO an adviser's notebook.",
+      "visualSceneIcon": "📋"
+    },
+    {
+      "id": "english-prep-01-a1-vc-11",
+      "term": "Access to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Permission or way to enter",
+      "banglaMeaning": "প্রবেশাধিকার",
+      "simpleExplanation": "Use 'access to' to mean the right or ability to enter a place, use a system, or meet someone.",
+      "example": "We have access to the office.",
+      "memoryPicture": "Picture a glowing keycard tapping TO unlock an office glass door.",
+      "visualSceneIcon": "🔑"
+    },
+    {
+      "id": "english-prep-01-a1-vc-12",
+      "term": "Adapted to / for / from",
+      "prepositionHighlight": "to, for, from",
+      "category": "Letter A",
+      "simpleMeaning": "Fit for; changed for new readers",
+      "banglaMeaning": "উপযোগী (to) / রূপান্তরিত (for, from)",
+      "simpleExplanation": "Use 'adapted to' when something fits a skill or condition, 'adapted for' to show the new audience/purpose, and 'adapted from' to show the original source.",
+      "example": "The work is not adapted to my abilities. This story is adapted for schoolboys from a story of Rabindranath.",
+      "memoryPicture": "Picture taking a classic book FROM Tagore's shelf and reshaping it FOR schoolboys to fit TO their reading level.",
+      "visualSceneIcon": "📖"
+    },
+    {
+      "id": "english-prep-01-a1-vc-13",
+      "term": "Add to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Put one thing together with another",
+      "banglaMeaning": "যোগ করা",
+      "simpleExplanation": "Use 'add ... to ...' when joining a number, item, or point onto another.",
+      "example": "Add this to that.",
+      "memoryPicture": "Picture dropping one bright wooden block right onTO another block.",
+      "visualSceneIcon": "➕"
+    },
+    {
+      "id": "english-prep-01-a1-vc-14",
+      "term": "Addicted to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Hooked on a bad habit",
+      "banglaMeaning": "আসক্ত (মন্দ অভ্যাসে)",
+      "simpleExplanation": "Use 'addicted to' for strong unhealthy habits like alcohol, drugs, or excessive gaming. Remember 'to' points straight at the habit.",
+      "example": "He is addicted to wine.",
+      "memoryPicture": "Picture a heavy chain locking a hand TO a wine bottle.",
+      "visualSceneIcon": "⛓️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-15",
+      "term": "Adept in",
+      "prepositionHighlight": "in",
+      "category": "Letter A",
+      "simpleMeaning": "Very skilled and expert in something",
+      "banglaMeaning": "দক্ষ বা পারদর্শী",
+      "simpleExplanation": "Use 'adept in' (sometimes 'at') before a subject or skill area where someone performs like an expert.",
+      "example": "He is adept in music.",
+      "memoryPicture": "Picture a master musician shining brightly IN a concert spotlight.",
+      "visualSceneIcon": "🎻"
+    },
+    {
+      "id": "english-prep-01-a1-vc-16",
+      "term": "Adequate to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Enough to meet a need",
+      "banglaMeaning": "পর্যাপ্ত",
+      "simpleExplanation": "Use 'adequate to' when an amount of money, time, or supply matches what is needed.",
+      "example": "This amount is adequate to our wants.",
+      "memoryPicture": "Picture a stack of coins reaching right up TO the 'Goal Met' line.",
+      "visualSceneIcon": "🪙"
+    },
+    {
+      "id": "english-prep-01-a1-vc-17",
+      "term": "Adhere to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Stick firmly to a plan",
+      "banglaMeaning": "দৃঢ়ভাবে লেগে থাকা",
+      "simpleExplanation": "Use 'adhere to' when you stick closely to a rule, belief, or plan without changing your mind.",
+      "example": "I still adhere to my plan.",
+      "memoryPicture": "Picture superglue sticking a sticky note tightly TO a project board.",
+      "visualSceneIcon": "📌"
+    },
+    {
+      "id": "english-prep-01-a1-vc-18",
+      "term": "Adjacent to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Right next door or very close",
+      "banglaMeaning": "সংলগ্ন বা পাশেই অবস্থিত",
+      "simpleExplanation": "Use 'adjacent to' when two buildings, rooms, or objects sit side by side touching or nearly touching.",
+      "example": "His house is adjacent to mine.",
+      "memoryPicture": "Picture two twin cottages sharing a garden fence right next TO each other.",
+      "visualSceneIcon": "🏘️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-19",
+      "term": "Adjourned to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Postponed until a later date",
+      "banglaMeaning": "মুলতবি করে পরবর্তী তারিখে নেওয়া",
+      "simpleExplanation": "Use 'adjourned to' when a meeting, court session, or event is paused and moved forward to a future day or time.",
+      "example": "The meeting was adjourned to Sunday next.",
+      "memoryPicture": "Picture a calendar flipping its page forward TO next Sunday with a red circle.",
+      "visualSceneIcon": "🗓️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-20",
+      "term": "Admit of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Allow room for an excuse or doubt",
+      "banglaMeaning": "অবকাশ থাকা বা সুযোগ দেওয়া",
+      "simpleExplanation": "Use 'admit of' (without a person) to mean something leaves room for an excuse, delay, or second meaning.",
+      "example": "Your conduct admits of no excuse.",
+      "memoryPicture": "Picture a locked metal door with a sign saying 'NO ROOM OF EXCUSE'.",
+      "visualSceneIcon": "🚫"
+    },
+    {
+      "id": "english-prep-01-a1-vc-21",
+      "term": "Admit to / into",
+      "prepositionHighlight": "to, into",
+      "category": "Letter A",
+      "simpleMeaning": "Let inside a room; enroll in class",
+      "banglaMeaning": "প্রবেশ করতে দেওয়া (into) / ভর্তি করা (to)",
+      "simpleExplanation": "Use 'admit into' for physically entering an enclosed place like a room or hall. Use 'admit to' for getting enrolled into a school, class, or hospital.",
+      "example": "He was admitted into the room. He was admitted to class VIII.",
+      "memoryPicture": "Picture walking INTO a waiting room first, then getting enrolled TO Class VIII.",
+      "visualSceneIcon": "🏫"
+    },
+    {
+      "id": "english-prep-01-a1-vc-22",
+      "term": "Advantage of / over",
+      "prepositionHighlight": "of, over",
+      "category": "Letter A",
+      "simpleMeaning": "Use an opportunity; beat a rival",
+      "banglaMeaning": "সুযোগ নেওয়া (of) / কারো ওপর সুবিধা পাওয়া (over)",
+      "simpleExplanation": "Use 'take advantage of' when you make use of a situation or weakness. Use 'gain an advantage over' when you get ahead of a rival or competitor.",
+      "example": "He took advantage of my absence to steal my book. He gained advantage over me in the business.",
+      "memoryPicture": "Picture one runner grabbing an opportunity OF an open lane to jump OVER his rival.",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-prep-01-a1-vc-23",
+      "term": "Advantageous to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Helpful and beneficial for someone",
+      "banglaMeaning": "সুবিধাজনক বা উপকারী",
+      "simpleExplanation": "Use 'advantageous to' before the person or group who gets the benefit from a rule, deal, or plan.",
+      "example": "The new rule is advantageous to us.",
+      "memoryPicture": "Picture a sunny green arrow pointing upward TO a smiling team.",
+      "visualSceneIcon": "📈"
+    },
+    {
+      "id": "english-prep-01-a1-vc-24",
+      "term": "Adverse to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Opposed or harmful to interests",
+      "banglaMeaning": "প্রতিকূল বা বিরোধী",
+      "simpleExplanation": "Use 'adverse to' when a condition, weather, or plan works against someone's interest or goal.",
+      "example": "Your plan is adverse to our interests.",
+      "memoryPicture": "Picture a strong headwind blowing straight against a sailboat.",
+      "visualSceneIcon": "🌬️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-25",
+      "term": "Affection for / Affectionate to, towards",
+      "prepositionHighlight": "for, to, towards",
+      "category": "Letter A",
+      "simpleMeaning": "Warm love and care for someone",
+      "banglaMeaning": "স্নেহ বা মমতা (for) / স্নেহশীল (to, towards)",
+      "simpleExplanation": "Watch the word form! The noun 'affection' takes 'for' (have affection for), while the adjective 'affectionate' takes 'to' or 'towards' (be affectionate to/towards).",
+      "example": "He has affection for me. He is affectionate to/towards me.",
+      "memoryPicture": "Picture a gift box labeled 'FOR you' (noun) and a warm hug reaching TOWARDS you (adjective).",
+      "visualSceneIcon": "💖"
+    },
+    {
+      "id": "english-prep-01-a1-vc-26",
+      "term": "Affix to / on",
+      "prepositionHighlight": "to, on",
+      "category": "Letter A",
+      "simpleMeaning": "Stick or attach firmly onto something",
+      "banglaMeaning": "সংযুক্ত করা বা লাগানো",
+      "simpleExplanation": "Use 'affix ... to/on ...' when sticking a stamp, seal, or signature onto a letter or form.",
+      "example": "Affix this stamp to the letter.",
+      "memoryPicture": "Picture pressing a colorful postage stamp neatly ON/TO the corner of an envelope.",
+      "visualSceneIcon": "✉️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-27",
+      "term": "Afflicted with / at",
+      "prepositionHighlight": "with, at",
+      "category": "Letter A",
+      "simpleMeaning": "Suffering from illness; deeply pained by loss",
+      "banglaMeaning": "রোগে আক্রান্ত (with) / শোকে ব্যথিত (at)",
+      "simpleExplanation": "Use 'afflicted with' for a disease or physical pain you carry. Use 'afflicted at' for sorrow caused by a sad event like death.",
+      "example": "He is afflicted with gout. She is afflicted at the death of her son.",
+      "memoryPicture": "Picture someone walking WITH a bandage for illness, vs someone weeping AT a sad news letter.",
+      "visualSceneIcon": "🩹"
+    },
+    {
+      "id": "english-prep-01-a1-vc-28",
+      "term": "Afraid of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Scared or worried about something",
+      "banglaMeaning": "ভীত",
+      "simpleExplanation": "Always use 'afraid of' before a person, thing, or verb-ing that scares you. Never say 'afraid from'.",
+      "example": "I am afraid of him. He is afraid of doing this.",
+      "memoryPicture": "Picture a shivering rabbit hiding behind a bush afraid OF a shadow.",
+      "visualSceneIcon": "😨"
+    },
+    {
+      "id": "english-prep-01-a1-vc-29",
+      "term": "Agree with / on / to",
+      "prepositionHighlight": "with, on, to",
+      "category": "Letter A",
+      "simpleMeaning": "Share the same view or accept",
+      "banglaMeaning": "একমত হওয়া (with, on) / সম্মত হওয়া (to)",
+      "simpleExplanation": "Use 'agree with' for a person or what they say, 'agree on' for a shared topic or point, and 'agree to' for accepting a proposal or offer.",
+      "example": "I agree with you on this point. I agree with what you say. I agree to your proposal.",
+      "memoryPicture": "Picture nodding WITH a friend, pointing ON a map spot, and signing TO accept a deal.",
+      "visualSceneIcon": "🤝"
+    },
+    {
+      "id": "english-prep-01-a1-vc-30",
+      "term": "Agreeable to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Pleasant and suited to someone",
+      "banglaMeaning": "মনোরম বা উপযোগী",
+      "simpleExplanation": "Use 'agreeable to' when weather, food, or an idea feels pleasant and comfortable to a person.",
+      "example": "The climate of this place is agreeable to me.",
+      "memoryPicture": "Picture a cool hill breeze gently waving TO a relaxed traveler.",
+      "visualSceneIcon": "🌤️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-31",
+      "term": "Aim at",
+      "prepositionHighlight": "at",
+      "category": "Letter A",
+      "simpleMeaning": "Point directly toward a target",
+      "banglaMeaning": "লক্ষ্য স্থির করা",
+      "simpleExplanation": "Use 'aim at' when pointing a weapon, camera, arrow, or goal directly at a specific target.",
+      "example": "He aimed at the flying bird.",
+      "memoryPicture": "Picture a red bullseye target drawn right AT a flying target.",
+      "visualSceneIcon": "🎯"
+    },
+    {
+      "id": "english-prep-01-a1-vc-32",
+      "term": "Akin to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Very similar or close in nature",
+      "banglaMeaning": "সাদৃশ্যপূর্ণ বা কাছাকাছি",
+      "simpleExplanation": "Use 'akin to' when one feeling or thing is closely related or similar to another.",
+      "example": "My feeling for him is akin to pity.",
+      "memoryPicture": "Picture two puzzle pieces sitting side by side that look nearly identical TO each other.",
+      "visualSceneIcon": "🧩"
+    },
+    {
+      "id": "english-prep-01-a1-vc-33",
+      "term": "Alarmed at / by / for",
+      "prepositionHighlight": "at, by, for",
+      "category": "Letter A",
+      "simpleMeaning": "Shocked by news; worried about safety",
+      "banglaMeaning": "শঙ্কিত (at, by) / চিন্তিত বা উদ্বিগ্ন (for)",
+      "simpleExplanation": "Use 'alarmed at' or 'alarmed by' when sudden bad news frightens you. Use 'alarmed for' when you worry about someone's safety.",
+      "example": "We are alarmed at the news. He is alarmed for my safety.",
+      "memoryPicture": "Picture jumping AT a ringing alarm bell, and looking anxiously FOR a friend's safety.",
+      "visualSceneIcon": "🚨"
+    },
+    {
+      "id": "english-prep-01-a1-vc-34",
+      "term": "Alien to / Alienated from",
+      "prepositionHighlight": "to, from",
+      "category": "Letter A",
+      "simpleMeaning": "Unfamiliar to nature; cut off from friends",
+      "banglaMeaning": "অপরিচিত বা বিপরীত (to) / বিচ্ছিন্ন (from)",
+      "simpleExplanation": "Use 'alien to' when a behavior feels strange or foreign to someone's character. Use 'alienated from' when a person is pushed away or separated from friends or family.",
+      "example": "Such rudeness is alien to his nature. He has been alienated from his friend.",
+      "memoryPicture": "Picture a rude word feeling strange TO a kind heart, vs a wall separating one friend FROM another.",
+      "visualSceneIcon": "🛸"
+    },
+    {
+      "id": "english-prep-01-a1-vc-35",
+      "term": "Alive to / with",
+      "prepositionHighlight": "to, with",
+      "category": "Letter A",
+      "simpleMeaning": "Fully aware of; buzzing and full of",
+      "banglaMeaning": "সচেতন (to) / প্রাণবন্ত বা মুখরিত (with)",
+      "simpleExplanation": "Use 'alive to' to mean wide awake and aware of a danger or duty. Use 'alive with' when a place is bustling and full of moving things.",
+      "example": "I am alive to my danger. The river is alive with boats.",
+      "memoryPicture": "Picture wide-open eyes alert TO danger, and a river sparkling WITH colorful boats.",
+      "visualSceneIcon": "⛵"
+    },
+    {
+      "id": "english-prep-01-a1-vc-36",
+      "term": "Alliance with / Allied with, to",
+      "prepositionHighlight": "with, to",
+      "category": "Letter A",
+      "simpleMeaning": "Joined as partners; similar in kind",
+      "banglaMeaning": "মিত্রতা (with) / সাদৃশ্যপূর্ণ বা সমজাতীয় (to)",
+      "simpleExplanation": "Use 'alliance with' and 'allied with' when countries or people team up together. Use 'allied to' when two things share the same nature or family.",
+      "example": "England has formed an alliance with France. It is allied with France. This thing is allied to that.",
+      "memoryPicture": "Picture two flags shaking hands WITH each other, vs two sister plants tied TO the same family.",
+      "visualSceneIcon": "🏳️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-37",
+      "term": "Allot to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Give a fixed share to someone",
+      "banglaMeaning": "বরাদ্দ দেওয়া",
+      "simpleExplanation": "Use 'allot ... to ...' when dividing land, seats, shares, or time and assigning each portion to someone.",
+      "example": "Fifty shares were allotted to me.",
+      "memoryPicture": "Picture a pie slice labeled '50 Shares' sliding cleanly onto a plate handed TO you.",
+      "visualSceneIcon": "🥧"
+    },
+    {
+      "id": "english-prep-01-a1-vc-38",
+      "term": "Allude to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Hint or refer indirectly to something",
+      "banglaMeaning": "ইঙ্গিত বা উল্লেখ করা",
+      "simpleExplanation": "Use 'allude to' when a speaker mentions or hints at a story, book, or event without spelling everything out.",
+      "example": "He alluded to the story in his speech.",
+      "memoryPicture": "Picture a speaker subtly pointing a finger toward a story book during a speech.",
+      "visualSceneIcon": "🎤"
+    },
+    {
+      "id": "english-prep-01-a1-vc-39",
+      "term": "Aloof from",
+      "prepositionHighlight": "from",
+      "category": "Letter A",
+      "simpleMeaning": "Keep away and stay distant",
+      "banglaMeaning": "দূরে থাকা",
+      "simpleExplanation": "Use 'aloof from' when you stay apart from a crowd, bad company, or trouble.",
+      "example": "Keep aloof from such friends.",
+      "memoryPicture": "Picture a quiet hiker standing far away on a hilltop FROM a noisy crowd.",
+      "visualSceneIcon": "🏔️"
+    },
+    {
+      "id": "english-prep-01-a1-vc-40",
+      "term": "Alternate with / Alternative to",
+      "prepositionHighlight": "with, to",
+      "category": "Letter A",
+      "simpleMeaning": "Take turns; serve as another choice",
+      "banglaMeaning": "পর্যায়ক্রমে আসা (with) / বিকল্প (to)",
+      "simpleExplanation": "Use 'alternate with' (verb) when two things take turns one after another. Use 'alternative to' (noun/adj) when something is a second option instead of the first.",
+      "example": "Light alternates with darkness. This plan is an alternative to that.",
+      "memoryPicture": "Picture day and night trading places WITH each other, vs a side road offering an exit TO the main highway.",
+      "visualSceneIcon": "🌓"
+    },
+    {
+      "id": "english-prep-01-a1-vc-41",
+      "term": "Amazed at",
+      "prepositionHighlight": "at",
+      "category": "Letter A",
+      "simpleMeaning": "Filled with great wonder or surprise",
+      "banglaMeaning": "বিস্মিত",
+      "simpleExplanation": "Use 'amazed at' (or sometimes 'by') when someone's behavior or skill leaves you shocked with wonder.",
+      "example": "I am amazed at your conduct.",
+      "memoryPicture": "Picture wide eyes and a dropped jaw staring AT a magic trick.",
+      "visualSceneIcon": "😲"
+    },
+    {
+      "id": "english-prep-01-a1-vc-42",
+      "term": "Ambition for / Ambitious of",
+      "prepositionHighlight": "for, of",
+      "category": "Letter A",
+      "simpleMeaning": "Strong desire to achieve fame or success",
+      "banglaMeaning": "উচ্চাকাঙ্ক্ষা (for) / উচ্চাকাঙ্ক্ষী (of)",
+      "simpleExplanation": "Watch the word form! The noun 'ambition' takes 'for' (ambition for fame), while the adjective 'ambitious' takes 'of' (ambitious of fame).",
+      "example": "I have no ambition for fame. I am not ambitious of fame.",
+      "memoryPicture": "Picture reaching FOR a trophy (noun: ambition), while a heart full OF fire climbs a mountain (adj: ambitious).",
+      "visualSceneIcon": "🏆"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-prep-01-a1-q1",
+      "question": "Students should always abide _____ the rules of the school.",
+      "options": [
+        "by",
+        "in",
+        "to",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Abide by' means to obey or follow rules, whereas 'abide in' means to live in a place.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q2",
+      "question": "Everyone should abstain _____ smoking for the sake of good health.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Abstain' always takes 'from' when holding back or keeping away from something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q3",
+      "question": "Our rivers abound _____ fish during the monsoon season.",
+      "options": [
+        "of",
+        "by",
+        "with",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "When the place comes first ('rivers'), use 'abound with'. When the thing comes first ('fish'), use 'abound in'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q4",
+      "question": "He was absent _____ school yesterday because of fever.",
+      "options": [
+        "at",
+        "in",
+        "to",
+        "from"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Absent' always pairs with 'from' to show the place or event missed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q5",
+      "question": "The suspect was accused _____ theft by the shop owner.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Accused' takes 'of' before the crime or wrongdoing.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q6",
+      "question": "I am quite accustomed _____ waking up early in the morning.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Accustomed to' means used to or familiar with a habit or lifestyle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q7",
+      "question": "Are you acquainted _____ the new branch manager?",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Acquainted with' means knowing or being familiar with a person or subject.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q8",
+      "question": "After reviewing the evidence, the court acquitted him _____ the charge.",
+      "options": [
+        "from",
+        "for",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Like 'accused of', 'acquit' takes 'of' before the charge or offense.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q9",
+      "question": "He travelled to Dhaka accompanied _____ his father.",
+      "options": [
+        "by",
+        "from",
+        "to",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Accompanied by' is used when one person goes along with another.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q10",
+      "question": "He completed the project according _____ his teacher's advice.",
+      "options": [
+        "with",
+        "to",
+        "by",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'According to' means following or matching someone's instructions or a source.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q11",
+      "question": "Only authorized staff have access _____ the main server room.",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "into"
+      ],
+      "correctIndex": 2,
+      "explanation": "The noun 'access' takes 'to' when referring to entry or permission.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q12",
+      "question": "This Bangla play was adapted _____ a classic short story by Rabindranath Tagore.",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "from"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Adapted from' points to the original source work; 'adapted for' shows the target audience, and 'adapted to' means suited to an ability.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q13",
+      "question": "Please add this final figure _____ the total amount.",
+      "options": [
+        "to",
+        "with",
+        "on",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Add ... to ...' is used when combining one number or item with another.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q14",
+      "question": "Unfortunately, the young man became addicted _____ gambling.",
+      "options": [
+        "with",
+        "to",
+        "in",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Addicted' always takes 'to' before a harmful habit or substance.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q15",
+      "question": "She is adept _____ classical music and plays the sitar well.",
+      "options": [
+        "to",
+        "for",
+        "in",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Adept in' means highly skilled or proficient in a field or subject.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q16",
+      "question": "Is this monthly allowance adequate _____ your basic needs?",
+      "options": [
+        "with",
+        "in",
+        "of",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Adequate to' means sufficient to meet a need or want.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q17",
+      "question": "Despite difficulties, I will adhere _____ my original study plan.",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Adhere to' means to stick firmly to a rule, belief, or plan.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q18",
+      "question": "His new house is adjacent _____ the central park.",
+      "options": [
+        "with",
+        "to",
+        "beside",
+        "from"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Adjacent' takes 'to' to mean next to or right beside.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q19",
+      "question": "Because of the storm, the committee meeting was adjourned _____ next Sunday.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Adjourned to' means postponed until a later specified date.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q20",
+      "question": "Your careless conduct admits _____ no excuse.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Admit of' means to leave room for or allow (used with abstract nouns like 'excuse' or 'delay').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q21",
+      "question": "After passing the entrance test, she was admitted _____ class VIII.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'admitted to' for enrolling in a class or institution, and 'admitted into' for physically entering a room.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q22",
+      "question": "Through smart marketing, our company gained a clear advantage _____ its rivals.",
+      "options": [
+        "of",
+        "over",
+        "with",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'take advantage of' an opportunity, but 'gain an advantage over' a competitor.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q23",
+      "question": "The new flexible schedule will be advantageous _____ working students.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Advantageous' takes 'to' before the person or group who benefits.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q24",
+      "question": "His short-term proposal is adverse _____ our long-term interests.",
+      "options": [
+        "against",
+        "with",
+        "from",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Adverse' takes 'to' (never 'against') to mean opposed or harmful to something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q25",
+      "question": "Grandparents always feel deep affection _____ their grandchildren.",
+      "options": [
+        "for",
+        "to",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The noun 'affection' takes 'for', whereas the adjective 'affectionate' takes 'to' or 'towards'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q26",
+      "question": "Please affix this postage stamp _____ the corner of the envelope.",
+      "options": [
+        "with",
+        "to",
+        "at",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Affix' takes 'to' (or 'on') when attaching a stamp, seal, or label.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q27",
+      "question": "The poor old man has been afflicted _____ gout for several years.",
+      "options": [
+        "at",
+        "by",
+        "with",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'afflicted with' for an illness or disease, and 'afflicted at' for grief over a sad event.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q28",
+      "question": "Do not be afraid _____ making mistakes when speaking English.",
+      "options": [
+        "from",
+        "to",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Afraid' always takes 'of' (never 'from') before what causes fear.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q29",
+      "question": "I agree _____ you on this point, though others may doubt it.",
+      "options": [
+        "with",
+        "to",
+        "on",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'agree with' a person, 'agree on' a point/issue, and 'agree to' a proposal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q30",
+      "question": "The cool mountain climate of Sylhet is very agreeable _____ me.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Agreeable' takes 'to' when something feels pleasant or suitable to someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q31",
+      "question": "The photographer aimed his camera _____ the flying kingfisher.",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Aim' takes 'at' when pointing directly toward a target.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q32",
+      "question": "What I felt watching him struggle was something akin _____ pity.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Akin' takes 'to' to mean similar or closely related in nature.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q33",
+      "question": "The mother was deeply alarmed _____ her child's safety in the flood.",
+      "options": [
+        "for",
+        "at",
+        "by",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'alarmed for' when worried about someone's safety, and 'alarmed at/by' when shocked by sudden news.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q34",
+      "question": "Sadly, he has been alienated _____ his closest friends after the dispute.",
+      "options": [
+        "to",
+        "from",
+        "of",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Alienated' takes 'from' (cut off from people), while 'alien' takes 'to' (foreign to one's nature).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q35",
+      "question": "At sunrise, the Buriganga river is alive _____ colourful country boats.",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Alive with' means bustling and full of activity; 'alive to' means conscious or aware of.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q36",
+      "question": "The two neighbouring nations formed a trade alliance _____ each other.",
+      "options": [
+        "to",
+        "for",
+        "by",
+        "with"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Alliance with' and 'allied with' refer to partnering up; 'allied to' means similar in nature.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q37",
+      "question": "Fifty company shares were allotted _____ each senior employee.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Allot' takes 'to' when assigning a share or portion to someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q38",
+      "question": "In her opening speech, the principal alluded _____ the school's founding story.",
+      "options": [
+        "at",
+        "to",
+        "on",
+        "about"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Allude' always takes 'to' when referring indirectly to something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q39",
+      "question": "Wise students keep aloof _____ bad company before exams.",
+      "options": [
+        "of",
+        "off",
+        "from",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Aloof' takes 'from' to mean staying away or keeping a safe distance.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q40",
+      "question": "Solar power is a clean alternative _____ fossil fuels.",
+      "options": [
+        "with",
+        "from",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "The noun/adjective 'alternative' takes 'to', while the verb 'alternate' takes 'with'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q41",
+      "question": "Everyone in the hall was amazed _____ her calm courage.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Amazed at' expresses wonder or surprise at someone's conduct or skill.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q42",
+      "question": "He is fiercely ambitious _____ high rank in the civil service.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'ambitious' takes 'of', whereas the noun 'ambition' takes 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    }
+  ],
+  "written": []
+}

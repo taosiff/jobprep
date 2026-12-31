@@ -69,6 +69,7 @@ interface SubjectsViewProps {
   onOpenStudio: () => void;
   savedRevisionSets: SavedRevisionSet[];
   onToggleSavedRevisionSet: (item: Omit<SavedRevisionSet, 'addedAt'>) => void;
+  finishedVisualCardIds: string[];
 }
 
 function getCompletionStyle(progress?: ChapterProgress) {
@@ -189,6 +190,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   onOpenStudio,
   savedRevisionSets,
   onToggleSavedRevisionSet,
+  finishedVisualCardIds,
 }) => {
   const [selectedGroup, setSelectedGroup] = useState<string>('ALL');
   const [statusFilter, setStatusFilter] = useState<
@@ -201,6 +203,10 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   const savedSetIdSet = useMemo(
     () => new Set(savedRevisionSets.map((s) => s.id)),
     [savedRevisionSets]
+  );
+  const finishedVisualSet = useMemo(
+    () => new Set(finishedVisualCardIds),
+    [finishedVisualCardIds]
   );
 
   const statusById = useMemo(() => {
@@ -227,6 +233,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   const renderSetsOf30 = (chapter: StudyChapter) => {
     const isPrevBank =
       chapter.partId === 'english-grammar' ||
+      chapter.partId === 'english-idioms' ||
+      chapter.partId === 'english-prepositions' ||
       chapter.partId === 'cliffs-toefl' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
@@ -1387,6 +1395,24 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                                 {cStyle.badgeText}
                               </span>
                             )}
+                            {chapter.visualCards && chapter.visualCards.length > 0 && (() => {
+                              const totalV = chapter.visualCards.length;
+                              const doneV = chapter.visualCards.reduce(
+                                (acc, vc) => acc + (finishedVisualSet.has(vc.id) ? 1 : 0),
+                                0
+                              );
+                              const badgeCls =
+                                doneV === totalV
+                                  ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
+                                  : doneV > 0
+                                  ? 'bg-indigo-50 text-indigo-800 border border-indigo-200'
+                                  : 'bg-slate-100 text-slate-600 border border-slate-200';
+                              return (
+                                <span className={`inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold ${badgeCls}`}>
+                                  {doneV > 0 ? `✓ ${doneV}/${totalV} finished` : `0/${totalV} words`}
+                                </span>
+                              );
+                            })()}
 
                             {status === 'OVERDUE' && (
                               <span className="inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
@@ -1447,10 +1473,14 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                         <div className="pl-7 lg:pl-0 flex flex-wrap items-center gap-2 shrink-0">
                           <button
                             onClick={() => onOpenChapterReader(chapter)}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium cursor-pointer ${
+                              chapter.visualCards && chapter.visualCards.length > 0
+                                ? 'border-emerald-300 bg-emerald-50 text-emerald-900 font-semibold hover:bg-emerald-100'
+                                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                            }`}
                           >
-                            <BookOpen className="h-3.5 w-3.5 text-slate-500" />
-                            Study
+                            <BookOpen className={`h-3.5 w-3.5 ${chapter.visualCards && chapter.visualCards.length > 0 ? 'text-emerald-600' : 'text-slate-500'}`} />
+                            {chapter.visualCards && chapter.visualCards.length > 0 ? 'Visual Study' : 'Study'}
                           </button>
                           {chapter.mcqs.length > 0 && (
                             <>

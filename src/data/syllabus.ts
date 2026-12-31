@@ -28,6 +28,8 @@ const GEORGE_GK_BD = 'resource/George GK.pdf';
 const PETRO_EMINENT = 'resource/731281667-পেট-রোবাংলা-Eminent-Publication.pdf';
 const BUET_NONDEPT = 'resource/buet based/Buet-Non-Dept-Mcq.pdf';
 const CLIFFS_TOEFL = 'resource/iba based/ENGLISH/cliffs toefl preparation guide.pdf';
+const IDIOMS_PDF = 'resource/iba based/Idioms and Phrases for competitive exam.pdf';
+const PREPS_PDF = 'resource/iba based/Some important Appropriate Prepositions.pdf';
 const SC_502 = 'resource/iba based/ENGLISH/Sentence_Completion_Questions.pdf';
 const WS_SET1 = 'resource/iba based/vocab/Word_Smart_1_Set01_Words_01_10.pdf';
 const WS_BOOK = 'resource/iba based/ENGLISH/Word_Smart_1_COMPLETE_16_Parts_Master_Book.pdf';
@@ -54,6 +56,136 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
             'Hard Idioms & Traps',
           ],
           resources: [PHENOM_ENG],
+        },
+      ],
+    },
+    {
+      id: 'english-idioms',
+      label: 'Idioms & Phrases',
+      banglaLabel: 'বাগধারা ও প্রবাদ — Visual Deck',
+      description:
+        'All idioms & phrases from the competitive exam book with illustrations, super-simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints',
+      chapters: [
+        {
+          id: 'english-idioms-01',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 01: Aviation, Sports & Classic Source Phrases (pp. 1–10)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+        {
+          id: 'english-idioms-02',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 02: Phrases from Various Sources (pp. 11–20)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+        {
+          id: 'english-idioms-03',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 03: Idioms & Origins (pp. 21–30)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+        {
+          id: 'english-idioms-04',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 04: Idioms & Origins (pp. 31–40)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+        {
+          id: 'english-idioms-05',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 05: Everyday Idioms & Origins (pp. 41–49)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+        {
+          id: 'english-idioms-06',
+          group: 'Visual Study Sets (with Daily Checkpoints)',
+          title: 'Set 06: Everyday Idioms & Origins (pp. 50–57)',
+          topics: ['Origin Stories', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [IDIOMS_PDF],
+        },
+      ],
+    },
+    {
+      id: 'english-prepositions',
+      label: 'Appropriate Prepositions',
+      banglaLabel: 'যথাযথ Preposition A–Z — Visual Deck',
+      description:
+        'All 540+ Appropriate Prepositions (A–Z) with highlighted preposition badges, simple plain-word explanations, Bangla meanings, memory pictures & daily checkpoints',
+      chapters: [
+        {
+          id: 'english-prep-01-a1',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 01: A (Abide–Ambition)',
+          topics: ['Letter A', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-02-a2',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 02: A (Amenable–Aware)',
+          topics: ['Letter A', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-03-b',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 03: B (Bask–Buy)',
+          topics: ['Letter B', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-04-c',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 04: C (Capable–Credit)',
+          topics: ['Letter C', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-05-d-e',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 05: D–E (Dawn–Exult)',
+          topics: ['Letters D–E', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-06-f-h',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 06: F–H (Faith–Hurtful)',
+          topics: ['Letters F–H', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-07-i-l',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 07: I–L (Identical–Loyal)',
+          topics: ['Letters I–L', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-08-m-p',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 08: M–P (Mad–Pry)',
+          topics: ['Letters M–P', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-09-q-r',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 09: Q–R (Qualified–Rob)',
+          topics: ['Letters Q–R', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
+        },
+        {
+          id: 'english-prep-10-s-z',
+          group: 'A–Z Visual Preposition Sets (with Daily Checkpoints)',
+          title: 'Set 10: S–Z (Sacred–Zest)',
+          topics: ['Letters S–Z', 'Visual Cards', 'Daily Checkpoints'],
+          resources: [PREPS_PDF],
         },
       ],
     },

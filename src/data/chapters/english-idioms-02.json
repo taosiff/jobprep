@@ -1,0 +1,761 @@
+{
+  "id": "english-idioms-02",
+  "subject": "english",
+  "partId": "english-idioms",
+  "title": "Set 02: Nautical, Religion, Sports and Games & Obsolete References (pp. 11–20)",
+  "subtitle": "Visual Idioms & Phrases — 26 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": ["IBA", "BIBM", "BPSC", "BUET"],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 11–20)",
+  "heroImageUrl": "visuals/idioms-aviation-sports.jpg",
+  "summaryPoints": [
+    "Nautical idioms (pp. 11–12) come from sailors and ships: 'under the weather', 'passed with flying colors', 'round robin', 'show your true colors', and 'square meal'.",
+    "Religion-linked idioms (pp. 12–13) come from medieval customs, scripture, and sacred traditions: 'knock on wood', 'straight and narrow', and 'white elephant'.",
+    "Sports and games idioms (pp. 14–15) come from racing, cricket, boxing, and baseball: 'down to the wire', 'hat trick', 'take a dive', and 'upper hand'.",
+    "Obsolete-reference idioms (pp. 16–20) preserve old objects and habits—pirate knives, candles, church bells, gas stoves, dimes, blacksmith irons, and campaign wagons."
+  ],
+  "quickFormulasOrRules": [
+    "Picture the ship or warship first for Nautical phrases: flags ('colors') mean identity or pride, going below deck escapes bad weather, and a square tray holds a full meal.",
+    "For Sports idioms, freeze the final second of the match: the finish-line tape ('wire'), 3 wickets ('hat trick'), faking a fall ('dive'), or grabbing higher on the bat ('upper hand').",
+    "When an idiom mentions an old object (a dime, a candle, an iron in the fire, a bandwagon), ask 'How did people use this 100+ years ago?'—the literal scene gives away the meaning instantly."
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-02-fc-1",
+      "front": "Under the weather",
+      "back": "Feeling slightly sick or unwell (অসুস্থ হওয়া)",
+      "mnemonic": "Seasick sailors went below deck to escape bad weather and heavy rocking.",
+      "tag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-fc-2",
+      "front": "Passed with flying colors",
+      "back": "Did much better than expected; succeeded brilliantly (প্রত্যাশার চেয়েও ভালো করা)",
+      "mnemonic": "Proud sailing ships raised their flags ('colors') high when cruising past other ships.",
+      "tag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-fc-3",
+      "front": "White elephant",
+      "back": "Something very expensive to keep that gives little useful value (ব্যয়বহুল অথচ অকার্যকর বস্তু)",
+      "mnemonic": "A sacred Burmese white elephant could not work, yet eating royal food bankrupted its owner.",
+      "tag": "Religion"
+    },
+    {
+      "id": "english-idioms-02-fc-4",
+      "front": "Down to the wire",
+      "back": "Decided only at the very last second (শেষ মুহূর্ত পর্যন্ত অনিশ্চিত)",
+      "mnemonic": "In close horse races, a thin string ('wire') at the finish line shows who wins by an inch.",
+      "tag": "Sports and games"
+    },
+    {
+      "id": "english-idioms-02-fc-5",
+      "front": "Can't hold a candle to",
+      "back": "Far less skilled or capable than someone else (সমকক্ষ না হওয়া)",
+      "mnemonic": "Before electricity, an unskilled helper only held the candle while the master worked.",
+      "tag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-fc-6",
+      "front": "Close but no cigar",
+      "back": "Almost succeeded, but fell slightly short (সাফল্যের দ্বারপ্রান্তে পৌঁছেও ব্যর্থ হওয়া)",
+      "mnemonic": "Old carnival shooting stalls gave cigars as prizes—a near miss got zero cigars.",
+      "tag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-fc-7",
+      "front": "Irons in the fire",
+      "back": "Having several plans, jobs, or opportunities going at the same time (একই সাথে একাধিক সুযোগ হাতে রাখা)",
+      "mnemonic": "A blacksmith heats multiple iron rods at once so one is always red-hot and ready.",
+      "tag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-fc-8",
+      "front": "Jump on the bandwagon",
+      "back": "Copy everyone else and join whatever is suddenly popular (জনপ্রিয় স্রোতে গা ভাসানো)",
+      "mnemonic": "Crowds hopped onto a candidate's noisy parade band wagon once they saw it winning.",
+      "tag": "Obsolete References"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-02-vc-01",
+      "term": "Under the weather",
+      "category": "Nautical",
+      "simpleMeaning": "To feel ill or slightly sick",
+      "banglaMeaning": "অসুস্থ হওয়া / শরীর খারাপ লাগা",
+      "simpleExplanation": "It means you are feeling sick or not at your best. Long ago, passengers on wooden ships got seasick in rough storms, so they went down below the deck—literally underneath the bad weather—where the boat rocked less.",
+      "example": "I'd love to help you move all your furniture next weekend, but I expect to be feeling a bit under the weather.",
+      "memoryPicture": "A seasick sailor wrapped in a blanket under the ship's deck while rain lashes the roof above.",
+      "visualSceneIcon": "🤒"
+    },
+    {
+      "id": "english-idioms-02-vc-02",
+      "term": "Passed with flying colors",
+      "category": "Nautical",
+      "simpleMeaning": "To succeed far better than expected",
+      "banglaMeaning": "প্রত্যাশার চেয়েও ভালোভাবে সফল হওয়া",
+      "simpleExplanation": "It means passing a test or challenge easily with top marks. In old sailing days, 'colors' meant a ship's flags—ships sailing proudly past another ship or returning victorious flew all their bright flags high in the wind.",
+      "example": "The emission test is tough, but my car passed with flying colors.",
+      "memoryPicture": "A tall wooden ship gliding past the harbor with bright flags snapping proudly in the breeze.",
+      "visualSceneIcon": "🚩"
+    },
+    {
+      "id": "english-idioms-02-vc-03",
+      "term": "Round robin",
+      "category": "Nautical",
+      "simpleMeaning": "Taking turns one after another in a repeating circle",
+      "banglaMeaning": "একই ক্রমে পালাক্রমে অংশ নেওয়া",
+      "simpleExplanation": "It means everyone takes turns in the same repeating order, or joins together equally. Centuries ago, British sailors planning a protest signed their names in a circle on paper so officers could not tell who the ringleader was.",
+      "example": "Everyone in this family will take round robin turns putting out the trash—everyone, that is, except me.",
+      "memoryPicture": "Sailors gathered around a lantern signing their names in a neat circle so no single name is first.",
+      "visualSceneIcon": "🔄"
+    },
+    {
+      "id": "english-idioms-02-vc-04",
+      "term": "Show your true colors",
+      "category": "Nautical",
+      "simpleMeaning": "To reveal your real character, feelings, or intentions",
+      "banglaMeaning": "নিজের প্রকৃত রূপ প্রকাশ করা",
+      "simpleExplanation": "It means dropping a fake act and showing who you really are. Old warships carried flags ('colors') of many nations to fool enemies from afar, but sea rules required hoisting their true national flag before firing.",
+      "example": "Everyone is on best behavior on the first date, but soon enough you will show your true colors.",
+      "memoryPicture": "A ship pulling down a fake flag and raising its real skull-or-nation banner right before battle.",
+      "visualSceneIcon": "🏴‍☠️"
+    },
+    {
+      "id": "english-idioms-02-vc-05",
+      "term": "Square meal",
+      "category": "Nautical",
+      "simpleMeaning": "A full, balanced, and nutritious meal",
+      "banglaMeaning": "পুষ্টিকর ও পরিপূর্ণ খাবার",
+      "simpleExplanation": "It means a proper, filling, healthy meal rather than just snacks. On 1700s British warships like HMS Victory, breakfast and lunch were light bread and drink, while the main meat dinner was served on a square wooden tray.",
+      "example": "Snacks are tasty but full of sugar; the only way to get a good square meal today is to cook proper food.",
+      "memoryPicture": "A sailor holding a sturdy square wooden tray heaped with warm meat, vegetables, and bread.",
+      "visualSceneIcon": "🍱"
+    },
+    {
+      "id": "english-idioms-02-vc-06",
+      "term": "Knock on wood",
+      "category": "Religion",
+      "simpleMeaning": "Said to hope good luck continues and bad luck stays away",
+      "banglaMeaning": "ভাগ্য সুপ্রসন্ন থাকলে / নজর না লাগুক",
+      "simpleExplanation": "People say this (and tap a wooden table) right after saying something lucky, hoping nothing spoils it. One medieval story says people touched wooden relics believed to be from the Cross for blessing and good luck.",
+      "example": "I am sure that your tax returns will not be audited, knock on wood.",
+      "memoryPicture": "Someone smiling after good news and tapping their knuckles twice on a solid oak desk.",
+      "visualSceneIcon": "🪵"
+    },
+    {
+      "id": "english-idioms-02-vc-07",
+      "term": "Straight and narrow",
+      "category": "Religion",
+      "simpleMeaning": "An honest, rule-abiding life that stays out of trouble",
+      "banglaMeaning": "সৎ ও ঝামেলামুক্ত পথে থাকা",
+      "simpleExplanation": "Being on the 'straight and narrow' means living honestly and avoiding bad habits or crime. It comes from the Bible (Matthew 7:14) and John Bunyan's 'The Pilgrim's Progress', where the safe path to heaven is straight and narrow.",
+      "example": "Ever since getting out of jail on bond, I have been on the straight and narrow.",
+      "memoryPicture": "A clean, narrow stone footpath leading straight up a sunny hill while messy side trails lead into mud.",
+      "visualSceneIcon": "🛤️"
+    },
+    {
+      "id": "english-idioms-02-vc-08",
+      "term": "White elephant",
+      "category": "Religion",
+      "simpleMeaning": "Something costly to own or maintain that gives little real benefit",
+      "banglaMeaning": "ব্যয়বহুল অথচ অকার্যকর বস্তু",
+      "simpleExplanation": "A white elephant is a grand possession that drains your money without being useful. In ancient Burma, rare white elephants were sacred and forbidden to work—so a king could ruin an enemy simply by gifting him one to feed and pamper.",
+      "example": "The old bridge became a white elephant because repairs cost millions while few cars used it.",
+      "memoryPicture": "A giant gleaming white elephant eating baskets of gold coins while refusing to lift a single log.",
+      "visualSceneIcon": "🐘"
+    },
+    {
+      "id": "english-idioms-02-vc-09",
+      "term": "Down to the wire",
+      "category": "Sports and games",
+      "simpleMeaning": "Undecided until the very last second",
+      "banglaMeaning": "শেষ মুহূর্ত পর্যন্ত অনিশ্চিত থাকা",
+      "simpleExplanation": "When a race, match, or task goes 'down to the wire', the result is unknown until the final moment. In horse and foot races, a thin string or tape—called 'the wire'—was stretched across the finish line to see who touched it first.",
+      "example": "We almost missed our flight; it came right down to the wire because heavy traffic forced us to run to the gate.",
+      "memoryPicture": "Two sprinters leaning forward neck-and-neck, millimeters away from snapping the finish-line tape.",
+      "visualSceneIcon": "🏁"
+    },
+    {
+      "id": "english-idioms-02-vc-10",
+      "term": "Hat trick",
+      "category": "Sports and games",
+      "simpleMeaning": "Achieving three wins or big successes in a row",
+      "banglaMeaning": "পরপর তিনটি সাফল্য / হ্যাটট্রিক",
+      "simpleExplanation": "It means scoring three goals, taking three wickets, or winning three times consecutively. It began in English cricket when a bowler dismissed three batsmen on three straight balls—a feat once rewarded with a brand-new hat.",
+      "example": "Our striker pulled off a hat trick by scoring three goals in the second half.",
+      "memoryPicture": "A cricket bowler cheering with three fingers raised while fans toss hats into the air.",
+      "visualSceneIcon": "🎩"
+    },
+    {
+      "id": "english-idioms-02-vc-11",
+      "term": "Take a dive",
+      "category": "Sports and games",
+      "simpleMeaning": "To lose a match or competition on purpose",
+      "banglaMeaning": "ইচ্ছা করে হেরে যাওয়া",
+      "simpleExplanation": "It means pretending to lose fairly when you actually threw the game on purpose. Dishonest boxers who were bribed to lose would dramatically dive onto the ring mat after a weak punch to make it look like a real knockout.",
+      "example": "Some salesmen playfully take a dive when playing a casual round of golf with important clients.",
+      "memoryPicture": "A boxer dramatically flopping flat onto the canvas after barely being tapped on the shoulder.",
+      "visualSceneIcon": "🥊"
+    },
+    {
+      "id": "english-idioms-02-vc-12",
+      "term": "Upper hand",
+      "category": "Sports and games",
+      "simpleMeaning": "Control or advantage over a situation",
+      "banglaMeaning": "পরিস্থিতি নিয়ন্ত্রণে রাখা / সুবিধাজনক অবস্থান",
+      "simpleExplanation": "Having the upper hand means holding the advantage or being in charge. In old street baseball, two captains took turns gripping higher and higher up a bat—whoever got the top ('upper') hand won the right to bat first.",
+      "example": "With solid evidence in our folder, our legal team clearly holds the upper hand in the negotiation.",
+      "memoryPicture": "Two players stacking their fists up a wooden baseball bat until one hand sits triumphantly on top.",
+      "visualSceneIcon": "⚾"
+    },
+    {
+      "id": "english-idioms-02-vc-13",
+      "term": "Armed to the teeth",
+      "category": "Obsolete References",
+      "simpleMeaning": "Carrying a huge number of weapons; fully prepared for a fight",
+      "banglaMeaning": "অস্ত্রশস্ত্রে সুসজ্জিত হওয়া",
+      "simpleExplanation": "It means carrying every weapon or tool you can possibly hold. In the 1600s, Caribbean pirates used single-shot pistols that couldn't reload fast, so they strapped several guns and swords to their belts—and even clenched a knife in their teeth.",
+      "example": "The security guards at the central vault were armed to the teeth.",
+      "memoryPicture": "A fierce pirate wearing six pistols across his chest and biting a gleaming dagger between his teeth.",
+      "visualSceneIcon": "🗡️"
+    },
+    {
+      "id": "english-idioms-02-vc-14",
+      "term": "Busting your chops",
+      "category": "Obsolete References",
+      "simpleMeaning": "Teasing, nagging, or giving someone a hard time",
+      "banglaMeaning": "হেয় প্রতিপন্ন করা / খোঁচা দিয়ে বিরক্ত করা",
+      "simpleExplanation": "It means playfully teasing or pestering someone with sharp remarks. Around 1900, thick sideburns were called 'mutton chops', so 'a bust in the chops' meant a smack in the jaw—later softening into verbal teasing.",
+      "example": "Don't get mad at my joke; I am just busting your chops.",
+      "memoryPicture": "A grinning friend poking fun at a man with giant fluffy 1900s sideburns.",
+      "visualSceneIcon": "💈"
+    },
+    {
+      "id": "english-idioms-02-vc-15",
+      "term": "Can't hold a candle to",
+      "category": "Obsolete References",
+      "simpleMeaning": "Far less skilled or impressive than someone or something else",
+      "banglaMeaning": "কারো সমকক্ষ না হওয়া / অনেক কম যোগ্য হওয়া",
+      "simpleExplanation": "It means one person or product doesn't even come close to another's quality. Before electric bulbs, a master craftsman working in the dark needed an assistant just to hold a candle—if you couldn't even hold the candle, you had zero skill.",
+      "example": "When it comes to speed and handling, that old sedan can't hold a candle to a modern sports car.",
+      "memoryPicture": "A clumsy apprentice trembling while holding a dripping candle beside a master watchmaker.",
+      "visualSceneIcon": "🕯️"
+    },
+    {
+      "id": "english-idioms-02-vc-16",
+      "term": "Clear as a bell",
+      "category": "Obsolete References",
+      "simpleMeaning": "Very easy to hear or understand completely",
+      "banglaMeaning": "একদম সুস্পষ্ট ও সহজে বোধগম্য",
+      "simpleExplanation": "It means a voice, instruction, or idea is crystal clear with zero confusion. Before sirens and speakers, large church bells rang one pure, unmistakable tone across miles of town—and in the 1910s, Sonora phonographs made it their sound-quality slogan.",
+      "example": "You don't have to repeat yourself; your message is clear as a bell.",
+      "memoryPicture": "A shiny brass church bell ringing one pure golden wave across a quiet morning village.",
+      "visualSceneIcon": "🔔"
+    },
+    {
+      "id": "english-idioms-02-vc-17",
+      "term": "Close but no cigar",
+      "category": "Obsolete References",
+      "simpleMeaning": "Almost succeeding, yet narrowly missing the goal",
+      "banglaMeaning": "সাফল্যের খুব কাছে গিয়েও ব্যর্থ হওয়া",
+      "simpleExplanation": "It means a great try that fell just short of winning. At old-time American carnivals, shooting-booth games handed out cigars as prizes—if your shot grazed the target edge, the barker shouted 'Close, but no cigar!'",
+      "example": "That last-second free throw bounced off the rim—close, but no cigar.",
+      "memoryPicture": "A carnival dart landing one millimeter outside the bullseye while the prize cigar box snaps shut.",
+      "visualSceneIcon": "🎯"
+    },
+    {
+      "id": "english-idioms-02-vc-18",
+      "term": "Cooking with gas",
+      "category": "Obsolete References",
+      "simpleMeaning": "Working fast, smoothly, and making rapid progress",
+      "banglaMeaning": "খুব দ্রুত ও দক্ষতার সাথে কাজ করা",
+      "simpleExplanation": "You say 'Now we're cooking with gas!' when things suddenly speed up and go brilliantly. When gas stoves arrived in the 1800s to replace slow wood fires, ads boasted that gas was way faster, cleaner, and easier than wood.",
+      "example": "After struggling with dull hand tools, these power tools will make you feel like you are really cooking with gas.",
+      "memoryPicture": "A slow smoky log fire instantly replaced by bright blue gas flames boiling a pot in seconds.",
+      "visualSceneIcon": "🔥"
+    },
+    {
+      "id": "english-idioms-02-vc-19",
+      "term": "Dressed to a tea",
+      "category": "Obsolete References",
+      "simpleMeaning": "Dressed neatly and stylishly with care for every detail",
+      "banglaMeaning": "কেতাদুরস্ত ও পরিপাটি পোশাক পরা",
+      "simpleExplanation": "It means wearing sharp, neat, carefully matched clothes. It is a shortened way of saying 'dressed for a tea'—because in the Victorian era, formal afternoon high tea required spotless, proper outfits from head to toe.",
+      "example": "Beware of any door-to-door salesman who is dressed to a tea, smiles too much, and talks too fast.",
+      "memoryPicture": "A gentleman in a crisp pressed suit and polished shoes holding a delicate Victorian teacup.",
+      "visualSceneIcon": "🫖"
+    },
+    {
+      "id": "english-idioms-02-vc-20",
+      "term": "Dressed to the nines",
+      "category": "Obsolete References",
+      "simpleMeaning": "Dressed in glamorous, show-stopping, expensive clothes",
+      "banglaMeaning": "জাঁকজমকপূর্ণ ও দারুণভাবে সজ্জিত",
+      "simpleExplanation": "It means wearing your absolute fanciest, most eye-catching outfit for a big occasion. Tailor folklore says a top-grade bespoke suit required nine full yards of fine fabric so every pattern aligned cleanly without cutting corners.",
+      "example": "New Year's Eve is the one night of the year when everyone likes to go out dressed to the nines.",
+      "memoryPicture": "A tailor unrolling nine gleaming yards of silk and wool to sew a dazzling gala outfit.",
+      "visualSceneIcon": "👔"
+    },
+    {
+      "id": "english-idioms-02-vc-21",
+      "term": "Drop a dime",
+      "category": "Obsolete References",
+      "simpleMeaning": "To make a telephone call (often to report someone)",
+      "banglaMeaning": "ফোন কল করা (অনেক সময় কারো বিরুদ্ধে তথ্য দিতে)",
+      "simpleExplanation": "It simply means picking up the phone and making a call (or tipping off authorities). Decades ago, public street pay phones cost just 10 cents—so calling someone literally meant dropping a dime coin into the phone slot.",
+      "example": "Don't be such a stranger; drop a dime and call me sometime.",
+      "memoryPicture": "A hand sliding a shiny silver 10-cent dime coin into the slot of a vintage street pay phone.",
+      "visualSceneIcon": "🪙"
+    },
+    {
+      "id": "english-idioms-02-vc-22",
+      "term": "Hold your feet to the fire",
+      "category": "Obsolete References",
+      "simpleMeaning": "To strictly force someone to keep a promise or take responsibility",
+      "banglaMeaning": "প্রতিশ্রুতি রক্ষায় বা জবাবদিহিতে বাধ্য করা",
+      "simpleExplanation": "It means refusing to let someone wriggle out of a commitment or deal. It comes from harsh medieval interrogations during the Crusades, when flames were held near a prisoner's feet until they confessed or gave in.",
+      "example": "You made a fair bet with me on the final match, and I am going to hold your feet to the fire for payment.",
+      "memoryPicture": "A stern referee pointing at a signed contract while warm campfire sparks flicker beside a runner's shoes.",
+      "visualSceneIcon": "🦶"
+    },
+    {
+      "id": "english-idioms-02-vc-23",
+      "term": "Irons in the fire",
+      "category": "Obsolete References",
+      "simpleMeaning": "Having multiple projects, plans, or opportunities active at once",
+      "banglaMeaning": "একই সাথে একাধিক কাজ বা সুযোগ হাতে রাখা",
+      "simpleExplanation": "Having 'many irons in the fire' means juggling several backup plans or job prospects together. A village blacksmith always kept several iron bars heating in the forge at once—when one cooled too fast to hammer, another red-hot bar was ready.",
+      "example": "I have been out of work for six months, but I now have a number of irons in the fire.",
+      "memoryPicture": "Four glowing orange iron rods resting side-by-side inside a blacksmith's roaring coal furnace.",
+      "visualSceneIcon": "⚒️"
+    },
+    {
+      "id": "english-idioms-02-vc-24",
+      "term": "Jump on the bandwagon",
+      "category": "Obsolete References",
+      "simpleMeaning": "To copy the crowd and support whatever is currently popular",
+      "banglaMeaning": "জনপ্রিয় স্রোতে গা ভাসানো / অন্ধ অনুকরণ করা",
+      "simpleExplanation": "It means joining a trend or backing a winner only after everyone else starts cheering. In old US election parades, a candidate rode with a lively brass band on a wagon—voters literally hopped onto the bandwagon to show support for the frontrunner.",
+      "example": "Whenever the home team starts winning the league, thousands of new fans jump on the bandwagon.",
+      "memoryPicture": "People running alongside a colorful horse-drawn parade wagon full of trumpeters and climbing aboard.",
+      "visualSceneIcon": "🎺"
+    },
+    {
+      "id": "english-idioms-02-vc-25",
+      "term": "Keep your pants on",
+      "category": "Obsolete References",
+      "simpleMeaning": "Calm down and wait patiently without getting upset",
+      "banglaMeaning": "ধৈর্য ধারণ করা / অস্থির না হওয়া",
+      "simpleExplanation": "It means 'slow down, relax, and be patient!' It grew as a humorous twist on the older idiom 'keep your shirt on', showing how people playfully swap words while keeping the exact same 'stay calm' message.",
+      "example": "I will be off the telephone in just a minute, so keep your pants on!",
+      "memoryPicture": "Someone tapping their watch impatiently while a friend holds up a calm 'Wait 1 minute!' hand sign.",
+      "visualSceneIcon": "👖"
+    },
+    {
+      "id": "english-idioms-02-vc-26",
+      "term": "Keep your shirt on",
+      "category": "Obsolete References",
+      "simpleMeaning": "Calm down, control your temper, and be patient",
+      "banglaMeaning": "মাথা ঠান্ডা রাখা / ধৈর্য ধরা",
+      "simpleExplanation": "It tells an angry or impatient person to cool off before doing something rash. Before factories made cheap clothes, handmade shirts were costly—so men about to start a fistfight took their shirts off first so they wouldn't tear; telling them 'keep your shirt on' meant 'don't fight, calm down!'",
+      "example": "Just keep your shirt on; dinner is almost ready to serve.",
+      "memoryPicture": "A man starting to unbutton his expensive shirt for a quarrel while a friend stops him and buttons it back up.",
+      "visualSceneIcon": "👕"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-02-q1",
+      "question": "What does the nautical idiom 'under the weather' mean?",
+      "options": [
+        "Feeling unwell or slightly ill",
+        "Enjoying a cool breeze on a ship deck",
+        "Getting caught in a sudden thunderstorm",
+        "Ignoring bad advice from a captain"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Under the weather' means to be ill (অসুস্থ হওয়া). Seasick passengers went below deck—literally under the rough weather—where the ship swayed less.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-q2",
+      "question": "If a student 'passed with flying colors', how did they perform?",
+      "options": [
+        "They barely scraped through on the final day",
+        "They succeeded far better than expected",
+        "They used colorful diagrams in their notebook",
+        "They withdrew before the final result"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Passed with flying colors' means to exceed expectations (প্রত্যাশার চেয়েও ভালো করা). Sailing ships raised their bright flags ('colors') proudly when passing other vessels.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-q3",
+      "question": "In 'The family takes round robin turns doing chores', what does 'round robin' mean?",
+      "options": [
+        "Refusing to share household work",
+        "Finishing all tasks simultaneously at once",
+        "Repeatedly taking turns in the same order",
+        "Appointing one permanent leader forever"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Round robin' means taking successive turns in a repeating order (পালাক্রমে অংশ নেওয়া), from sailors signing mutiny petitions in a circle so no leader stood out.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-q4",
+      "question": "When someone finally 'shows their true colors', what do they do?",
+      "options": [
+        "Paint their house in bright shades",
+        "Hide their real motives behind politeness",
+        "Hoist a foreign flag to confuse rivals",
+        "Reveal their real intentions, personality, or behavior"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Show your true colors' means revealing your genuine character or intentions (প্রকৃত রূপ প্রকাশ করা), like warships hoisting their true national flag before battle.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-q5",
+      "question": "Which phrase describes a filling, balanced, and nutritious meal?",
+      "options": [
+        "Square meal",
+        "Round robin",
+        "Upper hand",
+        "White elephant"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 'square meal' is a nutritious, substantial meal (পুষ্টিকর খাবার), named after the square wooden trays used to serve hot meat dinners on 1700s British warships.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-02-q6",
+      "question": "Why do people say 'knock on wood' right after mentioning good news?",
+      "options": [
+        "To announce that they are leaving the room",
+        "To hope good luck continues and ward off misfortune",
+        "To test whether a wooden table is hollow",
+        "To signal the start of a formal meeting"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Knock on wood' means 'if good luck is willing' (ভাগ্য সুপ্রসন্ন হলে), linked to the medieval habit of touching wooden relics for blessing and protection.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Religion"
+    },
+    {
+      "id": "english-idioms-02-q7",
+      "question": "What does 'staying on the straight and narrow' mean?",
+      "options": [
+        "Traveling only along paved highways",
+        "Arguing stubbornly over tiny details",
+        "Living honestly and staying out of trouble",
+        "Following a strict low-calorie diet"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Straight and narrow' means staying out of trouble on an honest path (সৎ ও ঝামেলামুক্ত পথে থাকা), drawn from Matthew 7:14 and 'The Pilgrim's Progress'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Religion"
+    },
+    {
+      "id": "english-idioms-02-q8",
+      "question": "An unused stadium that costs millions in upkeep is best called a:",
+      "options": [
+        "Hat trick",
+        "Square meal",
+        "Bandwagon",
+        "White elephant"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 'white elephant' is something costly to obtain or maintain that gives little practical value (ব্যয়বহুল অথচ অকার্যকর বস্তু), from sacred Burmese elephants that could not be worked.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Religion"
+    },
+    {
+      "id": "english-idioms-02-q9",
+      "question": "If a contract negotiation goes 'down to the wire', it is:",
+      "options": [
+        "Undecided until the very last minute",
+        "Canceled early due to poor planning",
+        "Signed weeks ahead of the deadline",
+        "Sent over a telegraph wire for speed"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Down to the wire' means undecided until the end (শেষ মুহূর্ত পর্যন্ত অনিশ্চিত), referring to the string or tape stretched across a race finish line.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Sports and games"
+    },
+    {
+      "id": "english-idioms-02-q10",
+      "question": "Originally from cricket, what does 'hat trick' mean in general English?",
+      "options": [
+        "Pulling a rabbit out of a magician's hat",
+        "Accomplishing three successes or wins in a row",
+        "Wearing formal headwear to a stadium",
+        "Losing three matches by a narrow margin"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 'hat trick' means three consecutive wins or achievements (পরপর তিনটি সাফল্য), from a cricket bowler dismissing three batsmen with three straight balls.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Sports and games"
+    },
+    {
+      "id": "english-idioms-02-q11",
+      "question": "What does it mean when a competitor decides to 'take a dive'?",
+      "options": [
+        "They jump into a swimming pool to celebrate",
+        "They train twice as hard before the final",
+        "They intentionally fail or lose a game on purpose",
+        "They protest an unfair referee decision"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Take a dive' means to throw a match intentionally (ইচ্ছা করে হেরে যাওয়া), from bribed boxers falling dramatically onto the mat to fake a knockout.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Sports and games"
+    },
+    {
+      "id": "english-idioms-02-q12",
+      "question": "Which idiom means 'control or advantage in a situation'?",
+      "options": [
+        "Round robin",
+        "Close but no cigar",
+        "Drop a dime",
+        "Upper hand"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Upper hand' means having control or the advantage (পরিস্থিতি নিয়ন্ত্রণ করা), from sandlot baseball players alternating hands up a bat to decide who bats first.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Sports and games"
+    },
+    {
+      "id": "english-idioms-02-q13",
+      "question": "What does 'armed to the teeth' mean?",
+      "options": [
+        "Heavily armed with many weapons",
+        "Suffering from severe dental pain",
+        "Speaking harshly without thinking",
+        "Unprepared for a sudden emergency"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Armed to the teeth' means heavily armed (অস্ত্রে সুসজ্জিত হওয়া), recalling 1600s pirates who carried multiple pistols and held a knife in their teeth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q14",
+      "question": "If someone says 'I am just busting your chops', what are they doing?",
+      "options": [
+        "Offering you a hearty meat dinner",
+        "Teasing or saying things to annoy you playfully",
+        "Praising your work in front of the boss",
+        "Helping you shave thick sideburns"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Busting your chops' means teasing or harassing someone with remarks (খোঁচা দিয়ে বিরক্ত করা), derived from old 'mutton chop' sideburns and a figurative punch in the face.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q15",
+      "question": "In 'Our old laptop can't hold a candle to this new workstation', what does the idiom mean?",
+      "options": [
+        "It cannot stay lit during a power cut",
+        "It overheats whenever used at night",
+        "It is far less capable or inferior in skill/quality",
+        "It costs exactly the same as the new model"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Can't hold a candle to' means being far less skilled or inferior (সমকক্ষ না হওয়া)—an unskilled helper wasn't even trusted to hold the candle for a master worker.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q16",
+      "question": "Which idiom means 'easily and completely understood'?",
+      "options": [
+        "Under the weather",
+        "Take a dive",
+        "Dressed to the nines",
+        "Clear as a bell"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Clear as a bell' means unmistakably clear and easy to understand (সুস্পষ্ট), like the pure single note of a large church bell ringing across a town.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q17",
+      "question": "What does 'close but no cigar' express?",
+      "options": [
+        "Nearly achieving success, yet falling slightly short",
+        "Winning first prize effortlessly",
+        "Refusing to smoke in public places",
+        "Missing a target by a huge distance"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Close but no cigar' means almost succeeding without quite winning (সাফল্যের দ্বারপ্রান্তে পৌঁছেও ব্যর্থ হওয়া), from carnival games that awarded cigars only for exact hits.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q18",
+      "question": "When a team is finally 'cooking with gas', what is happening?",
+      "options": [
+        "They are taking a long lunch break",
+        "They are working fast and making rapid progress",
+        "They are wasting expensive fuel carelessly",
+        "They are arguing over old kitchen equipment"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cooking with gas' means working quickly and efficiently (খুব দ্রুত কাজ করা), coming from 1800s stove ads praising gas as faster than wood.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q19",
+      "question": "How does someone look if they are 'dressed to a tea'?",
+      "options": [
+        "Casually dressed in stained garden clothes",
+        "Wearing an oversized raincoat in summer",
+        "Very neatly dressed with careful attention to detail",
+        "Dressed in a hurry without combing their hair"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Dressed to a tea' means well dressed with attention to every detail (কেতাদুরস্ত ও পরিপাটি), from Victorian formal attire worn when 'dressed for a tea'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q20",
+      "question": "What does 'dressed to the nines' mean?",
+      "options": [
+        "Arriving at a party at nine o'clock sharp",
+        "Wearing nine layers of winter sweaters",
+        "Dressing plainly to avoid drawing attention",
+        "Dressed flamboyantly in one's finest, showy clothes"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Dressed to the nines' means dressed flamboyantly and impeccably (জাঁকজমকপূর্ণভাবে সজ্জিত), linked to top-grade suits crafted from nine full yards of fine fabric.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q21",
+      "question": "What does the old-school idiom 'drop a dime' mean?",
+      "options": [
+        "Make a phone call",
+        "Lose spare change on the street",
+        "Leave a generous tip at a café",
+        "Cancel a bank account immediately"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Drop a dime' means to make a phone call (ফোন কল করা), from the era when public pay phones cost 10 cents (one dime) per call.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q22",
+      "question": "If your manager says 'I will hold your feet to the fire on this deadline', what does she mean?",
+      "options": [
+        "She will warm up the office heater for you",
+        "She will strictly hold you accountable to keep your commitment",
+        "She will forgive any delay without asking questions",
+        "She will transfer your project to another department"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Hold your feet to the fire' means holding someone strictly accountable for a promise (প্রতিশ্রুতি রক্ষায় দায়বদ্ধ করা), traced back to medieval Crusade interrogations.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q23",
+      "question": "Someone who has 'several irons in the fire' is:",
+      "options": [
+        "Accidentally burning clothes while ironing",
+        "Stuck with only one risky backup option",
+        "Pursuing multiple opportunities or plans simultaneously",
+        "Refusing to start any new project until next year"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Irons in the fire' means having several active opportunities at once (একই সাথে একাধিক সুযোগ হাতে রাখা), just as blacksmiths heated multiple iron pieces together.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q24",
+      "question": "What does it mean to 'jump on the bandwagon'?",
+      "options": [
+        "Start a lonely protest against public opinion",
+        "Learn to play brass instruments in a parade",
+        "Walk away from a winning sports team",
+        "Do whatever everyone else is doing because it is popular"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Jump on the bandwagon' means copying the crowd and backing whatever is trendy (জনপ্রিয় স্রোতে গা ভাসানো), from crowds climbing onto a winning politician's parade band wagon.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q25",
+      "question": "When someone tells an impatient friend 'Keep your pants on!', what are they asking?",
+      "options": [
+        "Calm down and be patient",
+        "Run faster so you don't miss the bus",
+        "Change into formal trousers right away",
+        "Speak louder on the telephone"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Keep your pants on' means calm down and wait patiently (ধৈর্য ধারণ করা)—a playful modern variation of the older phrase 'keep your shirt on'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    },
+    {
+      "id": "english-idioms-02-q26",
+      "question": "Why did 'keep your shirt on' originally come to mean 'calm down, don't lose your temper'?",
+      "options": [
+        "Because sailors wore bright shirts to signal peace",
+        "Because people about to start a fight took off expensive shirts so they wouldn't tear",
+        "Because tailors banned shirtless customers from shops",
+        "Because cold weather made shirtless men sneeze"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Keep your shirt on' means calm down and be patient (মাথা ঠান্ডা রাখা). Handmade shirts used to be expensive, so men gearing up for a fight stripped them off first to protect them.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obsolete References"
+    }
+  ],
+  "written": []
+}

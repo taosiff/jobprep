@@ -1,0 +1,928 @@
+{
+  "id": "english-prep-03-b",
+  "subject": "english",
+  "partId": "english-prepositions",
+  "heroImageUrl": "visuals/prepositions-guide-a-g.jpg",
+  "title": "Set 03: B (Bask–Buy)",
+  "subtitle": "Visual Appropriate Prepositions — 31 Letter 'B' entries with simple plain-word explanations, Bangla meanings, memory pictures & exam MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Some Important Appropriate Prepositions (A–Z PDF)",
+  "summaryPoints": [
+    "Beg & Buy Word-Order Traps: You 'beg a favor OF a person', 'beg a person FOR a favor', and 'beg FOR help FROM a person'; similarly, you 'buy something OF a person' or 'FROM a shop'.",
+    "Blind & Blush Contrasts: 'Blind of/in' refers to physical eyes, while 'blind to' means ignoring faults or results; 'blush with' takes the feeling (shame), 'at' the mistake, and 'for' another person.",
+    "Born & Bound Splits: 'Born of' takes parents/lineage, while 'born in' takes a condition or place (poverty); 'bound for' points to a destination, 'bound by' a contract, and 'bound in' honor.",
+    "Burst & Busy Patterns: 'Burst into' is followed by a noun like tears or flames, whereas 'burst out' is followed by a -ing verb like laughing; 'busy' changes between at (desk), in (doing), with (things), and about (trivial matters)."
+  ],
+  "quickFormulasOrRules": [
+    "Beg & Buy Swap: Beg [THING] OF [PERSON] ↔ Beg [PERSON] FOR [THING] ↔ Beg FOR [THING] FROM [PERSON]. Buy [THING] OF [PERSON] / FROM [SHOP].",
+    "Blind Rule: Blind OF/IN (one eye or both eyes) • Blind TO (faults, duties, or consequences).",
+    "Burst Rule: Burst INTO + Noun (tears, song) • Burst OUT + Verb-ing (laughing, crying).",
+    "Born & Bound: Born OF (parents) vs Born IN (poverty) • Bound FOR (place) vs Bound BY (contract) vs Bound IN (honor)."
+  ],
+  "flashcards": [
+    {
+      "id": "english-prep-03-b-fc-01",
+      "front": "Beg (thing) of vs. Beg (person) for",
+      "back": "Beg a favor OF me ↔ Beg me FOR a favor ↔ Beg FOR help FROM me.",
+      "mnemonic": "Thing first = OF; Person first = FOR; Help first + person last = FOR ... FROM.",
+      "tag": "Word-Order Trap"
+    },
+    {
+      "id": "english-prep-03-b-fc-02",
+      "front": "Blind of/in vs. Blind to",
+      "back": "Blind of/in = cannot see with eyes; Blind to = ignores faults or consequences.",
+      "mnemonic": "Darkness IN the eye; turning a blind eye TO a mistake.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-03-b-fc-03",
+      "front": "Blessed with vs. Blessed in",
+      "back": "Blessed with = gifted with health or wealth; Blessed in = happy because of children or family.",
+      "mnemonic": "Hold good health WITH you; feel joy IN your children.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-03-b-fc-04",
+      "front": "Born of vs. Born in",
+      "back": "Born of = born from parents; Born in = born into poverty, wealth, or a place.",
+      "mnemonic": "Child OF parents; raised IN poverty.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-03-b-fc-05",
+      "front": "Bound for vs. Bound by vs. Bound in",
+      "back": "Bound for = heading to a place; Bound by = tied by a contract; Bound in = obliged in honor.",
+      "mnemonic": "Train FOR London, tied BY rope/contract, duty IN honor.",
+      "tag": "High-Yield Trio"
+    },
+    {
+      "id": "english-prep-03-b-fc-06",
+      "front": "Burst into vs. Burst out",
+      "back": "Burst into = suddenly start (tears/laughter as noun); Burst out = suddenly start (laughing/crying as -ing).",
+      "mnemonic": "Jump INTO tears (noun); shout OUT laughing (-ing).",
+      "tag": "Grammar Trap"
+    },
+    {
+      "id": "english-prep-03-b-fc-07",
+      "front": "Busy at / in / with / about",
+      "back": "At a desk; In doing work; With lessons/things; About nothing.",
+      "mnemonic": "Sit AT desk, dive IN action, work WITH books, fuss ABOUT nothing.",
+      "tag": "High-Yield Quartet"
+    },
+    {
+      "id": "english-prep-03-b-fc-08",
+      "front": "Bias against vs. Bias towards",
+      "back": "Bias against = unfair dislike for a person; Bias towards = leaning in favor of something.",
+      "mnemonic": "Push AGAINST someone unfairly; lean TOWARDS what you favor.",
+      "tag": "Confusable Pair"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-prep-03-b-vc-01",
+      "term": "Bask in",
+      "prepositionHighlight": "in",
+      "category": "Letter B",
+      "simpleMeaning": "Enjoy warm light or praise",
+      "banglaMeaning": "রোদ বা উষ্ণতা উপভোগ করা",
+      "simpleExplanation": "Use 'bask in' when someone sits comfortably enjoying sunshine, warmth, or praise. You sit inside the warm glow, so it takes 'in'.",
+      "example": "They were basking in the sun.",
+      "memoryPicture": "Picture a lazy cat stretched out IN a bright golden pool of winter sunlight.",
+      "visualSceneIcon": "☀️"
+    },
+    {
+      "id": "english-prep-03-b-vc-02",
+      "term": "Bar to",
+      "prepositionHighlight": "to",
+      "category": "Letter B",
+      "simpleMeaning": "An obstacle blocking the way",
+      "banglaMeaning": "বাধা বা প্রতিবন্ধকতা",
+      "simpleExplanation": "Use 'bar to' when one thing blocks or stops you from reaching a goal, job, or right. Think of a closed gate blocking the path TO something.",
+      "example": "There is no bar to his trying for the post.",
+      "memoryPicture": "Picture a heavy wooden bar blocking the road TO a shiny office door.",
+      "visualSceneIcon": "🚧"
+    },
+    {
+      "id": "english-prep-03-b-vc-03",
+      "term": "Bare of",
+      "prepositionHighlight": "of",
+      "category": "Letter B",
+      "simpleMeaning": "Completely empty or without something",
+      "banglaMeaning": "শূন্য বা বর্জিত",
+      "simpleExplanation": "Use 'bare of' when a place or surface has none of a thing left, such as grass, leaves, or furniture.",
+      "example": "The field is bare of grass.",
+      "memoryPicture": "Picture a dry brown cricket field stripped clean OF every single blade of grass.",
+      "visualSceneIcon": "🏜️"
+    },
+    {
+      "id": "english-prep-03-b-vc-04",
+      "term": "Based on",
+      "prepositionHighlight": "on",
+      "category": "Letter B",
+      "simpleMeaning": "Built upon facts or truth",
+      "banglaMeaning": "ভিত্তির ওপর প্রতিষ্ঠিত",
+      "simpleExplanation": "Use 'based on' when an idea, story, or judgment stands on top of real facts or evidence like a building on a foundation.",
+      "example": "What he says is based on truth.",
+      "memoryPicture": "Picture a sturdy brick house resting firmly ON a solid stone block labeled TRUTH.",
+      "visualSceneIcon": "🧱"
+    },
+    {
+      "id": "english-prep-03-b-vc-05",
+      "term": "Beg (a thing) of (a person)",
+      "prepositionHighlight": "of",
+      "category": "Letter B",
+      "simpleMeaning": "Ask someone politely for something",
+      "banglaMeaning": "কারো কাছে কিছু প্রার্থনা করা",
+      "simpleExplanation": "When the requested thing (or 'beg of you') comes first, use 'of' before the person. Contrast this with 'beg a person FOR a thing'.",
+      "example": "He begged the favor of me. I beg of you to keep quiet.",
+      "memoryPicture": "Picture a friend holding out a small note saying 'a favor' OF you with folded hands.",
+      "visualSceneIcon": "🙏"
+    },
+    {
+      "id": "english-prep-03-b-vc-06",
+      "term": "Beg (a person) for (a thing)",
+      "prepositionHighlight": "for",
+      "category": "Letter B",
+      "simpleMeaning": "Plead with someone for help",
+      "banglaMeaning": "কাউকে কিছুর জন্য অনুনয় করা",
+      "simpleExplanation": "When the person comes right after 'beg', use 'for' before the thing you want. Contrast: 'beg a favor OF me' vs 'beg me FOR a favor'.",
+      "example": "He begged me for the favor.",
+      "memoryPicture": "Picture someone grabbing your sleeve and pointing eagerly FOR a favor.",
+      "visualSceneIcon": "🥺"
+    },
+    {
+      "id": "english-prep-03-b-vc-07",
+      "term": "Beg for (a thing) from (a person)",
+      "prepositionHighlight": "for, from",
+      "category": "Letter B",
+      "simpleMeaning": "Ask for help from someone",
+      "banglaMeaning": "কারো কাছ থেকে সাহায্য চাওয়া",
+      "simpleExplanation": "When you put 'for + thing' first and then name the giver at the end, use 'from' before the person.",
+      "example": "He begged for help from me.",
+      "memoryPicture": "Picture a traveler reaching FOR a water bottle FROM a kind passerby.",
+      "visualSceneIcon": "🤲"
+    },
+    {
+      "id": "english-prep-03-b-vc-08",
+      "term": "Behave towards",
+      "prepositionHighlight": "towards",
+      "category": "Letter B",
+      "simpleMeaning": "Act kindly or rudely to others",
+      "banglaMeaning": "কারো প্রতি আচরণ করা",
+      "simpleExplanation": "Use 'behave towards' when talking about how you treat another person or group. Your behavior points outward TOWARDS them.",
+      "example": "Behave kindly towards the poor.",
+      "memoryPicture": "Picture someone bowing gently and offering a warm smile TOWARDS a neighbor.",
+      "visualSceneIcon": "🤝"
+    },
+    {
+      "id": "english-prep-03-b-vc-09",
+      "term": "Believe in",
+      "prepositionHighlight": "in",
+      "category": "Letter B",
+      "simpleMeaning": "Trust or have faith in",
+      "banglaMeaning": "বিশ্বাস বা আস্থা রাখা",
+      "simpleExplanation": "Use 'believe in' when you trust someone's honesty, accept that something exists, or have faith in an idea or excuse.",
+      "example": "Do not believe in his excuses.",
+      "memoryPicture": "Picture a padlock inside a heart showing deep trust IN a promise.",
+      "visualSceneIcon": "💛"
+    },
+    {
+      "id": "english-prep-03-b-vc-10",
+      "term": "Belong to",
+      "prepositionHighlight": "to",
+      "category": "Letter B",
+      "simpleMeaning": "Be owned by or part of",
+      "banglaMeaning": "মালিকানাধীন বা অন্তর্ভুক্ত হওয়া",
+      "simpleExplanation": "Use 'belong to' to show who owns an item or which group someone is a member of.",
+      "example": "This book belongs to me.",
+      "memoryPicture": "Picture a textbook with a bright name tag pointing TO its owner.",
+      "visualSceneIcon": "📕"
+    },
+    {
+      "id": "english-prep-03-b-vc-11",
+      "term": "Beneficial to",
+      "prepositionHighlight": "to",
+      "category": "Letter B",
+      "simpleMeaning": "Helpful and good for someone",
+      "banglaMeaning": "উপকারী",
+      "simpleExplanation": "Use 'beneficial to' (not 'for') to show that something brings good results or health to a person or thing.",
+      "example": "Exercise is beneficial to health.",
+      "memoryPicture": "Picture a runner passing a glowing green health battery TO his heart.",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-prep-03-b-vc-12",
+      "term": "Bent on",
+      "prepositionHighlight": "on",
+      "category": "Letter B",
+      "simpleMeaning": "Firmly determined to do something",
+      "banglaMeaning": "দৃঢ়সংকল্পবদ্ধ",
+      "simpleExplanation": "Use 'bent on' followed by a noun or -ing verb when someone has made up their mind and refuses to change course.",
+      "example": "He is bent on going.",
+      "memoryPicture": "Picture an archer leaning forward, body bent sharply ON hitting the bullseye.",
+      "visualSceneIcon": "🎯"
+    },
+    {
+      "id": "english-prep-03-b-vc-13",
+      "term": "Bequeath to",
+      "prepositionHighlight": "to",
+      "category": "Letter B",
+      "simpleMeaning": "Leave property in a will",
+      "banglaMeaning": "উইলের মাধ্যমে দান করে যাওয়া",
+      "simpleExplanation": "Use 'bequeath to' when someone passes money, land, or wisdom down to a person in a legal will.",
+      "example": "He bequeathed his all to me.",
+      "memoryPicture": "Picture a signed scroll with a wax seal handing over keys TO an heir.",
+      "visualSceneIcon": "📜"
+    },
+    {
+      "id": "english-prep-03-b-vc-14",
+      "term": "Bereft of",
+      "prepositionHighlight": "of",
+      "category": "Letter B",
+      "simpleMeaning": "Deprived of something dear",
+      "banglaMeaning": "বঞ্চিত বা হারা",
+      "simpleExplanation": "Use 'bereft of' when someone has lost or lacks something important, like family, hope, or sense.",
+      "example": "Bereft of children, he leads a lonely life.",
+      "memoryPicture": "Picture an empty rocking chair in a quiet room, stripped OF laughter.",
+      "visualSceneIcon": "🪑"
+    },
+    {
+      "id": "english-prep-03-b-vc-15",
+      "term": "Beset with",
+      "prepositionHighlight": "with",
+      "category": "Letter B",
+      "simpleMeaning": "Surrounded closely by trouble",
+      "banglaMeaning": "বেষ্টিত বা আক্রান্ত",
+      "simpleExplanation": "Use 'beset with' when dangers, problems, or doubts surround someone from every side.",
+      "example": "He is beset with dangers.",
+      "memoryPicture": "Picture a lone hiker surrounded in a tight circle WITH thorny bushes and storm clouds.",
+      "visualSceneIcon": "⛈️"
+    },
+    {
+      "id": "english-prep-03-b-vc-16",
+      "term": "Bestow on",
+      "prepositionHighlight": "on",
+      "category": "Letter B",
+      "simpleMeaning": "Give an honor or blessing",
+      "banglaMeaning": "প্রদান বা অর্পণ করা",
+      "simpleExplanation": "Use 'bestow on' (or 'upon') when a higher power, king, or institution grants a blessing, title, or gift down onto someone.",
+      "example": "God bestows His blessings on you.",
+      "memoryPicture": "Picture golden rays pouring gently down ON a grateful person's head.",
+      "visualSceneIcon": "✨"
+    },
+    {
+      "id": "english-prep-03-b-vc-17",
+      "term": "Beware of",
+      "prepositionHighlight": "of",
+      "category": "Letter B",
+      "simpleMeaning": "Watch out and stay careful",
+      "banglaMeaning": "সতর্ক থাকা",
+      "simpleExplanation": "Use 'beware of' as a warning to stay alert and avoid a danger, trick, or enemy.",
+      "example": "Beware of the enemy.",
+      "memoryPicture": "Picture a bright yellow warning sign reading 'BEWARE OF DOG' on a gate.",
+      "visualSceneIcon": "⚠️"
+    },
+    {
+      "id": "english-prep-03-b-vc-18",
+      "term": "Bias against / towards",
+      "prepositionHighlight": "against, towards",
+      "category": "Letter B",
+      "simpleMeaning": "Unfair dislike or leaning toward",
+      "banglaMeaning": "বিরুদ্ধে বিদ্বেষ (against) / প্রতি পক্ষপাত (towards)",
+      "simpleExplanation": "Use 'bias against' for unfair prejudice against a person, and 'bias towards' when leaning favorably toward a thing or side.",
+      "example": "I have no bias against him. I have no bias towards flattery.",
+      "memoryPicture": "Picture a tilting scale pushing AGAINST one person while tipping TOWARDS a shiny gift.",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-prep-03-b-vc-19",
+      "term": "Blessed with / in",
+      "prepositionHighlight": "with, in",
+      "category": "Letter B",
+      "simpleMeaning": "Gifted with; happy because of",
+      "banglaMeaning": "ধন্য বা অধিকারী (with) / সুখী (in)",
+      "simpleExplanation": "Use 'blessed with' when someone possesses a gift like good health or talent. Use 'blessed in' when someone finds happiness in their children or family.",
+      "example": "He is blessed with good health. He is blessed in his children.",
+      "memoryPicture": "Picture a smiling father holding a glowing health shield WITH one hand and hugging his kids IN joy.",
+      "visualSceneIcon": "🍀"
+    },
+    {
+      "id": "english-prep-03-b-vc-20",
+      "term": "Blind of / in / to",
+      "prepositionHighlight": "of, in, to",
+      "category": "Letter B",
+      "simpleMeaning": "Unable to see; ignoring faults",
+      "banglaMeaning": "চোখে অন্ধ (of/in) / উদাসীন বা দেখেও না দেখা (to)",
+      "simpleExplanation": "Use 'blind of' or 'blind in' for physical blindness in one or both eyes. Use 'blind to' when someone ignores faults, facts, or consequences.",
+      "example": "He is blind of (or in) both eyes. He is blind to his son's faults.",
+      "memoryPicture": "Picture dark glasses IN front of eyes, versus a parent covering their eyes TO avoid seeing a broken vase.",
+      "visualSceneIcon": "🕶️"
+    },
+    {
+      "id": "english-prep-03-b-vc-21",
+      "term": "Blush with / at / for",
+      "prepositionHighlight": "with, at, for",
+      "category": "Letter B",
+      "simpleMeaning": "Turn red from shame or embarrassment",
+      "banglaMeaning": "লজ্জায় লাল হওয়া",
+      "simpleExplanation": "Use 'blush with' before the feeling (shame), 'blush at' before the trigger (a mistake), and 'blush for' when feeling ashamed on behalf of another person.",
+      "example": "He blushed with shame at his own mistake. I shall never give you cause to blush for me.",
+      "memoryPicture": "Picture cheeks glowing red WITH shame AT a spilled cup, while a friend looks down FOR him.",
+      "visualSceneIcon": "😳"
+    },
+    {
+      "id": "english-prep-03-b-vc-22",
+      "term": "Boast of",
+      "prepositionHighlight": "of",
+      "category": "Letter B",
+      "simpleMeaning": "Brag proudly about something",
+      "banglaMeaning": "দম্ভ বা অহংকার করা",
+      "simpleExplanation": "Use 'boast of' (or 'about') when someone talks with too much pride about money, power, or success.",
+      "example": "Do not boast of your wealth.",
+      "memoryPicture": "Picture a peacock puffing out bright feathers and bragging OF its gold coins.",
+      "visualSceneIcon": "🦚"
+    },
+    {
+      "id": "english-prep-03-b-vc-23",
+      "term": "Border on",
+      "prepositionHighlight": "on",
+      "category": "Letter B",
+      "simpleMeaning": "Come very close to being",
+      "banglaMeaning": "প্রায় কাছাকাছি পৌঁছানো",
+      "simpleExplanation": "Use 'border on' when behavior or a feeling nearly crosses the line into something else, like rudeness or cruelty.",
+      "example": "Your conduct borders on cruelty.",
+      "memoryPicture": "Picture a foot stepping right ON the painted border line marked CRUELTY.",
+      "visualSceneIcon": "🚧"
+    },
+    {
+      "id": "english-prep-03-b-vc-24",
+      "term": "Born of / in",
+      "prepositionHighlight": "of, in",
+      "category": "Letter B",
+      "simpleMeaning": "Come from parents; born into condition",
+      "banglaMeaning": "জন্মগ্রহণ করা (মা-বাবার ঘরে of / অবস্থায় in)",
+      "simpleExplanation": "Use 'born of' before parents or family lineage. Use 'born in' before a condition, place, or circumstance like poverty or a village.",
+      "example": "He was born of poor parents. He was born in poverty.",
+      "memoryPicture": "Picture a newborn baby cradled OF loving parents IN a tiny cottage.",
+      "visualSceneIcon": "👶"
+    },
+    {
+      "id": "english-prep-03-b-vc-25",
+      "term": "Borrow of / from",
+      "prepositionHighlight": "of, from",
+      "category": "Letter B",
+      "simpleMeaning": "Take money or items temporarily",
+      "banglaMeaning": "ধার নেওয়া",
+      "simpleExplanation": "Use 'borrow from' (modern standard) or 'borrow of' (traditional) when taking money or an item from someone to return later.",
+      "example": "I borrowed the amount from him.",
+      "memoryPicture": "Picture crisp banknotes moving FROM a friend's wallet into yours with a 'Return Soon' note.",
+      "visualSceneIcon": "💸"
+    },
+    {
+      "id": "english-prep-03-b-vc-26",
+      "term": "Bound for / by / in",
+      "prepositionHighlight": "for, by, in",
+      "category": "Letter B",
+      "simpleMeaning": "Heading to; tied by contract/honor",
+      "banglaMeaning": "যাত্রা করা (for) / চুক্তিবদ্ধ (by) / সম্মানে বাধ্য (in)",
+      "simpleExplanation": "Use 'bound for' for a travel destination, 'bound by' when legally tied by a rule or contract, and 'bound in' when duty-bound by honor.",
+      "example": "He is bound for England. I was bound by contract to pay the money. I am bound in honor to help you.",
+      "memoryPicture": "Picture a ship sailing FOR England, a hand tied BY a signed contract, and a knight kneeling IN honor.",
+      "visualSceneIcon": "🚢"
+    },
+    {
+      "id": "english-prep-03-b-vc-27",
+      "term": "Brood on / over",
+      "prepositionHighlight": "on, over",
+      "category": "Letter B",
+      "simpleMeaning": "Think sadly and endlessly about",
+      "banglaMeaning": "গভীরভাবে ও দুঃখের সাথে ভাবা",
+      "simpleExplanation": "Use 'brood on' or 'brood over' when someone keeps staring gloomily at a past loss or trouble, like a hen sitting over eggs.",
+      "example": "Do not brood so much on/over your misfortune.",
+      "memoryPicture": "Picture someone resting their chin on their hands, staring gloomily OVER a cracked teacup.",
+      "visualSceneIcon": "😔"
+    },
+    {
+      "id": "english-prep-03-b-vc-28",
+      "term": "Burdened with",
+      "prepositionHighlight": "with",
+      "category": "Letter B",
+      "simpleMeaning": "Loaded down with heavy responsibility",
+      "banglaMeaning": "ভারাক্রান্ত",
+      "simpleExplanation": "Use 'burdened with' when someone carries a heavy load of debt, duties, or family responsibilities.",
+      "example": "He is burdened with a big family.",
+      "memoryPicture": "Picture a tired person carrying a huge backpack stuffed WITH heavy bills and chores.",
+      "visualSceneIcon": "🎒"
+    },
+    {
+      "id": "english-prep-03-b-vc-29",
+      "term": "Burst into / out",
+      "prepositionHighlight": "into, out",
+      "category": "Letter B",
+      "simpleMeaning": "Suddenly begin crying or laughing",
+      "banglaMeaning": "হঠাৎ ফেটে পড়া বা শুরু করা",
+      "simpleExplanation": "Use 'burst into' before a noun (tears, song, flames). Use 'burst out' before a -ing verb (laughing, crying).",
+      "example": "He burst into tears at the sad news. He burst out laughing at my story.",
+      "memoryPicture": "Picture a cloud bursting INTO raindrops, then a cartoon sun bursting OUT laughing.",
+      "visualSceneIcon": "😂"
+    },
+    {
+      "id": "english-prep-03-b-vc-30",
+      "term": "Busy at / in / with / about",
+      "prepositionHighlight": "at, in, with, about",
+      "category": "Letter B",
+      "simpleMeaning": "Occupied at desk or task",
+      "banglaMeaning": "ব্যস্ত থাকা",
+      "simpleExplanation": "Use 'busy at' a spot (desk), 'busy in' doing an action (-ing), 'busy with' an object/lessons, and 'busy about' fussing over small or useless things.",
+      "example": "He is busy at his desk. He is busy in doing his work. He is busy with his lessons. He is always busy about nothing.",
+      "memoryPicture": "Picture a student sitting AT a desk, absorbed IN writing, surrounded WITH books, never fussing ABOUT nothing.",
+      "visualSceneIcon": "🧑‍💻"
+    },
+    {
+      "id": "english-prep-03-b-vc-31",
+      "term": "Buy of / from",
+      "prepositionHighlight": "of, from",
+      "category": "Letter B",
+      "simpleMeaning": "Purchase something from person/shop",
+      "banglaMeaning": "ক্রয় করা",
+      "simpleExplanation": "Traditionally you 'buy a thing of a person' and 'buy a thing from a shop' (modern English also uses 'from' for both).",
+      "example": "I bought this thing of him. I bought this pen from his shop.",
+      "memoryPicture": "Picture handing coins OF a seller on the street and carrying a bag FROM a corner shop.",
+      "visualSceneIcon": "🛍️"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-prep-03-b-q1",
+      "question": "After the chilly morning rain, the tourists sat on the grass basking _____ the warm sun.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Bask in' means to lie or sit comfortably enjoying warmth, light, or praise.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q2",
+      "question": "Age should not be a bar _____ his applying for the senior fellowship.",
+      "options": [
+        "for",
+        "to",
+        "against",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "The noun 'bar' takes 'to' when meaning an obstacle or hindrance blocking something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q3",
+      "question": "After months of severe drought, the grazing field was completely bare _____ grass.",
+      "options": [
+        "from",
+        "with",
+        "of",
+        "without"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Bare of' means empty of or completely without something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q4",
+      "question": "A reliable research report must be strictly based _____ verified facts.",
+      "options": [
+        "in",
+        "to",
+        "by",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Based on' (or 'upon') indicates the foundation or evidence supporting a statement.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q5",
+      "question": "I beg _____ you to remain silent while the judge announces the verdict.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "When no requested object precedes the person, use 'beg of' (e.g., 'I beg of you' or 'beg a favor of me').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q6",
+      "question": "The stranded traveler begged the kind driver _____ a lift to the station.",
+      "options": [
+        "of",
+        "for",
+        "from",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "When the person comes immediately after 'beg', use 'for' before the thing requested ('beg someone for something').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q7",
+      "question": "Too proud to steal, the flood victim begged for food _____ his neighbors.",
+      "options": [
+        "to",
+        "with",
+        "from",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'beg for [a thing] from [a person]' when 'for + thing' comes before the giver.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q8",
+      "question": "True leaders behave courteously _____ every junior member of the team.",
+      "options": [
+        "with",
+        "for",
+        "on",
+        "towards"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Behave' takes 'towards' when describing how one acts toward another person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q9",
+      "question": "Having heard his hollow promises before, I cannot believe _____ his excuses.",
+      "options": [
+        "in",
+        "on",
+        "to",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Believe in' means to have trust or faith in someone's words, existence, or sincerity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q10",
+      "question": "Please return this leather briefcase; it belongs _____ our branch manager.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Belong' always takes 'to' to indicate ownership or membership.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q11",
+      "question": "A brisk morning walk is highly beneficial _____ both physical and mental health.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Beneficial' takes 'to' (not 'for') before the person or thing receiving the benefit.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q12",
+      "question": "Despite everyone's warnings, he is bent _____ resigning before the audit.",
+      "options": [
+        "to",
+        "in",
+        "for",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Bent on' (followed by a noun or -ing verb) means firmly determined to do something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q13",
+      "question": "The retired professor bequeathed his entire rare book collection _____ the university library.",
+      "options": [
+        "to",
+        "for",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Bequeath' takes 'to' when leaving property or items to someone in a will.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q14",
+      "question": "Bereft _____ hope after three rejections, he nearly gave up on the exam.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Bereft of' means deprived of or lacking something important.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q15",
+      "question": "The mountain expedition was beset _____ sudden blizzards and icy trails.",
+      "options": [
+        "by",
+        "of",
+        "with",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Beset with' means surrounded or troubled closely by dangers or difficulties.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q16",
+      "question": "The university decided to bestow an honorary degree _____ the veteran scientist.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Bestow' takes 'on' (or 'upon') when conferring an honor, gift, or blessing.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q17",
+      "question": "Beware _____ pickpockets whenever you board a crowded commuter train.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "against"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Beware' always takes 'of' to warn someone to be careful of a danger.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q18",
+      "question": "An impartial judge must never hold any bias _____ either party in court.",
+      "options": [
+        "with",
+        "against",
+        "on",
+        "over"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'bias against' for prejudice against a person, and 'bias towards' for leaning in favor of something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q19",
+      "question": "Even in old age, my grandfather is blessed _____ remarkably good health.",
+      "options": [
+        "by",
+        "of",
+        "with",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'blessed with' for possessing good health or fortune, and 'blessed in' for finding joy in one's children.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q20",
+      "question": "Because he loved his nephew too much, he remained blind _____ the boy's glaring faults.",
+      "options": [
+        "of",
+        "in",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Blind to' means unwilling or unable to notice faults or consequences; 'blind of/in' refers to physical eyesight.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q21",
+      "question": "The nervous speaker blushed _____ shame when he realized he had misread the name.",
+      "options": [
+        "with",
+        "for",
+        "by",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'blush with' before a feeling like shame, 'blush at' a mistake, and 'blush for' another person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q22",
+      "question": "Humble scholars never boast _____ their degrees or awards in public.",
+      "options": [
+        "on",
+        "of",
+        "for",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Boast of' means to brag proudly about something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q23",
+      "question": "Beating a helpless animal for amusement borders _____ outright cruelty.",
+      "options": [
+        "to",
+        "with",
+        "on",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Border on' means to come very close to being an extreme quality or state.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q24",
+      "question": "Though born _____ humble parents, he rose through hard work to lead the bank.",
+      "options": [
+        "from",
+        "by",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'born of' before parents or ancestry, and 'born in' before poverty, wealth, or a place.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q25",
+      "question": "He borrowed a large sum _____ his elder sister to pay the semester fee.",
+      "options": [
+        "from",
+        "by",
+        "to",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Borrow from' (or traditionally 'borrow of') is used when taking money or items temporarily from someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q26",
+      "question": "The cargo vessel anchored at Chattogram is bound _____ Singapore tomorrow.",
+      "options": [
+        "to",
+        "for",
+        "towards",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'bound for' for a travel destination, 'bound by' a contract, and 'bound in' honor.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q27",
+      "question": "Instead of brooding _____ past failures, focus on preparing for the next exam.",
+      "options": [
+        "at",
+        "with",
+        "over",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Brood over' (or 'brood on') means to think sadly and anxiously about a misfortune.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q28",
+      "question": "The sole earner is heavily burdened _____ the expenses of an eight-member household.",
+      "options": [
+        "by",
+        "of",
+        "under",
+        "with"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Burdened with' means weighed down by heavy responsibilities, debts, or troubles.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q29",
+      "question": "The moment he told the funny village story, the whole room burst _____ laughing.",
+      "options": [
+        "out",
+        "into",
+        "up",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'burst out' before a -ing verb ('burst out laughing'), and 'burst into' before a noun ('burst into tears').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q30",
+      "question": "Do not disturb Farhana right now; she is busy _____ her physics assignments.",
+      "options": [
+        "on",
+        "with",
+        "for",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'busy with' things/lessons, 'busy at' a desk, 'busy in' doing work, and 'busy about' trivial matters.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    },
+    {
+      "id": "english-prep-03-b-q31",
+      "question": "I bought this fountain pen _____ the stationery shop near our college gate.",
+      "options": [
+        "of",
+        "by",
+        "from",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'buy from' a shop (and traditionally 'buy of' a person).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter B"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,740 @@
+{
+  "id": "english-idioms-06",
+  "subject": "english",
+  "partId": "english-idioms",
+  "heroImageUrl": "visuals/idioms-everyday-life.jpg",
+  "title": "Set 06: Obscure Definitions & Altered Phrases (pp. 50–57)",
+  "subtitle": "Visual Idioms & Phrases — 25 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 50–57)",
+  "summaryPoints": [
+    "Obscure Definitions (6 idioms, pp. 50–51): Scot free, Slow poke, The world is your oyster, Tit for tat, Topsy turvy, and With bated breath look strange only because one key word ('scot', 'turvy', 'abated') is rare today.",
+    "Altered & Shortened Phrases (9 idioms, pp. 52–55): Can it (cancel it), Con artist (confidence artist), Eat your heart out, In high cotton, Happy as a clam (at high tide), It's a Doozy (Duesenberg), Make no bones (boners/mistakes) about it, Making hay (while the sun shines), and On the fly were clipped short in everyday speech.",
+    "Mispronounced / Changed Words (10 idioms, pp. 52–57): Cut the mustard ('pass muster'), Cock and bull story ('concocted and bully'), Eating humble pie ('umble pie'), Get your goat ('get your goad'), Kick the bucket ('buchet'), On the wagon ('water wagon'), Ring of truth ('ring true'), Straight as an arrow ('straight and narrow'), The proof is in the pudding ('in the eating'), and To skin a cat ('skin a catfish') evolved as sounds shifted over time.",
+    "Exam trick: Whenever an idiom mentions a weird noun ('scot', 'goat', 'bucket', 'cat', 'pudding'), unlock the original root word first — the meaning becomes 100% logical!"
+  ],
+  "quickFormulasOrRules": [
+    "Check for hidden short forms: 'Con' = confidence, 'Can' = cancel, 'Bated' = abated (slowed down), 'Doozy' = Duesenberg luxury car, 'On the wagon' = on the water wagon.",
+    "Watch sound-alike swaps: 'Cut the mustard' comes from military 'pass muster', 'Get your goat' comes from 'get your goad' (cattle prod), and 'Humble pie' comes from 'umble pie' (cheap deer innards).",
+    "Distinguish 'bated' vs 'baited': 'With bated breath' means holding your breath in anxious suspense ('abated' = slowed/stopped), NEVER 'baited' like fishing bait!"
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-06-fc-01",
+      "front": "Scot free",
+      "back": "To escape punishment, blame, or payment completely without paying a price (বিনা শাস্তিতে বা বিনা খরচে পার পেয়ে যাওয়া).",
+      "mnemonic": "Walking out of a Scottish pub without paying anything on your 'scot' (tax/bill slate)",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-fc-02",
+      "front": "With bated breath",
+      "back": "Waiting anxiously with great excitement or suspense (উৎকণ্ঠা বা প্রবল উত্তেজনায় নিঃশ্বাস বন্ধ করে অপেক্ষা করা).",
+      "mnemonic": "Holding your 'abated' (slowed-down) breath right before exam results open",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-fc-03",
+      "front": "The world is your oyster",
+      "back": "You have the power and freedom to achieve anything you want (পুরো পৃথিবী তোমার হাতের মুঠোয়, যেকোনো সাফল্য সম্ভব).",
+      "mnemonic": "Prying open an oyster shell effortlessly to reveal a glowing pearl inside",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-fc-04",
+      "front": "Cut the mustard",
+      "back": "To meet expectations or reach the required standard (প্রত্যাশা বা মানদণ্ড পূরণ করা).",
+      "mnemonic": "Soldiers lining up neatly to 'pass muster' at a strict military inspection",
+      "tag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-fc-05",
+      "front": "Cock and bull story",
+      "back": "An unbelievable, made-up, or wildly exaggerated excuse meant to deceive (আজগুবি বা বানানো গালগপ্পো).",
+      "mnemonic": "A 'concocted and bully (exaggerated)' excuse told by someone arriving super late",
+      "tag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-fc-06",
+      "front": "Eating humble pie",
+      "back": "To admit you were wrong and accept embarrassment, especially after boasting (দম্ভ চূর্ণ হয়ে ভুল স্বীকার করে লজ্জা পাওয়া).",
+      "mnemonic": "Sitting at the servants' lower table eating cheap 'umble' (deer-innards) pie",
+      "tag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-fc-07",
+      "front": "On the wagon",
+      "back": "Completely avoiding or giving up alcoholic drinks (মদ্যপান ত্যাগ করা বা মদ থেকে দূরে থাকা).",
+      "mnemonic": "Riding on a dusty-road 'water wagon' and drinking only water instead of alcohol",
+      "tag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-fc-08",
+      "front": "The proof is in the pudding",
+      "back": "Only the final result or real performance shows true success or failure (চূড়ান্ত ফলাফলেই প্রকৃত মান প্রমাণিত হয়).",
+      "mnemonic": "Tasting the finished dessert instead of just staring at the mixing bowl",
+      "tag": "Altered Phrases"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-06-vc-01",
+      "term": "Scot free",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Get away with something without paying a price or facing punishment",
+      "banglaMeaning": "বিনা শাস্তিতে বা কোনো মূল্য না দিয়েই পার পেয়ে যাওয়া",
+      "simpleExplanation": "Walking away untouched after doing something wrong, paying zero penalty. Long ago in Scotland, 'scot' was an old word for a tax or a slate for marking pub bills—so 'scot free' meant owing no tax and paying no bill!",
+      "example": "Some might say OJ got off scot free.",
+      "memoryPicture": "Picture a sneaky guy whistling as he strolls past an empty tax counter with a big '৳0 PAID' stamp!",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-idioms-06-vc-02",
+      "term": "Slow poke",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "A person who moves, acts, or works very slowly",
+      "banglaMeaning": "ধীরগতির বা ঢিমেতালের মানুষ",
+      "simpleExplanation": "Someone who takes forever to finish a simple task or drives too slowly in front of you. An old meaning of 'poke' is to move lazily or wander aimlessly ('poking around'), and it also echoes 'cowpoke' (a slow-riding cowboy).",
+      "example": "I am late for dinner because I got stuck behind some slow poke on the highway.",
+      "memoryPicture": "Picture a sleepy turtle wearing a tiny cowboy hat crawling across a busy highway!",
+      "visualSceneIcon": "🐢"
+    },
+    {
+      "id": "english-idioms-06-vc-03",
+      "term": "The world is your oyster",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "You have the power and opportunity to achieve anything you want",
+      "banglaMeaning": "পুরো পৃথিবী তোমার অনুকূলে; তুমি যা চাও তা-ই অর্জন করতে পারো",
+      "simpleExplanation": "Life is wide open to you, ready to give you great rewards. Oysters hold valuable pearls inside, and even though the shell looks hard, cutting one small muscle pops it right open—meaning success is yours for the taking!",
+      "example": "Finish graduate school and the world is your oyster.",
+      "memoryPicture": "Picture holding a giant globe-shaped shell that pops open to reveal a shiny pearl!",
+      "visualSceneIcon": "🦪"
+    },
+    {
+      "id": "english-idioms-06-vc-04",
+      "term": "Tit for tat",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Pay someone back in the exact same way they treated you",
+      "banglaMeaning": "যেমন কর্ম তেমন ফল বা সমান পাল্টা জবাব দেওয়া (ইটের বদলে পাটকেল)",
+      "simpleExplanation": "Trading equal blows, insults, or favors back and forth—'this for that'. It comes from an older Germanic expression like 'Dir fur Dat' (this for that), describing returning the exact same action you received.",
+      "example": "In most political campaigns, once the mud slinging starts, it becomes a game of tit for tat.",
+      "memoryPicture": "Picture two rivals throwing identical mudballs back and forth at the exact same speed!",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-idioms-06-vc-05",
+      "term": "Topsy turvy",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Flipped upside down or in complete mess and disorder",
+      "banglaMeaning": "উল্টোপাল্টা, ওলটপালট বা বিশৃঙ্খল অবস্থা",
+      "simpleExplanation": "Turned completely upside down, either physically or in total confusion. 'Topsy' hints at the top going down, and 'turvy' comes from an old English word that meant 'to turn upside down or invert'.",
+      "example": "The car rolled over and ended up topsy turvy.",
+      "memoryPicture": "Picture a cozy living room suddenly glued upside down onto the ceiling with chairs hanging in the air!",
+      "visualSceneIcon": "🙃"
+    },
+    {
+      "id": "english-idioms-06-vc-06",
+      "term": "With bated breath",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Anxiously, with great excitement and suspense",
+      "banglaMeaning": "রুদ্ধশ্বাসে, প্রবল উৎকণ্ঠা ও উত্তেজনার সাথে",
+      "simpleExplanation": "Waiting so nervously that you barely breathe. 'Bated' is a short form of 'abated', which means 'slowed down or held back'—people naturally hold their breath when waiting for huge news (careful: do not spell it 'baited'!).",
+      "example": "The trial decision was awaited with bated breath.",
+      "memoryPicture": "Picture an entire crowd frozen wide-eyed with puffed cheeks, holding their breath before the judge speaks!",
+      "visualSceneIcon": "😮"
+    },
+    {
+      "id": "english-idioms-06-vc-07",
+      "term": "Can it",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Stop what you are doing or saying right now",
+      "banglaMeaning": "থামো, চুপ করো বা এখনই বন্ধ করো",
+      "simpleExplanation": "A casual way to tell someone to stop talking or making noise. It likely started as a quick, clipped version of 'cancel it'—or like sealing food inside a tin can and putting it away for good.",
+      "example": "You kids play your music too loud, so can it.",
+      "memoryPicture": "Picture someone grabbing a noisy radio, stuffing it inside a shiny tin can, and snapping the lid shut!",
+      "visualSceneIcon": "🥫"
+    },
+    {
+      "id": "english-idioms-06-vc-08",
+      "term": "Con artist",
+      "category": "Altered Phrases",
+      "simpleMeaning": "A person skilled at cheating or tricking others out of money or trust",
+      "banglaMeaning": "ধোঁকাবাজ, প্রতারক বা বিশ্বাস ভঙ্গ করে ঠকানোর ওস্তাদ",
+      "simpleExplanation": "A smooth-talking cheater who fools people. Here 'con' is short for 'confidence'—the trickster first wins the victim's full trust and confidence, then betrays them and steals from them.",
+      "example": "Many people view car salesmen, lawyers, and con artists as one and the same.",
+      "memoryPicture": "Picture a smiling man in a sharp suit shaking your hand with one hand while sneaking your wallet with the other!",
+      "visualSceneIcon": "🎭"
+    },
+    {
+      "id": "english-idioms-06-vc-09",
+      "term": "Cut the mustard",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Meet expectations or perform up to the required standard",
+      "banglaMeaning": "প্রত্যাশা বা নির্ধারিত মানদণ্ড পূরণ করতে পারা",
+      "simpleExplanation": "Being good enough to pass a test or do a job well. 'Mustard' here is a playful twist on the military word 'muster'—to 'pass muster' meant soldiers passing an official inspection (and tiny mustard seeds are hard to cut too!).",
+      "example": "Cadillac's days as a high status car are over, compared to more modern cars it just doesn't cut the mustard.",
+      "memoryPicture": "Picture a tiny mustard seed wearing a soldier's helmet standing straight at a military inspection!",
+      "visualSceneIcon": "🎖️"
+    },
+    {
+      "id": "english-idioms-06-vc-10",
+      "term": "Cock and bull story",
+      "category": "Altered Phrases",
+      "simpleMeaning": "A made-up, wildly exaggerated story meant to fool someone",
+      "banglaMeaning": "বানানো, অতিরঞ্জিত ও আজগুবি গল্প",
+      "simpleExplanation": "An excuse so absurd that nobody believes a word of it. One explanation says it came from shifting the words 'concocted and bully story'—where 'concocted' means made up and 'bully' (from Danish 'bullen') means exaggerated.",
+      "example": "I don't want to hear another cock and bull story about why you are late, just be here on time from now on.",
+      "memoryPicture": "Picture a rooster and a bull wearing detective hats telling wild, impossible excuses to a clock!",
+      "visualSceneIcon": "🐂"
+    },
+    {
+      "id": "english-idioms-06-vc-11",
+      "term": "Eat your heart out",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Feel bitter jealousy or pain over something good you cannot have",
+      "banglaMeaning": "হিংসা বা আক্ষেপে মন জ্বলে যাওয়া; অন্যের সাফল্যে কাতর হওয়া",
+      "simpleExplanation": "A playful or teasing taunt telling someone to be jealous of your success or luck. 'Heart' means the central core of a person—so 'this will eat your heart out' meant envy or sorrow gnawing right at your core.",
+      "example": "Eat your heart out Bill, I'm seeing James now. You had your chance.",
+      "memoryPicture": "Picture someone waving a shiny golden trophy while a jealous rival stares wide-eyed from outside the window!",
+      "visualSceneIcon": "💔"
+    },
+    {
+      "id": "english-idioms-06-vc-12",
+      "term": "Eating humble pie",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Be proven wrong and accept humiliation, usually after bragging",
+      "banglaMeaning": "বড়াই করার পর ভুল প্রমাণিত হয়ে নতজানু হওয়া বা অপমান হজম করা",
+      "simpleExplanation": "Having to swallow your pride and admit you were wrong. In medieval castles, cheap pies baked from deer innards ('umbles') were served to servants at the lower tables—so eating 'umble pie' became 'humble pie'!",
+      "example": "With the fall of the Soviet Union, the communists are eating humble pie.",
+      "memoryPicture": "Picture a proud bragger sitting at a tiny wooden stool, forced to take a big bite of a gloomy gray pie!",
+      "visualSceneIcon": "🥧"
+    },
+    {
+      "id": "english-idioms-06-vc-13",
+      "term": "Get your goat",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Annoy someone deeply and trigger an angry reaction",
+      "banglaMeaning": "কাউকে ভীষণ বিরক্ত করা বা রাগিয়ে তোলা",
+      "simpleExplanation": "Pushing someone's buttons until they lose their temper. It likely shifted from 'get your goad'—a goad is a sharp stick used to poke cattle into moving—or simply imagine how angry a farmer gets if someone steals his favorite goat!",
+      "example": "People in cars often provide hand signals to communicate their dissatisfaction with your driving. They are trying to get your goat, so just smile and wave.",
+      "memoryPicture": "Picture a mischievous prankster leading a grumpy goat away while its owner shakes both fists in anger!",
+      "visualSceneIcon": "🐐"
+    },
+    {
+      "id": "english-idioms-06-vc-14",
+      "term": "In high cotton",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Be wealthy, comfortable, and enjoying great success",
+      "banglaMeaning": "সমৃদ্ধ, ধনী বা খুব সুখী ও স্বাচ্ছন্দ্যময় অবস্থায় থাকা",
+      "simpleExplanation": "Living well with plenty of money and good fortune. On old southern farms, the tallest, healthiest cotton plants grew the biggest, most valuable harvest—so standing 'in high cotton' meant enjoying a rich, bumper crop!",
+      "example": "If we can pull this one off we'll be in high cotton.",
+      "memoryPicture": "Picture a smiling farmer standing chest-deep in giant, fluffy white cotton plants sparkling like clouds!",
+      "visualSceneIcon": "☁️"
+    },
+    {
+      "id": "english-idioms-06-vc-15",
+      "term": "Happy as a clam",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Very happy, relaxed, and completely satisfied",
+      "banglaMeaning": "অত্যন্ত সুখী, নিশ্চিন্ত ও পরিতৃপ্ত",
+      "simpleExplanation": "Feeling cozy, safe, and totally content. The full original saying was 'happy as a clam at high tide'—clam diggers can only catch clams in shallow mud at low tide, so at high tide the clams are completely safe!",
+      "example": "A cold drink, some peace and quiet, and I am happy as a clam.",
+      "memoryPicture": "Picture a smiling cartoon clam lounging safely under deep blue high-tide waves while hunters wait on the beach!",
+      "visualSceneIcon": "🐚"
+    },
+    {
+      "id": "english-idioms-06-vc-16",
+      "term": "It's a Doozy",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Something extraordinary, huge, impressive, or remarkably unusual",
+      "banglaMeaning": "অসাধারণ, বিস্ময়কর বা অভাবনীয় কোনো ঘটনা বা বস্তু",
+      "simpleExplanation": "Used when something really stands out—whether an amazing achievement or a giant surprise step. 'Doozy' was shortened from 'Duesenberg', a famous, flashy luxury automobile that amazed everyone on the road!",
+      "example": "Watch out for that first step, it's a Doozy.",
+      "memoryPicture": "Picture a gleaming vintage luxury Duesenberg car cruising past as everyone drops their jaw in amazement!",
+      "visualSceneIcon": "🚘"
+    },
+    {
+      "id": "english-idioms-06-vc-17",
+      "term": "Kick the bucket",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Die or break down and stop working completely",
+      "banglaMeaning": "মারা যাওয়া বা সম্পূর্ণ অচল হয়ে যাওয়া",
+      "simpleExplanation": "A casual phrase for dying—or for an old machine finally breaking down forever. In old butcheries, slaughtered pigs were hung upside down by one leg from a wooden bar called a French 'buchet', which they kicked—later altered to 'bucket'.",
+      "example": "My old car finally kicked the bucket.",
+      "memoryPicture": "Picture a rusty old car coughing one last puff of smoke and tapping a metal bucket beside its tire!",
+      "visualSceneIcon": "🪣"
+    },
+    {
+      "id": "english-idioms-06-vc-18",
+      "term": "Make no bones about it",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Speak bluntly and directly without any doubt or hesitation",
+      "banglaMeaning": "কোনো রাখঢাক না রেখে স্পষ্ট ও সোজাসাপ্টা কথা বলা",
+      "simpleExplanation": "Being 100% frank so nobody misunderstands your point. Here 'bones' is thought to be short for 'boners' (an older everyday word meaning mistakes or blunders)—so 'make no bones' meant make no mistake about my clear words!",
+      "example": "Make no bones about it, I will be calling your boss about your proposition.",
+      "memoryPicture": "Picture a serious manager pointing straight at a microphone with zero hesitation and bold text: 'NO DOUBT!'",
+      "visualSceneIcon": "🗣️"
+    },
+    {
+      "id": "english-idioms-06-vc-19",
+      "term": "Making hay",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Work fast and productively while a limited golden chance is open",
+      "banglaMeaning": "সুযোগ থাকতে দ্রুত কাজে লাগিয়ে সর্বোচ্চ ফল বা লাভ তুলে নেওয়া",
+      "simpleExplanation": "Grabbing an opportunity while conditions are ideal. It is short for 'making hay while the sun shines'—farmers cannot dry and bale hay in the rain because wet grass rots, so they work nonstop while the sun is out!",
+      "example": "While in graduate school you may be living as a pauper, but when you get out with your new degree you will be making hay.",
+      "memoryPicture": "Picture a farmer joyfully stacking golden hay bales under a bright smiling sun before rain clouds arrive!",
+      "visualSceneIcon": "🌾"
+    },
+    {
+      "id": "english-idioms-06-vc-20",
+      "term": "On the fly",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Create or decide something instantly on the spot without planning ahead",
+      "banglaMeaning": "পূর্বপ্রস্তুতি ছাড়াই তাৎক্ষণিকভাবে বা কাজের ফাঁকে সিদ্ধান্ত নেওয়া",
+      "simpleExplanation": "Improvising in the middle of action instead of preparing beforehand. It comes from shortening 'flying by the seat of your pants', where a pilot adjusts mid-flight based on what appears right in front of the plane.",
+      "example": "Kennedy's speeches were never on the fly, but always prepared.",
+      "memoryPicture": "Picture a pilot sketching a brand-new route map on a notepad with one hand while steering a flying jet!",
+      "visualSceneIcon": "✈️"
+    },
+    {
+      "id": "english-idioms-06-vc-21",
+      "term": "On the wagon",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Stay completely away from drinking alcohol",
+      "banglaMeaning": "মদ্যপান সম্পূর্ণভাবে ছেড়ে দেওয়া বা বিরত থাকা",
+      "simpleExplanation": "Quitting alcoholic drinks and staying sober. The original phrase was 'on the water wagon'—before paved roads, horse-drawn water wagons sprayed dusty streets, so climbing onto the water wagon meant sticking strictly to water!",
+      "example": "Dean Martin never fell off the wagon. You have to be on the wagon before you can fall off.",
+      "memoryPicture": "Picture someone proudly sitting atop a rolling horse-drawn water tank holding a clear glass of pure water!",
+      "visualSceneIcon": "🚰"
+    },
+    {
+      "id": "english-idioms-06-vc-22",
+      "term": "Ring of truth",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Sound genuine, honest, and believable",
+      "banglaMeaning": "সত্যতা বা বিশ্বাসযোগ্যতার সুর (শুনলেই সত্য মনে হওয়া)",
+      "simpleExplanation": "When a story feels real and accurate as soon as you hear it. It shortened from 'ring true'—a well-made bell (or real metal coin) rings with a clear, exact musical note when struck, proving it is genuine!",
+      "example": "I believe some of what Bill says, but the part about Monica doesn't seem to have even the slightest ring of truth to it.",
+      "memoryPicture": "Picture a shiny golden bell ringing 'DING!' with bright musical notes spelling out 'TRUE!'",
+      "visualSceneIcon": "🔔"
+    },
+    {
+      "id": "english-idioms-06-vc-23",
+      "term": "Straight as an arrow",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Honest, law-abiding, and staying completely out of trouble",
+      "banglaMeaning": "সৎ, সোজাসাপ্টা ও সব ধরনের ঝামেলা বা অপরাধ থেকে দূরে থাকা",
+      "simpleExplanation": "Living cleanly and following the rules without any shady tricks. It may be an altered version of the biblical phrase 'straight and narrow' (the righteous path), mixed with the image of an arrow flying straight over short distances.",
+      "example": "Ever since I got speeding ticket number six I have been flying as straight as an arrow.",
+      "memoryPicture": "Picture a glowing silver arrow zooming down a clean straight road right between the traffic lines!",
+      "visualSceneIcon": "🏹"
+    },
+    {
+      "id": "english-idioms-06-vc-24",
+      "term": "The proof is in the pudding",
+      "category": "Altered Phrases",
+      "simpleMeaning": "Only the final result shows whether something truly succeeded or failed",
+      "banglaMeaning": "কাজের প্রকৃত মান বা সাফল্য কেবল চূড়ান্ত ফলাফলেই প্রমাণিত হয়",
+      "simpleExplanation": "Do not judge a plan just by how good it looks on paper—judge the real outcome. It was shortened from 'the proof of the pudding is in the eating' (in Britain 'pudding' means dessert, and you only know it's good when you taste it!).",
+      "example": "Although we've made great progress arranging the party, the proof is in the pudding.",
+      "memoryPicture": "Picture a chef dipping a silver spoon into a finished caramel pudding to taste whether it actually turned out delicious!",
+      "visualSceneIcon": "🍮"
+    },
+    {
+      "id": "english-idioms-06-vc-25",
+      "term": "To skin a cat",
+      "category": "Altered Phrases",
+      "simpleMeaning": "A method or technique for getting something done (usually 'many ways to...')",
+      "banglaMeaning": "কোনো কাজ সমাধান করার উপায় বা কৌশল (একই কাজের বহু উপায় থাকা)",
+      "simpleExplanation": "Used to remind someone that there is more than one smart way to solve a problem. Don't worry—it has nothing to do with pet cats! It was shortened from 'skin a catfish', whose tough skin takes clever techniques to peel off cleanly.",
+      "example": "My neighbour kept trying to tell me how to cut down the tree to the point of irritation. When I told him there were many ways to skin a cat he finally got the message.",
+      "memoryPicture": "Picture a whiskered catfish wearing a chef's hat next to a toolbox labeled 'Method A, Method B, Method C'!",
+      "visualSceneIcon": "🐟"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-06-q1",
+      "question": "If a corrupt official walks away from court 'scot free,' it means he:",
+      "options": [
+        "Got away without paying any price or punishment",
+        "Was forced to move to Scotland immediately",
+        "Paid a double fine to the tax office",
+        "Was jailed for several years"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Scot' was a Scottish tax or pub-bill slate; getting off 'scot free' means escaping completely without paying a price or facing punishment.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q2",
+      "question": "Why did the driver call the person ahead of him on the highway a 'slow poke'?",
+      "options": [
+        "The driver was speeding recklessly",
+        "The person was moving very slowly",
+        "The driver kept honking loudly",
+        "The person stopped to ask for directions"
+      ],
+      "correctIndex": 1,
+      "explanation": "From the old verb 'poke' (to move slowly or aimlessly), a 'slow poke' is a person who is slow.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q3",
+      "question": "A mentor tells a top graduate, 'You have great skills—now the world is your oyster.' She means:",
+      "options": [
+        "You must start working in the seafood industry",
+        "Life will be hard and tightly closed to you",
+        "You have the ability to achieve anything you want",
+        "You should travel only by sea from now on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Just as an oyster opens easily to give up a valuable pearl, 'the world is your oyster' means you can achieve anything you want.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q4",
+      "question": "When two rival politicians keep trading identical insults back and forth, they are playing a game of:",
+      "options": [
+        "Topsy turvy",
+        "Scot free",
+        "Can it",
+        "Tit for tat"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Tit for tat' (from 'this for that') means to reciprocate in kind—returning the exact same treatment you received.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q5",
+      "question": "After the sudden storm, all the furniture in the room ended up 'topsy turvy'—meaning:",
+      "options": [
+        "Flipped upside down and completely disordered",
+        "Neatly arranged along the walls",
+        "Locked safely inside the basement",
+        "Freshly painted in bright colors"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Turvy' is an old word meaning 'to invert'; therefore 'topsy turvy' means flipped over or upside down.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q6",
+      "question": "The whole stadium watched the final penalty kick 'with bated breath.' What does this mean?",
+      "options": [
+        "Laughing loudly without caring about the score",
+        "Waiting anxiously with great anticipation",
+        "Walking out before the match ended",
+        "Breathing heavily after running around the track"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Bated' is short for 'abated' (slowed down); waiting 'with bated breath' means holding your breath anxiously in great anticipation.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-06-q7",
+      "question": "When a teacher tells noisy students in the back row to 'can it,' she wants them to:",
+      "options": [
+        "Pack their lunchboxes neatly",
+        "Repeat the lesson aloud together",
+        "Stop what they are doing or saying",
+        "Throw their notebooks in the bin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Short for 'cancel it' (or sealing something away in a can), 'can it' means stop what you are doing or saying.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q8",
+      "question": "Why is a smooth-talking swindler called a 'con artist'?",
+      "options": [
+        "Because they paint portraits at concerts",
+        "Because they oppose every creative idea",
+        "Because they only work inside prisons",
+        "Because 'con' is short for 'confidence'—they win trust and then cheat victims"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 'con artist' (confidence artist) gains the victim's trust and confidence first, then betrays it to cheat or swindle them.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q9",
+      "question": "If an outdated laptop 'just doesn't cut the mustard' for modern video editing, it:",
+      "options": [
+        "Fails to meet expectations or required standards",
+        "Runs far faster than every newer model",
+        "Costs less than a simple kitchen knife",
+        "Overheats only when used in kitchens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Altered from the military phrase 'pass muster' (pass inspection), 'cut the mustard' means to meet expectations.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q10",
+      "question": "Your friend claims a UFO stole his alarm clock so he missed the exam. That sounds like a:",
+      "options": [
+        "Ring of truth",
+        "Cock and bull story",
+        "Feather in his cap",
+        "Proof in the pudding"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 'cock and bull story' (altered from 'concocted and bully/exaggerated story') is a fabricated, exaggerated tale meant to deceive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q11",
+      "question": "When someone gloats, 'Eat your heart out, I got the scholarship!', they want the listener to:",
+      "options": [
+        "Enjoy a healthy homemade breakfast",
+        "Forget about applying to universities",
+        "Feel bitter envy or pain over something out of reach",
+        "Celebrate their friend's award cheerfully"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Eat your heart out' is intended to make someone feel bitterness or envious pain as they long for something they could not get.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q12",
+      "question": "After boasting he would score 100%, Karim failed the mock test and had to:",
+      "options": [
+        "Be in high cotton",
+        "Go scot free",
+        "Get his goat",
+        "Eat humble pie"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Eating humble pie' (from medieval 'umble pie' made of cheap deer innards) means being proven wrong and humbled after boasting.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q13",
+      "question": "Rude drivers honk behind you trying to 'get your goat,' which means they are trying to:",
+      "options": [
+        "Trigger an angry, emotional reaction",
+        "Buy livestock from a nearby farm",
+        "Help you reach your office faster",
+        "Make you laugh peacefully"
+      ],
+      "correctIndex": 0,
+      "explanation": "Possibly from 'get your goad' (a rod used to poke cattle into action), 'get your goat' means to irritate someone into an angry response.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q14",
+      "question": "If a startup founder says, 'Once this deal closes, we'll be in high cotton,' she means they will be:",
+      "options": [
+        "Searching for cheaper office clothes",
+        "Wealthy and financially prosperous",
+        "Exhausted from working in the sun",
+        "Forced to close their business"
+      ],
+      "correctIndex": 1,
+      "explanation": "Named after tall, healthy cotton plants producing a rich bumper harvest, 'in high cotton' means to be wealthy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q15",
+      "question": "With a cup of hot tea and a quiet rainy evening, Tariq is 'happy as a clam.' He feels:",
+      "options": [
+        "Nervous about an upcoming storm",
+        "Deeply bored with nothing to do",
+        "Very satisfied and content",
+        "Eager to argue with his neighbors"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shortened from 'happy as a clam at high tide' (when clam diggers cannot reach them), 'happy as a clam' means very satisfied.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q16",
+      "question": "When an examiner warns, 'Careful with question ten—it's a Doozy!', she means it is:",
+      "options": [
+        "Completely empty and easy to skip",
+        "Outdated and removed from the syllabus",
+        "Too blurry to read clearly",
+        "Extraordinary, unusually tough, or impressive"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Doozy' comes from the impressive Duesenberg luxury car and means an extraordinary, standout, or unusually big example.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q17",
+      "question": "My ten-year-old refrigerator finally 'kicked the bucket' last night. What happened to it?",
+      "options": [
+        "It stopped working completely",
+        "It leaked cold water onto a mop bucket",
+        "It started freezing food twice as fast",
+        "It was upgraded with new shelves"
+      ],
+      "correctIndex": 0,
+      "explanation": "From animals kicking the 'buchet' (butcher's hanging bar), 'kick the bucket' means to die or stop working permanently.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q18",
+      "question": "A director tells her team, 'Make no bones about it, deadlines will be strict this month.' She is:",
+      "options": [
+        "Serving soup during the staff meeting",
+        "Speaking frankly without leaving any doubt",
+        "Hinting softly without giving details",
+        "Postponing the project indefinitely"
+      ],
+      "correctIndex": 1,
+      "explanation": "Here 'bones' is short for 'boners' (mistakes); 'make no bones about it' means speak frankly with no misunderstanding.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q19",
+      "question": "Fresh graduates who work hard during a booming job market are 'making hay'—meaning they are:",
+      "options": [
+        "Wasting valuable months doing farm chores",
+        "Waiting passively until winter arrives",
+        "Being highly productive while a limited chance exists",
+        "Complaining about low starting salaries"
+      ],
+      "correctIndex": 2,
+      "explanation": "Short for 'making hay while the sun shines,' 'making hay' means being highly productive during a limited window of opportunity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q20",
+      "question": "Unlike a carefully written speech, a remark made 'on the fly' is created:",
+      "options": [
+        "Months in advance by a committee",
+        "Only after reading ten textbooks",
+        "Inside an airport waiting lounge",
+        "Instantly on the spot without planning ahead"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shortened from 'flying by the seat of your pants,' 'on the fly' means responding or deciding without planning ahead.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q21",
+      "question": "What does it mean if someone has been 'on the wagon' for two years?",
+      "options": [
+        "They have been abstaining completely from alcohol",
+        "They have been traveling across rural villages",
+        "They have been working as a delivery driver",
+        "They have been drinking more at every party"
+      ],
+      "correctIndex": 0,
+      "explanation": "Altered from 'on the water wagon' (drinking water instead of liquor), 'on the wagon' means abstaining from alcoholic beverages.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q22",
+      "question": "The witness's story sounded odd, yet it had a 'ring of truth'—meaning it seemed:",
+      "options": [
+        "Completely fake and rehearsed",
+        "Genuine, accurate, and believable",
+        "Too loud for the courtroom",
+        "Impossible to verify in any way"
+      ],
+      "correctIndex": 1,
+      "explanation": "Like a true bell ringing at the exact right note ('ring true'), a 'ring of truth' means sounding correct and genuine.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q23",
+      "question": "Ever since receiving a heavy traffic fine, Rafiq has stayed 'straight as an arrow,' which means he:",
+      "options": [
+        "Joined an archery club every weekend",
+        "Drives only on straight empty highways",
+        "Stays honest and out of trouble",
+        "Refuses to listen to police officers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Likely altered from the 'straight and narrow' path, 'straight as an arrow' means staying honest and out of trouble.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q24",
+      "question": "The committee praised the new app's design, but 'the proof is in the pudding'—meaning:",
+      "options": [
+        "Only expensive desserts win tech awards",
+        "Good marketing matters more than real quality",
+        "The design looks impressive even if it crashes",
+        "Only the final real-world result proves success or failure"
+      ],
+      "correctIndex": 3,
+      "explanation": "Short for 'the proof of the pudding is in the eating,' it means the end result or finished product determines success or failure.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    },
+    {
+      "id": "english-idioms-06-q25",
+      "question": "When your teammate says, 'There are many ways to skin a cat,' what is she reminding you?",
+      "options": [
+        "There are multiple techniques to solve the same task",
+        "Only one strict method should ever be used",
+        "The project is impossible and should be dropped",
+        "Pets should never be allowed near the office"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shortened from 'to skin a catfish' (whose tough skin required various methods to peel cleanly), it refers to techniques for doing something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Altered Phrases"
+    }
+  ],
+  "written": []
+}

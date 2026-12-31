@@ -104,6 +104,19 @@ export interface LiteratureLesson {
   quickQAs?: TutorQA[];
 }
 
+export interface VisualStudyCard {
+  id: string;
+  term: string;
+  prepositionHighlight?: string;
+  category?: string;
+  simpleMeaning: string;
+  banglaMeaning: string;
+  simpleExplanation: string;
+  example: string;
+  memoryPicture: string;
+  visualSceneIcon?: string;
+}
+
 export interface StudyChapter {
   id: string;
   subject: SubjectId;
@@ -115,10 +128,12 @@ export interface StudyChapter {
   createdAt?: string; // ISO date
   sourceNote?: string; // e.g., "Uploaded textbook image / Chat CI drop-in"
   sourceImageUrl?: string; // Data URL or public asset path in /uploads/
+  heroImageUrl?: string; // Public asset path in /visuals/
   notesMarkdown?: string;
   summaryPoints: string[];
   quickFormulasOrRules?: string[];
   flashcards: FlashcardItem[];
+  visualCards?: VisualStudyCard[];
   mcqs: McqQuestion[];
   written: WrittenQuestion[];
   literatureLesson?: LiteratureLesson;
@@ -211,6 +226,7 @@ export interface UserStudyState {
   mistakeQuestionIds: string[];
   savedRevisionQuestionIds: string[];
   savedRevisionSets: SavedRevisionSet[];
+  finishedVisualCardIds: string[];
   masteredFlashcardIds: string[];
   writtenSubmissions: Record<string, WrittenSubmissionRecord>;
   customChapters: StudyChapter[];

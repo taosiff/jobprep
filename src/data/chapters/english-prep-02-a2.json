@@ -1,0 +1,1198 @@
+{
+  "id": "english-prep-02-a2",
+  "subject": "english",
+  "partId": "english-prepositions",
+  "heroImageUrl": "visuals/prepositions-guide-a-g.jpg",
+  "title": "Set 02: A (Amenable–Aware)",
+  "subtitle": "Visual Appropriate Prepositions — 41 Letter 'A' entries with simple plain-word explanations, Bangla meanings, memory pictures & exam MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Some Important Appropriate Prepositions (A–Z PDF)",
+  "summaryPoints": [
+    "Person vs. Thing Emotions: 'Angry with' and 'annoyed with' take a person, 'for' gives the reason (doing something), and 'at/about' points to a thing or action.",
+    "Ask & Answer Word-Order Traps: You 'ask a loan OF someone', but 'ask someone FOR a loan'; you 'answer TO' a roll-call or description, and 'answer FOR' your conduct.",
+    "Attend's 4 Meanings: 'Attend to' = listen/pay attention, 'attend on/upon' = serve or nurse someone, and 'attend at' = be present/waiting at a place.",
+    "Authority's 6 Faces: 'Authority for' (evidence), 'authority on' (expert in a topic), 'authority of' (trusted source), 'authority with/over' (influence on people), and 'authority to' (legal power)."
+  ],
+  "quickFormulasOrRules": [
+    "Emotion Rule: Angry/Annoyed WITH (person) • FOR (reason/action) • AT (thing/conduct).",
+    "Ask Swap: Ask [THING] OF [PERSON] ↔ Ask [PERSON] FOR [THING]. Flipping the order flips 'of' and 'for'!",
+    "Apt vs. Aptitude: 'Apt in/at' (adj) = clever in a skill; 'Aptitude for' (noun) = natural talent for something.",
+    "Attacked Contrast: 'Attacked by' = hit by a person/attacker; 'Attacked with' = struck suddenly by a fever or disease."
+  ],
+  "flashcards": [
+    {
+      "id": "english-prep-02-a2-fc-01",
+      "front": "Angry with / for / at",
+      "back": "With = a person; For = having done something; At/About = a thing or failure.",
+      "mnemonic": "Glare WITH a friend FOR breaking a cup AT a party.",
+      "tag": "High-Yield Trio"
+    },
+    {
+      "id": "english-prep-02-a2-fc-02",
+      "front": "Answer to vs. Answer for",
+      "back": "Answer to = reply to roll-call or match a description; Answer for = explain/take blame for conduct.",
+      "mnemonic": "Wave TO your name; stand FOR your blame.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-02-a2-fc-03",
+      "front": "Anxious about vs. Anxious for",
+      "back": "Anxious about = worried/uneasy (exam result); Anxious for = eagerly wanting (a prize).",
+      "mnemonic": "Bite nails ABOUT a test; reach eagerly FOR a trophy.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-02-a2-fc-04",
+      "front": "Ask (thing) of vs. Ask (person) for",
+      "back": "Ask a loan OF me ↔ Ask me FOR a loan. Also 'ask about/after' = inquire about health/news.",
+      "mnemonic": "Thing first = OF; Person first = FOR.",
+      "tag": "Word-Order Trap"
+    },
+    {
+      "id": "english-prep-02-a2-fc-05",
+      "front": "Aspire after/to vs. Aspiration for/after",
+      "back": "Verb 'aspire' takes AFTER/TO (a high post); Noun 'aspiration' takes FOR/AFTER (riches).",
+      "mnemonic": "Verb climbs TO a post; noun wishes FOR wealth.",
+      "tag": "Verb vs. Noun"
+    },
+    {
+      "id": "english-prep-02-a2-fc-06",
+      "front": "Attacked by vs. Attacked with",
+      "back": "Attacked by = attacked by a person/robber; Attacked with = struck down by a fever/illness.",
+      "mnemonic": "Chased BY a robber; shivering WITH fever.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-02-a2-fc-07",
+      "front": "Attend to vs. Attend upon/on vs. Attend at",
+      "back": "Attend to = listen/focus; Attend on/upon = serve/look after; Attend at = wait/be present at a place.",
+      "mnemonic": "Ears TO teacher, Nurse ON patient, Waiting AT station.",
+      "tag": "High-Yield Trio"
+    },
+    {
+      "id": "english-prep-02-a2-fc-08",
+      "front": "Authority on vs. Authority over vs. Authority for",
+      "back": "On = expert in a subject; Over/With = control/influence on someone; For = proof/evidence for a claim.",
+      "mnemonic": "Expert ON books, Boss OVER staff, Proof FOR claim.",
+      "tag": "High-Yield Trio"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-prep-02-a2-vc-01",
+      "term": "Amenable to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Willing to listen and agree",
+      "banglaMeaning": "বশীভূত বা যুক্তি মানতে প্রস্তুত",
+      "simpleExplanation": "Use 'amenable to' when someone is open to advice, reason, or discipline—or NOT willing to listen.",
+      "example": "He is not amenable to reason.",
+      "memoryPicture": "Picture a calm listener nodding open-mindedly TO a sensible point.",
+      "visualSceneIcon": "🧠"
+    },
+    {
+      "id": "english-prep-02-a2-vc-02",
+      "term": "Amount to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Add up to or mean the same as",
+      "banglaMeaning": "মোট হওয়া বা সমান অর্থ দাঁড়ানো",
+      "simpleExplanation": "Use 'amount to' when numbers add up to a total, or when someone's words really mean something else.",
+      "example": "Her answer amounted to a complete refusal.",
+      "memoryPicture": "Picture a row of confusing excuses dropping onto a scale that reads 'EQUALS TO: NO'.",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-03",
+      "term": "Amused at / by / with",
+      "prepositionHighlight": "at, by, with",
+      "category": "Letter A",
+      "simpleMeaning": "Entertained and smiling at something",
+      "banglaMeaning": "মজা পাওয়া বা আনন্দিত হওয়া",
+      "simpleExplanation": "Use 'amused at', 'amused by', or 'amused with' when a funny story, joke, or toy makes you laugh or smile.",
+      "example": "I am amused at/by/with your story.",
+      "memoryPicture": "Picture someone chuckling happily AT a comic story told BY a friend.",
+      "visualSceneIcon": "😄"
+    },
+    {
+      "id": "english-prep-02-a2-vc-04",
+      "term": "Angry with / for / at / about",
+      "prepositionHighlight": "with, for, at, about",
+      "category": "Letter A",
+      "simpleMeaning": "Mad at a person or thing",
+      "banglaMeaning": "রাগান্বিত হওয়া",
+      "simpleExplanation": "Use 'angry with' a person, 'for' the reason they did something, and 'at' or 'about' a thing, mistake, or failure.",
+      "example": "He is angry with me for having done this. He is angry at/about my failure.",
+      "memoryPicture": "Picture pointing a grumpy finger WITH a person FOR a broken vase, and glaring AT a failed test paper.",
+      "visualSceneIcon": "😠"
+    },
+    {
+      "id": "english-prep-02-a2-vc-05",
+      "term": "Annex to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Add or join onto a document",
+      "banglaMeaning": "সংযুক্ত বা যোগ করা",
+      "simpleExplanation": "Use 'annex ... to ...' when attaching an extra note, page, or territory onto a main one.",
+      "example": "Annex this slip to the letter.",
+      "memoryPicture": "Picture stapling a small note slip right TO the bottom of a formal letter.",
+      "visualSceneIcon": "📎"
+    },
+    {
+      "id": "english-prep-02-a2-vc-06",
+      "term": "Annoyed with / for / at",
+      "prepositionHighlight": "with, for, at",
+      "category": "Letter A",
+      "simpleMeaning": "Slightly irritated or displeased",
+      "banglaMeaning": "বিরক্ত হওয়া",
+      "simpleExplanation": "Just like 'angry', use 'annoyed with' a person, 'for' doing something, and 'at' a thing or rude behavior.",
+      "example": "He was annoyed at my conduct.",
+      "memoryPicture": "Picture someone sighing and rubbing their forehead AT noisy behavior.",
+      "visualSceneIcon": "😒"
+    },
+    {
+      "id": "english-prep-02-a2-vc-07",
+      "term": "Answer to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter A",
+      "simpleMeaning": "Respond or match; take blame for",
+      "banglaMeaning": "সাড়া দেওয়া বা মিলে যাওয়া (to) / জবাবদিহি করা (for)",
+      "simpleExplanation": "Use 'answer to' when responding to a call/name or matching a description. Use 'answer for' when you must explain or take responsibility for bad behavior.",
+      "example": "Answer to the roll-call. This place answers to the description given in the book. You must answer for your conduct.",
+      "memoryPicture": "Picture raising your hand TO roll-call, vs standing in front of a boss to explain FOR a mistake.",
+      "visualSceneIcon": "🙋"
+    },
+    {
+      "id": "english-prep-02-a2-vc-08",
+      "term": "Antipathy to / against",
+      "prepositionHighlight": "to, against",
+      "category": "Letter A",
+      "simpleMeaning": "Strong natural dislike for something",
+      "banglaMeaning": "তীব্র বিদ্বেষ বা ঘৃণা",
+      "simpleExplanation": "Use 'antipathy to' for things or habits you hate (like smoking), and 'antipathy against/to' when speaking of dislike toward a person.",
+      "example": "I have an antipathy to smoking, but not against him.",
+      "memoryPicture": "Picture turning your nose away in disgust pushing a shield AGAINST a bad habit.",
+      "visualSceneIcon": "🙅"
+    },
+    {
+      "id": "english-prep-02-a2-vc-09",
+      "term": "Anxious about / for",
+      "prepositionHighlight": "about, for",
+      "category": "Letter A",
+      "simpleMeaning": "Worried about; eagerly hoping for",
+      "banglaMeaning": "উদ্বিগ্ন (about) / ব্যাকুল বা আগ্রহী (for)",
+      "simpleExplanation": "Use 'anxious about' when you feel nervous or worried (about exam results). Use 'anxious for' when you eagerly wish to win or get something.",
+      "example": "I am anxious about the result. I am anxious for the prize.",
+      "memoryPicture": "Picture pacing nervously ABOUT an exam score, vs stretching eagerly FOR a shiny prize cup.",
+      "visualSceneIcon": "😰"
+    },
+    {
+      "id": "english-prep-02-a2-vc-10",
+      "term": "Apologise to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter A",
+      "simpleMeaning": "Say sorry to someone for a fault",
+      "banglaMeaning": "ক্ষমা চাওয়া",
+      "simpleExplanation": "Always use 'apologise to' the person you hurt, and 'for' the mistake or delay you caused.",
+      "example": "He apologised to his teacher for coming late.",
+      "memoryPicture": "Picture bowing slightly TO a friend while holding a card that says 'SORRY FOR THE DELAY'.",
+      "visualSceneIcon": "🙏"
+    },
+    {
+      "id": "english-prep-02-a2-vc-11",
+      "term": "Appeal to / for / against",
+      "prepositionHighlight": "to, for, against",
+      "category": "Letter A",
+      "simpleMeaning": "Beg for help; challenge a ruling",
+      "banglaMeaning": "আবেদন করা (to, for) / আপিল বা প্রতিবাদ করা (against)",
+      "simpleExplanation": "Use 'appeal to' a person/judge, 'for' help or redress, and 'against' an unfair decision.",
+      "example": "I appealed to him for help. I shall appeal against your decision.",
+      "memoryPicture": "Picture handing a plea TO a judge FOR mercy, or filing papers AGAINST a strict ruling.",
+      "visualSceneIcon": "🏛️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-12",
+      "term": "Appear in / before / to",
+      "prepositionHighlight": "in, before, to",
+      "category": "Letter A",
+      "simpleMeaning": "Sit an exam; stand in court; seem",
+      "banglaMeaning": "পরীক্ষা দেওয়া (in) / হাজির হওয়া (before) / মনে হওয়া (to)",
+      "simpleExplanation": "Use 'appear in' (or 'at') for sitting an exam, 'appear before' for standing in front of a court/judge, and 'appear to' to mean 'seem to someone'.",
+      "example": "We shall appear in the S.S.C. exam. The man appeared before the court. It appears to me that he is innocent.",
+      "memoryPicture": "Picture sitting IN an exam hall, standing BEFORE a judge's bench, and a thought bubble appearing TO your mind.",
+      "visualSceneIcon": "📝"
+    },
+    {
+      "id": "english-prep-02-a2-vc-13",
+      "term": "Appetite for",
+      "prepositionHighlight": "for",
+      "category": "Letter A",
+      "simpleMeaning": "Natural hunger or desire for something",
+      "banglaMeaning": "ক্ষুধা বা প্রবল আগ্রহ",
+      "simpleExplanation": "Use 'appetite for' before food, knowledge, or adventure when talking about hunger or craving.",
+      "example": "I have no appetite for food.",
+      "memoryPicture": "Picture a hungry stomach roaring FOR a warm plate of biryani.",
+      "visualSceneIcon": "🍽️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-14",
+      "term": "Apply to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter A",
+      "simpleMeaning": "Request formally from an authority",
+      "banglaMeaning": "আবেদন করা",
+      "simpleExplanation": "Use 'apply to' the person or office you send the letter to, and 'for' the job, leave, or seat you want.",
+      "example": "I applied to the Headmaster for leave.",
+      "memoryPicture": "Picture handing an application envelope TO the Headmaster FOR two days of leave.",
+      "visualSceneIcon": "📩"
+    },
+    {
+      "id": "english-prep-02-a2-vc-15",
+      "term": "Appointed to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Chosen officially for a job post",
+      "banglaMeaning": "পদে নিযুক্ত হওয়া",
+      "simpleExplanation": "Use 'appointed to' before the official post or position someone is hired into.",
+      "example": "He was appointed to the post.",
+      "memoryPicture": "Picture pinning a shiny name badge pointing TO the 'Manager' chair.",
+      "visualSceneIcon": "💼"
+    },
+    {
+      "id": "english-prep-02-a2-vc-16",
+      "term": "Apposition to / with",
+      "prepositionHighlight": "to, with",
+      "category": "Letter A",
+      "simpleMeaning": "Placed side by side to explain",
+      "banglaMeaning": "সমান্তরাল বা ব্যাখ্যামূলক অবস্থান",
+      "simpleExplanation": "In grammar, use 'in apposition to' or 'in apposition with' when one noun or clause sits beside another to explain it.",
+      "example": "This clause is in apposition to/with that clause.",
+      "memoryPicture": "Picture two grammar blocks sitting shoulder TO shoulder explaining the same name.",
+      "visualSceneIcon": "🔗"
+    },
+    {
+      "id": "english-prep-02-a2-vc-17",
+      "term": "Apprehensive of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Fearful or worried something bad happens",
+      "banglaMeaning": "শঙ্কিত বা ভীত",
+      "simpleExplanation": "Use 'apprehensive of' when you fear a bad result like failure or danger.",
+      "example": "I am apprehensive of failure.",
+      "memoryPicture": "Picture dark storm clouds looming ahead while someone worries OF getting caught in rain.",
+      "visualSceneIcon": "⛈️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-18",
+      "term": "Apprise of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Inform or notify someone officially",
+      "banglaMeaning": "অবহিত করা বা জানানো",
+      "simpleExplanation": "Use 'apprise (someone) of (something)' as a formal way to say 'inform someone about news or an event'.",
+      "example": "We were duly apprised of the event.",
+      "memoryPicture": "Picture a messenger handing a stamped memo titled 'Notice OF Event'.",
+      "visualSceneIcon": "📣"
+    },
+    {
+      "id": "english-prep-02-a2-vc-19",
+      "term": "Appropriate to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Right and fitting for the situation",
+      "banglaMeaning": "উপযুক্ত বা মানানসই",
+      "simpleExplanation": "Use 'appropriate to' (or 'for') when words, clothes, or actions fit a special occasion properly.",
+      "example": "Your remark is not appropriate to the occasion.",
+      "memoryPicture": "Picture fitting a key smoothly inTO the exact matching lock for an event.",
+      "visualSceneIcon": "🎭"
+    },
+    {
+      "id": "english-prep-02-a2-vc-20",
+      "term": "Apt in / at",
+      "prepositionHighlight": "in, at",
+      "category": "Letter A",
+      "simpleMeaning": "Quick-minded and clever at a skill",
+      "banglaMeaning": "দক্ষ বা পটু",
+      "simpleExplanation": "Use 'apt in' for a broad subject like mathematics, and 'apt at' for a quick action or specific trick like mental math.",
+      "example": "He is apt in mathematics. He is apt at quick figures.",
+      "memoryPicture": "Picture a student shining IN math class and snapping fingers AT lightning-fast calculations.",
+      "visualSceneIcon": "🧮"
+    },
+    {
+      "id": "english-prep-02-a2-vc-21",
+      "term": "Aptitude for",
+      "prepositionHighlight": "for",
+      "category": "Letter A",
+      "simpleMeaning": "Natural talent or gift for something",
+      "banglaMeaning": "স্বাভাবিক প্রবণতা বা প্রতিভা",
+      "simpleExplanation": "While the adjective 'apt' takes 'in/at', the noun 'aptitude' always takes 'for' before the skill.",
+      "example": "I have no aptitude for music.",
+      "memoryPicture": "Picture a natural spark glowing brightly FOR painting or music.",
+      "visualSceneIcon": "🎵"
+    },
+    {
+      "id": "english-prep-02-a2-vc-22",
+      "term": "Ashamed of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Feeling embarrassed or guilty about",
+      "banglaMeaning": "লজ্জিত",
+      "simpleExplanation": "Always use 'ashamed of' before the mistake, conduct, or person that makes you feel embarrassed.",
+      "example": "I am ashamed of your conduct.",
+      "memoryPicture": "Picture covering red blushing cheeks ashamed OF a bad report card.",
+      "visualSceneIcon": "😳"
+    },
+    {
+      "id": "english-prep-02-a2-vc-23",
+      "term": "Ask (something) of (someone)",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Request something from a person",
+      "banglaMeaning": "কারো কাছে কিছু চাওয়া",
+      "simpleExplanation": "When the THING asked for comes right after 'ask' (ask a loan), use 'of' before the person.",
+      "example": "He asked a loan of me.",
+      "memoryPicture": "Picture holding out an empty cup labeled 'LOAN' right in front OF a friend.",
+      "visualSceneIcon": "🤲"
+    },
+    {
+      "id": "english-prep-02-a2-vc-24",
+      "term": "Ask (someone) for (something)",
+      "prepositionHighlight": "for",
+      "category": "Letter A",
+      "simpleMeaning": "Ask a person to give something",
+      "banglaMeaning": "কাউকে কিছুর জন্য বলা বা চাওয়া",
+      "simpleExplanation": "When the PERSON comes right after 'ask' (ask me), use 'for' before the thing requested.",
+      "example": "He asked me for a loan.",
+      "memoryPicture": "Picture tapping a friend on the shoulder and pointing FOR a loan.",
+      "visualSceneIcon": "💬"
+    },
+    {
+      "id": "english-prep-02-a2-vc-25",
+      "term": "Ask about / after",
+      "prepositionHighlight": "about, after",
+      "category": "Letter A",
+      "simpleMeaning": "Inquire how someone is doing",
+      "banglaMeaning": "খোঁজখবর নেওয়া",
+      "simpleExplanation": "Use 'ask about' or 'ask after' when you politely check on someone's health, news, or well-being.",
+      "example": "He asked about/after you.",
+      "memoryPicture": "Picture a caring friend calling to ask ABOUT your health AFTER a trip.",
+      "visualSceneIcon": "📞"
+    },
+    {
+      "id": "english-prep-02-a2-vc-26",
+      "term": "Aspire after / to",
+      "prepositionHighlight": "after, to",
+      "category": "Letter A",
+      "simpleMeaning": "Aim high and dream of reaching",
+      "banglaMeaning": "উচ্চাশা পোষণ করা বা আকাঙ্ক্ষা করা",
+      "simpleExplanation": "Use 'aspire after' or 'aspire to' (verb) when you strongly aim to reach a high post, honor, or dream.",
+      "example": "I do not aspire after/to a high post.",
+      "memoryPicture": "Picture climbing a tall ladder stretching upward TO a golden office sign.",
+      "visualSceneIcon": "🪜"
+    },
+    {
+      "id": "english-prep-02-a2-vc-27",
+      "term": "Aspiration after / for",
+      "prepositionHighlight": "after, for",
+      "category": "Letter A",
+      "simpleMeaning": "Deep wish or hope for success",
+      "banglaMeaning": "উচ্চাকাঙ্ক্ষা বা প্রবল ইচ্ছা",
+      "simpleExplanation": "While the verb 'aspire' takes 'after/to', the noun 'aspiration' takes 'for' or 'after' before the desired goal.",
+      "example": "I have no aspiration for/after riches.",
+      "memoryPicture": "Picture wishing on a shooting star FOR big dreams.",
+      "visualSceneIcon": "🌠"
+    },
+    {
+      "id": "english-prep-02-a2-vc-28",
+      "term": "Assent to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Officially agree or say yes to",
+      "banglaMeaning": "সম্মতি দেওয়া",
+      "simpleExplanation": "Use 'assent to' when formally approving or agreeing to a proposal, bill, or request.",
+      "example": "I assented to the proposal.",
+      "memoryPicture": "Picture stamping a green 'APPROVED' seal right onTO a proposal page.",
+      "visualSceneIcon": "✅"
+    },
+    {
+      "id": "english-prep-02-a2-vc-29",
+      "term": "Assign to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Give a specific job to someone",
+      "banglaMeaning": "দায়িত্ব বা কাজ বণ্টন করা",
+      "simpleExplanation": "Use 'assign ... to ...' when handing out a task, duty, or seat to a particular person.",
+      "example": "He assigned the task to me.",
+      "memoryPicture": "Picture a manager sliding a folder marked 'TASK' across the desk TO you.",
+      "visualSceneIcon": "📂"
+    },
+    {
+      "id": "english-prep-02-a2-vc-30",
+      "term": "Associated with / in",
+      "prepositionHighlight": "with, in",
+      "category": "Letter A",
+      "simpleMeaning": "Teamed up with someone in work",
+      "banglaMeaning": "জড়িত বা যুক্ত থাকা",
+      "simpleExplanation": "Use 'associated with' before the partner or person you join, and 'in' before the business, project, or plot you share.",
+      "example": "He was associated with you in the plot.",
+      "memoryPicture": "Picture two teammates linked arm-in-arm WITH each other IN a secret project room.",
+      "visualSceneIcon": "🕵️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-31",
+      "term": "Assured of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Promised firmly and made confident",
+      "banglaMeaning": "আশ্বস্ত করা বা নিশ্চিত করা",
+      "simpleExplanation": "Use 'assure (someone) of (something)' when giving a firm promise of help, safety, or success.",
+      "example": "He assured me of his help.",
+      "memoryPicture": "Picture a steady hand on a shoulder promising 'Count OF my help!'.",
+      "visualSceneIcon": "🛡️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-32",
+      "term": "Astonished at",
+      "prepositionHighlight": "at",
+      "category": "Letter A",
+      "simpleMeaning": "Deeply shocked and amazed by",
+      "banglaMeaning": "অবাক বা বিস্মিত হওয়া",
+      "simpleExplanation": "Use 'astonished at' (like 'amazed at') when something bold or unexpected surprises you completely.",
+      "example": "I was astonished at your courage.",
+      "memoryPicture": "Picture fireworks bursting while a crowd gasps AT a brave leap.",
+      "visualSceneIcon": "😲"
+    },
+    {
+      "id": "english-prep-02-a2-vc-33",
+      "term": "Atone for",
+      "prepositionHighlight": "for",
+      "category": "Letter A",
+      "simpleMeaning": "Make up for a wrong deed",
+      "banglaMeaning": "প্রায়শ্চিত্ত করা বা ক্ষতিপূরণ দেওয়া",
+      "simpleExplanation": "Use 'atone for' when someone does good deeds or apologizes sincerely to make amends for a sin or mistake.",
+      "example": "You must atone for your sin.",
+      "memoryPicture": "Picture planting ten trees to pay back FOR cutting one branch.",
+      "visualSceneIcon": "🌱"
+    },
+    {
+      "id": "english-prep-02-a2-vc-34",
+      "term": "Attach to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Join or fasten one thing onto another",
+      "banglaMeaning": "জুড়ে দেওয়া বা সংযুক্ত করা",
+      "simpleExplanation": "Use 'attach ... to ...' when clipping a file, slip, or photo onto an email or letter.",
+      "example": "Attach this slip to the letter.",
+      "memoryPicture": "Picture a silver paperclip snapping a small receipt TO a sheet of paper.",
+      "visualSceneIcon": "📎"
+    },
+    {
+      "id": "english-prep-02-a2-vc-35",
+      "term": "Attacked by / with",
+      "prepositionHighlight": "by, with",
+      "category": "Letter A",
+      "simpleMeaning": "Hit by an enemy; struck by illness",
+      "banglaMeaning": "আক্রান্ত হওয়া (ব্যক্তি দ্বারা by / রোগে with)",
+      "simpleExplanation": "Use 'attacked by' when a person, robber, or animal attacks someone. Use 'attacked with' when a sudden fever or disease strikes.",
+      "example": "He was attacked by a robber on the way. He has been attacked with fever.",
+      "memoryPicture": "Picture being ambushed BY a highway robber, vs lying in bed shivering WITH a sudden fever.",
+      "visualSceneIcon": "🤒"
+    },
+    {
+      "id": "english-prep-02-a2-vc-36",
+      "term": "Attain to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Reach a high level through effort",
+      "banglaMeaning": "অর্জন করা বা পৌঁছানো",
+      "simpleExplanation": "Use 'attain to' (or 'attain' directly) when someone achieves greatness, rank, or wisdom through hard work.",
+      "example": "He attained to greatness by dint of perseverance.",
+      "memoryPicture": "Picture a climber finally stepping up TO the snowy mountain peak.",
+      "visualSceneIcon": "⛰️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-37",
+      "term": "Attend to / upon / on / at",
+      "prepositionHighlight": "to, upon, on, at",
+      "category": "Letter A",
+      "simpleMeaning": "Listen carefully; nurse; wait at",
+      "banglaMeaning": "মনোযোগ দেওয়া (to) / সেবা করা (upon, on) / অপেক্ষা বা উপস্থিত থাকা (at)",
+      "simpleExplanation": "Use 'attend to' to listen or focus, 'attend on/upon' to serve or care for a patient/guest, and 'attend at' to wait or be present at a place.",
+      "example": "Attend to your teacher. I attended upon/on the patient. We attended at the station for him.",
+      "memoryPicture": "Picture listening TO a teacher, a nurse waiting ON a patient, and friends waiting AT a train station.",
+      "visualSceneIcon": "🩺"
+    },
+    {
+      "id": "english-prep-02-a2-vc-38",
+      "term": "Attribute to",
+      "prepositionHighlight": "to",
+      "category": "Letter A",
+      "simpleMeaning": "Say something was caused by someone",
+      "banglaMeaning": "কারো ওপর দায় বা কারণ আরোপ করা",
+      "simpleExplanation": "Use 'attribute ... to ...' when crediting success or blaming a loss on a person or cause.",
+      "example": "He attributed the loss to me.",
+      "memoryPicture": "Picture drawing an arrow from a broken profit chart straight TO one person's name.",
+      "visualSceneIcon": "👉"
+    },
+    {
+      "id": "english-prep-02-a2-vc-39",
+      "term": "Authority for / on / of / with / over / to",
+      "prepositionHighlight": "for, on, of, with, over, to",
+      "category": "Letter A",
+      "simpleMeaning": "Proof, expert, influence, or legal power",
+      "banglaMeaning": "প্রমাণ (for) / বিশেষজ্ঞ (on) / নির্ভরযোগ্য সূত্র (of) / প্রভাব (with, over) / ক্ষমতা (to)",
+      "simpleExplanation": "Use 'for' (evidence), 'on' (subject expert), 'of' (reliable book/source), 'with/over' (influence on people), and 'to' (+ verb for official power).",
+      "example": "What is the authority for such a statement? He is an authority on education policy. I say this on the authority of the Oxford Dictionary. He has no authority over me. Only the secretary has authority to make payment.",
+      "memoryPicture": "Picture 1 expert standing ON a stack of books (Oxford OF), holding proof FOR a claim, power OVER staff, and a stamp TO pay.",
+      "visualSceneIcon": "👑"
+    },
+    {
+      "id": "english-prep-02-a2-vc-40",
+      "term": "Avenge on",
+      "prepositionHighlight": "on",
+      "category": "Letter A",
+      "simpleMeaning": "Take revenge on someone for harm",
+      "banglaMeaning": "প্রতিশোধ নেওয়া",
+      "simpleExplanation": "Use 'avenge (oneself) on (someone)' when punishing or getting back at a wrongdoer.",
+      "example": "He will avenge himself on you.",
+      "memoryPicture": "Picture a knight aiming a dramatic payback gesture ON a rival.",
+      "visualSceneIcon": "⚔️"
+    },
+    {
+      "id": "english-prep-02-a2-vc-41",
+      "term": "Aware of",
+      "prepositionHighlight": "of",
+      "category": "Letter A",
+      "simpleMeaning": "Knowing and conscious about a fact",
+      "banglaMeaning": "সচেতন বা অবগত",
+      "simpleExplanation": "Always pair 'aware' with 'of' (never 'about' or 'for') when someone knows or realizes a fact.",
+      "example": "He was aware of the fact.",
+      "memoryPicture": "Picture a bright lightbulb clicking ON above someone's head labeled 'KNOWS OF THE FACT'.",
+      "visualSceneIcon": "💡"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-prep-02-a2-q1",
+      "question": "Even after hours of calm discussion, he remained not amenable _____ reason.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Amenable' always takes 'to' when meaning willing to listen to or obey reason/advice.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q2",
+      "question": "Her polite excuse really amounted _____ a complete refusal of our offer.",
+      "options": [
+        "into",
+        "to",
+        "for",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Amount to' means to equal or have the same practical meaning as.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q3",
+      "question": "The little children were hugely amused _____ the magician's funny tricks.",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Amused' takes 'at', 'by', or 'with' when entertained by something funny.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q4",
+      "question": "My brother is still angry _____ me for breaking his headphones.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "with"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'angry with' a person, 'for' the action done, and 'at/about' a thing or situation.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q5",
+      "question": "Please annex this signed receipt _____ the official application letter.",
+      "options": [
+        "to",
+        "with",
+        "on",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Annex ... to ...' means to attach or append an extra document onto a main one.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q6",
+      "question": "The quiet librarian was clearly annoyed _____ the student's loud conduct.",
+      "options": [
+        "with",
+        "at",
+        "to",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'annoyed at' for behavior or conduct, and 'annoyed with' for a person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q7",
+      "question": "Every officer must answer _____ their own conduct before the board.",
+      "options": [
+        "to",
+        "at",
+        "for",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Answer for' means to explain or take responsibility for one's actions; 'answer to' means respond to a call or match a description.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q8",
+      "question": "Many doctors develop a strong antipathy _____ smoking after seeing its harm.",
+      "options": [
+        "with",
+        "from",
+        "of",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Antipathy' takes 'to' (or 'against' for a person) to express strong dislike.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q9",
+      "question": "Before the viva results came out, every candidate felt anxious _____ the outcome.",
+      "options": [
+        "about",
+        "to",
+        "at",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Anxious about' means worried or uneasy, whereas 'anxious for' means eagerly desiring something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q10",
+      "question": "He politely apologised _____ his supervisor for submitting the report late.",
+      "options": [
+        "at",
+        "to",
+        "with",
+        "before"
+      ],
+      "correctIndex": 1,
+      "explanation": "You always 'apologise to' a person 'for' a mistake or delay.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q11",
+      "question": "The lawyer announced that her client would appeal _____ the harsh decision.",
+      "options": [
+        "to",
+        "for",
+        "against",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'appeal against' a ruling/decision, 'appeal to' a person/court, and 'appeal for' help/redress.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q12",
+      "question": "The accused man finally appeared _____ the magistrate's court this morning.",
+      "options": [
+        "in",
+        "to",
+        "on",
+        "before"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Appear before' means to present oneself publicly in front of a judge or court.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q13",
+      "question": "After recovering from the flu, she had very little appetite _____ spicy food.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Appetite' always takes 'for' before food or anything strongly desired.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q14",
+      "question": "I applied _____ the Headmaster for three days' sick leave.",
+      "options": [
+        "at",
+        "to",
+        "with",
+        "before"
+      ],
+      "correctIndex": 1,
+      "explanation": "You 'apply to' an authority or person 'for' a job, grant, or leave.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q15",
+      "question": "Following the final interview, she was appointed _____ the post of Assistant Director.",
+      "options": [
+        "in",
+        "on",
+        "to",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Appointed' takes 'to' before a specific post or office.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q16",
+      "question": "In that sentence, the second noun phrase stands in apposition _____ the first.",
+      "options": [
+        "for",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Apposition' takes 'to' or 'with' when one phrase sits beside another to explain it.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q17",
+      "question": "Without proper preparation, students naturally feel apprehensive _____ failure.",
+      "options": [
+        "of",
+        "about",
+        "for",
+        "from"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Apprehensive' takes 'of' when meaning fearful or anxious about a bad outcome.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q18",
+      "question": "All branch managers were duly apprised _____ the sudden policy change.",
+      "options": [
+        "with",
+        "of",
+        "about",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Apprise' takes 'of' (inform someone of an event or fact).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q19",
+      "question": "Keep your speech short, respectful, and appropriate _____ the solemn occasion.",
+      "options": [
+        "with",
+        "at",
+        "to",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Appropriate' takes 'to' (or 'for') when fitting a particular occasion.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q20",
+      "question": "The young accountant is remarkably apt _____ quick mental figures.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'apt at' for quick specific skills like figures, and 'apt in' for broader subjects like mathematics.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q21",
+      "question": "She showed an early aptitude _____ music and learned five instruments.",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "The noun 'aptitude' always takes 'for' before a natural talent or skill.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q22",
+      "question": "You should never feel ashamed _____ asking honest questions in class.",
+      "options": [
+        "for",
+        "of",
+        "at",
+        "from"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Ashamed' always takes 'of' before what causes embarrassment or guilt.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q23",
+      "question": "In an emergency, he asked a small loan _____ his neighbour.",
+      "options": [
+        "to",
+        "from",
+        "of",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "When the thing requested comes right after 'ask' ('asked a loan'), use 'of' before the person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q24",
+      "question": "In an emergency, he asked his neighbour _____ a small loan.",
+      "options": [
+        "of",
+        "to",
+        "about",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "When the person comes right after 'ask' ('asked his neighbour'), use 'for' before the thing requested.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q25",
+      "question": "Your old classmate called this morning and asked _____ your health.",
+      "options": [
+        "after",
+        "of",
+        "to",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Ask after' (or 'ask about') means to inquire politely about someone's health or well-being.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q26",
+      "question": "Many bright graduates aspire _____ a high post in Bangladesh Bank.",
+      "options": [
+        "for",
+        "to",
+        "at",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "The verb 'aspire' takes 'to' or 'after', whereas the noun 'aspiration' takes 'for' or 'after'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q27",
+      "question": "The modest monk had no aspiration _____ worldly riches or fame.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "The noun 'aspiration' takes 'for' or 'after' before what is desired.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q28",
+      "question": "After reviewing the budget, the board assented _____ the proposal.",
+      "options": [
+        "with",
+        "on",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Assent' always takes 'to' when agreeing to a proposal, plan, or request.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q29",
+      "question": "The team leader assigned the toughest coding task _____ me.",
+      "options": [
+        "to",
+        "for",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Assign ... to ...' means to allot a duty or task to a person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q30",
+      "question": "Witnesses testified that he was closely associated _____ the main suspect in the plot.",
+      "options": [
+        "to",
+        "with",
+        "by",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'associated with' a person and 'in' a business, plot, or activity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q31",
+      "question": "Before the trek began, the guide assured us _____ his full support.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Assure (someone) of (something)' means to promise or make someone confident about it.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q32",
+      "question": "Even the veteran rescuers were astonished _____ the young swimmer's courage.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Astonished' takes 'at' when expressing great surprise at something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q33",
+      "question": "He worked tirelessly to atone _____ the mistakes of his youth.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Atone' always takes 'for' (to make amends for a sin or mistake).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q34",
+      "question": "Remember to attach your passport-size photograph _____ the registration form.",
+      "options": [
+        "with",
+        "to",
+        "on",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Attach ... to ...' means to fasten or join one item onto another.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q35",
+      "question": "Just before the final exam, the poor boy was attacked _____ a sudden high fever.",
+      "options": [
+        "by",
+        "from",
+        "with",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'attacked with' for an illness or fever, and 'attacked by' for a person or animal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q36",
+      "question": "Through quiet perseverance, the scholar attained _____ true greatness.",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Attain to' means to reach or achieve a high level after effort.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q37",
+      "question": "Two dedicated nurses attended _____ the recovering patient day and night.",
+      "options": [
+        "upon",
+        "to",
+        "at",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Attend upon' (or 'on') means to serve or look after someone; 'attend to' means listen/pay attention; 'attend at' means be present/wait at a place.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q38",
+      "question": "The manager unfairly attributed the entire financial loss _____ the junior clerk.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Attribute ... to ...' means to regard something as caused by or belonging to someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q39",
+      "question": "Professor Rahman is widely regarded as a leading authority _____ national education policy.",
+      "options": [
+        "for",
+        "over",
+        "on",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'authority on' for an expert in a subject, 'authority for' for evidence, and 'authority over' for control.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q40",
+      "question": "In the old legend, the prince vowed to avenge himself _____ his treacherous uncle.",
+      "options": [
+        "at",
+        "to",
+        "over",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Avenge oneself on' means to take revenge on someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q41",
+      "question": "Every bank candidate must be fully aware _____ recent monetary policy updates.",
+      "options": [
+        "of",
+        "about",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Aware' always takes 'of' when meaning conscious or informed about a fact.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter A"
+    }
+  ],
+  "written": []
+}

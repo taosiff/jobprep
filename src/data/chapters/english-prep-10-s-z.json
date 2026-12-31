@@ -1,0 +1,2980 @@
+{
+  "id": "english-prep-10-s-z",
+  "subject": "english",
+  "partId": "english-prepositions",
+  "heroImageUrl": "visuals/prepositions-guide-q-z.jpg",
+  "title": "Set 10: S–Z (Sacred–Zest)",
+  "subtitle": "Visual Appropriate Prepositions — 107 Letter 'S–Z' entries with simple plain-word explanations, Bangla meanings, memory pictures & exam MCQs",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Some Important Appropriate Prepositions (A–Z PDF)",
+  "summaryPoints": [
+    "Classic BCS/IBA Word-Order Swaps: 'Supply [person] WITH [thing]' ↔ 'Supply [thing] TO [person]'; 'Trust [person] WITH [work]' ↔ 'Trust [work] TO [person]'; 'Vest [person] WITH [power]' ↔ 'Vest [power] IN [person]'.",
+    "Look-Alike Traps: 'Sensible OF' (aware) vs 'Sensitive TO' (affected by); 'Taste OF' (flavour/experience) vs 'Taste FOR' (liking); 'Smile AT' (greet/mock) vs 'Smile UPON' (fortune favours).",
+    "Tired & Suffer Nuances: 'Tired OF' = bored/annoyed, while 'tired BY/WITH' = physically exhausted; 'suffer FROM' = disease, while 'suffer FOR' = misdeeds.",
+    "View & Article Tricks: 'With a view TO (+ -ing)' = purpose, while 'in view OF' = considering; 'THE slave OF' vs 'A slave TO'; 'Victim OF' (disaster) vs 'Victim TO' (folly)."
+  ],
+  "quickFormulasOrRules": [
+    "Sensible vs. Sensitive: Sensible OF (aware of risk) ↔ Sensitive TO (reacts to cold/heat).",
+    "Supply / Trust / Vest Swap: Person first takes WITH; Thing first takes TO (or IN for vest).",
+    "Taste & Smile Splits: Taste OF (garlic) ↔ Taste FOR (music) | Smile AT (person) ↔ Fortune smiles UPON.",
+    "View & Want Traps: With a view TO (+ gerund) ↔ In view OF | Want OF (noun) ↔ Wanting IN (adj)."
+  ],
+  "flashcards": [
+    {
+      "id": "english-prep-10-s-z-fc-01",
+      "front": "Sensible of vs. Sensitive to",
+      "back": "Sensible of = aware of (a risk); Sensitive to = easily affected by (cold/criticism).",
+      "mnemonic": "Aware OF danger; react TO cold.",
+      "tag": "High-Yield Pair"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-02",
+      "front": "Supply (one) with vs. Supply (thing) to",
+      "back": "Supply us WITH food ↔ Supply food TO us. (Same swap for Trust with/to and Vest with/in!)",
+      "mnemonic": "Person first = WITH; Thing first = TO.",
+      "tag": "Word-Order Trap"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-03",
+      "front": "Substitute (new) for vs. Replace (old) with",
+      "back": "Substitute honey FOR sugar (new first); Replace old chair WITH new one (old first).",
+      "mnemonic": "New FOR old (substitute) ↔ Old WITH new (replace).",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-04",
+      "front": "Taste of vs. Taste for",
+      "back": "Taste of = flavour or experience; Taste for = personal liking for music, art, etc.",
+      "mnemonic": "Soup tastes OF garlic; ear has a taste FOR music.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-05",
+      "front": "Tired of vs. Tired by / with",
+      "back": "Tired of = bored/impatient (waiting); Tired by/with = physically exhausted (long walk).",
+      "mnemonic": "Bored OF waiting; sweaty WITH walking.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-06",
+      "front": "In view of vs. With a view to",
+      "back": "In view of = considering; With a view to (+ -ing) = with the aim of.",
+      "mnemonic": "Look AT facts: in view OF; aim AT goal: with a view TO + -ing.",
+      "tag": "Exam Classic"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-07",
+      "front": "Victim of vs. Victim to",
+      "back": "Victim of = disaster/crime (earthquake); Victim to = own folly/greed/disease.",
+      "mnemonic": "Survivor OF a flood; fall victim TO own folly.",
+      "tag": "Confusable Pair"
+    },
+    {
+      "id": "english-prep-10-s-z-fc-08",
+      "front": "Vary from vs. At variance with",
+      "back": "Vary from (verb) = differ from; At variance with (phrase) = disagree/clash with.",
+      "mnemonic": "Paths vary FROM each other; stories clash WITH each other.",
+      "tag": "Verb vs. Phrase"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-prep-10-s-z-vc-001",
+      "term": "Sacred to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Holy and dedicated to a deity or cause",
+      "banglaMeaning": "পবিত্র বা উৎসর্গীকৃত",
+      "simpleExplanation": "Use 'sacred to' when a temple, day, or place is kept holy in honour of a god or noble memory.",
+      "example": "This temple is sacred to Lord Vishnu.",
+      "memoryPicture": "Picture a glowing temple lamp dedicated TO a sacred shrine.",
+      "visualSceneIcon": "🛕"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-002",
+      "term": "Sad at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Unhappy because of a specific event or news",
+      "banglaMeaning": "দুঃখিত",
+      "simpleExplanation": "Use 'sad at' when an event like leaving school or hearing bad news makes you feel down.",
+      "example": "He was sad at leaving school.",
+      "memoryPicture": "Picture a student wiping a tear AT the school gate on the last day.",
+      "visualSceneIcon": "😢"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-003",
+      "term": "Safe / Save from",
+      "prepositionHighlight": "from",
+      "category": "Letter S",
+      "simpleMeaning": "Protected out of reach of danger",
+      "banglaMeaning": "নিরাপদ রাখা / রক্ষা করা",
+      "simpleExplanation": "Both the adjective 'safe' and the verb 'save' take 'from' to show keeping someone away from harm or danger.",
+      "example": "He is safe from danger. I saved him from the danger.",
+      "memoryPicture": "Picture a lifeguard pulling a swimmer far away FROM high ocean waves.",
+      "visualSceneIcon": "🛟"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-004",
+      "term": "Sanguine of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Cheerfully hopeful and confident about success",
+      "banglaMeaning": "দৃঢ় আশাবাদী",
+      "simpleExplanation": "Use 'sanguine of' when someone feels bright, positive, and sure that success or good news will come.",
+      "example": "I am sanguine of success.",
+      "memoryPicture": "Picture a smiling runner looking ahead full OF hope at the finish line.",
+      "visualSceneIcon": "☀️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-005",
+      "term": "Satisfied with / of",
+      "prepositionHighlight": "with, of",
+      "category": "Letter S",
+      "simpleMeaning": "Happy with someone or work (with); convinced of the truth (of)",
+      "banglaMeaning": "সন্তুষ্ট (with) / নিশ্চিত বা আশ্বস্ত (of)",
+      "simpleExplanation": "Use 'satisfied with' when you are pleased with a person or result. Use 'satisfied of' when you become convinced that something is true.",
+      "example": "I am satisfied with his conduct. I am satisfied of the truth of what you say.",
+      "memoryPicture": "Picture a teacher nodding happily WITH a neat report card, and a judge convinced OF the truth.",
+      "visualSceneIcon": "😊"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-006",
+      "term": "Satisfaction in / at / with",
+      "prepositionHighlight": "in, at, with",
+      "category": "Letter S",
+      "simpleMeaning": "Joy found in doing good (in), or happiness over a result (at/with)",
+      "banglaMeaning": "তৃপ্তি বা সন্তুষ্টি",
+      "simpleExplanation": "Use 'satisfaction in' when you enjoy doing an activity like helping others. Use 'satisfaction at/with' for pleasure about a result.",
+      "example": "I find satisfaction in helping the poor. Great was his satisfaction at my result.",
+      "memoryPicture": "Picture a volunteer smiling warmly IN helping others, and beaming AT good exam marks.",
+      "visualSceneIcon": "🌟"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-007",
+      "term": "Search for / In search of",
+      "prepositionHighlight": "for, of",
+      "category": "Letter S",
+      "simpleMeaning": "Look carefully to find someone or something",
+      "banglaMeaning": "খোঁজা (for) / সন্ধানে (in search of)",
+      "simpleExplanation": "Use the verb 'search for' directly. Use the phrase 'in search of' when 'search' is a noun after 'in'.",
+      "example": "We searched for it there. They are in search of him.",
+      "memoryPicture": "Picture a detective using a magnifying glass: 'search FOR clues' vs 'IN search OF clues'.",
+      "visualSceneIcon": "🔍"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-008",
+      "term": "Secure against / from",
+      "prepositionHighlight": "against, from",
+      "category": "Letter S",
+      "simpleMeaning": "Protected against an attack or safe from harm",
+      "banglaMeaning": "সুরক্ষিত বা নিরাপদ",
+      "simpleExplanation": "Use 'secure against' when blocking an active attack or storm, and 'secure from' when keeping valuables safe from harm or theft.",
+      "example": "The town is secured against attacks. His money is secured from robbers in a bank.",
+      "memoryPicture": "Picture a strong castle wall pushing AGAINST an attack, and a vault hiding gold FROM thieves.",
+      "visualSceneIcon": "🔐"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-009",
+      "term": "Seek for / after / of / from",
+      "prepositionHighlight": "for, after, of, from",
+      "category": "Letter S",
+      "simpleMeaning": "Look for a thing; ask help from a person",
+      "banglaMeaning": "অন্বেষণ করা / কারো কাছে সাহায্য চাওয়া",
+      "simpleExplanation": "Use 'seek for/after' when chasing happiness or truth, and 'seek [help] of/from' when asking someone for assistance.",
+      "example": "We all seek after happiness. We sought help of him.",
+      "memoryPicture": "Picture a traveler chasing AFTER a bright star, and asking a friend FOR/OF a hand.",
+      "visualSceneIcon": "🧭"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-010",
+      "term": "Sensible of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Aware of a risk, kindness, or fact",
+      "banglaMeaning": "সচেতন বা অবগত",
+      "simpleExplanation": "In formal exams, 'sensible of' means aware of something important (like a risk or someone's kindness) — don't confuse it with 'sensitive to'!",
+      "example": "I am sensible of the risk I run.",
+      "memoryPicture": "Picture a careful driver wide awake and aware OF a slippery road sign.",
+      "visualSceneIcon": "🧠"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-011",
+      "term": "Sensitive to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Easily affected by heat, cold, light, or criticism",
+      "banglaMeaning": "সংবেদনশীল",
+      "simpleExplanation": "Use 'sensitive to' when skin, an instrument, or a person's feelings react quickly to outside touch, cold, or remarks.",
+      "example": "This instrument is very sensitive to cold.",
+      "memoryPicture": "Picture a delicate thermometer needle jumping TO the slightest chill.",
+      "visualSceneIcon": "🌡️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-012",
+      "term": "Sentence to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter S",
+      "simpleMeaning": "Give a court punishment for a crime",
+      "banglaMeaning": "দণ্ড দেওয়া",
+      "simpleExplanation": "A judge sentences a criminal TO a punishment (like prison or death) FOR the crime they committed.",
+      "example": "He was sentenced to death for crimes against humanity during the Liberation War.",
+      "memoryPicture": "Picture a judge banging a gavel: sentenced TO prison FOR a serious crime.",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-013",
+      "term": "Shame at / for",
+      "prepositionHighlight": "at, for",
+      "category": "Letter S",
+      "simpleMeaning": "Embarrassment caused by bad behaviour",
+      "banglaMeaning": "লজ্জা",
+      "simpleExplanation": "Use 'feel shame at' or 'for' when someone's bad action makes you feel embarrassed or ashamed.",
+      "example": "I feel shame at your conduct.",
+      "memoryPicture": "Picture hiding your face in embarrassment AT a rude scene.",
+      "visualSceneIcon": "😳"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-014",
+      "term": "Short of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Not having enough money, time, or supplies",
+      "banglaMeaning": "অভাবগ্রস্ত / ঘাটতি থাকা",
+      "simpleExplanation": "Use 'short of' when you are running low on funds, time, fuel, or staff.",
+      "example": "I am short of funds.",
+      "memoryPicture": "Picture tipping an empty coin purse upside down — running short OF coins.",
+      "visualSceneIcon": "🪙"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-015",
+      "term": "Sick of / for",
+      "prepositionHighlight": "of, for",
+      "category": "Letter S",
+      "simpleMeaning": "Fed up or ill with (of); longing deeply for home (for)",
+      "banglaMeaning": "বিরক্ত বা অসুস্থ (of) / ব্যাকুল (for)",
+      "simpleExplanation": "Use 'sick of' when you are ill with a fever or completely tired of a boring life. Use 'sick for' when you miss home badly.",
+      "example": "I am sick of this idle life. I am sick for my home.",
+      "memoryPicture": "Picture pushing away a boring routine ('sick OF'), and gazing wistfully toward home ('sick FOR').",
+      "visualSceneIcon": "🏠"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-016",
+      "term": "Side with",
+      "prepositionHighlight": "with",
+      "category": "Letter S",
+      "simpleMeaning": "Support one person or team in an argument",
+      "banglaMeaning": "পক্ষ নেওয়া",
+      "simpleExplanation": "Use 'side with' when you choose to stand on someone's side and support them against others.",
+      "example": "He sided with the Republicans just before the election.",
+      "memoryPicture": "Picture stepping over to stand shoulder-to-shoulder WITH one team.",
+      "visualSceneIcon": "🤝"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-017",
+      "term": "Silent about / on",
+      "prepositionHighlight": "about, on",
+      "category": "Letter S",
+      "simpleMeaning": "Not speaking or saying anything on a topic",
+      "banglaMeaning": "নীরব থাকা",
+      "simpleExplanation": "Use 'silent about' or 'silent on' when someone refuses to comment or stays quiet on a specific point.",
+      "example": "He is silent about that point.",
+      "memoryPicture": "Picture a speaker keeping a finger on his lips ABOUT a secret file.",
+      "visualSceneIcon": "🤫"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-018",
+      "term": "Similar to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Looking or acting almost the same as something else",
+      "banglaMeaning": "অনুরূপ বা সদৃশ",
+      "simpleExplanation": "Use 'similar to' whenever you compare one thing that resembles another.",
+      "example": "This is similar to that.",
+      "memoryPicture": "Picture two twin umbrellas standing side by side, almost identical TO each other.",
+      "visualSceneIcon": "👯"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-019",
+      "term": "Similarity of ... with / between",
+      "prepositionHighlight": "of, with, between",
+      "category": "Letter S",
+      "simpleMeaning": "Shared likeness between two things",
+      "banglaMeaning": "সাদৃশ্য বা মিল",
+      "simpleExplanation": "Say 'the similarity OF one thing WITH another', or 'the similarity BETWEEN two things'. Notice the adjective 'similar' takes 'to', while the noun 'similarity' uses 'with' or 'between'.",
+      "example": "Point out the similarity of this thing with that (or between the two things).",
+      "memoryPicture": "Picture a magnifying glass comparing the similarity BETWEEN two coins.",
+      "visualSceneIcon": "🔎"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-020",
+      "term": "Sin against",
+      "prepositionHighlight": "against",
+      "category": "Letter S",
+      "simpleMeaning": "Break a moral or divine rule",
+      "banglaMeaning": "পাপ বা অন্যায় করা",
+      "simpleExplanation": "Use 'sin against' when someone acts wrongly toward God, conscience, or humanity.",
+      "example": "You have sinned against God, and must suffer.",
+      "memoryPicture": "Picture someone crossing a red line drawn AGAINST moral law.",
+      "visualSceneIcon": "⚡"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-021",
+      "term": "Sink in / into / upon / under",
+      "prepositionHighlight": "in, into, upon, under",
+      "category": "Letter S",
+      "simpleMeaning": "Drop down in mud, into water, onto the ground, or under a heavy load",
+      "banglaMeaning": "ডুবে যাওয়া / ভেঙে পড়া",
+      "simpleExplanation": "Sink IN mud (stuck inside), INTO the sea (going deep down), UPON the ground (collapsing exhausted), and UNDER a heavy burden.",
+      "example": "He sank in mud. The ship sank into the sea. He sank upon the ground. The horse sank under the heavy load.",
+      "memoryPicture": "Picture boots IN mud, a ship sliding INTO waves, a runner collapsing UPON grass, and a cart bending UNDER sacks.",
+      "visualSceneIcon": "⚓"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-022",
+      "term": "Slave of / Slave to",
+      "prepositionHighlight": "of, to",
+      "category": "Letter S",
+      "simpleMeaning": "Completely controlled by a habit, passion, or master",
+      "banglaMeaning": "দাস বা বশীভূত",
+      "simpleExplanation": "Notice the tiny article trick: 'THE slave OF' takes 'of', whereas 'A slave TO' takes 'to'!",
+      "example": "He is the slave of his passions. He is a slave to his passions.",
+      "memoryPicture": "Picture chains labelled 'THE slave OF' on the left, and 'A slave TO' on the right.",
+      "visualSceneIcon": "⛓️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-023",
+      "term": "Slow of / at / in",
+      "prepositionHighlight": "of, at, in",
+      "category": "Letter S",
+      "simpleMeaning": "Not quick in speaking (of), math (at), or deciding (in)",
+      "banglaMeaning": "ধীর বা মন্থর",
+      "simpleExplanation": "Use 'slow OF speech', 'slow AT figures/math', and 'slow IN doing something' (before a -ing verb).",
+      "example": "He is slow of speech, slow at figures, and slow in making up his mind.",
+      "memoryPicture": "Picture a turtle talking slowly OF speech, counting slowly AT figures, and slow IN deciding.",
+      "visualSceneIcon": "🐢"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-024",
+      "term": "Slur on / over",
+      "prepositionHighlight": "on, over",
+      "category": "Letter S",
+      "simpleMeaning": "A stain on reputation (on); pass lightly over faults (over)",
+      "banglaMeaning": "কলঙ্ক (on) / এড়িয়ে যাওয়া (over)",
+      "simpleExplanation": "Use 'a slur on' (noun) for an insult or stain on someone's good name. Use 'slur over' (verb) when you gloss over or hide someone's mistakes.",
+      "example": "This will put a slur on his name. He slurred over his son's faults.",
+      "memoryPicture": "Picture an ink blot ON a clean name tag, and a paintbrush sweeping lightly OVER small cracks.",
+      "visualSceneIcon": "🖌️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-025",
+      "term": "Smell of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Have the scent or odour of something (verb)",
+      "banglaMeaning": "গন্ধ বের হওয়া",
+      "simpleExplanation": "When 'smell' is a verb meaning 'give off a scent', use 'smell of' before the substance.",
+      "example": "This glass smells of wine.",
+      "memoryPicture": "Picture wavy aroma lines rising out OF a warm cup of cardamom tea.",
+      "visualSceneIcon": "☕"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-026",
+      "term": "Smile at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Greet with a smile, or laugh lightly at a threat",
+      "banglaMeaning": "হাসা বা মুচকি হাসা",
+      "simpleExplanation": "Use 'smile at' when you smile warmly toward a friend, or laugh off an empty threat.",
+      "example": "He smiled at me. He smiled at your threat.",
+      "memoryPicture": "Picture a friend waving and smiling directly AT you across the street.",
+      "visualSceneIcon": "😄"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-027",
+      "term": "Smile upon",
+      "prepositionHighlight": "upon",
+      "category": "Letter S",
+      "simpleMeaning": "Show kindness or good luck to someone (like fortune)",
+      "banglaMeaning": "সুপ্রসন্ন হওয়া / অনুগ্রহ করা",
+      "simpleExplanation": "Use 'smile upon' (or 'on') when luck, fortune, or nature favours someone with success.",
+      "example": "Fortune smiled upon him at last.",
+      "memoryPicture": "Picture golden sunlight from Fortune shining warmly UPON a lucky traveler.",
+      "visualSceneIcon": "🌈"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-028",
+      "term": "Sneer at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Smile or speak mockingly to show disrespect",
+      "banglaMeaning": "বিদ্রূপ বা তাচ্ছিল্য করা",
+      "simpleExplanation": "Use 'sneer at' when someone laughs unkindly or looks down on poorer or weaker people.",
+      "example": "Don't sneer at the poor.",
+      "memoryPicture": "Picture a rude person turning up their nose and pointing AT someone's worn shoes.",
+      "visualSceneIcon": "😒"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-029",
+      "term": "Snatch at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Grab desperately or quickly toward something",
+      "banglaMeaning": "খপ করে ধরার চেষ্টা করা",
+      "simpleExplanation": "Use 'snatch at' when someone reaches out suddenly to catch a chance, branch, or straw.",
+      "example": "A drowning man snatches at a straw.",
+      "memoryPicture": "Picture a hand lunging out in the water AT a tiny floating straw.",
+      "visualSceneIcon": "🌾"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-030",
+      "term": "Sorry for",
+      "prepositionHighlight": "for",
+      "category": "Letter S",
+      "simpleMeaning": "Feeling regret or sadness over a mistake or loss",
+      "banglaMeaning": "দুঃখিত বা অনুতপ্ত",
+      "simpleExplanation": "Use 'sorry for' before a mistake you made or someone you feel pity for.",
+      "example": "I am sorry for my mistake.",
+      "memoryPicture": "Picture holding an apology note saying 'Sorry FOR the spill'.",
+      "visualSceneIcon": "💐"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-031",
+      "term": "Speak with / to / about / for / of / on",
+      "prepositionHighlight": "with, to, about, for, of, on",
+      "category": "Letter S",
+      "simpleMeaning": "Talk with/to someone, about/on a topic, well for someone, or highly of someone",
+      "banglaMeaning": "কথা বলা / প্রশংসা বা বক্তব্য দেওয়া",
+      "simpleExplanation": "Speak WITH/TO a person, ABOUT/ON a topic, WELL FOR someone's character (shows merit), and HIGHLY OF someone (praise).",
+      "example": "I spoke to him about the matter. His conduct speaks well for him. He speaks highly of you. He spoke on the subject.",
+      "memoryPicture": "Picture a speaker addressing TO a crowd ON a stage, while speaking highly OF a friend.",
+      "visualSceneIcon": "🎙️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-032",
+      "term": "Spite against",
+      "prepositionHighlight": "against",
+      "category": "Letter S",
+      "simpleMeaning": "Bitter anger or desire to hurt someone",
+      "banglaMeaning": "বিদ্বেষ বা আক্রোশ",
+      "simpleExplanation": "Use 'a spite against' when someone holds hidden anger or ill-will toward another person.",
+      "example": "He has a spite against me.",
+      "memoryPicture": "Picture a dark storm cloud of anger aimed AGAINST a neighbour's door.",
+      "visualSceneIcon": "💢"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-033",
+      "term": "Stain upon / with / in",
+      "prepositionHighlight": "upon, with, in",
+      "category": "Letter S",
+      "simpleMeaning": "A blot on character (upon); marked by ink (with); dyed a colour (in)",
+      "banglaMeaning": "কলঙ্ক (upon) / দাগ লাগা (with) / রঞ্জিত করা (in)",
+      "simpleExplanation": "A dishonest act puts a stain UPON your character. Ink stains cloth WITH black marks, and glass can be stained IN blue.",
+      "example": "Your action is a stain upon your character. The cloth was stained with ink. Stain the glass in blue.",
+      "memoryPicture": "Picture a dark spot UPON a white badge, ink drops WITH a pen, and glass tinted IN blue.",
+      "visualSceneIcon": "🖋️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-034",
+      "term": "Stare at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Look fixedly with wide-open eyes at someone",
+      "banglaMeaning": "একদৃষ্টে তাকিয়ে থাকা",
+      "simpleExplanation": "Use 'stare at' when you keep looking steadily at a person or strange sight.",
+      "example": "He stared at me.",
+      "memoryPicture": "Picture two wide owl eyes locked straight AT a passing train.",
+      "visualSceneIcon": "👀"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-035",
+      "term": "Start for / from / at",
+      "prepositionHighlight": "for, from, at",
+      "category": "Letter S",
+      "simpleMeaning": "Begin a trip to a place (for) from a spot (from); jump in surprise (at)",
+      "banglaMeaning": "রওনা হওয়া (for/from) / চমকে ওঠা (at)",
+      "simpleExplanation": "You start FROM your city FOR your destination. You 'start at' a sudden noise when something makes you jump in surprise.",
+      "example": "He started for home from Dhaka. He started at my sudden entrance.",
+      "memoryPicture": "Picture a train leaving FROM Dhaka heading FOR home, and a cat jumping AT a sudden knock.",
+      "visualSceneIcon": "🚂"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-036",
+      "term": "Startle at",
+      "prepositionHighlight": "at",
+      "category": "Letter S",
+      "simpleMeaning": "Be suddenly shocked or surprised by something",
+      "banglaMeaning": "চমকে যাওয়া",
+      "simpleExplanation": "Use 'startled at' when a sudden bill, noise, or sight gives you a quick shock.",
+      "example": "He was startled at seeing the huge amount of the bill.",
+      "memoryPicture": "Picture someone's glasses sliding down in shock AT a giant restaurant bill.",
+      "visualSceneIcon": "😲"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-037",
+      "term": "Stick at / to",
+      "prepositionHighlight": "at, to",
+      "category": "Letter S",
+      "simpleMeaning": "Hesitate at nothing (stick at); stay loyal to a goal (stick to)",
+      "banglaMeaning": "দ্বিধা করা (at) / লেগে থাকা (to)",
+      "simpleExplanation": "Use 'stick at nothing' to mean someone stops at no barrier. Use 'stick to' when you stay faithful to your promise, plan, or point.",
+      "example": "He sticks at nothing to gain his point. Stick to your point.",
+      "memoryPicture": "Picture superglue holding a climber firmly TO his chosen mountain path.",
+      "visualSceneIcon": "📌"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-038",
+      "term": "Strange to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Unfamiliar or unknown to someone",
+      "banglaMeaning": "অপরিচিত বা অজানা",
+      "simpleExplanation": "Use 'strange to' when a name, place, or custom feels completely unfamiliar to you.",
+      "example": "This name is strange to me.",
+      "memoryPicture": "Picture a traveler staring at an alien signpost completely unfamiliar TO him.",
+      "visualSceneIcon": "🗺️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-039",
+      "term": "Stoop to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Lower your dignity to do something mean or shameful",
+      "banglaMeaning": "নিজেকে নিচে নামানো / হীন কাজে নামা",
+      "simpleExplanation": "Use 'stoop to' when someone lowers their honour to cheat, lie, or do something petty.",
+      "example": "I cannot stoop to such meanness.",
+      "memoryPicture": "Picture a tall knight refusing to bend down TO pick up a dirty trick.",
+      "visualSceneIcon": "🛡️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-040",
+      "term": "Subject of / for / to",
+      "prepositionHighlight": "of, for, to",
+      "category": "Letter S",
+      "simpleMeaning": "Topic of inquiry (of/for); forced to endure or bound by (to)",
+      "banglaMeaning": "বিষয় (of/for) / অধীন বা বাধ্য (to)",
+      "simpleExplanation": "Use 'subject OF/FOR' with the noun meaning topic. Use 'subject TO' (adj.) or 'subjected TO' (verb) when someone faces hardship, rules, or death.",
+      "example": "What is the subject of enquiry? We were subjected to great hardships. We are subject to death.",
+      "memoryPicture": "Picture a topic OF inquiry on a whiteboard, and citizens bound TO traffic rules.",
+      "visualSceneIcon": "📜"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-041",
+      "term": "Submit to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Surrender or accept someone's authority",
+      "banglaMeaning": "বশ্যতা স্বীকার করা / মেনে নেওয়া",
+      "simpleExplanation": "Use 'submit to' when rebels surrender, or when you accept a judge's rule or authority.",
+      "example": "The rebels submitted to the king.",
+      "memoryPicture": "Picture rebels laying down their swords and bowing TO the king.",
+      "visualSceneIcon": "🏳️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-042",
+      "term": "Subordinate to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Lower in rank or working under someone",
+      "banglaMeaning": "অধীনস্থ",
+      "simpleExplanation": "Use 'subordinate to' when one officer or idea ranks below another.",
+      "example": "He is subordinate to me in service.",
+      "memoryPicture": "Picture an org-chart arrow pointing from a junior desk up TO the senior manager.",
+      "visualSceneIcon": "🗂️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-043",
+      "term": "Subscribe to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Donate money to a fund, sign up for a magazine, or agree with a view",
+      "banglaMeaning": "চাঁদা দেওয়া / গ্রাহক হওয়া / একমত হওয়া",
+      "simpleExplanation": "Use 'subscribe to' when you give money to a charity fund, order a newspaper, or support a project.",
+      "example": "I shall subscribe to the fund. He subscribes to that project.",
+      "memoryPicture": "Picture dropping a donation coin INTO a box labelled 'TO THE RELIEF FUND'.",
+      "visualSceneIcon": "📰"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-044",
+      "term": "Subsequent to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "Happening later or after another event",
+      "banglaMeaning": "পরবর্তী",
+      "simpleExplanation": "Use 'subsequent to' as a formal way of saying 'after' an event.",
+      "example": "This happened subsequent to my departure.",
+      "memoryPicture": "Picture calendar page 2 sitting right next TO page 1, coming right after it.",
+      "visualSceneIcon": "📅"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-045",
+      "term": "Subsist on",
+      "prepositionHighlight": "on",
+      "category": "Letter S",
+      "simpleMeaning": "Stay alive by eating a certain food or small income",
+      "banglaMeaning": "খেয়ে জীবনধারণ করা",
+      "simpleExplanation": "Use 'subsist on' to show the basic food or tiny budget people survive on.",
+      "example": "We subsist on rice.",
+      "memoryPicture": "Picture a family surviving happily ON simple bowls of steamed rice.",
+      "visualSceneIcon": "🍚"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-046",
+      "term": "Substitute ... for",
+      "prepositionHighlight": "for",
+      "category": "Letter S",
+      "simpleMeaning": "Use a new item in place of an old one",
+      "banglaMeaning": "পরিবর্তে ব্যবহার করা",
+      "simpleExplanation": "Use 'substitute [new thing] FOR [old thing]' — notice 'substitute' puts the NEW item first, followed by 'for' and the old item!",
+      "example": "Substitute single words for the following phrases.",
+      "memoryPicture": "Picture placing one crisp word on a scale FOR a whole long phrase.",
+      "visualSceneIcon": "🔁"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-047",
+      "term": "Succeed to / in",
+      "prepositionHighlight": "to, in",
+      "category": "Letter S",
+      "simpleMeaning": "Inherit a throne or property (to); achieve a goal (in)",
+      "banglaMeaning": "উত্তরাধিকারী হওয়া (to) / সফল হওয়া (in)",
+      "simpleExplanation": "Use 'succeed to' when you inherit property or follow someone into a post/title. Use 'succeed in' when you win or achieve your aim.",
+      "example": "He succeeded to his father's estates. Ricky Ponting succeeded to Steve Waugh as captain. He succeeded in his object.",
+      "memoryPicture": "Picture stepping onto a throne TO follow a king, and cheering IN victory at a goal.",
+      "visualSceneIcon": "👑"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-048",
+      "term": "Sufficient for",
+      "prepositionHighlight": "for",
+      "category": "Letter S",
+      "simpleMeaning": "Enough to meet a need or purpose",
+      "banglaMeaning": "যথেষ্ট",
+      "simpleExplanation": "Use 'sufficient for' when an amount of money, food, or time is enough for a goal.",
+      "example": "This amount is sufficient for our purpose.",
+      "memoryPicture": "Picture a fuel gauge pointing right at 'ENOUGH FOR THE TRIP'.",
+      "visualSceneIcon": "⛽"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-049",
+      "term": "Suffer from / for",
+      "prepositionHighlight": "from, for",
+      "category": "Letter S",
+      "simpleMeaning": "Have an illness (from); pay the price for a wrong deed (for)",
+      "banglaMeaning": "রোগে ভোগা (from) / শাস্তি বা ফল ভোগা (for)",
+      "simpleExplanation": "Use 'suffer from' before a disease or problem like fever or flood. Use 'suffer for' before a mistake or misdeed you get punished for.",
+      "example": "I am suffering from malaria. You must suffer for your misdeeds.",
+      "memoryPicture": "Picture shivering FROM a fever, and paying a fine FOR breaking a rule.",
+      "visualSceneIcon": "🤒"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-050",
+      "term": "Suitable for / to",
+      "prepositionHighlight": "for, to",
+      "category": "Letter S",
+      "simpleMeaning": "Right for a person or job (for/to); fitting an occasion (to)",
+      "banglaMeaning": "উপযুক্ত",
+      "simpleExplanation": "Use 'suitable for' (or 'to') a person or job, and 'suitable to' an occasion or dignity.",
+      "example": "This house is not suitable for me. The speech was not suitable to the occasion.",
+      "memoryPicture": "Picture a tailored coat fitting neatly FOR a person and suited TO a formal ceremony.",
+      "visualSceneIcon": "👔"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-051",
+      "term": "Suit (suited) to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter S",
+      "simpleMeaning": "Well-matched to an occasion (to) or qualified for a job (for)",
+      "banglaMeaning": "মানানসই (to) / উপযুক্ত (for)",
+      "simpleExplanation": "Use 'suited to' when words or clothes match an occasion. Use 'suited for' when someone fits a job or post.",
+      "example": "Your remark is not suited to the occasion. He was not suited for the post.",
+      "memoryPicture": "Picture a calm speech suited TO a quiet room, and an engineer suited FOR a bridge post.",
+      "visualSceneIcon": "🎯"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-052",
+      "term": "Supplement to",
+      "prepositionHighlight": "to",
+      "category": "Letter S",
+      "simpleMeaning": "An extra part added to complete a book, diet, or report",
+      "banglaMeaning": "পরিপূরক বা অতিরিক্ত অংশ",
+      "simpleExplanation": "Use 'supplement to' when a booklet, vitamin, or chapter adds extra value to a main item.",
+      "example": "This volume is a supplement to that.",
+      "memoryPicture": "Picture clipping an extra booklet neatly TO a thick textbook.",
+      "visualSceneIcon": "📘"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-053",
+      "term": "Supply ... with / to",
+      "prepositionHighlight": "with, to",
+      "category": "Letter S",
+      "simpleMeaning": "Provide someone with things (with), or give things to someone (to)",
+      "banglaMeaning": "সরবরাহ করা",
+      "simpleExplanation": "Flip check! If the PERSON comes first: 'supply [person] WITH [things]'. If the THING comes first: 'supply [things] TO [person]'.",
+      "example": "He supplied us with food. He supplied food to us.",
+      "memoryPicture": "Picture handing a person a basket WITH bread, vs handing bread TO a person.",
+      "visualSceneIcon": "📦"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-054",
+      "term": "Sure of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Certain and confident about something",
+      "banglaMeaning": "নিশ্চিত",
+      "simpleExplanation": "Use 'sure of' when you feel confident about winning, passing, or knowing a fact.",
+      "example": "I am sure of success.",
+      "memoryPicture": "Picture a student giving a confident thumbs-up, 100% sure OF passing.",
+      "visualSceneIcon": "💯"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-055",
+      "term": "Surprised at / by",
+      "prepositionHighlight": "at, by",
+      "category": "Letter S",
+      "simpleMeaning": "Amazed or shocked by someone's behaviour or news",
+      "banglaMeaning": "বিস্মিত বা অবাক",
+      "simpleExplanation": "Use 'surprised at' (or 'by') when unexpected news or strange behaviour amazes you.",
+      "example": "I am surprised at your conduct.",
+      "memoryPicture": "Picture eyebrows shooting up in amazement AT a sudden magic trick.",
+      "visualSceneIcon": "🤯"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-056",
+      "term": "Suspect of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Believe someone may be guilty of a wrong act (verb)",
+      "banglaMeaning": "সন্দেহ করা",
+      "simpleExplanation": "Use 'suspect [someone] of [a crime/trick]' when you think they might have done something wrong.",
+      "example": "I suspect him of treachery.",
+      "memoryPicture": "Picture a detective pointing a flashlight at a clue OF betrayal.",
+      "visualSceneIcon": "🕵️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-057",
+      "term": "Suspicious of",
+      "prepositionHighlight": "of",
+      "category": "Letter S",
+      "simpleMeaning": "Feeling distrust about someone's motives (adjective)",
+      "banglaMeaning": "সন্দিহান",
+      "simpleExplanation": "Like the verb 'suspect of', the adjective 'suspicious' also takes 'of' before the motive or person.",
+      "example": "He is suspicious of my motive.",
+      "memoryPicture": "Picture narrowed eyes peeking suspiciously OF a hidden motive.",
+      "visualSceneIcon": "🤨"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-058",
+      "term": "Sympathy for / with",
+      "prepositionHighlight": "for, with",
+      "category": "Letter S",
+      "simpleMeaning": "Kind pity and fellow-feeling toward someone in pain (noun)",
+      "banglaMeaning": "সহানুভূতি বা সমবেদনা",
+      "simpleExplanation": "Use 'sympathy for' (or 'with') after the noun 'sympathy' to show care for someone going through trouble.",
+      "example": "I have no sympathy for him.",
+      "memoryPicture": "Picture placing a comforting hand on a friend's shoulder WITH warm care.",
+      "visualSceneIcon": "🫂"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-059",
+      "term": "Sympathise with / in",
+      "prepositionHighlight": "with, in",
+      "category": "Letter S",
+      "simpleMeaning": "Share someone's sorrow or comfort them (verb)",
+      "banglaMeaning": "সহানুভূতি জানানো",
+      "simpleExplanation": "Use 'sympathise WITH [a person] IN [their sorrow or misery]'.",
+      "example": "I sympathise with you in your misery.",
+      "memoryPicture": "Picture sitting WITH a sad friend IN their moment of sorrow.",
+      "visualSceneIcon": "💛"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-060",
+      "term": "Talk with / to / of / about / over",
+      "prepositionHighlight": "with, to, of, about, over",
+      "category": "Letter T",
+      "simpleMeaning": "Speak with a person about or over a matter",
+      "banglaMeaning": "কথা বলা বা আলোচনা করা",
+      "simpleExplanation": "You talk TO or WITH a friend, OF or ABOUT a person/topic, and talk OVER a plan to discuss it thoroughly.",
+      "example": "I was talking with Jones about it.",
+      "memoryPicture": "Picture two friends chatting WITH coffee ABOUT an upcoming trip.",
+      "visualSceneIcon": "💬"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-061",
+      "term": "Taste of",
+      "prepositionHighlight": "of",
+      "category": "Letter T",
+      "simpleMeaning": "Experience something briefly; or have a flavour of something",
+      "banglaMeaning": "অভিজ্ঞতা বা স্বাদ পাওয়া (of)",
+      "simpleExplanation": "Use 'taste of' for experiencing hardship/success, OR when food has a distinct flavour (like garlic).",
+      "example": "I have had some taste of misery. This dish tastes of garlic.",
+      "memoryPicture": "Picture a spoonful OF spicy garlic soup rising with flavour.",
+      "visualSceneIcon": "🧄"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-062",
+      "term": "Taste for",
+      "prepositionHighlight": "for",
+      "category": "Letter T",
+      "simpleMeaning": "A liking, interest, or appreciation for art, music, or books",
+      "banglaMeaning": "রুচি বা আগ্রহ (for)",
+      "simpleExplanation": "Contrast! 'Taste OF' = flavour or experience, whereas 'taste FOR' = personal liking for music, art, or fashion.",
+      "example": "He has no taste for music.",
+      "memoryPicture": "Picture musical notes floating beside an ear that has a natural liking FOR melody.",
+      "visualSceneIcon": "🎵"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-063",
+      "term": "Testify to",
+      "prepositionHighlight": "to",
+      "category": "Letter T",
+      "simpleMeaning": "Confirm or bear witness that something is true",
+      "banglaMeaning": "সাক্ষ্য দেওয়া / প্রমাণ করা",
+      "simpleExplanation": "Use 'testify to' when a witness, certificate, or record proves someone's honesty or skill.",
+      "example": "He testified to my honesty.",
+      "memoryPicture": "Picture a witness raising a hand in court pointing TO a proven truth.",
+      "visualSceneIcon": "🏛️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-064",
+      "term": "Thankful to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter T",
+      "simpleMeaning": "Grateful to a person for their help",
+      "banglaMeaning": "কৃতজ্ঞ",
+      "simpleExplanation": "Use 'thankful TO [a person] FOR [a favour or gift]'.",
+      "example": "I am thankful to you for your help.",
+      "memoryPicture": "Picture handing a 'Thank You' card TO a friend FOR their big help.",
+      "visualSceneIcon": "🙏"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-065",
+      "term": "Think of / about",
+      "prepositionHighlight": "of, about",
+      "category": "Letter T",
+      "simpleMeaning": "Have an opinion or idea in your mind",
+      "banglaMeaning": "চিন্তা করা বা মতামত পোষণ করা",
+      "simpleExplanation": "Use 'think of' or 'think about' when forming an opinion of someone or considering an idea.",
+      "example": "What do you think of him? He thinks of going away.",
+      "memoryPicture": "Picture a thought bubble floating gently OF a friend's face.",
+      "visualSceneIcon": "💭"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-066",
+      "term": "Think over",
+      "prepositionHighlight": "over",
+      "category": "Letter T",
+      "simpleMeaning": "Consider an offer or advice carefully before deciding",
+      "banglaMeaning": "গভীরভাবে ভেবে দেখা",
+      "simpleExplanation": "Use 'think over' when you don't rush — you pause and weigh all sides of advice or a job offer.",
+      "example": "Think carefully over his advice.",
+      "memoryPicture": "Picture flipping an idea OVER and over in your hands like a coin before deciding.",
+      "visualSceneIcon": "🧐"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-067",
+      "term": "Thirst for / after",
+      "prepositionHighlight": "for, after",
+      "category": "Letter T",
+      "simpleMeaning": "Strong desire for knowledge, power, or happiness",
+      "banglaMeaning": "তীব্র আকাঙ্ক্ষা বা তৃষ্ণা",
+      "simpleExplanation": "Use 'thirst for' (or 'thirst after') when someone craves knowledge, truth, or happiness like water in a desert.",
+      "example": "We all thirst for happiness.",
+      "memoryPicture": "Picture a desert traveler reaching eagerly FOR a cool spring labeled 'Knowledge'.",
+      "visualSceneIcon": "💧"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-068",
+      "term": "Tide over",
+      "prepositionHighlight": "over",
+      "category": "Letter T",
+      "simpleMeaning": "Get safely past a short-term problem or crisis",
+      "banglaMeaning": "সংকট কাটিয়ে ওঠা",
+      "simpleExplanation": "Use 'tide over' when savings, help, or courage carries someone smoothly across a tough period.",
+      "example": "He has tided over the difficulty.",
+      "memoryPicture": "Picture a boat riding smoothly OVER a tall stormy wave into calm water.",
+      "visualSceneIcon": "⛵"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-069",
+      "term": "Tired of / by / with",
+      "prepositionHighlight": "of, by, with",
+      "category": "Letter T",
+      "simpleMeaning": "Bored or fed up (of); physically exhausted by work/walking (by/with)",
+      "banglaMeaning": "বিরক্ত (of) / ক্লান্ত (by, with)",
+      "simpleExplanation": "Important rule! 'Tired OF' = bored or impatient with waiting. 'Tired BY' or 'WITH' = physically worn out from walking or hard work.",
+      "example": "I am tired of waiting. I am tired by the long walk (or with exertions).",
+      "memoryPicture": "Picture tapping a foot bored OF waiting, vs wiping sweat exhausted WITH a long hike.",
+      "visualSceneIcon": "😮‍💨"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-070",
+      "term": "Tolerant of",
+      "prepositionHighlight": "of",
+      "category": "Letter T",
+      "simpleMeaning": "Patient and accepting of differing views",
+      "banglaMeaning": "সহনশীল",
+      "simpleExplanation": "Use 'tolerant of' when someone calmly accepts other people's opinions, mistakes, or opposition.",
+      "example": "We must be tolerant of opposition.",
+      "memoryPicture": "Picture an open umbrella shielding peaceful listeners OF different opinions.",
+      "visualSceneIcon": "🕊️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-071",
+      "term": "Touch at / upon / with",
+      "prepositionHighlight": "at, upon, with",
+      "category": "Letter T",
+      "simpleMeaning": "Stop briefly at a station (at); mention a topic (upon); move with pity (with)",
+      "banglaMeaning": "যাত্রাবিরতি করা (at) / উল্লেখ করা (upon) / আবেগাপ্লুত হওয়া (with)",
+      "simpleExplanation": "A train/ship touches AT a station/port. A speaker touches UPON a topic. A sad story touches someone WITH pity.",
+      "example": "This train does not touch at that station. He touched upon the subject. He was touched with pity.",
+      "memoryPicture": "Picture a train pausing AT a platform, a pointer tapping UPON a topic, and a heart touched WITH pity.",
+      "visualSceneIcon": "🚉"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-072",
+      "term": "Treat with / of / to",
+      "prepositionHighlight": "with, of, to",
+      "category": "Letter T",
+      "simpleMeaning": "Behave toward (with); discuss a topic (of); buy someone a meal (to)",
+      "banglaMeaning": "ব্যবহার করা (with) / আলোচনা করা (of) / আপ্যায়ন করা (to)",
+      "simpleExplanation": "Treat WITH a person (negotiate/behave), treat OF a subject (book discusses it), and treat [someone] TO a dinner or ice cream (pay for it).",
+      "example": "He treated well with me. This book treats of music. He treated us to a dinner.",
+      "memoryPicture": "Picture a book speaking OF music, and a friend gifting TO you a celebratory dinner.",
+      "visualSceneIcon": "🍽️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-073",
+      "term": "Tremble with",
+      "prepositionHighlight": "with",
+      "category": "Letter T",
+      "simpleMeaning": "Shake physically from fear, cold, or anger",
+      "banglaMeaning": "ভয়ে বা শীতে কাঁপা",
+      "simpleExplanation": "Use 'tremble with' before the emotion or condition causing the shaking (fear, cold, rage).",
+      "example": "The child trembled with fear.",
+      "memoryPicture": "Picture tiny shake-lines shivering WITH cold or fear.",
+      "visualSceneIcon": "🥶"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-074",
+      "term": "Triumph over",
+      "prepositionHighlight": "over",
+      "category": "Letter T",
+      "simpleMeaning": "Win a great victory over enemies or troubles",
+      "banglaMeaning": "জয়লাভ করা",
+      "simpleExplanation": "Use 'triumph over' when courage or hard work wins against tough obstacles or rivals.",
+      "example": "He triumphed over his troubles.",
+      "memoryPicture": "Picture a runner leaping proudly OVER a tall hurdle to win gold.",
+      "visualSceneIcon": "🏆"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-075",
+      "term": "True to",
+      "prepositionHighlight": "to",
+      "category": "Letter T",
+      "simpleMeaning": "Loyal and faithful to a promise, friend, or duty",
+      "banglaMeaning": "বিশ্বস্ত বা অনুগত",
+      "simpleExplanation": "Use 'true to' when you keep your word, stay loyal to friends, or match reality.",
+      "example": "Be true to your word.",
+      "memoryPicture": "Picture a compass needle pointing faithfully TO true north.",
+      "visualSceneIcon": "🧭"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-076",
+      "term": "Trust to / with / in",
+      "prepositionHighlight": "to, with, in",
+      "category": "Letter T",
+      "simpleMeaning": "Entrust work to someone (to); entrust someone with work (with); have faith in God (in)",
+      "banglaMeaning": "দায়িত্ব দেওয়া (to/with) / আস্থা রাখা (in)",
+      "simpleExplanation": "Flip rule: trust [work] TO [person], or trust [person] WITH [work]. Also 'trust to' judgment (rely on) and 'trust in' God (have faith).",
+      "example": "You may trust the work to me. You may trust me with the work. Trust in God.",
+      "memoryPicture": "Picture handing a key TO a guard, OR trusting a guard WITH a key, and trusting IN faith.",
+      "visualSceneIcon": "🗝️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-077",
+      "term": "Tyrannise over",
+      "prepositionHighlight": "over",
+      "category": "Letter T",
+      "simpleMeaning": "Rule cruelly and oppress weaker people",
+      "banglaMeaning": "অত্যাচার বা স্বৈরশাসন করা",
+      "simpleExplanation": "Use 'tyrannise over' when a cruel ruler or bully misuses power over others.",
+      "example": "He tyrannized over the people.",
+      "memoryPicture": "Picture a heavy shadow boot looming cruelly OVER tiny houses.",
+      "visualSceneIcon": "🏰"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-078",
+      "term": "Unequal to",
+      "prepositionHighlight": "to",
+      "category": "Letter U",
+      "simpleMeaning": "Not strong or skilled enough for a job or challenge",
+      "banglaMeaning": "অযোগ্য বা অসমর্থ",
+      "simpleExplanation": "Use 'unequal to' (just like 'equal to') when someone lacks the strength or skill needed for a task.",
+      "example": "He is unequal to the task.",
+      "memoryPicture": "Picture a tiny scale tipping unevenly next TO a giant boulder.",
+      "visualSceneIcon": "⚖️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-079",
+      "term": "Uneasy about",
+      "prepositionHighlight": "about",
+      "category": "Letter U",
+      "simpleMeaning": "Worried or nervous concerning what might happen",
+      "banglaMeaning": "উদ্বিগ্ন বা অস্বস্তিকর",
+      "simpleExplanation": "Use 'uneasy about' when you feel nervous or anxious about an upcoming result or effect.",
+      "example": "I am uneasy about the effect of his action.",
+      "memoryPicture": "Picture pacing back and forth nervously ABOUT an unopened letter.",
+      "visualSceneIcon": "😟"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-080",
+      "term": "In union with",
+      "prepositionHighlight": "in, with",
+      "category": "Letter U",
+      "simpleMeaning": "Working or standing together as one",
+      "banglaMeaning": "একত্রিত হয়ে / ঐক্যবদ্ধভাবে",
+      "simpleExplanation": "Use the phrase 'in union with' when people or groups act together in harmony.",
+      "example": "They act in union with one another.",
+      "memoryPicture": "Picture rowing a boat together IN smooth union WITH teammates.",
+      "visualSceneIcon": "🚣"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-081",
+      "term": "Unite with",
+      "prepositionHighlight": "with",
+      "category": "Letter U",
+      "simpleMeaning": "Join together with someone as partners or friends",
+      "banglaMeaning": "ঐক্যবদ্ধ বা মিলিত হওয়া",
+      "simpleExplanation": "Use 'unite with' when people, teams, or countries join forces together.",
+      "example": "I am now united with him.",
+      "memoryPicture": "Picture puzzle pieces snapping smoothly WITH each other.",
+      "visualSceneIcon": "🧩"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-082",
+      "term": "United to",
+      "prepositionHighlight": "to",
+      "category": "Letter U",
+      "simpleMeaning": "Joined in marriage to someone",
+      "banglaMeaning": "বিবাহসূত্রে আবদ্ধ",
+      "simpleExplanation": "While 'unite' takes 'with' for teaming up, 'united in marriage to' takes 'to' for marriage.",
+      "example": "She is united in marriage to a celebrity.",
+      "memoryPicture": "Picture two wedding rings linked together TO one another.",
+      "visualSceneIcon": "💍"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-083",
+      "term": "Urge upon",
+      "prepositionHighlight": "upon",
+      "category": "Letter U",
+      "simpleMeaning": "Press an idea or warning strongly for someone to consider",
+      "banglaMeaning": "জোর দিয়ে উপস্থাপন করা",
+      "simpleExplanation": "Use 'urge [a point] upon [someone]' when you strongly advise or press an authority to think about something.",
+      "example": "We urged the point upon his consideration.",
+      "memoryPicture": "Picture placing an urgent red stamp firmly UPON a director's desk.",
+      "visualSceneIcon": "📣"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-084",
+      "term": "Use of / for / to",
+      "prepositionHighlight": "of, for, to",
+      "category": "Letter U",
+      "simpleMeaning": "Value or purpose of a thing (of/for); helpfulness to a person (to)",
+      "banglaMeaning": "প্রয়োজন বা উপকারিতা",
+      "simpleExplanation": "Use 'what is the use OF', 'have any use FOR', and 'be of use TO [a person]'.",
+      "example": "What is the use of this? Have you any use for it? This rule is of no use to me.",
+      "memoryPicture": "Picture asking the use OF a tool, need FOR it, and benefit TO a worker.",
+      "visualSceneIcon": "🛠️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-085",
+      "term": "Useful to / for",
+      "prepositionHighlight": "to, for",
+      "category": "Letter U",
+      "simpleMeaning": "Helpful to a person (to) for a purpose (for)",
+      "banglaMeaning": "উপকারী",
+      "simpleExplanation": "Use 'useful TO [a person]' and 'useful FOR [a purpose or exam]'.",
+      "example": "This book is useful to students for exam preparation.",
+      "memoryPicture": "Picture handing a glowing guidebook TO a student FOR an exam.",
+      "visualSceneIcon": "📚"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-086",
+      "term": "Vain of",
+      "prepositionHighlight": "of",
+      "category": "Letter V",
+      "simpleMeaning": "Too proud of one's looks, clothes, or wealth",
+      "banglaMeaning": "অহংকারী / দেমাকি",
+      "simpleExplanation": "Use 'vain of' when someone boasts or admires themselves too much for their dress or appearance.",
+      "example": "She is vain of her dress.",
+      "memoryPicture": "Picture someone staring overly proud OF their fancy outfit in a mirror.",
+      "visualSceneIcon": "🪞"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-087",
+      "term": "Vary from / At variance with",
+      "prepositionHighlight": "from, with",
+      "category": "Letter V",
+      "simpleMeaning": "Differ from something (from); disagree or clash with (at variance with)",
+      "banglaMeaning": "ভিন্ন হওয়া (from) / অমিল বা বিরোধ থাকা (with)",
+      "simpleExplanation": "Verb: 'vary FROM' (be different). Phrase: 'at variance WITH' (in conflict or disagreement with).",
+      "example": "Your story varies from his. Your story is at variance with his.",
+      "memoryPicture": "Picture two paths splitting FROM each other, and two reports clashing WITH each other.",
+      "visualSceneIcon": "🔀"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-088",
+      "term": "Versed in",
+      "prepositionHighlight": "in",
+      "category": "Letter V",
+      "simpleMeaning": "Deeply learned or experienced in a subject",
+      "banglaMeaning": "সুদক্ষ বা পারদর্শী",
+      "simpleExplanation": "Use 'well versed in' when someone knows a subject—like law, history, or politics—inside out.",
+      "example": "He is well versed in politics.",
+      "memoryPicture": "Picture a scholar sitting comfortably IN a library stacked with books on one topic.",
+      "visualSceneIcon": "🎓"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-089",
+      "term": "Vest in / with",
+      "prepositionHighlight": "in, with",
+      "category": "Letter V",
+      "simpleMeaning": "Give power or authority to a person",
+      "banglaMeaning": "অর্পণ বা ন্যস্ত করা",
+      "simpleExplanation": "Flip rule! Power is vested IN a person, whereas a person is vested WITH power.",
+      "example": "That power was vested in me. I was vested with that power.",
+      "memoryPicture": "Picture placing a golden crown IN an officer's authority, vs dressing an officer WITH a badge.",
+      "visualSceneIcon": "🎖️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-090",
+      "term": "Vexed with / for / at",
+      "prepositionHighlight": "with, for, at",
+      "category": "Letter V",
+      "simpleMeaning": "Annoyed with a person for an act, or annoyed at a thing",
+      "banglaMeaning": "বিরক্ত বা ক্রুদ্ধ",
+      "simpleExplanation": "Same emotion rule as 'angry': vexed WITH a person, FOR doing something, and AT an event or remark.",
+      "example": "He is vexed with me for opposing him. He is vexed at my opposition.",
+      "memoryPicture": "Picture frowning WITH a teammate AT a careless mistake.",
+      "visualSceneIcon": "😠"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-091",
+      "term": "Victim of",
+      "prepositionHighlight": "of",
+      "category": "Letter V",
+      "simpleMeaning": "Someone hurt or killed by a disaster, crime, or disease",
+      "banglaMeaning": "শিকার বা ক্ষতিগ্রস্ত ব্যক্তি",
+      "simpleExplanation": "Use 'victim of' when an outside disaster, accident, or crime harms someone.",
+      "example": "He was a victim of the earthquake disaster.",
+      "memoryPicture": "Picture rescuing a survivor OF an earthquake.",
+      "visualSceneIcon": "🆘"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-092",
+      "term": "Victim to",
+      "prepositionHighlight": "to",
+      "category": "Letter V",
+      "simpleMeaning": "Fall prey to one's own bad habit, folly, or disease",
+      "banglaMeaning": "বলি হওয়া / শিকার হওয়া (নিজের দোষে বা অভ্যাসে)",
+      "simpleExplanation": "Use 'a victim to' (often 'fall a victim to') when someone suffers because of their own folly, greed, or a disease.",
+      "example": "He died a victim to his own folly.",
+      "memoryPicture": "Picture someone walking straight into a trap set TO their own folly.",
+      "visualSceneIcon": "🕸️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-093",
+      "term": "Vie with / in",
+      "prepositionHighlight": "with, in",
+      "category": "Letter V",
+      "simpleMeaning": "Compete eagerly with others in doing something",
+      "banglaMeaning": "প্রতিযোগিতা করা",
+      "simpleExplanation": "Use 'vie WITH [rivals] IN [an activity or quality]' when people compete to outdo each other.",
+      "example": "They vied with one another in their eagerness to honour me.",
+      "memoryPicture": "Picture runners sprinting WITH each other IN a friendly race.",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-094",
+      "term": "In view of / With a view to",
+      "prepositionHighlight": "of, to",
+      "category": "Letter V",
+      "simpleMeaning": "Considering a fact (in view of); with the aim of (with a view to + -ing)",
+      "banglaMeaning": "বিবেচনায় (in view of) / উদ্দেশ্যে (with a view to)",
+      "simpleExplanation": "Use 'in view OF' to mean 'considering'. Use 'with a view TO' (+ verb-ing!) to mean 'in order to'.",
+      "example": "In view of what you say, I pardon you. He came here with a view to getting my approval.",
+      "memoryPicture": "Picture a telescope looking AT facts ('in view OF'), and binoculars aimed AT a goal ('with a view TO').",
+      "visualSceneIcon": "🔭"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-095",
+      "term": "Void of",
+      "prepositionHighlight": "of",
+      "category": "Letter V",
+      "simpleMeaning": "Completely empty of sense, truth, or feeling",
+      "banglaMeaning": "শূন্য বা বর্জিত",
+      "simpleExplanation": "Use 'void of' when a speech, promise, or remark has zero meaning or truth inside it.",
+      "example": "Your remark is void of any meaning.",
+      "memoryPicture": "Picture a hollow bubble completely empty OF air or meaning.",
+      "visualSceneIcon": "🫧"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-096",
+      "term": "Wait for / at / upon",
+      "prepositionHighlight": "for, at, upon",
+      "category": "Letter W",
+      "simpleMeaning": "Wait for a person at a place; serve a guest (wait upon)",
+      "banglaMeaning": "অপেক্ষা করা (for/at) / সেবা বা পরিচর্যা করা (upon)",
+      "simpleExplanation": "You wait FOR a friend AT a bus stop. 'Wait upon' means something special: to serve or attend a guest politely.",
+      "example": "We waited for you at the corner. I waited upon the guest.",
+      "memoryPicture": "Picture standing AT a street corner waiting FOR a friend, and a host serving tea UPON guests.",
+      "visualSceneIcon": "⏳"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-097",
+      "term": "Want of / Wanting in",
+      "prepositionHighlight": "of, in",
+      "category": "Letter W",
+      "simpleMeaning": "Lack of something (want of); lacking a quality (wanting in)",
+      "banglaMeaning": "অভাব (of) / ঘাটতি বা অভাব থাকা (in)",
+      "simpleExplanation": "Noun: 'want OF' money or sleep. Adjective: 'wanting IN' common sense or courage.",
+      "example": "I have no want of money now. He is wanting in common sense.",
+      "memoryPicture": "Picture an empty shelf ('want OF' books) vs a puzzle missing a piece ('wanting IN' sense).",
+      "visualSceneIcon": "🧩"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-098",
+      "term": "Warn of / against",
+      "prepositionHighlight": "of, against",
+      "category": "Letter W",
+      "simpleMeaning": "Alert someone about a danger (of) or tell them to avoid someone/a habit (against)",
+      "banglaMeaning": "সতর্ক করা",
+      "simpleExplanation": "Use 'warn [someone] OF [a danger]' to give notice, and 'warn AGAINST [a bad person or habit]' to advise staying away.",
+      "example": "We warned him of his danger. I warned him against gambling.",
+      "memoryPicture": "Picture a lighthouse flashing warning OF rocks, and a stop sign warning AGAINST gambling.",
+      "visualSceneIcon": "⚠️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-099",
+      "term": "Weak of / in",
+      "prepositionHighlight": "of, in",
+      "category": "Letter W",
+      "simpleMeaning": "Lacking strength in mind or understanding",
+      "banglaMeaning": "দুর্বল",
+      "simpleExplanation": "Use 'weak IN' mind, math, or grammar, and 'weak OF' understanding or will.",
+      "example": "He is weak in mind and weak of intelligence.",
+      "memoryPicture": "Picture a flickering light bulb dim IN energy and weak OF brightness.",
+      "visualSceneIcon": "🪫"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-100",
+      "term": "Wink at",
+      "prepositionHighlight": "at",
+      "category": "Letter W",
+      "simpleMeaning": "Pretend not to see someone's mistake or wrongdoing",
+      "banglaMeaning": "দেখেও না দেখার ভান করা / উপেক্ষা করা",
+      "simpleExplanation": "Use 'wink at' when parents or authorities quietly ignore a fault instead of correcting it.",
+      "example": "Do not wink at your son's faults.",
+      "memoryPicture": "Picture someone closing one eye playfully AT a broken cookie jar.",
+      "visualSceneIcon": "😉"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-101",
+      "term": "Wish for",
+      "prepositionHighlight": "for",
+      "category": "Letter W",
+      "simpleMeaning": "Hope strongly to get wealth, peace, or a favour",
+      "banglaMeaning": "কামনা বা ইচ্ছা করা",
+      "simpleExplanation": "Use 'wish for' when you long or hope for something good to happen or come to you.",
+      "example": "I do not wish for riches.",
+      "memoryPicture": "Picture closing your eyes and making a quiet wish FOR peace near a shooting star.",
+      "visualSceneIcon": "🌠"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-102",
+      "term": "Witness against / for / to / of",
+      "prepositionHighlight": "against, for, to, of",
+      "category": "Letter W",
+      "simpleMeaning": "Give evidence in court (against/for), or serve as living proof (to/of)",
+      "banglaMeaning": "সাক্ষ্য দেওয়া / জীবন্ত প্রমাণ হওয়া",
+      "simpleExplanation": "In court: witness AGAINST the accused or FOR the defence. As proof: clothes are a witness TO poverty; a person is a living witness OF loyalty.",
+      "example": "The doctor acted as a witness for the defence. His clothes are a witness to his poverty. He is a living witness of my loyalty.",
+      "memoryPicture": "Picture a witness testifying FOR/AGAINST in court, and torn shoes acting as a silent witness TO poverty.",
+      "visualSceneIcon": "📜"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-103",
+      "term": "Wonder at",
+      "prepositionHighlight": "at",
+      "category": "Letter W",
+      "simpleMeaning": "Feel amazed or surprised by something unusual",
+      "banglaMeaning": "বিস্মিত হওয়া",
+      "simpleExplanation": "Use 'wonder at' when you stare in surprise at someone's skill, beauty, or ignorance.",
+      "example": "We wondered at his ignorance.",
+      "memoryPicture": "Picture visitors gazing upward in awe AT a giant ancient monument.",
+      "visualSceneIcon": "🤯"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-104",
+      "term": "Worthy of",
+      "prepositionHighlight": "of",
+      "category": "Letter W",
+      "simpleMeaning": "Deserving praise, trust, or reward",
+      "banglaMeaning": "যোগ্য",
+      "simpleExplanation": "Use 'worthy of' when someone's good work truly deserves praise, respect, or a prize.",
+      "example": "He is worthy of praise.",
+      "memoryPicture": "Picture an honest worker standing beside a trophy labeled 'Worthy OF Praise'.",
+      "visualSceneIcon": "🏅"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-105",
+      "term": "Yield to",
+      "prepositionHighlight": "to",
+      "category": "Letter Y",
+      "simpleMeaning": "Give in, surrender, or agree to pressure",
+      "banglaMeaning": "বশ্যতা স্বীকার করা / নতি স্বীকার করা",
+      "simpleExplanation": "Use 'yield to' when rebels surrender to an army, or when someone gives in to temptation or pressure.",
+      "example": "The rebels yielded to the king.",
+      "memoryPicture": "Picture soldiers lowering their flag and bowing TO the winning side.",
+      "visualSceneIcon": "🏳️"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-106",
+      "term": "Zealous for / in",
+      "prepositionHighlight": "for, in",
+      "category": "Letter Z",
+      "simpleMeaning": "Full of eager passion for a goal or in a good cause",
+      "banglaMeaning": "উৎসাহী বা ব্যগ্র",
+      "simpleExplanation": "Use 'zealous FOR' a goal like freedom or reform, and 'zealous IN' carrying out a good cause or work.",
+      "example": "He is zealous for freedom. Be zealous in a good cause.",
+      "memoryPicture": "Picture a torchbearer running eagerly FOR freedom and working passionately IN a noble cause.",
+      "visualSceneIcon": "🔥"
+    },
+    {
+      "id": "english-prep-10-s-z-vc-107",
+      "term": "Zest for",
+      "prepositionHighlight": "for",
+      "category": "Letter Z",
+      "simpleMeaning": "Lively enjoyment, energy, and enthusiasm for life or work",
+      "banglaMeaning": "প্রবল আগ্রহ বা উদ্দীপনা",
+      "simpleExplanation": "Use 'zest for' when someone feels fresh excitement and energy for work, travel, or life.",
+      "example": "I have no zest for the work now.",
+      "memoryPicture": "Picture squeezing fresh lemon zest FOR bright energy into a dull day.",
+      "visualSceneIcon": "🍋"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-prep-10-s-z-q1",
+      "question": "The ancient stone shrine is considered sacred _____ the memory of the freedom fighters.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sacred' always takes 'to' when showing who or what it is dedicated to.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q2",
+      "question": "Everyone felt deeply sad _____ leaving the university campus after graduation.",
+      "options": [
+        "at",
+        "with",
+        "on",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Sad at' is used before an event or action that causes sorrow.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q3",
+      "question": "Thanks to the sturdy embankment, the village remained safe _____ the floodwaters.",
+      "options": [
+        "of",
+        "with",
+        "from",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both 'safe from' and 'save from' show protection away from danger.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q4",
+      "question": "Despite tough competition, the young candidate is sanguine _____ passing the BCS viva.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sanguine' (meaning hopeful or confident) always takes 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q5",
+      "question": "The supervisor was fully satisfied _____ the intern's polite conduct and hard work.",
+      "options": [
+        "by",
+        "with",
+        "of",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Satisfied with' expresses pleasure with a person, conduct, or performance.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q6",
+      "question": "True volunteers find deep inner satisfaction _____ helping flood-affected families.",
+      "options": [
+        "in",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "We find 'satisfaction in' doing something meaningful, and feel 'satisfaction at/with' a result.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q7",
+      "question": "Many young graduates move to the capital city in search _____ better job opportunities.",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "after"
+      ],
+      "correctIndex": 2,
+      "explanation": "Watch the trap: verb 'search FOR', but noun phrase 'in search OF'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q8",
+      "question": "High coastal walls keep the port city secure _____ strong cyclonic surges.",
+      "options": [
+        "with",
+        "of",
+        "against",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Secure against' is used for protection against attacks or threats; 'secure from' for safety from harm.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q9",
+      "question": "Throughout history, philosophers and poets have continued to seek _____ lasting happiness.",
+      "options": [
+        "on",
+        "after",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Seek after' (or 'seek for') means to pursue or look earnestly for something like happiness.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q10",
+      "question": "As an experienced mountaineer, she is fully sensible _____ the risks of winter climbing.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sensible of' means aware of or appreciating a risk, fact, or kindness.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q11",
+      "question": "This precision laboratory instrument is extremely sensitive _____ sudden changes in temperature.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Remember the pair: 'sensible OF' (aware of), but 'sensitive TO' (easily affected by).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q12",
+      "question": "The court sentenced the corrupt official _____ five years in prison for bribery.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pattern is 'sentence [someone] to [a punishment] for [a crime]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q13",
+      "question": "Every honest citizen should feel shame _____ dishonest conduct in public office.",
+      "options": [
+        "with",
+        "of",
+        "at",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Shame' takes 'at' or 'for' before the misconduct or cause of embarrassment.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q14",
+      "question": "We had to postpone the trip because we were running short _____ funds.",
+      "options": [
+        "in",
+        "with",
+        "from",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Short of' means lacking an adequate supply of something like money or time.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q15",
+      "question": "After working abroad for five years, he felt deeply sick _____ his homeland.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Sick for' means homesick or longing for something, whereas 'sick of' means tired/fed up with.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q16",
+      "question": "During the committee debate, the chairperson sided _____ the younger members.",
+      "options": [
+        "to",
+        "with",
+        "by",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Side with' means to support or join one party in a dispute or debate.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q17",
+      "question": "The official report remained completely silent _____ the cause of the budget delay.",
+      "options": [
+        "with",
+        "for",
+        "on",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Silent' takes 'on' or 'about' when referring to an issue or topic.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q18",
+      "question": "Your proposed marketing plan is very similar _____ the one we used last year.",
+      "options": [
+        "with",
+        "as",
+        "like",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "The adjective 'similar' always takes 'to' (never 'with' or 'as').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q19",
+      "question": "Can you point out the main similarity _____ the two poetry styles?",
+      "options": [
+        "between",
+        "to",
+        "from",
+        "among"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'similarity between' two items (or 'similarity of [one] with [another]').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q20",
+      "question": "Cruelty toward helpless animals is a grave sin _____ humanity.",
+      "options": [
+        "to",
+        "against",
+        "on",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both the verb and noun 'sin' take 'against' before God, humanity, or a moral law.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q21",
+      "question": "After hours of marching in the heat, the tired traveler sank _____ the ground.",
+      "options": [
+        "under",
+        "into",
+        "upon",
+        "below"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Sink upon the ground' means to collapse onto it; 'into' is for water, 'in' for mud, and 'under' for a heavy burden.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q22",
+      "question": "Do not become a slave _____ bad habits like procrastination and anger.",
+      "options": [
+        "of",
+        "with",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'a slave to' (with 'a'), and 'the slave of' (with 'the').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q23",
+      "question": "Although he is slow _____ making up his mind, his final decisions are always wise.",
+      "options": [
+        "in",
+        "of",
+        "to",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Slow in' is used before an action (-ing verb), 'slow at' for skills/figures, and 'slow of' for speech/hearing.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q24",
+      "question": "False accusations put an unfair slur _____ the honest officer's reputation.",
+      "options": [
+        "over",
+        "on",
+        "at",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 'slur on' a name is a stain or blame; 'slur over' means to pass lightly over a fault.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q25",
+      "question": "The wooden kitchen table still smells strongly _____ fresh garlic and spices.",
+      "options": [
+        "with",
+        "from",
+        "of",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "The verb 'smell' takes 'of' to show what scent something gives off.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q26",
+      "question": "The brave captain merely smiled _____ the pirates' empty threats.",
+      "options": [
+        "on",
+        "upon",
+        "with",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Smile at' means to direct a smile at someone or laugh lightly at something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q27",
+      "question": "After years of patient effort, fortune finally smiled _____ the young entrepreneur.",
+      "options": [
+        "upon",
+        "at",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "When fortune or luck favours someone, we use 'smile upon' (not 'smile at').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q28",
+      "question": "Kind-hearted people never sneer _____ those who struggle in poverty.",
+      "options": [
+        "on",
+        "at",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sneer at' means to mock or show contempt toward someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q29",
+      "question": "Just as a drowning man snatches _____ a straw, desperate people grab any false hope.",
+      "options": [
+        "for",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Snatch at' means to try suddenly to seize or grab something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q30",
+      "question": "I am truly sorry _____ the delay in replying to your urgent email.",
+      "options": [
+        "at",
+        "of",
+        "with",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sorry for' is used when apologizing or feeling regret for an action or mistake.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q31",
+      "question": "All his former colleagues speak very highly _____ his honesty and teamwork.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "We 'speak highly of' someone (praise), 'speak on' a subject, and 'speak well for' (prove merit).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q32",
+      "question": "Holding a secret spite _____ your colleagues only poisons your own peace of mind.",
+      "options": [
+        "to",
+        "against",
+        "on",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "The noun 'spite' (malice or ill-will) takes 'against' before a person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q33",
+      "question": "Lying under oath leaves a permanent stain _____ a public servant's character.",
+      "options": [
+        "in",
+        "with",
+        "upon",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "A moral blot is a 'stain upon' (or 'on') character; physical marks are 'stained with' ink.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q34",
+      "question": "It is considered impolite to stare _____ strangers on the bus.",
+      "options": [
+        "to",
+        "on",
+        "with",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "Verbs of looking directly ('look', 'stare', 'gaze', 'glare') take 'at'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q35",
+      "question": "The rescue team started _____ the flooded district early in the morning.",
+      "options": [
+        "for",
+        "to",
+        "at",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Start for [destination]' means to set out on a journey toward that place.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q36",
+      "question": "The customer was startled _____ seeing the unexpectedly huge electricity bill.",
+      "options": [
+        "with",
+        "at",
+        "for",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Startled' takes 'at' (or 'by') before the surprising sight or event.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q37",
+      "question": "If you stick _____ your daily study schedule, you will surely clear the exam.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Stick to' means to remain committed and faithful to a plan, promise, or point.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q38",
+      "question": "Everything in the bustling port city felt strange _____ the quiet village boy.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Strange to [someone]' means unfamiliar or unknown to that person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q39",
+      "question": "An honourable journalist will never stoop _____ spreading fake news for clicks.",
+      "options": [
+        "to",
+        "at",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Stoop to' means to lower oneself morally to commit a mean or unworthy act.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q40",
+      "question": "All online orders are subject _____ standard shipping terms and conditions.",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective and verb 'subject' take 'to'; the noun 'subject' (topic) takes 'of' or 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q41",
+      "question": "After a long siege, the defeated rebels finally submitted _____ the royal forces.",
+      "options": [
+        "at",
+        "with",
+        "to",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Submit to' means to yield or surrender to authority or control.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q42",
+      "question": "In the regional office, all junior clerks are subordinate _____ the branch manager.",
+      "options": [
+        "of",
+        "under",
+        "with",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Just like 'junior to' and 'senior to', 'subordinate' always takes 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q43",
+      "question": "Many generous citizens promised to subscribe _____ the winter blanket fund.",
+      "options": [
+        "to",
+        "for",
+        "in",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Subscribe' takes 'to' for funds, publications, plans, or opinions.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q44",
+      "question": "Several major policy changes occurred subsequent _____ the annual general meeting.",
+      "options": [
+        "of",
+        "to",
+        "from",
+        "after"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remember the pair: 'prior to' (before) and 'subsequent to' (after) — both take 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q45",
+      "question": "Millions of people across South Asia subsist mainly _____ rice and lentils.",
+      "options": [
+        "with",
+        "by",
+        "on",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Subsist on' (just like 'live on') means to survive by eating or using a basic resource.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q46",
+      "question": "In healthy baking, you can substitute honey _____ refined white sugar.",
+      "options": [
+        "with",
+        "by",
+        "to",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Careful: 'replace [old] WITH [new]', but 'substitute [new] FOR [old]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q47",
+      "question": "After the old king passed away, his eldest daughter succeeded _____ the throne.",
+      "options": [
+        "to",
+        "in",
+        "for",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Succeed to' means inherit or follow into an office; 'succeed in' means achieve an aim.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q48",
+      "question": "Is this modest budget sufficient _____ covering all the workshop expenses?",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sufficient' takes 'for' before the need, purpose, or person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q49",
+      "question": "During the monsoon season, many children suffer _____ seasonal dengue fever.",
+      "options": [
+        "of",
+        "with",
+        "from",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Suffer from' is used for diseases or hardships; 'suffer for' is used for mistakes or misdeeds.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q50",
+      "question": "The speaker's light jokes were hardly suitable _____ such a solemn memorial occasion.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'suitable to' (or 'suited to') an occasion, and 'suitable for' a person or purpose.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q51",
+      "question": "With her analytical skills and patience, she is ideally suited _____ the research post.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Suited for' fits a post or role; 'suited to' fits an occasion or situation.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q52",
+      "question": "This handy vocabulary booklet is designed as a supplement _____ the main grammar textbook.",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "The noun 'supplement' always takes 'to' before what it adds to.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q53",
+      "question": "Relief volunteers quickly supplied the stranded villagers _____ clean drinking water.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Person first = 'supply [someone] WITH [something]'; Thing first = 'supply [something] TO [someone]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q54",
+      "question": "Because he practiced every mock test carefully, he is sure _____ success.",
+      "options": [
+        "about",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sure' takes 'of' (just like 'confident of' and 'certain of').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q55",
+      "question": "Everyone in the room was surprised _____ the sudden change in his attitude.",
+      "options": [
+        "at",
+        "with",
+        "on",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Surprised' takes 'at' or 'by' (avoid 'with' or 'on').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q56",
+      "question": "The night guard suspected the stranger _____ tampering with the warehouse lock.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "about"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pattern is 'suspect [someone] of [a wrongdoing]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q57",
+      "question": "Shopkeepers are naturally suspicious _____ strangers offering unrealistic discounts.",
+      "options": [
+        "about",
+        "for",
+        "of",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both 'suspect' and 'suspicious' take 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q58",
+      "question": "We must show genuine sympathy _____ families who lost their homes in the cyclone.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "The noun 'sympathy' takes 'for' (or 'with') before the person or sufferers.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q59",
+      "question": "All his neighbours came forward to sympathise _____ him in his sudden bereavement.",
+      "options": [
+        "with",
+        "for",
+        "to",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "The verb 'sympathise' takes 'with' a person and 'in' their trouble or sorrow.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter S"
+    },
+    {
+      "id": "english-prep-10-s-z-q60",
+      "question": "Let us sit down quietly and talk _____ the new project schedule before tomorrow.",
+      "options": [
+        "with",
+        "over",
+        "to",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Talk over' means to discuss a plan or problem thoroughly together.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q61",
+      "question": "This rich traditional curry clearly tastes _____ roasted garlic and cumin.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "from"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Taste of' means having the flavour of something (or having an experience of it).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q62",
+      "question": "Even as a child, she had a refined taste _____ classical music and literature.",
+      "options": [
+        "of",
+        "in",
+        "to",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Watch the contrast: 'taste OF' (flavour/experience) vs. 'taste FOR' (liking/interest).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q63",
+      "question": "Dozens of satisfied clients can testify _____ the company's punctual delivery.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Testify' takes 'to' when confirming a fact, quality, or truth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q64",
+      "question": "We are deeply thankful _____ our mentors for guiding us throughout the preparation.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'thankful to' a person and 'thankful for' the help or thing received.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q65",
+      "question": "What do you think _____ the new exam pattern announced by the commission?",
+      "options": [
+        "on",
+        "for",
+        "of",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ask 'What do you think of/about ...?' to ask for someone's opinion.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q66",
+      "question": "Please take the weekend to think _____ our job offer before giving your final answer.",
+      "options": [
+        "of",
+        "at",
+        "about",
+        "over"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Think over' means to consider something carefully before making a decision.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q67",
+      "question": "Great scholars share an unquenchable thirst _____ knowledge and discovery.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Thirst for' (or 'after') expresses a strong longing or desire for something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q68",
+      "question": "This emergency bank loan will help the small factory tide _____ the financial crisis.",
+      "options": [
+        "away",
+        "over",
+        "off",
+        "through"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Tide over' means to overcome or get through a temporary difficulty.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q69",
+      "question": "After trekking uphill for three hours, the hikers were completely tired _____ the long walk.",
+      "options": [
+        "of",
+        "from",
+        "by",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Tired by' (or 'with') shows physical exhaustion; 'tired of' means bored or annoyed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q70",
+      "question": "A healthy democracy requires leaders who are tolerant _____ constructive criticism.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "The adjective 'tolerant' always takes 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q71",
+      "question": "During his keynote speech, the professor briefly touched _____ the issue of climate finance.",
+      "options": [
+        "upon",
+        "at",
+        "with",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Touch upon' (or 'on') means to mention a subject briefly; 'touch at' means stop briefly at a place.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q72",
+      "question": "To celebrate his promotion, Rafiq treated all his colleagues _____ a grand dinner.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Treat [someone] to [a meal/gift]' means to pay for or provide it as a special treat.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q73",
+      "question": "Hearing footsteps outside the dark cabin, the frightened child trembled _____ fear.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Tremble' takes 'with' before fear, cold, anger, or excitement.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q74",
+      "question": "Through sheer determination, the athlete triumphed _____ every obstacle in her path.",
+      "options": [
+        "against",
+        "upon",
+        "on",
+        "over"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both the verb and noun 'triumph' take 'over' (like 'victory over').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q75",
+      "question": "True _____ his word, the contractor finished the bridge two weeks ahead of schedule.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "'True to' means faithful to a promise, principle, or person.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q76",
+      "question": "The manager trusted the confidential accounts _____ his most reliable assistant.",
+      "options": [
+        "with",
+        "to",
+        "in",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thing first = 'trust [something] TO [someone]'; Person first = 'trust [someone] WITH [something]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q77",
+      "question": "History remembers how ancient despots tyrannised _____ helpless subjects.",
+      "options": [
+        "against",
+        "on",
+        "over",
+        "upon"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Tyrannise' always takes 'over' (like 'rule over' and 'lord over').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter T"
+    },
+    {
+      "id": "english-prep-10-s-z-q78",
+      "question": "Without proper training, the novice climber proved unequal _____ the steep ascent.",
+      "options": [
+        "for",
+        "with",
+        "of",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both 'equal' and 'unequal' take 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q79",
+      "question": "Parents often feel uneasy _____ the safety of children travelling late at night.",
+      "options": [
+        "about",
+        "with",
+        "on",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Uneasy' (like 'anxious' when worried) takes 'about'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q80",
+      "question": "All community clubs worked in union _____ the local council to clean the canal.",
+      "options": [
+        "to",
+        "with",
+        "of",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "The set phrase is 'in union with' meaning united or working together with.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q81",
+      "question": "Small local cooperatives should unite _____ larger networks to reach export markets.",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'unite with' when joining together with a person or group.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q82",
+      "question": "She was united in marriage _____ a celebrated classical musician.",
+      "options": [
+        "with",
+        "by",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Notice the exam distinction: 'united in marriage to' takes 'to'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q83",
+      "question": "The committee members urged the urgent safety plan _____ the chairman's attention.",
+      "options": [
+        "upon",
+        "at",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "The formal idiom is 'urge [a point/need] upon [someone's consideration/attention]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q84",
+      "question": "Do you have any further use _____ these old reference dictionaries?",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "Say 'what is the use OF ...', 'have use FOR ...', and 'be of use TO [someone]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q85",
+      "question": "Regular revision notes are extremely useful _____ candidates preparing for bank exams.",
+      "options": [
+        "with",
+        "of",
+        "to",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'useful to' before a person and 'useful for' before a purpose.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter U"
+    },
+    {
+      "id": "english-prep-10-s-z-q86",
+      "question": "True scholars are humble and never vain _____ their academic achievements.",
+      "options": [
+        "for",
+        "with",
+        "at",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Vain' (meaning overly proud) takes 'of' (just like 'proud of').",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q87",
+      "question": "The witness's second statement was completely at variance _____ his earlier report.",
+      "options": [
+        "with",
+        "from",
+        "to",
+        "of"
+      ],
+      "correctIndex": 0,
+      "explanation": "Watch the contrast: 'vary FROM' (verb), but 'at variance WITH' (phrase).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q88",
+      "question": "Our constitutional lawyer is deeply versed _____ international trade regulations.",
+      "options": [
+        "at",
+        "in",
+        "with",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Versed' (meaning knowledgeable or skilled) always takes 'in'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q89",
+      "question": "Under the new charter, full executive authority is vested _____ the elected council.",
+      "options": [
+        "with",
+        "to",
+        "in",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Power first = 'vest [power] IN [someone]'; Person first = 'vest [someone] WITH [power]'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q90",
+      "question": "The coach was visibly vexed _____ the players for ignoring the game plan.",
+      "options": [
+        "at",
+        "to",
+        "for",
+        "with"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'vexed with' before a person, 'for' for a reason, and 'at' before a thing/action.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q91",
+      "question": "Thousands of coastal residents became victims _____ the sudden river erosion.",
+      "options": [
+        "of",
+        "to",
+        "from",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'A victim of' is used for disasters, crimes, scams, or accidents.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q92",
+      "question": "Many reckless investors fell a victim _____ their own greed in the pyramid scheme.",
+      "options": [
+        "for",
+        "to",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'victim to' (especially after 'fall' or 'die') for folly, passion, or disease; 'victim of' for disasters.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q93",
+      "question": "Top tech firms constantly vie _____ one another in releasing faster smartphones.",
+      "options": [
+        "against",
+        "to",
+        "with",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "We 'vie with' competitors 'in' an effort or contest.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q94",
+      "question": "The company opened a regional branch with a view _____ expanding its rural services.",
+      "options": [
+        "for",
+        "of",
+        "at",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Classic exam rule: 'with a view to' (+ gerund -ing) means 'with the aim of'; 'in view of' means 'considering'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q95",
+      "question": "His long political speech was completely void _____ any practical solutions.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Void' (just like 'devoid') always takes 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter V"
+    },
+    {
+      "id": "english-prep-10-s-z-q96",
+      "question": "An attentive host personally waited _____ every distinguished guest at the banquet.",
+      "options": [
+        "for",
+        "upon",
+        "at",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Wait upon' (or 'on') means to attend or serve someone; 'wait for' means to await someone.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q97",
+      "question": "Though technically clever, the speaker seemed strangely wanting _____ common sense.",
+      "options": [
+        "of",
+        "with",
+        "in",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Watch the pair: noun 'want OF', but participle adjective 'wanting IN'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q98",
+      "question": "Doctors repeatedly warn young people _____ the serious dangers of energy drinks.",
+      "options": [
+        "with",
+        "for",
+        "at",
+        "against"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'warn against' to advise avoiding a harmful habit or person; 'warn of' for an approaching danger.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q99",
+      "question": "Even students who are weak _____ mathematics can improve through daily practice.",
+      "options": [
+        "in",
+        "of",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'weak in' for subjects, body, or mind; 'weak of' for understanding or intellect.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q100",
+      "question": "Responsible parents should never wink _____ their children's dishonest habits.",
+      "options": [
+        "on",
+        "at",
+        "over",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Wink at' means to deliberately overlook or ignore a fault.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q101",
+      "question": "Most ordinary citizens simply wish _____ peace, fairness, and steady employment.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "about"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Wish for' means to desire or hope to obtain something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q102",
+      "question": "His worn-out shoes and shabby coat were a silent witness _____ his extreme poverty.",
+      "options": [
+        "with",
+        "against",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Things that serve as visible proof are a 'witness to' a condition (e.g., witness to poverty).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q103",
+      "question": "Tourists from all over the world wonder _____ the intricate terracotta art of Kantajew Temple.",
+      "options": [
+        "at",
+        "on",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both the verb and noun 'wonder' take 'at' when meaning surprise or amazement.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q104",
+      "question": "Her selfless service during the flood crisis is truly worthy _____ the highest praise.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Worthy' (and 'unworthy') always take 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter W"
+    },
+    {
+      "id": "english-prep-10-s-z-q105",
+      "question": "An upright judge must never yield _____ political pressure or bribery.",
+      "options": [
+        "before",
+        "with",
+        "to",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Yield' always takes 'to' when it means surrender or give way.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter Y"
+    },
+    {
+      "id": "english-prep-10-s-z-q106",
+      "question": "Young volunteers were wonderfully zealous _____ organizing the rural literacy campaign.",
+      "options": [
+        "at",
+        "to",
+        "with",
+        "in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'zealous in' for working in a cause or activity, and 'zealous for' for an ideal or goal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter Z"
+    },
+    {
+      "id": "english-prep-10-s-z-q107",
+      "question": "Even at seventy, the retired teacher approached every morning with a lively zest _____ learning.",
+      "options": [
+        "for",
+        "of",
+        "in",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Zest' (enthusiasm or keen enjoyment) always takes 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Appropriate Preposition • Letter Z"
+    }
+  ],
+  "written": []
+}

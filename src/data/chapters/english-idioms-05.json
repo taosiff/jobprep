@@ -1,0 +1,740 @@
+{
+  "id": "english-idioms-05",
+  "subject": "english",
+  "partId": "english-idioms",
+  "heroImageUrl": "visuals/idioms-everyday-life.jpg",
+  "title": "Set 05: Phrases Based on Rhymes and Slang & Phrases Based on Obscure Definitions (pp. 41–49)",
+  "subtitle": "Visual Idioms & Phrases — 25 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 41–49)",
+  "summaryPoints": [
+    "Rhymes & Slang (7 idioms): Cool as a cucumber, Fat city, In a pig's eye, Lay it out in lavender, Mind your own bee's wax, Right as rain, and To hell in a hand basket rely on catchy rhymes, slang, and repeating starting sounds (alliteration) rather than literal logic.",
+    "Obscure Definitions — Boundaries, Tricks & Effort (9 idioms): Beyond the pale, Box your ears, By hook or by crook, Chink in the armor, Chock full, Cracker jack, Cut to the quick, Easy as pie, and Eating crow hide forgotten older meanings of single words inside everyday speech.",
+    "Obscure Definitions — Action, Surprise & Escapes (9 idioms): Hell bent for leather, Hit the sack, Hurts like the dickens, Jig is up, Lo and behold, Lucky stiff, On a lark, On the lam, and Pig in a poke come from old words for mattresses, tricks, jokes, fleeing, and market pouches.",
+    "Once you translate the one tricky word in each phrase (pale = fence, chink = crack, quick = tender flesh, lam = flee, poke = bag), the whole idiom clicks instantly."
+  ],
+  "quickFormulasOrRules": [
+    "Listen to the sound first for Lesson 5: alliteration ('Cool as a cucumber', 'Right as rain', 'To hell in a hand basket') and Cockney-style rhyme ('pig's eye' rhymes with 'lie') were built to sound catchy, so do not overthink them literally.",
+    "Unlock the one forgotten word in Lesson 6: pale = fence ('beyond the pale'), chink = crack ('chink in the armor'), quick = live flesh under a nail ('cut to the quick'), jig = trick ('jig is up'), lam = run away ('on the lam'), poke = bag ('pig in a poke').",
+    "Watch out for sound-alike traps: 'on the lam' is NOT about a baby sheep ('lamb'), and 'hurts like the dickens' is NOT about Charles Dickens — 'dickens' was just a polite old word for 'devil'!"
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-05-fc-01",
+      "front": "Cool as a cucumber",
+      "back": "Very calm, relaxed, and completely in control (খুবই শান্ত, ধীরস্থির ও নিয়ন্ত্রিত)।",
+      "mnemonic": "A crisp green cucumber sitting calm and chilled even on a hot summer day",
+      "tag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-fc-02",
+      "front": "In a pig's eye",
+      "back": "Not true at all; a total lie or false claim (একেবারেই অসত্য, ডাহা মিথ্যা)।",
+      "mnemonic": "Rhyming slang where 'pig's eye' rhymes with 'lie'",
+      "tag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-fc-03",
+      "front": "Beyond the pale",
+      "back": "Completely unacceptable; outside normal rules of decency (গ্রহণযোগ্য সীমার বাইরে বা অশোভন)।",
+      "mnemonic": "Stepping outside a wooden fence ('paling') into lawless territory",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-fc-04",
+      "front": "By hook or by crook",
+      "back": "By any means necessary, whether fair or tricky (যে কোনো উপায়েই হোক)।",
+      "mnemonic": "Grabbing your goal with a curved hook or a crooked stick—or even a crook's trick",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-fc-05",
+      "front": "Chink in the armor",
+      "back": "A small weak spot or flaw that can ruin a plan (পরিকল্পনা বা সুরক্ষার দুর্বল দিক বা ত্রুটি)।",
+      "mnemonic": "One tiny crack ('chink') in a knight's shiny metal suit",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-fc-06",
+      "front": "Cut to the quick",
+      "back": "Skip straight to the main point (or hurt someone deeply) (মূল কথায় আসা বা মর্মে আঘাত করা)।",
+      "mnemonic": "Trimming a fingernail too short right down to the sensitive pink skin ('quick')",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-fc-07",
+      "front": "On the lam",
+      "back": "Running away or hiding, especially from the police or law (পুলিশ বা আইনের হাত থেকে পালিয়ে বেড়ানো)।",
+      "mnemonic": "Old verb 'lam' = flee fast, NOT a fluffy white 'lamb'!",
+      "tag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-fc-08",
+      "front": "Pig in a poke",
+      "back": "Something bought or accepted foolishly without checking inside first (না দেখেই বোকার মতো কিছু গ্রহণ করা বা কেনা)।",
+      "mnemonic": "Buying a tied sack ('poke') thinking it holds a pig, only to find a cat inside",
+      "tag": "Obscure Definitions"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-05-vc-01",
+      "term": "Cool as a cucumber",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Very calm, relaxed, and completely in control",
+      "banglaMeaning": "খুবই শান্ত, ধীরস্থির ও সম্পূর্ণ নিয়ন্ত্রিত থাকা",
+      "simpleExplanation": "Staying totally calm even when everyone else is nervous or stressed. Both words start with a crisp 'c' sound (alliteration), and real cucumbers stay refreshingly cool inside even in warm sunshine!",
+      "example": "The trick to handling a job interview is to walk in cool as a cucumber and pretend you know what you are talking about.",
+      "memoryPicture": "Picture a chill green cucumber wearing sunglasses inside a crowded, sweaty exam hall!",
+      "visualSceneIcon": "🥒"
+    },
+    {
+      "id": "english-idioms-05-vc-02",
+      "term": "Fat city",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Living in wealth, comfort, and luxury",
+      "banglaMeaning": "বিলাসবহুল ও আরামদায়ক অবস্থায় থাকা",
+      "simpleExplanation": "Being rich and enjoying the good life with plenty of money. Old slang added 'city' to name a state or place (like 'trouble city'), and for centuries 'fat' meant wealthy—because only rich people could afford rich food and servants.",
+      "example": "When I land my movie contract, we will be in fat city.",
+      "memoryPicture": "Picture a golden city skyline made of luxury cars, mansions, and big feast tables!",
+      "visualSceneIcon": "🏙️"
+    },
+    {
+      "id": "english-idioms-05-vc-03",
+      "term": "In a pig's eye",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Not true at all; completely false or a lie",
+      "banglaMeaning": "একেবারেই অসত্য, ডাহা মিথ্যা বা ভুল ধারণা",
+      "simpleExplanation": "A playful way to say 'Yeah right, that will never happen!' or 'That's totally untrue!' It comes from classic rhyming slang because 'pig's eye' rhymes nicely with 'lie.'",
+      "example": "Bill is a hard worker only in a pig's eye.",
+      "memoryPicture": "Picture a cartoon pig winking one big eye with a giant red 'FALSE!' stamp inside it!",
+      "visualSceneIcon": "🐷"
+    },
+    {
+      "id": "english-idioms-05-vc-04",
+      "term": "Lay it out in lavender",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Explain or spell something out very clearly so it stands out",
+      "banglaMeaning": "কোনো কিছু একদম স্পষ্ট ও জোরালোভাবে বুঝিয়ে বলা",
+      "simpleExplanation": "Stating the blunt truth so clearly that nobody can miss it. Printers once used a bright different ink color to make important words jump off a page—and 'lavender' was chosen because 'lay' and 'lavender' share the same smooth 'L' sound!",
+      "example": "I have to lay it out in lavender for you: your relationship was over when she burned down your house.",
+      "memoryPicture": "Picture someone highlighting the plain truth across a page in glowing purple lavender ink!",
+      "visualSceneIcon": "🪻"
+    },
+    {
+      "id": "english-idioms-05-vc-05",
+      "term": "Mind your own bee's wax",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Keep your opinions to yourself; mind your own business",
+      "banglaMeaning": "নিজের চরকায় তেল দেওয়া বা নিজের কাজে মন দেওয়া",
+      "simpleExplanation": "A cheeky way to tell a nosy person to stop interfering in your affairs. Long ago, ladies filled smallpox scars on their faces with smooth beeswax—and if it began melting in warm weather, polite people ignored it and minded their own 'bee's wax'!",
+      "example": "If I want your opinion I'll beat it out of you; mind your own bee's wax.",
+      "memoryPicture": "Picture a honeybee putting a finger to its lips and whispering, 'Mind your own wax jar!'",
+      "visualSceneIcon": "🐝"
+    },
+    {
+      "id": "english-idioms-05-vc-06",
+      "term": "Right as rain",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Completely fine, proper, sound, and healthy",
+      "banglaMeaning": "একদম ঠিকঠাক, সুস্থ ও স্বাভাবিক থাকা",
+      "simpleExplanation": "Feeling 100% healthy, normal, and back on track. Both words start with 'R' so they roll off the tongue easily, and clean rainwater was once viewed as pure, natural, and wholesome.",
+      "example": "On the witness stand she appeared to be right as rain, but then she is an actress by profession.",
+      "memoryPicture": "Picture a drooping flower springing back upright, bright and healthy under pure summer rain!",
+      "visualSceneIcon": "🌧️"
+    },
+    {
+      "id": "english-idioms-05-vc-07",
+      "term": "To hell in a hand basket",
+      "category": "Rhymes & Slang",
+      "simpleMeaning": "Falling apart quickly; going completely wrong",
+      "banglaMeaning": "পরিস্থিতি দ্রুত ভেঙে পড়া বা পুরোপুরি বিগড়ে যাওয়া",
+      "simpleExplanation": "When everything around you collapses fast and nothing goes as planned. The repeating 'H' sounds ('hell... hand') make it catchy, painting a funny image of things sliding downhill smoothly in a small carried basket.",
+      "example": "I ran into a bus, I wrecked my car, and three people are suing me. My life is going to hell in a hand basket.",
+      "memoryPicture": "Picture bills, broken car parts, and messy papers tumbling fast downhill inside a woven picnic basket!",
+      "visualSceneIcon": "🧺"
+    },
+    {
+      "id": "english-idioms-05-vc-08",
+      "term": "Beyond the pale",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Unacceptable and outside agreed standards of decency",
+      "banglaMeaning": "গ্রহণযোগ্য সীমার বাইরে, অশোভন বা অগ্রহণীয়",
+      "simpleExplanation": "Behavior so shocking that society refuses to accept it. 'Pale' comes from 'paling,' meaning a wooden fence—and 'the Pale' was the fenced English zone around Dublin, so going 'beyond the pale' meant stepping outside civilized rules.",
+      "example": "Nixon's handling of the Watergate scandal was beyond the pale for a President.",
+      "memoryPicture": "Picture a tall wooden fence marking a safe town border, with someone jumping far outside into wild dark woods!",
+      "visualSceneIcon": "🚧"
+    },
+    {
+      "id": "english-idioms-05-vc-09",
+      "term": "Box your ears",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Slap or hit someone on the side of the head",
+      "banglaMeaning": "কান-মাথায় থাপ্পড় বা চড় মারা",
+      "simpleExplanation": "To physically smack someone around the ears or head, usually as an angry threat or punishment. Here 'box' does not mean a cardboard box—it is an old word meaning a sharp punch or slap (just like the sport of boxing!).",
+      "example": "If you don't shut up, I'm going to box your ears.",
+      "memoryPicture": "Picture an angry cartoon coach wearing big red boxing gloves ready to swat someone's ears!",
+      "visualSceneIcon": "🥊"
+    },
+    {
+      "id": "english-idioms-05-vc-10",
+      "term": "By hook or by crook",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Accomplish something by whatever means necessary",
+      "banglaMeaning": "যে কোনো উপায়ে (ন্যায় বা অন্যায়) কাজটি হাসিল করা",
+      "simpleExplanation": "Getting something done no matter what—even using sneaky methods if needed. Both 'hook' and 'crook' mean a bent tool for grabbing things, and a 'crook' is also a thief—just like saying 'beg, borrow, or steal.'",
+      "example": "Don't worry, by hook or by crook we will get to the airport on time.",
+      "memoryPicture": "Picture a determined traveler pulling a clock forward with both a metal hook and a shepherd's crooked stick!",
+      "visualSceneIcon": "🪝"
+    },
+    {
+      "id": "english-idioms-05-vc-11",
+      "term": "Chink in the armor",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "A flaw or weak spot that prevents success or leaves you vulnerable",
+      "banglaMeaning": "সুরক্ষা বা পরিকল্পনার দুর্বল জায়গা বা ত্রুটি",
+      "simpleExplanation": "One hidden weakness that can ruin an otherwise strong plan or defense. 'Chink' is an old word for a tiny crack or narrow gap—if a knight's metal armor had even one small slit, an arrow could strike right through it!",
+      "example": "This plan about retiring early has just one chink in the armor: we have no money.",
+      "memoryPicture": "Picture a shiny steel knight suit with one bright red glowing crack right over the heart!",
+      "visualSceneIcon": "🛡️"
+    },
+    {
+      "id": "english-idioms-05-vc-12",
+      "term": "Chock full",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Completely packed and filled to the absolute brim",
+      "banglaMeaning": "কানায় কানায় বা পুরোপুরি ঠাসা",
+      "simpleExplanation": "Stuffed so full that not a single extra item can fit inside. 'Chock' means jammed 'as close or as tight as possible' (like wooden wedges tucked tightly under a wheel), so 'chock full' means packed to the max!",
+      "example": "I like my cereal chock full of fruit.",
+      "memoryPicture": "Picture a breakfast bowl overflowing with strawberries and blueberries wedged tight from edge to edge!",
+      "visualSceneIcon": "🥣"
+    },
+    {
+      "id": "english-idioms-05-vc-13",
+      "term": "Cracker jack",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Exceptionally skilled or very good at something",
+      "banglaMeaning": "কোনো কাজে অত্যন্ত দক্ষ, চমৎকার বা সেরা",
+      "simpleExplanation": "Calling someone top-notch, brilliant, and super capable at what they do. 'Crack' meant superior excellence (like a 'crack shot' marksman), and 'Jack' meant an everyday person—so a 'cracker jack' is a truly superb person!",
+      "example": "Don't worry about your DUI. We will hire a cracker jack attorney and get you off.",
+      "memoryPicture": "Picture a sharp lawyer wearing a glowing gold '#1 STAR' badge walking into court with total confidence!",
+      "visualSceneIcon": "🌟"
+    },
+    {
+      "id": "english-idioms-05-vc-14",
+      "term": "Cut to the quick",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Get straight to the essential point (or hurt someone deeply)",
+      "banglaMeaning": "বাজে কথা বাদ দিয়ে মূল কথায় আসা বা মর্মে আঘাত করা",
+      "simpleExplanation": "Cutting past boring fluff straight to what truly matters. 'Quick' used to mean live, sensitive flesh—just like cutting a fingernail too short and hitting the tender pink skin ('the quick') underneath!",
+      "example": "I don't want to hear the story from the beginning. Cut to the quick and tell me the truth.",
+      "memoryPicture": "Picture scissors snipping straight through thick wrapping paper right down to the beating red core!",
+      "visualSceneIcon": "✂️"
+    },
+    {
+      "id": "english-idioms-05-vc-15",
+      "term": "Easy as pie",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Very simple to do; effortless",
+      "banglaMeaning": "খুবই সহজসাধ্য বা অনায়াস",
+      "simpleExplanation": "Something that takes almost no effort at all. It became popular in Australia around 1920, where being 'pie at' something meant being very good at it—from the Maori word 'pai,' meaning 'good.' If you are good at it, it is easy!",
+      "example": "Spending money is as easy as pie; accumulating wealth is tough.",
+      "memoryPicture": "Picture smiling and finishing a one-step puzzle in two seconds while eating a slice of warm apple pie!",
+      "visualSceneIcon": "🥧"
+    },
+    {
+      "id": "english-idioms-05-vc-16",
+      "term": "Eating crow",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Being proven wrong and forced to admit defeat humbly",
+      "banglaMeaning": "ভুল প্রমাণিত হয়ে লজ্জা বা পরাজয় স্বীকার করা",
+      "simpleExplanation": "Swallowing your pride after loudly predicting something that turned out wrong. Folklore tells of an 1812 soldier forced to eat a shot crow, though historically 'crow' (like 'humble pie') meant cheap animal innards nobody wanted to eat!",
+      "example": "With the fall of the Soviet Union, the communists are eating crow.",
+      "memoryPicture": "Picture a boastful debater sitting quietly at a dinner table staring down at a plate with a big black crow!",
+      "visualSceneIcon": "🐦‍⬛"
+    },
+    {
+      "id": "english-idioms-05-vc-17",
+      "term": "Hell bent for leather",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Going all out at full speed with fierce determination",
+      "banglaMeaning": "লক্ষ্য অর্জনে মরিয়া হয়ে সর্বোচ্চ গতিতে এগিয়ে যাওয়া",
+      "simpleExplanation": "Rushing toward a goal with total determination and zero hesitation. It blends 'hell bent' (stubbornly determined) with 'hell for leather'—riding a horse so fast that it wears hard on the leather saddle, bridle, and stirrups!",
+      "example": "The Indy cars rounded turn one, hell bent for leather.",
+      "memoryPicture": "Picture a racehorse galloping at lightning speed with sparks flying off its leather saddle!",
+      "visualSceneIcon": "🐎"
+    },
+    {
+      "id": "english-idioms-05-vc-18",
+      "term": "Hit the sack",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Go to bed to sleep for the night",
+      "banglaMeaning": "ঘুমাতে যাওয়া বা বিছানায় যাওয়া",
+      "simpleExplanation": "Heading straight to sleep when you are exhausted. Long ago, ordinary mattresses were just big cloth sacks stuffed with hay or hair—so 'the sack' literally meant your bed!",
+      "example": "Man, am I bushed; I'm going to hit the sack.",
+      "memoryPicture": "Picture an exhausted student flopping happily onto a giant soft sack stuffed with cozy hay and pillows!",
+      "visualSceneIcon": "🛏️"
+    },
+    {
+      "id": "english-idioms-05-vc-19",
+      "term": "Hurts like the dickens",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Hurts terribly; extremely painful",
+      "banglaMeaning": "ভীষণ ব্যথা করা বা প্রচণ্ড যন্ত্রণা হওয়া",
+      "simpleExplanation": "Feeling sharp or intense pain—even from something tiny like a paper cut! In Victorian times, people felt superstitious about saying 'devil' out loud, so 'dickens' was used as a polite substitute for 'devil' ('hurts like the devil').",
+      "example": "I got a paper cut that hurts like the dickens.",
+      "memoryPicture": "Picture a tiny red paper cut on a finger radiating giant cartoon lightning bolts of pain!",
+      "visualSceneIcon": "🩹"
+    },
+    {
+      "id": "english-idioms-05-vc-20",
+      "term": "Jig is up",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "You are caught; the secret trick or deception is uncovered",
+      "banglaMeaning": "চালাকি বা প্রতারণা ধরা পড়ে যাওয়া, খেলা শেষ হওয়া",
+      "simpleExplanation": "Your secret scheme is over because someone caught you red-handed. Long ago, 'jig' did not just mean a dance—it also meant a trick or sneaky game, so 'the jig is up' literally means 'the trick is over!'",
+      "example": "The jig is up for Lisa. Her boss caught her playing solitaire on company time.",
+      "memoryPicture": "Picture a spotlight snapping onto a sneaky office worker while a big sign drops saying 'TRICK OVER!'",
+      "visualSceneIcon": "🚨"
+    },
+    {
+      "id": "english-idioms-05-vc-21",
+      "term": "Lo and behold",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Look! Pay attention to a surprising truth or sight",
+      "banglaMeaning": "আশ্চর্যের বিষয় যে! বা অবাক হয়ে দেখা",
+      "simpleExplanation": "Used right before revealing something totally unexpected or amazing. Both are old-fashioned attention words: 'Lo' means 'Look! Surprise!' and 'behold' means 'gaze upon or observe carefully.'",
+      "example": "I was in disbelief when I heard about Kevin's new car. But he opened the garage and lo and behold there was a blue Ferrari.",
+      "memoryPicture": "Picture a garage door rolling up with sparkles and trumpets to reveal a gleaming blue Ferrari!",
+      "visualSceneIcon": "🤩"
+    },
+    {
+      "id": "english-idioms-05-vc-22",
+      "term": "Lucky stiff",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Someone who gets very lucky (often without deserving it)",
+      "banglaMeaning": "অপ্রত্যাশিতভাবে ভাগ্যবান ব্যক্তি",
+      "simpleExplanation": "A playful (and slightly jealous!) way to call someone super fortunate. In older slang, a 'stiff' meant an ordinary average Joe—or even a failure—so a 'lucky stiff' is an ordinary person who suddenly hits the jackpot!",
+      "example": "You won $1000 in the Lotto, you lucky stiff.",
+      "memoryPicture": "Picture an ordinary sleepy office worker holding a winning lottery ticket while gold coins rain down!",
+      "visualSceneIcon": "🍀"
+    },
+    {
+      "id": "english-idioms-05-vc-23",
+      "term": "On a lark",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Doing something spontaneously on a whim or just for fun",
+      "banglaMeaning": "খেয়ালের বশে বা নিছক মজার ছলে কিছু করা",
+      "simpleExplanation": "Acting on a sudden playful impulse without serious planning. In British slang, a 'lark' is a prank, gag, or joke—so doing something 'on a lark' means doing it purely for laughs and adventure!",
+      "example": "On a lark we diverted our journey from Rome to Amsterdam.",
+      "memoryPicture": "Picture two laughing travelers spinning a map upside down and hopping onto a random train just for fun!",
+      "visualSceneIcon": "🎉"
+    },
+    {
+      "id": "english-idioms-05-vc-24",
+      "term": "On the lam",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Running away or hiding, especially from the police or law",
+      "banglaMeaning": "আইন বা পুলিশের হাত থেকে পালিয়ে বেড়ানো",
+      "simpleExplanation": "Fleeing fast to escape arrest or trouble. Many people wrongly picture a baby sheep ('lamb'), but 'lam' is an old verb meaning 'to beat it, leave quickly, or flee from the law!'",
+      "example": "You have the choice. Pay your gambling debts or go on the lam.",
+      "memoryPicture": "Picture a fugitive sprinting past a police siren while a giant 'NOT A SHEEP!' arrow points at the word LAM!",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-idioms-05-vc-25",
+      "term": "Pig in a poke",
+      "category": "Obscure Definitions",
+      "simpleMeaning": "Something bought or accepted foolishly without inspecting it first",
+      "banglaMeaning": "ভালোভাবে পরীক্ষা না করেই বোকার মতো কোনো কিছু কেনা বা গ্রহণ করা",
+      "simpleExplanation": "Making a bad deal because you trusted a seller without looking inside. A 'poke' is an old word for a bag or pouch (where 'pocket' comes from): crooked medieval sellers showed a pig, then handed buyers a tied bag with a cat inside!",
+      "example": "I bought a used pickup truck, but it turned out to be a pig in a poke because it burned oil.",
+      "memoryPicture": "Picture a buyer opening a tied market sack ('poke') expecting a pig, only for a grumpy cat to leap out!",
+      "visualSceneIcon": "🛍️"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-05-q1",
+      "question": "If an interviewee walks into the boardroom 'cool as a cucumber,' how do they appear?",
+      "options": [
+        "Nervous and shivering from the air conditioner",
+        "Very calm, relaxed, and completely in control",
+        "Hungry and distracted before lunch",
+        "Overconfident and rude to the interviewers"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cool as a cucumber' uses crisp alliteration ('c' sound) to describe someone who stays completely calm, relaxed, and composed under pressure.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q2",
+      "question": "When a writer says, 'When I land my movie contract, we will be in fat city,' what does 'fat city' mean?",
+      "options": [
+        "Living in a crowded city with heavy traffic",
+        "Gaining weight from eating too much fast food",
+        "Enjoying wealth, comfort, and luxuries",
+        "Moving to a smaller rural town to save money"
+      ],
+      "correctIndex": 2,
+      "explanation": "In slang, 'fat' has long meant wealthy and well-to-do, and adding 'city' names a condition—so 'in fat city' means having luxuries and wealth.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q3",
+      "question": "What does 'Bill is a hard worker only in a pig's eye' mean?",
+      "options": [
+        "That claim is completely false—a lie or misperception",
+        "Bill works hardest early in the morning on a farm",
+        "Bill inspects every detail very carefully",
+        "Bill works hard only when his boss is watching"
+      ],
+      "correctIndex": 0,
+      "explanation": "'In a pig's eye' is rhyming slang where 'pig's eye' rhymes with 'lie,' meaning something is completely untrue or false.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q4",
+      "question": "In 'I have to lay it out in lavender for you: your relationship is over,' what does 'lay it out in lavender' mean?",
+      "options": [
+        "Hide bad news gently using polite perfume words",
+        "Write a romantic letter on purple stationery",
+        "Delay an unpleasant conversation until next week",
+        "State or explain something very clearly so it stands out unmistakably"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inspired by printing words in a contrasting color (alliterative 'lavender') so they stand out on a page, 'lay it out in lavender' means spelling something out plainly and unmistakably.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q5",
+      "question": "Why does 'Mind your own bee's wax' tell someone to keep their comments to themselves?",
+      "options": [
+        "Beekeepers never shared honey prices with neighbors",
+        "Victorian ladies filled smallpox marks with beeswax and it was rude to mention another's melting wax",
+        "Candlemakers used wax to seal secret government letters",
+        "Talking loudly near beehives caused bees to sting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Historically, ladies covered smallpox pockmarks with beeswax, which could melt in warm weather—so minding your own 'bee's wax' meant keeping your opinions to yourself and minding your own business.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q6",
+      "question": "After recovering from a brief fever, Sofia felt 'right as rain.' What does this mean?",
+      "options": [
+        "Still slightly dizzy and needing rest",
+        "Soaked from walking outside without an umbrella",
+        "Completely fine, proper, sound, and healthy",
+        "Predictable and boring in her daily routine"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Right as rain' combines catchy 'R' alliteration with the older idea of pure, wholesome rainwater to mean completely correct, sound, and healthy.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q7",
+      "question": "If someone says their whole life is 'going to hell in a hand basket,' what is happening?",
+      "options": [
+        "Everything is falling apart and not going as planned",
+        "They are packing supplies for a weekend picnic",
+        "They are organizing messy bills into neat folders",
+        "Their business is growing faster than expected"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using catchy 'H' alliteration, 'to hell in a hand basket' describes a situation falling apart rapidly and going completely wrong.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Rhymes & Slang"
+    },
+    {
+      "id": "english-idioms-05-q8",
+      "question": "Cheating on a national exam is 'beyond the pale.' Where does 'pale' in this idiom come from?",
+      "options": [
+        "A pale, washed-out color in faded ink",
+        "A bucket ('pail') used to carry water outside town",
+        "A ghostly legend from medieval castles",
+        "A 'paling' or fence marking accepted boundaries and rules"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Pale' comes from 'paling' (a fence), famously referring to the fenced English territory around Dublin; stepping 'beyond the pale' meant going outside accepted standards of decency.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q9",
+      "question": "What does an angry character mean by threatening to 'box your ears'?",
+      "options": [
+        "Put earmuffs over your head so you cannot hear",
+        "Pack your belongings into a cardboard box",
+        "Physically slap or hit you on the side of the head",
+        "Whisper a strict warning into your ear"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here 'box' means a punch or slap (as in the sport of boxing), so 'box your ears' means to physically slap or hit someone upside the head.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q10",
+      "question": "Promising to reach the airport on time 'by hook or by crook' means getting there:",
+      "options": [
+        "Only if public buses run strictly on schedule",
+        "By whatever means necessary, fair or unfair",
+        "By taking the scenic coastal road for fun",
+        "With help from a professional shepherd"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both 'hook' and 'crook' refer to curved grabbing tools (and 'crook' also suggests a thief), so 'by hook or by crook' means accomplishing something by any means necessary.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q11",
+      "question": "An otherwise brilliant business plan with zero funding has a 'chink in the armor.' What is a 'chink' here?",
+      "options": [
+        "An expensive metallic polish used on shields",
+        "A loud clanking noise when soldiers march",
+        "A secret backup fund hidden for emergencies",
+        "A narrow crack, slit, or weak spot leaving one vulnerable"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Chink' is an obscure word for a slit or fissure; in armor, even one tiny crack is a weak spot or flaw preventing full protection or success.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q12",
+      "question": "If a cereal bowl is 'chock full' of fruit, what does 'chock' indicate?",
+      "options": [
+        "As close or completely packed as possible",
+        "Cut into tiny chocolate-flavored pieces",
+        "Half-empty with room left on top",
+        "Frozen solid inside the refrigerator"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Chock' means 'as close or as completely as possible,' so 'chock full' means packed completely to capacity.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q13",
+      "question": "Hiring a 'cracker jack' defense attorney means hiring a lawyer who is:",
+      "options": [
+        "Very good and exceptionally skilled at the job",
+        "Just graduated and willing to work cheaply",
+        "Famous for telling jokes in the courtroom",
+        "Quick to quit whenever a case gets tough"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Crack' meant of superior ability (like a 'crack' shot) and 'Jack' meant a common man—making a 'cracker jack' someone truly superb at something.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q14",
+      "question": "When someone asks you to 'cut to the quick' instead of telling a long backstory, what does 'quick' originally mean?",
+      "options": [
+        "A fast-moving horse in a race",
+        "The last page of a printed book",
+        "The live, sensitive flesh beneath a fingernail",
+        "A short coffee break between meetings"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Quick' meant live flesh or skin (still used for the tender skin under a fingernail). Cutting past dead or unimportant outer layers to the 'quick' means getting straight to the vital point.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q15",
+      "question": "Which language gave Australian slang the word 'pai' (meaning 'good') behind 'easy as pie'?",
+      "options": [
+        "Latin",
+        "Maori",
+        "French",
+        "German"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emerging in Australia around 1920, 'pie at/on' something came from the Maori word 'pai' (good)—meaning if you are good at a task, it is 'easy as pie.'",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q16",
+      "question": "If a political analyst loudly predicts victory and then has to 'eat crow,' what happened?",
+      "options": [
+        "They celebrated with a traditional outdoor feast",
+        "They switched jobs to become a wildlife reporter",
+        "They blamed their rival for stealing their speech",
+        "They were proven wrong and forced to admit it humbly"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Eating crow' (historically linked to cheap animal innards, like British 'eating humble pie') means being proven wrong and swallowing your pride.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q17",
+      "question": "What does 'leather' refer to in the idiom 'hell bent for leather'?",
+      "options": [
+        "A horse's leather bridle, stirrups, and saddle worn hard at full speed",
+        "Expensive designer jackets sold in city malls",
+        "Old leather-bound dictionaries kept in libraries",
+        "Thick leather gloves used by factory welders"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Hell bent' means stubbornly determined, while 'hell for leather' meant riding a horse at top speed—which was rough on the leather saddle, bridle, and stirrups.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q18",
+      "question": "Why does 'hit the sack' mean going to bed to sleep?",
+      "options": [
+        "Punching a heavy bag helps tired athletes relax",
+        "Workers used to sleep inside empty potato sacks on farms",
+        "Early mattresses were literally cloth sacks stuffed with hay or padding",
+        "Alarm clocks were once kept inside small leather sacks"
+      ],
+      "correctIndex": 2,
+      "explanation": "Early mattresses were made from cloth sacks stuffed with hay, hair, or padding—so 'sack' was an everyday word for a bed, and 'hit the sack' means go to sleep.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q19",
+      "question": "In 'I got a paper cut that hurts like the dickens,' what was 'dickens' originally a polite substitute for?",
+      "options": [
+        "Author Charles Dickens",
+        "Doctor",
+        "Danger",
+        "Devil"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Victorian times, people used 'dickens' as a polite, superstitious euphemism for 'devil'—so 'hurts like the dickens' simply means 'hurts like the devil' (painful!).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q20",
+      "question": "When Lisa's boss catches her playing games at work and says 'The jig is up,' what does 'jig' mean here?",
+      "options": [
+        "A fast Irish folk dance",
+        "A trick or sneaky game",
+        "A wooden carpenter's clamp",
+        "A quarterly salary bonus"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Jig' is defined as a trick or game; therefore 'the jig is up' literally means the trick is over and the deception has been uncovered.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q21",
+      "question": "Which pair of meanings accurately matches the two old words in 'lo and behold'?",
+      "options": [
+        "Lo = call attention / express surprise; behold = gaze upon or observe",
+        "Low = quiet; behold = wait patiently",
+        "Lo = slowly; behold = hold tightly onto something",
+        "Lo = goodbye; behold = forgive someone"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Lo' is an old exclamation calling attention in surprise, and 'behold' means to gaze upon or observe—so 'lo and behold' introduces an unexpected, surprising reveal.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q22",
+      "question": "Calling a lottery winner a 'lucky stiff' playfully suggests they are:",
+      "options": [
+        "A formal, unfriendly person who never smiles",
+        "A careful investor who studied statistics for years",
+        "A sore loser complaining about small prizes",
+        "An ordinary average Joe who got surprisingly lucky"
+      ],
+      "correctIndex": 3,
+      "explanation": "In slang, a 'stiff' is an ordinary person or average Joe (even a flop), so calling someone a 'lucky stiff' means an ordinary person who got unusually lucky.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q23",
+      "question": "Two friends who suddenly divert their train trip from Rome to Amsterdam 'on a lark' did it:",
+      "options": [
+        "At sunrise when lark birds started singing",
+        "Because their original tickets were stolen",
+        "On a whim, just as a joke or for fun",
+        "Following strict instructions from a travel agent"
+      ],
+      "correctIndex": 2,
+      "explanation": "In British slang, a 'lark' is a gag or joke—so doing something 'on a lark' means doing it spontaneously on a whim or purely for fun.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q24",
+      "question": "Why is 'on the lam' often misspelled as 'on the lamb,' and what does 'lam' actually mean?",
+      "options": [
+        "Lam means a wool coat; it means staying warm outdoors",
+        "Lam means to leave or flee (especially from the law)",
+        "Lam means a shepherd's staff; it means guiding a team",
+        "Lam means a hidden cave; it means camping overnight"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because 'lam' is uncommon today, people confuse it with 'lamb,' yet 'lam' means to leave quickly or flee—especially running away from the law.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    },
+    {
+      "id": "english-idioms-05-q25",
+      "question": "In the idiom 'a pig in a poke,' what is a 'poke'?",
+      "options": [
+        "A sharp stick used to herd farm animals",
+        "A wooden fence around a medieval market",
+        "A loud squeal made by a frightened animal",
+        "A bag or pouch (the origin of the word 'pocket')"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 'poke' is a bag or pouch (giving us 'pocket' = small pouch). Crooked medieval sellers put a cat inside a bag instead of the promised pig—making a 'pig in a poke' something accepted foolishly without inspecting it first.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Obscure Definitions"
+    }
+  ],
+  "written": []
+}

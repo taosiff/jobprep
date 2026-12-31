@@ -44,6 +44,7 @@ export default defineConfig({
           if (id.includes('src/data/chapters/gk-george-bd')) return 'data-gk-george-bd';
           if (id.includes('src/data/chapters/gk-')) return 'data-gk-other';
           if (id.includes('src/data/chapters/english-ws')) return 'data-eng-wordsmart';
+          if (id.includes('src/data/chapters/english-idioms-') || id.includes('src/data/chapters/english-prep-')) return 'data-eng-visual';
           if (id.includes('src/data/chapters/english-')) return 'data-eng-other';
           if (id.includes('src/data/chapters/bangla-class9-')) return 'data-bangla-class9';
           if (id.includes('src/data/chapters/bangla-')) return 'data-bangla';

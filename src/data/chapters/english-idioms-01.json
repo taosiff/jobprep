@@ -1,0 +1,818 @@
+{
+  "id": "english-idioms-01",
+  "subject": "english",
+  "partId": "english-idioms",
+  "heroImageUrl": "visuals/idioms-aviation-sports.jpg",
+  "title": "Set 01: Aircraft & Aviation, Gambling, Hunting & Guns, Military & Nautical (pp. 1–10)",
+  "subtitle": "Visual Idioms & Phrases — 28 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
+  "createdAt": "2026-12-31",
+  "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 1–10)",
+  "summaryPoints": [
+    "Aircraft & Aviation (4 idioms): Balls to the wall, Flying by the seat of their pants, Pushing the envelope, and Wing and a prayer come straight from early planes and test pilots.",
+    "Gambling & Horse Racing (8 idioms): Dead ringer, Dicey situation, Pass the buck, Put my two cents in, Shoe in, Straight from the horse's mouth, The buck stops here, and When the chips are down come from cards, dice, and racetracks.",
+    "Hunting & Guns (10 idioms): Barking up the wrong tree, Brass monkey, Drop the hammer, Flash in the pan, Half cocked, In the pink, Lock and load, Loose cannon, Sitting duck, and Under the gun come from foxhunts, muskets, and ship cannons.",
+    "Military & Nautical (6 idioms): Bought the farm, Boot camp, Feather in your cap, Over the top, Above board, and From stem to stern come from trenches, soldier training, and sailing ships."
+  ],
+  "quickFormulasOrRules": [
+    "Notice the contrast pair: 'Pass the buck' = push blame onto someone else, while 'The buck stops here' = take full responsibility yourself.",
+    "Watch spelling vs origin: 'Shoe in' sounds like putting on a shoe, but it comes from 'shoo in' (urging a rigged racehorse forward to win easily).",
+    "Picture the real object first (throttle balls, musket pan, ship deck boards, foxhunt tree) — once you see the physical scene, the idiom meaning sticks forever."
+  ],
+  "flashcards": [
+    {
+      "id": "english-idioms-01-fc-01",
+      "front": "Balls to the wall",
+      "back": "Try with full power, speed, and effort (সর্বাত্মক চেষ্টা করা বা পুরোদমে কাজ করা).",
+      "mnemonic": "Fighter pilot pushing ball-shaped throttle knobs all the way into the front wall",
+      "tag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-fc-02",
+      "front": "Pushing the envelope",
+      "back": "Approaching or going beyond known performance limits (প্রত্যাশিত বা নির্ধারিত সীমা ছাড়িয়ে যাওয়া).",
+      "mnemonic": "Test pilot flying past the outer line of a plane's safety chart",
+      "tag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-fc-03",
+      "front": "Dead ringer",
+      "back": "Someone or something that looks almost identical to another (কারো হুবহু অনুরূপ হওয়া).",
+      "mnemonic": "Swapping a slow racehorse for an exact look-alike fast horse",
+      "tag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-fc-04",
+      "front": "Pass the buck vs. The buck stops here",
+      "back": "Pass the buck = shift blame/duty to another; The buck stops here = accept full responsibility yourself.",
+      "mnemonic": "Poker dealer marker ('buck') either passed along or kept on Truman's desk",
+      "tag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-fc-05",
+      "front": "Flash in the pan",
+      "back": "Shows big promise at first, then fails and ends quickly (সম্ভাবনা দ্রুত ব্যর্থতায় পরিণত হওয়া).",
+      "mnemonic": "Gunpowder flaring brightly in a musket pan without firing the bullet",
+      "tag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-fc-06",
+      "front": "Loose cannon",
+      "back": "An unpredictable, out-of-control person who can cause damage (অনিয়ন্ত্রিত ও বেপরোয়া ব্যক্তি).",
+      "mnemonic": "Heavy untied cannon rolling wildly across a ship deck in rough waves",
+      "tag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-fc-07",
+      "front": "Feather in your cap",
+      "back": "A proud achievement that wins praise or approval (গর্বের অর্জন বা প্রশংসা লাভ করা).",
+      "mnemonic": "Soldier tucking a bright reward feather into his helmet after bravery",
+      "tag": "Military"
+    },
+    {
+      "id": "english-idioms-01-fc-08",
+      "front": "Above board",
+      "back": "Honest, legal, and done openly without hiding anything (অকপট, সৎ ও প্রকাশ্য).",
+      "mnemonic": "Legal ship cargo stacked openly above the deck boards in daylight",
+      "tag": "Nautical"
+    }
+  ],
+  "visualCards": [
+    {
+      "id": "english-idioms-01-vc-01",
+      "term": "Balls to the wall",
+      "category": "Aircraft & Aviation",
+      "simpleMeaning": "Try with full power and full speed",
+      "banglaMeaning": "সর্বাত্মক চেষ্টা করা বা পুরোদমে কাজ করা",
+      "simpleExplanation": "When you push yourself 100% hard with nothing held back. In old fighter planes, the throttle knobs looked like little balls — pushing them all the way to the front cockpit wall meant maximum speed!",
+      "example": "If you study balls to the wall from now on, you just might pass your algebra class.",
+      "memoryPicture": "Picture a fighter pilot shoving two ball-shaped levers straight into the front wall — zoom, full blast!",
+      "visualSceneIcon": "✈️"
+    },
+    {
+      "id": "english-idioms-01-vc-02",
+      "term": "Flying by the seat of their pants",
+      "category": "Aircraft & Aviation",
+      "simpleMeaning": "Do something without a plan, figuring it out as you go",
+      "banglaMeaning": "পরিকল্পনাবিহীনভাবে অনুমানের ওপর কাজ করা",
+      "simpleExplanation": "Acting on gut feeling instead of a clear plan or data. Before airplanes had modern instruments, pilots felt how the plane tilted and turned right through the seat of their pants!",
+      "example": "Most stock investors are not making educated decisions; they are just flying by the seat of their pants.",
+      "memoryPicture": "Picture a pilot with no dashboard screens, steering a shaking plane just by feeling bumps through his chair!",
+      "visualSceneIcon": "🛫"
+    },
+    {
+      "id": "english-idioms-01-vc-03",
+      "term": "Pushing the envelope",
+      "category": "Aircraft & Aviation",
+      "simpleMeaning": "Approach or go beyond normal performance limits",
+      "banglaMeaning": "প্রত্যাশিত বা নির্ধারিত সীমা ছাড়িয়ে যাওয়া",
+      "simpleExplanation": "Trying to break records or do better than what is usually thought possible. US Air Force test pilots drew a graph of safe speeds and heights called a 'performance envelope' — flying past its edge was pushing the envelope.",
+      "example": "Your performance at work is not exactly pushing the envelope.",
+      "memoryPicture": "Picture a glowing jet bursting right through the outer boundary line of a pilot's safety chart!",
+      "visualSceneIcon": "🚀"
+    },
+    {
+      "id": "english-idioms-01-vc-04",
+      "term": "Wing and a prayer",
+      "category": "Aircraft & Aviation",
+      "simpleMeaning": "Hopeful of succeeding even when chances are very slim",
+      "banglaMeaning": "ক্ষীণ আশা নিয়ে চেষ্টা করা (সাফল্যের সম্ভাবনা কম থাকা সত্ত্বেও)",
+      "simpleExplanation": "Getting through a tough spot with almost no resources left, mostly relying on hope and luck. In World War I, an American pilot landed safely with a badly broken wing and joked that he flew back on 'a wing and a prayer.'",
+      "example": "She is driving on a wing and a prayer in that old jalopy.",
+      "memoryPicture": "Picture a tiny biplane wobbling home on one cracked wing while the pilot folds his hands and hopes!",
+      "visualSceneIcon": "🙏"
+    },
+    {
+      "id": "english-idioms-01-vc-05",
+      "term": "Dead ringer",
+      "category": "Gambling",
+      "simpleMeaning": "Someone or something that looks almost identical to another",
+      "banglaMeaning": "কারো হুবহু অনুরূপ বা অবিকল প্রতিরূপ হওয়া",
+      "simpleExplanation": "An exact look-alike. Cheating racehorse owners used to run a slow horse to get high betting odds, then secretly swap in a fast look-alike horse called a 'ringer' — and 'dead' means exact!",
+      "example": "She told me I was a dead ringer for Dilbert. Is that good?",
+      "memoryPicture": "Picture two racehorses standing side by side like identical twins while a sneaky trainer swaps their saddles!",
+      "visualSceneIcon": "🐎"
+    },
+    {
+      "id": "english-idioms-01-vc-06",
+      "term": "Dicey situation",
+      "category": "Gambling",
+      "simpleMeaning": "A risky, uncertain, or potentially dangerous situation",
+      "banglaMeaning": "ঝুঁকিপূর্ণ বা অনিশ্চিত বিপজ্জনক পরিস্থিতি",
+      "simpleExplanation": "A tricky spot where things could easily go wrong. Gambling games like craps depend on rolling dice, where one bad roll can make you lose everything — so anything risky became 'dicey.'",
+      "example": "The president put himself in a dicey situation by getting involved with a 21-year-old intern.",
+      "memoryPicture": "Picture giant red dice tumbling toward a cliff edge — one wrong roll and trouble begins!",
+      "visualSceneIcon": "🎲"
+    },
+    {
+      "id": "english-idioms-01-vc-07",
+      "term": "Pass the buck",
+      "category": "Gambling",
+      "simpleMeaning": "Shift your blame or responsibility onto someone else",
+      "banglaMeaning": "নিজের দোষ বা দায়িত্ব অন্যের ঘাড়ে চাপানো (উদোর পিণ্ডি বুধোর ঘাড়ে)",
+      "simpleExplanation": "Refusing to handle a problem and pushing it to the next person. In old poker games, a marker called a 'buck' showed whose turn it was to deal — passing the buck meant passing the job to the next player.",
+      "example": "In times of trouble, my old boss was quick to pass the buck. But when things went well, her mantra became 'the buck stops here.'",
+      "memoryPicture": "Picture a nervous worker sliding a hot 'buck' token across the table to his coworker's lap!",
+      "visualSceneIcon": "👉"
+    },
+    {
+      "id": "english-idioms-01-vc-08",
+      "term": "Put my two cents in",
+      "category": "Gambling",
+      "simpleMeaning": "Share my opinion or small piece of advice",
+      "banglaMeaning": "কোনো ব্যাপারে নিজের মতামত দেওয়া",
+      "simpleExplanation": "Joining a discussion to offer your thought, even if nobody asked. It comes from poker's 'put my two bits in,' where players dropped a small starter bet ('ante') on the table to buy their seat in that hand.",
+      "example": "If I can put my two cents in, maintenance on that Ferrari will kill you.",
+      "memoryPicture": "Picture someone tossing two shiny coins onto a discussion table just to earn a turn to speak!",
+      "visualSceneIcon": "🪙"
+    },
+    {
+      "id": "english-idioms-01-vc-09",
+      "term": "Shoe in",
+      "category": "Gambling",
+      "simpleMeaning": "A sure winner who is almost guaranteed to succeed",
+      "banglaMeaning": "নিশ্চিত বিজয়ী",
+      "simpleExplanation": "Someone certain to win a race, election, or job. Though spelled 'shoe in,' it actually comes from crooked horse racing ('shoo-in'), where jockeys held back all other horses and gently 'shooed' one chosen horse across the finish line.",
+      "example": "Some stocks that seem like a shoe in turn out to be more like worn-out sandals.",
+      "memoryPicture": "Picture rival jockeys waving a single lucky horse forward across the finish line all alone!",
+      "visualSceneIcon": "🏆"
+    },
+    {
+      "id": "english-idioms-01-vc-10",
+      "term": "Straight from the horse's mouth",
+      "category": "Gambling",
+      "simpleMeaning": "Information heard directly from the original or best source",
+      "banglaMeaning": "সরাসরি মূল উৎস থেকে পাওয়া তথ্য",
+      "simpleExplanation": "True news coming right from the person involved, not from gossip. Racetrack tipsters boasted they got winning secrets straight from the horses themselves so bettors would trust the tip!",
+      "example": "If you want the real story, you have to get it straight from the horse's mouth.",
+      "memoryPicture": "Picture a racehorse leaning over a fence and whispering a secret straight into a reporter's ear!",
+      "visualSceneIcon": "🐴"
+    },
+    {
+      "id": "english-idioms-01-vc-11",
+      "term": "The buck stops here",
+      "category": "Gambling",
+      "simpleMeaning": "Taking full responsibility instead of blaming others",
+      "banglaMeaning": "কোনো কাজের পূর্ণ দায়িত্ব নিজে নেওয়া",
+      "simpleExplanation": "Saying 'I am in charge and I will own the result.' US President Harry Truman (a poker fan) kept a sign with this phrase on his desk to show he would not pass the poker dealer's 'buck' marker to anyone else.",
+      "example": "When it comes to the origin of phrases, the buck stops here.",
+      "memoryPicture": "Picture a bold wooden sign slammed onto a leader's desk stopping a sliding poker chip cold!",
+      "visualSceneIcon": "🛑"
+    },
+    {
+      "id": "english-idioms-01-vc-12",
+      "term": "When the chips are down",
+      "category": "Gambling",
+      "simpleMeaning": "During tough, critical times when things look bleak",
+      "banglaMeaning": "দুঃসময় বা চরম সংকট মুহূর্তে",
+      "simpleExplanation": "When a situation gets really serious and you are close to losing. In gambling, poker chips stand for your money — when your stack dwindles down to almost nothing, it is crunch time!",
+      "example": "A bit of advice for you: when the chips are down, you need to fall back on a technique I like to call quitting.",
+      "memoryPicture": "Picture a worried player staring at his last two tiny poker chips left on the felt table!",
+      "visualSceneIcon": "📉"
+    },
+    {
+      "id": "english-idioms-01-vc-13",
+      "term": "Barking up the wrong tree",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Looking in the wrong place or following a false lead",
+      "banglaMeaning": "ভুল পথে চালিত হওয়া বা ভুল অনুমান করা",
+      "simpleExplanation": "Wasting effort chasing the wrong person or wrong idea. During a foxhunt, hunting dogs sometimes lose sight of the fox and keep barking noisily at an empty tree!",
+      "example": "If you think those gloves will convict OJ, you are barking up the wrong tree.",
+      "memoryPicture": "Picture two excited hounds barking loudly at an empty oak tree while the clever fox peeks from the bushes behind them!",
+      "visualSceneIcon": "🐕"
+    },
+    {
+      "id": "english-idioms-01-vc-14",
+      "term": "Cold enough to freeze the balls off a brass monkey",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Extremely, bitterly cold weather",
+      "banglaMeaning": "অত্যধিক বা হাড়কাঁপানো ঠান্ডা",
+      "simpleExplanation": "A humorous way to say it is freezing outside. On 1700s warships, cannonballs sat stacked on a brass triangle rack called a 'monkey' — in extreme cold, the brass shrank faster than the iron balls, popping them off onto the deck!",
+      "example": "I am not going outside. It is cold enough to freeze the balls off a brass monkey, and mine are considerably more sensitive.",
+      "memoryPicture": "Picture an icy ship deck where a shrinking brass rack pops heavy cannonballs rolling into the snow!",
+      "visualSceneIcon": "🥶"
+    },
+    {
+      "id": "english-idioms-01-vc-15",
+      "term": "Drop the hammer",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Kill someone, or hit with the harshest possible punishment",
+      "banglaMeaning": "কাউকে হত্যা করা বা চরম শাস্তি দেওয়া",
+      "simpleExplanation": "To take lethal or ultimate decisive action against someone. On a gun, pulling the trigger drops the metal 'hammer' onto the bullet cartridge to fire a deadly shot.",
+      "example": "During the Ted Kaczynski trial, the big question was not his guilt, but if the jury would drop the hammer and call for the death penalty.",
+      "memoryPicture": "Picture a heavy steel gun hammer snapping forward in slow motion onto a cartridge!",
+      "visualSceneIcon": "🔨"
+    },
+    {
+      "id": "english-idioms-01-vc-16",
+      "term": "Flash in the pan",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Something that looks promising at first, then fails and ends quickly",
+      "banglaMeaning": "সম্ভাবনা দ্রুত ব্যর্থতায় পরিণত হওয়া",
+      "simpleExplanation": "Big excitement or hype that fizzles out with no real result. Old flintlock muskets had a tiny 'pan' holding starter powder — sometimes the powder flared up in a bright flash without firing the main gun!",
+      "example": "His political career turned out to be a flash in the pan.",
+      "memoryPicture": "Picture an old musket sparking a bright poof of smoke in its side pan while nothing comes out of the barrel!",
+      "visualSceneIcon": "💥"
+    },
+    {
+      "id": "english-idioms-01-vc-17",
+      "term": "Half cocked",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Not fully ready; acting hastily without full preparation",
+      "banglaMeaning": "আধা প্রস্তুত বা অপরিণত প্রস্তুতি নিয়ে কাজ করা",
+      "simpleExplanation": "Jumping into something before you have your facts or plan ready. On 17th-century muskets, pulling the rooster-shaped hammer ('cock') halfway back locked it in a safe loading position where it could not properly fire.",
+      "example": "Before you go in half cocked demanding a raise, you better think through what you are going to say.",
+      "memoryPicture": "Picture someone rushing into a meeting holding a half-built speech and a musket stuck halfway back!",
+      "visualSceneIcon": "⚠️"
+    },
+    {
+      "id": "english-idioms-01-vc-18",
+      "term": "In the pink",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "In great health and completely ready to go",
+      "banglaMeaning": "সুস্থ-সবল ও যাওয়ার জন্য সম্পূর্ণ প্রস্তুত থাকা",
+      "simpleExplanation": "Feeling super fit, healthy, and energized. In traditional English fox hunting, riders wore bright scarlet coats called 'pinks' — if you had your 'pink' on, you were healthy and ready for the ride!",
+      "example": "I've been training for the marathon and I am feeling in the pink.",
+      "memoryPicture": "Picture a smiling runner glowing in a bright scarlet-pink jacket, stretching and ready to sprint!",
+      "visualSceneIcon": "🏃"
+    },
+    {
+      "id": "english-idioms-01-vc-19",
+      "term": "Lock and load",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Get completely ready for action",
+      "banglaMeaning": "কাজ বা অভিযানের জন্য পুরোপুরি প্রস্তুত হওয়া",
+      "simpleExplanation": "Finish all final checks so you can start right away. To ready an old rifle for firing, you had to 'lock' the firing hammer back safely and 'load' the ammunition into the gun.",
+      "example": "Lock and load, we need to go.",
+      "memoryPicture": "Picture a backpack clicking shut and boots lacing tight — click, snap, ready to move!",
+      "visualSceneIcon": "🎯"
+    },
+    {
+      "id": "english-idioms-01-vc-20",
+      "term": "Loose cannon",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "An out-of-control, unpredictable person who may cause damage",
+      "banglaMeaning": "অনিয়ন্ত্রিত ও বেপরোয়া ব্যক্তি যে ক্ষতি করতে পারে",
+      "simpleExplanation": "Someone whose wild words or actions hurt their own team. On old sailing warships, heavy iron cannons had to be tied with strong ropes — if one broke loose in a storm, it rolled wildly across the deck smashing everything!",
+      "example": "The typical engineer is too honest for his own good; they can be like a loose cannon around customers.",
+      "memoryPicture": "Picture a giant black cannon on wheels rolling wildly across a tilting ship deck while sailors dive out of the way!",
+      "visualSceneIcon": "💣"
+    },
+    {
+      "id": "english-idioms-01-vc-21",
+      "term": "Sitting duck",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "An easy target who is helpless and simple to trick or attack",
+      "banglaMeaning": "সহজে প্রতারণা বা আক্রমণ করা যায় এমন অসহায় ব্যক্তি",
+      "simpleExplanation": "Someone completely unprotected and easy to fool or defeat. For a hunter, a duck sitting still on the water or ground is way easier to hit than a duck flying fast through the air.",
+      "example": "Salesmen learn to size up a prospective customer. When they see a sitting duck, they know it instinctively.",
+      "memoryPicture": "Picture a calm yellow duck floating right in the center of a giant bullseye target on a pond!",
+      "visualSceneIcon": "🦆"
+    },
+    {
+      "id": "english-idioms-01-vc-22",
+      "term": "Under the gun",
+      "category": "Hunting & Guns",
+      "simpleMeaning": "Forced to perform quickly under heavy pressure or a tight deadline",
+      "banglaMeaning": "চরম চাপের মুখে বা সময়সীমার ভেতরে কাজ করা",
+      "simpleExplanation": "Working frantically because time is almost up and failure has big consequences. It paints the picture of working with a loaded gun pointed at you — finish fast or else!",
+      "example": "I am under the gun to complete this report; it is due first thing in the morning.",
+      "memoryPicture": "Picture a student typing at lightning speed while a giant ticking clock and spotlight press down overhead!",
+      "visualSceneIcon": "⏱️"
+    },
+    {
+      "id": "english-idioms-01-vc-23",
+      "term": "Bought the farm",
+      "category": "Military",
+      "simpleMeaning": "Died (especially suddenly or in an accident or battle)",
+      "banglaMeaning": "মারা যাওয়া",
+      "simpleExplanation": "A slang, indirect way to say someone died. In World War I, when an American soldier died in combat, his family got a government life-insurance payout big enough to pay off or buy a small family farm back home.",
+      "example": "Oscar's jumping experience came to an abrupt stop when he bought the farm on his first try.",
+      "memoryPicture": "Picture a soldier's family receiving an envelope marked 'Farm Paid Off' alongside a solemn memorial flag.",
+      "visualSceneIcon": "🌾"
+    },
+    {
+      "id": "english-idioms-01-vc-24",
+      "term": "Boot camp",
+      "category": "Military",
+      "simpleMeaning": "A tough, basic training program to teach beginners core skills",
+      "banglaMeaning": "নবীনদের জন্য কঠোর প্রাথমিক প্রশিক্ষণ শিবির (সৈনিকদের প্রশিক্ষণ)",
+      "simpleExplanation": "An intense starter camp where newcomers learn discipline and basics fast. During the Spanish-American War, Navy sailors wore leggings called 'boots,' so new recruits were nicknamed 'boots' and trained at 'boot camps.'",
+      "example": "At most restaurants, bussing tables acts as a sort of boot camp for would-be waiters.",
+      "memoryPicture": "Picture rows of shiny marching boots lined up at dawn outside a training tent with a whistle blowing!",
+      "visualSceneIcon": "🥾"
+    },
+    {
+      "id": "english-idioms-01-vc-25",
+      "term": "Feather in your cap",
+      "category": "Military",
+      "simpleMeaning": "A proud achievement that wins praise or approval",
+      "banglaMeaning": "অনুমোদন লাভ করা বা গর্বের অর্জন",
+      "simpleExplanation": "Something impressive you did that makes others respect you. Long ago, soldiers earned a real feather to stick into their helmet or cap after showing bravery in battle — just like winning a medal today!",
+      "example": "You put a feather in your cap when you bought lunch for the boss's secretary.",
+      "memoryPicture": "Picture a proud winner tucking a bright golden feather into his cap while everyone claps!",
+      "visualSceneIcon": "🪶"
+    },
+    {
+      "id": "english-idioms-01-vc-26",
+      "term": "Over the top",
+      "category": "Military",
+      "simpleMeaning": "Too much, overdone, or way beyond normal limits",
+      "banglaMeaning": "অতিরিক্ত বা মাত্রাতিরিক্ত বাড়াবাড়ি",
+      "simpleExplanation": "Exaggerated or extreme behavior. In World War I, climbing 'over the top' of a muddy trench wall to charge enemy fire took extreme, almost reckless bravery — so anything wildly excessive became 'over the top.'",
+      "example": "Wearing that red suit is one thing, but a red suit with a red cap puts you over the top.",
+      "memoryPicture": "Picture someone wearing a giant neon crown, sparkling cape, and sunglasses just to go grocery shopping!",
+      "visualSceneIcon": "🎭"
+    },
+    {
+      "id": "english-idioms-01-vc-27",
+      "term": "Above board",
+      "category": "Nautical",
+      "simpleMeaning": "Honest, legal, and done openly without hiding anything",
+      "banglaMeaning": "অকপট, সৎ ও প্রকাশ্য",
+      "simpleExplanation": "Fair and transparent dealings with zero secret tricks. Early trading ships hid illegal smuggled goods below the deck, while honest legal cargo stayed out in plain sight above the deck boards.",
+      "example": "All of my business dealings have been above board — at least all that you know about.",
+      "memoryPicture": "Picture clean wooden crates sitting openly in bright sunlight on top of a ship's deck boards!",
+      "visualSceneIcon": "⛵"
+    },
+    {
+      "id": "english-idioms-01-vc-28",
+      "term": "From stem to stern",
+      "category": "Nautical",
+      "simpleMeaning": "Thorough and complete, from the very front to the very back",
+      "banglaMeaning": "পুঙ্খানুপুঙ্খরূপে বা আদ্যোপান্ত সম্পূর্ণ",
+      "simpleExplanation": "Covering every single inch from start to finish. On a ship, the 'stem' is the upright beam at the very front bow and the 'stern' is the very back end — inspecting 'from stem to stern' means checking the entire ship!",
+      "example": "The captain inspected the vessel from stem to stern before setting sail.",
+      "memoryPicture": "Picture a glowing measuring arrow stretching from the sharp nose ('stem') of a ship all the way to its tail ('stern')!",
+      "visualSceneIcon": "🚢"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "english-idioms-01-q1",
+      "question": "If a student decides to study 'balls to the wall' for the final month, how are they studying?",
+      "options": [
+        "Studying casually whenever they feel bored",
+        "Giving 100% effort at full speed without holding back",
+        "Memorizing only the easiest chapters first",
+        "Avoiding difficult topics until the night before"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Balls to the wall' means pushing to the limit and going all out at full speed, named after pushing ball-topped fighter plane throttles all the way to the front cockpit wall.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-q2",
+      "question": "What does 'flying by the seat of their pants' mean?",
+      "options": [
+        "Following an exact written checklist step by step",
+        "Buying expensive airline tickets at the last minute",
+        "Doing something without planning and figuring it out as you go",
+        "Refusing to take any risks during an emergency"
+      ],
+      "correctIndex": 2,
+      "explanation": "Before modern instruments, pilots steered by feeling the plane's movements through their seats; thus the idiom means acting without a plan and improvising.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-q3",
+      "question": "Which phrase best describes an engineer who approaches or exceeds known performance boundaries?",
+      "options": [
+        "Pushing the envelope",
+        "Sitting duck",
+        "Half cocked",
+        "Above board"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Pushing the envelope' comes from US Air Force test pilots flying at or beyond an aircraft's mapped performance envelope (limits of speed, altitude, and stress).",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-q4",
+      "question": "Driving across the country in a broken-down car on 'a wing and a prayer' means:",
+      "options": [
+        "Traveling in complete luxury and comfort",
+        "Being confident of success with plenty of backup",
+        "Hoping to succeed even though the chances are very slim",
+        "Canceling a trip before it even begins"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coined after a WWI pilot landed safely with a badly damaged wing, 'wing and a prayer' means hopeful yet unlikely to succeed.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Aircraft & Aviation"
+    },
+    {
+      "id": "english-idioms-01-q5",
+      "question": "When someone tells you, 'You are a dead ringer for that famous actor,' they mean:",
+      "options": [
+        "You talk much louder than the actor",
+        "You look almost exactly like the actor",
+        "You are competing for the same job",
+        "You dislike the actor's movies"
+      ],
+      "correctIndex": 1,
+      "explanation": "In horse racing, a 'ringer' was an identical-looking fast horse secretly swapped in for a slow one, so 'dead ringer' means an exact look-alike.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q6",
+      "question": "What does a 'dicey situation' refer to?",
+      "options": [
+        "A boring routine with guaranteed results",
+        "A risky and potentially dangerous situation",
+        "A joyful celebration among old friends",
+        "A neatly organized financial budget"
+      ],
+      "correctIndex": 1,
+      "explanation": "Derived from risky betting games played with dice, a 'dicey situation' is uncertain, risky, and potentially dangerous.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q7",
+      "question": "A manager who always blames junior staff whenever a project fails is quick to:",
+      "options": [
+        "Lock and load",
+        "Pass the buck",
+        "Put two cents in",
+        "Feel in the pink"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Pass the buck' means passing responsibility or blame onto someone else, from passing the poker dealer's marker ('buck') to the next player.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q8",
+      "question": "What does 'put my two cents in' mean in a conversation?",
+      "options": [
+        "Pay off an old debt immediately",
+        "Refuse to speak until paid",
+        "State my own opinion or advice",
+        "Ask someone else to leave the room"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rooted in poker's small opening bet ('put my two bits in'), 'put my two cents in' means offering your opinion.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q9",
+      "question": "If a candidate is called a 'shoe in' for the scholarship, what does that mean?",
+      "options": [
+        "They will likely be disqualified for cheating",
+        "They are a sure winner",
+        "They joined the competition too late",
+        "They need much more training to qualify"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Shoe in' (originally 'shoo-in' from rigged horse races where one horse was urged to win) means a sure winner.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q10",
+      "question": "If you want the real story, get it 'straight from the horse's mouth.' What does this idiom mean?",
+      "options": [
+        "Get the information directly from the original source",
+        "Ask several neighbors to guess what happened",
+        "Read an unverified rumor on social media",
+        "Wait until everyone forgets the incident"
+      ],
+      "correctIndex": 0,
+      "explanation": "From racetrack tipsters claiming they heard tips from the horses themselves, this phrase means getting facts directly from the primary source.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q11",
+      "question": "President Harry Truman kept a sign reading 'The buck stops here' on his desk to show that he:",
+      "options": [
+        "Refused to spend money on new projects",
+        "Accepted full responsibility and would not pass blame",
+        "Wanted his advisors to handle every tough decision",
+        "Disliked playing card games in the White House"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stopping the poker 'buck' marker means refusing to pass dealing responsibility along — hence 'the buck stops here' means taking full responsibility.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q12",
+      "question": "True friends stand beside you 'when the chips are down.' What does 'when the chips are down' mean?",
+      "options": [
+        "When dinner is finally served on the table",
+        "During tough, critical times when things look bleak",
+        "Right after winning a huge prize",
+        "When everyone agrees on an easy plan"
+      ],
+      "correctIndex": 1,
+      "explanation": "In gambling, having very few chips left means you are losing badly; thus 'when the chips are down' refers to tough times and crises.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Gambling"
+    },
+    {
+      "id": "english-idioms-01-q13",
+      "question": "If a detective is 'barking up the wrong tree,' what is happening?",
+      "options": [
+        "They are about to catch the real culprit easily",
+        "They are following a wrong lead or false assumption",
+        "They are taking a well-earned break outdoors",
+        "They are questioning an honest witness politely"
+      ],
+      "correctIndex": 1,
+      "explanation": "Like foxhounds barking up an empty tree where no fox is hiding, 'barking up the wrong tree' means pursuing an incorrect lead or dead-end path.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q14",
+      "question": "The phrase 'cold enough to freeze the balls off a brass monkey' means:",
+      "options": [
+        "A mild, pleasant spring breeze",
+        "Extremely cold weather",
+        "A broken heating machine",
+        "An angry zoo animal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Named after 1700s warship brass cannonball racks ('monkeys') that shrank in freezing cold and spilled the cannonballs, the idiom means very cold.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q15",
+      "question": "In the example 'the jury would drop the hammer and call for the death penalty,' what does 'drop the hammer' signify?",
+      "options": [
+        "To build a new courtroom bench",
+        "To kill someone or impose a fatal strike",
+        "To forgive a criminal completely",
+        "To delay a trial for another year"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pulling a gun's trigger drops the hammer onto the cartridge to fire, so 'drop the hammer' means to kill someone or deliver a fatal blow/penalty.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q16",
+      "question": "A startup that raises huge excitement in week one and shuts down in week three is best described as a:",
+      "options": [
+        "Dead ringer",
+        "Flash in the pan",
+        "Boot camp",
+        "Feather in your cap"
+      ],
+      "correctIndex": 1,
+      "explanation": "Like gunpowder flaring up in a musket pan without firing the bullet, a 'flash in the pan' shows great promise then disappoints by ending too quickly.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q17",
+      "question": "Why shouldn't you go into a salary negotiation 'half cocked'?",
+      "options": [
+        "Because it means arriving overly formal in a suit",
+        "Because it means being less than fully prepared",
+        "Because it means asking for double the salary",
+        "Because it means bringing too many witnesses"
+      ],
+      "correctIndex": 1,
+      "explanation": "At 'half cock,' a 17th-century flintlock musket was locked halfway back and couldn't fire; hence 'half cocked' means unprepared or acting prematurely.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q18",
+      "question": "After months of marathon training, Nadia says she is feeling 'in the pink.' She means she is:",
+      "options": [
+        "Sunburned from running outside",
+        "In good health and ready to go",
+        "Embarrassed about her slow timing",
+        "Exhausted and ready to quit"
+      ],
+      "correctIndex": 1,
+      "explanation": "From English fox hunters wearing bright scarlet coats called 'pinks' when ready to ride, 'in the pink' means in good health and ready to go.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q19",
+      "question": "When a team leader shouts, 'Lock and load, we need to go!', what are they telling the team to do?",
+      "options": [
+        "Get completely ready right away",
+        "Lock the doors and stay inside",
+        "Unpack all heavy bags slowly",
+        "Cancel the trip until tomorrow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Referring to locking a gun mechanism and loading ammunition, 'lock and load' simply means get ready for action.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q20",
+      "question": "Why is an unpredictable employee who insults clients called a 'loose cannon'?",
+      "options": [
+        "Because they always follow strict company rules",
+        "Because they are out of control and likely to cause damage",
+        "Because they speak too softly during presentations",
+        "Because they fix broken equipment quickly"
+      ],
+      "correctIndex": 1,
+      "explanation": "An untied cannon on a rolling warship deck could smash sailors and gear unpredictably; thus a 'loose cannon' is an uncontrolled person who may cause harm.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q21",
+      "question": "Dishonest salespeople look for a 'sitting duck' — someone who is:",
+      "options": [
+        "Suspicious and checks every price online",
+        "Vulnerable and easy prey to trick",
+        "Always late for appointments",
+        "Too wealthy to care about money"
+      ],
+      "correctIndex": 1,
+      "explanation": "A duck sitting still on the water or ground is far easier to shoot than a flying duck, so 'sitting duck' means vulnerable, easy prey.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q22",
+      "question": "I am 'under the gun' to finish this audit report before 9 a.m. What does 'under the gun' mean?",
+      "options": [
+        "Working relaxed with no deadline at all",
+        "Having to perform under heavy pressure and a tight deadline",
+        "Delegating the entire report to an intern",
+        "Taking a peaceful walk outside the office"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Under the gun' pictures working under threat of a pointed gun, meaning you must perform quickly under a tight deadline.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Hunting & Guns"
+    },
+    {
+      "id": "english-idioms-01-q23",
+      "question": "What does the military idiom 'bought the farm' mean?",
+      "options": [
+        "Retired happily to grow vegetables",
+        "Died",
+        "Won a huge agricultural loan",
+        "Got promoted to general"
+      ],
+      "correctIndex": 1,
+      "explanation": "In WWI, a fallen US soldier's death-benefit payout was often enough for his family to buy or pay off a farm; hence 'bought the farm' means to die.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Military"
+    },
+    {
+      "id": "english-idioms-01-q24",
+      "question": "Which phrase describes a tough starter training program designed to give beginners basic knowledge?",
+      "options": [
+        "Flash in the pan",
+        "Boot camp",
+        "Dead ringer",
+        "Wing and a prayer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Named after Navy/Marine recruits ('boots,' from their leggings) in the Spanish-American War, 'boot camp' is a strict basic training program for beginners.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Military"
+    },
+    {
+      "id": "english-idioms-01-q25",
+      "question": "Winning the national debate trophy was a real 'feather in your cap.' What does that mean?",
+      "options": [
+        "An achievement that gains approval and pride",
+        "A silly fashion mistake on stage",
+        "A heavy burden that slows you down",
+        "A minor problem nobody noticed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Historically, warriors earned a feather for their helmet or cap as a sign of bravery and status, so 'feather in your cap' means gaining approval or honor.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Military"
+    },
+    {
+      "id": "english-idioms-01-q26",
+      "question": "Adding flashing neon lights and fireworks to a simple school presentation is 'over the top' — meaning:",
+      "options": [
+        "Understated and very quiet",
+        "Too much, overdone, and excessive",
+        "Carefully balanced and modest",
+        "Strictly required by the syllabus"
+      ],
+      "correctIndex": 1,
+      "explanation": "From WWI soldiers charging 'over the top' of protective trenches (seen as extreme bravery/excess), 'over the top' means overdone or excessive.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Military"
+    },
+    {
+      "id": "english-idioms-01-q27",
+      "question": "When a company says all its financial dealings are 'above board,' it means they are:",
+      "options": [
+        "Hidden in secret offshore accounts",
+        "Legal, honest, and done out in the open",
+        "Delayed until next quarter",
+        "Handled only by ship captains"
+      ],
+      "correctIndex": 1,
+      "explanation": "Early trading ships hid smuggled goods below deck while keeping legal cargo in plain view above the deck boards, so 'above board' means legal and open.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    },
+    {
+      "id": "english-idioms-01-q28",
+      "question": "Inspecting an entire aircraft or report 'from stem to stern' means examining it:",
+      "options": [
+        "Only around the edges",
+        "Very quickly without checking details",
+        "Thoroughly and completely from end to end",
+        "Only after a problem occurs"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a ship, the 'stem' is the front bow post and the 'stern' is the rear end; therefore 'from stem to stern' means thorough and complete.",
+      "examTaker": "IBA",
+      "difficulty": "Standard",
+      "yearTag": "Nautical"
+    }
+  ],
+  "written": []
+}

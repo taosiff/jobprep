@@ -11,11 +11,15 @@ import {
 import { SUBJECT_META } from '../data/jobBlueprints';
 import { StudyChapter } from '../types';
 import { BanglaLessonReader } from './BanglaLessonReader';
+import { VisualPhraseDeck } from './VisualPhraseDeck';
 
 interface ChapterReaderViewProps {
   chapter: StudyChapter;
   masteredFlashcardIds: string[];
+  finishedVisualCardIds: string[];
   onToggleFlashcardMastered: (cardId: string) => void;
+  onToggleVisualCardFinished: (cardId: string) => void;
+  onSetVisualCardsFinished: (cardIds: string[], finished: boolean) => void;
   onStartMcq: (chapter: StudyChapter) => void;
   onStartWritten: (chapter: StudyChapter) => void;
   onMarkStudiedToday: (chapterId: string) => void;
@@ -25,7 +29,10 @@ interface ChapterReaderViewProps {
 export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
   chapter,
   masteredFlashcardIds,
+  finishedVisualCardIds,
   onToggleFlashcardMastered,
+  onToggleVisualCardFinished,
+  onSetVisualCardsFinished,
   onStartMcq,
   onStartWritten,
   onMarkStudiedToday,
@@ -49,6 +56,20 @@ export const ChapterReaderView: React.FC<ChapterReaderViewProps> = ({
         chapter={chapter}
         masteredFlashcardIds={masteredFlashcardIds}
         onToggleFlashcardMastered={onToggleFlashcardMastered}
+        onStartMcq={onStartMcq}
+        onMarkStudiedToday={onMarkStudiedToday}
+        onBack={onBack}
+      />
+    );
+  }
+
+  if (chapter.visualCards && chapter.visualCards.length > 0) {
+    return (
+      <VisualPhraseDeck
+        chapter={chapter}
+        finishedVisualCardIds={finishedVisualCardIds}
+        onToggleCardFinished={onToggleVisualCardFinished}
+        onSetCardsFinished={onSetVisualCardsFinished}
         onStartMcq={onStartMcq}
         onMarkStudiedToday={onMarkStudiedToday}
         onBack={onBack}
