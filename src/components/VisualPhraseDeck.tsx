@@ -18,6 +18,7 @@ import {
   SquareStack,
 } from 'lucide-react';
 import { StudyChapter, VisualStudyCard } from '../types';
+import { VisualCardArtwork } from './VisualCardArtwork';
 
 interface VisualPhraseDeckProps {
   chapter: StudyChapter;
@@ -474,19 +475,7 @@ export const VisualPhraseDeck: React.FC<VisualPhraseDeckProps> = ({
                 }`}
               >
                 <div className="flex items-start justify-between gap-3">
-                  <div className="space-y-1.5">
-                    <div className="flex flex-wrap items-center gap-2">
-                      {activeCard.visualSceneIcon && (
-                        <span className="text-2xl leading-none" role="img" aria-label="scene">
-                          {activeCard.visualSceneIcon}
-                        </span>
-                      )}
-                      {activeCard.category && (
-                        <span className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${accentPillClass}`}>
-                          {activeCard.category}
-                        </span>
-                      )}
-                    </div>
+                  <div className="space-y-1.5 min-w-0 flex-1">
                     <h2 className="text-2xl font-bold text-slate-900 leading-snug">
                       {renderHighlightedTerm(activeCard)}
                     </h2>
@@ -505,6 +494,9 @@ export const VisualPhraseDeck: React.FC<VisualPhraseDeckProps> = ({
                     {isDone ? 'Finished' : 'Mark Done'}
                   </button>
                 </div>
+
+                {/* Dedicated visual SVG illustration on every Focus card */}
+                <VisualCardArtwork card={activeCard} isIdiom={isIdiomDeck} />
 
                 {isHidden ? (
                   <button
@@ -624,6 +616,9 @@ export const VisualPhraseDeck: React.FC<VisualPhraseDeckProps> = ({
                 }`}
               >
                 <div className="space-y-3">
+                  {/* Dedicated visual SVG illustration on every Grid card */}
+                  <VisualCardArtwork card={card} isIdiom={isIdiomDeck} compact />
+
                   {/* Card Header */}
                   <div className="flex items-start justify-between gap-2.5">
                     <div className="min-w-0 space-y-1">
@@ -631,11 +626,6 @@ export const VisualPhraseDeck: React.FC<VisualPhraseDeckProps> = ({
                         <span className="font-mono text-[11px] font-semibold text-slate-400">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
-                        {card.visualSceneIcon && (
-                          <span className="text-lg leading-none" role="img" aria-label="icon">
-                            {card.visualSceneIcon}
-                          </span>
-                        )}
                         {card.category && (
                           <span className={`rounded-full border px-2 py-0.5 text-[10px] font-medium ${accentPillClass}`}>
                             {card.category}

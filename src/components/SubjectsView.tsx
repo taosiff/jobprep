@@ -835,6 +835,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               const groups = Array.from(
                 new Set(part.chapters.map((c) => c.group).filter(Boolean) as string[])
               );
+              const partHero = partChapters.find((c) => c.heroImageUrl)?.heroImageUrl;
 
               return (
                 <div
@@ -856,8 +857,19 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       setSearchQuery('');
                     }
                   }}
-                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-xs transition hover:border-teal-400 hover:shadow-md cursor-pointer"
+                  className="group overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200 bg-white text-left shadow-xs transition hover:border-teal-400 hover:shadow-md cursor-pointer"
                 >
+                  {partHero && (
+                    <div className="relative h-28 w-full overflow-hidden bg-slate-100 border-b border-slate-100">
+                      <img
+                        src={`${import.meta.env.BASE_URL}${partHero.replace(/^\/+/, '')}`}
+                        alt={part.label}
+                        className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
+                  <div className="p-5 flex-1 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-lg bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-800">
@@ -946,6 +958,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       </div>
                     )}
                   </div>
+                  </div>
                 </div>
               );
             })}
@@ -999,6 +1012,27 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
           <span className="text-slate-900 font-semibold">{activePart.label}</span>
         </div>
+
+        {(() => {
+          const activeHero = partBuiltChapters.find((c) => c.heroImageUrl)?.heroImageUrl;
+          if (!activeHero) return null;
+          return (
+            <div className="relative h-36 w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 sm:h-44 shadow-2xs">
+              <img
+                src={`${import.meta.env.BASE_URL}${activeHero.replace(/^\/+/, '')}`}
+                alt={activePart.label}
+                className="h-full w-full object-cover"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-slate-900/10 to-transparent" />
+              <div className="absolute bottom-3 left-4 right-4 flex flex-wrap items-end justify-between gap-2 text-white">
+                <p className="text-xs font-semibold drop-shadow-sm">
+                  Visual Study Deck — click any set&rsquo;s green <span className="underline">Visual Study</span> button to see illustrated cards &amp; daily checkpoints
+                </p>
+              </div>
+            </div>
+          );
+        })()}
 
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -1378,6 +1412,22 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   return (
                     <div key={chapter.id} className={`px-5 py-4 transition ${cStyle.rowClass}`}>
                       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                        <div className="min-w-0 flex items-start gap-3">
+                          {chapter.heroImageUrl && (
+                            <button
+                              type="button"
+                              onClick={() => onOpenChapterReader(chapter)}
+                              className="hidden sm:block h-11 w-16 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100 cursor-pointer hover:ring-2 hover:ring-emerald-400 transition"
+                              title="Open visual cards"
+                            >
+                              <img
+                                src={`${import.meta.env.BASE_URL}${chapter.heroImageUrl.replace(/^\/+/, '')}`}
+                                alt={slot.title}
+                                className="h-full w-full object-cover"
+                                loading="lazy"
+                              />
+                            </button>
+                          )}
                         <div className="min-w-0 space-y-1">
                           <div className="flex flex-wrap items-center gap-2.5">
                             <span className="text-xs font-mono text-slate-400 w-5">
@@ -1468,6 +1518,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                               )
                             )}
                           </div>
+                        </div>
                         </div>
 
                         <div className="pl-7 lg:pl-0 flex flex-wrap items-center gap-2 shrink-0">
