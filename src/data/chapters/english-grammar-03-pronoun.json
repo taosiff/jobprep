@@ -1,0 +1,503 @@
+{
+  "id": "english-grammar-03-pronoun",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "03. Pronoun, Relative Pronoun & Antecedent",
+  "subtitle": "Combined 26 MCQs — Phenom's IBA (11) • BCS (10) • Petrobangla (3) • BUET (2)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 11 |\n| Prev BCS English (10th–45th) | 10 |\n| Petrobangla Prev (Eminent) | 3 |\n| BUET Based Non-Dept Prev | 2 |\n| **Total** | **26** |\n\n---\n\n## Quick Exam Cheat-Sheet: Pronoun & Relative Pronoun\n\n| Area | Rule | Example / Trap |\n|---|---|---|\n| **Pronoun Order** | Good/normal action: **2-3-1** (`You, he, and I`) • Fault/confession/guilt: **1-2-3** (`I, you, and he`) | `You, he, and I are friends.` vs `I, you, and he are to blame.` |\n| **After `be` / `than` / `as`** | Formal grammar uses **subject pronoun** after `It is/was`, `than`, `as` | `It is I who called.` • `He is taller than I (am).` |\n| **After Prepositions & `let` / `between`** | Always use **object pronoun** (`me, him, her, us, them`) | `between you and me` • `Let him and me go.` |\n| **`who` vs `whom`** | Substitute `he/him`: `he` fits → **`who`**, `him` fits → **`whom`** | `The man who called...` • `The man whom I met...` |\n| **`its` vs `it's` • `whose` vs `who's`** | Possessive pronouns NEVER take apostrophes! | `The dog wagged its tail.` • `It's (= It is) raining.` |\n| **Reflexive Pronouns** | Required after `avail, exert, pride, enjoy (no obj), absent, adapt, introduce` | `He availed himself of the opportunity.` *(never omit `himself`)* |\n| **One's / Each / Either** | `One` takes **`one's`** (NOT `his/her`); `each/every/either/neither` take singular `his/her` | `One should do one's duty.` |",
+  "summaryPoints": [
+    "Use 2-3-1 pronoun order for positive/neutral actions and 1-2-3 for admitting faults or guilt.",
+    "Always use object case after prepositions, 'between', and 'let' (between you and me, NOT I).",
+    "Test who/whom by replacing with he/she (who) vs him/her (whom).",
+    "'One' as subject always pairs with 'one's' (One must do one's duty)."
+  ],
+  "quickFormulasOrRules": [
+    "2-3-1 = normal/good • 1-2-3 = bad/guilt/plural.",
+    "between / let / prep + object case (me, him, her, us, them).",
+    "he/she → who • him/her → whom • his/her → whose.",
+    "avail / absent / pride / enjoy (without obj) + reflexive pronoun."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-pronoun-fc-01",
+      "front": "Correct pronoun order for 'good news' vs 'taking blame'?",
+      "back": "Good/normal = 2-3-1 (You, he, and I). Blame/confession/plural = 1-2-3 (I, you, and he).",
+      "mnemonic": "Be polite (2-3-1), take blame first (1-2-3)!",
+      "tag": "Order"
+    },
+    {
+      "id": "eng-tw-pronoun-fc-02",
+      "front": "Is it 'between you and I' or 'between you and me'?",
+      "back": "'between you and me' — prepositions always govern object case.",
+      "mnemonic": "Prep + Object!",
+      "tag": "Case"
+    },
+    {
+      "id": "eng-tw-pronoun-fc-03",
+      "front": "Fast trick to choose 'who' vs 'whom'?",
+      "back": "Replace with he/him: if 'he' works → WHO; if 'him' works → WHOM.",
+      "mnemonic": "hiM = whoM!",
+      "tag": "Relative"
+    },
+    {
+      "id": "eng-tw-pronoun-fc-04",
+      "front": "Possessive of indefinite pronoun 'one'?",
+      "back": "'one's' (e.g., One should keep one's promise), NOT 'his/her'.",
+      "mnemonic": "One → one's!",
+      "tag": "Agreement"
+    },
+    {
+      "id": "eng-tw-pronoun-fc-05",
+      "front": "Difference between 'its' and 'it's'?",
+      "back": "'its' = possessive (no apostrophe). 'it's' = contraction of 'it is' or 'it has'.",
+      "mnemonic": "Pronoun possessive = NO apostrophe!",
+      "tag": "Trap"
+    },
+    {
+      "id": "eng-tw-pronoun-fc-06",
+      "front": "Which verbs require a reflexive pronoun when no object follows?",
+      "back": "avail, pride, absent, exert, enjoy, resign (e.g., availed himself of the chance).",
+      "mnemonic": "avail oneself of!",
+      "tag": "Reflexive"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-pronoun-001",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "This is the man _____ bag was stolen.",
+      "options": [
+        "who",
+        "which",
+        "who's",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Possessive relative pronoun `whose` is required before the noun `bag`.",
+      "examTaker": "IBA",
+      "sourceTag": "Pronoun",
+      "yearTag": "Phenom's IBA Ch 3 (p. 8)"
+    },
+    {
+      "id": "eng-tw-pronoun-002",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "My brother and me are secretly planning a surprise.",
+        "My brother and I are secretly planning a surprise.",
+        "Me and my brother are secretly planning a surprise.",
+        "My brother and myself are secretly planning a surprise."
+      ],
+      "correctIndex": 1,
+      "explanation": "In compound subjects, use subjective case `I` placed after the other noun: `My brother and I`.",
+      "examTaker": "IBA",
+      "sourceTag": "Pronoun",
+      "yearTag": "Phenom's IBA Ch 3 (p. 8–9)"
+    },
+    {
+      "id": "eng-tw-pronoun-003",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "ACC is the organization _____.",
+      "options": [
+        "in which I am mainly interested",
+        "which I am mainly interested at",
+        "which I am interest",
+        "who I am mainly interested in"
+      ],
+      "correctIndex": 0,
+      "explanation": "`Interested in` + formal relative clause → `in which I am mainly interested`.",
+      "examTaker": "IBA",
+      "sourceTag": "Pronoun",
+      "yearTag": "Phenom's IBA Ch 3 (p. 8)"
+    },
+    {
+      "id": "eng-tw-pronoun-004",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "It was _____ who answered the door.",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "herself"
+      ],
+      "correctIndex": 1,
+      "explanation": "After the linking verb `be` (`It was...`), formal IBA grammar requires subjective pronoun `she`.",
+      "examTaker": "IBA",
+      "sourceTag": "Pronoun",
+      "yearTag": "Phenom's IBA Ch 3 (p. 8)"
+    },
+    {
+      "id": "eng-tw-pronoun-005",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Fossil discoveries suggest that an extinct river turtle survived the _____.",
+      "options": [
+        "meteorite, which killed off dinosaurs 65 million years ago",
+        "meteorite that killed off dinosaurs 65 million years ago",
+        "meteorite who killed off dinosaurs 65 million years ago",
+        "meteorite whom killed off dinosaurs 65 million years ago"
+      ],
+      "correctIndex": 1,
+      "explanation": "A restrictive clause defining a specific meteorite takes `that` without a comma.",
+      "examTaker": "IBA",
+      "sourceTag": "Pronoun",
+      "yearTag": "Phenom's IBA Ch 3 (p. 8)"
+    },
+    {
+      "id": "eng-tw-pronoun-006",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Anyone interested in the use of computers can learn much if you have *ccess to a personal computer.",
+      "options": [
+        "you have access",
+        "he or she has access",
+        "access cu be available@ they have access",
+        "one of them have access."
+      ],
+      "correctIndex": 1,
+      "explanation": "Anyone singular he she he or she 3rd person singular number has I sentence he or She has access",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.38"
+    },
+    {
+      "id": "eng-tw-pronoun-007",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Books that make you think are sure to stay with long after. IBirtan )",
+      "options": [
+        "them",
+        "you",
+        "as",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "context with you missing",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Accounbnt 2019"
+    },
+    {
+      "id": "eng-tw-pronoun-008",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Most people travel by air now-a-days because is cheaper and quicker.",
+      "options": [
+        "when",
+        "during",
+        "it",
+        "by"
+      ],
+      "correctIndex": 2,
+      "explanation": "clause because 2nd clause subject It I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.48"
+    },
+    {
+      "id": "eng-tw-pronoun-009",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "Rina asked me to accompany to the concert.",
+      "options": [
+        "for kindly",
+        "her",
+        "was",
+        "No word is missing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Accompany- Pronoun objective form (me, him, her)",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.57"
+    },
+    {
+      "id": "eng-tw-pronoun-010",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "The chief guest of the seminar spoke to the audience concerning career. [Jarrwna Bank Ltd. (PO-2014}1",
+      "options": [
+        "with",
+        "their",
+        "about",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "career \"their career\" I",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Phenom's IBA Q.108"
+    },
+    {
+      "id": "eng-tw-pronoun-011",
+      "topic": "Phenom's IBA • Pronoun",
+      "difficulty": "Standard",
+      "question": "The doctor advised to take the medicine twice a day.",
+      "options": [
+        "daily",
+        "me",
+        "what",
+        "[Jamurg Balk Ltd. (PO-20141"
+      ],
+      "correctIndex": 1,
+      "explanation": "doctor Garr, advised me advised me.... I",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Phenom's IBA Q.109"
+    },
+    {
+      "id": "eng-tw-pronoun-012",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "She insisted on ___ leaving the house.",
+      "options": [
+        "he",
+        "him",
+        "himself",
+        "his"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use a possessive adjective (his) before a gerund (leaving).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q1"
+    },
+    {
+      "id": "eng-tw-pronoun-013",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "Each of the sons followed ___ father's trade.",
+      "options": [
+        "their",
+        "her",
+        "his",
+        "whose"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Each' is singular and 'sons' is masculine, so the singular pronoun 'his' is required.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q83"
+    },
+    {
+      "id": "eng-tw-pronoun-014",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "I have read the book ___ you lent me.",
+      "options": [
+        "that",
+        "whom",
+        "whose",
+        "what"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relative pronoun for things ('the book') -> 'that' or 'which'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q148"
+    },
+    {
+      "id": "eng-tw-pronoun-015",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "Tell me ___ that.",
+      "options": [
+        "whom told you",
+        "that told you",
+        "who told you",
+        "told you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subject of the embedded noun clause ('who told you') requires nominative 'who'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q149"
+    },
+    {
+      "id": "eng-tw-pronoun-016",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "One should be careful about ___ duty.",
+      "options": [
+        "his",
+        "her",
+        "one's",
+        "the"
+      ],
+      "correctIndex": 2,
+      "explanation": "The possessive form of the indefinite pronoun 'one' is always 'one's'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q161"
+    },
+    {
+      "id": "eng-tw-pronoun-017",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "The children studied in a classroom ___ windows were never opened.",
+      "options": [
+        "that",
+        "which",
+        "where",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Possessive relative pronoun for things/people -> 'whose windows'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q167"
+    },
+    {
+      "id": "eng-tw-pronoun-018",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "My uncle has three sons, ___ work in the same office. Which of the following is the best form of pronoun in the above sentence?",
+      "options": [
+        "all of them",
+        "who all",
+        "they all",
+        "all of whom"
+      ],
+      "correctIndex": 3,
+      "explanation": "After a comma joining two clauses, a relative pronoun is needed: 'all of whom' (not 'all of them', which causes a comma splice).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q192"
+    },
+    {
+      "id": "eng-tw-pronoun-019",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "Who, which, what are:",
+      "options": [
+        "Demonstrative pronoun",
+        "Relative pronoun",
+        "Reflexive pronoun",
+        "Indefinite pronoun"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Who', 'which', and 'what' function as relative (and interrogative) pronouns.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q208"
+    },
+    {
+      "id": "eng-tw-pronoun-020",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Let he and you be witnesses.",
+        "Let you and him be witnesses.",
+        "Let you and he be witnesses.",
+        "Let you and he be witness."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Let' takes objective pronouns ('you and him') and plural complement ('witnesses').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q210"
+    },
+    {
+      "id": "eng-tw-pronoun-021",
+      "topic": "BCS Prev • Pronoun",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The man that said that was a fool",
+        "The man who said that was a fool.",
+        "The man that said that was a fool.",
+        "The man which said that was a fool."
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'who' for people ('The man who said that was a fool.').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q219"
+    },
+    {
+      "id": "eng-tw-pronoun-022",
+      "topic": "Petrobangla • Pronoun",
+      "difficulty": "Standard",
+      "question": "Rashed, two of ____ brothers attend primary school, wishes to be a school teacher after his graduation.",
+      "options": [
+        "them",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো ব্যক্তি সম্বন্ধে আরও তথ্য দেয়ার জন্য possessive relative pronoun হিসেবে 'whose' ব্যবহৃত হয়, যার পর noun (brothers) বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q11"
+    },
+    {
+      "id": "eng-tw-pronoun-023",
+      "topic": "Petrobangla • Pronoun",
+      "difficulty": "Standard",
+      "question": "My friend and me study together during holidays. (Improve the underlined 'me')",
+      "options": [
+        "I",
+        "I myself",
+        "myself",
+        "No improvement"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত বাক্যে study-এর পূর্বে subject অবস্থানে 'and'-এর পরে 'me' (object form)-এর পরিবর্তে 'I' (subjective form) বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q20"
+    },
+    {
+      "id": "eng-tw-pronoun-024",
+      "topic": "Petrobangla • Pronoun",
+      "difficulty": "Standard",
+      "question": "One should be careful about ____ duty.",
+      "options": [
+        "his",
+        "the duty",
+        "one's",
+        "other's"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যের subject 'One' হলে তার possessive case হিসেবে 'one's' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q22"
+    },
+    {
+      "id": "eng-tw-pronoun-025",
+      "topic": "BUET Non-Dept • Pronoun",
+      "difficulty": "Standard",
+      "question": "The child cried for ....... mother.",
+      "options": [
+        "his",
+        "her",
+        "its",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "When the gender of a young child or baby is unspecified, 'its' is traditionally used.",
+      "examTaker": "BUET",
+      "sourceTag": "DESCO AE (20-05-2023) • Q22"
+    },
+    {
+      "id": "eng-tw-pronoun-026",
+      "topic": "BUET Non-Dept • Pronoun",
+      "difficulty": "Standard",
+      "question": "Would like _____ to drink?",
+      "options": [
+        "something",
+        "anything",
+        "some",
+        "many"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভদ্রভাবে কিছু অফার বা প্রস্তাব করার ক্ষেত্রে প্রশ্নবোধক বাক্যেও 'anything'-এর পরিবর্তে 'something' ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q36"
+    }
+  ]
+}

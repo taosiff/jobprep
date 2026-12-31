@@ -1,0 +1,533 @@
+{
+  "id": "english-grammar-18-comp-lit",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "18. Reading Comprehension & English Literature",
+  "subtitle": "Combined 28 MCQs — Phenom's IBA (17) • BCS (0) • Petrobangla (9) • BUET (2)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 17 |\n| Prev BCS English (10th–45th) | 0 |\n| Petrobangla Prev (Eminent) | 9 |\n| BUET Based Non-Dept Prev | 2 |\n| **Total** | **28** |\n\n---\n\n## Quick Exam Cheat-Sheet: Reading Comprehension & English Literature\n\n| Area | High-Yield Tip / Term |\n|---|---|\n| **Main Idea & Tone** | Focus on first/last sentence of each paragraph; eliminate **too narrow**, **too extreme** (`always, never, completely`), and **out-of-scope** choices. |\n| **Inference** | Must be **100% supported** by the text — never assume outside facts! |\n| **Key Figures of Speech** | `Simile` (`like/as`), `Metaphor` (direct comparison), `Personification` (human traits to objects), `Alliteration` (repeated start consonant), `Oxymoron` (`bitter sweet`), `Hyperbole` (exaggeration), `Irony` (opposite of literal meaning), `Elegy` (lament for dead), `Sonnet` (14 lines), `Epic` (long heroic poem) |\n| **Famous Periods** | Elizabethan (Shakespeare, Marlowe, Spenser) • Metaphysical (John Donne) • Romantic (Wordsworth, Coleridge, Keats, Shelley, Byron) • Victorian (Tennyson, Browning, Dickens) • Modern (T.S. Eliot, Yeats, Woolf, Shaw, Orwell) |",
+  "summaryPoints": [
+    "For RC main idea/tone, anchor to topic sentences and reject extreme words ('always', 'never', 'only').",
+    "An inference must be strictly backed by the passage — skip outside knowledge.",
+    "Master essential literary terms: simile, metaphor, personification, oxymoron, irony, elegy, sonnet (14 lines), epic, satire.",
+    "Know headline authors across Elizabethan, Romantic, Victorian, and Modern English literature."
+  ],
+  "quickFormulasOrRules": [
+    "Simile = LIKE/AS • Metaphor = direct 'is' • Oxymoron = 2 opposite words together.",
+    "Sonnet = 14 lines • Elegy = mourning poem • Soliloquy = speaking thoughts alone.",
+    "RC Trap Killer: reject 'too narrow', 'too broad', and 'extreme' words."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-comp-lit-fc-01",
+      "front": "Difference between Simile, Metaphor, and Personification?",
+      "back": "Simile compares using 'like/as'; Metaphor compares directly ('Time is a thief'); Personification gives human qualities to non-humans.",
+      "mnemonic": "Like/As = Simile!",
+      "tag": "Devices"
+    },
+    {
+      "id": "eng-tw-comp-lit-fc-02",
+      "front": "What is an Oxymoron? Give 2 examples.",
+      "back": "Two contradictory words placed side by side: 'bitter sweet', 'open secret', 'deafening silence', 'living dead'.",
+      "mnemonic": "Oxy = sharp + moron = dull (contradiction)!",
+      "tag": "Devices"
+    },
+    {
+      "id": "eng-tw-comp-lit-fc-03",
+      "front": "Define Sonnet, Elegy, Ode, and Epic.",
+      "back": "Sonnet = 14-line lyric poem; Elegy = mourning poem for the dead; Ode = formal praise poem; Epic = long heroic narrative.",
+      "mnemonic": "Sonnet = 14 • Elegy = funeral!",
+      "tag": "Forms"
+    },
+    {
+      "id": "eng-tw-comp-lit-fc-04",
+      "front": "Who are the major English Romantic poets?",
+      "back": "Wordsworth, Coleridge, John Keats, P.B. Shelley, Lord Byron (and William Blake).",
+      "mnemonic": "WC-KSB!",
+      "tag": "Literature"
+    },
+    {
+      "id": "eng-tw-comp-lit-fc-05",
+      "front": "Fastest way to eliminate wrong RC options?",
+      "back": "Cut answers that use extreme words (always, never, solely), bring outside info, or contradict the passage tone.",
+      "mnemonic": "Stay inside the text!",
+      "tag": "RC Strategy"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-comp-lit-001",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "With what topic is the passage mainly concerned? )",
+      "options": [
+        "Wilder Penfield",
+        "Chemical reactions",
+        "Human memory",
+        "Neurosurgery"
+      ],
+      "correctIndex": 2,
+      "explanation": "Passage-fr Human memory f*art I Passage main topic tittle •t \"main concern\" 'main point' I",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "NCCBMkLtd. (MTO-2011"
+    },
+    {
+      "id": "eng-tw-comp-lit-002",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "uemury",
+      "options": [
+        "More complex",
+        "More limited",
+        "Less dependable",
+        "Less durable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Human memory I \"really more sophisticated than that of a computer\" Human memory complex, sophisticated According to the passage, researchers have concluded that_____ @ The mind has a much greater capacity for memory than was previously believed O) The...",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Phenom's IBA Q.3"
+    },
+    {
+      "id": "eng-tw-comp-lit-003",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "passage suggest more careful evaluation ofa type of business investmeM@ passage primary purt»se. As per the passage, investment in service are comparable to investments in production and distribution in terms of_____ pautual Trust Ltd. 1",
+      "options": [
+        "tangibility ofthe benefits that they terui to confer",
+        "(O increased revenues that they ultimately produce",
+        "basis on which the need to bc weighed",
+        "insufficient analyses that manager devote to them"
+      ],
+      "correctIndex": 2,
+      "explanation": "passage basis on which they need to be weighed' The passage suggest that bank managers failed to conskier whether or not the service improvement_____ [Mutua' Trust Bank Ltd. (MTO.2017)1 @ was to complicated to be easily described to prospective customers...",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "MTO.2017"
+    },
+    {
+      "id": "eng-tw-comp-lit-004",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "According to the passage, vehicles move on the roads",
+      "options": [
+        "for reasons difficult to understand",
+        "to serve specific purposes of people",
+        "in a haphazard fashion",
+        "in ways beyond Our control"
+      ],
+      "correctIndex": 1,
+      "explanation": "Passage They (traffic) move only because people wont them to move. Tramc to serve specific purpose of people",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Phenom's IBA Q.10"
+    },
+    {
+      "id": "eng-tw-comp-lit-005",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "By 'this line of reasoning', the author means_____",
+      "options": [
+        "idea contained in this line",
+        "Qi) idea contained in anyone line of his argument",
+        "the manner of arguing",
+        "this row of printed characters"
+      ],
+      "correctIndex": 2,
+      "explanation": "reason _____ logic, argument. This line of reasoning the. manner of arguing I",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Phenom's IBA Q.12"
+    },
+    {
+      "id": "eng-tw-comp-lit-006",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Othello is a Shakespeare's play about —",
+      "options": [
+        "A Jew",
+        "A Roman",
+        "A Turk",
+        "A Moor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Othello is titled 'The Tragedy of Othello, the Moor of Venice'.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.1"
+    },
+    {
+      "id": "eng-tw-comp-lit-007",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who wrote 'The Taming of the Shrew'?",
+      "options": [
+        "William Shakespeare",
+        "G. B. Shaw",
+        "W. B. Yeats",
+        "John Dryden"
+      ],
+      "correctIndex": 0,
+      "explanation": "'The Taming of the Shrew' is a comedy by William Shakespeare.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.2"
+    },
+    {
+      "id": "eng-tw-comp-lit-008",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "The drama 'Macbeth' was written by —",
+      "options": [
+        "G. B. Shaw",
+        "John Milton",
+        "William Shakespeare",
+        "Christopher Marlowe"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Macbeth' is one of Shakespeare's four great tragedies.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.3"
+    },
+    {
+      "id": "eng-tw-comp-lit-009",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who wrote the plays 'The Tempest' and 'A Midsummer Night's Dream'?",
+      "options": [
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "John Dryden",
+        "William Shakespeare"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both 'The Tempest' and 'A Midsummer Night's Dream' were written by William Shakespeare.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.4"
+    },
+    {
+      "id": "eng-tw-comp-lit-010",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "'The Merchant of Venice' is written by —",
+      "options": [
+        "William Shakespeare",
+        "John Milton",
+        "John Webster",
+        "John Kyd"
+      ],
+      "correctIndex": 0,
+      "explanation": "'The Merchant of Venice' is a famous play by William Shakespeare.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.5"
+    },
+    {
+      "id": "eng-tw-comp-lit-011",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Which period of British literature does William Shakespeare belong to?",
+      "options": [
+        "Medieval",
+        "Romantic",
+        "Elizabethan",
+        "Modern"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shakespeare (1564–1616) is the central figure of the Elizabethan period.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.8"
+    },
+    {
+      "id": "eng-tw-comp-lit-012",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Which work was written by Christopher Marlowe?",
+      "options": [
+        "Murder in the Cathedral",
+        "You Never Can Tell",
+        "Doctor Faustus",
+        "Macbeth"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Doctor Faustus' is a famous tragedy (drama) by Christopher Marlowe.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.9"
+    },
+    {
+      "id": "eng-tw-comp-lit-013",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who has written the plays 'Volpone' and 'The Silent Woman'?",
+      "options": [
+        "John Webster",
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "William Shakespeare"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ben Jonson authored both 'Volpone' and 'The Silent Woman'.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature Q.11–12"
+    },
+    {
+      "id": "eng-tw-comp-lit-014",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who is the author of 'Discovery of India'?",
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Atal Bihari Vajpayee"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pandit Jawaharlal Nehru wrote 'The Discovery of India'.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature (p. 2)"
+    },
+    {
+      "id": "eng-tw-comp-lit-015",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Which one of the following novels is considered a shadow of Charles Dickens' own life?",
+      "options": [
+        "A Christmas Carol",
+        "A Tale of Two Cities",
+        "David Copperfield",
+        "Oliver Twist"
+      ],
+      "correctIndex": 2,
+      "explanation": "'David Copperfield' is Charles Dickens' semi-autobiographical novel.",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature (p. 2)"
+    },
+    {
+      "id": "eng-tw-comp-lit-016",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who is the author of the novel 'A Golden Age'?",
+      "options": [
+        "Toni Morrison",
+        "Tahmima Anam",
+        "Virginia Woolf",
+        "Pearl S. Buck"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tahmima Anam wrote 'A Golden Age' (Book 1 of her Bengal Trilogy).",
+      "examTaker": "IBA",
+      "sourceTag": "English Literature",
+      "yearTag": "Phenom's Literature (p. 2)"
+    },
+    {
+      "id": "eng-tw-comp-lit-017",
+      "topic": "Phenom's IBA • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who is the author of 'Man and Superman'?",
+      "options": [
+        "G. B. Shaw",
+        "Thomas Hardy",
+        "John Ruskin",
+        "Charles Dickens"
+      ],
+      "correctIndex": 0,
+      "explanation": "George Bernard Shaw wrote the four-act drama 'Man and Superman'.",
+      "examTaker": "BIBM",
+      "sourceTag": "English Literature",
+      "yearTag": "Exim Bank TAO 2018 (Phenom's p. 2)"
+    },
+    {
+      "id": "eng-tw-comp-lit-018",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who is the author of 'Jane Eyre'?",
+      "options": [
+        "Charlotte Bronte",
+        "Jane Austen",
+        "Emily Bronte",
+        "Mary Shelley"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভিক্টোরিয়ান যুগের ঔপন্যাসিক Charlotte Bronte ১৮৪৭ সালে প্রকাশিত 'Jane Eyre' উপন্যাসের রচয়িতা।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q18"
+    },
+    {
+      "id": "eng-tw-comp-lit-019",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Conflict is the feature of –",
+      "options": [
+        "a poem",
+        "a story",
+        "a drama",
+        "a novel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conflict (দ্বন্দ্ব) হলো নাটকের (a drama) একটি মূল বৈশিষ্ট্য, যা কাহিনীর গতি ও নাটকীয়তা তৈরি করে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q29"
+    },
+    {
+      "id": "eng-tw-comp-lit-020",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "The author of the book 'A Thousand Splendid Suns' is?",
+      "options": [
+        "Salman Rushdie",
+        "Farah Ahamedi",
+        "Khaled Hosseini",
+        "Vikram Seth"
+      ],
+      "correctIndex": 2,
+      "explanation": "আফগান বংশোদ্ভূত আমেরিকান ঔপন্যাসিক Khaled Hosseini-এর বিখ্যাত উপন্যাস 'A Thousand Splendid Suns' (২০০৭)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q40"
+    },
+    {
+      "id": "eng-tw-comp-lit-021",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who is the writer of 'Arms and the Man'?",
+      "options": [
+        "William Shakespeare",
+        "George Bernard Shaw",
+        "Somerset Maugham",
+        "Ben Jonson"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Arms and the Man' নাটকটির রচয়িতা নোবেলজয়ী আইরিশ নাট্যকার George Bernard Shaw।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q26"
+    },
+    {
+      "id": "eng-tw-comp-lit-022",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "'The Tempest' is written by –",
+      "options": [
+        "Shelley",
+        "Marlowe",
+        "Dryden",
+        "Shakespeare"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The Tempest' হলো ইংরেজ নাট্যকার William Shakespeare-এর একটি বিখ্যাত নাটক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q27"
+    },
+    {
+      "id": "eng-tw-comp-lit-023",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Shakespeare is mostly famous for his –",
+      "options": [
+        "poetry",
+        "novels",
+        "plays",
+        "songs"
+      ],
+      "correctIndex": 2,
+      "explanation": "ইংল্যান্ডের জাতীয় কবি William Shakespeare মূলত তাঁর নাটকগুলোর (plays/drama) জন্য সবচেয়ে বেশি বিখ্যাত।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q11"
+    },
+    {
+      "id": "eng-tw-comp-lit-024",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "'September on Jessore Road' was written by –",
+      "options": [
+        "Madhusudan Dutt",
+        "Kaiser Huq",
+        "Allen Ginsberg",
+        "Vikram Seth"
+      ],
+      "correctIndex": 2,
+      "explanation": "মার্কিন কবি অ্যালেন গিন্সবার্গ (Allen Ginsberg) ১৯৭১ সালে বাংলাদেশের মুক্তিযুদ্ধের শরণার্থীদের দুর্দশা নিয়ে 'September on Jessore Road' কবিতাটি রচনা করেন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q14"
+    },
+    {
+      "id": "eng-tw-comp-lit-025",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "The very first English Dictionary was compiled by –",
+      "options": [
+        "Izaak Walton",
+        "Samuel Johnson",
+        "Samuel Butler",
+        "S. T. Coleridge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Samuel Johnson-কে Father of the English Dictionary বলা হয়; তিনি ১৭৫৫ সালে প্রথম ইংরেজি অভিধান প্রকাশ করেন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q17"
+    },
+    {
+      "id": "eng-tw-comp-lit-026",
+      "topic": "Petrobangla • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "'The Merchant of Venice' is Written by",
+      "options": [
+        "George Bernard Shaw",
+        "William Shakespeare",
+        "Shelly",
+        "John Milton"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The Merchant of Venice' হলো ইংল্যান্ডের জাতীয় কবি William Shakespeare রচিত একটি বিখ্যাত নাটক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q19"
+    },
+    {
+      "id": "eng-tw-comp-lit-027",
+      "topic": "BUET Non-Dept • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Who wrote \"Beauty is truth, truth is beauty\"?",
+      "options": [
+        "Shakespeare",
+        "Wordsworth",
+        "Keats",
+        "Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "John Keats wrote the famous line \"Beauty is truth, truth beauty\" in his poem 'Ode on a Grecian Urn'.",
+      "examTaker": "BUET",
+      "sourceTag": "BADC SAE 2022 • Q6"
+    },
+    {
+      "id": "eng-tw-comp-lit-028",
+      "topic": "BUET Non-Dept • Comprehension & Lit",
+      "difficulty": "Standard",
+      "question": "Which one is not written by William Shakespeare?",
+      "options": [
+        "Macbeth",
+        "Othello",
+        "Hamlet",
+        "Paradise Lost"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Paradise Lost' is an epic poem written by John Milton, whereas Macbeth, Othello, and Hamlet are tragedies by Shakespeare.",
+      "examTaker": "BUET",
+      "sourceTag": "BREB SAE (26-05-2023) • Q8"
+    }
+  ]
+}

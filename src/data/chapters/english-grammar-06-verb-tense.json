@@ -1,0 +1,1082 @@
+{
+  "id": "english-grammar-06-verb-tense",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "06. Right Form of Verb, Tense & Problem Verbs",
+  "subtitle": "Combined 62 MCQs — Phenom's IBA (14) • BCS (28) • Petrobangla (19) • BUET (1)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 14 |\n| Prev BCS English (10th–45th) | 28 |\n| Petrobangla Prev (Eminent) | 19 |\n| BUET Based Non-Dept Prev | 1 |\n| **Total** | **62** |\n\n---\n\n## Quick Exam Cheat-Sheet: Right Form of Verb, Tense & Problem Verbs\n\n| Marker / Structure | Required Tense | Example |\n|---|---|---|\n| **`since` (point) / `for` (duration)** | Present Perfect Continuous (`have/has been + V-ing`) | `It has been raining since morning / for two hours.` |\n| **Clause + `since` + Past** | Present Perfect `since` Simple Past | `Five years have passed since I met him.` |\n| **Past + `since` + Past** | Past Perfect `since` Simple Past | `It was ten years since I had seen him.` |\n| **`before` / `after` (2 past actions)** | `had + V3` **before** `V2` • `V2` **after** `had + V3` | `The train had left before we arrived.` |\n| **`No sooner had...than` / `Hardly had...when`** | Inversion with `had + S + V3` | `No sooner had I reached than the bell rang.` |\n| **`It is time / It is high time + S`** | **Simple Past (`V2`)** | `It is high time we changed our habits.` |\n| **Simple Present / Future sequence** | No `will` inside `when/if/before/after/until/as soon as` clause | `Wait until he comes.` *(NOT `will come`)* |\n| **Problem Verbs** | `lie–lay–lain` (recline, no obj) vs `lay–laid–laid` (put, +obj) • `rise–rose–risen` (no obj) vs `raise–raised–raised` (+obj) • `hang–hanged–hanged` (execute) vs `hang–hung–hung` (object) | `The hen laid an egg.` • `The prisoner was hanged.` |",
+  "summaryPoints": [
+    "Before = had+V3 BEFORE V2; After = V2 AFTER had+V3.",
+    "After 'It is high time + Subject' and present 'wish', always use Simple Past (V2 / 'were').",
+    "Pair 'No sooner...than', 'Hardly/Scarcely...when/before' with inverted Past Perfect (had + S + V3).",
+    "Master problem verbs: lie/lay/lain vs lay/laid/laid, rise/rose/risen vs raise/raised/raised, hanged vs hung."
+  ],
+  "quickFormulasOrRules": [
+    "had+V3 + before + V2 • V2 + after + had+V3.",
+    "It is high time + S + V2 (or 'to + V1' with no subject).",
+    "No sooner had + S + V3 + than + S + V2.",
+    "No object: lie, rise, sit • Needs object: lay, raise, set."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-verb-tense-fc-01",
+      "front": "Exact connectors for 'No sooner had', 'Hardly had', 'Scarcely had'?",
+      "back": "No sooner...THAN • Hardly/Scarcely...WHEN (or before). Never use 'then'!",
+      "mnemonic": "Sooner → THAN • Hardly/Scarcely → WHEN!",
+      "tag": "Correlative"
+    },
+    {
+      "id": "eng-tw-verb-tense-fc-02",
+      "front": "Tense after 'It is high time we ___' vs 'It is high time to ___'?",
+      "back": "With Subject: Simple Past ('changed'). Without Subject: infinitive ('to change').",
+      "mnemonic": "High time + S + V2!",
+      "tag": "Subjunctive"
+    },
+    {
+      "id": "eng-tw-verb-tense-fc-03",
+      "front": "'lie' (recline) vs 'lay' (place an object) — V1/V2/V3?",
+      "back": "lie (recline) → lay → lain (intransitive). lay (put) → laid → laid (transitive). lie (untruth) → lied → lied.",
+      "mnemonic": "lAy needs An object!",
+      "tag": "Problem Verbs"
+    },
+    {
+      "id": "eng-tw-verb-tense-fc-04",
+      "front": "'hanged' vs 'hung'?",
+      "back": "hanged = executed a person by hanging. hung = suspended an object (picture, coat).",
+      "mnemonic": "People are hanged; pictures are hung!",
+      "tag": "Problem Verbs"
+    },
+    {
+      "id": "eng-tw-verb-tense-fc-05",
+      "front": "Past + 'since' vs Present Perfect + 'since'?",
+      "back": "It IS / HAS BEEN 5 years since I SAW him (V2). It WAS 5 years since I HAD SEEN him (had+V3).",
+      "mnemonic": "Present since Past • Past since Past Perfect!",
+      "tag": "Since"
+    },
+    {
+      "id": "eng-tw-verb-tense-fc-06",
+      "front": "Can you use 'will' after 'when / until / as soon as' in future time clauses?",
+      "back": "NO — use Simple Present ('I will call you when he arrives').",
+      "mnemonic": "Future main + Present time clause!",
+      "tag": "Sequence"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-verb-tense-001",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "1 regret to inform you that your application _____ unsuccessful on this occasion. 2",
+      "options": [
+        "is being",
+        "to be",
+        "is said",
+        "has been"
+      ],
+      "correctIndex": 3,
+      "explanation": "Passive voice subject have been/ has been I Your application singular subject has been nas appeared trus year. •qt (This is) I movies subject singular verb singular form 'has' Decide which underline part contains the error and mark. If the sentence is...",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.20"
+    },
+    {
+      "id": "eng-tw-verb-tense-002",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "pewite our efforts to be furtive, the examiner us !21Eing. No error.",
+      "options": [
+        "Despite",
+        "to be",
+        "catch",
+        "talking"
+      ],
+      "correctIndex": 2,
+      "explanation": "catch caught",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.29"
+    },
+    {
+      "id": "eng-tw-verb-tense-003",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I _____my country.",
+      "options": [
+        "loves",
+        "love",
+        "(8) living",
+        "was loved"
+      ],
+      "correctIndex": 1,
+      "explanation": "present Indefinite tense I Love",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.13"
+    },
+    {
+      "id": "eng-tw-verb-tense-004",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Are there any matters _____ from the minutes of the last metting? PutchBrgla Bank LY. 1",
+      "options": [
+        "risen",
+        "arisen",
+        "arising",
+        "arousing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rise (Past-rose, P.P._____ riseh) rise (01) \"Smoke was rising from the chimney. Arise (Past_____ arose, P.P_____ arisen) arise Ot I Arise abstract noun I arise C« I arisen I",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-verb-tense-005",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "'NH, If I had found her address, I would have Sent her an invitation (3rd conditional). inversion n- Had found her address, I would have send her an invitation. and retailers are Claiming that supply Shortages peen driving prices structure which above above which I in the garden, a snake bit him. While he _____",
+      "options": [
+        "walked",
+        "(V) is walking",
+        "Bank Ltd. 1",
+        "was walking"
+      ],
+      "correctIndex": 3,
+      "explanation": "While + Subject! + Past continuous + Subject2 + Past continuous. While Azad was reading a book, Raima was watching television. : While + Subject, + Past continuous + Subject2 + Simple past. While Raima was watching television, Azad read a book. Structure :...",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "TAO-2018"
+    },
+    {
+      "id": "eng-tw-verb-tense-006",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "clause qt•«, clause tense He said that the earth revolves round the sun. (revolved A1) Our company made a loss last year but this year we recovered the sales we lost previously.",
+      "options": [
+        "back had",
+        "have",
+        "did",
+        "No word is missing"
+      ],
+      "correctIndex": 1,
+      "explanation": "we have recovered present perfect tense this year 1 Saima claims that cats made the best et. @ made the best pets (D could be the best pets @ had the best pets O make the best pets",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.2"
+    },
+    {
+      "id": "eng-tw-verb-tense-007",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Not One of the Children has ever in Dublic ore.",
+      "options": [
+        "before",
+        "has ever sang",
+        "public",
+        "One"
+      ],
+      "correctIndex": 1,
+      "explanation": "sentence fr present perfect tense sang sing past participle sung I has ever sung",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.4"
+    },
+    {
+      "id": "eng-tw-verb-tense-008",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Scientists _____a new",
+      "options": [
+        "had just discover",
+        "just discover",
+        "have just discover",
+        "have just discovered"
+      ],
+      "correctIndex": 3,
+      "explanation": "v Just sentence present perfect tense ktq kt<- scientists have just discovered a new planet.",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.14"
+    },
+    {
+      "id": "eng-tw-verb-tense-009",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Arif_____ his work by the time his friends arrive.",
+      "options": [
+        "will finish",
+        "has finished",
+        "had finished",
+        "will be finished"
+      ],
+      "correctIndex": 0,
+      "explanation": "by the time present indefinite tense Future tense Future indefinite tense Arifwill finish his Work by the time his friends arrive by the time future continuous future perfect tense I. The sun will be setting by the time I get home",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.36"
+    },
+    {
+      "id": "eng-tw-verb-tense-010",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I _____ cooking dinner by the time you are home.",
+      "options": [
+        "will finished",
+        "will have finished",
+        "would finish",
+        "were finished"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the time sentence future tense COTE future perfect tense I tense : sub + will have + verb past participle I I will have finished cooking dinner by the time you are home.",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.37"
+    },
+    {
+      "id": "eng-tw-verb-tense-011",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "\"Nahar and Jamil had to work late in order to make their deadline.\" If you rewrote this sentence beginning with tomorrow evening, the next words should be_____ )",
+      "options": [
+        "Nahar and Jamil will have to",
+        "their deadline had to be made",
+        "their deadline will have",
+        "their work will have been"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tomorrow evening Future indefinite tense b) Past tense '4 WTtu (e) tense I (c), (d) cs subject Nahar and Jamil will have to",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Jamuna Bank Ltd. (02012"
+    },
+    {
+      "id": "eng-tw-verb-tense-012",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Which one is correct? I Lice",
+      "options": [
+        "He is waiting for three hours",
+        "He was waiting for three hours",
+        "He will be waiting for three hours",
+        "He has been waiting for three hours"
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect continuous tense For since sentence structure Subject + has/have been + verb + ing + for/since + time sentence He has been waiting for three hours. Fill in the gap with appropriate word(s). SS. Birds of a feather _____ together. G) live @...",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.54"
+    },
+    {
+      "id": "eng-tw-verb-tense-013",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Unfortunately, tank irrigation not received the attention it deserved.",
+      "options": [
+        "has",
+        "have",
+        "did",
+        "does"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negative auxiliary (do, does.'did,'havenns/am/is/are/wasfwere) + not + main verb 1 main verb participle fom auxiliary havemas I artq subject (tank irrigation) singular auxiliary singular (has) : Unfortunately. tank, irrigation not received the attention it...",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.11"
+    },
+    {
+      "id": "eng-tw-verb-tense-014",
+      "topic": "Phenom's IBA • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Considering how long she yearned to see Italy, her first reaction was curiously t id.",
+      "options": [
+        "almost",
+        "should",
+        "rather",
+        "had"
+      ],
+      "correctIndex": 3,
+      "explanation": "First clause Past perfect tense '4 yearned had yearned t Howlong + Subject + Past perfect tense + ()bject, Subject + Past indefinite tense + Object I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.24"
+    },
+    {
+      "id": "eng-tw-verb-tense-015",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the right form of verb: The boy (to lie) on the floor yesterday.",
+      "options": [
+        "lies",
+        "lied",
+        "lay",
+        "layed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intransitive 'lie' (to recline) has past tense 'lay' (lie – lay – lain).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q8"
+    },
+    {
+      "id": "eng-tw-verb-tense-016",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Fill in the gap with the right tense: When water ___ it turns into ice.",
+      "options": [
+        "will freeze",
+        "freezes",
+        "would freeze",
+        "froze"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scientific truths use the zero conditional (Simple Present + Simple Present).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q49"
+    },
+    {
+      "id": "eng-tw-verb-tense-017",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Teacher said, 'The earth ___ round the sun'.",
+      "options": [
+        "moves",
+        "moved",
+        "has moved",
+        "will be moving"
+      ],
+      "correctIndex": 0,
+      "explanation": "Universal truths always remain in the Simple Present tense ('moves').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q68"
+    },
+    {
+      "id": "eng-tw-verb-tense-018",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Identify the correct sentence?",
+      "options": [
+        "Yesterday, he has gone home",
+        "Yesterday, he did gone home",
+        "Yesterday, he had gone home",
+        "Yesterday, he went home"
+      ],
+      "correctIndex": 3,
+      "explanation": "Past time markers like 'yesterday' require the Simple Past tense ('went').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q72"
+    },
+    {
+      "id": "eng-tw-verb-tense-019",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I have not heard from him ___.",
+      "options": [
+        "long since",
+        "for a long time",
+        "since long",
+        "for long"
+      ],
+      "correctIndex": 1,
+      "explanation": "Present perfect negative takes 'for a long time' (standard English; note PDF underlined 'since long', which is non-standard — 'for a long time' is the standard BCS/TOEFL answer).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q96"
+    },
+    {
+      "id": "eng-tw-verb-tense-020",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "He said that he ___ be unable to come.",
+      "options": [
+        "will",
+        "shall",
+        "should",
+        "would"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sequence of tenses: reporting verb in past ('said') shifts 'will' to 'would'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q99"
+    },
+    {
+      "id": "eng-tw-verb-tense-021",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "He said that he ___ the previous day.",
+      "options": [
+        "has come",
+        "had come",
+        "come",
+        "arrived"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indirect speech of past simple ('came yesterday') becomes Past Perfect ('had come the previous day').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q101"
+    },
+    {
+      "id": "eng-tw-verb-tense-022",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "He had written the book before he ___.",
+      "options": [
+        "retired",
+        "had retired",
+        "has retired",
+        "will be retired"
+      ],
+      "correctIndex": 0,
+      "explanation": "Past Perfect + 'before' + Simple Past ('had written ... before he retired').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q104"
+    },
+    {
+      "id": "eng-tw-verb-tense-023",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The prices of the rice are ___.",
+      "options": [
+        "raising",
+        "risen",
+        "rising",
+        "raised"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Rise' is intransitive (prices are rising); 'raise' requires a direct object.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q105"
+    },
+    {
+      "id": "eng-tw-verb-tense-024",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "New program will be ___ next in Bangladesh television.",
+      "options": [
+        "telecast",
+        "published",
+        "telecasted",
+        "broadcasted"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Telecast' has identical past & past participle forms ('telecast', never 'telecasted').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q109"
+    },
+    {
+      "id": "eng-tw-verb-tense-025",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Only after I ___ home, did I remember my doctor's appointment.",
+      "options": [
+        "going",
+        "go",
+        "went",
+        "gone"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past tense consistency with 'did I remember' requires Simple Past 'went'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q112"
+    },
+    {
+      "id": "eng-tw-verb-tense-026",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I have looked for a good doctor before I met you.",
+        "I had looked for a good doctor before I met you.",
+        "I looked for a good doctor before I met you.",
+        "I am looking for a good doctor before meeting you."
+      ],
+      "correctIndex": 1,
+      "explanation": "Past Perfect ('had looked') + before + Simple Past ('met').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q123"
+    },
+    {
+      "id": "eng-tw-verb-tense-027",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Complete the sentence with the correct verb form: Neela ___ her hand when she was cooking dinner.",
+      "options": [
+        "is burning",
+        "burnt",
+        "will burn",
+        "was burning"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sudden past action ('burnt') interrupting an ongoing past action ('was cooking') takes Simple Past.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q127"
+    },
+    {
+      "id": "eng-tw-verb-tense-028",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "As the sun ___, I decided to go out.",
+      "options": [
+        "has shone",
+        "shines",
+        "was shining",
+        "shine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Background ongoing past action ('was shining') + Simple Past ('decided').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q133"
+    },
+    {
+      "id": "eng-tw-verb-tense-029",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "She told me his name after he ___.",
+      "options": [
+        "left",
+        "had left",
+        "has been left",
+        "has been leaving"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple Past + 'after' + Past Perfect ('told ... after he had left').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q139"
+    },
+    {
+      "id": "eng-tw-verb-tense-030",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Don't make a noise while your father ___.",
+      "options": [
+        "is sleeping",
+        "has slept",
+        "asleep",
+        "had slept"
+      ],
+      "correctIndex": 0,
+      "explanation": "An ongoing present action after 'while' takes Present Continuous ('is sleeping').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q152"
+    },
+    {
+      "id": "eng-tw-verb-tense-031",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "As the sun ___, I decided to go out.",
+      "options": [
+        "shines",
+        "has shone",
+        "shine",
+        "was shining"
+      ],
+      "correctIndex": 3,
+      "explanation": "Background ongoing past action ('was shining') with Simple Past ('decided').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q153"
+    },
+    {
+      "id": "eng-tw-verb-tense-032",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Just now he ___ his dinner but he says he'll see you when he's finished.",
+      "options": [
+        "is having",
+        "has had",
+        "was having",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Just now' with Present Perfect ('has had') is the standard BCS answer here (note: 'is having' also fits 'when he's finished', but BCS 24th officially keyed 'has had').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q156"
+    },
+    {
+      "id": "eng-tw-verb-tense-033",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct option: Even as harvesting was going on-",
+      "options": [
+        "The rainy season began",
+        "The rainy season was began",
+        "The rainy season had began",
+        "The rainy season begins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ongoing past action ('was going on') paired with Simple Past ('began').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q159"
+    },
+    {
+      "id": "eng-tw-verb-tense-034",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct tense-",
+      "options": [
+        "Javed was so exhausted that he lain down for a sleep",
+        "Javed was so exhausted that he had lain down for a sleep",
+        "Javed was so exhausted that he was lying down for a sleep",
+        "Javed was so exhausted that he will lay down for a sleep"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only (c) uses a grammatically valid verb form of 'lie' ('was lying down'); 'lain' needs an auxiliary, 'lay' is transitive.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q160"
+    },
+    {
+      "id": "eng-tw-verb-tense-035",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "We waited until the plane ___.",
+      "options": [
+        "did not take off",
+        "took off",
+        "had not taken off",
+        "had taken off"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Until' is already negative in sense (no 'not'), and pairs with Simple Past ('took off').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q163"
+    },
+    {
+      "id": "eng-tw-verb-tense-036",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The path ___ paved, so we were able to walk through the path.",
+      "options": [
+        "was",
+        "had been",
+        "has been",
+        "being"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action completed before another past event ('were able') uses Past Perfect passive ('had been paved').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q166"
+    },
+    {
+      "id": "eng-tw-verb-tense-037",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "As they waited Rahim argued against war ___.",
+      "options": [
+        "while his brother discusses the effects of pollution",
+        "while his brother discussed the effects of pollution",
+        "while his brother was discussing the effects of pollution",
+        "while his brother had discussed the effects of pollution"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parallel simultaneous past action after 'while' uses Past Continuous ('was discussing').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q170"
+    },
+    {
+      "id": "eng-tw-verb-tense-038",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The intensive search was conducted by the detectives to locate those criminals who ___.",
+      "options": [
+        "have had escaped",
+        "had escaped",
+        "are escaping",
+        "have been escaping"
+      ],
+      "correctIndex": 1,
+      "explanation": "Earlier past action before 'was conducted' takes Past Perfect ('had escaped').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q175"
+    },
+    {
+      "id": "eng-tw-verb-tense-039",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "How many eggs have your hens ___ this month?",
+      "options": [
+        "lain",
+        "laid",
+        "lay",
+        "lied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transitive 'lay' (to produce eggs / place) has past participle 'laid' (lay – laid – laid).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q197"
+    },
+    {
+      "id": "eng-tw-verb-tense-040",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "We (not have) a holiday since the beginning of the year. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "did not have",
+        "have not had",
+        "are not having",
+        "had not had"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Since + starting point' requires Present Perfect ('have not had').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q199"
+    },
+    {
+      "id": "eng-tw-verb-tense-041",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "He was hunged for murder",
+        "He has been hunged for murder",
+        "He was hanged for murder",
+        "He had been hunged for murder"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Hang' meaning execution has past/participle 'hanged' (for objects/pictures, 'hung').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q214"
+    },
+    {
+      "id": "eng-tw-verb-tense-042",
+      "topic": "BCS Prev • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct answer: \"How long did you wait?\"",
+      "options": [
+        "Till lunch time",
+        "Till he came",
+        "Until six o'clock",
+        "Since this morning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Past tense question ('did you wait') pairs naturally with past clause 'Till he came'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q220"
+    },
+    {
+      "id": "eng-tw-verb-tense-043",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Why have you ____ this?",
+      "options": [
+        "do",
+        "did",
+        "doing",
+        "done"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো Sentence-এ have, has, had থাকলে মূল verb-এর past participle (V3) রূপ বসে; তাই 'done' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q14"
+    },
+    {
+      "id": "eng-tw-verb-tense-044",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The use of preservatives in food manufacturing ____ steadily over the past few decades and ____ no signs of abating.",
+      "options": [
+        "had risen, would show",
+        "would rise, will show",
+        "has risen, shows",
+        "rose, will show"
+      ],
+      "correctIndex": 2,
+      "explanation": "'over the past few decades' থাকায় প্রথম অংশে present perfect ('has risen') এবং বর্তমান অবস্থা বোঝাতে দ্বিতীয় অংশে present simple ('shows') বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q15"
+    },
+    {
+      "id": "eng-tw-verb-tense-045",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "When the Principal entered the class, a student ____ on the blackboard.",
+      "options": [
+        "wrote",
+        "was writing",
+        "writes",
+        "is writing"
+      ],
+      "correctIndex": 1,
+      "explanation": "When-যুক্ত বাক্যে একটি কাজ ঘটার সময় অন্য আরেকটি কাজ চলমান থাকা বুঝালে ২য় clause-টি past continuous tense হয়। তাই 'was writing' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q12"
+    },
+    {
+      "id": "eng-tw-verb-tense-046",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "She still remembers the day when she first ____ to Ramna park.",
+      "options": [
+        "went",
+        "was going",
+        "gone",
+        "going"
+      ],
+      "correctIndex": 0,
+      "explanation": "When-যুক্ত sentence-এ অতীতের কোনো ঘটনার স্মৃতিচারণ বুঝালে past indefinite tense হয় যদিও অন্য clause-টি present tense-এ থাকে। তাই 'went' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q13"
+    },
+    {
+      "id": "eng-tw-verb-tense-047",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I have just hired a typewriter and I ____ type now-a-days.",
+      "options": [
+        "am learning",
+        "have learnt",
+        "learnt",
+        "will learn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Now-a-days দ্বারা বর্তমান সময় বোঝায়, তাই now-a-days-যুক্ত clause-টি present continuous tense-এ হয়। সঠিক উত্তর 'am learning'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q14"
+    },
+    {
+      "id": "eng-tw-verb-tense-048",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Columbus ____ America.",
+      "options": [
+        "discovers",
+        "discovered",
+        "has had discovered",
+        "had discovered"
+      ],
+      "correctIndex": 1,
+      "explanation": "অতীতে কোনো কাজ সংঘটিত হওয়া বোঝালে সাধারণত past indefinite tense করা হয়। তাই 'discovered' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q15"
+    },
+    {
+      "id": "eng-tw-verb-tense-049",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "We ____ a friendly cricket match in the evening.",
+      "options": [
+        "were playing",
+        "have played",
+        "played",
+        "are playing"
+      ],
+      "correctIndex": 2,
+      "explanation": "অতীত ঘটনার বর্ণনায় Past indefinite tense বসে। 'in the evening' অতীত ঘটনা নির্দেশ করে, তাই 'played' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q16"
+    },
+    {
+      "id": "eng-tw-verb-tense-050",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "How many glasses of milk ____ yesterday?",
+      "options": [
+        "you have drank",
+        "were you drinking",
+        "did you drink",
+        "do you drink"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yesterday, ago, last night ইত্যাদি শব্দগুচ্ছ Past indefinite tense নির্দেশ করে। তাই প্রশ্নবোধক বাক্যে 'did you drink' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q17"
+    },
+    {
+      "id": "eng-tw-verb-tense-051",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Ratul ____ before I came.",
+      "options": [
+        "left",
+        "will leave",
+        "would leave",
+        "had left"
+      ],
+      "correctIndex": 3,
+      "explanation": "অতীতের দুটি ক্রমিক ঘটনার মধ্যে before-এর পূর্বে Past perfect tense এবং পরে Past indefinite tense হয়। তাই 'had left' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q25"
+    },
+    {
+      "id": "eng-tw-verb-tense-052",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Identify the correct use of 'since'-",
+      "options": [
+        "It has been raining since last five days",
+        "It works since morning",
+        "I saw him last night since",
+        "He has been staying with us since Monday last"
+      ],
+      "correctIndex": 3,
+      "explanation": "অতীতের নির্দিষ্ট সময় (Point of time) থেকে শুরু হয়ে এখনো চলছে বোঝাতে Present perfect continuous tense-এ 'since' বসে। তাই অপশন D সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q17"
+    },
+    {
+      "id": "eng-tw-verb-tense-053",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "When we saw her last, she ran to catch a bus.",
+        "When we saw her last, she had ran to catch a bus.",
+        "When we saw her last, she was running to catch a bus.",
+        "When we saw her last, she has ran to catch a bus."
+      ],
+      "correctIndex": 2,
+      "explanation": "অতীতে কোনো কাজ চলাকালীন আরেকটি কাজ সংঘটিত হলে চলমান কাজটি Past Continuous Tense-এ হয়; তাই 'When we saw her last, she was running to catch a bus.' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q34"
+    },
+    {
+      "id": "eng-tw-verb-tense-054",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The past participle of 'Spit' is",
+      "options": [
+        "Spite",
+        "Spit tnes",
+        "Spit",
+        "Spate"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Spit' verb-এর past ও past participle form হলো 'spat' বা 'spit'; প্রদত্ত অপশনগুলোর মধ্যে 'Spit' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q45"
+    },
+    {
+      "id": "eng-tw-verb-tense-055",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "He cut a pencil. What is the tense of the sentence?",
+      "options": [
+        "Present indefinite",
+        "Past indefinite",
+        "Present perfect",
+        "Past perfect"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subject 'He' third person singular হওয়া সত্ত্বেও verb-এর সাথে s/es যুক্ত হয়নি, অর্থাৎ 'cut' এখানে Past form। তাই বাক্যটি Past indefinite tense।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q24"
+    },
+    {
+      "id": "eng-tw-verb-tense-056",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "Have you ever ____ England?",
+      "options": [
+        "been to",
+        "been on",
+        "went to",
+        "went on"
+      ],
+      "correctIndex": 0,
+      "explanation": "কোনো স্থান পরিদর্শন করে ফিরে আসা অর্থে 'have/has been to' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q32"
+    },
+    {
+      "id": "eng-tw-verb-tense-057",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I ____ here since 1980.",
+      "options": [
+        "live",
+        "an living",
+        "have been living",
+        "lived"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যে 'since 1980' থাকায় Present perfect continuous tense হিসেবে 'have been living' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q35"
+    },
+    {
+      "id": "eng-tw-verb-tense-058",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "What time does the train ____?",
+      "options": [
+        "is leaving",
+        "leaves",
+        "leave",
+        "can leave"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wh-Question-এ subject-এর আগে auxiliary verb 'does' থাকলে মূল verb-এর base form (leave) বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q17"
+    },
+    {
+      "id": "eng-tw-verb-tense-059",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "I am tired I ____ (go) to bed now.",
+      "options": [
+        "going",
+        "will go",
+        "am going",
+        "go"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যে 'now' থাকায় এটি Present Continuous Tense হবে। তাই শূন্যস্থানে 'am going' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q35"
+    },
+    {
+      "id": "eng-tw-verb-tense-060",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "The price of sugar are –",
+      "options": [
+        "raising",
+        "risen",
+        "rising",
+        "raised"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো কিছুর দাম নিজে বৃদ্ধি পাচ্ছে বোঝাতে intransitive verb 'rise'-এর present participle 'rising' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q17"
+    },
+    {
+      "id": "eng-tw-verb-tense-061",
+      "topic": "Petrobangla • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "As the sun ____ I decided to go out.",
+      "options": [
+        "shines",
+        "has shone",
+        "shine",
+        "was shining"
+      ],
+      "correctIndex": 3,
+      "explanation": "অতীতে দুটি সমসাময়িক ঘটনা while/when/as দ্বারা যুক্ত হলে একটি অংশ Past Continuous Tense ('was shining') এবং অপর অংশটি Past Indefinite ('decided') হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q18"
+    },
+    {
+      "id": "eng-tw-verb-tense-062",
+      "topic": "BUET Non-Dept • Verb & Tense",
+      "difficulty": "Standard",
+      "question": "What is the Past Participle form of the word 'sink'?",
+      "options": [
+        "sink",
+        "sank",
+        "sunk",
+        "none"
+      ],
+      "correctIndex": 2,
+      "explanation": "The principal parts of the irregular verb 'sink' are sink (present), sank (past), and sunk (past participle).",
+      "examTaker": "BUET",
+      "sourceTag": "BREB SAE (26-05-2023) • Q6"
+    }
+  ]
+}

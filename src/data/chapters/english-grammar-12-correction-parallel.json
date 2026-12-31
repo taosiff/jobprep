@@ -1,0 +1,659 @@
+{
+  "id": "english-grammar-12-correction-parallel",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "12. Sentence Correction, Parallelism, Modifiers & Redundancy",
+  "subtitle": "Combined 36 MCQs — Phenom's IBA (7) • BCS (12) • Petrobangla (15) • BUET (2)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 7 |\n| Prev BCS English (10th–45th) | 12 |\n| Petrobangla Prev (Eminent) | 15 |\n| BUET Based Non-Dept Prev | 2 |\n| **Total** | **36** |\n\n---\n\n## Quick Exam Cheat-Sheet: Sentence Correction, Parallelism & Style\n\n| Error Type | What to Spot | Fixed Example |\n|---|---|---|\n| **Parallelism** | Items joined by `and, or, but, both...and, either...or, not only...but also` must share **identical grammatical form** | `She likes reading, swimming, and hiking.` *(all `-ing`!)* |\n| **Dangling Modifier** | Opening participle phrase MUST modify the **very first noun after the comma** | `Walking home, I saw a deer.` *(NOT `Walking home, a deer ran...`)* |\n| **Redundancy Blacklist** | Remove duplicate words carrying the same meaning! | `return` *(not back)*, `repeat` *(not again)*, `revert` *(not back)*, `advance` *(not forward)*, `sufficient` *(not enough)*, `consensus` *(not of opinion)*, `twin` *(not two)*, `reason is that` *(not because)* |\n| **`the reason...is because`** | Always replace `because` with **`that`**! | `The reason he failed is that he didn't study.` |\n| **Pronoun Shift / Ambiguity** | Keep pronoun person & number consistent across the sentence | `If ONE studies hard, ONE succeeds.` *(not `you`!)* |\n| **Double Negatives** | Never pair `hardly/scarcely/seldom/barely` with `not/no/nothing` | `I could hardly see anything.` *(not `nothing`!)* |",
+  "summaryPoints": [
+    "Check Parallelism first on every list and correlative pair (and, or, both...and, not only...but also).",
+    "After an opening participle phrase ('Having finished...'), the subject RIGHT after the comma must be the doer!",
+    "Cut redundant pairs: return back, repeat again, advance forward, consensus of opinion, revert back, reason is because.",
+    "In pinpoint error detection, always scan: SVA → Verb tense → Pronoun → Parallelism → Preposition → Redundancy."
+  ],
+  "quickFormulasOrRules": [
+    "Correlative A ... B → A and B must have identical part of speech/structure.",
+    "Modifier , Subject → Subject MUST perform the modifier action.",
+    "The reason is THAT (never 'because').",
+    "Redundancy cuts: return(back), repeat(again), revert(back), consensus(of opinion)."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-correction-parallel-fc-01",
+      "front": "Fix: 'Walking along the road, a car hit Rahim.'",
+      "back": "'Walking along the road, Rahim was hit by a car.' (Otherwise the car is walking!)",
+      "mnemonic": "Who did it? Put them right after the comma!",
+      "tag": "Dangling"
+    },
+    {
+      "id": "eng-tw-correction-parallel-fc-02",
+      "front": "Fix: 'He is not only smart but also works hard.'",
+      "back": "'He not only is smart but also works hard.' (Or 'He is not only smart but also hardworking.')",
+      "mnemonic": "Keep grammar shape identical!",
+      "tag": "Parallelism"
+    },
+    {
+      "id": "eng-tw-correction-parallel-fc-03",
+      "front": "6 classic redundant phrases to eliminate in IBA/TOEFL?",
+      "back": "return back, repeat again, revert back, advance forward, reason is because, consensus of opinion.",
+      "mnemonic": "Say it once!",
+      "tag": "Redundancy"
+    },
+    {
+      "id": "eng-tw-correction-parallel-fc-04",
+      "front": "What follows 'The reason why...'?",
+      "back": "'...is THAT...' (NEVER '...is because...'!).",
+      "mnemonic": "reason is THAT!",
+      "tag": "Correction"
+    },
+    {
+      "id": "eng-tw-correction-parallel-fc-05",
+      "front": "In pinpoint error detection, top 5 things to check first?",
+      "back": "1) Subject-Verb Agreement, 2) Tense & sequence, 3) Pronoun ref/case, 4) Parallelism, 5) Preposition/Modifier.",
+      "mnemonic": "SVA → Tense → Pro → Par → Prep!",
+      "tag": "Strategy"
+    },
+    {
+      "id": "eng-tw-correction-parallel-fc-06",
+      "front": "Fix: 'Because he was ill, so he could not attend.'",
+      "back": "Remove 'so': 'Because he was ill, he could not attend.' (Never use 'because + so' together!)",
+      "mnemonic": "1 connector for 2 clauses!",
+      "tag": "Correction"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-correction-parallel-001",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Which sentence is appropriate? (IFE Bank",
+      "options": [
+        "I felt his pulse",
+        "(5) I found his pulse",
+        "I examined his pulse",
+        "I saw his pulse"
+      ],
+      "correctIndex": 0,
+      "explanation": "feel or check Someone's pulse I : I felt his pulse.",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.49"
+    },
+    {
+      "id": "eng-tw-correction-parallel-002",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Teratomas are unusual forms of cancer because they are composed as",
+      "options": [
+        "because they are composed of tissues such",
+        "as tooth and bone",
+        "because they arc composed of tissues like",
+        "tooth and bone, tissues"
+      ],
+      "correctIndex": 3,
+      "explanation": "tooth and bone, tissues : Teratomas 19• is excited about graduation because g!! worked so hard for it. Eim Bank Ltd. (TAO-2018); J*nuna Bank Ltd. (PO-2017)1 : Because clausa present indefinite tense •arcu, clause present perfect tense 1 had worked has worked I",
+      "examTaker": "IBA",
+      "sourceTag": "Conjunction & Conditionals",
+      "yearTag": "Phenom's IBA Q.18"
+    },
+    {
+      "id": "eng-tw-correction-parallel-003",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "The moment the manager came to know fraudulent action of his assistant, be dismissed him.",
+      "options": [
+        "order immediately dismissed him",
+        "immediately ordered his dismissed",
+        "Ordered his immediate dismissal",
+        "immediately order dismissal of his"
+      ],
+      "correctIndex": 2,
+      "explanation": "Immediate dismissalÄ Clause-fr Past indefinite tense Clause-4 Past indefinite tense I Ordered his imrnediate dismissal",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.33"
+    },
+    {
+      "id": "eng-tw-correction-parallel-004",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "His incredible success in the sporting arena b noth short or enviable.",
+      "options": [
+        "anything but",
+        "nothing",
+        "nothing but",
+        "everything"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nothing but sentence nothing '44 nothing but I",
+      "examTaker": "IBA",
+      "sourceTag": "Voice & Sentence Correction",
+      "yearTag": "Phenom's IBA Q.16"
+    },
+    {
+      "id": "eng-tw-correction-parallel-005",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "of his arents couldn't pay upfront",
+      "options": [
+        "was denied treatment because of his parents",
+        "couldn't pay upfront",
+        "is denied of treatment because of his parents",
+        "was defined treatment because his parents"
+      ],
+      "correctIndex": 1,
+      "explanation": "couldn't pay upfront : advice-e Friend advice (b) advice Friend- I •TQ (b) *041",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.32"
+    },
+    {
+      "id": "eng-tw-correction-parallel-006",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "The activism of state citizens, who have demanded Safer road conditions as well as Stiffer penalties for intoxicated drivers, have to a significant #e€rease ip the number of traffic accidents.",
+      "options": [
+        "have lead to a significant decrease in the number",
+        "have lead to significant decreases in the number",
+        "has lead to a significant decrease in the number",
+        "hß been significant in decrease in the number"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stiffer Penalties plural I verb plural Decrease noun t have lead to a significant decrease in the number of traffic accidents.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.35"
+    },
+    {
+      "id": "eng-tw-correction-parallel-007",
+      "topic": "Phenom's IBA • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Unfortunately, soul Singer Anita Baker's voice has not weathered the ps other sin ers hav (9) has not weathered the years as well as other singers have.",
+      "options": [
+        "had not weathered the years as well as other",
+        "singers have.",
+        "has not been weathered by the years as well",
+        "singers' voices have."
+      ],
+      "correctIndex": 3,
+      "explanation": "singers' voices have.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.41"
+    },
+    {
+      "id": "eng-tw-correction-parallel-008",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "The error in the sentence, 'One of the recommendation made by the committee was accepted by the authorities' is-",
+      "options": [
+        "recommendation",
+        "was",
+        "accepted by",
+        "committee"
+      ],
+      "correctIndex": 0,
+      "explanation": "'One of the + plural noun' requires 'recommendations' (not singular 'recommendation').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q85"
+    },
+    {
+      "id": "eng-tw-correction-parallel-009",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify the incorrect word/phrase in the following sentence: 'Every' man or woman 'should' vote for the candidate of 'their' choice.",
+      "options": [
+        "Every",
+        "should",
+        "vote",
+        "their"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Every man or woman' is singular; formal BCS grammar requires 'his or her' instead of 'their'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q87"
+    },
+    {
+      "id": "eng-tw-correction-parallel-010",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "One of the four sentences given in each question is grammatically wrong. That alternative is your answer:-",
+      "options": [
+        "Neither you nor I am in a sound position.",
+        "Laziness is detrimental for success",
+        "He begged the favor of my granting him leave",
+        "Your action is not in conformity with the law"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Detrimental' takes the preposition 'to' (detrimental to success), not 'for'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q92"
+    },
+    {
+      "id": "eng-tw-correction-parallel-011",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Select the correct sentence:",
+      "options": [
+        "The man was tall who stole my bag.",
+        "The man stole my bag who was tall.",
+        "The man who stole my bag was tall.",
+        "The man was tall who is stealing tall my bag."
+      ],
+      "correctIndex": 2,
+      "explanation": "A relative clause ('who stole my bag') must immediately follow its antecedent ('The man').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q126"
+    },
+    {
+      "id": "eng-tw-correction-parallel-012",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Which of the following sentences is the correct one?",
+      "options": [
+        "My father was in hospital during six weeks in summer.",
+        "In summer during six weeks my father was in hospital.",
+        "My father was in a hospital during six weeks in summer",
+        "My father was in hospital for six weeks during the summer."
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'for' + duration ('for six weeks') and 'during' + named period ('during the summer').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q143"
+    },
+    {
+      "id": "eng-tw-correction-parallel-013",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "The sentence with correct punctuation-",
+      "options": [
+        "Maria my student, is on leave today",
+        "Maria my student is on leave today",
+        "Maria, my student, is on leave today",
+        "Maria my student is, on leave today"
+      ],
+      "correctIndex": 2,
+      "explanation": "Non-restrictive appositive ('my student') must be enclosed by two commas.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q185"
+    },
+    {
+      "id": "eng-tw-correction-parallel-014",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "The correct sentence of the following-",
+      "options": [
+        "A new cabinet has been sworn in Dhaka",
+        "A new cabinet has been sworn a Dhaka",
+        "A new cabinet has been sworn by in Dhaka",
+        "A new cabinet has sworn in Dhaka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Idiom: 'swear in' (passive: 'has been sworn in'). Note: strictly 'sworn in in Dhaka', BCS keyed (a).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q186"
+    },
+    {
+      "id": "eng-tw-correction-parallel-015",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "She had faith in and hopes for the future",
+        "She had faith in and hopes for he future",
+        "She had faith in and hopes in the future",
+        "She had faith in and hopes in future"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each noun keeps its own required preposition: 'faith in' and 'hopes for'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q224"
+    },
+    {
+      "id": "eng-tw-correction-parallel-016",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The matter was informed to the police.",
+        "The matter has informed to the police.",
+        "The police was informed of the matter.",
+        "The police were informed of the matter."
+      ],
+      "correctIndex": 3,
+      "explanation": "'Police' is always plural ('were') and 'inform' takes 'of' ('informed of the matter').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q226"
+    },
+    {
+      "id": "eng-tw-correction-parallel-017",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Which one is a correct sentence?",
+      "options": [
+        "The doctor found my pulse.",
+        "The doctor took my pulse.",
+        "The doctor examined my pulse.",
+        "The doctor saw my pulse."
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard collocation is 'take someone's pulse' / 'feel someone's pulse' (note: BCS 10th/11th also keyed 'examined/felt'; 'took my pulse' is standard idiomatic English).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q228"
+    },
+    {
+      "id": "eng-tw-correction-parallel-018",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Choose the wrong sentence:",
+      "options": [
+        "He was always arguing with his brother.",
+        "His failure resulted for lack of attention.",
+        "When will you write to him about your plan?",
+        "Who was the boy you were all laughing at?"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Result' takes 'from' (cause) or 'in' (effect), never 'resulted for'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q230"
+    },
+    {
+      "id": "eng-tw-correction-parallel-019",
+      "topic": "BCS Prev • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "Rahim ate almost the whole fish",
+        "Rahim almost ate the whole fish",
+        "Almost Rahim ate the whole fish",
+        "Rahim ate the whole fish almost"
+      ],
+      "correctIndex": 0,
+      "explanation": "Place the modifier 'almost' right before what it modifies ('almost the whole fish').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q231"
+    },
+    {
+      "id": "eng-tw-correction-parallel-020",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Replace the underlined part with the grammatically correct option: Unable to reach a conclusion, [the negotiation between the two parties kept getting elongated].",
+      "options": [
+        "the negotiation between the two parties kept getting elongated.",
+        "the negotiation among the two parties kept getting elongated.",
+        "the two parties kept elongating the negotiation.",
+        "there was a lengthy negotiation between the two parties."
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যের শুরুর modifier 'Unable to reach a conclusion' সরাসরি 'the two parties'-কে নির্দেশ করে, তাই dangling modifier এড়াতে অপশন C সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q17"
+    },
+    {
+      "id": "eng-tw-correction-parallel-021",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Replace the underlined part with the grammatically correct option: One view of the economy contends that a large drop in oil prices should eventually lead to [lowering interest rates, as well as lowering fears about inflation], a rally in stocks and bonds, and a weakening of the dollar.",
+      "options": [
+        "lowering interest rates, as well as lowering fears about inflation.",
+        "a lowering of interest rates and of fears about inflation.",
+        "a lowering of interest rates, along with fears about inflation.",
+        "interest rates being lowered, along with fears about inflation"
+      ],
+      "correctIndex": 1,
+      "explanation": "তালিকার অন্য noun phrase-গুলোর (a rally..., a weakening...) সঙ্গে parallelism বজায় রাখতে 'a lowering of interest rates and of fears about inflation' (অপশন B) সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q18"
+    },
+    {
+      "id": "eng-tw-correction-parallel-022",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Replace the underlined part with the grammatically correct option: [Presumed to be genetic or partially genetic in origin, about five in every 200 children are born with a severe disorder].",
+      "options": [
+        "Presumed to be genetic or partially genetic in origin, about five in every 200 children are born with a severe disorder.",
+        "Born with a severe disorder presumed to be genetic or partially genetic in origin, are about five in every 200 children.",
+        "About five in every 200 children are born with a severe disorder presumed to be genetic or partially genetic in origin.",
+        "About five in every 200 children, presumed to be genetic or partially genetic in origin, are born with a severe disorder."
+      ],
+      "correctIndex": 2,
+      "explanation": "মূল বাক্যে modifier-এর ব্যবহার ভুল ছিল; 'presumed to be genetic...' অংশটি disorder-কে modify করে, তাই অপশন C ব্যাকরণগতভাবে সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q19"
+    },
+    {
+      "id": "eng-tw-correction-parallel-023",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Replace the underlined part with the grammatically correct option: Teratomas are unusual forms of cancer [because they are composed of tissues such as tooth and bone] not normally found in the organ in which the tumour appears.",
+      "options": [
+        "because they are composed of tissues such as tooth and bone.",
+        "because they are composed of tissues like tooth and bone that are",
+        "because they are composed of tissues, like tooth and bone, tissues",
+        "in that they are composed of tissues such as tooth and bone, tissues"
+      ],
+      "correctIndex": 3,
+      "explanation": "অস্বাভাবিক হওয়ার নির্দিষ্ট দিক বোঝাতে 'in that' এবং 'not normally found...' অংশটির সঙ্গে সংযোগ রাখতে 'tissues' পুনরুল্লেখ করায় অপশন E (চতুর্থ অপশন) সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q20"
+    },
+    {
+      "id": "eng-tw-correction-parallel-024",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Select the phrase that produces the most correct sentence: Rizwan admired the speed with which he completed the work and [appreciating the method adopted by him].",
+      "options": [
+        "appreciating the method adopted by him",
+        "appreciate the method being adopted",
+        "appreciated the method adopted",
+        "appreciate the method of adoption"
+      ],
+      "correctIndex": 2,
+      "explanation": "'and'-এর পূর্বের clause-টি past indefinite ('admired') হওয়ায় পরের verb-টিও past indefinite ('appreciated') হবে; তাই অপশন C সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q17"
+    },
+    {
+      "id": "eng-tw-correction-parallel-025",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Select the phrase that produces the most correct sentence: The pharmacist [hadn't hardly any of those kind] of medicines.",
+      "options": [
+        "hadn't hardly any of those kind",
+        "had hardly any of those kinds",
+        "had hardly not any of those kinds",
+        "had scarcely any of those kind"
+      ],
+      "correctIndex": 1,
+      "explanation": "'hardly' নিজেই negative অর্থ দেয় বলে এর সাথে 'not' বসে না, এবং 'those' plural হওয়ায় 'kinds' হবে; তাই অপশন B সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q18"
+    },
+    {
+      "id": "eng-tw-correction-parallel-026",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Select the phrase that produces the most correct sentence: They [were all shocked] at his failure in the competition.",
+      "options": [
+        "were all shocked",
+        "were shocked at all",
+        "had all shocked at",
+        "had all shocked by"
+      ],
+      "correctIndex": 0,
+      "explanation": "বিস্মিত বা হতবাক হওয়া বোঝাতে passive voice-এ 'were all shocked at' ব্যবহৃত হয়, তাই মূল অংশটিই (অপশন A) সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q20"
+    },
+    {
+      "id": "eng-tw-correction-parallel-027",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "I had never realized that if an innocent act like this could land a man into trouble. (Improve 'that if an innocent act')",
+      "options": [
+        "that even an innocent act",
+        "what an innocent act",
+        "what an innocent act",
+        "No improvement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Underlined অংশে 'if' বসবে না কারণ 'if'-এর পূর্বে 'that' বসার কারণে একটি clause হবে এবং 'if' যুক্ত করলে আরেকটি clause দরকার। তাই 'that even an innocent act' যুক্তিযুক্ত।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q21"
+    },
+    {
+      "id": "eng-tw-correction-parallel-028",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Predictions twenty years ago that the phonograph record was about to become obsolete have proven to be true. (Improve 'Predictions twenty years ago that')",
+      "options": [
+        "Predictions twenty years ago that",
+        "Predictions twenty years ago,",
+        "twenty years ago, predictions that",
+        "Predictions, twenty years ago"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conjunction হিসেবে 'that' বসলে that-যুক্ত clause-এর আগে বা পরে কমা বসে না। তাই মূল বাক্যটিই (অপশন A) সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q22"
+    },
+    {
+      "id": "eng-tw-correction-parallel-029",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I have a decent house to live.",
+        "I have a decent house to live in.",
+        "I have a decent houses to live in.",
+        "I have decent houses to live."
+      ],
+      "correctIndex": 1,
+      "explanation": "বাড়িতে বসবাস করা বোঝাতে 'house to live in' ব্যবহার করতে হয় এবং singular article 'a'-এর পর 'house' বসে; তাই 'I have a decent house to live in.' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q30"
+    },
+    {
+      "id": "eng-tw-correction-parallel-030",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify which underlined segment is incorrect: 'Without' (A) hard work, there 'is' (B) 'hardly any' (C) chance of 'success' (D). 'No error' (E).",
+      "options": [
+        "Without",
+        "is",
+        "hardly any",
+        "No (error)"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রদত্ত বাক্যটিতে ব্যাকরণগত কোনো ভুল নেই, অর্থাৎ বাক্যটি সম্পূর্ণ শুদ্ধ ('No error')।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q21"
+    },
+    {
+      "id": "eng-tw-correction-parallel-031",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify which underlined segment is incorrect: I 'told' (A) my two children to 'split' (B) the pie 'among' (C) 'themselves' (D).",
+      "options": [
+        "told",
+        "split",
+        "among",
+        "themselves"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুইয়ের মধ্যে বোঝাতে 'between' এবং অনেকের মধ্যে বোঝাতে 'among' বসে। এখানে 'two children' থাকায় 'among'-এর পরিবর্তে 'between' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q22"
+    },
+    {
+      "id": "eng-tw-correction-parallel-032",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify which underlined segment is incorrect: I 'do not understand' (A) why you 'delay' (B) everything 'till' (C) the 'eleven hour' (D).",
+      "options": [
+        "do not understand",
+        "delay",
+        "till",
+        "eleven hour"
+      ],
+      "correctIndex": 2,
+      "explanation": "'At the eleventh hour' একটি idiom যার অর্থ শেষ মুহূর্তে; তাই এখানে 'till'-এর স্থলে 'at' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q23"
+    },
+    {
+      "id": "eng-tw-correction-parallel-033",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify which underlined segment is incorrect: 'Anyone' (A) who 'have' (B) an interest 'in finance' (C) can 'study' (D) this course.",
+      "options": [
+        "Anyone",
+        "have",
+        "in finance",
+        "study"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Anyone' একটি singular subject হওয়ায় relative pronoun 'who'-এর পর singular verb 'has' বসবে ('have' ভুল)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q24"
+    },
+    {
+      "id": "eng-tw-correction-parallel-034",
+      "topic": "Petrobangla • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify which underlined segment is incorrect: 'It is' (A) an erroneous assumption 'that' (B) hard work and grades 'are' (C) 'close' (D) related.",
+      "options": [
+        "It is",
+        "that",
+        "are",
+        "close"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Related' (adjective)-কে modify করার জন্য adverb প্রয়োজন; তাই 'close'-এর পরিবর্তে 'closely' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q25"
+    },
+    {
+      "id": "eng-tw-correction-parallel-035",
+      "topic": "BUET Non-Dept • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Identify the correct sentence-",
+      "options": [
+        "She had faith in and hopes for the future.",
+        "She had faith and hopes for the future.",
+        "She had faith and hopes in the future.",
+        "She had faith and hopes in future."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Faith' takes the preposition 'in' and 'hopes' takes 'for', so both prepositions must be stated.",
+      "examTaker": "BUET",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q20"
+    },
+    {
+      "id": "eng-tw-correction-parallel-036",
+      "topic": "BUET Non-Dept • Correction & Parallelism",
+      "difficulty": "Standard",
+      "question": "Which one is the correct sentence?",
+      "options": [
+        "I prefer read to write",
+        "I prefer reading than writing",
+        "I prefer more reading than writing",
+        "I prefer reading to writing"
+      ],
+      "correctIndex": 3,
+      "explanation": "The verb 'prefer' takes gerunds joined by the preposition 'to' ('prefer X to Y').",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q28"
+    }
+  ]
+}

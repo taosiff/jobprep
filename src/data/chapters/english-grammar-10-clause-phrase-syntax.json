@@ -1,0 +1,1009 @@
+{
+  "id": "english-grammar-10-clause-phrase-syntax",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "10. Clauses, Phrases, Transformation, Inversion & Parts of Speech",
+  "subtitle": "Combined 58 MCQs — Phenom's IBA (5) • BCS (30) • Petrobangla (16) • BUET (7)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 5 |\n| Prev BCS English (10th–45th) | 30 |\n| Petrobangla Prev (Eminent) | 16 |\n| BUET Based Non-Dept Prev | 7 |\n| **Total** | **58** |\n\n---\n\n## Quick Exam Cheat-Sheet: Clauses, Phrases, Inversion, Tags & Parts of Speech\n\n| Concept | Quick Test / Rule | Example |\n|---|---|---|\n| **Noun Clause** | Replace the entire clause with **`it`** / **`something`** | `I know that he is honest.` (`I know IT.`) |\n| **Adjective Clause** | Describes a **noun** right before it (`who, which, that, where`) | `The book that I bought is lost.` |\n| **Adverbial Clause** | Answers *when, where, why, how, condition, contrast* | `He came when I called.` |\n| **Negative Inversion** | Starting with `Hardly, Scarcely, Seldom, Rarely, Never, Little, Not only, Only after` → **`Aux + S + V`** | `Seldom HAVE I seen such courage.` |\n| **Embedded Question** | Question inside a statement → **`S + V` order** (NO inversion!) | `Can you tell me where he lives?` *(NOT `where does he live?`)* |\n| **Tag Questions** | Positive → negative tag; Negative (`hardly, seldom, never, few, little`) → positive tag | `I am late, aren't I?` • `He seldom comes, does he?` • `Let's go, shall we?` |\n| **Parts of Speech by Position** | Function in sentence decides part of speech, NOT spelling! | `He runs fast` (adverb) vs `a fast train` (adj) vs `keep a fast` (noun) |",
+  "summaryPoints": [
+    "Clause identification test: replace with 'it' → Noun Clause; modifies preceding noun → Adj Clause; shows time/reason/condition → Adv Clause.",
+    "Negative adverbs at the start of a sentence ALWAYS trigger auxiliary-subject inversion ('Never have I...').",
+    "Embedded questions use statement order ('Do you know what time it is?', NOT 'is it').",
+    "Tag question traps: 'I am → aren't I?', 'Let's → shall we?', 'Everybody/Nobody → they', negative adverbs → positive tag."
+  ],
+  "quickFormulasOrRules": [
+    "Replace with 'it' = Noun Clause • Modifies noun = Adj Clause.",
+    "Neg Adverb at start → Aux + S + V (Inversion).",
+    "Embedded Q → wh- + Subject + Verb.",
+    "I am → aren't I? • Let's → shall we? • Imperative → will you?"
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-clause-syntax-fc-01",
+      "front": "Fastest test to identify a Noun Clause?",
+      "back": "Replace the whole clause with 'it' or 'something' — if grammatical, it's a Noun Clause!",
+      "mnemonic": "Sub 'it' → Noun!",
+      "tag": "Clauses"
+    },
+    {
+      "id": "eng-tw-clause-syntax-fc-02",
+      "front": "Difference between a Clause and a Phrase?",
+      "back": "A Clause has its own Subject + Finite Verb; a Phrase does NOT.",
+      "mnemonic": "Clause = S + finite V!",
+      "tag": "Syntax"
+    },
+    {
+      "id": "eng-tw-clause-syntax-fc-03",
+      "front": "Fix: 'Never I have seen such a mess.'",
+      "back": "'Never HAVE I seen such a mess.' (Negative adverb at start forces inversion!)",
+      "mnemonic": "Neg Front → Aux before S!",
+      "tag": "Inversion"
+    },
+    {
+      "id": "eng-tw-clause-syntax-fc-04",
+      "front": "Fix: 'Do you know where does he live?'",
+      "back": "'Do you know where he lives?' (Embedded question uses normal S+V order!)",
+      "mnemonic": "Inside a Q → normal S+V!",
+      "tag": "Embedded Q"
+    },
+    {
+      "id": "eng-tw-clause-syntax-fc-05",
+      "front": "Tag questions for: 'I am', 'Let's go', 'Nobody called', 'He hardly works'?",
+      "back": "aren't I? • shall we? • did they? • does he?",
+      "mnemonic": "4 classic BCS/IBA tag traps!",
+      "tag": "Tag Q"
+    },
+    {
+      "id": "eng-tw-clause-syntax-fc-06",
+      "front": "How to identify Part of Speech of a word like 'fast' or 'well'?",
+      "back": "Check what it modifies: noun → Adj; verb/adj/adv → Adv; subject/object → Noun.",
+      "mnemonic": "Function > Spelling!",
+      "tag": "Parts of Speech"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-clause-syntax-001",
+      "topic": "Phenom's IBA • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Shihab runs quite fast. Here always a/an",
+      "options": [
+        "Prepositions",
+        "Adverb",
+        "Adjective",
+        "Verb"
+      ],
+      "correctIndex": 3,
+      "explanation": "always Adverb I verb modifier I",
+      "examTaker": "IBA",
+      "sourceTag": "Adjective & Adverb",
+      "yearTag": "Junot Fild Offcer.2019"
+    },
+    {
+      "id": "eng-tw-clause-syntax-002",
+      "topic": "Phenom's IBA • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Rarely _____ seen from water.",
+      "options": [
+        "spotted frogs",
+        "Strong",
+        "have spotted frogs",
+        "are spotted frogs"
+      ],
+      "correctIndex": 0,
+      "explanation": "sooner + Auxiliary verb + Subject + Verb Past Participle + Object. Sentence-t Passive form •TQ Subject + verb inversion spotted frogs Not onlv.....hut also",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.51"
+    },
+    {
+      "id": "eng-tw-clause-syntax-003",
+      "topic": "Phenom's IBA • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The negative form of 'Man is mortal' is_____",
+      "options": [
+        "Man is immortal",
+        "Man is not mortal",
+        "Man is never mortal",
+        "Man is not immortal"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Man is mortal' Transformation Man is not immortal.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.42"
+    },
+    {
+      "id": "eng-tw-clause-syntax-004",
+      "topic": "Phenom's IBA • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The sentence, 'What a delicious meal' is a/an_____",
+      "options": [
+        "senteme",
+        "Imperative sentence",
+        "Optative sentence",
+        "Exclamatory sentence"
+      ],
+      "correctIndex": 3,
+      "explanation": "sentence Exclamatory sentence I",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.44"
+    },
+    {
+      "id": "eng-tw-clause-syntax-005",
+      "topic": "Phenom's IBA • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "All such students P : get success Q : who are honest and hardworking R : and recognition S : in every walk of life BMk L\". l",
+      "options": [
+        "SPRQ OPRQS",
+        "QPRS",
+        "PSRQ",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sequence Relative pronoun Q Subject verb p Success and R adverb S QPRS I o @ RPQS : When he verb \"M\" did",
+      "examTaker": "IBA",
+      "sourceTag": "Sentence Rearrangement",
+      "yearTag": "MTO-201T"
+    },
+    {
+      "id": "eng-tw-clause-syntax-006",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Identify the imperative sentence:",
+      "options": [
+        "Shut up!",
+        "Shahin is playing football.",
+        "I shall cook dinner now.",
+        "What is your name?"
+      ],
+      "correctIndex": 0,
+      "explanation": "An imperative sentence expresses a command or request and starts with a base verb ('Shut up!').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q5"
+    },
+    {
+      "id": "eng-tw-clause-syntax-007",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'Call me if you have any problems regarding your work.' Here 'regarding' is a/an —",
+      "options": [
+        "gerund",
+        "apposition",
+        "preposition",
+        "conjunction"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Regarding' means 'concerning / about' and functions as a preposition before the noun phrase 'your work'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q29"
+    },
+    {
+      "id": "eng-tw-clause-syntax-008",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'Come on, it's time to go home.' Here 'home' is a/an —",
+      "options": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Home' modifies the verb 'go' (answering 'where?'), so it is an adverb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q31"
+    },
+    {
+      "id": "eng-tw-clause-syntax-009",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.' In this sentence the verb 'arrived' is —",
+      "options": [
+        "intransitive",
+        "transitive",
+        "causative",
+        "defective"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Arrive' does not take a direct object, so it is an intransitive verb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q32"
+    },
+    {
+      "id": "eng-tw-clause-syntax-010",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'To win a prize is my ambition.' The underlined part ('To win a prize') of the sentence is a/an —",
+      "options": [
+        "adjective phrase",
+        "noun phrase",
+        "adverb phrase",
+        "conjunctional phrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "'To win a prize' acts as the subject of the verb 'is', so it functions as a noun phrase.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q33"
+    },
+    {
+      "id": "eng-tw-clause-syntax-011",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'Who's that?' In this sentence 'that' is a/an —",
+      "options": [
+        "pronoun",
+        "conjunction",
+        "adjective",
+        "adverb"
+      ],
+      "correctIndex": 0,
+      "explanation": "'That' stands alone referring to a person, so it is a demonstrative pronoun.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q34"
+    },
+    {
+      "id": "eng-tw-clause-syntax-012",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'I shall help you provided you obey me.' Here the underlined word ('provided') is a/an —",
+      "options": [
+        "adverb",
+        "adjective",
+        "conjunction",
+        "verb"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Provided (that)' joins two clauses expressing a condition, so it is a subordinating conjunction.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q35"
+    },
+    {
+      "id": "eng-tw-clause-syntax-013",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Which 'but' is a preposition?",
+      "options": [
+        "It is but right to admit our faults.",
+        "What can we do but sit and wait?",
+        "We tried hard, but did not succeed.",
+        "There is no one but likes him."
+      ],
+      "correctIndex": 1,
+      "explanation": "In (b), 'but' means 'except' (preposition). In (a) it is an adverb ('only'), in (c) a conjunction, in (d) a relative pronoun.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q36"
+    },
+    {
+      "id": "eng-tw-clause-syntax-014",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'He ran with great speed.' The underlined part ('with great speed') of the sentence is a-",
+      "options": [
+        "noun phrase",
+        "adjective phrase",
+        "participle phrase",
+        "adverb phrase"
+      ],
+      "correctIndex": 3,
+      "explanation": "'With great speed' modifies the verb 'ran' (how he ran), so it is an adverb phrase.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q39"
+    },
+    {
+      "id": "eng-tw-clause-syntax-015",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The warning of the authority falls on deaf ears. Here 'warning' does the function of-",
+      "options": [
+        "adverb",
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "correctIndex": 3,
+      "explanation": "Preceded by 'The' and followed by 'of', 'warning' functions as a noun (subject of 'falls').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q44"
+    },
+    {
+      "id": "eng-tw-clause-syntax-016",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'There was a small reception following the wedding.' The word 'following' in the sentence above is a/an-",
+      "options": [
+        "adjective",
+        "adverb",
+        "Preposition",
+        "noun"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Following' means 'after' before the noun phrase 'the wedding', so it is a preposition.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q46"
+    },
+    {
+      "id": "eng-tw-clause-syntax-017",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Select the right compound structure of the sentence: \"Though he is poor, he is honest\".",
+      "options": [
+        "He is poor and honest",
+        "As he is poor, he is honest",
+        "He is poor but honest",
+        "Since he is poor, he is honest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Complex 'Though...' converts to a compound sentence using the coordinating conjunction 'but'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q51"
+    },
+    {
+      "id": "eng-tw-clause-syntax-018",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "'Strike while the iron is hot' is an example of-",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverbial clause",
+        "Subordinate clause"
+      ],
+      "correctIndex": 2,
+      "explanation": "'While the iron is hot' tells when to strike, making it an adverbial clause of time.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q54"
+    },
+    {
+      "id": "eng-tw-clause-syntax-019",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "\"A rolling stone gathers no moss\" The complex form of the sentence is-",
+      "options": [
+        "Since a stone is rolling, it gathers no moss.",
+        "Though a stone rolls, it gathers no moss.",
+        "A stone what rolls gather no moss.",
+        "A stone that rolls gathers no moss."
+      ],
+      "correctIndex": 3,
+      "explanation": "Expand the participle 'rolling' into a relative clause: 'A stone that rolls gathers no moss.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q58"
+    },
+    {
+      "id": "eng-tw-clause-syntax-020",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The mother sat vigilantly beside the sick baby. Here 'vigilantly' is-",
+      "options": [
+        "a noun",
+        "an adverb",
+        "an adjective",
+        "none of three"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Vigilantly' modifies the verb 'sat' (how she sat), so it is an adverb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q59"
+    },
+    {
+      "id": "eng-tw-clause-syntax-021",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Frailty the name is women. Here \"Frailty\" is-",
+      "options": [
+        "A noun",
+        "An adjective",
+        "An adverb",
+        "A verb"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Frailty' is an abstract noun (from 'frail').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q61"
+    },
+    {
+      "id": "eng-tw-clause-syntax-022",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "He worked with all sincerity. The phrase 'with all sincerity' is-",
+      "options": [
+        "A noun phrase.",
+        "An adjective phrase.",
+        "An infinitive phrase.",
+        "An adverbial phrase."
+      ],
+      "correctIndex": 3,
+      "explanation": "'With all sincerity' modifies the verb 'worked' (manner), so it is an adverbial phrase.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q66"
+    },
+    {
+      "id": "eng-tw-clause-syntax-023",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "This is the book I lost. Here 'I lost' is-",
+      "options": [
+        "A noun clause.",
+        "An adverbial clause.",
+        "An adjective clause.",
+        "None of the three."
+      ],
+      "correctIndex": 2,
+      "explanation": "'I lost' (= that I lost) modifies the noun 'book', so it is an adjective (relative) clause.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q67"
+    },
+    {
+      "id": "eng-tw-clause-syntax-024",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "\"He was a rather disagreeable man.\" Here the word disagreeable is a/an-",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Preposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Disagreeable' modifies the noun 'man', so it is an adjective.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q76"
+    },
+    {
+      "id": "eng-tw-clause-syntax-025",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "I am in the process of collecting material for my story. The underlined word ('material') is a/an-",
+      "options": [
+        "Verb",
+        "Adverb",
+        "Adjective",
+        "Noun"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Material' is the object of the gerund 'collecting', functioning as a noun.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q79"
+    },
+    {
+      "id": "eng-tw-clause-syntax-026",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Choose the suitable word/phrase to fill the blanks: After food has been dried or canned ___ for later consumption.",
+      "options": [
+        "it should be stored",
+        "that it should be stored",
+        "should be stored",
+        "which should be stored"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the adverbial clause 'After food has been dried or canned', an independent main clause ('it should be stored') is required.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q89"
+    },
+    {
+      "id": "eng-tw-clause-syntax-027",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Identify the imperative sentence.",
+      "options": [
+        "I shall go to college.",
+        "Motin is singing a song.",
+        "Stand up.",
+        "It has been raining since morning."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Stand up.' is a command (imperative sentence).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q113"
+    },
+    {
+      "id": "eng-tw-clause-syntax-028",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "Why have you done this?",
+        "Why you had done this?",
+        "Why you have done this?",
+        "Why did you done this?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct WH-questions invert auxiliary and subject: 'Why have you done this?'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q118"
+    },
+    {
+      "id": "eng-tw-clause-syntax-029",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The day of my sister's marriage is drawing (near). The bracketed word is a/an-",
+      "options": [
+        "adjective",
+        "verb",
+        "preposition",
+        "adverb"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Near' modifies the verb 'is drawing' (where/how close), so it is an adverb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q142"
+    },
+    {
+      "id": "eng-tw-clause-syntax-030",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "Why you have done this?",
+        "Why did you have done this?",
+        "Why have you done this?",
+        "Why you had done this?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Direct WH-question requires auxiliary before subject: 'Why have you done this?'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q190"
+    },
+    {
+      "id": "eng-tw-clause-syntax-031",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Can you tell me where ___?",
+      "options": [
+        "Does Mr. Ali live",
+        "Mr. Ali doesn't live",
+        "Mr. Ali lives",
+        "Lives Mr. Ali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Embedded question uses statement word order: 'where Mr. Ali lives'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q198"
+    },
+    {
+      "id": "eng-tw-clause-syntax-032",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the noun of the word 'Waste'?",
+      "options": [
+        "Waste",
+        "Wasting",
+        "Wastage",
+        "Wasteful"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Wastage' is the derived noun form (alongside 'waste' itself; BCS keys 'Wastage').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q205"
+    },
+    {
+      "id": "eng-tw-clause-syntax-033",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the adjective of the word 'Heart'?",
+      "options": [
+        "Heart",
+        "Hearten",
+        "Heartening",
+        "Heartful"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Heartening' (encouraging) is an adjective derived from 'heart'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q206"
+    },
+    {
+      "id": "eng-tw-clause-syntax-034",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the verb of the word 'shortly'?",
+      "options": [
+        "Short",
+        "Shorter",
+        "Shorten",
+        "Shortness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Suffix '-en' forms the verb 'shorten'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q207"
+    },
+    {
+      "id": "eng-tw-clause-syntax-035",
+      "topic": "BCS Prev • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "May Allah help you. What kind of sentence is this?",
+      "options": [
+        "Assertive",
+        "Imperative",
+        "Optative",
+        "Exclamatory"
+      ],
+      "correctIndex": 2,
+      "explanation": "A sentence expressing a wish or prayer ('May...') is an Optative sentence.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q212"
+    },
+    {
+      "id": "eng-tw-clause-syntax-036",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Select the phrase that produces the most correct sentence: No sooner [do the bells ring] than the curtain rose.",
+      "options": [
+        "did the bell ring",
+        "did the bells ring",
+        "had the bell rang",
+        "had the bell rung"
+      ],
+      "correctIndex": 3,
+      "explanation": "'No sooner ... than' কাঠামোতে পরের clause past indefinite হলে 'No sooner'-এর পরে inverted past perfect ('had + subject + V3') বসে; তাই 'had the bell rung' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q19"
+    },
+    {
+      "id": "eng-tw-clause-syntax-037",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "Why have you done this?",
+        "Why you have done this?",
+        "Why did you have done this?",
+        "Why you had done this?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Interrogative sentence হওয়ায় Auxiliary verb-কে অবশ্যই W/H word-এর পরে ও subject-এর পূর্বে বসাতে হবে। তাই 'Why have you done this?' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q15"
+    },
+    {
+      "id": "eng-tw-clause-syntax-038",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Never ____ heard of such a thing.",
+      "options": [
+        "I have",
+        "did I",
+        "I did",
+        "have I"
+      ],
+      "correctIndex": 3,
+      "explanation": "Never, hardly, seldom ইত্যাদি negative adverbial বাক্যের শুরুতে বসলে inversion হয় (adverbial + auxiliary + sub + verb)। 'heard' (V3) থাকায় 'have I' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q21"
+    },
+    {
+      "id": "eng-tw-clause-syntax-039",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The adverb form of the word 'heart' is -",
+      "options": [
+        "heartened",
+        "heartily",
+        "hearty",
+        "heartening"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Heart' (Noun)-এর adjective হলো 'hearty' এবং adverb form হলো 'heartily'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q16"
+    },
+    {
+      "id": "eng-tw-clause-syntax-040",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Which one is the Adjective?",
+      "options": [
+        "Beauty",
+        "Beautiful",
+        "Beautification",
+        "Beautifying"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beauty হলো Noun, Beautify হলো Verb, Beautiful হলো Adjective এবং Beautifully হলো Adverb।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q19"
+    },
+    {
+      "id": "eng-tw-clause-syntax-041",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Mr. Rahman teaches very well, isn't he?",
+        "Mr. Rahman teaches very well, doesn't he?",
+        "Mr. Rahman teaches very well, didn't he?",
+        "Mr. Rahman teaches very well, weren't he?"
+      ],
+      "correctIndex": 1,
+      "explanation": "মূল বাক্যটি Present Indefinite Tense এবং affirmative ('teaches') হওয়ায় এর tag question হবে 'doesn't he?'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q33"
+    },
+    {
+      "id": "eng-tw-clause-syntax-042",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The word 'Plunge' is a/an –",
+      "options": [
+        "Pronoun",
+        "Adjective",
+        "Verb",
+        "Adverb"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Plunge' একটি Verb, যার অর্থ ঝাঁপ দেওয়া বা ডুবিয়ে দেওয়া।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q44"
+    },
+    {
+      "id": "eng-tw-clause-syntax-043",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "She has not been there before, hasn't she? (Select the correct tag for 'hasn't she?')",
+      "options": [
+        "has she?",
+        "isn't she?",
+        "doesn't she?",
+        "hadn't she?"
+      ],
+      "correctIndex": 0,
+      "explanation": "মূল বাক্যটি নেতিবাচক (has not been) হওয়ায় এর tag question-টি ইতিবাচক 'has she?' হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q26"
+    },
+    {
+      "id": "eng-tw-clause-syntax-044",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Though he was very rich, he is still very unhappy is a –",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Conditional sentence"
+      ],
+      "correctIndex": 2,
+      "explanation": "Though, although, because, since, if ইত্যাদি subordinating conjunction দ্বারা যুক্ত একাধিক clause-বিশিষ্ট বাক্যকে Complex sentence বলে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q25"
+    },
+    {
+      "id": "eng-tw-clause-syntax-045",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "My hair grows very fast. Make it Exclamatory.",
+      "options": [
+        "How fast my hair grows!",
+        "What a fast my hair!",
+        "How fast does my hair grows.",
+        "How fast does my hair grows."
+      ],
+      "correctIndex": 0,
+      "explanation": "Assertive বাক্যে adjective/adverb-এর পূর্বে very থাকলে Exclamatory করার সময় 'How + adj/adv + subject + verb!' কাঠামো ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q26"
+    },
+    {
+      "id": "eng-tw-clause-syntax-046",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "কোনটি Verb?",
+      "options": [
+        "Cloth",
+        "Blood",
+        "Food",
+        "Feed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Feed হলো Verb, যার অর্থ খাওয়ানো বা খাদ্য জোগানো। অন্যদিকে Cloth, Blood এবং Food হলো Noun।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q34"
+    },
+    {
+      "id": "eng-tw-clause-syntax-047",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the adjective form of the word 'people'?",
+      "options": [
+        "populous",
+        "popularity",
+        "popular",
+        "popularize"
+      ],
+      "correctIndex": 0,
+      "explanation": "The noun 'people' has the verb form 'populate' and the adjective form 'populous'.",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q14"
+    },
+    {
+      "id": "eng-tw-clause-syntax-048",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the noun of the word 'waste'?",
+      "options": [
+        "waste",
+        "wasting",
+        "wastage",
+        "wasteful"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Waste' (verb) শব্দের noun form হলো 'wastage' (ব্যয়/অপচয়), adjective 'wasteful' এবং adverb 'wastefully'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Line Crew Level-1 2023 • Q21"
+    },
+    {
+      "id": "eng-tw-clause-syntax-049",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The word 'vital' is –",
+      "options": [
+        "a noun",
+        "an adverb",
+        "an adjective",
+        "a verb"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Vital' একটি adjective (অর্থ অত্যাবশ্যক); এর noun form 'vitality', verb 'vitalize' এবং adverb 'vitally'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q21"
+    },
+    {
+      "id": "eng-tw-clause-syntax-050",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Which is the verb of 'Short'?",
+      "options": [
+        "Short",
+        "Shortage",
+        "Shorten",
+        "Enshort"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Short' শব্দের verb form হলো 'Shorten' (ছোট করা)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q28"
+    },
+    {
+      "id": "eng-tw-clause-syntax-051",
+      "topic": "Petrobangla • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "He could not win but learnt a lot. Which parts of speech is the word 'but'?",
+      "options": [
+        "an adverb",
+        "a verb",
+        "an adjective",
+        "a conjunction"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাক্যটিতে 'but' দুটি clause ('He could not win' এবং 'He learnt a lot')-এর মধ্যে সংযোগ স্থাপন করেছে; তাই এটি একটি co-ordinating conjunction।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q13"
+    },
+    {
+      "id": "eng-tw-clause-syntax-052",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Adjective form of 'people'",
+      "options": [
+        "popularity",
+        "popular",
+        "populous",
+        "popularies"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Populous' (having a large population) is the adjective form directly derived from 'people'.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q17"
+    },
+    {
+      "id": "eng-tw-clause-syntax-053",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "\"Strike the iron while it is hot\" is an example of - .",
+      "options": [
+        "noun clause",
+        "adjective clause",
+        "adverbial clause",
+        "subordinate clause"
+      ],
+      "correctIndex": 2,
+      "explanation": "The clause 'while it is hot' modifies the verb 'strike' by expressing time, making it an adverbial clause.",
+      "examTaker": "BUET",
+      "sourceTag": "DESCO AE (20-05-2023) • Q24"
+    },
+    {
+      "id": "eng-tw-clause-syntax-054",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "What is the adjective form of the word 'People'?",
+      "options": [
+        "Populous",
+        "Popular",
+        "Popularity",
+        "Popularize"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Populous' (meaning densely populated) is the adjective form corresponding to 'people'.",
+      "examTaker": "BUET",
+      "sourceTag": "DESCO AE (20-05-2023) • Q27"
+    },
+    {
+      "id": "eng-tw-clause-syntax-055",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Verb of 'Number' is-",
+      "options": [
+        "number",
+        "numbering",
+        "enumerate",
+        "numerical"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Enumerate' is the formal verb form meaning to count or list one by one, derived from the same root as 'number'.",
+      "examTaker": "BUET",
+      "sourceTag": "EGCB (2023) • Q31"
+    },
+    {
+      "id": "eng-tw-clause-syntax-056",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "The adjective for 'love' is -",
+      "options": [
+        "lovable",
+        "lovely",
+        "lovingly",
+        "loved"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lovely' is the standard adjective form derived from the noun 'love'.",
+      "examTaker": "BUET",
+      "sourceTag": "ERLB AE (02-12-2022) • Q17"
+    },
+    {
+      "id": "eng-tw-clause-syntax-057",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "I dislike him because he is lazy. Which clause is present here?",
+      "options": [
+        "noun clause",
+        "adjective clause",
+        "adverbial clause",
+        "none"
+      ],
+      "correctIndex": 1,
+      "explanation": "As printed in the exam key, option খ (adjective clause) is given as the answer (though grammatically 'because he is lazy' functions as an adverbial clause of reason).",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q38"
+    },
+    {
+      "id": "eng-tw-clause-syntax-058",
+      "topic": "BUET Non-Dept • Clauses, Phrases & Syntax",
+      "difficulty": "Standard",
+      "question": "Make the negative sentence assertive: 'Always speak the truth'",
+      "options": [
+        "Never speak a lie.",
+        "Never speak the truth.",
+        "Never tell a lie.",
+        "Never tell the lie."
+      ],
+      "correctIndex": 2,
+      "explanation": "The negative transformation of the imperative 'Always speak the truth' without changing meaning is 'Never tell a lie.'",
+      "examTaker": "BUET",
+      "sourceTag": "BREB SAE (26-05-2023) • Q7"
+    }
+  ]
+}

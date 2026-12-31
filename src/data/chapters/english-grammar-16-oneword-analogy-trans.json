@@ -1,0 +1,722 @@
+{
+  "id": "english-grammar-16-oneword-analogy-trans",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "16. One-Word Substitution, Analogy & Translation",
+  "subtitle": "Combined 40 MCQs — Phenom's IBA (15) • BCS (0) • Petrobangla (21) • BUET (4)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 15 |\n| Prev BCS English (10th–45th) | 0 |\n| Petrobangla Prev (Eminent) | 21 |\n| BUET Based Non-Dept Prev | 4 |\n| **Total** | **40** |\n\n---\n\n## Quick Exam Cheat-Sheet: One-Word Substitution, Analogy & Translation\n\n| One-Word Root | Meaning | Key Examples |\n|---|---|---|\n| **`-cide`** | killing | `homicide` (human), `patricide` (father), `matricide` (mother), `fratricide` (brother), `regicide` (king), `infanticide` |\n| **`-phobia / -phile`** | fear / love | `claustrophobia` (enclosed), `xenophobia` (foreigners), `bibliophile` (books), `philanthropist` (mankind) |\n| **`-cracy / -archy`** | rule | `democracy, autocracy, bureaucracy, oligarchy (few), plutocracy (wealthy), anarchy (no rule), theocracy (religion)` |\n| **`-ist / -logist`** | person / specialist | `misanthrope` (hates people), `misogynist` (hates women), `polyglot` (many languages), `omniscient` (all-knowing) |\n\n| Analogy Strategy | Build a **tight, exact bridge sentence** between `A : B`, keep the **exact order** & **part of speech** (`Worker : Tool`, `Cause : Effect`, `Degree`, `Part : Whole`, `Lack of`). |\n|---|---|\n| **Translation Strategy** | Match **tense** (করেছি = Present Perfect; করছিলাম = Past Cont.), **voice**, and **idiomatic English** — reject word-for-word literal translations! |",
+  "summaryPoints": [
+    "Master Greek/Latin roots for One-Word Substitution: -cide (kill), -phobia (fear), -cracy/-archy (rule), -phil (love), mis- (hate).",
+    "For Analogies, always build a short, specific bridge sentence connecting Word A to Word B in exact order.",
+    "For Bangla↔English Translation, preserve exact tense, subject, and natural English idioms — avoid literal word-for-word traps."
+  ],
+  "quickFormulasOrRules": [
+    "-cide = kill • -phobia = fear • -phile = love • -cracy = rule • mis- = hate.",
+    "Analogy: Exact sentence bridge + Same order + Same part of speech.",
+    "Translation: Match Tense → Subject → Idiomatic phrasing."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-oneword-analogy-fc-01",
+      "front": "Distinguish: misanthrope, philanthropist, misogynist, polyglot?",
+      "back": "misanthrope = hates humans; philanthropist = loves/helps humans; misogynist = hates women; polyglot = speaks many languages.",
+      "mnemonic": "mis- = hate • phil- = love • anthrop = human • gyn = woman!",
+      "tag": "One-Word"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-fc-02",
+      "front": "Distinguish: oligarchy, plutocracy, theocracy, anarchy?",
+      "back": "rule by a few • rule by wealthy • rule by religion/priests • absence of government.",
+      "mnemonic": "pluto = wealth • theo = god • an- = none!",
+      "tag": "Government"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-fc-03",
+      "front": "Difference between 'optimist', 'pessimist', 'agnostic', 'atheist'?",
+      "back": "optimist (bright side), pessimist (dark side), agnostic (unsure if God exists), atheist (denies God).",
+      "mnemonic": "a-theist = no God • a-gnostic = not knowing!",
+      "tag": "Belief"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-fc-04",
+      "front": "Golden rule for solving Analogy questions?",
+      "back": "Make one exact, narrow sentence linking Pair 1 (e.g., 'A scalpel is a tool used by a surgeon'), then test Pair 2 in the SAME order.",
+      "mnemonic": "Bridge + Order + POS!",
+      "tag": "Analogy"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-fc-05",
+      "front": "Top trap in Bangla-to-English translation?",
+      "back": "Word-for-word literal translation or wrong tense (e.g., 'দুই ঘণ্টা ধরে বৃষ্টি হচ্ছে' → 'It has been raining for two hours', NOT 'is raining').",
+      "mnemonic": "Check Tense & Idiom!",
+      "tag": "Translation"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-oneword-analogy-001",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Hand : Nail",
+      "options": [
+        "Head : Hair",
+        "Foot: Toe",
+        "Paw : Claw",
+        "Ear : Nose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hand : Nail Paw : Claw analogy-qq",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.1"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-002",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Autonomous 11419), Subordinate SUBSIDY : SUPPORT",
+      "options": [
+        "Assistance : Endowment",
+        "Fund : Fellowship",
+        "Credit : Payment",
+        "Debt : Obligation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subsidy : Support = : analogy* OT- Debt : Obligation Assistance (%tog), Endowment F), Fund (Zü<), Fellowship Credit (Wtgt*u), Payment ('ftuü), Debt Obligation I DIVA : OPERA @ Producer : Theatre (D Director : Drama @ Conductor: Bus @ Thespian: Play O Trtqt...",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.7"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-003",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "SHRINE : PILGRIM",
+      "options": [
+        "Defeat : Loser",
+        "Election : Contestant",
+        "Rescue : Danger",
+        "Peak : Climber"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shrine : Pilgrim Peak Climber",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.17"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-004",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "'Trig is to 'Pistol' as 'Button' is to_____",
+      "options": [
+        "Cylinder",
+        "Shutter",
+        "Revolver",
+        "Elevator"
+      ],
+      "correctIndex": 3,
+      "explanation": "POI Trigger I Elevator button",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.18"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-005",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Reptile is to lizard as flower is to",
+      "options": [
+        "Petal",
+        "Alligator",
+        "Stem",
+        "Daisy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lizard Reptile Daisy Flower",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.21"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-006",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "PLUCK: QUIT",
+      "options": [
+        "verve : finch",
+        "O) gall : skimp",
+        "pride : grovel",
+        "charm : smile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Quit Verve Finch pride 8<): Grovel Charm : Smile Quit Pluck •w €iAir6VeI (G) Renegade : Indtan U) Vital : Church @ Disloyal : Colonies",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.29"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-007",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "The senile Old man let his saliva run all over his vest.",
+      "options": [
+        "Slobbered",
+        "Slubbered",
+        "Slabbered",
+        "Subbered"
+      ],
+      "correctIndex": 0,
+      "explanation": "v The senile old man let his saliva slobbered run all over his vest.",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.4"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-008",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Someone who attempts to be united with God thro ugh p rava*",
+      "options": [
+        "Pious",
+        "Mystic",
+        "Honorary",
+        "Saint"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pious- Mystic-WO@V;",
+      "examTaker": "IBA",
+      "sourceTag": "Analogy",
+      "yearTag": "Phenom's IBA Q.12"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-009",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Very confident behaviour, or intended to be noticed, especially by *e:-",
+      "options": [
+        "Exhibitionist (8) Charlatan",
+        "Flamboyant",
+        "Conversationalist",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exhibitionist_____ Charlatan- Flamboyant- Conversationalist- Flamboyant",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "Phenom's IBA Q.13"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-010",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A peru•n of \"rrned and di«riminating taste _____ LW. )",
+      "options": [
+        "illusionist",
+        "pariah",
+        "connoisseur",
+        "vernacular"
+      ],
+      "correctIndex": 2,
+      "explanation": "Illusionist (&t+)•, Pariah (vW at\"); Connoisseur; Vernacular 1 (Art) fiqtq, I Connoisseur I",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-011",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A remedy ror all diseaws. Bank Ltd. )",
+      "options": [
+        "Antiseptic",
+        "Drug",
+        "Panacea",
+        "Cure"
+      ],
+      "correctIndex": 3,
+      "explanation": "a remedy for all diseases; Cure_____ I",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "TAO-2018"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-012",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "•Sommne who enjoys or is good at talking with people 1",
+      "options": [
+        "Loudmouth Commentator",
+        "Conversationalist",
+        "Orator",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "Loudmouth Commentator (ETW%); Conversationalist (VT 47); Orator (Wt)",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "Jar,una Bank LY. (PO-2012"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-013",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Study of mankind Bank Ltd. 1",
+      "options": [
+        "Pathology",
+        "Etiology",
+        "Anthropology",
+        "Biology"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pathology- I Etiology_____ l; Anthropology-",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "TAO-2018"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-014",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "The study of the ancient societies is",
+      "options": [
+        "History",
+        "Bank Ltd. 1",
+        "Archeology",
+        "Anthropol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Archeology-",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "MTO-2018"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-015",
+      "topic": "Phenom's IBA • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Animals Who eat nesh of another animal_____",
+      "options": [
+        "maneater",
+        "beast",
+        "carnivorous",
+        "genocide"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cessation of arms before a formal treaty is signed during war_____ @ truce (b) armistice @ accord @ retreat Killing of one's own brother_____ @ murder (E) matricide @ fratricide genocide",
+      "examTaker": "IBA",
+      "sourceTag": "One-Word Substitution",
+      "yearTag": "Phenom's IBA Q.2"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-016",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A cure for all diseases is known as –",
+      "options": [
+        "Antidote",
+        "Purgative",
+        "Panacea",
+        "Placebo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Panacea অর্থ সর্বরোগের ঔষধ বা সব সমস্যার সমাধান।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q20"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-017",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Carpenter : Saw ::",
+      "options": [
+        "Runner : Sneakers",
+        "Seamstress : Scissors",
+        "Lawyer : brief",
+        "Painter : Brush"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carpenter (কাঠমিস্ত্রি) Saw (করাত) দিয়ে কাঠ কাটে; একইভাবে Seamstress (মহিলা দর্জি) Scissors (কাঁচি) দিয়ে কাপড় কাটে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q18"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-018",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Judge : Courthouse ::",
+      "options": [
+        "Carpenter : bench",
+        "Soldier : garrison",
+        "Physician : infirmary",
+        "Gun : hand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Judge (বিচারক) কাজ করে Courthouse (বিচারালয়)-এ; ঠিক একইভাবে Physician (ডাক্তার)-এর কর্মস্থল হলো Infirmary (হাসপাতাল)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "KGDCL Assistant Manager (General) 2021 • Q19"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-019",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Find the appropriate meaning of the English word: Adhere",
+      "options": [
+        "অভিনয় করা",
+        "জেগে থাকা",
+        "লেগে থাকা",
+        "পরিশ্রম করা"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adhere শব্দের অর্থ লেগে থাকা বা সেঁটে থাকা। অভিনয় করা- Act, জেগে থাকা- Awake এবং পরিশ্রম করা- Work।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q18"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-020",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Find the appropriate meaning of the English word: Oppress",
+      "options": [
+        "ঘোলাটে",
+        "নিপীড়ন",
+        "মিথ্যা",
+        "মারাত্মক"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oppress শব্দের অর্থ 'নিপীড়ন' বা অত্যাচার করা। ঘোলাটে- Turbid, মিথ্যা- Lie এবং মারাত্মক- Fatal।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q19"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-021",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Find the appropriate meaning of the English word: Concise",
+      "options": [
+        "সামঞ্জস্যপূর্ণ",
+        "সংক্ষিপ্ত",
+        "সাধনা",
+        "স্বাদহীন"
+      ],
+      "correctIndex": 1,
+      "explanation": "Concise শব্দের অর্থ সংক্ষিপ্ত। সামঞ্জস্যপূর্ণ- Consistent, সাধনা- Worship/Adoration এবং স্বাদহীন- Tasteless/Insipid।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q20"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-022",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Select the word that best matches the definition: A dwarfed ornamental tree or shrub grown in a tray or shallow pot -",
+      "options": [
+        "Topiary",
+        "Fabrication",
+        "Gardening",
+        "Bonsai"
+      ],
+      "correctIndex": 3,
+      "explanation": "একটি ছোট ট্রে বা অগভীর পাত্রের ভিতরে জন্মানো অতি ছোট আকারের সৌন্দর্যবর্ধনকারী বৃক্ষকে বনসাই (Bonsai) বলে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q25"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-023",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Select the word that best matches the definition: A composition that imitates or misrepresents somebody's usually in a humorous way -",
+      "options": [
+        "Charade",
+        "Idyll",
+        "Theocracy",
+        "Prototyping"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত অপশনগুলোর মধ্যে হাস্যরসাত্মক অনুকরণ বা ভান বোঝাতে বইয়ে 'Charade' সঠিক উত্তর হিসেবে নির্দেশিত হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q26"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-024",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Select the word that best matches the definition: A remedy for all diseases -",
+      "options": [
+        "Cure",
+        "Panacea",
+        "Panorama",
+        "Polyglot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Panacea অর্থ সর্বরোগহর বা সকল রোগের ঔষধ। Polyglot অর্থ বহু ভাষায় পণ্ডিত।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q27"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-025",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Select the word that best matches the definition: Something given or done as an expression of esteem -",
+      "options": [
+        "Verbatim",
+        "Stampede",
+        "Tribute",
+        "Lullaby"
+      ],
+      "correctIndex": 2,
+      "explanation": "কারো প্রতি শ্রদ্ধা প্রকাশের জন্য কোনো অভিব্যক্তি প্রকাশ বা অর্পণ করাকে Tribute বলে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q28"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-026",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "আমি, তুমি ও সে দায়ী। এর সঠিক ইংরেজি অনুবাদ–",
+      "options": [
+        "I, you and he is responsible.",
+        "I, he and you are responsible.",
+        "He, you and I are responsible.",
+        "I, you and he are responsible"
+      ],
+      "correctIndex": 3,
+      "explanation": "দোষ বা অপরাধ স্বীকার করার ক্ষেত্রে pronoun-এর ক্রম 123 (First, Second, Third person) হয় এবং plural verb 'are' বসে; তাই উত্তর D।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q16"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-027",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A man is known by the company he keeps. এর সঠিক বাংলা কোনটি?",
+      "options": [
+        "সঙ্গ দেখে লোক চেনা যায়।",
+        "বন্ধু দেখে লোক চেনা যায়।",
+        "পরিচিত দেখে লোক চেনা যায়।",
+        "সঙ্গ দোষে লোহা ভাসে।"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রবাদবাক্য 'A man is known by the company he keeps'-এর বইয়ে প্রদত্ত বাংলা অনুবাদ 'সঙ্গ দোষে লোহা ভাসে' (উত্তর D)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q18"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-028",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "এত কিন্তু কিন্তু করিওনা। এর সঠিক ইংরেজি অনুবাদ:",
+      "options": [
+        "But me no buts.",
+        "Why are you hesitating so much?",
+        "Why so hesitant?",
+        "Why do you hesitate?"
+      ],
+      "correctIndex": 0,
+      "explanation": "'এত কিন্তু কিন্তু করিওনা'-এর প্রচলিত ও সঠিক ইংরেজি অনুবাদ হলো 'But me no buts.'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q22"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-029",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "An adolescent is someone who is –",
+      "options": [
+        "Of age between 9–18 years.",
+        "Of age between 13–18 years",
+        "Preparing for audithood",
+        "Vulnerable to audithood"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adolescent অর্থ কিশোর, যার বয়স সাধারণত ১৩–১৮ বছরের মধ্যে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q29"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-030",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Meteorology is related to –",
+      "options": [
+        "study of animals",
+        "study of materials",
+        "study of meteors",
+        "study of weather"
+      ],
+      "correctIndex": 3,
+      "explanation": "Meteorology (আবহাওয়া বিজ্ঞান) হলো আবহাওয়া ও জলবায়ুর বৈজ্ঞানিক পাঠসংক্রান্ত বিদ্যা (study of weather)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q23"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-031",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A speech full of too many words is –",
+      "options": [
+        "a big speech",
+        "maiden speech",
+        "a verbose speech",
+        "important speech"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A verbose speech' means শব্দবহুল বক্তৃতা (a speech full of too many words). 'Maiden speech' means first speech.",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q13"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-032",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "The word \"to genuflect\" means –",
+      "options": [
+        "to be genuine",
+        "to reflect",
+        "to bend the knee",
+        "to be flexible"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Genuflect' অর্থ নতজানু হওয়া বা মাথা নত করে ভদ্রতা দেখানো (to bend the knee).",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q15"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-033",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "A person with the same name as another is called –",
+      "options": [
+        "Anonymous",
+        "Pseudonym",
+        "Nickname",
+        "Name sake"
+      ],
+      "correctIndex": 3,
+      "explanation": "একই নামে অভিহিত ব্যক্তি বা বস্তুকে 'namesake' (একনামা) বলা হয়। অন্যদিকে Anonymous হলো নামহীন এবং Pseudonym হলো ছদ্মনাম।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q26"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-034",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "'One who knows everything' is –",
+      "options": [
+        "Omnipotent",
+        "Omnivorous",
+        "Omniscient",
+        "Omnipresent"
+      ],
+      "correctIndex": 2,
+      "explanation": "যে ব্যক্তি সবকিছুই জানে তাকে 'Omniscient' (সর্বজ্ঞ) বলে। Omnipotent অর্থ সর্বশক্তিমান, Omnivorous অর্থ সর্বভুক এবং Omnipresent অর্থ সর্বত্র বিরাজমান।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q28"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-035",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Habitually silent of talk less is –",
+      "options": [
+        "Taciturn",
+        "Servile",
+        "Unequivocal",
+        "Quiet"
+      ],
+      "correctIndex": 0,
+      "explanation": "যে ব্যক্তি অভ্যাসগতভাবে কম কথা বলে বা নীরব থাকে তাকে 'Taciturn' বলে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q39"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-036",
+      "topic": "Petrobangla • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Translation of 'সততাই সর্বোৎকৃষ্ট পন্থা'",
+      "options": [
+        "Honesty is the best virute",
+        "Honesty is the better way.",
+        "Honesty is the good way.",
+        "Honesty is the best policy."
+      ],
+      "correctIndex": 3,
+      "explanation": "'সততাই সর্বোৎকৃষ্ট পন্থা' প্রবাদটির সঠিক ইংরেজি অনুবাদ হলো 'Honesty is the best policy.'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q20"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-037",
+      "topic": "BUET Non-Dept • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "The word 'officialese' means---",
+      "options": [
+        "plural number of official",
+        "language used in offices",
+        "plural number of office",
+        "vague expression"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Officialese' refers to the formal, often jargon-heavy language used in official documents and offices.",
+      "examTaker": "BUET",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q23"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-038",
+      "topic": "BUET Non-Dept • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "Words different in meaning but similar in sound",
+      "options": [
+        "Homonym",
+        "Synonym",
+        "Acronym",
+        "Antonym"
+      ],
+      "correctIndex": 0,
+      "explanation": "Homonyms (or homophones) are words that sound alike but have different meanings.",
+      "examTaker": "BUET",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q18"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-039",
+      "topic": "BUET Non-Dept • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "'Fear of heights' is termed as-",
+      "options": [
+        "Acrophobia",
+        "Anglophobia",
+        "Ergophobia",
+        "Agoraphobia"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Acrophobia' is the medical and English term for an extreme or irrational fear of heights.",
+      "examTaker": "BUET",
+      "sourceTag": "DPDC AE (02-12-2022) • Q12"
+    },
+    {
+      "id": "eng-tw-oneword-analogy-040",
+      "topic": "BUET Non-Dept • One-Word, Analogy & Trans.",
+      "difficulty": "Standard",
+      "question": "তুমি আসলে আমি যাব।",
+      "options": [
+        "If you come, I go.",
+        "If you will come, I will go.",
+        "If you come, I will go.",
+        "If you came, I would go."
+      ],
+      "correctIndex": 2,
+      "explanation": "First conditional-এর নিয়ম অনুযায়ী If-clause টি present indefinite এবং main clause টি future indefinite হয়: 'If you come, I will go.'।",
+      "examTaker": "BUET",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q11"
+    }
+  ]
+}

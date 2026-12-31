@@ -1,0 +1,628 @@
+{
+  "id": "english-grammar-13-spelling-confusing",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "13. Spelling & Confusing Words",
+  "subtitle": "Combined 34 MCQs — Phenom's IBA (8) • BCS (1) • Petrobangla (21) • BUET (4)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 8 |\n| Prev BCS English (10th–45th) | 1 |\n| Petrobangla Prev (Eminent) | 21 |\n| BUET Based Non-Dept Prev | 4 |\n| **Total** | **34** |\n\n---\n\n## Quick Exam Cheat-Sheet: Spelling & Confusing Words\n\n| Category | Must-Memorize Correct Spellings / Pairs |\n|---|---|\n| **Double-Letter Traps** | `accommodate` (2c, 2m), `committee` (2m, 2t, 2e), `embarrass` (2r, 2s), `millennium` (2l, 2n), `occasion` (2c, 1s), `occurrence` (2c, 2r), `possession` (4s), `recommend` (1c, 2m), `parallel` (2l middle, 1l end), `broccoli`, `bureaucracy` |\n| **Famous BCS Favorites** | `lieutenant`, `maintenance`, `questionnaire`, `entrepreneur`, `miscellaneous`, `sovereignty`, `conscientious`, `bouquet`, `diarrhoea / diarrhea`, `encyclopedia`, `tsunami`, `personnel`, `privilege`, `separate` |\n| **Classic `i` before `e`** | `believe, achieve, friend, niece` • **except after `c`**: `receive, deceive, perceive, ceiling` • **Exceptions**: `weird, seize, leisure, foreign, height, neither` |\n| **Confusing Pairs** | `affect` (verb) vs `effect` (noun/bring about) • `advice` (n) vs `advise` (v) • `practice` (n) vs `practise` (v) • `principle` (rule) vs `principal` (head/main) • `compliment` (praise) vs `complement` (complete) • `stationary` (still) vs `stationery` (pen/paper) • `allusion` (hint) vs `illusion` (mirage) • `emigrate` (exit) vs `immigrate` (enter) |",
+  "summaryPoints": [
+    "Break killer spellings into chunks: lie-u-ten-ant, ac-com-mo-date, com-mit-tee, main-te-nance, sep-a-rate.",
+    "Remember '-ce' = Noun (advice, practice, licence) and '-se' = Verb (advise, practise, license) in British/BD exams.",
+    "StationEry = pEn/papEr; stationAry = stAnding still; princiPal = your PAL (headmaster); princiPle = ruLe.",
+    "Affect is usually a Verb (influence); Effect is usually a Noun (result)."
+  ],
+  "quickFormulasOrRules": [
+    "accommodate (cc+mm) • embarrass (rr+ss) • recommend (c+mm) • occasion (cc+s).",
+    "StationEry = pEn • PrinciPle = ruLe • CompleMent = coMplete.",
+    "Advice (N) / Advise (V) • Practice (N) / Practise (V).",
+    "Emigrate = Exit country • Immigrate = In to country."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-spelling-fc-01",
+      "front": "Spell these 5 ultra-common BD exam words?",
+      "back": "lieutenant, accommodate, committee, maintenance, separate (remember 'a rat' inside separate!).",
+      "mnemonic": "Lie-u-ten-ant • cc+mm • mm+tt+ee • sep-A-rat-e!",
+      "tag": "Spelling"
+    },
+    {
+      "id": "eng-tw-spelling-fc-02",
+      "front": "Mnemonic for 'stationery' vs 'stationary'?",
+      "back": "stationERy = papER / pEn. stationAry = stAnding still.",
+      "mnemonic": "E for papER, A for At rest!",
+      "tag": "Confusing"
+    },
+    {
+      "id": "eng-tw-spelling-fc-03",
+      "front": "'principal' vs 'principle'?",
+      "back": "principal = head/chief/pal/loan sum. principle = moral rule/law.",
+      "mnemonic": "PrinciPAL is your headmaster • PrinciPLE is a ruLE!",
+      "tag": "Confusing"
+    },
+    {
+      "id": "eng-tw-spelling-fc-04",
+      "front": "'affect' vs 'effect'?",
+      "back": "affect = verb (to influence). effect = noun (result/impact) — rarely verb meaning 'bring about'.",
+      "mnemonic": "A = Action (verb) • E = End result (noun)!",
+      "tag": "Confusing"
+    },
+    {
+      "id": "eng-tw-spelling-fc-05",
+      "front": "'compliment' vs 'complement'?",
+      "back": "compliment = praise. complement = completes/matches well.",
+      "mnemonic": "complEment = complEtes!",
+      "tag": "Confusing"
+    },
+    {
+      "id": "eng-tw-spelling-fc-06",
+      "front": "'advice' vs 'advise'?",
+      "back": "advice = noun ('some advice'). advise = verb ('I advise you').",
+      "mnemonic": "C = noun (iCe) • S = verb!",
+      "tag": "N/V Pair"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-spelling-001",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "tuni Bmk Bro\"sh LY. )",
+      "options": [
+        "Intelligible",
+        "Incredible",
+        "Inrasciable",
+        "Inaccessü'le"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intelligible Incredible Inaccessible I Inrasciable I",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-spelling-002",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "A kidnap ing is also called an 081",
+      "options": [
+        "abduction",
+        "abducsion",
+        "abduct",
+        "abdaction"
+      ],
+      "correctIndex": 0,
+      "explanation": "t Kidnap Abduction_____ The correct spelling is_____ (D abhorence @ aborence @ abhorrence @ abdorence : löhorrence 1 Find the correct spen word. (Ft Bank L\". (TSO-2019)J (b) Acelerate @ Accelarate @ Acellrate @ Accelerate : Accelerate- 1 ttllirtis...",
+      "examTaker": "IBA",
+      "sourceTag": "Spelling",
+      "yearTag": "Phenom's IBA Q.9"
+    },
+    {
+      "id": "eng-tw-spelling-003",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options : trre•t",
+      "options": [
+        "Endorcement",
+        "Endorsement",
+        "Endoursement",
+        "Endorseernent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Endorsement I tF uql",
+      "examTaker": "IBA",
+      "sourceTag": "Spelling",
+      "yearTag": "Phenom's IBA Q.40"
+    },
+    {
+      "id": "eng-tw-spelling-004",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "It is an _____ mission. 081",
+      "options": [
+        "exploretory",
+        "xploratory",
+        "exploratary",
+        "Extension"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Extension' netrarcmcal @ Hierarchical @ None O) Harrarchical @ Hirearchical : Hierarchical_____ I",
+      "examTaker": "IBA",
+      "sourceTag": "Spelling",
+      "yearTag": "Phenom's IBA Q.43"
+    },
+    {
+      "id": "eng-tw-spelling-005",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "The correct spelling is-",
+      "options": [
+        "Homourous",
+        "Homourious",
+        "Humorous",
+        "Humorious"
+      ],
+      "correctIndex": 2,
+      "explanation": "Humorous : enormous, fabulous, hazardous, Jealous, Miraculous, Mischievous, Mornentous, Mountainous, Ridiculous etc. SS. Choose the correctly spelling word from the given options :",
+      "examTaker": "IBA",
+      "sourceTag": "Spelling",
+      "yearTag": "Phenom's IBA Q.54"
+    },
+    {
+      "id": "eng-tw-spelling-006",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Ltd.",
+      "options": [
+        "Sarvent",
+        "Sarvart",
+        "Soverreignty",
+        "Sovereignty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sovereignty_____",
+      "examTaker": "IBA",
+      "sourceTag": "Spelling",
+      "yearTag": "Phenom's IBA Q.88"
+    },
+    {
+      "id": "eng-tw-spelling-007",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "The engineer inspected the _____ and gave his approval for the factory.",
+      "options": [
+        "site",
+        "cite",
+        "sight",
+        "side"
+      ],
+      "correctIndex": 0,
+      "explanation": "site I site :",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.119"
+    },
+    {
+      "id": "eng-tw-spelling-008",
+      "topic": "Phenom's IBA • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "We must be cautious about _____ the before the rainy season starts.",
+      "options": [
+        "sealing",
+        "ceiling",
+        "selling",
+        "salling"
+      ],
+      "correctIndex": 0,
+      "explanation": "leakage Sealing I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.141"
+    },
+    {
+      "id": "eng-tw-spelling-009",
+      "topic": "BCS Prev • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "I took a map with me, as I didn't want to ___ my way on the journey.",
+      "options": [
+        "loose",
+        "lose",
+        "lost",
+        "loss"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lose' (verb) means to misplace/fail to keep; 'loose' is an adjective.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q114"
+    },
+    {
+      "id": "eng-tw-spelling-010",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word.",
+      "options": [
+        "homourous",
+        "humourious",
+        "humorous",
+        "humorious"
+      ],
+      "correctIndex": 2,
+      "explanation": "সঠিক বানানযুক্ত শব্দ হলো 'humorous', যার অর্থ রসাত্মক বা কৌতুকপূর্ণ।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q15"
+    },
+    {
+      "id": "eng-tw-spelling-011",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "The prefix 'mis' can be added to –",
+      "options": [
+        "feel",
+        "fire",
+        "obey",
+        "personal"
+      ],
+      "correctIndex": 1,
+      "explanation": "'mis' prefix-টি 'fire'-এর সাথে যুক্ত হয়ে 'misfire' শব্দটি গঠন করে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q20"
+    },
+    {
+      "id": "eng-tw-spelling-012",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the word that is spelled correctly?",
+      "options": [
+        "Anniversary",
+        "Aniverssary",
+        "Aniversary",
+        "Anniversarry"
+      ],
+      "correctIndex": 0,
+      "explanation": "সঠিক বানান হলো 'Anniversary', যার অর্থ বার্ষিকী বা বার্ষিক অনুষ্ঠান।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q14"
+    },
+    {
+      "id": "eng-tw-spelling-013",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Flamboyance",
+        "Flumboyance",
+        "Flamboyanse",
+        "Flamboyance"
+      ],
+      "correctIndex": 0,
+      "explanation": "সঠিক বানান হলো 'Flamboyance', যার অর্থ জাঁকজমক বা ধুমধাম।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q21"
+    },
+    {
+      "id": "eng-tw-spelling-014",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Endorcement",
+        "Endorsement",
+        "Endoursement",
+        "Endorseement"
+      ],
+      "correctIndex": 1,
+      "explanation": "সঠিক বানান হলো 'Endorsement', যার অর্থ অনুমোদন বা সমর্থন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q22"
+    },
+    {
+      "id": "eng-tw-spelling-015",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Synchronization",
+        "Synchronizasion",
+        "Synchronization",
+        "synchonizasion"
+      ],
+      "correctIndex": 0,
+      "explanation": "সঠিক বানান হলো 'Synchronization', যার অর্থ সমকালীনতা বা ছন্দসমতা।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q23"
+    },
+    {
+      "id": "eng-tw-spelling-016",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Missle",
+        "Missile",
+        "Misile",
+        "Messile"
+      ],
+      "correctIndex": 1,
+      "explanation": "সঠিক বানান হলো 'Missile', যার অর্থ ক্ষেপণাস্ত্র।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q24"
+    },
+    {
+      "id": "eng-tw-spelling-017",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correctly spelled word from the given options:",
+      "options": [
+        "Inapropriate",
+        "Inaproopriate",
+        "Inaproopriate",
+        "Inappropriate"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক বানান হলো 'Inappropriate', যার অর্থ অনুপযুক্ত বা বেমানান।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q25"
+    },
+    {
+      "id": "eng-tw-spelling-018",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Select the correctly spelt word:",
+      "options": [
+        "Apparent",
+        "Apperent",
+        "Aparrent",
+        "Apparant"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত অপশনগুলোর মধ্যে সঠিক বানান হলো 'Apparent', যার অর্থ স্পষ্ট বোঝা যায় এমন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q16"
+    },
+    {
+      "id": "eng-tw-spelling-019",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Select the correctly spelt word:",
+      "options": [
+        "Aggragate",
+        "Aggregate",
+        "Agreegate",
+        "Aggregete"
+      ],
+      "correctIndex": 1,
+      "explanation": "অপশনগুলোর মধ্যে সঠিক বানান হলো 'Aggregate', যার অর্থ 'সমষ্টিগত'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q17"
+    },
+    {
+      "id": "eng-tw-spelling-020",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "Dilapedated",
+        "Dellpidated",
+        "Dilapidated",
+        "Delapidated"
+      ],
+      "correctIndex": 2,
+      "explanation": "সঠিক বানান হলো 'Dilapidated', যার অর্থ জীর্ণশীর্ণ বা ভগ্নদশাগ্রস্ত।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q29"
+    },
+    {
+      "id": "eng-tw-spelling-021",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "Conspicuous",
+        "Conspecious",
+        "Conscpicious",
+        "Conspequous"
+      ],
+      "correctIndex": 0,
+      "explanation": "সঠিক বানান হলো 'Conspicuous', যার অর্থ সুস্পষ্ট বা সহজেই দৃষ্টিগোচর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q30"
+    },
+    {
+      "id": "eng-tw-spelling-022",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "Voolaptuous",
+        "Voleptious",
+        "Volaptuous",
+        "Voluptuous"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক বানান হলো 'Voluptuous', যার অর্থ বিলাসবহুল বা ইন্দ্রিয়পরায়ণ।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q31"
+    },
+    {
+      "id": "eng-tw-spelling-023",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "Kindargarten",
+        "Kindergerten",
+        "Kindergarden",
+        "Kindergarten"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক বানান হলো 'Kindergarten', যা জার্মান শব্দ থেকে আগত শিশুশিক্ষা প্রতিষ্ঠান।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q32"
+    },
+    {
+      "id": "eng-tw-spelling-024",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Select the correct spelling of the word:",
+      "options": [
+        "Affedevit",
+        "Afidevit",
+        "Affidevit",
+        "Affidavit"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক বানানযুক্ত শব্দটি হলো 'Affidavit', যার অর্থ হলফনামা।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q38"
+    },
+    {
+      "id": "eng-tw-spelling-025",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Select the correct spelling of the word:",
+      "options": [
+        "Sycholgy",
+        "Psychology",
+        "Psichology",
+        "Sichology"
+      ],
+      "correctIndex": 1,
+      "explanation": "সঠিক বানানযুক্ত শব্দটি হলো 'Psychology', যার অর্থ মনোবিজ্ঞান।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q39"
+    },
+    {
+      "id": "eng-tw-spelling-026",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Select the correct spelling of the word:",
+      "options": [
+        "bureaucracy",
+        "buraucrcy",
+        "bureacacy",
+        "bueraucracy"
+      ],
+      "correctIndex": 0,
+      "explanation": "সঠিক বানানযুক্ত শব্দটি হলো 'bureaucracy', যার অর্থ আমলাতন্ত্র।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q40"
+    },
+    {
+      "id": "eng-tw-spelling-027",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correct spelling word.",
+      "options": [
+        "Bouqquet",
+        "Bouqueet",
+        "Bouguette",
+        "Bouquet"
+      ],
+      "correctIndex": 3,
+      "explanation": "সঠিক বানান হলো 'Bouquet' (noun), যার অর্থ ফুলের তোড়া।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGFL Sub-Assistant Engineer 2021 • Q3"
+    },
+    {
+      "id": "eng-tw-spelling-028",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the word which is spelt incorrectly:",
+      "options": [
+        "fluctuation",
+        "remission",
+        "ocassion",
+        "decision"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ocassion' বানানটি ভুল; এর সঠিক বানান হলো 'occasion' (যার অর্থ উপলক্ষ)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q22"
+    },
+    {
+      "id": "eng-tw-spelling-029",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "The correct spelling is –",
+      "options": [
+        "attendence",
+        "attendance",
+        "attandance",
+        "attendanse"
+      ],
+      "correctIndex": 1,
+      "explanation": "সঠিক বানানযুক্ত শব্দ হলো 'attendance', যার অর্থ উপস্থিতি।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q30"
+    },
+    {
+      "id": "eng-tw-spelling-030",
+      "topic": "Petrobangla • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Which one is correct word:",
+      "options": [
+        "Commission",
+        "Comission",
+        "Commision",
+        "Comision"
+      ],
+      "correctIndex": 0,
+      "explanation": "শুদ্ধ বানানটি হলো Commission (দুটি m এবং দুটি s)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q11"
+    },
+    {
+      "id": "eng-tw-spelling-031",
+      "topic": "BUET Non-Dept • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Which one is not a flower?",
+      "options": [
+        "Magnolia",
+        "Cosmos",
+        "Lily",
+        "Cosmic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Magnolia, Cosmos, and Lily are flowers, whereas 'Cosmic' is an adjective relating to the universe.",
+      "examTaker": "BUET",
+      "sourceTag": "BADC SAE 2022 • Q9"
+    },
+    {
+      "id": "eng-tw-spelling-032",
+      "topic": "BUET Non-Dept • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Identify the correct spelling:",
+      "options": [
+        "questionnaire",
+        "questionaire",
+        "questionnare",
+        "questioneire"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Questionnaire' is correctly spelled with double 'n' and '-aire' at the end.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q18"
+    },
+    {
+      "id": "eng-tw-spelling-033",
+      "topic": "BUET Non-Dept • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Which of the following spelling is correct?",
+      "options": [
+        "abborigines",
+        "aborigene",
+        "aboregine",
+        "aborigines"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Aborigines' is the correctly spelled English word referring to indigenous inhabitants of a region.",
+      "examTaker": "BUET",
+      "sourceTag": "ERLB AE (02-12-2022) • Q19"
+    },
+    {
+      "id": "eng-tw-spelling-034",
+      "topic": "BUET Non-Dept • Spelling & Confusing",
+      "difficulty": "Standard",
+      "question": "Choose the correct spelling?",
+      "options": [
+        "Extraterrestrial",
+        "Extraterrastrial",
+        "Extreterrestrial",
+        "Extratarrestrial"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Extraterrestrial' (extra + terrestrial) is the correct spelling meaning originating outside the Earth.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q7"
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "english-grammar-08-modals-cond-conj",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "08. Modals, Conditionals & Conjunctions",
+  "subtitle": "Combined 38 MCQs — Phenom's IBA (10) • BCS (20) • Petrobangla (6) • BUET (2)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 10 |\n| Prev BCS English (10th–45th) | 20 |\n| Petrobangla Prev (Eminent) | 6 |\n| BUET Based Non-Dept Prev | 2 |\n| **Total** | **38** |\n\n---\n\n## Quick Exam Cheat-Sheet: Modals, Conditionals & Conjunctions\n\n| Conditional Type | `If` Clause | Main Clause |\n|---|---|---|\n| **Zero (Universal Truth)** | Simple Present | Simple Present |\n| **1st (Real Possible)** | Simple Present | `will / can / may + V1` |\n| **2nd (Unreal Present)** | Simple Past (`were` for all!) | `would / could / might + V1` |\n| **3rd (Unreal Past)** | Past Perfect (`had + V3`) | `would / could / might + have + V3` |\n| **Inverted 3rd** | `Had + S + V3` *(drop `if`!)* | `would / could / might + have + V3` |\n\n| Modal / Conjunction | Exact Rule | Trap |\n|---|---|---|\n| **`lest`** | Always followed by **`should / might + V1`** | **NO `not`!** (`Walk fast lest you should miss the bus.`) |\n| **`had better` / `would rather`** | `had better + V1` • `would rather + V1 ... than V1` • `would rather + S + V2` | Never write `had better to go`! |\n| **`unless`** | Means `if...not` → NO extra `not` in the `unless` clause | `Unless you work hard, you will fail.` |\n| **`both...and` / `not only...but also`** | Strict parallel pairs; `neither...nor`, `either...or` | Never mix `both...as well as`! |\n| **`although / though`** | **NEVER** use `but` in the same sentence! *(use comma or `yet`)* | `Though he is poor, he is honest.` |",
+  "summaryPoints": [
+    "Master all 3 conditionals: Present→will+V1, Past(were)→would+V1, Had+V3→would have+V3.",
+    "Inverted 3rd conditional drops 'if': 'Had I known..., I would have helped.'",
+    "'lest' always takes 'should + V1' with NO negative 'not'; 'unless' already means 'if not'.",
+    "Never pair 'although/though' with 'but', and always follow 'had better' with bare V1."
+  ],
+  "quickFormulasOrRules": [
+    "If + V1 → will+V1 | If + V2/were → would+V1 | If + had+V3 → would have+V3.",
+    "Had + S + V3 = If + S + had + V3.",
+    "lest + S + should + V1 (NO 'not'!).",
+    "Though/Although + clause , clause (NO 'but'!)."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-modals-cond-fc-01",
+      "front": "3rd conditional & its inverted form?",
+      "back": "If + S + had + V3 → S + would/could/might + have + V3. Inverted: 'Had I known, I would have gone.'",
+      "mnemonic": "Drop 'if', pull 'Had' forward!",
+      "tag": "Conditional"
+    },
+    {
+      "id": "eng-tw-modals-cond-fc-02",
+      "front": "In unreal 2nd conditional, 'If I was' or 'If I were'?",
+      "back": "Always 'If I WERE' (for I/he/she/it/they in formal exams).",
+      "mnemonic": "Unreal = always WERE!",
+      "tag": "Conditional"
+    },
+    {
+      "id": "eng-tw-modals-cond-fc-03",
+      "front": "Exact verb structure after 'lest'?",
+      "back": "'lest + subject + should/might + V1' (NO 'not' because lest is already negative).",
+      "mnemonic": "lest = should (no not!)",
+      "tag": "Conjunction"
+    },
+    {
+      "id": "eng-tw-modals-cond-fc-04",
+      "front": "Difference between 'would rather + V1' vs 'would rather + Subject'?",
+      "back": "No new subject: bare V1 ('would rather stay'). New subject: Simple Past ('would rather you stayed').",
+      "mnemonic": "Different subject → shift to V2!",
+      "tag": "Modals"
+    },
+    {
+      "id": "eng-tw-modals-cond-fc-05",
+      "front": "What follows 'had better'?",
+      "back": "Always bare base verb V1 (NEVER 'to + V1', NEVER past meaning — it gives present/future advice!).",
+      "mnemonic": "had better + V1!",
+      "tag": "Modals"
+    },
+    {
+      "id": "eng-tw-modals-cond-fc-06",
+      "front": "Why is 'Although he studied hard, but he failed' wrong?",
+      "back": "Never pair 'although/though' with 'but' — remove 'but' (use a comma).",
+      "mnemonic": "Though + NO but!",
+      "tag": "Conjunction"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-modals-cond-001",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "A computer is usually chosen because of its simplicity of operation and ease or maintenance _____ its capacity to store information. 1",
+      "options": [
+        "the same as",
+        "the same",
+        "as well",
+        "as well as"
+      ],
+      "correctIndex": 3,
+      "explanation": "and Gtq •q as well as I Because",
+      "examTaker": "IBA",
+      "sourceTag": "Conjunction & Conditionals",
+      "yearTag": "NCC Bmk Ltd. (MIO-2011"
+    },
+    {
+      "id": "eng-tw-modals-cond-002",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "'Ihe hybrid cars have _____ the features of a luxury car but also the efficiency of using less fuel than the normal cars.",
+      "options": [
+        "that",
+        "o all",
+        "in addition",
+        "not Only"
+      ],
+      "correctIndex": 3,
+      "explanation": "not only.... But also Sentence-t< Parallelism not only i The hybrid cars have not only the features of a luxury car but also the efficiency of using less filel than the normal cars.",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.52"
+    },
+    {
+      "id": "eng-tw-modals-cond-003",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "I wonder wheth •r I ever see him",
+      "options": [
+        "shall",
+        "should",
+        "will",
+        "would"
+      ],
+      "correctIndex": 3,
+      "explanation": "I wonder whether I would ever see him. would I",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.66"
+    },
+    {
+      "id": "eng-tw-modals-cond-004",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "His posture is unimpressive, yet _____",
+      "options": [
+        "he failed to sell his idea",
+        "he could not make a good presentation",
+        "he is successful in convincing his clients",
+        "he signaled wrong"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yet sentence i His posture is unimpressive_____ Negative clause positive He is successful in Convincing his clients._____ Vt positive",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.67"
+    },
+    {
+      "id": "eng-tw-modals-cond-005",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "She had hardly seen her mother_____ she stopped crying.",
+      "options": [
+        "then than",
+        "when",
+        "so",
+        "while"
+      ],
+      "correctIndex": 1,
+      "explanation": "sub + had + hardly + verb p.p. + extension + when + subject + verb past form +. when",
+      "examTaker": "IBA",
+      "sourceTag": "Modal Auxiliaries",
+      "yearTag": "Phenom's IBA Q.5"
+    },
+    {
+      "id": "eng-tw-modals-cond-006",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Mi ht Try as _____ couldn't turn the key.",
+      "options": [
+        "might O?) could",
+        "should",
+        "would",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanation": "Try as one might idiom. no matter how hard one tries I I Try as he might, he couldn't do it. i M ust You _____ work ver hard to be successful. @ must have to @ must @ should be must be @ should must : must have to obligation I redundancy I Should have I...",
+      "examTaker": "IBA",
+      "sourceTag": "Modal Auxiliaries",
+      "yearTag": "Phenom's IBA Q.8"
+    },
+    {
+      "id": "eng-tw-modals-cond-007",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "We better _____ the schedule of the exam.",
+      "options": [
+        "to check",
+        "check",
+        "checking",
+        "checked"
+      ],
+      "correctIndex": 1,
+      "explanation": "had better, better •ftå verb base form check Louse",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.46"
+    },
+    {
+      "id": "eng-tw-modals-cond-008",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "She hem the bag her arm hurt badly.",
+      "options": [
+        "even",
+        "even though",
+        "but",
+        "still"
+      ],
+      "correctIndex": 0,
+      "explanation": "I cottV bag even tix»ugh 1",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Amntant 2019"
+    },
+    {
+      "id": "eng-tw-modals-cond-009",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "When I was at the University, I used study regularly.",
+      "options": [
+        "to",
+        "had to",
+        "have",
+        "into"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 : I used to go to school in Paris. I Sentence used to 1 When I was at the University, I used study regularly.",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.84"
+    },
+    {
+      "id": "eng-tw-modals-cond-010",
+      "topic": "Phenom's IBA • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "When I was in school I used study regularly.",
+      "options": [
+        "to",
+        "by",
+        "in",
+        "into"
+      ],
+      "correctIndex": 0,
+      "explanation": "'used to' I used to",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.85"
+    },
+    {
+      "id": "eng-tw-modals-cond-011",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "This could have worked if I ___ been more far-sighted.",
+      "options": [
+        "have",
+        "had",
+        "might",
+        "would"
+      ],
+      "correctIndex": 1,
+      "explanation": "3rd conditional: would/could have + V3 ... if + subject + had + V3.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q4"
+    },
+    {
+      "id": "eng-tw-modals-cond-012",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Complete the following sentence: \"Had I known you were waiting outside, I ___.\"",
+      "options": [
+        "had invited you to come in",
+        "would invite you to come in",
+        "would be inviting you to come in",
+        "would have invited you to come in"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inverted 3rd conditional: Had + S + V3, S + would have + V3.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q43"
+    },
+    {
+      "id": "eng-tw-modals-cond-013",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "This could have worked if I ___ been more cautious.",
+      "options": [
+        "had",
+        "have",
+        "might",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "3rd conditional: could have + V3 ... if + S + had + V3.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q69"
+    },
+    {
+      "id": "eng-tw-modals-cond-014",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "This could have worked if I ___ been more far-sighted.",
+      "options": [
+        "had",
+        "might",
+        "have",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "3rd conditional: could have + V3 ... if + S + had + V3.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q77"
+    },
+    {
+      "id": "eng-tw-modals-cond-015",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Choose a suitable word/phrase to fill in the blanks of the given sentence: Travelers ___ their reservation well in advance if they want to visit the St. Martins island.",
+      "options": [
+        "had better to get",
+        "had to better get",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' is always followed by the base form of the verb ('had better get').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q88"
+    },
+    {
+      "id": "eng-tw-modals-cond-016",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "They suffered much ___ tornado had hit their village.",
+      "options": [
+        "until",
+        "since",
+        "as if",
+        "let alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple Past + 'since' + Past Perfect ('suffered much since tornado had hit').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q90"
+    },
+    {
+      "id": "eng-tw-modals-cond-017",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "What would have happened if ___?",
+      "options": [
+        "the bridge is broken",
+        "the bridge would break",
+        "the bridge had broken",
+        "the bridge has been broken"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional: would have + V3 ... if + Past Perfect ('had broken').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q115"
+    },
+    {
+      "id": "eng-tw-modals-cond-018",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Select the right word: He runs fast lest he ___ miss the train.",
+      "options": [
+        "can",
+        "should",
+        "could",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lest' is always followed by 'subject + should/might + base verb'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q124"
+    },
+    {
+      "id": "eng-tw-modals-cond-019",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Fill in the blank with the correct phrase: He ___ arrested if he had tried to leave the country.",
+      "options": [
+        "would",
+        "could be",
+        "would have been",
+        "must be"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional passive: 'would have been + V3' + if + Past Perfect.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q129"
+    },
+    {
+      "id": "eng-tw-modals-cond-020",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Shaheen would never have taken the job if ___ what great demand it would make on his time.",
+      "options": [
+        "he knew",
+        "he had been knowing",
+        "he had known",
+        "he was knowing"
+      ],
+      "correctIndex": 2,
+      "explanation": "3rd conditional: would have + V3 ... if + Past Perfect ('he had known').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q145"
+    },
+    {
+      "id": "eng-tw-modals-cond-021",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "I am looking for someone who ___ play the piano.",
+      "options": [
+        "able to",
+        "can be able",
+        "is able",
+        "can"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modal 'can' + base verb ('can play'). 'Able to' lacks 'is'; 'is able' lacks 'to'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q151"
+    },
+    {
+      "id": "eng-tw-modals-cond-022",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Complete the following sentence: If I had known you were coming ___.",
+      "options": [
+        "I would go to the station",
+        "I had gone to the station",
+        "I would be going to the station",
+        "I would have gone to the station"
+      ],
+      "correctIndex": 3,
+      "explanation": "3rd conditional: If + Past Perfect, S + would have + V3.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q158"
+    },
+    {
+      "id": "eng-tw-modals-cond-023",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Choose the one word or phrase that best completes the sentence: ___ glass is, for all practical purposes, a solid, its molecular structure is that of a liquid.",
+      "options": [
+        "If",
+        "Because",
+        "Since",
+        "Although"
+      ],
+      "correctIndex": 3,
+      "explanation": "Contrast between 'a solid' and 'structure of a liquid' requires 'Although'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q174"
+    },
+    {
+      "id": "eng-tw-modals-cond-024",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "If ruby is heated it ___ temporarily lose its colour.",
+      "options": [
+        "would",
+        "will",
+        "does",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "1st conditional: If + Simple Present ('is heated'), S + will + base verb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q176"
+    },
+    {
+      "id": "eng-tw-modals-cond-025",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Travelers ___ their reservations well in advance if they want to fly during the Eid holidays.",
+      "options": [
+        "had better to get",
+        "had to get better",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' + base verb ('had better get').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q178"
+    },
+    {
+      "id": "eng-tw-modals-cond-026",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Choose the word or phrase that best fills the blank space: If a ruby is heated it ___ temporarily lose its color.",
+      "options": [
+        "has",
+        "would",
+        "will",
+        "does"
+      ],
+      "correctIndex": 2,
+      "explanation": "1st conditional: If + Simple Present, S + will + base verb.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q180"
+    },
+    {
+      "id": "eng-tw-modals-cond-027",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Travelers ___ their reservations well in advance if they want to fly during the Eid holidays.",
+      "options": [
+        "had better to get",
+        "had to get better",
+        "had better get",
+        "had better got"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Had better' + base verb ('had better get').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q181"
+    },
+    {
+      "id": "eng-tw-modals-cond-028",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "If I were you, I (handle) the situation more carefully. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "would handle",
+        "will handle",
+        "handled",
+        "would have handled"
+      ],
+      "correctIndex": 0,
+      "explanation": "2nd conditional: If + were, S + would + base verb ('would handle').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q200"
+    },
+    {
+      "id": "eng-tw-modals-cond-029",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "The boy from the village said, \"I ___ starve than beg.\"",
+      "options": [
+        "better",
+        "rather",
+        "would rather",
+        "would better"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Would rather + V1 + than + V1' expresses preference.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q204"
+    },
+    {
+      "id": "eng-tw-modals-cond-030",
+      "topic": "BCS Prev • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Choose the correct alternative to complete the sentence: \"He ___ to see us if he had been able to.\"",
+      "options": [
+        "would come",
+        "would have come",
+        "may have come",
+        "had attack"
+      ],
+      "correctIndex": 1,
+      "explanation": "3rd conditional: 'would have come' + if + Past Perfect ('had been able to').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q216"
+    },
+    {
+      "id": "eng-tw-modals-cond-031",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "____ all his attempt to pass the driving test, Zakir failed.",
+      "options": [
+        "After",
+        "Because",
+        "Despite",
+        "Neglecting"
+      ],
+      "correctIndex": 2,
+      "explanation": "বৈপরীত্য বোঝাতে noun phrase-এর পূর্বে 'Despite' (সত্ত্বেও) ব্যবহৃত হয় এবং এর সাথে 'of' বসে না।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q22"
+    },
+    {
+      "id": "eng-tw-modals-cond-032",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "I would have lent you my laptop if you ____ me.",
+      "options": [
+        "Could ask",
+        "would have asked",
+        "Could of asked",
+        "had asked"
+      ],
+      "correctIndex": 3,
+      "explanation": "3rd Conditional-এর নিয়ম অনুযায়ী main clause-এ would have + V3 থাকলে if-clause-এ past perfect tense (had + V3) বসে। তাই 'had asked' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q12"
+    },
+    {
+      "id": "eng-tw-modals-cond-033",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "Identify the missing word: But for your timely help, I would failed and I am forever indebted to you.",
+      "options": [
+        "of",
+        "have",
+        "without",
+        "since"
+      ],
+      "correctIndex": 1,
+      "explanation": "'But for' যুক্ত 3rd conditional বাক্যে main clause-টি 'would have + V3' হয়। তাই 'I would have failed' করতে 'have' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q18"
+    },
+    {
+      "id": "eng-tw-modals-cond-034",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "___ the bad weather, the outdoor party was rescheduled.",
+      "options": [
+        "Because of",
+        "In order to",
+        "Despite",
+        "But"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phrase-এর পূর্বে কারণ বোঝাতে 'Because of' বসে ('Because'-এর পর Clause বসে)। তাই অর্থানুসারে 'Because of' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q25"
+    },
+    {
+      "id": "eng-tw-modals-cond-035",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "He is poor ____ honest.",
+      "options": [
+        "or",
+        "but",
+        "and",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "বৈপরীত্যমূলক Compound sentence গঠনে 'but' বসে (লোকটি দরিদ্র কিন্তু সৎ)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BAPEX Sub-Assistant Engineer & Trainee Driller 2023 • Q10"
+    },
+    {
+      "id": "eng-tw-modals-cond-036",
+      "topic": "Petrobangla • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "He speaks ..... he were a scientist.",
+      "options": [
+        "as if",
+        "if",
+        "like",
+        "whether"
+      ],
+      "correctIndex": 0,
+      "explanation": "অবাস্তব কল্পনা (unreal past) বোঝাতে 'as if' / 'as though'-এর পরে be verb হিসেবে 'were' বসে। তাই সঠিক উত্তর 'as if'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q16"
+    },
+    {
+      "id": "eng-tw-modals-cond-037",
+      "topic": "BUET Non-Dept • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "He is poor _____ honest.",
+      "options": [
+        "or",
+        "but",
+        "and",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "'But' is used as a coordinating conjunction to join contrasting ideas (poor vs. honest).",
+      "examTaker": "BUET",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q10"
+    },
+    {
+      "id": "eng-tw-modals-cond-038",
+      "topic": "BUET Non-Dept • Modals, Conditionals & Conj.",
+      "difficulty": "Standard",
+      "question": "I would ___ left the job than quite a job.",
+      "options": [
+        "rather",
+        "to",
+        "went",
+        "but"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correlative construction 'would rather ... than' expresses preference.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q40"
+    }
+  ]
+}

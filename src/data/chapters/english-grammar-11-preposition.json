@@ -1,0 +1,1736 @@
+{
+  "id": "english-grammar-11-preposition",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "11. Prepositions & Appropriate Prepositions",
+  "subtitle": "Combined 102 MCQs — Phenom's IBA (28) • BCS (23) • Petrobangla (44) • BUET (7)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 28 |\n| Prev BCS English (10th–45th) | 23 |\n| Petrobangla Prev (Eminent) | 44 |\n| BUET Based Non-Dept Prev | 7 |\n| **Total** | **102** |\n\n---\n\n## Quick Exam Cheat-Sheet: Prepositions & Appropriate Prepositions\n\n| Group | Exact Prepositions | Memory Hook |\n|---|---|---|\n| **`die`** | **`of`** (disease), **`from`** (over-eating/injury/cause), **`for`** (country/cause), **`by`** (violence/accident) | Disease = **of** • Cause = **from** • Sacrifice = **for** |\n| **`agree / angry / annoyed`** | **`with`** (person), **`to`** (proposal/plan), **`at`** (thing/behavior), **`on`** (topic) | **With** person • **To** proposal • **On** point |\n| **`abide / comply / adhere`** | `abide **by**`, `comply **with**`, `adhere **to**`, `conform **to**` | A-by, C-with, Ad-to! |\n| **`consist / deal`** | `consist **of**` (made of) • `consist **in**` (lies in) • `deal **in**` (trade) • `deal **with**` (handle) | Made **of** • Lies **in** • Trade **in** • Handle **with** |\n| **Time & Place** | **`at`** (exact clock/small spot) • **`on`** (day/date/surface) • **`in`** (month/year/enclosed) • **`by`** (deadline) | `at 5 pm`, `on Monday`, `in May`, `by Friday` |\n| **NO Preposition Verbs!** | `discuss, describe, resemble, enter (room), marry, reach, order, resign (post), emphasize, comprise` | `discussed the plan` *(NOT `about`!)* • `resembles his father` *(NOT `to`!)* |",
+  "summaryPoints": [
+    "Master 'die': of (disease), from (external cause/overwork), for (country), by (accident/poison/violence).",
+    "Memorize fixed pairs: abide by, comply with, adhere to, refrain from, abstain from, proficient in, fond of, proud of, blind to/of.",
+    "Distinguish 'consist of' (composed of) vs 'consist in' (lies in), 'deal in' (business) vs 'deal with' (tackle).",
+    "Never add extra prepositions after transitive verbs like discuss, resemble, enter, emphasize, comprise, order, marry."
+  ],
+  "quickFormulasOrRules": [
+    "agree/angry WITH person • TO proposal • ON matter.",
+    "abide BY • comply WITH • adhere TO • refrain/abstain FROM.",
+    "consist OF (parts) vs IN (essence) • deal IN (goods) vs WITH (problem).",
+    "ZERO prep: discuss, describe, resemble, enter, emphasize, order, reach."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-preposition-fc-01",
+      "front": "Four uses of 'die + preposition'?",
+      "back": "die OF (disease) • die FROM (cause/injury/overeating) • die FOR (country/noble cause) • die BY (accident/violence/poison).",
+      "mnemonic": "OF disease, FROM cause, FOR country, BY violence!",
+      "tag": "Die"
+    },
+    {
+      "id": "eng-tw-preposition-fc-02",
+      "front": "'blind ___ one eye' vs 'blind ___ his son's faults'?",
+      "back": "blind OF one eye (physical) • blind TO faults (ignorant/ignoring).",
+      "mnemonic": "OF eye • TO fault!",
+      "tag": "Fixed Prep"
+    },
+    {
+      "id": "eng-tw-preposition-fc-03",
+      "front": "'consist OF' vs 'consist IN'?",
+      "back": "'consist OF' = composed of parts. 'consist IN' = lies in/essence (e.g., Happiness consists in contentment).",
+      "mnemonic": "Parts = OF • Essence = IN!",
+      "tag": "Pairs"
+    },
+    {
+      "id": "eng-tw-preposition-fc-04",
+      "front": "'abide ___', 'comply ___', 'adhere ___', 'abstain ___'?",
+      "back": "abide BY, comply WITH, adhere TO, abstain FROM.",
+      "mnemonic": "4 ultra-common BD job exam pairs!",
+      "tag": "Fixed Prep"
+    },
+    {
+      "id": "eng-tw-preposition-fc-05",
+      "front": "Fix: 'We discussed about the matter and he resembles to his father.'",
+      "back": "'We discussed the matter and he resembles his father.' (NO 'about', NO 'to'!)",
+      "mnemonic": "discuss/resemble/emphasize/order = NO prep!",
+      "tag": "Zero Prep"
+    },
+    {
+      "id": "eng-tw-preposition-fc-06",
+      "front": "'between' vs 'among' and 'since' vs 'for'?",
+      "back": "between (2 or distinct items) vs among (3+ group) • since (point in time) vs for (duration).",
+      "mnemonic": "Point = since • Length = for!",
+      "tag": "Core Prep"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-preposition-001",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Apu will discuss the issue with Arig_____ phone.",
+      "options": [
+        "by",
+        "on",
+        "at",
+        "over"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: over (Phenom's IBA Job Solution).",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.3"
+    },
+    {
+      "id": "eng-tw-preposition-002",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "_____ reading books, we can know the history.",
+      "options": [
+        "from",
+        "in",
+        "by",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "by + verb + ing by",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.15"
+    },
+    {
+      "id": "eng-tw-preposition-003",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "The driver stopped the car _____time to •vom col%n. IJamuna Bank Ltd. )",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'On time' 'in time' 'in time'",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "PO.2017"
+    },
+    {
+      "id": "eng-tw-preposition-004",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "'She held the umbrella _____ her head'. I",
+      "options": [
+        "on",
+        "above",
+        "over",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "'on' preposition I : The book fell on the floor I t•fiETt't arwttv over over I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "IFIC Ltd. (MTO.2017"
+    },
+    {
+      "id": "eng-tw-preposition-005",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "He lives _____Mirpur in Dhaka. 1",
+      "options": [
+        "by",
+        "at",
+        "for",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dhaka in Mirpur at at I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Exim Ltd. (TAO-2018"
+    },
+    {
+      "id": "eng-tw-preposition-006",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "All the actors I know, Peter is by far the",
+      "options": [
+        "from",
+        "than",
+        "anwng",
+        "between"
+      ],
+      "correctIndex": 3,
+      "explanation": "Among alt the actors 1 know actor among I between @ over aneau or o : 'Ahead of prepositional phrase AT befre' 'pri« to' 1 If warthing luppens an event on time, it happens that event on The prinr Mituster was qeaking ahead of todays rneeting. ahead of",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.33"
+    },
+    {
+      "id": "eng-tw-preposition-007",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Taher is annoyed _____ me.",
+      "options": [
+        "on",
+        "against",
+        "with",
+        "over"
+      ],
+      "correctIndex": 2,
+      "explanation": "qnq:annoy with- •tat Annoy for_____ annoy with armoy for",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.43"
+    },
+    {
+      "id": "eng-tw-preposition-008",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "I appeared _____ the SSC exam last year.",
+      "options": [
+        "in",
+        "for",
+        "at",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Appear \"in\" preposition B 51 U, \"4TØt I\" Appear •q for l' \"appear at\"",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.44"
+    },
+    {
+      "id": "eng-tw-preposition-009",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "He congratulated me _____ my success?",
+      "options": [
+        "for",
+        "of",
+        "on",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "congratulate preposition 'on '",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.68"
+    },
+    {
+      "id": "eng-tw-preposition-010",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "How do you intend to deal _____ this problem?",
+      "options": [
+        "to",
+        "in",
+        "with",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deal with- Deal in- q; Sentence deal with I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.71"
+    },
+    {
+      "id": "eng-tw-preposition-011",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "a result of; because of. : due to I am envious _____ them.",
+      "options": [
+        "of",
+        "about",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "4JNJt : Envious of : Arif was quite familiar _____ his neighbors. @ with (b) of @ to @ at @ for : Familiar to somebody •fits to What is Dhaka famous _____? oat @ for @ by : for Are they _____ well after their recent fight? Putch.Bangla Bank Ltd. (PO-2015)1...",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.84"
+    },
+    {
+      "id": "eng-tw-preposition-012",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is very good _____ making stories.puth Bangla Bmk Ltd.",
+      "options": [
+        "in",
+        "about",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Good (at) i : Gocd",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.91"
+    },
+    {
+      "id": "eng-tw-preposition-013",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "There is no doubt that Afia is Very good _____ telling Jokes. Bank Ltd. 1",
+      "options": [
+        "at",
+        "over",
+        "of",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Appropriate preposition 'good at' I : He is good at tennis. Context at 1",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "TSO-2019"
+    },
+    {
+      "id": "eng-tw-preposition-014",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "I do not like a person who hankers _____ wealth.",
+      "options": [
+        "after",
+        "for",
+        "towards",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hanker after",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.93"
+    },
+    {
+      "id": "eng-tw-preposition-015",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is interested _____ history. Bank Ltd. 1",
+      "options": [
+        "about",
+        "of",
+        "in",
+        "On"
+      ],
+      "correctIndex": 2,
+      "explanation": "Interested in-",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "TSO-2019"
+    },
+    {
+      "id": "eng-tw-preposition-016",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Please do not intrude _____ my personal affairs. PFIC Bank Ltd. 1",
+      "options": [
+        "about",
+        "in",
+        "of",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "intrude on I neighbors intrude yow I •on the 3rd floor' i",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "TSO-2019"
+    },
+    {
+      "id": "eng-tw-preposition-017",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is po Plar _____ all _____ his goodness. )",
+      "options": [
+        "to, for",
+        "with, for@ to, with",
+        "to, by",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "Popular (with somebody), Popular with : \"I'm not very popular with my parents.\" 'Popular for'",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Januna Bank Ltd. &2012"
+    },
+    {
+      "id": "eng-tw-preposition-018",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "I prefer tea _____ coffee.",
+      "options": [
+        "than",
+        "for",
+        "from",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prefer to",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.132"
+    },
+    {
+      "id": "eng-tw-preposition-019",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "This information is highly sensitive; hence, Only the members of the top echelon are _____ the matter.",
+      "options": [
+        "into",
+        "absorbed in",
+        "Putch.Ba-,gla Ltd. l",
+        "privy to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Privy to Absorbed 4<T) ; Entwined in (\"R't«t) •privy to'",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "PO-201S"
+    },
+    {
+      "id": "eng-tw-preposition-020",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "The diagram I am referring _____ is given _____ page three.",
+      "options": [
+        "to, on",
+        "to, at",
+        "at, on",
+        "at, in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Refer to •on page' to on",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.144"
+    },
+    {
+      "id": "eng-tw-preposition-021",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Rubel needs to submit the report _____ his boss before 5 pm. IIFlCBnLtd.(TSO.201 1",
+      "options": [
+        "at •",
+        "to",
+        "of",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"T submit to : fit«",
+      "examTaker": "IBA",
+      "sourceTag": "Conjunction & Conditionals",
+      "yearTag": "Phenom's IBA Q.157"
+    },
+    {
+      "id": "eng-tw-preposition-022",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "I have been wonderin _____his visit to England. ( (PO-2017",
+      "options": [
+        "on",
+        "about",
+        "over",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wondering (about) something",
+      "examTaker": "IBA",
+      "sourceTag": "Conjunction & Conditionals",
+      "yearTag": "Phenom's IBA Q.168"
+    },
+    {
+      "id": "eng-tw-preposition-023",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Tangail is famous jamdani saree.",
+      "options": [
+        "by",
+        "of",
+        "after",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "v 'Famous for something_____ I 'Famous' preposition 'for' I The girl is ramous for music I 'famous for' I IO. All the athletes I know, Rajib b by far the best. @ from (b) among @ than @ between @ No word is missing v : between among : Among' all the...",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.9"
+    },
+    {
+      "id": "eng-tw-preposition-024",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Check the dictionary the meaning of the word.",
+      "options": [
+        "of",
+        "for",
+        "what",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "v Preposition for dictionary Check the dictionary 'for' I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.23"
+    },
+    {
+      "id": "eng-tw-preposition-025",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "DO not emphasize their mistakes so much.",
+      "options": [
+        "in",
+        "by",
+        "where",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "Emphasize Preposition 'on",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "P02014"
+    },
+    {
+      "id": "eng-tw-preposition-026",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "DO not quarrel over the money; share it the five of you.",
+      "options": [
+        "among",
+        "equally",
+        "Bank Ltd.",
+        "between"
+      ],
+      "correctIndex": 0,
+      "explanation": "between Among Share it among \"Ttv I Share it among the five of you I among I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.98"
+    },
+    {
+      "id": "eng-tw-preposition-027",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "Was looking forward receiving a qukk replay of my mail from you. IJmuna Bank 1",
+      "options": [
+        "to",
+        "by",
+        "into",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "100k forward preposition 'to' look forward to verb ing look forward to + verb + ing t looking forward to receiving„ I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "PO-2012"
+    },
+    {
+      "id": "eng-tw-preposition-028",
+      "topic": "Phenom's IBA • Prepositions",
+      "difficulty": "Standard",
+      "question": "The police suspect the men having set fire to the factory deliberateEk 1",
+      "options": [
+        "of",
+        "for",
+        "intentionally",
+        "being"
+      ],
+      "correctIndex": 0,
+      "explanation": "Suspect Preposition \"of' I \"The police suspect of the men \"141 vrehension dreePrWateBuk",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Islam Bar*desh Ltd. (PO-2017"
+    },
+    {
+      "id": "eng-tw-preposition-029",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "The train is running ___ forty miles an hour.",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Speed and rate take the preposition 'at' (at forty miles an hour).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q6"
+    },
+    {
+      "id": "eng-tw-preposition-030",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "between",
+        "over",
+        "among",
+        "in between"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'between' for two persons/things and 'among' for more than two.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q7"
+    },
+    {
+      "id": "eng-tw-preposition-031",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "When Ushashi entered ___ the room everybody stopped talking.",
+      "options": [
+        "into",
+        "in",
+        "to",
+        "no preposition required"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enter' (a physical place) is transitive and takes no preposition. ('Enter into' is only used for agreements/discussions.)",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q28"
+    },
+    {
+      "id": "eng-tw-preposition-032",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He refrained to take any drastic action",
+        "He refrained on taking any drastic action",
+        "He refrained in taking any drastic action",
+        "He refrained from taking any drastic action"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Refrain' always takes the preposition 'from' followed by a gerund (refrain from taking).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q47"
+    },
+    {
+      "id": "eng-tw-preposition-033",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "'Among' is a preposition that is used when ___ people are involved.",
+      "options": [
+        "two",
+        "more than two",
+        "two or more than two",
+        "four only"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Among' is used for more than two people/things.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q55"
+    },
+    {
+      "id": "eng-tw-preposition-034",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "I have been living in Dhaka ___ 2000.",
+      "options": [
+        "since",
+        "from",
+        "after",
+        "till"
+      ],
+      "correctIndex": 0,
+      "explanation": "Present perfect continuous uses 'since' + starting point in time (since 2000).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q70"
+    },
+    {
+      "id": "eng-tw-preposition-035",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Credit Tk. 5000 ___ my account.",
+      "options": [
+        "in",
+        "with",
+        "against",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Banking preposition: credit an amount 'to' an account.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q73"
+    },
+    {
+      "id": "eng-tw-preposition-036",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Noureen will discuss the issue with Nasir ___ phone.",
+      "options": [
+        "in",
+        "over",
+        "by",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard idiom: discuss something 'over' the phone (or 'by phone' without article; BCS keys 'over').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q82"
+    },
+    {
+      "id": "eng-tw-preposition-037",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Many prefer donating money ___ distributing clothes.",
+      "options": [
+        "than",
+        "but",
+        "to",
+        "without"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Prefer + gerund + to + gerund' (never 'than').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q106"
+    },
+    {
+      "id": "eng-tw-preposition-038",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Julia has been ill ___ three months.",
+      "options": [
+        "since",
+        "about",
+        "in",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duration of time ('three months') takes 'for'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q107"
+    },
+    {
+      "id": "eng-tw-preposition-039",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Fill in the blank with the appropriate preposition: We have to go ___ five minutes.",
+      "options": [
+        "in",
+        "for",
+        "to",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'In five minutes' means at the end of five minutes from now (note: BCS also tests 'in' for future duration).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q119"
+    },
+    {
+      "id": "eng-tw-preposition-040",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Choose the right word to fill the blank: I should appreciate it if you could complete this work ___ Thursday.",
+      "options": [
+        "till",
+        "until",
+        "up to",
+        "by"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deadlines ('no later than Thursday') use 'by'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q131"
+    },
+    {
+      "id": "eng-tw-preposition-041",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "over",
+        "in between",
+        "among",
+        "between"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'between' for two persons.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q134"
+    },
+    {
+      "id": "eng-tw-preposition-042",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "He has been ill ___ Friday last.",
+      "options": [
+        "from",
+        "on",
+        "in",
+        "since"
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect + point of time ('Friday last') takes 'since'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q137"
+    },
+    {
+      "id": "eng-tw-preposition-043",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "He divided the money ___ the two children.",
+      "options": [
+        "among",
+        "between",
+        "in between",
+        "over"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'between' for two persons.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q169"
+    },
+    {
+      "id": "eng-tw-preposition-044",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Are you doing anything special ___ the weekend?",
+      "options": [
+        "in",
+        "for",
+        "on",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "British/BCS standard preposition: 'at the weekend'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q193"
+    },
+    {
+      "id": "eng-tw-preposition-045",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "The walls of our house have been painted ___ green.",
+      "options": [
+        "by",
+        "in",
+        "with",
+        "no preposition"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Paint + object + color' takes no preposition ('painted green').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q196"
+    },
+    {
+      "id": "eng-tw-preposition-046",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "We have recently entered ___ an agreement with Inland co-operative society. Which of the following fits best in the blank space?",
+      "options": [
+        "no preposition",
+        "upon",
+        "in",
+        "into"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enter into' is used for agreements, contracts, and discussions.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q203"
+    },
+    {
+      "id": "eng-tw-preposition-047",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Fill in the blanks: What is the time ___ your watch?",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Standard idiom: 'by your watch'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q209"
+    },
+    {
+      "id": "eng-tw-preposition-048",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "He has been ill ___ Friday last.",
+      "options": [
+        "from",
+        "on",
+        "in",
+        "since"
+      ],
+      "correctIndex": 3,
+      "explanation": "Present perfect + point in time takes 'since' (note: PDF had a red-underline typo on 'on'; 'since' is correct, matching Q137).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q211"
+    },
+    {
+      "id": "eng-tw-preposition-049",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Which of the following sentences is the correct one?",
+      "options": [
+        "Paper is made of wood",
+        "Paper is made by wood",
+        "Paper is made from wood",
+        "Paper is made on wood"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use 'made from' when the raw material undergoes a chemical/physical transformation (wood -> paper).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q222"
+    },
+    {
+      "id": "eng-tw-preposition-050",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "The train is running in time.",
+        "The train is running on time.",
+        "The train is running with time.",
+        "The train is running to time."
+      ],
+      "correctIndex": 1,
+      "explanation": "'On time' = punctual / according to schedule; 'in time' = early enough.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q223"
+    },
+    {
+      "id": "eng-tw-preposition-051",
+      "topic": "BCS Prev • Prepositions",
+      "difficulty": "Standard",
+      "question": "Which one is a correct sentence?",
+      "options": [
+        "paper is made of wood",
+        "paper is made from wood",
+        "paper is made by wood",
+        "paper is made on wood"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use 'made from' when the original material changes form (wood -> paper).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q233"
+    },
+    {
+      "id": "eng-tw-preposition-052",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "You can only do it ____ my dead body.",
+      "options": [
+        "on",
+        "over",
+        "upon",
+        "under"
+      ],
+      "correctIndex": 1,
+      "explanation": "ইংরেজি প্রচলিত প্রকাশভঙ্গি 'over my dead body' অনুযায়ী শূন্যস্থানে 'over' বসবে।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q16"
+    },
+    {
+      "id": "eng-tw-preposition-053",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Please do not intrude ____ my privacy.",
+      "options": [
+        "on",
+        "in",
+        "into",
+        "upon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intrude into অর্থ অনধিকার প্রবেশ করা বা ব্যক্তিগত ব্যাপারে হস্তক্ষেপ করা।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q19"
+    },
+    {
+      "id": "eng-tw-preposition-054",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Today student should be reconciled ____ the way things are changing.",
+      "options": [
+        "for",
+        "at",
+        "with",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reconciled with অর্থ সামঞ্জস্য বিধান করা; পরিবর্তনের সাথে সামঞ্জস্য বিধান করতে 'with' বসে।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q20"
+    },
+    {
+      "id": "eng-tw-preposition-055",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Anwar was debared ____ appearing in the exam.",
+      "options": [
+        "of",
+        "against",
+        "with",
+        "from"
+      ],
+      "correctIndex": 3,
+      "explanation": "Debar from অর্থ বঞ্চিত বা বিরত রাখা; তাই শূন্যস্থানে 'from' বসবে।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q25"
+    },
+    {
+      "id": "eng-tw-preposition-056",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Choose the correct option:",
+      "options": [
+        "This is preferable than that",
+        "This is preferable then that.",
+        "This is preferable to that.",
+        "This is preferable from that"
+      ],
+      "correctIndex": 2,
+      "explanation": "Preferable শব্দের পর appropriate preposition হিসেবে সর্বদা 'to' বসে, তাই সঠিক বাক্য 'This is preferable to that.'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q13"
+    },
+    {
+      "id": "eng-tw-preposition-057",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He suffers ____ a heart disease.",
+      "options": [
+        "from",
+        "about",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "রোগে ভোগা অর্থে 'suffer' এর সাথে appropriate preposition হিসেবে 'from' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q16"
+    },
+    {
+      "id": "eng-tw-preposition-058",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "My husband asked him if he'd ever been convicted ____ a crime.",
+      "options": [
+        "of",
+        "with",
+        "on",
+        "by"
+      ],
+      "correctIndex": 0,
+      "explanation": "দোষী সাব্যস্ত হওয়া অর্থে 'convicted'-এর পর appropriate preposition হিসেবে 'of' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q10"
+    },
+    {
+      "id": "eng-tw-preposition-059",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The test consists ____ fourty questions.",
+      "options": [
+        "in",
+        "of",
+        "with",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "কোনো কিছু 'গঠিত হওয়া' অর্থ প্রকাশ করতে consist verb-এর সাথে appropriate preposition হিসেবে 'of' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q12"
+    },
+    {
+      "id": "eng-tw-preposition-060",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Are you aware ____ the situation in Libya?",
+      "options": [
+        "for",
+        "in",
+        "on",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো বিষয় সম্পর্কে 'অবগত হওয়া' বোঝাতে aware-এর সাথে appropriate preposition হিসেবে 'of' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q13"
+    },
+    {
+      "id": "eng-tw-preposition-061",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "We opted ____ a reconciliation ____ the dispute.",
+      "options": [
+        "with, for",
+        "for, to",
+        "on, with",
+        "on, for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opt for something অর্থ বেছে নেওয়া এবং Reconciliation to something অর্থ কোনো সমস্যার মিটমাট বা সামঞ্জস্যবিধান। তাই 'for, to' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q23"
+    },
+    {
+      "id": "eng-tw-preposition-062",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Every man differs ____ opinion from each other.",
+      "options": [
+        "on",
+        "with",
+        "in",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Differ on something অর্থ কোনো বিষয়ে ভিন্নমত প্রকাশ করা। তাই শূন্যস্থানে 'on' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q24"
+    },
+    {
+      "id": "eng-tw-preposition-063",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Identify the missing word: You should avail yourself this opportunity.",
+      "options": [
+        "of",
+        "to",
+        "in",
+        "from"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avail (সদ্ব্যবহার করা)-এর সাথে appropriate preposition হিসেবে 'of' বসে (avail oneself of something)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q20"
+    },
+    {
+      "id": "eng-tw-preposition-064",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "I put the camera ____ a tripod so I can take a steady picture.",
+      "options": [
+        "by",
+        "above",
+        "in",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো কিছুর উপর স্থাপন করা বোঝাতে 'put ... on' ব্যবহৃত হয়। তাই ট্রাইপডের উপর ক্যামেরা রাখার ক্ষেত্রে 'on' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q22"
+    },
+    {
+      "id": "eng-tw-preposition-065",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "What will be correct preposition ____: \"I am not bad ____ tennis\"?",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "about"
+      ],
+      "correctIndex": 0,
+      "explanation": "বইয়ের প্রদত্ত ব্যাখ্যা অনুযায়ী 'Bad in' অর্থ কোনো কিছুতে খারাপ বা মন্দ করা (অপশন A)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q11"
+    },
+    {
+      "id": "eng-tw-preposition-066",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Nothing must be allowed to ____ our search for the truth.",
+      "options": [
+        "Interfered upon",
+        "interfered into",
+        "interfered with",
+        "interfered from"
+      ],
+      "correctIndex": 2,
+      "explanation": "Interfere (হস্তক্ষেপ করা)-এর সাথে appropriate preposition হিসেবে 'with' বসে। তাই অপশন C সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (Accounts/Revenue/Audit) 2021 • Q3"
+    },
+    {
+      "id": "eng-tw-preposition-067",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is good ___ chemistry.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "কোনো বিষয়ে দক্ষতা বোঝাতে 'good'-এর পর appropriate preposition হিসেবে 'at' বসে (good at chemistry)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q27"
+    },
+    {
+      "id": "eng-tw-preposition-068",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Prime Minister has arrived ___ London.",
+      "options": [
+        "at",
+        "to",
+        "in",
+        "from"
+      ],
+      "correctIndex": 2,
+      "explanation": "বড় স্থানে (যেমন শহর বা দেশ) পৌঁছানো বোঝাতে 'arrive in' এবং ছোট স্থানের পূর্বে 'arrive at' বসে; তাই London-এর পূর্বে 'in' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q28"
+    },
+    {
+      "id": "eng-tw-preposition-069",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Death is preferable ___ dishonor.",
+      "options": [
+        "from",
+        "of",
+        "in",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Preferable' শব্দের পর appropriate preposition হিসেবে সবসময় 'to' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q29"
+    },
+    {
+      "id": "eng-tw-preposition-070",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "In hot weather, I like lying ____ the shade of a tree.",
+      "options": [
+        "in",
+        "on",
+        "to",
+        "shadow"
+      ],
+      "correctIndex": 0,
+      "explanation": "গাছের ছায়ার নিচে বোঝাতে 'in the shade of a tree' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q14"
+    },
+    {
+      "id": "eng-tw-preposition-071",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "What were you and Asad talking ____?",
+      "options": [
+        "about",
+        "with",
+        "on",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "কোনো বিষয় নিয়ে কথা বলাকে 'Talk about' বলা হয়; তাই শূন্যস্থানে about বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q15"
+    },
+    {
+      "id": "eng-tw-preposition-072",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The teacher spoke to the students concerning ____ result.",
+      "options": [
+        "with",
+        "their",
+        "about",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "পরীক্ষার ফলাফল সম্পর্কিত বিষয় বোঝাতে বইয়ের সমাধান অনুযায়ী concerning about the result (উত্তর C) বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q16"
+    },
+    {
+      "id": "eng-tw-preposition-073",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The machine is not as per ____ the required quality.",
+      "options": [
+        "by",
+        "for",
+        "with",
+        "None of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "এখানে 'as per'-এর পর কোনো preposition বসবে না, কারণ 'as per' অর্থ অনুযায়ী ('as per the required quality')। তাই উত্তর None of these।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q17"
+    },
+    {
+      "id": "eng-tw-preposition-074",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "They came despite of the rain. (Select the best phrasing for 'despite of the rain')",
+      "options": [
+        "despite of the rain",
+        "in spite of the rain.",
+        "in spite the rain.",
+        "despite of raining."
+      ],
+      "correctIndex": 1,
+      "explanation": "Despite-এর পর of বসে না; সঠিক ব্যবহার হলো despite অথবা in spite of। তাই উত্তর B।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q25"
+    },
+    {
+      "id": "eng-tw-preposition-075",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Be careful when driving ____ adverse weather condition. Fill in the blank with appropriate word.",
+      "options": [
+        "to",
+        "under",
+        "along",
+        "during"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রতিকূল আবহাওয়ায় গাড়ি চালানো বোঝাতে 'under adverse weather condition' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q19"
+    },
+    {
+      "id": "eng-tw-preposition-076",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The boss was angry ____ the boy for his show working. Fill in the blank with appropriate word?",
+      "options": [
+        "at",
+        "with",
+        "by",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "কারো প্রতি রাগান্বিত হওয়া বোঝাতে 'angry with someone' এবং কোনো কিছুর প্রতি হলে 'angry at something' বসে। এখানে ব্যক্তির পূর্বে with বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q23"
+    },
+    {
+      "id": "eng-tw-preposition-077",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is good ____ fishing.",
+      "options": [
+        "in",
+        "about",
+        "at",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো বিষয়ে দক্ষ বা ভালো বোঝাতে 'good at' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q30"
+    },
+    {
+      "id": "eng-tw-preposition-078",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Early rising is beneficial ____ health.",
+      "options": [
+        "for",
+        "by",
+        "to",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো কিছুর জন্য উপকারী অর্থে 'beneficial'-এর পরে preposition হিসেবে 'to' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q15"
+    },
+    {
+      "id": "eng-tw-preposition-079",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "My father insisted ____ appearing the examination?",
+      "options": [
+        "me for",
+        "for my",
+        "that I",
+        "on my"
+      ],
+      "correctIndex": 3,
+      "explanation": "জোর দিয়ে বলা অর্থে insist-এর পর preposition 'on' এবং gerund-এর পূর্বে possessive (my) বসে; তাই 'on my' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q16"
+    },
+    {
+      "id": "eng-tw-preposition-080",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Do you have any money ____ you?",
+      "options": [
+        "to",
+        "over",
+        "in",
+        "on"
+      ],
+      "correctIndex": 3,
+      "explanation": "অর্থ-সম্পদ কারো দ্বারা বহন করা বা কারো কাছে থাকা বোঝাতে noun/pronoun-এর পূর্বে 'on' বসে (যেমন: Have you got any money on you?).",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q16"
+    },
+    {
+      "id": "eng-tw-preposition-081",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "\"She went to New Market ____.\"",
+      "options": [
+        "on feet",
+        "on foot",
+        "by walking",
+        "by foot"
+      ],
+      "correctIndex": 1,
+      "explanation": "পায়ে হেঁটে কোথাও যাওয়া অর্থে 'on foot' ব্যবহৃত হয়। যেমন: She went to new market on foot.",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q20"
+    },
+    {
+      "id": "eng-tw-preposition-082",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "____ is it difficult ____ dispose ____ waste?",
+      "options": [
+        "Where, to, for",
+        "Why, with, in",
+        "Why, to, of",
+        "When, for, such"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Dispose'-এর পরে appropriate preposition 'of' বসে এবং infinitive গঠনে 'to dispose' হয়। সুতরাং সঠিক উত্তর: Why, to, of।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q27"
+    },
+    {
+      "id": "eng-tw-preposition-083",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The lady prides herself ____ her beauty.",
+      "options": [
+        "upon",
+        "in",
+        "of",
+        "about"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Pride'-এর পর reflexive pronoun (herself) থাকলে appropriate preposition হিসেবে 'on' বা 'upon' বসে। অন্যান্য ক্ষেত্রে 'in' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q32"
+    },
+    {
+      "id": "eng-tw-preposition-084",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Learn the poem ____ heart.",
+      "options": [
+        "with",
+        "in",
+        "by",
+        "within"
+      ],
+      "correctIndex": 2,
+      "explanation": "'By heart' একটি phrase যার অর্থ মুখস্থ করা (learn by heart)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q18"
+    },
+    {
+      "id": "eng-tw-preposition-085",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He was charged ____ robbery.",
+      "options": [
+        "in",
+        "with",
+        "at",
+        "by"
+      ],
+      "correctIndex": 1,
+      "explanation": "কোনো অপরাধে অভিযুক্ত করা অর্থে 'charge with' (appropriate preposition) ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q19"
+    },
+    {
+      "id": "eng-tw-preposition-086",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "I am capable ____ doing it.",
+      "options": [
+        "in",
+        "of",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Capable of' অর্থ সক্ষম; 'capable'-এর পর appropriate preposition 'of' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q23"
+    },
+    {
+      "id": "eng-tw-preposition-087",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He accused the man ____ stealing.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Accuse of' অর্থ অভিযুক্ত করা; 'accuse'-এর পর appropriate preposition 'of' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q24"
+    },
+    {
+      "id": "eng-tw-preposition-088",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He parted ____ his friends in tears.",
+      "options": [
+        "with",
+        "from",
+        "against",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "ব্যক্তির কাছ থেকে বিদায় নেওয়া বা বিচ্ছিন্ন হওয়া অর্থে 'part from' (appropriate preposition) ব্যবহৃত হয়; কোনো বস্তু ত্যাগ করা অর্থে 'part with' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q9"
+    },
+    {
+      "id": "eng-tw-preposition-089",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "The company always likes to pay _____ cash though the suppliers want it to be _____ check.",
+      "options": [
+        "in/by",
+        "by/in",
+        "in/in",
+        "by/by"
+      ],
+      "correctIndex": 0,
+      "explanation": "'In cash' অর্থ নগদে এবং 'by check' অর্থ ব্যাংকের চেকের মাধ্যমে; তাই সঠিক উত্তর in/by।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q14"
+    },
+    {
+      "id": "eng-tw-preposition-090",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is very good ____ making stories.",
+      "options": [
+        "in",
+        "by",
+        "on",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো বিষয়ে দক্ষতা বোঝাতে 'good'-এর পরে preposition হিসেবে 'at' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q12"
+    },
+    {
+      "id": "eng-tw-preposition-091",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He has fallen victim ___ plane crush.",
+      "options": [
+        "from",
+        "to",
+        "by",
+        "of"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রদত্ত উত্তর অনুযায়ী 'victim of' (শিকার) ব্যবহৃত হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q14"
+    },
+    {
+      "id": "eng-tw-preposition-092",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "It came ____ his head to appear at the examination.",
+      "options": [
+        "for",
+        "on",
+        "into",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Come into' অর্থ আবির্ভূত হওয়া বা মনে উদয় হওয়া; তাই শূন্যস্থানে into বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q15"
+    },
+    {
+      "id": "eng-tw-preposition-093",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He was found ____ neglect ____ doing his duty.",
+      "options": [
+        "to, on",
+        "with, of",
+        "of, for",
+        "for, in"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত উত্তর ও ব্যাখ্যা অনুযায়ী বাক্যে সঠিক preposition হলো (A) to, on।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q7"
+    },
+    {
+      "id": "eng-tw-preposition-094",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "Fill in the blanks choosing the right preposition. He returned home ____ a week.",
+      "options": [
+        "in",
+        "within",
+        "by",
+        "after"
+      ],
+      "correctIndex": 0,
+      "explanation": "এক সপ্তাহের মধ্যে বা শেষে ফিরে আসা বোঝাতে প্রদত্ত উত্তর অনুযায়ী 'in' ব্যবহৃত হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q12"
+    },
+    {
+      "id": "eng-tw-preposition-095",
+      "topic": "Petrobangla • Prepositions",
+      "difficulty": "Standard",
+      "question": "He has assured me ____ safety.",
+      "options": [
+        "for",
+        "of",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assure (আশ্বাস দেওয়া) verb-টির পরে appropriate preposition হিসেবে 'of' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "CPGCBL উপ-সহকারী প্রকৌশলী ২০২০ • Q4"
+    },
+    {
+      "id": "eng-tw-preposition-096",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "Which one is correct??",
+      "options": [
+        "Paper is made of wood.",
+        "Paper is made from wood.",
+        "Paper is made with wood.",
+        "Paper is made by wood."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Made from' is used when the original material undergoes a complete transformation into a new substance.",
+      "examTaker": "BUET",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q19"
+    },
+    {
+      "id": "eng-tw-preposition-097",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is good ___ math.",
+      "options": [
+        "from",
+        "at",
+        "about",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'good' takes the preposition 'at' when referring to skill or proficiency in a subject.",
+      "examTaker": "BUET",
+      "sourceTag": "EGCB (2023) • Q36"
+    },
+    {
+      "id": "eng-tw-preposition-098",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "The boy is fond ___ milk.",
+      "options": [
+        "to",
+        "of",
+        "by",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "The adjective 'fond' always takes the preposition 'of'.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q24"
+    },
+    {
+      "id": "eng-tw-preposition-099",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "The police enquire ___ the case.",
+      "options": [
+        "about",
+        "of",
+        "with",
+        "into"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Enquire into' means to investigate a matter or case formally.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q25"
+    },
+    {
+      "id": "eng-tw-preposition-100",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "What is the time ___ your watch?",
+      "options": [
+        "on",
+        "by",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "The idiomatic preposition used with 'watch' when asking for the time is 'by' ('by your watch').",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q22"
+    },
+    {
+      "id": "eng-tw-preposition-101",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "Paper is made ____ wood.",
+      "options": [
+        "of",
+        "by",
+        "from",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো বস্তু তৈরির পর মূল উপাদানের রূপ সম্পূর্ণ পরিবর্তিত হয়ে গেলে 'made from' ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "sourceTag": "RNPL Assistant Engineer (23-12-2022) • Q13"
+    },
+    {
+      "id": "eng-tw-preposition-102",
+      "topic": "BUET Non-Dept • Prepositions",
+      "difficulty": "Standard",
+      "question": "He is going away ____ a week.",
+      "options": [
+        "for",
+        "in",
+        "on",
+        "since"
+      ],
+      "correctIndex": 0,
+      "explanation": "নির্দিষ্ট সময়কাল (period of time) বোঝাতে 'for' preposition ব্যবহৃত হয়।",
+      "examTaker": "BUET",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q12"
+    }
+  ]
+}

@@ -1,0 +1,1705 @@
+{
+  "id": "english-grammar-17-fill-completion",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "17. Fill in the Blanks & Sentence Completion",
+  "subtitle": "Combined 100 MCQs — Phenom's IBA (44) • BCS (8) • Petrobangla (46) • BUET (2)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 44 |\n| Prev BCS English (10th–45th) | 8 |\n| Petrobangla Prev (Eminent) | 46 |\n| BUET Based Non-Dept Prev | 2 |\n| **Total** | **100** |\n\n---\n\n## Quick Exam Cheat-Sheet: Vocabulary Fill in the Blanks & Sentence Completion\n\n| Signal Type | Trigger Words | Logic Rule |\n|---|---|---|\n| **Contrast / Reversal** | `although, though, despite, in spite of, however, yet, but, whereas, nevertheless, paradoxically, instead of` | Blank polarity **FLIPS** the clue (`+` ↔ `−`) |\n| **Support / Cause-Effect** | `because, since, therefore, thus, consequently, moreover, furthermore, similarly, as a result, : (colon), ; (semicolon)` | Blank polarity **MATCHES** the clue (`+` → `+`, `−` → `−`) |\n| **Negation Triggers** | `not, never, rarely, seldom, hardly, without, far from, fail to` | Reverses the meaning of the blank! |\n\n> **4-Step IBA Method:** (1) Cover options and spot the signal word. (2) Predict your own simple word + tone (`+`/`−`). (3) On double blanks, solve the **easier blank first** to eliminate 2–3 choices. (4) Re-read the full sentence to confirm tone & collocation! *(Also drill **502 Sentence Completion Questions**!)*",
+  "summaryPoints": [
+    "Spot contrast markers (although, despite, however, yet, whereas) vs support markers (because, therefore, colon, semicolon).",
+    "Predict your own simple word BEFORE peeking at the options to avoid trap words.",
+    "On double-blank items, always solve the easier/more concrete blank first to eliminate fast.",
+    "Watch for hidden negations like 'far from', 'hardly', 'fail to', 'seldom', 'unlikely'."
+  ],
+  "quickFormulasOrRules": [
+    "Contrast (although/yet/despite/but) → FLIP polarity (+ ↔ −).",
+    "Cause/Colon/And/Therefore → KEEP polarity (+ → + / − → −).",
+    "Double blank → kill choices using the easier blank first!"
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-fill-completion-fc-01",
+      "front": "Contrast words that flip blank polarity?",
+      "back": "although, though, despite, however, yet, but, whereas, nevertheless, paradoxically, instead of.",
+      "mnemonic": "Flip + to − or − to +!",
+      "tag": "Signals"
+    },
+    {
+      "id": "eng-tw-fill-completion-fc-02",
+      "front": "Support/continuation markers that keep polarity the same?",
+      "back": "because, since, therefore, thus, consequently, moreover, similarly, colon (:), semicolon (;).",
+      "mnemonic": "Same direction!",
+      "tag": "Signals"
+    },
+    {
+      "id": "eng-tw-fill-completion-fc-03",
+      "front": "Best tactic for double-blank Sentence Completion?",
+      "back": "Ignore the harder blank at first — pick the clearer blank, eliminate wrong options immediately, then verify the pair.",
+      "mnemonic": "Easy blank first!",
+      "tag": "IBA Tactic"
+    },
+    {
+      "id": "eng-tw-fill-completion-fc-04",
+      "front": "Why predict your own word before reading options?",
+      "back": "Options contain plausible-sounding traps; your own simple prediction anchors the exact logic.",
+      "mnemonic": "Predict → Match → Verify!",
+      "tag": "Strategy"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-fill-completion-001",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Despite the heat and rain, the patrol advanced _____ towards the hill where the enemy were believed to be waitin. IIS1amfBank Ltd. 1",
+      "options": [
+        "hurriedly",
+        "D sluggishly",
+        "doggedly",
+        "im%lently"
+      ],
+      "correctIndex": 0,
+      "explanation": "•rt : Hurriedly Sluggishly mggedly a very determine way",
+      "examTaker": "IBA",
+      "sourceTag": "Adjective & Adverb",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-fill-completion-002",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Can I see your ticket, please?",
+      "options": [
+        "Ticket is everywhere.",
+        "NO, it's mine.",
+        "Yes, it's a ticket.",
+        "I'm afraid I can't find it."
+      ],
+      "correctIndex": 3,
+      "explanation": "I'm afraid; I can't find it. yes, it's the ticket. (mt a ticket)",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.19"
+    },
+    {
+      "id": "eng-tw-fill-completion-003",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "How often do you play badminton?",
+      "options": [
+        "I like to play badminton",
+        "For three hours",
+        "Almost every day",
+        "With Jamal"
+      ],
+      "correctIndex": 2,
+      "explanation": "NJNJt Almost every day_____",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.23"
+    },
+    {
+      "id": "eng-tw-fill-completion-004",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "remembered aner death. vacious (TO, condemned Wife forgotten (4M n), brave (ART), forgotten (VT I It is not possible to _____ the Suffering.",
+      "options": [
+        "Instigate",
+        "Propitiate",
+        "Masticate",
+        "Mitigate"
+      ],
+      "correctIndex": 3,
+      "explanation": "It is not possible to mitigate qt) the suffering",
+      "examTaker": "IBA",
+      "sourceTag": "Sentence Rearrangement",
+      "yearTag": "Phenom's IBA Q.6"
+    },
+    {
+      "id": "eng-tw-fill-completion-005",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "A good trial lawyer will argue only what is central to an issue, eliminating information or anything else that might the client.",
+      "options": [
+        "seminal, amuse",
+        "erratic, enhance",
+        "extraneous, jeopardize",
+        "prodigious, extol"
+      ],
+      "correctIndex": 3,
+      "explanation": "A good trial lawyer will argue only what is central to an issue, eliminating extraneous information or anything else that might jeopardize the client. seminal (<Vv), amuse (QqiF), erratic (Gßv), enhance extraneous (Qåt'tV), jeopardize prodigious extol...",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.16"
+    },
+    {
+      "id": "eng-tw-fill-completion-006",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Although Asif is not a/an he cannot keep a regular iob and relocates quite often.",
+      "options": [
+        "vagrant",
+        "stupid",
+        "imbecile",
+        "arrogant"
+      ],
+      "correctIndex": 2,
+      "explanation": "vagrant- imbecile- amgant- :",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.47"
+    },
+    {
+      "id": "eng-tw-fill-completion-007",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "During the riots, crime was_____ in the streets.",
+      "options": [
+        "reticent",
+        "ravshing",
+        "revolving",
+        "rampant"
+      ],
+      "correctIndex": 2,
+      "explanation": "rampant Reticent ravishing Revolving",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.56"
+    },
+    {
+      "id": "eng-tw-fill-completion-008",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Even though she appeared my teacher was a very kind woman.",
+      "options": [
+        "lucid",
+        "livid",
+        "allure",
+        "austere"
+      ],
+      "correctIndex": 3,
+      "explanation": "Austere austere Oar",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.57"
+    },
+    {
+      "id": "eng-tw-fill-completion-009",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "He intends to_____in the fortwomonths. 70",
+      "options": [
+        "live",
+        "stay",
+        "stop",
+        "halt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Live- Stay_____ stop- Halt- Live 71 Stay stay",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.65"
+    },
+    {
+      "id": "eng-tw-fill-completion-010",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "He took on a confident stance and started to advise the younger more _____ worker.",
+      "options": [
+        "dangle",
+        "gait",
+        "timid",
+        "eloquence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dangle- Gait- Eloquenee_____ •f<TV4 I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.66"
+    },
+    {
+      "id": "eng-tw-fill-completion-011",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "In Business success is Often _____ on being able to anticipate chan e.",
+      "options": [
+        "tantamount",
+        "concurrent",
+        "continent",
+        "contingent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tantamount_____ Concurrent- Continent- Contingent-",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.76"
+    },
+    {
+      "id": "eng-tw-fill-completion-012",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Sonia is quite intelligent but rather",
+      "options": [
+        "idealistic.",
+        "lazy",
+        "optimistic",
+        "generous"
+      ],
+      "correctIndex": 3,
+      "explanation": "but negative word lazy i Idealistic (\"T*R); Generous",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.96"
+    },
+    {
+      "id": "eng-tw-fill-completion-013",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Secrecy was a _____ factor in the success of Winning the deal.",
+      "options": [
+        "decisive",
+        "coherent",
+        "conspicious",
+        "delicate"
+      ],
+      "correctIndex": 3,
+      "explanation": "secrecy- cm•åwt, decisive [adjl- coherenv conspicious- (clearly visible); delicate_____",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.92"
+    },
+    {
+      "id": "eng-tw-fill-completion-014",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "She _____ on the information at _____ before concludin",
+      "options": [
+        "pondered, long",
+        "deliberated, length",
+        "abstracted, depth",
+        "delved, height"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Deliberated' 'Length' team made a but effort to catch up with its opponent. Valiant' 'Futile' i. The regulations _____ that the manufactuers have to be _____ with the safety standards. @ stipulate, compliant postulate, copious @ Speculate, conversant @...",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.94"
+    },
+    {
+      "id": "eng-tw-fill-completion-015",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Susan's self-conndence was _____ as she had scored poorly in the exam.",
+      "options": [
+        "boosted",
+        "demoralized",
+        "destroyed",
+        "elevated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Susan demoralized",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.97"
+    },
+    {
+      "id": "eng-tw-fill-completion-016",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "There were _____ views on the issue of winding up the company.",
+      "options": [
+        "independent",
+        "modest",
+        "adverse",
+        "divergent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Meanin o Modest A verse Divergent Divergent",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.103"
+    },
+    {
+      "id": "eng-tw-fill-completion-017",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The Athenians on the whole were peaceful and prosperous; they had _____ to sit at home and think about the universe and dispute with Socrates or to travel abroad and _____ the world.",
+      "options": [
+        "leisure, explore",
+        "time, ignore",
+        "ability, suffer",
+        "temerity, understand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Leisure_____ Explore_____ ignore- «tert Ability- Suffer- Temerity-&TRZT; Understand-erta I gt«, Rar •sta, leisure e explore",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.110"
+    },
+    {
+      "id": "eng-tw-fill-completion-018",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The kidney transplant operation was complicated, so the operating team had to take special care to ensure its success.",
+      "options": [
+        "slightly",
+        "nearly",
+        "immediately",
+        "extremely"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slightly- Nearly- Immediately- Extremely_____ I fit•tq Ut I Extremely",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.120"
+    },
+    {
+      "id": "eng-tw-fill-completion-019",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The load is light enough_____",
+      "options": [
+        "to carry",
+        "to measure",
+        "to handle",
+        "to feel"
+      ],
+      "correctIndex": 0,
+      "explanation": "to to measure- to to I to carry I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.121"
+    },
+    {
+      "id": "eng-tw-fill-completion-020",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The police did not want to _____ the investigation.",
+      "options": [
+        "prejudice",
+        "predilect",
+        "preclude",
+        "prepone"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prejudice- Prepone- I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.125"
+    },
+    {
+      "id": "eng-tw-fill-completion-021",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The teacher was taken aback by man's _____ as she had never before seen a child disrespect his so",
+      "options": [
+        "impudence, blatantly",
+        "audacious, deliberately",
+        "gregariousness, obviously",
+        "insolence, furtively"
+      ],
+      "correctIndex": 0,
+      "explanation": "impudence (%.vt, Blatantly",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.131"
+    },
+    {
+      "id": "eng-tw-fill-completion-022",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "There is no glor•y in war considering the blood it",
+      "options": [
+        "demands",
+        "spills",
+        "NG",
+        "sheds"
+      ],
+      "correctIndex": 3,
+      "explanation": "shed verb-t I sheds",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.132"
+    },
+    {
+      "id": "eng-tw-fill-completion-023",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "There wasn't enough _____ to prove his b•volvment with the crime.",
+      "options": [
+        "clue",
+        "data",
+        "evidence",
+        "information"
+      ],
+      "correctIndex": 3,
+      "explanation": "data-*; evidence-UVI- information_____ I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.133"
+    },
+    {
+      "id": "eng-tw-fill-completion-024",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "This coat is _____ taka five thousand.",
+      "options": [
+        "bought",
+        "sell",
+        "worth",
+        "available"
+      ],
+      "correctIndex": 2,
+      "explanation": "Buy- Worth- Available-q«rsr @ try to _____ then @ ought to _____ instead of @ would _____ instead @ should _____ in place of @ None ought to/should instead of : We ought use more locally-made products foreign ones.",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.134"
+    },
+    {
+      "id": "eng-tw-fill-completion-025",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "We must endeavor to _____ the miseries of the poor.",
+      "options": [
+        "mitigate",
+        "elaborate",
+        "disarm",
+        "augment"
+      ],
+      "correctIndex": 3,
+      "explanation": "discourage- «t; elaborate- •m; augment- dtbit",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.140"
+    },
+    {
+      "id": "eng-tw-fill-completion-026",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Unfortunately, trade unions and organizations of various denominations have failed to realize that _____ unckrstanding; positive attitude and constructive approach are basic requirements lines. to make unions work alon",
+      "options": [
+        "compromised, true",
+        "mutual, sound",
+        "general, deviated",
+        "cooperative, better"
+      ],
+      "correctIndex": 1,
+      "explanation": "mutual understanding 'N sound line",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.136"
+    },
+    {
+      "id": "eng-tw-fill-completion-027",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "We had a _____of cold weather in November.",
+      "options": [
+        "phase",
+        "spell",
+        "length",
+        "time"
+      ],
+      "correctIndex": 1,
+      "explanation": "A spell of cold weather I spell I affinity I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.138"
+    },
+    {
+      "id": "eng-tw-fill-completion-028",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "You must _____ on your actions and make sure that you are doing the right thing.",
+      "options": [
+        "reflect",
+        "refute",
+        "refrain",
+        "reflex"
+      ],
+      "correctIndex": 0,
+      "explanation": "reflect",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.144"
+    },
+    {
+      "id": "eng-tw-fill-completion-029",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "When bears hibernate, they obtain their _____ from stored body fat.",
+      "options": [
+        "sancity",
+        "sustenance",
+        "supplement",
+        "sacrilege"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sustenance at Sustenance Sanctity ('fir, Supplement",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.142"
+    },
+    {
+      "id": "eng-tw-fill-completion-030",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Years later, the two women meet at their and find that they have a natural _____ for One another.",
+      "options": [
+        "affinity",
+        "warrant",
+        "fragile",
+        "conceal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fragile- Warrant- Conceal-",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.143"
+    },
+    {
+      "id": "eng-tw-fill-completion-031",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Four independent _____ testified to seeing him at the scene of the crime",
+      "options": [
+        "Person",
+        "D Witnesses",
+        "Spectator",
+        "Attestant"
+      ],
+      "correctIndex": 3,
+      "explanation": "Person Witnesses tator Attestant Crime Witnesses Appropriate.",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.163"
+    },
+    {
+      "id": "eng-tw-fill-completion-032",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "_____ by people's perception it seems that democracy has succeeded in Bangladesh.",
+      "options": [
+        "Following",
+        "Going",
+        "Making",
+        "Planned"
+      ],
+      "correctIndex": 1,
+      "explanation": "Go bye going Oar gt«r a,",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.164"
+    },
+    {
+      "id": "eng-tw-fill-completion-033",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Although the leader's life was both _____ and painful, was not without _____ for he had accomplished many of his goals.",
+      "options": [
+        "Magnificent, success",
+        "Thrilleng, Ambition",
+        "happy, frustration",
+        "Arduous, Satisfaction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Arduous (08M), Satisfaction (30) Satisfaction",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.168"
+    },
+    {
+      "id": "eng-tw-fill-completion-034",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Since the lady's face was free of _____ there was no Way to _____ if She appreciated what had happened.",
+      "options": [
+        "Scars, Understand",
+        "Emotion, diagnose",
+        "Expression, ascertain",
+        "Make-up, Realize"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expression (&fr), ascertain Expression, ascertain",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.169"
+    },
+    {
+      "id": "eng-tw-fill-completion-035",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "A _____ is someone who sees a crime being committed.",
+      "options": [
+        "criminal",
+        "witness",
+        "Bar* Ltd. 1",
+        "judge"
+      ],
+      "correctIndex": 3,
+      "explanation": "v Witness- O; Judge-",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "MTO-2018"
+    },
+    {
+      "id": "eng-tw-fill-completion-036",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Ile is always so _____ that he doubts everybody and double checks all that is told to him.",
+      "options": [
+        "gullible",
+        "convinced",
+        "Bar* L\". 1",
+        "skeptical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gullible Naive Convinced (*V); Skeptical i",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-fill-completion-037",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "IS what I heard true, or is it just a _____-2",
+      "options": [
+        "false",
+        "lame",
+        "Putdl*angla Ld. 1",
+        "trepidation"
+      ],
+      "correctIndex": 3,
+      "explanation": "false (%t); hoax FT*); lame •t<ct); trepidation (so;",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "PO-2015"
+    },
+    {
+      "id": "eng-tw-fill-completion-038",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "It was such an _____ occasion that he decided to forgive everybody. BmkLtd. 1",
+      "options": [
+        "innocuous",
+        "assiduous",
+        "insidious",
+        "auspicious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Innocuous Assiduous Insidiots (fift\"T_____, FÄ); auspicious",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "PO-2015"
+    },
+    {
+      "id": "eng-tw-fill-completion-039",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Please try to see if you can _____ his anger.",
+      "options": [
+        "lullaby",
+        "cocoon",
+        "(Dutch-Bangla Bank LW.",
+        "pacify"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cocoon (8M •qt)•, Pacify I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.193"
+    },
+    {
+      "id": "eng-tw-fill-completion-040",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The board of directors were not fooled by the manager's _____ argunwnts; his plan was obviously untenable.",
+      "options": [
+        "cogent",
+        "specious",
+        "Ilgæni Bank Ltd. )",
+        "banal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cogent («frrvt); Hackneyed Specious Au); Banal I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "PO-2017"
+    },
+    {
+      "id": "eng-tw-fill-completion-041",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The clown was taken aback by Rehan's as she had never before seen a child disrespect his elders so 1",
+      "options": [
+        "impudence _____ blatantly",
+        "audacious _____ deliberately",
+        "gregariousness _____ obviously",
+        "insolence _____ furtively"
+      ],
+      "correctIndex": 0,
+      "explanation": "v impudence_____ I o blatantly_____ I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Dutch Bank (AO-2017"
+    },
+    {
+      "id": "eng-tw-fill-completion-042",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The murderer felt no _____ for his Crime.",
+      "options": [
+        "rescind",
+        "remorse",
+        "relevance",
+        "repress"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rescind Relevance Remorse Repress • 1 remorse ktq I",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Jamuna Bank LW (PO-20'7"
+    },
+    {
+      "id": "eng-tw-fill-completion-043",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The bag is heavy. It is as light as feather. 2019))",
+      "options": [
+        "very",
+        "not",
+        "Slightly",
+        "quite"
+      ],
+      "correctIndex": 1,
+      "explanation": "As light as feather not heavy heavy-« not I No word nussing : Sentence comes off I come off (firw utat)",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.61"
+    },
+    {
+      "id": "eng-tw-fill-completion-044",
+      "topic": "Phenom's IBA • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "I had this since I was a child. (CGDF).« a man",
+      "options": [
+        "few",
+        "long",
+        "dream",
+        "fight"
+      ],
+      "correctIndex": 2,
+      "explanation": "this dream sentence-t",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.96"
+    },
+    {
+      "id": "eng-tw-fill-completion-045",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Choose the appropriate word in the blank of the following sentence: The family doesn't ___ going outing this season.",
+      "options": [
+        "in",
+        "on",
+        "like",
+        "of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Like' is followed by a gerund ('doesn't like going...').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q63"
+    },
+    {
+      "id": "eng-tw-fill-completion-046",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "He ___ consciousness as a result of his head hitting the car's dashboard.",
+      "options": [
+        "failed",
+        "broke",
+        "lost",
+        "passed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Standard collocation: 'lose consciousness' -> 'lost consciousness'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q111"
+    },
+    {
+      "id": "eng-tw-fill-completion-047",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Choose the right word to fill the blank: Since his retirement, Mr. Chowdhury, who was ___ a teacher, has written four novels.",
+      "options": [
+        "usually",
+        "presently",
+        "already",
+        "formerly"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Formerly' means 'previously / in the past'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q130"
+    },
+    {
+      "id": "eng-tw-fill-completion-048",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Choose the right word to fill the blank: It will be your task to make sure the ___ of traffic is maintained without interruption.",
+      "options": [
+        "circulation",
+        "flow",
+        "current",
+        "procession"
+      ],
+      "correctIndex": 1,
+      "explanation": "Standard collocation: 'flow of traffic'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q132"
+    },
+    {
+      "id": "eng-tw-fill-completion-049",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Many students will now be starting to ___ about their exams result.",
+      "options": [
+        "worry",
+        "reflect",
+        "inquire",
+        "comment"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Worry about' is the natural collocation for exam results.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q138"
+    },
+    {
+      "id": "eng-tw-fill-completion-050",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "\"I ___ remember the holiday I spent in your home\", she said.",
+      "options": [
+        "ever",
+        "hardly",
+        "usually",
+        "always"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Always remember' is the natural idiomatic collocation.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q144"
+    },
+    {
+      "id": "eng-tw-fill-completion-051",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "She has ___ her hair a beautiful shade of brown.",
+      "options": [
+        "colored",
+        "given",
+        "dried",
+        "dyed"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Dye' is the standard verb for coloring hair ('dyed her hair').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q146"
+    },
+    {
+      "id": "eng-tw-fill-completion-052",
+      "topic": "BCS Prev • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "To ___ the arrival of Spring, Bangladesh Television ___ a special function.",
+      "options": [
+        "commemorate; launched",
+        "announce; telecast",
+        "celebrate; organized",
+        "welcome; sanctions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Natural collocation: 'celebrate the arrival of Spring' and 'organized a special function'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q172"
+    },
+    {
+      "id": "eng-tw-fill-completion-053",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "I did not do it intentionally; it was totally ____.",
+      "options": [
+        "Inadvertent",
+        "Indeliberate",
+        "Incendiary",
+        "Inevitable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inevitable অর্থ অনিবার্য; কোনো বিষয় অনিবার্য হলে তা ইচ্ছাকৃতভাবে করার দরকার পড়ে না, তাই সঠিক উত্তর Inevitable।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q17"
+    },
+    {
+      "id": "eng-tw-fill-completion-054",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The present ____ green forest of the area is a far cry from the dirty, foul smelling landfill that it was a decade ago.",
+      "options": [
+        "complete",
+        "beautiful",
+        "quiet",
+        "lush"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lush অর্থ প্রচুর গজিয়ে ওঠা ঘাস-লতাপাতা বা ঘন সবুজ; সবুজ প্রকৃতিকে lush green forest হিসেবে অভিহিত করা হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q18"
+    },
+    {
+      "id": "eng-tw-fill-completion-055",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Man who has committed such an ____ crime must get the most severe punishment.",
+      "options": [
+        "abominable",
+        "unworthy",
+        "injurious",
+        "utmost"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abominable crime অর্থ জঘন্য অপরাধ; অর্থানুসারে বাক্যে 'abominable' উপযুক্ত।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q21"
+    },
+    {
+      "id": "eng-tw-fill-completion-056",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Before the ____ of the Europeans in India, India was a free country.",
+      "options": [
+        "entry",
+        "emigration",
+        "advent",
+        "immigration"
+      ],
+      "correctIndex": 2,
+      "explanation": "Advent অর্থ আগমন; ইউরোপীয়দের আগমনের পূর্বে ভারত স্বাধীন দেশ ছিল, তাই সঠিক উত্তর 'advent'।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q23"
+    },
+    {
+      "id": "eng-tw-fill-completion-057",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The king ____ the throne and became a hermit.",
+      "options": [
+        "abolished",
+        "abdicated",
+        "abated",
+        "adorned"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abdicated অর্থ সিংহাসন বা পদ ত্যাগ করা; সিংহাসন ত্যাগ করে রাজা নির্জনবাসী হলেন।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q24"
+    },
+    {
+      "id": "eng-tw-fill-completion-058",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "A parent become extremely ____ when their son had not returned by eleven o'clock.",
+      "options": [
+        "Angry",
+        "annoyed",
+        "disturbed",
+        "anxious"
+      ],
+      "correctIndex": 3,
+      "explanation": "Anxious অর্থ উদ্বিগ্ন; ১১টার মধ্যে সন্তান ঘরে না ফিরলে মা-বাবা উদ্বিগ্ন হন, তাই সঠিক উত্তর anxious।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q12"
+    },
+    {
+      "id": "eng-tw-fill-completion-059",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Arif is always admired for his great political ____.",
+      "options": [
+        "appreciation",
+        "viability",
+        "distinction",
+        "acumen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acumen অর্থ সূক্ষ্ম বুদ্ধি বা বিচক্ষণতা; রাজনৈতিক সূক্ষ্ম বুদ্ধির জন্য আরিফ প্রশংসিত হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q11"
+    },
+    {
+      "id": "eng-tw-fill-completion-060",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Arif did not properly utilize the time as he went on ____ on one point alone.",
+      "options": [
+        "dilating",
+        "diluting",
+        "devoting",
+        "deliberating"
+      ],
+      "correctIndex": 3,
+      "explanation": "Deliberate অর্থ কোনো বিষয়ে অত্যন্ত সতর্কতা ও মনোযোগের সাথে চিন্তা করা বা কথা বলা; তাই উত্তর D।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q12"
+    },
+    {
+      "id": "eng-tw-fill-completion-061",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "There were ____ views on the issue of winding up the company.",
+      "options": [
+        "independent",
+        "modest",
+        "adverse",
+        "divergent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divergent অর্থ ভিন্ন ভিন্ন বা বিপথগামী; কোম্পানিটি বন্ধ করার বিষয়ে ভিন্ন ভিন্ন অভিমত ছিল।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q13"
+    },
+    {
+      "id": "eng-tw-fill-completion-062",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The government must ____ all resources of energy.",
+      "options": [
+        "collect",
+        "gather",
+        "muster",
+        "harness"
+      ],
+      "correctIndex": 3,
+      "explanation": "Harness অর্থ কোনো শক্তির উৎসকে বিদ্যুৎ উৎপাদনে বা কাজে লাগানোর জন্য নিয়ন্ত্রণ ও ব্যবহার করা।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q16"
+    },
+    {
+      "id": "eng-tw-fill-completion-063",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The victim applied for and was ____ legal aid by Government.",
+      "options": [
+        "offered",
+        "granted",
+        "allowed",
+        "awarded"
+      ],
+      "correctIndex": 1,
+      "explanation": "আনুষ্ঠানিক বা আইনি অনুমতি/সাহায্য মঞ্জুর করা অর্থে 'grant' (passive: granted) ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q17"
+    },
+    {
+      "id": "eng-tw-fill-completion-064",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "This book is a useful ____ to our library.",
+      "options": [
+        "arrival",
+        "discovery",
+        "asset",
+        "addition"
+      ],
+      "correctIndex": 3,
+      "explanation": "Addition অর্থ সংযোজন; লাইব্রেরির দরকারী সংযোজন অর্থে 'addition to' ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q18"
+    },
+    {
+      "id": "eng-tw-fill-completion-065",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "We had a ____ of cold weather in November.",
+      "options": [
+        "phase",
+        "length",
+        "spell",
+        "time"
+      ],
+      "correctIndex": 2,
+      "explanation": "কোনো আবহাওয়ার স্বল্পকাল ব্যাপ্তি বোঝাতে 'spell' (a spell of cold weather) ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q19"
+    },
+    {
+      "id": "eng-tw-fill-completion-066",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The losing team made a ____ but ____ effort to catch up with its opponent.",
+      "options": [
+        "vivid.......fervent",
+        "virulent....furtive",
+        "valiant.......futile",
+        "valorous .......fruitful"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যের মাঝে 'but' থাকায় বিপরীত অর্থবোধক শব্দজোড়া বসবে; valiant (সাহসিকতাপূর্ণ) এবং futile (ব্যর্থ) বসালে বাক্যটি অর্থবহ হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q11"
+    },
+    {
+      "id": "eng-tw-fill-completion-067",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The regulations ____ that the manufacturers have to be ____ with the safety standards.",
+      "options": [
+        "stipulate...compliant",
+        "postulate ... copious",
+        "speculate ... conversant",
+        "capitulate ...aligned"
+      ],
+      "correctIndex": 0,
+      "explanation": "stipulate (শর্ত/চুক্তি করা) এবং compliant (বাধ্য থাকা) বসালে বাক্যটির অর্থ হয় বিধিমালা অনুযায়ী উৎপাদনকারীদের নিরাপত্তার মানদণ্ড মেনে চলতে বাধ্য থাকতে হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q12"
+    },
+    {
+      "id": "eng-tw-fill-completion-068",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "We still follow the ____ of keeping the school closed in ____ of the death anniversary of the founder.",
+      "options": [
+        "habit.......reverence",
+        "culture....honor",
+        "ordinance......celebration",
+        "practice...adherence"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রতিষ্ঠাতার মৃত্যুবার্ষিকীতে সম্মান (honor) প্রদর্শনার্থে স্কুল বন্ধ রাখার সংস্কৃতি (culture) বোঝাতে অপশন B সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q13"
+    },
+    {
+      "id": "eng-tw-fill-completion-069",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The instrument must be ____ and used according to the manufacturer's ____.",
+      "options": [
+        "calibrated....instructions",
+        "celebrated.....manual",
+        "codified...dictation",
+        "coded....stratagem"
+      ],
+      "correctIndex": 2,
+      "explanation": "উৎপাদনকারী প্রতিষ্ঠান যেভাবে বিধিবদ্ধ (codified) করে দেয়, সেই নির্দেশ (dictation) অনুযায়ী যন্ত্র চালানো হয়; তাই অপশন C সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q14"
+    },
+    {
+      "id": "eng-tw-fill-completion-070",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "She ____ on the information at ____ before concluding.",
+      "options": [
+        "pondered...long",
+        "deliberated...length",
+        "abstracted...depth",
+        "deleved...height"
+      ],
+      "correctIndex": 1,
+      "explanation": "কোনো বিষয়ে দীর্ঘ আলোচনা বা চিন্তাভাবনা বোঝাতে 'deliberate on' এবং দীর্ঘ সময় বোঝাতে 'at length' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q15"
+    },
+    {
+      "id": "eng-tw-fill-completion-071",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "All questions must be original, that is, formulated ____ for the examination.",
+      "options": [
+        "really",
+        "exclusively",
+        "equally",
+        "commonly"
+      ],
+      "correctIndex": 1,
+      "explanation": "'একমাত্র/শুধু পরীক্ষার জন্য প্রণীত' অর্থ প্রকাশ করতে শূন্যস্থানে 'exclusively' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q21"
+    },
+    {
+      "id": "eng-tw-fill-completion-072",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Some people ____ themselves into believing that they are the only honest and dedicated in the company.",
+      "options": [
+        "keep",
+        "fool",
+        "delude",
+        "force"
+      ],
+      "correctIndex": 2,
+      "explanation": "'delude oneself into doing something' অর্থ নিজেকে অলীক বা অসত্য কোনো ধারণায় বিশ্বাস করানো; তাই শূন্যস্থানে 'delude' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q11"
+    },
+    {
+      "id": "eng-tw-fill-completion-073",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The truck met with an accident and was ____ the traffic in Dhanmondi, so he had a hard time driving through the area.",
+      "options": [
+        "eliminating",
+        "obstructing",
+        "obviating",
+        "hiding"
+      ],
+      "correctIndex": 1,
+      "explanation": "'obstruct' অর্থ রাস্তা বা চলাচলে বাধা সৃষ্টি করা; দুর্ঘটনায় পড়া ট্রাকটি যানবাহন চলাচলে বাধা সৃষ্টি করছিল বোঝাতে 'obstructing' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q12"
+    },
+    {
+      "id": "eng-tw-fill-completion-074",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Plastic bags are ____ symbols of consumer society, they are found wherever you travel.",
+      "options": [
+        "rare",
+        "ephemeral",
+        "ubiquitous",
+        "fleeting"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ubiquitous' অর্থ সর্বব্যাপী বা সর্বত্র বিদ্যমান, যা 'found wherever you travel'-এর সাথে সামঞ্জস্যপূর্ণ।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q13"
+    },
+    {
+      "id": "eng-tw-fill-completion-075",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Secrecy was a ____ factor in the success of winning the deal.",
+      "options": [
+        "decisive",
+        "coherent",
+        "conspicuous",
+        "delicate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Decisive অর্থ নির্ণায়ক বা নিষ্পত্তিকারক। চুক্তিতে সফলতার ক্ষেত্রে গোপনীয়তা ছিল নির্ণায়ক বিষয়—এই অর্থে 'decisive' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q18"
+    },
+    {
+      "id": "eng-tw-fill-completion-076",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "It was a/an ____ advice but the scientists did not pay attention to it.",
+      "options": [
+        "interesting",
+        "rudimentary",
+        "sound",
+        "radical"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sound advice অর্থ যুক্তিনির্ভর বা যুক্তিসম্মত উপদেশ। তাই শূন্যস্থানে 'sound' শব্দটি বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q19"
+    },
+    {
+      "id": "eng-tw-fill-completion-077",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "There wasn't enough ____ to prove his involvement with the crime.",
+      "options": [
+        "clue",
+        "data",
+        "evidence",
+        "information"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপরাধে কারো সম্পৃক্ততা প্রমাণ করার জন্য evidence (সাক্ষ্যপ্রমাণ) প্রয়োজন। সুতরাং শূন্যস্থানে 'evidence' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q20"
+    },
+    {
+      "id": "eng-tw-fill-completion-078",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The low calorie version of the Coca Cola was developed at the ____ of weight conscious individuals.",
+      "options": [
+        "awareness",
+        "opinion",
+        "caprice",
+        "behest"
+      ],
+      "correctIndex": 2,
+      "explanation": "বইয়ের ব্যাখ্যা অনুযায়ী এখানে Caprice (আবদার/খেয়াল) অর্থে অপশন C ব্যবহৃত হয়েছে। (উল্লেখ্য, 'at the behest of' অর্থ কারো নির্দেশে বা অনুরোধে)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q13"
+    },
+    {
+      "id": "eng-tw-fill-completion-079",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Although Asif is not a/an ____, he cannot keep a regular job and relocates quite often.",
+      "options": [
+        "vagrant",
+        "stupid",
+        "imbecile",
+        "arrogant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vagrant অর্থ যাযাবর বা ভবঘুরে। 'although' দ্বারা বৈপরীত্য বোঝানোয় এবং ঘনঘন স্থান পরিবর্তনের প্রসঙ্গে 'vagrant' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q14"
+    },
+    {
+      "id": "eng-tw-fill-completion-080",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The speaker failed to ____ the crowd.",
+      "options": [
+        "collaborate",
+        "stimulate",
+        "speculate",
+        "articulate"
+      ],
+      "correctIndex": 1,
+      "explanation": "বক্তা জনতাকে উদ্দীপ্ত (stimulate) করতে ব্যর্থ হয়েছিলেন—এই অর্থে 'stimulate' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q16"
+    },
+    {
+      "id": "eng-tw-fill-completion-081",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Even though she appeared ____, my teacher was a very kind woman.",
+      "options": [
+        "livid",
+        "lucid",
+        "austere",
+        "allure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Austere অর্থ কঠোর বা গম্ভীর। শিক্ষিকাকে বাইরে থেকে কঠোর মনে হলেও তিনি কোমল প্রকৃতির ছিলেন—তাই 'austere' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q18"
+    },
+    {
+      "id": "eng-tw-fill-completion-082",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The missile launch is sure to ____ the relationship between the two countries.",
+      "options": [
+        "end",
+        "rupture",
+        "rift",
+        "subjugate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rupture অর্থ সম্পর্ক ছিন্ন বা বিচ্ছিন্ন করা। দুটি দেশের সম্পর্ক ছিন্ন করা অর্থে 'rupture' যথাযথ।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q19"
+    },
+    {
+      "id": "eng-tw-fill-completion-083",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "He ____ so hard that there is no way he can fail.",
+      "options": [
+        "pleaded",
+        "toiled",
+        "swayed",
+        "persuaded"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toil অর্থ কঠোর পরিশ্রম করা। সে এত কঠোর পরিশ্রম করেছে যে তার ব্যর্থ হওয়ার সুযোগ নেই—তাই 'toiled' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q20"
+    },
+    {
+      "id": "eng-tw-fill-completion-084",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "These flowers are not ____ to Bangladesh because these are not found here.",
+      "options": [
+        "indigenous",
+        "ingenuous",
+        "fluent",
+        "exigent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indigenous অর্থ দেশীয় বা কোনো নির্দিষ্ট অঞ্চলের স্থানীয়। এই ফুলগুলো বাংলাদেশের স্থানীয় নয়—অর্থে 'indigenous' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q21"
+    },
+    {
+      "id": "eng-tw-fill-completion-085",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "It is not difficult to ____ an alarm clock.",
+      "options": [
+        "soothe",
+        "disassemble",
+        "fort",
+        "manual"
+      ],
+      "correctIndex": 1,
+      "explanation": "Disassemble অর্থ কোনো যন্ত্রের অংশগুলো খুলে আলাদা করা। একটি অ্যালার্ম ঘড়ি খুলে ফেলা কঠিন নয়—এই অর্থে 'disassemble' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q23"
+    },
+    {
+      "id": "eng-tw-fill-completion-086",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The committee chairperson became so forceful, so ____ in his expression of opinions that the committee members began to leave the meeting.",
+      "options": [
+        "dormant",
+        "credible",
+        "dogmatic",
+        "lucid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dogmatic অর্থ গোঁড়া বা একগুঁয়ে। কমিটির সভাপতি মতামত প্রকাশে এতটাই একগুঁয়ে হয়ে উঠেছিলেন যে সদস্যরা সভা ত্যাগ করতে শুরু করেন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q24"
+    },
+    {
+      "id": "eng-tw-fill-completion-087",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "In time of financial crisis, such lavish expenditure should be ___.",
+      "options": [
+        "curtailed",
+        "justified",
+        "encouraged",
+        "corrected"
+      ],
+      "correctIndex": 0,
+      "explanation": "Curtailed অর্থ কমানো বা হ্রাস করা। আর্থিক সংকটের সময় বিলাসবহুল ব্যয় কমানো উচিত—তাই curtailed সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q26"
+    },
+    {
+      "id": "eng-tw-fill-completion-088",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Plagiarism is an offence that no academic institution should ___.",
+      "options": [
+        "censor",
+        "chastise",
+        "rebuke",
+        "condone"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Condone' অর্থ না দেখার ভান করা বা উপেক্ষা করে মেনে নেওয়া। একাডেমিক প্রতিষ্ঠানগুলোর লেখাচুরি (plagiarism) মেনে নেওয়া উচিত নয়—তাই condone সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q26"
+    },
+    {
+      "id": "eng-tw-fill-completion-089",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "The journalist ___ made a recording with a concealed hand-held machine.",
+      "options": [
+        "candidly",
+        "confidently",
+        "surreptitiously",
+        "diligently"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Surreptitiously' অর্থ চুপিচুপি বা লুকিয়ে। বাক্যে 'concealed hand-held machine' থাকায় সাংবাদিক লুকিয়ে রেকর্ডিং করছিল বোঝাতে surreptitiously বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q27"
+    },
+    {
+      "id": "eng-tw-fill-completion-090",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "A lack of players caused the team to ___ the game.",
+      "options": [
+        "claim",
+        "asset",
+        "absolve",
+        "forfeit"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Forfeit' অর্থ নিয়মকানুনের কারণে কোনো কিছুর অধিকার হারানো। খেলোয়াড়ের ঘাটতির কারণে দলটি খেলার অধিকার হারাল—তাই forfeit সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q28"
+    },
+    {
+      "id": "eng-tw-fill-completion-091",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "His ___ to help was apparent, so none of us asked him to participate in the charity event.",
+      "options": [
+        "penchant",
+        "ardor",
+        "perseverance",
+        "alacrity"
+      ],
+      "correctIndex": 3,
+      "explanation": "মুদ্রিত উত্তর অনুযায়ী 'alacrity' (কর্মচাঞ্চল্য বা উদ্যম) সঠিক হিসেবে দেওয়া হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q29"
+    },
+    {
+      "id": "eng-tw-fill-completion-092",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "If you do not save money when you are young, you might become ___ in your old age.",
+      "options": [
+        "destitute",
+        "despondent",
+        "disheveled",
+        "derelict"
+      ],
+      "correctIndex": 3,
+      "explanation": "মুদ্রিত উত্তর অনুযায়ী 'derelict' (অকেজো বা কর্তব্যে ব্যর্থ হওয়া) সঠিক হিসেবে দেওয়া হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q30"
+    },
+    {
+      "id": "eng-tw-fill-completion-093",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "I will sent you the invitation card ____ the dates of program.",
+      "options": [
+        "Involving",
+        "Urging",
+        "Founding",
+        "Indicating"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indicate অর্থ নির্দেশ বা ইঙ্গিত করা; এখানে Present Participle হিসেবে 'Indicating' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGFL Sub-Assistant Engineer 2021 • Q4"
+    },
+    {
+      "id": "eng-tw-fill-completion-094",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Few ____ can cause shadows on economics and politicians like a rise in the ____ of fuel.",
+      "options": [
+        "event-prices",
+        "trends-cost",
+        "news-supply",
+        "thing-demand"
+      ],
+      "correctIndex": 1,
+      "explanation": "অর্থসংগতির দিক থেকে প্রথম শূন্যস্থানে trends (প্রবণতা) এবং দ্বিতীয় শূন্যস্থানে cost (দাম) বসানো সবচেয়ে যৌক্তিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q6"
+    },
+    {
+      "id": "eng-tw-fill-completion-095",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "People who delay retirement have ____ of developing Alzheimer's disease or other types of dementia.",
+      "options": [
+        "low risk",
+        "riskier",
+        "less risk",
+        "riskiness"
+      ],
+      "correctIndex": 3,
+      "explanation": "বইয়ের সমাধান অনুযায়ী এখানে উপযুক্ত noun হিসেবে 'riskiness' (উত্তর D) বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q7"
+    },
+    {
+      "id": "eng-tw-fill-completion-096",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "____ with inexperienced climbers and ____ with waste. Mount Everest is in danger.",
+      "options": [
+        "Full-laden",
+        "Visited-brimming",
+        "Packed-cover",
+        "Overcrowded-polluted"
+      ],
+      "correctIndex": 3,
+      "explanation": "অনভিজ্ঞ পর্বতারোহীদের ভিড় (overcrowded) ও বর্জ্য দ্বারা দূষিত (polluted) হওয়ার কারণে মাউন্ট এভারেস্ট বিপদে রয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q8"
+    },
+    {
+      "id": "eng-tw-fill-completion-097",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Without ____ a chemical analysis, it is hard to say ____ what is about the food that caused that school children to fall ill.",
+      "options": [
+        "doing - sure",
+        "completion",
+        "undertaking - verify",
+        "performing - exactly"
+      ],
+      "correctIndex": 3,
+      "explanation": "Preposition 'Without'-এর পর gerund 'performing' এবং 'say'-কে modify করতে adverb 'exactly' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q9"
+    },
+    {
+      "id": "eng-tw-fill-completion-098",
+      "topic": "Petrobangla • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "New research shows, walking may ease chronic low-back pain just ____ physical therapy.",
+      "options": [
+        "as like",
+        "swiftly",
+        "as well as",
+        "about the same"
+      ],
+      "correctIndex": 0,
+      "explanation": "বইয়ের সমাধান অনুযায়ী তুলনা বোঝাতে এখানে 'as like' (উত্তর A) ব্যবহৃত হয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL Sub-Assistant Engineer (Civil) 2021 • Q10"
+    },
+    {
+      "id": "eng-tw-fill-completion-099",
+      "topic": "BUET Non-Dept • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "Man who has committed such an _____ crime must get the most severe punishment.",
+      "options": [
+        "injurious",
+        "uncharitable",
+        "unworthy",
+        "abominable"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Abominable' means detestable or atrocious, fitting a crime deserving the most severe punishment.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL AE 2022 (BUET) • Q38"
+    },
+    {
+      "id": "eng-tw-fill-completion-100",
+      "topic": "BUET Non-Dept • Fill & Completion",
+      "difficulty": "Standard",
+      "question": "\"Such claim needs to be tested empirically\" suggests that -",
+      "options": [
+        "The test should be based on assumption",
+        "The test should be based on idea",
+        "The test should be based on experience",
+        "The test should be based on calculation"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Empirically' means by means of observation or practical experience rather than pure theory.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q34"
+    }
+  ]
+}

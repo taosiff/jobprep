@@ -1,0 +1,543 @@
+{
+  "id": "english-grammar-02-noun-determiners",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "02. Noun, Number, Gender & Determiners",
+  "subtitle": "Combined 29 MCQs — Phenom's IBA (3) • BCS (10) • Petrobangla (13) • BUET (3)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 3 |\n| Prev BCS English (10th–45th) | 10 |\n| Petrobangla Prev (Eminent) | 13 |\n| BUET Based Non-Dept Prev | 3 |\n| **Total** | **29** |\n\n---\n\n## Quick Exam Cheat-Sheet: Noun, Number, Gender & Determiners\n\n| Area | High-Yield Rule | Classic Exam Examples / Traps |\n|---|---|---|\n| **Uncountable Nouns** | Never add `-s/-es`, never use `a/an` directly | `information, furniture, luggage, baggage, advice, news, scenery, poetry, machinery, bread, hair, work` *(use `a piece of advice`)* |\n| **Determiners** | Countable plural: `many, few, a few, the few, fewer, several` • Uncountable: `much, little, a little, the little, less` | `few/little` = almost none (negative) • `a few/a little` = some (positive) • `the few/the little` = all the specific ones |\n| **Always Plural** | Pair/tool nouns take plural verbs unless preceded by `a pair of` | `scissors, trousers, spectacles, physics` *(singular!)*, `mathematics` *(singular!)*, `cattle, police, people, poultry` *(plural!)* |\n| **Foreign Plurals** | Memorize irregular Greek/Latin singular → plural pairs | `datum → data`, `criterion → criteria`, `phenomenon → phenomena`, `crisis → crises`, `analysis → analyses`, `syllabus → syllabi`, `alumnus → alumni`, `appendix → appendices` |\n| **Compound Plurals** | Pluralize the main head noun | `mothers-in-law`, `commanders-in-chief`, `passers-by`, `men-servants` *(both parts for man/woman compound)* |\n| **Gender Exceptions** | Classic masculine → feminine pairs | `gander → goose`, `stallion → mare`, `ram → ewe`, `buck → doe`, `drone → bee`, `fox → vixen`, `duke → duchess`, `executor → executrix` |",
+  "summaryPoints": [
+    "Uncountable nouns (advice, furniture, information, luggage, scenery, poetry, news) never take plural -s or a/an directly.",
+    "Pair 'few/many/fewer' with countable plural nouns and 'little/much/less' with uncountable nouns.",
+    "Watch Greek/Latin plurals: criterion→criteria, datum→data, phenomenon→phenomena, crisis→crises, radius→radii.",
+    "Subjects ending in -s (physics, economics, news, politics) are singular; cattle, police, clergy, poultry are always plural."
+  ],
+  "quickFormulasOrRules": [
+    "few/little = almost zero (−) • a few/a little = some (+) • the few/the little = all available.",
+    "a piece of + uncountable noun (advice/information/furniture/luggage).",
+    "Noun + preposition + noun → pluralize the FIRST noun (mothers-in-law, passers-by).",
+    "Singular -is → plural -es (crisis→crises, axis→axes, thesis→theses)."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-noun-fc-01",
+      "front": "List 6 classic uncountable nouns that trap BD exam takers?",
+      "back": "Advice, information, furniture, luggage, baggage, scenery (also poetry, machinery, bread, news).",
+      "mnemonic": "Never say 'advices' or 'informations'!",
+      "tag": "Uncountable"
+    },
+    {
+      "id": "eng-tw-noun-fc-02",
+      "front": "Difference between 'few', 'a few', and 'the few'?",
+      "back": "'few' = hardly any (negative); 'a few' = some (positive); 'the few' = all the small number that exist.",
+      "mnemonic": "No 'a' = sad/negative • With 'a' = happy/some!",
+      "tag": "Determiners"
+    },
+    {
+      "id": "eng-tw-noun-fc-03",
+      "front": "Plural of criterion, phenomenon, datum, crisis?",
+      "back": "criteria, phenomena, data, crises.",
+      "mnemonic": "-on → -a • -um → -a • -is → -es!",
+      "tag": "Foreign Plurals"
+    },
+    {
+      "id": "eng-tw-noun-fc-04",
+      "front": "Are 'cattle', 'police', 'poultry' singular or plural?",
+      "back": "Always PLURAL — take plural verbs ('The cattle are grazing').",
+      "mnemonic": "CPPP = Cattle, Police, People, Poultry → PLURAL!",
+      "tag": "Number"
+    },
+    {
+      "id": "eng-tw-noun-fc-05",
+      "front": "Plural of 'mother-in-law' and 'passer-by'?",
+      "back": "mothers-in-law, passers-by (pluralize the core noun).",
+      "mnemonic": "Head noun gets the -s!",
+      "tag": "Compound"
+    },
+    {
+      "id": "eng-tw-noun-fc-06",
+      "front": "Feminine of gander, stallion, fox, drone?",
+      "back": "goose, mare, vixen, bee.",
+      "mnemonic": "Gander→Goose, Fox→Vixen, Drone→Bee!",
+      "tag": "Gender"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-noun-001",
+      "topic": "Phenom's IBA • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "don't have_____.",
+      "options": [
+        "many filmitures",
+        "much furniture",
+        "much furnitures",
+        "many furniture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Furniture uncountable noun; plural form I Uncountable noun determiner much much fürniture I",
+      "examTaker": "IBA",
+      "sourceTag": "Noun & Determiners",
+      "yearTag": "Phenom's IBA Q.11"
+    },
+    {
+      "id": "eng-tw-noun-002",
+      "topic": "Phenom's IBA • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "The plural form of 'Genus' is",
+      "options": [
+        "Geniuses",
+        "genesis",
+        "genera",
+        "generous"
+      ],
+      "correctIndex": 2,
+      "explanation": "pni Balk Ld. (PO-2019)1 : Genus fits Genus Plural form Genera.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.81"
+    },
+    {
+      "id": "eng-tw-noun-003",
+      "topic": "Phenom's IBA • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which of the following is a plural?",
+      "options": [
+        "News",
+        "Mathematics",
+        "ßFlC Bar* Ltd. 1",
+        "Crises"
+      ],
+      "correctIndex": 3,
+      "explanation": "crisis Plural crises plural noun : axis_____axes, basis_____bases, Codex_____ codices, criterion-criteria, crurriculum_____curricula etc.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "MTO.20'7"
+    },
+    {
+      "id": "eng-tw-noun-004",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Identify the determiner in the following sentence: 'I have no news for you.'",
+      "options": [
+        "have",
+        "news",
+        "no",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'No' specifies quantity before the noun 'news', making it a determiner.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q37"
+    },
+    {
+      "id": "eng-tw-noun-005",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Fill in the blank with the correct quantifier: I still have ___ money.",
+      "options": [
+        "a few",
+        "quite a few",
+        "many",
+        "a little"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Money' is a non-count noun, so it takes 'a little' (not a few / many).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q50"
+    },
+    {
+      "id": "eng-tw-noun-006",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which word is the determiner in the sentence \"Will it take much time?\"",
+      "options": [
+        "will",
+        "take",
+        "much",
+        "time"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Much' quantifies the non-count noun 'time', so it is a determiner.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q75"
+    },
+    {
+      "id": "eng-tw-noun-007",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "___ amazing song haunted me for a long time.",
+      "options": [
+        "These",
+        "Those",
+        "Thus",
+        "That"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Song' is singular, so it requires the singular demonstrative 'That'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q78"
+    },
+    {
+      "id": "eng-tw-noun-008",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "What kind of noun is \"Girl\"?",
+      "options": [
+        "Proper",
+        "Collective",
+        "Common",
+        "Material"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Girl' refers to any member of a class, so it is a Common noun.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q98"
+    },
+    {
+      "id": "eng-tw-noun-009",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "There are ___ dangerous drivers.",
+      "options": [
+        "a very lot of",
+        "a very much of",
+        "a lot of",
+        "very much of"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A lot of' works with plural count nouns ('dangerous drivers').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q147"
+    },
+    {
+      "id": "eng-tw-noun-010",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "I have ___ interest in the matter.",
+      "options": [
+        "not",
+        "any",
+        "none",
+        "no"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use the determiner 'no' directly before a noun ('no interest').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q155"
+    },
+    {
+      "id": "eng-tw-noun-011",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "A few of the three boys got a prize",
+        "Each of the three boys got a prize",
+        "Every of the three boys got a prize",
+        "All of the three boys got a prize"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Each of the + plural noun' is grammatically correct ('Every of' is always wrong).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q218"
+    },
+    {
+      "id": "eng-tw-noun-012",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "What kind of noun is \"Cattle\"?",
+      "options": [
+        "Proper",
+        "Collective",
+        "Common",
+        "Material"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cattle' is a Collective noun (always plural in verb agreement).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q221"
+    },
+    {
+      "id": "eng-tw-noun-013",
+      "topic": "BCS Prev • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "All of the people at the NAME conference are ___.",
+      "options": [
+        "Mathematic teachers",
+        "Mathematics teachers",
+        "Mathematics teacher",
+        "Mathematic's teachers"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Mathematics' always ends in -s, and 'All of the people ... are' requires plural 'teachers'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q232"
+    },
+    {
+      "id": "eng-tw-noun-014",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "There were ____ guests than expected.",
+      "options": [
+        "Less",
+        "Lesser",
+        "Fewer",
+        "Few"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plural countable noun (guests)-এর পূর্বে তুলনামূলক অর্থে 'fewer' বসে, আর uncountable noun-এর পূর্বে 'less' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q17"
+    },
+    {
+      "id": "eng-tw-noun-015",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "There were ____ people in the mosque than I expected.",
+      "options": [
+        "less",
+        "lesser",
+        "fewer",
+        "few get"
+      ],
+      "correctIndex": 2,
+      "explanation": "'people' plural countable noun হওয়ায় তুলনামূলক কম বোঝাতে 'less'-এর পরিবর্তে 'fewer' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q23"
+    },
+    {
+      "id": "eng-tw-noun-016",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "There were ____ guests than I expected.",
+      "options": [
+        "less",
+        "lesser",
+        "fewer",
+        "few"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plural countable noun (guests)-এর পূর্বে comparative degree-তে 'less' নয় বরং 'fewer' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q17"
+    },
+    {
+      "id": "eng-tw-noun-017",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "What kind of noun is 'Dhaka'?",
+      "options": [
+        "Proper",
+        "Common",
+        "Collective",
+        "Material"
+      ],
+      "correctIndex": 0,
+      "explanation": "যেসব Noun নির্দিষ্ট কোনো ব্যক্তি, স্থান বা বস্তুর নাম বোঝায় তাদের Proper Noun বলে; তাই 'Dhaka' একটি Proper Noun।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q42"
+    },
+    {
+      "id": "eng-tw-noun-018",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which of the following is the Masculine gender of 'Deer'?",
+      "options": [
+        "mate",
+        "duck",
+        "doe",
+        "buck"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Deer'-এর masculine gender হলো 'buck' (বা stag) এবং feminine gender হলো 'doe'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q46"
+    },
+    {
+      "id": "eng-tw-noun-019",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which one of the following is a plural?",
+      "options": [
+        "news",
+        "crises",
+        "mathematics",
+        "economics"
+      ],
+      "correctIndex": 1,
+      "explanation": "News, mathematics ও economics হলো singular noun; আর 'crises' হলো plural noun, যার singular form হলো 'crisis'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q47"
+    },
+    {
+      "id": "eng-tw-noun-020",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "The plural form of 'Goose' is –",
+      "options": [
+        "Gooses",
+        "Geese",
+        "Gears",
+        "Greece"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Goose' একটি irregular noun, যার plural form হলো 'Geese'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q48"
+    },
+    {
+      "id": "eng-tw-noun-021",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "'Happines' is a –",
+      "options": [
+        "Concrete noun",
+        "Abstract noun",
+        "Common noun",
+        "Proper Noun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Happiness একটি গুণ বা অবস্থার নাম যার বাহ্যিক অস্তিত্ব নেই; তাই এটি Abstract noun।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q20"
+    },
+    {
+      "id": "eng-tw-noun-022",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Plural form of the word 'Fish' is –",
+      "options": [
+        "Fish",
+        "Fishes",
+        "Fishs",
+        "Fish's"
+      ],
+      "correctIndex": 0,
+      "explanation": "সাধারণভাবে 'Fish' শব্দের plural form হলো 'Fish' (একই প্রজাতির একাধিক মাছ বোঝাতে)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q33"
+    },
+    {
+      "id": "eng-tw-noun-023",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which one is singular?",
+      "options": [
+        "Agenda",
+        "Hypothesis",
+        "Media",
+        "Syllabi"
+      ],
+      "correctIndex": 1,
+      "explanation": "অপশনগুলোর মধ্যে 'Hypothesis' হলো singular (এর plural 'Hypotheses')। অন্যদিকে Agenda, Media এবং Syllabi হলো plural।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q38"
+    },
+    {
+      "id": "eng-tw-noun-024",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "The plural form of spectrum is –",
+      "options": [
+        "spectra",
+        "spike",
+        "spectrums",
+        "species"
+      ],
+      "correctIndex": 0,
+      "explanation": "লাতিন উৎসজাত '-um' যুক্ত noun 'Spectrum'-এর plural form হলো 'Spectra'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q17"
+    },
+    {
+      "id": "eng-tw-noun-025",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Feminine gender of fox is –",
+      "options": [
+        "Foxes",
+        "Foxem",
+        "Vixen",
+        "Vixer"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভিন্ন শব্দ ব্যবহার করে গঠিত 'Fox' (পুরুষ শেয়াল)-এর feminine gender হলো 'Vixen'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q18"
+    },
+    {
+      "id": "eng-tw-noun-026",
+      "topic": "Petrobangla • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which one of the following is singular noun?",
+      "options": [
+        "Cattle",
+        "Public",
+        "News",
+        "Poultry"
+      ],
+      "correctIndex": 2,
+      "explanation": "News, information, equipment, music ইত্যাদি singular noun; অন্যদিকে Cattle, Poultry ও Public হলো plural collective noun।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q10"
+    },
+    {
+      "id": "eng-tw-noun-027",
+      "topic": "BUET Non-Dept • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which one is always used as singular?",
+      "options": [
+        "Staff",
+        "Horse",
+        "Bread",
+        "Custom"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Bread' is an uncountable noun and is always used in the singular form.",
+      "examTaker": "BUET",
+      "sourceTag": "BADC SAE 2022 • Q7"
+    },
+    {
+      "id": "eng-tw-noun-028",
+      "topic": "BUET Non-Dept • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "There were ______ guests than I expected.",
+      "options": [
+        "less",
+        "lesser",
+        "few",
+        "fewer"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Fewer' is the comparative form used before countable plural nouns like 'guests'.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q27"
+    },
+    {
+      "id": "eng-tw-noun-029",
+      "topic": "BUET Non-Dept • Noun & Determiners",
+      "difficulty": "Standard",
+      "question": "Which word remains same in plural form?",
+      "options": [
+        "deer",
+        "horse",
+        "elephant",
+        "tiger"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Deer' is an irregular noun that has the same form in both singular and plural.",
+      "examTaker": "BUET",
+      "sourceTag": "DESCO AE (20-05-2023) • Q25"
+    }
+  ]
+}

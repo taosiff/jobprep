@@ -1,0 +1,595 @@
+{
+  "id": "english-grammar-09-voice-narration",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "09. Active/Passive Voice & Narration (Speech)",
+  "subtitle": "Combined 32 MCQs — Phenom's IBA (7) • BCS (17) • Petrobangla (5) • BUET (3)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 7 |\n| Prev BCS English (10th–45th) | 17 |\n| Petrobangla Prev (Eminent) | 5 |\n| BUET Based Non-Dept Prev | 3 |\n| **Total** | **32** |\n\n---\n\n## Quick Exam Cheat-Sheet: Voice & Narration\n\n| Voice Pattern | Active | Passive Rule |\n|---|---|---|\n| **Non-`by` Prepositions** | `know, annoy, surprise, satisfy, fill, cover, marry` | `known TO`, `annoyed WITH (person) / AT (thing)`, `surprised AT`, `satisfied WITH`, `filled WITH`, `married TO`, `seized WITH` |\n| **Imperative** | `Do it.` / `Don't touch it.` | `Let it be done.` / `Let it not be touched.` |\n| **Modal / Infinitive** | `He must do it.` / `He is to do it.` | `It must be done by him.` / `It is to be done by him.` |\n| **`Who` / `Whom` Question** | `Who wrote it?` / `Whom did you call?` | `By whom was it written?` / `Who was called by you?` |\n| **Quasi-Passive** | `Honey tastes sweet.` / `The book is printing.` | `Honey is sweet when it is tasted.` / `The book is being printed.` |\n\n| Narration Shift (Past Reporting Verb) | Direct | Indirect |\n|---|---|---|\n| **Tenses** | `V1` → `V2` • `am/is/are` → `was/were` • `V2` → `had+V3` • `will/can/may` → `would/could/might` | *(NO tense shift for universal truths!)* |\n| **Time/Place** | `today→that day`, `tomorrow→the next day`, `yesterday→the previous day`, `now→then`, `here→there`, `ago→before` | Interrogative uses **`if/whether`** (no `that`!) + **statement order (`S + V`)** |",
+  "summaryPoints": [
+    "Memorize non-'by' passive prepositions: known TO, annoyed WITH/AT, surprised AT, filled WITH, satisfied WITH, married TO.",
+    "'Who...' active questions become 'By whom + aux + S + V3?' in passive.",
+    "In indirect questions, drop 'that', use 'if/whether' (for yes/no), and ALWAYS switch to statement order (S + V).",
+    "Do NOT shift tense for universal truths or scientific facts in indirect speech."
+  ],
+  "quickFormulasOrRules": [
+    "Passive core = appropriate BE + V3.",
+    "Who → By whom • Whom → Who.",
+    "Imperative passive = Let + Object + be + V3.",
+    "Indirect Question = asked + (if/whether/wh-) + Subject + Verb (NO aux-inversion!)."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-voice-narration-fc-01",
+      "front": "Passive preposition for: know, surprise, satisfy, fill, marry?",
+      "back": "known TO • surprised AT • satisfied WITH • filled WITH • married TO.",
+      "mnemonic": "Not every passive uses 'by'!",
+      "tag": "Passive Prep"
+    },
+    {
+      "id": "eng-tw-voice-narration-fc-02",
+      "front": "Passive of 'Who taught you English?'?",
+      "back": "'By whom were you taught English?' (or 'By whom was English taught to you?').",
+      "mnemonic": "Who → By whom!",
+      "tag": "Voice"
+    },
+    {
+      "id": "eng-tw-voice-narration-fc-03",
+      "front": "Passive of 'Honey tastes sweet' (quasi-passive)?",
+      "back": "'Honey is sweet when it is tasted.'",
+      "mnemonic": "Subject + be + adj + when + it is + V3!",
+      "tag": "Quasi-Passive"
+    },
+    {
+      "id": "eng-tw-voice-narration-fc-04",
+      "front": "Change 'He said to me, \"Are you ready?\"' to indirect speech.",
+      "back": "'He asked me if/whether I was ready.' (No 'that', statement order S+V!)",
+      "mnemonic": "Yes/No Q → if/whether + S + V!",
+      "tag": "Narration"
+    },
+    {
+      "id": "eng-tw-voice-narration-fc-05",
+      "front": "When does the tense NOT change even if the reporting verb is past?",
+      "back": "Universal truths, habitual facts, historical facts (e.g., 'He said that the earth is round').",
+      "mnemonic": "Truth stays Present!",
+      "tag": "Narration"
+    },
+    {
+      "id": "eng-tw-voice-narration-fc-06",
+      "front": "Indirect form of 'yesterday', 'tomorrow', 'ago', 'now'?",
+      "back": "the previous day, the next/following day, before, then.",
+      "mnemonic": "Time words step backward!",
+      "tag": "Narration"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-voice-narration-001",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "'Chosen' Which one is correct?",
+      "options": [
+        "The ship was drowned in the Ocean.",
+        "The ship sunk in the ocean.",
+        "The ship goes under the ocean.",
+        "The Ship was sunk in the ocean."
+      ],
+      "correctIndex": 3,
+      "explanation": "Passive Voice The ship was sunk in the ocean. Fill in the gap with appropriate word(s).",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.7"
+    },
+    {
+      "id": "eng-tw-voice-narration-002",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Change the voice of the sentence, 'They greet me cheerfully every morning.'",
+      "options": [
+        "Every morning I was greeted cheerfully.",
+        "I greeted cheerfully by them every morning.",
+        "I am being greeted by them every mormny",
+        "Cheerful greeting is done by them every morning."
+      ],
+      "correctIndex": 1,
+      "explanation": "I am greeted cheerfully by them every morning.",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.2"
+    },
+    {
+      "id": "eng-tw-voice-narration-003",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Change the voice of the sentence, 'Who is creating this mess?' Phia TO",
+      "options": [
+        "Who has been created this mess?",
+        "By whom has this mess been created?",
+        "By whom this mess is being created?",
+        "By whom is this mess being created?"
+      ],
+      "correctIndex": 3,
+      "explanation": "By whom iS this mess being created?",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.3"
+    },
+    {
+      "id": "eng-tw-voice-narration-004",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The indirect form of the sentence 'Farida said to her mother, 'I shall go to bed now', is :",
+      "options": [
+        "Farida told her mother that she should go to",
+        "bed now.",
+        "Farida told her rnother that she will go to",
+        "bed then."
+      ],
+      "correctIndex": 1,
+      "explanation": "bed now. : Rqxrting verb rqortal speech verb She would now then I Tag questions",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Phenom's IBA Q.34"
+    },
+    {
+      "id": "eng-tw-voice-narration-005",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The indirect form of the sentence 'The Priest said to old woman, 'Can you tell me the way to the nearest church?' is )",
+      "options": [
+        "The Priest asked the old woman if she could",
+        "tell him the way to the nearest church.",
+        "have told him the way to the nearest church.",
+        "The Priest asked the old woman if she would"
+      ],
+      "correctIndex": 1,
+      "explanation": "tell him the way to the nearest church. Interrogative sentence-fr Wh-question word Comma if Reporting verb past tense reported speech can Could I",
+      "examTaker": "IBA",
+      "sourceTag": "Miscellaneous Grammar",
+      "yearTag": "Islami Bank Ltd. (PO-2019"
+    },
+    {
+      "id": "eng-tw-voice-narration-006",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Calligraphy has practiced for a very long time in many parts of the world, including Ours.",
+      "options": [
+        "so",
+        "been",
+        "it",
+        "NO word is missing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Present perfect tense Passive voice-•a Subject + have/has been I Calligraphy Singular, has been I",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.22"
+    },
+    {
+      "id": "eng-tw-voice-narration-007",
+      "topic": "Phenom's IBA • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "in a debate, it is sometimes necessary to remind speakers about the main points which are considered.",
+      "options": [
+        "even",
+        "being",
+        "never",
+        "(Jarmm Balk Ltd. N-O14)l"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"considered\" passive\" form which are being considered. \"",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.104"
+    },
+    {
+      "id": "eng-tw-voice-narration-008",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Identify the passive form of the following sentence: \"Who has broken this Jug?\"",
+      "options": [
+        "By whom has this jug been broken?",
+        "By whom has this jug broken?",
+        "By whom this jug has been broken?",
+        "Whom has this Jug been broken?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Who -> By whom + auxiliary (has) + subject (this jug) + been + V3 (broken)?",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q2"
+    },
+    {
+      "id": "eng-tw-voice-narration-009",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "She played on the flute. Passive form is-",
+      "options": [
+        "The flute was played by her.",
+        "The flute was played on by her.",
+        "The flute was played to her.",
+        "The flute was being played by her."
+      ],
+      "correctIndex": 1,
+      "explanation": "The group verb 'play on' retains its preposition 'on' in the passive voice: 'The flute was played on by her.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q9"
+    },
+    {
+      "id": "eng-tw-voice-narration-010",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Change the voice: 'Who is calling me?'",
+      "options": [
+        "By whom am I being called?",
+        "By whom am I called?",
+        "By whom I am called?",
+        "Whom am I called by?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Present continuous passive interrogative: By whom + am/is/are + subject + being + V3?",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q41"
+    },
+    {
+      "id": "eng-tw-voice-narration-011",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Identify the correct passive form of the sentence below: 'Do you know them?'",
+      "options": [
+        "Are they known by you?",
+        "Are they known to you?",
+        "Are they known with you?",
+        "Would they be known by you?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Present simple passive of 'know' uses the preposition 'to' ('Are they known to you?').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q45"
+    },
+    {
+      "id": "eng-tw-voice-narration-012",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Which one is the correct indirect narration? \"Why have you beaten my dog?\" he said to me.",
+      "options": [
+        "He demanded me why had I beaten his dog",
+        "He asked me why I have had beaten his dog",
+        "He enquired me why had I had beaten his dog",
+        "He demanded of me why I had beaten his dog"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indirect WH-question uses statement word order (why + subject + past perfect) and 'demand of someone'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q56"
+    },
+    {
+      "id": "eng-tw-voice-narration-013",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "\"Who planted this tree here?\" The correct passive voice of this sentence is-",
+      "options": [
+        "By whom the tree was planted here?",
+        "Who the tree had been planted hereby?",
+        "The tree was planted by whom?",
+        "By whom had the tree been planted here?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Note: Strict passive of Simple Past is 'By whom was this tree planted here?'; among the given BCS options, (d) is the only one with proper inverted auxiliary order 'By whom + aux + subject + ...?'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q60"
+    },
+    {
+      "id": "eng-tw-voice-narration-014",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The correct passive form of \"You must shut these doors\" is-",
+      "options": [
+        "These must be shut doors",
+        "Shut the doors you must",
+        "Shut must be the doors",
+        "These doors must be shut"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modal passive: object + modal (must) + be + V3 (shut).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q74"
+    },
+    {
+      "id": "eng-tw-voice-narration-015",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "I know him. (Make it passive)",
+      "options": [
+        "He is known by me",
+        "He was known to me",
+        "He has been known by me",
+        "He is known to me"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Know' takes the preposition 'to' in passive voice: 'He is known to me.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q94"
+    },
+    {
+      "id": "eng-tw-voice-narration-016",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "A lion may be helped even by a little mouse. (Active form)",
+      "options": [
+        "A little mouse may even help a lion",
+        "Even a little mouse may help a lion",
+        "A little mouse can even help a lion",
+        "Even a little mouse ought to help a lion"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Even' modifies 'a little mouse', so active voice is 'Even a little mouse may help a lion.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q95"
+    },
+    {
+      "id": "eng-tw-voice-narration-017",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Give the correct Passive form of \"My teacher embodies all the good qualities.\"",
+      "options": [
+        "All the good qualities are embodied on my teacher",
+        "All the good qualities are embodied by my teacher",
+        "All the good qualities are embodied in my teacher",
+        "All the good qualities are embodied to my teacher"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Embodied' takes the preposition 'in' in passive voice.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q116"
+    },
+    {
+      "id": "eng-tw-voice-narration-018",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Choose the correct indirect speech- She asked me \"Are you happy in your new job?\"",
+      "options": [
+        "She asked me if I was happy in my new job",
+        "She asked me if I have been happy in my new job",
+        "She asked me whether I am happy in my new job",
+        "She asked me if I had been happy in my new job"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yes/No question in present simple ('Are you...') shifts to 'if + subject + past simple' ('if I was happy').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q117"
+    },
+    {
+      "id": "eng-tw-voice-narration-019",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Identify the correct passive form of: He is going to open a shop.",
+      "options": [
+        "He is being gone to open a shop",
+        "A shop is being gone opened by him",
+        "A shop will be opened by him",
+        "A shop is going to be opened by him"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Be going to + V1' passive -> 'be going to be + V3' ('is going to be opened').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q128"
+    },
+    {
+      "id": "eng-tw-voice-narration-020",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "\"I'll have a cup of tea,\" my father said, \"because I am not hungry.\" Which of the following sentences is the correct indirect speech?",
+      "options": [
+        "My father said that he will have a cup of tea because he wasn't hungry.",
+        "My father said that he would have had a cup of tea because he wasn't hungry.",
+        "My father said that he would have a cup of tea because he wasn't hungry.",
+        "My father said that he had a cup of tea because he wasn't hungry."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Will' -> 'would' and 'am not' -> 'wasn't' in indirect speech.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q157"
+    },
+    {
+      "id": "eng-tw-voice-narration-021",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The passive form of the sentence \"Some children were helping the wounded man\"-",
+      "options": [
+        "The wounded man was helped by some children",
+        "The wounded man was helping some children",
+        "The wounded man was being helped by some children",
+        "The wounded man was to be helped by some children"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past continuous passive: was/were + being + V3 ('was being helped').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q173"
+    },
+    {
+      "id": "eng-tw-voice-narration-022",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The best passive form of the sentence: 'We don't like idle people'-",
+      "options": [
+        "We are not liked by idle people",
+        "Idle people are not like us",
+        "Idle people are not liked by us",
+        "Idle people are not of our liking"
+      ],
+      "correctIndex": 2,
+      "explanation": "Simple present negative passive: 'Idle people are not liked by us.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q183"
+    },
+    {
+      "id": "eng-tw-voice-narration-023",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The correct passive of \"Sheila was writing a letter\" is-",
+      "options": [
+        "A letter was written by Sheila",
+        "A letter was being writing by Sheila",
+        "A letter was being written by Sheila",
+        "A letter was been written by Sheila"
+      ],
+      "correctIndex": 2,
+      "explanation": "Past continuous passive: was + being + V3 ('was being written').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q187"
+    },
+    {
+      "id": "eng-tw-voice-narration-024",
+      "topic": "BCS Prev • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "People always remember patriots. Which of the following is the best passive form of the above sentence?",
+      "options": [
+        "The patriots will always be remembered by people",
+        "The patriots are always being remembered",
+        "People are always remembered by the patriots",
+        "The patriots are always remembered by the people"
+      ],
+      "correctIndex": 3,
+      "explanation": "Simple present passive: 'The patriots are always remembered (by the people).'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q194"
+    },
+    {
+      "id": "eng-tw-voice-narration-025",
+      "topic": "Petrobangla • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Passive Voice of 'They held a meeting very early'.",
+      "options": [
+        "A meeting is held by them very early.",
+        "A meeting will be held by them very early.",
+        "A meeting was hold by them very early.",
+        "A meeting was held by them very early."
+      ],
+      "correctIndex": 3,
+      "explanation": "বাক্যটি Past Indefinite Tense-এ থাকায় Passive রূপে subject 'A meeting'-এর পরে 'was' ও verb-এর V3 'held' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q15"
+    },
+    {
+      "id": "eng-tw-voice-narration-026",
+      "topic": "Petrobangla • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The best passive form of the sentence \"I don't like idle people\" is -",
+      "options": [
+        "I am not liked by the idle people",
+        "Idle people are not like me",
+        "Idle people are not liked by me",
+        "Idle people are not of my liking"
+      ],
+      "correctIndex": 2,
+      "explanation": "Present indefinite tense-এর negative বাক্যের passive গঠন হলো: Object-এর subjective রূপ + am/is/are + not + V3 + by + Subject-এর objective রূপ। তাই 'Idle people are not liked by me' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q18"
+    },
+    {
+      "id": "eng-tw-voice-narration-027",
+      "topic": "Petrobangla • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Passive Voice of 'The baby has lost the doll'?",
+      "options": [
+        "The doll was lost by the baby.",
+        "The doll had been lost by the baby.",
+        "The doll has been lost by the baby.",
+        "The doll will have been lost by the baby."
+      ],
+      "correctIndex": 2,
+      "explanation": "Present Perfect Tense-এর Passive Voice গঠনের নিয়ম হলো Object + has/have + been + V3 + by + Subject; তাই 'The doll has been lost by the baby.' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q41"
+    },
+    {
+      "id": "eng-tw-voice-narration-028",
+      "topic": "Petrobangla • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Choose the correct passive voice of : \"The teacher made him go outside of the class.\"",
+      "options": [
+        "He was turned out of the class by the teacher.",
+        "He was made to go outside of the class by the teacher.",
+        "He had to go outside of the class made by the teacher.",
+        "He was made outside of the class by the teacher."
+      ],
+      "correctIndex": 1,
+      "explanation": "Active voice-এ 'make'-এর পর bare infinitive থাকলে passive voice-এ তার পূর্বে 'to' বসে; তাই সঠিক passive হলো 'He was made to go outside of the class by the teacher.'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q9"
+    },
+    {
+      "id": "eng-tw-voice-narration-029",
+      "topic": "Petrobangla • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "Choose the correct answer: Direct: I said to him, \"Who are you and what do you want?\"",
+      "options": [
+        "I asked him who are you and what he wanted?",
+        "Is asked him who he is and what the want.",
+        "I asked him who he was and what he wanted.",
+        "I asked him who I am and what I wanted."
+      ],
+      "correctIndex": 2,
+      "explanation": "Reporting verb past tense-এ থাকায় indirect speech-এ interrogative অংশ assertive গঠনে এবং past tense-এ পরিবর্তিত হয়ে 'I asked him who he was and what he wanted.' হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q11"
+    },
+    {
+      "id": "eng-tw-voice-narration-030",
+      "topic": "BUET Non-Dept • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "He said \"would that I were rich!\"",
+      "options": [
+        "He wished he had been rich.",
+        "He said that he wanted to be rich.",
+        "He begged to be rich.",
+        "He told everyone that he wanted to be rich."
+      ],
+      "correctIndex": 0,
+      "explanation": "An exclamatory wish introduced by 'would that' converts to indirect speech with 'wished' and the past perfect tense.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q29"
+    },
+    {
+      "id": "eng-tw-voice-narration-031",
+      "topic": "BUET Non-Dept • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "The correct passive form of \"you must shut these doors\"is---?",
+      "options": [
+        "These must be shut doors.",
+        "These must be shut doors.",
+        "Shut the doors you must.",
+        "These doors must be shut."
+      ],
+      "correctIndex": 3,
+      "explanation": "With a modal verb ('must'), the passive voice follows the pattern 'object + must be + past participle'.",
+      "examTaker": "BUET",
+      "sourceTag": "EGCB SAE (20-01-2023) • Q34"
+    },
+    {
+      "id": "eng-tw-voice-narration-032",
+      "topic": "BUET Non-Dept • Voice & Narration",
+      "difficulty": "Standard",
+      "question": "\"Help! Help!\" shouted the boy. Change in indirect speech.",
+      "options": [
+        "The boy shouted help, help.",
+        "The boy told others help.",
+        "The boy shouted for help.",
+        "The boy told others shouting to help."
+      ],
+      "correctIndex": 2,
+      "explanation": "Exclamatory cries for assistance like 'Help! Help!' are converted in indirect speech to 'shouted for help'.",
+      "examTaker": "BUET",
+      "sourceTag": "ERLB AE (02-12-2022) • Q20"
+    }
+  ]
+}

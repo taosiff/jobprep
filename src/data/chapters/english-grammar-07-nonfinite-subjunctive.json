@@ -1,0 +1,759 @@
+{
+  "id": "english-grammar-07-nonfinite-subjunctive",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "07. Gerund, Participle, Infinitive, Causative & Subjunctive",
+  "subtitle": "Combined 42 MCQs — Phenom's IBA (11) • BCS (19) • Petrobangla (11) • BUET (1)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 11 |\n| Prev BCS English (10th–45th) | 19 |\n| Petrobangla Prev (Eminent) | 11 |\n| BUET Based Non-Dept Prev | 1 |\n| **Total** | **42** |\n\n---\n\n## Quick Exam Cheat-Sheet: Non-Finite Verbs, Causatives & Subjunctive\n\n| Topic | Core Rule | High-Yield Examples |\n|---|---|---|\n| **Gerund vs Participle** | Gerund (`V-ing`) acts as a **Noun** • Participle acts as an **Adjective** | `Swimming is healthy` (Gerund) vs `a swimming boy` (Participle) |\n| **`to + V-ing` Exceptions** | These end in `to` as a **preposition** → MUST take **`V-ing`**! | `look forward to, with a view to, be used to, get used to, accustomed to, addicted to, object to, confess to, dedicated to, prefer X to Y` |\n| **Gerund-only Verbs** | Followed by `V-ing` (NOT `to + V1`) | `enjoy, mind, avoid, finish, admit, deny, consider, suggest, keep, postpone, practice, risk, miss, stop, can't help, worth` |\n| **Causatives** | `make/let/have + person + V1` • `get + person + to V1` • `have/get + thing + V3` | `He made me laugh.` • `I got him to fix it.` • `I had my car repaired.` |\n| **Mandative Subjunctive** | `insist, demand, suggest, recommend, urge, require, order, essential, vital, necessary + that + S + V1` (base form!) | `The doctor suggested that he TAKE rest.` *(NOT `takes` or `took`!)* |\n| **Possessive + Gerund** | Use possessive (`my, his, John's`) before a gerund | `I appreciate YOUR helping me.` *(NOT `you`)* |",
+  "summaryPoints": [
+    "Always follow 'look forward to', 'with a view to', 'used to (be/get)', 'object to', 'addicted to' with V-ing.",
+    "Causatives: make/let/have + person + V1; get + person + to V1; have/get + thing + V3.",
+    "Mandative subjunctive (suggest/demand/insist/important + that) always uses the bare base verb V1 (even for he/she/past!).",
+    "Gerund = verbal noun; Participle = verbal adjective."
+  ],
+  "quickFormulasOrRules": [
+    "look forward to / with a view to / be used to + V-ing.",
+    "make/have/let + person + V1 • get + person + TO V1 • have/get + thing + V3.",
+    "suggest/demand/insist/vital + that + S + (NOT) + V1 (bare!).",
+    "Possessive (my/his/Tom's) + V-ing (Gerund)."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-nonfinite-fc-01",
+      "front": "List 6 'to' phrases that take V-ing instead of V1?",
+      "back": "look forward to, with a view to, be/get used to, accustomed to, addicted to, object to.",
+      "mnemonic": "Preposition 'to' → V-ing!",
+      "tag": "To + V-ing"
+    },
+    {
+      "id": "eng-tw-nonfinite-fc-02",
+      "front": "Causative formula for 'make', 'let', 'have', and 'get'?",
+      "back": "make/let/have + person + V1 | get + person + TO V1 | have/get + thing + V3.",
+      "mnemonic": "Only GET takes 'to + V1' for people!",
+      "tag": "Causative"
+    },
+    {
+      "id": "eng-tw-nonfinite-fc-03",
+      "front": "Fix: 'The teacher insisted that Rahim attends the class.'",
+      "back": "'...insisted that Rahim ATTEND the class.' (Subjunctive uses bare base verb V1!)",
+      "mnemonic": "Demand/Suggest + that + S + base V1!",
+      "tag": "Subjunctive"
+    },
+    {
+      "id": "eng-tw-nonfinite-fc-04",
+      "front": "How to form a NEGATIVE subjunctive?",
+      "back": "Put 'not' directly before bare V1: 'She urged that he NOT leave early.' (No 'doesn't/didn't'!)",
+      "mnemonic": "that + S + NOT + V1!",
+      "tag": "Subjunctive"
+    },
+    {
+      "id": "eng-tw-nonfinite-fc-05",
+      "front": "Difference between 'Swimming is fun' and 'a sleeping child'?",
+      "back": "'Swimming' = Gerund (noun). 'sleeping' = Participle (adjective).",
+      "mnemonic": "Replace with 'it' → Gerund!",
+      "tag": "Gerund"
+    },
+    {
+      "id": "eng-tw-nonfinite-fc-06",
+      "front": "Why 'I don't mind YOUR opening the window'?",
+      "back": "A noun/pronoun modifying a gerund takes the possessive case in formal grammar.",
+      "mnemonic": "Possessive + Gerund!",
+      "tag": "Gerund"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-nonfinite-001",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "We insist on _____ leaving the room.",
+      "options": [
+        "you",
+        "your",
+        "you for",
+        "afterO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gerund possessive form •your leaving' S. Choose the correct form of verb : 'I saw him (go) up over the hiW. @ going went @ goes @ has gone o v Simple sentence Verb Verb ing verb form going atv I @ to find (b) finding @ fcyfrlding @ find @ to finding",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.4"
+    },
+    {
+      "id": "eng-tw-nonfinite-002",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "I was surprised by his Statement to _____ properly.",
+      "options": [
+        "reacted",
+        "react",
+        "reacting",
+        "reacts"
+      ],
+      "correctIndex": 1,
+      "explanation": "react I : look forward to verb gerund form ing-W form 1",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.14"
+    },
+    {
+      "id": "eng-tw-nonfinite-003",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "I wish you _____ the problem.",
+      "options": [
+        "solve",
+        "can solve",
+        "would solve",
+        "could solve"
+      ],
+      "correctIndex": 3,
+      "explanation": "r wish verb Past form 1 wish 1 could could modal verb. verb-« base form : could solve.",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.18"
+    },
+    {
+      "id": "eng-tw-nonfinite-004",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "My uncle considered _____ his business, when it was running really low.",
+      "options": [
+        "sell",
+        "selling",
+        "to sell",
+        "to be selling"
+      ],
+      "correctIndex": 1,
+      "explanation": "verb verb verb ing form verb admit. consider, deny, imagine, remember, suggest, practice I Everyone denied seeing the accident. Let's practice speaking English I selling I",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.24"
+    },
+    {
+      "id": "eng-tw-nonfinite-005",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "I like _____ the piano. BdLHtrp)-nq",
+      "options": [
+        "playing",
+        "play",
+        "was played",
+        "played"
+      ],
+      "correctIndex": 0,
+      "explanation": "Like transitive verb verb ing I I like playing the piano. PHEN",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.39"
+    },
+    {
+      "id": "eng-tw-nonfinite-006",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "The woman, who has been missing for IO days, is believed Ltd. 1",
+      "options": [
+        "to be abducted",
+        "to be abducting",
+        "to have been abducted",
+        "to have been abducting"
+      ],
+      "correctIndex": 2,
+      "explanation": "reporting verb (believe) passive form reported action perfect infinitive Structure : sub + passive reporting verb + perfect infinitive. : The woman, Who has been missing for IO days, is believed to have been abducted. Decide which underline part contains...",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Tso-2019"
+    },
+    {
+      "id": "eng-tw-nonfinite-007",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "You should gypw (Q make such stupid mistakes.",
+      "options": [
+        "Avoid to made",
+        "Avoid make",
+        "Avoid making",
+        "Avoid to have"
+      ],
+      "correctIndex": 2,
+      "explanation": "sentencu verb *Ttv ing, avoid making",
+      "examTaker": "IBA",
+      "sourceTag": "Verb",
+      "yearTag": "Phenom's IBA Q.50"
+    },
+    {
+      "id": "eng-tw-nonfinite-008",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "It costs tooth",
+      "options": [
+        "filing",
+        "filled",
+        "fill",
+        "about"
+      ],
+      "correctIndex": 1,
+      "explanation": "IEMBA Mar-141 had @ is hundred taka to have a tEMBA Oct-141 being filled @ filling up Instruction : Choose the correct answer.",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.24"
+    },
+    {
+      "id": "eng-tw-nonfinite-009",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "I can't help _____",
+      "options": [
+        "smoking",
+        "to smoke",
+        "for smoking",
+        "but smoke"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"can't help\" could not help can't help vat' help +(v+ing) I Smoking o (J) will be bound to be late surely •t certainly •will be bound to' I outd II. He pronused that he _____ come I past form future in the past would",
+      "examTaker": "IBA",
+      "sourceTag": "Modal Auxiliaries",
+      "yearTag": "Phenom's IBA Q.4"
+    },
+    {
+      "id": "eng-tw-nonfinite-010",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Would ou mind a cu of tea with me?",
+      "options": [
+        "to have",
+        "to dnnk",
+        "having",
+        "drink"
+      ],
+      "correctIndex": 2,
+      "explanation": "wilV would you mind/ verb 'ing' form I Would you mind helping me? havtng Would you nund having a ctQ of tea?",
+      "examTaker": "IBA",
+      "sourceTag": "Modal Auxiliaries",
+      "yearTag": "Phenom's IBA Q.14"
+    },
+    {
+      "id": "eng-tw-nonfinite-011",
+      "topic": "Phenom's IBA • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "After irl. my car looked as good as new.",
+      "options": [
+        "it is repairing",
+        "being repaired",
+        "it well be repaired",
+        "it is repaired"
+      ],
+      "correctIndex": 1,
+      "explanation": "TXT : After After thanking them, I left. Underline 'being repaired' I",
+      "examTaker": "IBA",
+      "sourceTag": "Voice & Sentence Correction",
+      "yearTag": "Phenom's IBA Q.7"
+    },
+    {
+      "id": "eng-tw-nonfinite-012",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "'The old man was tired of walking.' Here 'walking' is a/an-",
+      "options": [
+        "present participle",
+        "adjective",
+        "common noun",
+        "gerund"
+      ],
+      "correctIndex": 3,
+      "explanation": "A verb+ing acting as the object of a preposition ('of') is a gerund.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q26"
+    },
+    {
+      "id": "eng-tw-nonfinite-013",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "'I will not let you go.' In this sentence 'go' is a/an —",
+      "options": [
+        "infinitive",
+        "gerund",
+        "participle",
+        "verbal noun"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the causative verb 'let', the base verb ('go') is a bare infinitive.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q27"
+    },
+    {
+      "id": "eng-tw-nonfinite-014",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "'A lost opportunity never returns.' Here 'lost' is a ___.",
+      "options": [
+        "gerund",
+        "participle",
+        "verbal noun",
+        "gerundial infinitive"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lost' is a past participle functioning as an adjective modifying 'opportunity'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q38"
+    },
+    {
+      "id": "eng-tw-nonfinite-015",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "A retired officer lives next door. Here, the underlined word ('retired') is used as a/an:",
+      "options": [
+        "Gerund",
+        "adverb",
+        "preposition",
+        "participle"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Retired' is a past participle modifying the noun 'officer'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q48"
+    },
+    {
+      "id": "eng-tw-nonfinite-016",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Reading is an excellent habit. Here, the underlined word ('Reading') is a-",
+      "options": [
+        "Verbal noun",
+        "Participle",
+        "Verb",
+        "Gerund"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Reading' is a verb+ing acting as the subject of the sentence, so it is a gerund.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q52"
+    },
+    {
+      "id": "eng-tw-nonfinite-017",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Education is enlightening. Here 'enlightening' is-",
+      "options": [
+        "A gerund",
+        "A participle",
+        "An infinitive",
+        "A finite verb"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Enlightening' describes 'Education' as a participial adjective (present participle).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q62"
+    },
+    {
+      "id": "eng-tw-nonfinite-018",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Fill in the blank with appropriate use of tense: I couldn't mend the computer myself, so I ___ at a shop.",
+      "options": [
+        "had it mended",
+        "had it mend",
+        "did it mend",
+        "had mended"
+      ],
+      "correctIndex": 0,
+      "explanation": "Passive causative structure: have + object (it) + past participle (mended).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q64"
+    },
+    {
+      "id": "eng-tw-nonfinite-019",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Fill in the blank of the following sentence with the right form of verb: If I ___ a king!",
+      "options": [
+        "shall be",
+        "am",
+        "was",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "Unreal wish/condition always uses 'were' for all subjects (If I were a king!).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q81"
+    },
+    {
+      "id": "eng-tw-nonfinite-020",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "We look forward ___ a response from you.",
+      "options": [
+        "to receiving",
+        "to receive",
+        "in receiving",
+        "for receiving"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Look forward to' ends in the preposition 'to', so it must be followed by a gerund ('to receiving').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q86"
+    },
+    {
+      "id": "eng-tw-nonfinite-021",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Rishan walks as if he ___ lame.",
+      "options": [
+        "is",
+        "had been",
+        "has",
+        "were"
+      ],
+      "correctIndex": 3,
+      "explanation": "After 'as if' with a present tense main verb ('walks'), unreal conditions take 'were'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q91"
+    },
+    {
+      "id": "eng-tw-nonfinite-022",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "He watched the boat ___ down the river.",
+      "options": [
+        "to float",
+        "floating",
+        "was floating",
+        "had floated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Verbs of perception ('watch', 'see', 'hear') take object + bare infinitive or present participle ('floating').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q102"
+    },
+    {
+      "id": "eng-tw-nonfinite-023",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Fill in the blank with the right option: I am looking forward ___ you.",
+      "options": [
+        "to seeing",
+        "seeing",
+        "to see",
+        "to have seen"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Look forward to' + gerund ('to seeing').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q121"
+    },
+    {
+      "id": "eng-tw-nonfinite-024",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "He gave up ___ football when he got married.",
+      "options": [
+        "of playing",
+        "playing",
+        "to play",
+        "play"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give up' is a phrasal verb followed by a gerund ('playing').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q136"
+    },
+    {
+      "id": "eng-tw-nonfinite-025",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "He advised me ___ smoking.",
+      "options": [
+        "giving up",
+        "to give up",
+        "in giving up",
+        "from giving up"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Advise + object + to-infinitive' ('advised me to give up').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q140"
+    },
+    {
+      "id": "eng-tw-nonfinite-026",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "He gave up ___ football when he got married.",
+      "options": [
+        "to play",
+        "playing",
+        "play",
+        "of playing"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give up' + gerund ('playing').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q154"
+    },
+    {
+      "id": "eng-tw-nonfinite-027",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "The Parthenon is said ___ erected in the Age of Pericles.",
+      "options": [
+        "to have become",
+        "to have begun",
+        "to have been",
+        "to have had begun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Passive perfect infinitive for a past event: 'is said to have been erected'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q168"
+    },
+    {
+      "id": "eng-tw-nonfinite-028",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Which of the following sentences is correct?",
+      "options": [
+        "I forbade him from going",
+        "I forbade him to go",
+        "I forbade him going",
+        "I forbade him not to go"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Forbid + object + to-infinitive' ('forbade him to go') is standard; note PDF underlined (a), while modern grammar prefers (b). Both are widely tested in BCS — remember 'forbid + object + to-infinitive' (never 'not to go').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q191"
+    },
+    {
+      "id": "eng-tw-nonfinite-029",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "It's time (you, realize) your mistakes. Which of the following verb forms best completes the above sentence?",
+      "options": [
+        "you realized",
+        "that you realize",
+        "you would realize",
+        "you have realized"
+      ],
+      "correctIndex": 0,
+      "explanation": "'It's time / It's high time + subject + Simple Past' ('you realized').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q201"
+    },
+    {
+      "id": "eng-tw-nonfinite-030",
+      "topic": "BCS Prev • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "A rolling stone gathers no moss. What is 'rolling'?",
+      "options": [
+        "Gerund",
+        "Participle",
+        "Verbal noun",
+        "Adjective"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Rolling' is a present participle acting as an adjective modifying 'stone' (note: BCS 11th keyed Participle; both Participle & Adjective describe its role).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q213"
+    },
+    {
+      "id": "eng-tw-nonfinite-031",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "The deadline was nearby, so Mrs. Jamila had her students ____ their essays.",
+      "options": [
+        "completing",
+        "to complete",
+        "complete",
+        "completed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Causative verb 'have'-এর পর ব্যক্তিবাচক doer (her students) থাকলে মূল verb-এর base form ('complete') বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q9"
+    },
+    {
+      "id": "eng-tw-nonfinite-032",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Would you mind ____ a cup of tea with me?",
+      "options": [
+        "to have",
+        "having",
+        "to drink",
+        "drink"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Would you mind'-এর পর gerund (verb + ing) বসে; তাই শূন্যস্থানে 'having' বসবে।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q14"
+    },
+    {
+      "id": "eng-tw-nonfinite-033",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "It is no good ____ angry at once.",
+      "options": [
+        "getting",
+        "to get",
+        "for getting",
+        "to be"
+      ],
+      "correctIndex": 0,
+      "explanation": "'It is no good + verb-ing' একটি প্রচলিত গঠন যার অর্থ কোনো কিছু করে লাভ নেই। তাই শূন্যস্থানে 'getting' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Manager (General) 2018 • Q22"
+    },
+    {
+      "id": "eng-tw-nonfinite-034",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "My uncle considered ____ his business, when it was running really low.",
+      "options": [
+        "sell",
+        "selling",
+        "to sell",
+        "to be selling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consider verb-এর পরে সর্বদা Gerund (verb + ing) বসে। তাই 'selling' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q11"
+    },
+    {
+      "id": "eng-tw-nonfinite-035",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Would you mind close the door?",
+        "Would you mind closing the door?",
+        "Would you mind to does the door?",
+        "Would you mind in dosing the door?"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Would you mind' phrase-টির পর সর্বদা verb-এর সাথে ing (Gerund) যুক্ত হয়। তাই 'Would you mind closing the door?' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q15"
+    },
+    {
+      "id": "eng-tw-nonfinite-036",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "In which sentence gerund has been used correctly?",
+      "options": [
+        "I saw the girl dancing.",
+        "I am dancing an the floor",
+        "Dancing is a good exercise",
+        "The girl came here dancing"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Dancing is a good exercise' বাক্যে 'Dancing' (verb+ing) subject বা noun হিসেবে কাজ করেছে, তাই এটি Gerund।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q21"
+    },
+    {
+      "id": "eng-tw-nonfinite-037",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Would you mind (sing) a song?",
+      "options": [
+        "to sing",
+        "sang",
+        "sung",
+        "singing"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Would you mind'-এর পর মূল verb-এর সাথে ing (gerund) যুক্ত হয়, তাই singing বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q33"
+    },
+    {
+      "id": "eng-tw-nonfinite-038",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Which one is correct?",
+      "options": [
+        "Would you mind to close the door?",
+        "Would you mind in to close the door?",
+        "Would you mind for closing the door?",
+        "Would you mind closing the door?"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Would you mind'-এর পর সরাসরি verb-এর সাথে ing যুক্ত হয়; তাই 'Would you mind closing the door?' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q18"
+    },
+    {
+      "id": "eng-tw-nonfinite-039",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "He gave up........ football when he got married.",
+      "options": [
+        "to play",
+        "playing",
+        "play",
+        "of playing"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give up'-এর পর verb বসলে তার সাথে ing যুক্ত হয় (gerund)। তাই সঠিক উত্তর 'playing'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q16"
+    },
+    {
+      "id": "eng-tw-nonfinite-040",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Hearing his unusual comments I could not _____ interrupting in his speech.",
+      "options": [
+        "help to",
+        "tolerate",
+        "accept",
+        "help"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Could not help doing something' অর্থ কোনো কিছু করা এড়িয়ে যেতে না পারা বা বিরত না থাকতে পারা; তাই শূন্যস্থানে 'help' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q15"
+    },
+    {
+      "id": "eng-tw-nonfinite-041",
+      "topic": "Petrobangla • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "Alina went to market with a view to ____ a dress.",
+      "options": [
+        "purchase",
+        "purchased",
+        "purchases",
+        "purchasing"
+      ],
+      "correctIndex": 3,
+      "explanation": "'With a view to'-এর পরে verb-এর সাথে ing যুক্ত হয়ে Gerund (purchasing) ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "CPGCBL উপ-সহকারী প্রকৌশলী ২০২০ • Q4"
+    },
+    {
+      "id": "eng-tw-nonfinite-042",
+      "topic": "BUET Non-Dept • Non-Finite & Subjunctive",
+      "difficulty": "Standard",
+      "question": "We look forward _____ a response from you.",
+      "options": [
+        "to receiving",
+        "to receive",
+        "in receiving",
+        "for receiving"
+      ],
+      "correctIndex": 0,
+      "explanation": "The phrase 'look forward to' is followed by a gerund (verb + -ing), so 'to receiving' is correct.",
+      "examTaker": "BUET",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q19"
+    }
+  ]
+}

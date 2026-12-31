@@ -1,0 +1,1359 @@
+{
+  "id": "english-grammar-15-idioms-phrasal",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "15. Idioms, Phrases, Proverbs & Group Verbs",
+  "subtitle": "Combined 79 MCQs — Phenom's IBA (26) • BCS (3) • Petrobangla (40) • BUET (10)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 26 |\n| Prev BCS English (10th–45th) | 3 |\n| Petrobangla Prev (Eminent) | 40 |\n| BUET Based Non-Dept Prev | 10 |\n| **Total** | **79** |\n\n---\n\n## Quick Exam Cheat-Sheet: Group Verbs (Phrasal Verbs) & Idiom Strategy\n\n| Base Verb | Must-Memorize Phrasal Meanings |\n|---|---|\n| **`call`** | `call off` (cancel), `call on` (visit person), `call at` (visit place), `call in` (summon), `call for` (demand/require), `call up` (remember/phone) |\n| **`put`** | `put off` (postpone), `put out` (extinguish), `put up with` (tolerate), `put down` (suppress/write), `put on` (wear), `put aside` (save) |\n| **`give`** | `give up` (quit), `give in` (surrender), `give away` (distribute/reveal), `give off` (emit smell/gas), `give out` (run out/exhaust) |\n| **`look`** | `look after` (care for), `look into` (investigate), `look down upon` (despise), `look up` (search word), `look up to` (respect), `look forward to` (+V-ing!) |\n| **`take`** | `take after` (resemble), `take off` (leave ground/remove), `take over` (assume control), `take aback` (surprise), `take down` (write) |\n| **`bring`** | `bring about` (cause), `bring up` (raise child/topic), `bring out` (publish), `bring down` (reduce) |\n\n> Pair this drill directly with your **Visual Idioms & Phrases Deck** (`Sets 01–06`) for origin stories and hard IBA MCQs!",
+  "summaryPoints": [
+    "Master the 6 powerhouse phrasal verb families: call, put, give, look, take, bring — they appear in almost every exam.",
+    "Distinguish 'call off' (cancel) vs 'put off' (postpone) vs 'put out' (extinguish) vs 'put up with' (tolerate).",
+    "For idioms, avoid the literal-meaning distractor — look for the figurative meaning.",
+    "Review Visual Idioms Sets 01–06 alongside this combined previous-exam question bank."
+  ],
+  "quickFormulasOrRules": [
+    "call off = CANCEL • put off = POSTPONE • put out = EXTINGUISH.",
+    "put up with = TOLERATE • look down upon = DESPISE • look into = INVESTIGATE.",
+    "give in = SURRENDER • give up = QUIT • give off = EMIT.",
+    "take after = RESEMBLE • bring up = RAISE • bring about = CAUSE."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-idioms-phrasal-fc-01",
+      "front": "Distinguish: call off, put off, put out, put up with?",
+      "back": "call off = cancel • put off = postpone • put out = extinguish • put up with = tolerate.",
+      "mnemonic": "4 top phrasal verb traps!",
+      "tag": "Phrasal"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-fc-02",
+      "front": "Distinguish: call on, call at, call for, call in?",
+      "back": "call on = visit person • call at = visit place • call for = demand • call in = summon.",
+      "mnemonic": "On person, At place!",
+      "tag": "Phrasal"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-fc-03",
+      "front": "Distinguish: give up, give in, give away, give off?",
+      "back": "give up = quit • give in = yield/surrender • give away = distribute/reveal • give off = emit.",
+      "mnemonic": "Give in = surrender!",
+      "tag": "Phrasal"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-fc-04",
+      "front": "Distinguish: look after, look into, look up to, look down upon?",
+      "back": "care for • investigate • respect • despise.",
+      "mnemonic": "Up to = admire • Down upon = scorn!",
+      "tag": "Phrasal"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-fc-05",
+      "front": "What does 'take after' mean? Does it take a preposition?",
+      "back": "'take after' = resemble an older relative (She takes after her mother). Note: 'resemble' itself takes NO preposition!",
+      "mnemonic": "take after = resemble!",
+      "tag": "Trap"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-idioms-phrasal-001",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Working in the slums brought in against the realities of pov% ; Bar. Bank Ltd. (Ao.2017)l",
+      "options": [
+        "trought forward",
+        "brought her up",
+        "brought her on",
+        "brought her to"
+      ],
+      "correctIndex": 1,
+      "explanation": "bring bring forward- brought her up",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "City Bank Ltd. (UTO-2018"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-002",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Which sentence is correct?",
+      "options": [
+        "The girl burst out of tears",
+        "The girl burst out with tears",
+        "The girl burst out through tears",
+        "The girl burst into tears"
+      ],
+      "correctIndex": 3,
+      "explanation": "v Burst into- «r- The girls bust-into tears.",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.54"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-003",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The scheme is a good one but do not get _____ by it; it has not been aeroved yet. Ltd. l",
+      "options": [
+        "carried ahead",
+        "blown off",
+        "(8) carried away",
+        "blown into"
+      ],
+      "correctIndex": 3,
+      "explanation": "Carried ahead Carried away OTT); Blown off (fisfv OVI); Blown into (OR fial",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "PO-20tT"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-004",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "That practice carries _____ into some modern secret society initiations, where participants are hooked or masked to conceal their identities.",
+      "options": [
+        "on",
+        "for",
+        "out",
+        "over"
+      ],
+      "correctIndex": 3,
+      "explanation": "Carry over into",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.57"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-005",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "He's come up_____ sorne brilliant scheme to triple",
+      "options": [
+        "to",
+        "for",
+        "None",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Come up with' Phrasal verb 1 'to produce something. '_____ I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.66"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-006",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Rashed hun the one.",
+      "options": [
+        "Off",
+        "on",
+        "to",
+        "up"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rashed hung up the phone. hung up Hung up I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.95"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-007",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "My friend was to look _____ her cat while she was away.",
+      "options": [
+        "at",
+        "over",
+        "after",
+        "into"
+      ],
+      "correctIndex": 2,
+      "explanation": "v qmt:Look after after",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.112"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-008",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The manager",
+      "options": [
+        "Take decision",
+        "Investigate",
+        "Taking care",
+        "Neglect"
+      ],
+      "correctIndex": 2,
+      "explanation": "Take decision-_____ \"Vt, Investigate_____ Neglect_____ 4<T, Taking care- look into",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.115"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-009",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The police is looking _____ the matter.",
+      "options": [
+        "into",
+        "on",
+        "to",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "looking into- 1",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.116"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-010",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The mayor needs to his image.",
+      "options": [
+        "reveal",
+        "compromise",
+        "improve upon",
+        "test"
+      ],
+      "correctIndex": 2,
+      "explanation": "Improve upon- Reveal- Compromise- Test- I make over improve upon t",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.120"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-011",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "We put !pgether the bookcase by following the instructions in the manual.",
+      "options": [
+        "assemble",
+        "dissect",
+        "recreate",
+        "upgrade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Put together- Option-WM Assemble- Recreate- Dissect_____ *fit; Upgrade_____ 1 Put together assemble I",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.139"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-012",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "When it was morning they decided to an inn.",
+      "options": [
+        "Put out in",
+        "Put at",
+        "Put öffat",
+        "Put up at"
+      ],
+      "correctIndex": 3,
+      "explanation": "Put up at )M'S IBA JOB SOLUTION PLU'i 3rd Edition",
+      "examTaker": "IBA",
+      "sourceTag": "Preposition",
+      "yearTag": "Phenom's IBA Q.140"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-013",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "He turned in his paperwork to the main office.",
+      "options": [
+        "s ub mit",
+        "showed",
+        "left",
+        "saw"
+      ],
+      "correctIndex": 3,
+      "explanation": "Turned in _____ Submit- Showed- [,eft- saw- I turned in submit",
+      "examTaker": "IBA",
+      "sourceTag": "Conjunction & Conditionals",
+      "yearTag": "Phenom's IBA Q.165"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-014",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Your deeds are at _____ with your words.",
+      "options": [
+        "variance",
+        "Variation",
+        "these",
+        "variety"
+      ],
+      "correctIndex": 0,
+      "explanation": "At variance with Choose a word for each questions given below to complete the passage. Instruction : Below is a passage with blanks in it. Pick up words from the options given below to complete the passage. Global strategies to control (95) _____ disease...",
+      "examTaker": "IBA",
+      "sourceTag": "Fill in the Gap",
+      "yearTag": "Phenom's IBA Q.147"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-015",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "You can only do it _____ my dead body.",
+      "options": [
+        "on",
+        "upon",
+        "over",
+        "under"
+      ],
+      "correctIndex": 2,
+      "explanation": "Over my dead body' Phrase lavor 01' Athletes who suffer from asthma need to work in the conjunction of doctor who understands the disease and can design a proper trazregimen. @ in the conjunction ofa doctor who @ in conjunction with a doctor that @ in...",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Phenom's IBA Q.6"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-016",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "A 'bull market' means that share prices are_____",
+      "options": [
+        "falling",
+        "rising",
+        "static",
+        "moving"
+      ],
+      "correctIndex": 1,
+      "explanation": "bull market I share prices are rising I",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Phenom's IBA Q.15"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-017",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Hello, Selim I haven't seen you for many ages",
+      "options": [
+        "few ages",
+        "Elflan )",
+        "age",
+        "ages"
+      ],
+      "correctIndex": 3,
+      "explanation": "expression •t 'for ages' for a long period of time ages",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Aanmhnt 2019"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-018",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "A pohtical leader should have 33",
+      "options": [
+        "skill",
+        "honesty",
+        "courage",
+        "eloquence"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Gift of the gab' I Eloquence",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Phenom's IBA Q.27"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-019",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "I was in two minds about what I should do.",
+      "options": [
+        "unsure",
+        "careful",
+        "warned",
+        "determined"
+      ],
+      "correctIndex": 0,
+      "explanation": "qJNJt : in two minds_____ Unsure_____ wam- Determined_____ in two minds unsure.",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Phenom's IBA Q.29"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-020",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "This custom is in ue in the office.",
+      "options": [
+        "obsolete",
+        "Strong",
+        "@ popular",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "in vogue_____ in vogue Popular I",
+      "examTaker": "IBA",
+      "sourceTag": "Idioms & Phrases",
+      "yearTag": "Phenom's IBA Q.30"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-021",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Let something run its course",
+      "options": [
+        "to rush something",
+        "to re-do a piece of work",
+        "to finish something with importance",
+        "to let sornething finish in its natural time"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let something its course em to let something finish in its natural time.",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.40"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-022",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Before Mamun left Bangladesh, his father had gone to the Airport to See him.",
+      "options": [
+        "on",
+        "off",
+        "of",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "t see off sentence see off 1",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.2"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-023",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Turn the oven. I want to bake a cake. •mo*ol",
+      "options": [
+        "on",
+        "in",
+        "of",
+        "for"
+      ],
+      "correctIndex": 3,
+      "explanation": "Call for something «t; to make something necessary or suitable. The present crisis calls for rnature judgement. calls for missing.",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.3"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-024",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "My w\" Eke Out of the fryin pan the fire.",
+      "options": [
+        "in (Dinto",
+        "on",
+        "of",
+        "No word is missing"
+      ],
+      "correctIndex": 2,
+      "explanation": "expression : out of the frying",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.12"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-025",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The supervisor took him task for his negligence.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Take somebody to task I to",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.72"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-026",
+      "topic": "Phenom's IBA • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "You should never look down the",
+      "options": [
+        "to",
+        "at",
+        "upon",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "down upon look down upon",
+      "examTaker": "IBA",
+      "sourceTag": "Missing Word Identification",
+      "yearTag": "Phenom's IBA Q.93"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-027",
+      "topic": "BCS Prev • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Complete the sentence: Trees have ___ off their leaves.",
+      "options": [
+        "thrown",
+        "fallen",
+        "cast",
+        "put"
+      ],
+      "correctIndex": 2,
+      "explanation": "Idiom: 'cast off' (= shed) leaves.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q165"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-028",
+      "topic": "BCS Prev • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Which of the following sentence is a correct proverb?",
+      "options": [
+        "Fools rush in where angels fear to tread",
+        "Fools rush in were an angels fears to tread",
+        "A fool rushes in where an angels fear to tread",
+        "Fools rush in where the angels fear to tread"
+      ],
+      "correctIndex": 0,
+      "explanation": "Famous proverb (Alexander Pope): 'Fools rush in where angels fear to tread.'",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q225"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-029",
+      "topic": "BCS Prev • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Identify the correct sentence:",
+      "options": [
+        "The girl burst out tears.",
+        "The girl burst into tears.",
+        "The girl burst with tears.",
+        "The girl bursted out tears."
+      ],
+      "correctIndex": 1,
+      "explanation": "Idiom: 'burst into tears' (crying), 'burst out laughing'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q227"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-030",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Nelson Mandela will go ____ in history as one of the great men that ever lived.",
+      "options": [
+        "down",
+        "through",
+        "by",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "ইতিহাসে স্মরণীয় হয়ে থাকা অর্থে 'Go down in history' phrase-টি ব্যবহৃত হয়।",
+      "examTaker": "IBA",
+      "sourceTag": "BAPEX AM 2023 (IBA) • Q22"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-031",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Right and left means –",
+      "options": [
+        "Indiscriminately",
+        "quickly",
+        "Carefully",
+        "right and wrong"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Right and left' phrase-টির অর্থ নির্বিচারে বা Indiscriminately।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL CO 2023 • Q18"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-032",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "What is the meaning of idiom 'pour cold water on'?",
+      "options": [
+        "Discourage",
+        "Encourage",
+        "To be calm",
+        "Deceive"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Pour cold water on' বাগধারাটির অর্থ কোনো কিছুর সমালোচনা করে নিরুৎসাহিত করা (Discourage)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL AM 2021 (FBS, DU) • Q13"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-033",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "I absolutely refuse to put ____ with that sort of conduct.",
+      "options": [
+        "up",
+        "on",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Put up with' phrasal verb-টির অর্থ সহ্য করা; তাই শূন্যস্থানে 'up' বসবে।",
+      "examTaker": "IBA",
+      "sourceTag": "Titas Gas AM 2021 (IBA) • Q15"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-034",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "You have to raise your voice a little when talking to him. He's a little ____.",
+      "options": [
+        "cat out of the bag",
+        "cry wolf",
+        "penny pincher",
+        "hard of hearing"
+      ],
+      "correctIndex": 3,
+      "explanation": "'hard of hearing' অর্থ কানে কম শোনা বা কানে খাটো, যা বাক্যের অর্থের সাথে মানানসই।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q25"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-035",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Bed of rose",
+      "options": [
+        "bed made of roses",
+        "comfortable situation",
+        "small bed",
+        "rose garden"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Bed of roses' বাগধারাটির অর্থ পুষ্পশয্যা বা আরামদায়ক পরিস্থিতি (comfortable situation)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q26"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-036",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Kith and kin",
+      "options": [
+        "relatives",
+        "rivers and cannels",
+        "rivalry",
+        "enrollment"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Kith and kin' বাগধারাটির অর্থ বন্ধু ও আত্মীয়স্বজন (friends and relatives)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q29"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-037",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "White Elephant",
+      "options": [
+        "Foolish",
+        "Simple",
+        "Expensive burdensome possession",
+        "flatterer"
+      ],
+      "correctIndex": 2,
+      "explanation": "'White Elephant' বাগধারাটির অর্থ অপ্রয়োজনীয় অথচ ব্যয়বহুল ও বোঝাস্বরূপ সম্পত্তি (Expensive burdensome possession)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q30"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-038",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "I will help you to make your dreams ____ true.",
+      "options": [
+        "seem",
+        "grow",
+        "turn",
+        "come"
+      ],
+      "correctIndex": 3,
+      "explanation": "কোনো কিছু বাস্তবে পরিণত করা অর্থে Idiom হিসেবে 'Come true' ব্যবহৃত হয়। তাই 'come' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q14"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-039",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "If you don't know what the word means, look it ____ ____ a dictionary.",
+      "options": [
+        "up; from",
+        "in; from",
+        "up; in",
+        "for; in"
+      ],
+      "correctIndex": 2,
+      "explanation": "অভিধানে কোনো শব্দ খোঁজা অর্থে 'look up' এবং কোনো কিছুর মধ্যে অর্থে 'in' বসে। তাই 'up; in' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGDCL Assistant Manager (General) 2017 • Q15"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-040",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Identify the missing word: Fahim was looking to the authority for the confirmation of his status.",
+      "options": [
+        "forward",
+        "in",
+        "onto",
+        "around"
+      ],
+      "correctIndex": 0,
+      "explanation": "কোনো কিছুর জন্য প্রত্যাশা করা অর্থে 'look forward to' ব্যবহৃত হয়। তাই 'looking'-এর পর 'forward' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q17"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-041",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The police are looking ___ the case.",
+      "options": [
+        "after",
+        "on",
+        "to",
+        "into"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Look into' phrasal verb-টির অর্থ তদন্ত করা। পুলিশ মামলাটি তদন্ত করছে বোঝাতে 'into' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q43"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-042",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Choose the option which best expresses the meaning of the underlined section: The government 'gave in' when the armed forces joined the revolt against the President.",
+      "options": [
+        "cried",
+        "surrendered",
+        "field",
+        "won"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Give in' phrasal verb-টির অর্থ আত্মসমর্পণ করা বা নতি স্বীকার করা, যার সমার্থক শব্দ হলো 'surrender'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q16"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-043",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Choose the option which best expresses the meaning of the underlined section: A taxi 'ran into' the back of a bus.",
+      "options": [
+        "caught up",
+        "passed",
+        "met",
+        "collided"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Run into something' অর্থ কোনো কিছুর সাথে ধাক্কা খাওয়া বা সংঘর্ষ লাগা, যা 'collided' দ্বারা প্রকাশ পায়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q17"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-044",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Choose the option which best expresses the meaning of the underlined section: We 'put together' the bookcase by following the instructions in the manual.",
+      "options": [
+        "assemble",
+        "recreate",
+        "dissect",
+        "upgrade"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Put together' অর্থ বিভিন্ন অংশ একত্র করে জোড়া দেওয়া, যার সঠিক সমার্থক শব্দ হলো 'assemble'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q18"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-045",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Choose the option which best expresses the meaning of the underlined section: The union threatened a strike but 'called it off' at the last minute.",
+      "options": [
+        "showcased",
+        "informed everyone",
+        "cancelled",
+        "rescheduled"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Call something off' অর্থ কোনো কিছু বাতিল বা স্থগিত করা, যা 'cancelled' দ্বারা প্রকাশ পায়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q19"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-046",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Choose the option which best expresses the meaning of the underlined section: How did you 'come by' that cheque?",
+      "options": [
+        "collect",
+        "obtain",
+        "steal",
+        "show"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Come by' phrasal verb-টির অর্থ পাওয়া বা অর্জন করা, যার সাথে 'obtain' শব্দটির অর্থের মিল রয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "তিতাস গ্যাস সহকারী ব্যবস্থাপক (হিসাব) ২০১৮ • Q20"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-047",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Tomal behaves strangely at times and, therefore, nobody gets ____ with him.",
+      "options": [
+        "about",
+        "though",
+        "along",
+        "up"
+      ],
+      "correctIndex": 2,
+      "explanation": "Get along with somebody অর্থ কারো সাথে মানিয়ে নেওয়া। তাই শূন্যস্থানে along বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q13"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-048",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "A taxi ran into the back of a bus. (Select the word closest in meaning to 'ran into')",
+      "options": [
+        "caught up",
+        "passed",
+        "met",
+        "collided"
+      ],
+      "correctIndex": 3,
+      "explanation": "Run into something অর্থ ধাক্কা খাওয়া, যার সমার্থক শব্দ collided (সংঘর্ষ হওয়া)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q19"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-049",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Why don't you put up a plan to expand the company? (Select the word closest in meaning to 'put up')",
+      "options": [
+        "devise",
+        "recreate",
+        "annul",
+        "show"
+      ],
+      "correctIndex": 0,
+      "explanation": "এখানে Put up অর্থ পরিকল্পনা বা কৌশল উদ্ভাবন করা, যার সমার্থক হলো Devise।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q20"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-050",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "How did he come by such an expensive watch? (Select the word closest in meaning to 'come by')",
+      "options": [
+        "collect",
+        "obtain",
+        "steal",
+        "revise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Come by অর্থ হঠাৎ কোনো কিছু পাওয়া বা অর্জন করা (obtain)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q21"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-051",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "You should abide by the law. (Select the word closest in meaning to 'abide by')",
+      "options": [
+        "brake",
+        "compromise",
+        "follow",
+        "study"
+      ],
+      "correctIndex": 2,
+      "explanation": "Abide by অর্থ মেনে চলা, যার সমার্থক হলো follow (অনুসরণ করা)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q22"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-052",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Birds fly at large in the sky. (Select the word or phrase closest in meaning to 'at large')",
+      "options": [
+        "freely",
+        "in high sped",
+        "confined",
+        "slowly"
+      ],
+      "correctIndex": 0,
+      "explanation": "এখানে At large অর্থ স্বাধীন বা মুক্তভাবে, যার সমার্থক freely।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q23"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-053",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The boy takes ____ his father.",
+      "options": [
+        "to",
+        "after",
+        "and",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take after অর্থ সাদৃশ্য থাকা বা দেখতে কারো মতো হওয়া; তাই বাক্যটির অর্থ 'ছেলেটি দেখতে তার বাবার মতো'।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BAPEX Sub-Assistant Engineer & Trainee Driller 2023 • Q9"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-054",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "'All in all' এর অর্থ–",
+      "options": [
+        "All powerful",
+        "Powerless",
+        "Who has lost power",
+        "Only one"
+      ],
+      "correctIndex": 0,
+      "explanation": "'All in all' idiom-টির অর্থ সর্বেসর্বা বা সর্বময় ক্ষমতার অধিকারী (All powerful)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q31"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-055",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "We should be prepared for a rainy day. Here 'rainy day' means –",
+      "options": [
+        "বর্ষাকাল",
+        "সুসময়",
+        "দুর্দিন",
+        "উপযুক্ত সময়"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Rainy day' একটি idiom, যার অর্থ দুর্দিন বা বিপদের সময়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q13"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-056",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "'Bearish market' means –",
+      "options": [
+        "Dull market",
+        "Strong marrket",
+        "Stock market",
+        "Profitable market"
+      ],
+      "correctIndex": 0,
+      "explanation": "খারাপ অর্থনীতি, মন্দার আশঙ্কা ও শেয়ার বাজারের মূল্যের পতনশীল অবস্থাকে Bearish market বলে, যার সমার্থক Dull market।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q19"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-057",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The accident ____.",
+      "options": [
+        "Come across",
+        "Come over",
+        "Come about",
+        "Come by"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Come about' একটি phrasal verb, যার অর্থ ঘটা (happen)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGFL Sub-Assistant Engineer 2021 • Q5"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-058",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Fill in the gap: Birds fly ____ in the sky.",
+      "options": [
+        "at large",
+        "random",
+        "at a stitch",
+        "are long"
+      ],
+      "correctIndex": 0,
+      "explanation": "'At large' অর্থ স্বাধীনভাবে বা মুক্তভাবে। পাখিরা আকাশে মুক্তভাবে উড়ে, তাই 'at large' বাক্যের অর্থের সাথে সঙ্গতিপূর্ণ।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q17"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-059",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The phrase \"sine die\" means –",
+      "options": [
+        "half-heartedly",
+        "fixed",
+        "doubtfully",
+        "Uncertain"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sine die' ল্যাটিন থেকে আগত আইন সম্পর্কিত শব্দ, যার অর্থ ভবিষ্যতের সময় বা দিন নির্দিষ্টকৃত না হওয়া অর্থাৎ অনিশ্চিত (Uncertain) সময়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q21"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-060",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "What is the meaning of the Phrase 'at large'?",
+      "options": [
+        "Confined",
+        "Free",
+        "Imprisoned",
+        "Chained"
+      ],
+      "correctIndex": 1,
+      "explanation": "'At large' phrase-টির অর্থ স্বাধীনভাবে বা মুক্ত (Free)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q37"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-061",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "'Null and void' means –",
+      "options": [
+        "Invalid",
+        "Incorrect",
+        "Lawful",
+        "Valid"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Null and void' phrase-টির অর্থ হলো Invalid বা বাতিল।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q29"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-062",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "'Maiden speech' means –",
+      "options": [
+        "Farewell speech",
+        "Late speech",
+        "Last speech",
+        "First speech"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Maiden speech' phrase-টির অর্থ হলো প্রথম বক্তৃতা (First speech)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Director (Finance) 2023 • Q30"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-063",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "'By and large' means –",
+      "options": [
+        "Everywhere",
+        "very large",
+        "mostly",
+        "far away"
+      ],
+      "correctIndex": 2,
+      "explanation": "'By and large' একটি ইংরেজি phrase, যার অর্থ অধিকাংশক্ষেত্রে বা মোটামুটি (mostly)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q12"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-064",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Select the word/phrase you think is closest in meaning to the underlined words: The Khondokars are proud of their blue blood.",
+      "options": [
+        "riches",
+        "aristocracy",
+        "background",
+        "strength"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Blue blood' একটি phrase যার বাংলা অর্থ আভিজাত্য অর্থাৎ aristocracy।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q6"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-065",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Select the word/phrase you think is closest in meaning to the underlined words: I was in two minds about what I should do.",
+      "options": [
+        "unsure",
+        "warned",
+        "careful",
+        "determined"
+      ],
+      "correctIndex": 0,
+      "explanation": "'To be in two minds about something' অর্থ দ্বিধান্বিত হওয়া, যার অর্থ প্রকাশ পায় unsure (অনিশ্চিত/সন্দেহগ্রস্ত) দ্বারা।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q9"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-066",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Select the word/phrase you think is closest in meaning to the underlined words: The watch costs a pretty penny.",
+      "options": [
+        "expensive",
+        "cheap",
+        "very expensive",
+        "very cheap"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A pretty penny' অর্থ এক গাদা বা প্রচুর অর্থ; তাই phrase-টির অর্থ very expensive (খুব ব্যয়বহুল)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q10"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-067",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Your classmate insulted you to _____.",
+      "options": [
+        "pay off old scores",
+        "host in himself",
+        "worth yours",
+        "hang in balance"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Pay off old scores' অর্থ প্রতিশোধ নিয়ে পুরোনো ক্ষোভ মিটিয়ে ফেলা বা পুরোনো হিসাব মেটানো, যা বাক্যে অর্থগতভাবে মানানসই।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q11"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-068",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "In black and white means –",
+      "options": [
+        "Truly",
+        "In writing",
+        "Falsely",
+        "In color"
+      ],
+      "correctIndex": 1,
+      "explanation": "'In black and white' idiom-টির অর্থ লিখিতভাবে (In writing)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০২৪ • Q13"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-069",
+      "topic": "Petrobangla • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "What is the meaning of the proverb, \"The pot calling the kettle back\"?",
+      "options": [
+        "be your own",
+        "never leave your root",
+        "take your decision by your own conscience",
+        "do not criticize by somebody for a fault that you posses yourself"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The pot calling the kettle black' প্রবাদটির বাংলা অর্থ 'চালুনি বলে ছুঁচ তোর কেন ছেঁদা', অর্থাৎ নিজের যে দোষ আছে তার জন্য অন্যকে সমালোচনা না করা।",
+      "examTaker": "GENERAL",
+      "sourceTag": "NESCO সাব-স্টেশন অ্যাটেনডেন্ট ২০১৯ • Q8"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-070",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The boy takes _____ his father.",
+      "options": [
+        "to",
+        "after",
+        "of",
+        "upon"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'take after' means to resemble a parent or ancestor.",
+      "examTaker": "BUET",
+      "sourceTag": "BAPEX SAE 2023 (BUET) • Q9"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-071",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Maiden speech means -",
+      "options": [
+        "first speech",
+        "Last speech",
+        "Late speech",
+        "Early speech"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Maiden speech' is an idiom meaning the first public or parliamentary speech delivered by someone.",
+      "examTaker": "BUET",
+      "sourceTag": "BIWTA AE 2022 (BUET) • Q22"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-072",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The phrase 'Dog days' means",
+      "options": [
+        "hot weather",
+        "cold shower",
+        "rain soaked streets",
+        "ice storm"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Dog days' refers to the hottest, most sultry period of summer.",
+      "examTaker": "BUET",
+      "sourceTag": "DESCO AE (20-05-2023) • Q26"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-073",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The plane ___ very soon.",
+      "options": [
+        "took away",
+        "took down",
+        "took off",
+        "look out"
+      ],
+      "correctIndex": 2,
+      "explanation": "The phrasal verb 'take off' (past tense 'took off') means to leave the ground and begin flying.",
+      "examTaker": "BUET",
+      "sourceTag": "DPDC AE (02-12-2022) • Q6"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-074",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "By the rule of thumb",
+      "options": [
+        "By the use of force",
+        "By the use of trickery",
+        "By cheating and deception",
+        "By practical experience which is rather rough"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Rule of thumb' is an idiom referring to a broadly accurate guide or principle based on practical experience rather than theory.",
+      "examTaker": "BUET",
+      "sourceTag": "DPDC AE (02-12-2022) • Q7"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-075",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "BPDB is looking ___ engineers for recruitment.",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "after"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'look for' means to search for or seek someone or something.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q2"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-076",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The idea of a balanced diet is very difficult to ___ to anyone who knows nothing about food values.",
+      "options": [
+        "make over",
+        "put across",
+        "take in",
+        "come across"
+      ],
+      "correctIndex": 1,
+      "explanation": "The phrasal verb 'put across' means to communicate or explain an idea effectively.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q16"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-077",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "The clerk of office is out and ___ a loafer.",
+      "options": [
+        "on",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Out and out' is an idiom meaning completely or thoroughly.",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE (24-02-2023) • Q34"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-078",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "I always look ___ you as my own brother.",
+      "options": [
+        "on",
+        "after",
+        "at",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Look after' means to take care of someone (printed key gives option খ 'after').",
+      "examTaker": "BUET",
+      "sourceTag": "BPDB AE EEE (24-02-2023) • Q23"
+    },
+    {
+      "id": "eng-tw-idioms-phrasal-079",
+      "topic": "BUET Non-Dept • Idioms & Group Verbs",
+      "difficulty": "Standard",
+      "question": "Many men, many ____.",
+      "options": [
+        "faces",
+        "lives",
+        "minds",
+        "thoughts"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Many men, many minds' একটি প্রচলিত ইংরেজি প্রবাদ, যার বাংলা অর্থ 'নানা মুনির নানা মত'।",
+      "examTaker": "BUET",
+      "sourceTag": "RNPL Sub-Assistant Engineer (23-12-2022) • Q10"
+    }
+  ]
+}

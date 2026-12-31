@@ -1,0 +1,465 @@
+{
+  "id": "english-grammar-05-sva",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "05. Subject-Verb Agreement (SVA)",
+  "subtitle": "Combined 24 MCQs — Phenom's IBA (5) • BCS (10) • Petrobangla (9) • BUET (0)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 5 |\n| Prev BCS English (10th–45th) | 10 |\n| Petrobangla Prev (Eminent) | 9 |\n| BUET Based Non-Dept Prev | 0 |\n| **Total** | **24** |\n\n---\n\n## Quick Exam Cheat-Sheet: Subject-Verb Agreement\n\n| Structure | Verb Form | Example |\n|---|---|---|\n| **`with / together with / along with / as well as / accompanied by / in addition to`** | Matches **1st subject** | `The captain, along with his crew, IS ready.` |\n| **`either...or / neither...nor / not only...but also`** | Matches **nearest subject** | `Neither the teacher nor the students ARE here.` |\n| **`a number of` + plural noun** | **Plural** verb | `A number of students ARE absent.` |\n| **`the number of` + plural noun** | **Singular** verb | `The number of students IS increasing.` |\n| **`each / every / everyone / anybody / nobody / neither / either`** | **Singular** verb | `Each of the boys HAS a pen.` |\n| **`one of the` + plural noun + `who/that`** | Main verb **singular**; clause verb **plural** (usually) | `One of the books IS lost.` • `He is one of those men who WORK hard.` |\n| **Time / Money / Distance as single unit** | **Singular** verb | `Ten miles IS a long distance.` • `Fifty dollars IS enough.` |\n| **Fractions / `all / some / most / none + of`** | Matches the **noun after `of`** | `Half of the work IS done.` • `Half of the apples ARE rotten.` |",
+  "summaryPoints": [
+    "Ignore prepositional & 'along with / as well as' phrases — match the verb to the TRUE first subject.",
+    "'Either...or' and 'Neither...nor' match the verb to the CLOSER subject.",
+    "'A number of' = PLURAL verb; 'The number of' = SINGULAR verb.",
+    "Singular indefinite pronouns (each, every, everyone, neither, either, nobody) always take singular verbs."
+  ],
+  "quickFormulasOrRules": [
+    "S1 + along with / as well as / together with + S2 → match S1.",
+    "either/neither...or/nor + S2 → match S2 (nearest!).",
+    "A number of + Pl = Pl verb • The number of + Pl = Sg verb.",
+    "Time/Money/Distance/Weight as a unit → Singular verb."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-sva-fc-01",
+      "front": "'A number of' vs 'The number of' — which takes singular?",
+      "back": "'THE number of' takes singular ('is'); 'A number of' takes plural ('are').",
+      "mnemonic": "A = many (are) • THE = one count (is)!",
+      "tag": "SVA Classic"
+    },
+    {
+      "id": "eng-tw-sva-fc-02",
+      "front": "Rule for 'along with', 'as well as', 'together with', 'accompanied by'?",
+      "back": "Verb agrees strictly with the FIRST subject (ignore the added phrase).",
+      "mnemonic": "First subject wins!",
+      "tag": "Additive"
+    },
+    {
+      "id": "eng-tw-sva-fc-03",
+      "front": "Rule for 'neither...nor' / 'either...or' / 'not only...but also'?",
+      "back": "Verb agrees with the subject NEAREST to the verb.",
+      "mnemonic": "Proximity rule!",
+      "tag": "Correlative"
+    },
+    {
+      "id": "eng-tw-sva-fc-04",
+      "front": "Verb for 'Fifty dollars ___ too much' or 'Five miles ___ far'?",
+      "back": "Singular ('is') — treated as one single amount/distance.",
+      "mnemonic": "Unit amount = IS!",
+      "tag": "Amounts"
+    },
+    {
+      "id": "eng-tw-sva-fc-05",
+      "front": "Verb for 'Each of the players ___ ready'?",
+      "back": "Singular ('is') — 'each' is always singular.",
+      "mnemonic": "Each/Every = singular!",
+      "tag": "Indefinite"
+    },
+    {
+      "id": "eng-tw-sva-fc-06",
+      "front": "Subtle trap: 'He is one of the boys who ___ hard.'",
+      "back": "Plural ('work') — relative clause describes 'the boys', not 'one'.",
+      "mnemonic": "'one of the + Pl + who' → Plural verb!",
+      "tag": "Relative SVA"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-sva-001",
+      "topic": "Phenom's IBA • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "birds chirping gg the tree. No error.",
+      "options": [
+        "A number of",
+        "chirping",
+        "No error",
+        "is"
+      ],
+      "correctIndex": 3,
+      "explanation": "cqtq, A number of verb plural AR I is are",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.28"
+    },
+    {
+      "id": "eng-tw-sva-002",
+      "topic": "Phenom's IBA • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "The number of entrepreneurs _____ increasing every year.",
+      "options": [
+        "had been",
+        "has been",
+        "are",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "verb are carried",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "BRRI (Scientific Officer-2019"
+    },
+    {
+      "id": "eng-tw-sva-003",
+      "topic": "Phenom's IBA • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "The selection of products available through mail-order companies No error.",
+      "options": [
+        "available",
+        "are",
+        "NO error",
+        "mail-order"
+      ],
+      "correctIndex": 1,
+      "explanation": "subject The selection' singular verb are is Choose the answer that should replace the underline part.",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.37"
+    },
+    {
+      "id": "eng-tw-sva-004",
+      "topic": "Phenom's IBA • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "The maintenance contract with our suppliers gypjre the coming December.",
+      "options": [
+        "expire in the coming December",
+        "expires in the coming December",
+        "expired in the coming December",
+        "expiry in the coming December"
+      ],
+      "correctIndex": 1,
+      "explanation": "The coming december sentence Present indefinte tense Subject third person singular number Present verb Sles \"The maintenance contract\" subject. verb expires.",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.39"
+    },
+    {
+      "id": "eng-tw-sva-005",
+      "topic": "Phenom's IBA • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "There no excused for coming late to work every day.",
+      "options": [
+        "there is no excused there are no excuse",
+        "there is no excuse",
+        "their is no excuse",
+        "there have no excuse"
+      ],
+      "correctIndex": 1,
+      "explanation": "There is no noun Singular form there are no noun plural form I There is no excuse.",
+      "examTaker": "IBA",
+      "sourceTag": "Subject-Verb Agreement",
+      "yearTag": "Phenom's IBA Q.40"
+    },
+    {
+      "id": "eng-tw-sva-006",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "All of it depend on you.",
+        "All of it are depending on you.",
+        "All of it depends on you.",
+        "All of it are depended on you."
+      ],
+      "correctIndex": 2,
+      "explanation": "'All of it' refers to a singular uncountable 'it', so it takes the singular verb 'depends'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q57"
+    },
+    {
+      "id": "eng-tw-sva-007",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Slow and steady ___ the race.",
+      "options": [
+        "win",
+        "wins",
+        "has won",
+        "won"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Slow and steady' expresses a single combined idea, so it takes the singular verb 'wins'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q71"
+    },
+    {
+      "id": "eng-tw-sva-008",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Subject-verb agreement refers to —",
+      "options": [
+        "person only",
+        "number, person and gender",
+        "number and person",
+        "number only"
+      ],
+      "correctIndex": 2,
+      "explanation": "In English, verbs agree with their subjects in number (singular/plural) and person (1st/2nd/3rd).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q84"
+    },
+    {
+      "id": "eng-tw-sva-009",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Neither Rini nor Simi ___ qualified for the job.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "had"
+      ],
+      "correctIndex": 1,
+      "explanation": "With 'neither...nor', the verb agrees with the nearer subject ('Simi' -> singular 'is').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q100"
+    },
+    {
+      "id": "eng-tw-sva-010",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Every body have gone there.",
+        "Every body are gone there.",
+        "Every body has gone there.",
+        "Every body has went there."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Everybody' is always singular, so it takes 'has gone'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q120"
+    },
+    {
+      "id": "eng-tw-sva-011",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "The Arabian Nights ___ still a great favourite.",
+      "options": [
+        "has",
+        "is",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "explanation": "Book titles are always singular ('The Arabian Nights is...').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q125"
+    },
+    {
+      "id": "eng-tw-sva-012",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Three-fourths of the work ___ finished.",
+      "options": [
+        "have been",
+        "had",
+        "has been",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fractions agree with the noun after 'of': 'work' is non-count singular -> 'has been'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q162"
+    },
+    {
+      "id": "eng-tw-sva-013",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "A reward has been announced for the employees who ___ hard.",
+      "options": [
+        "have worked",
+        "has worked",
+        "will be work",
+        "have had worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "Antecedent 'employees' is plural -> 'have worked'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q171"
+    },
+    {
+      "id": "eng-tw-sva-014",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Which of the following sentence is correct?",
+      "options": [
+        "One of my friends are a lawyer",
+        "One of my friends is a lawyer",
+        "One of my friend is a lawyer",
+        "One of my friends are lawyers"
+      ],
+      "correctIndex": 1,
+      "explanation": "'One of + plural noun' takes a singular verb ('is a lawyer').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q188"
+    },
+    {
+      "id": "eng-tw-sva-015",
+      "topic": "BCS Prev • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence-",
+      "options": [
+        "The rich is not always happy",
+        "Rich is not always happy",
+        "The rich is not happy always",
+        "The rich are not always happy"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The + adjective' ('The rich') refers to a plural class of people and takes a plural verb ('are').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q215"
+    },
+    {
+      "id": "eng-tw-sva-016",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Three-fourths of the work ____ finished.",
+      "options": [
+        "have been",
+        "has been",
+        "had",
+        "were"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভগ্নাংশের পর Uncountable noun (work) থাকলে verb-টি singular হয়। তাই 'has been' সঠিক উত্তর।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Assistant Manager (General) 2011 • Q12"
+    },
+    {
+      "id": "eng-tw-sva-017",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The quality of the Apples were not good.",
+        "The quality of the Apples was not good.",
+        "The quality of the Apples does not good.",
+        "The quality of the Apples have not good."
+      ],
+      "correctIndex": 1,
+      "explanation": "'The quality of the Apples'-এর মূল subject হলো singular noun 'The quality', তাই singular verb 'was' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q31"
+    },
+    {
+      "id": "eng-tw-sva-018",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Neither the Chairman nor the members was present.",
+        "Neither the Chairman nor the members were present.",
+        "Neither the Chairman nor the mebmbers were present.",
+        "Neither the chairman nor the members is present."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Neither...nor' দ্বারা যুক্ত দুটি subject-এর ক্ষেত্রে 'nor'-এর পরের subject (the members, plural) অনুযায়ী verb-ও plural ('were') হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "পেট্রোবাংলা হিসাব সহকারী ২০১৯ • Q32"
+    },
+    {
+      "id": "eng-tw-sva-019",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Which one is correct?",
+      "options": [
+        "Each boy and each girl have a pen.",
+        "Each boy and each girl are having a pen.",
+        "Each boy and each girl has a pen.",
+        "Each boy and each girl were having a pen."
+      ],
+      "correctIndex": 2,
+      "explanation": "'And' দ্বারা যুক্ত noun-গুলোর পূর্বে 'each' থাকলে verb-টি singular (has) হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q24"
+    },
+    {
+      "id": "eng-tw-sva-020",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Neither he nor you ____ (be) found guilty.",
+      "options": [
+        "were",
+        "have",
+        "are",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Neither... nor'-এর নিয়ম অনুযায়ী 'nor'-এর পরের subject অনুযায়ী verb বসে। এখানে 'you' থাকায় 'are' হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Assistant Enforcement Coordinator 2024 • Q34"
+    },
+    {
+      "id": "eng-tw-sva-021",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Three-fourths of the work ____ finished.",
+      "options": [
+        "have been",
+        "had",
+        "has been",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভগ্নাংশের পর uncountable noun ('work') থাকায় verb-এর singular form ('has been') বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q10"
+    },
+    {
+      "id": "eng-tw-sva-022",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Some of the characters in the play _____ Macbeth, but no one _____ him as much as Lady Macbeth.",
+      "options": [
+        "fear/love",
+        "feared/loved",
+        "fears/love",
+        "fear/loves"
+      ],
+      "correctIndex": 3,
+      "explanation": "নাটকের ঘটনাবলি বর্ণনায় present tense হয়; plural subject 'some of the characters'-এর জন্য plural verb 'fear' এবং singular subject 'no one'-এর জন্য singular verb 'loves' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q12"
+    },
+    {
+      "id": "eng-tw-sva-023",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Either the manager or his assistant _____ the company's personnel needs.",
+      "options": [
+        "reviews",
+        "review",
+        "are reviewing",
+        "is reviewed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Either...or যুক্ত বাক্যে 'or'-এর পরের subject অনুযায়ী verb বসে; এখানে singular subject 'his assistant'-কে অনুসরণ করে singular verb 'reviews' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "DESCO জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (অর্থ / হিসাব) ২০১৯ • Q13"
+    },
+    {
+      "id": "eng-tw-sva-024",
+      "topic": "Petrobangla • Subject-Verb Agreement",
+      "difficulty": "Standard",
+      "question": "Bibha as well as her friends ____ praise.",
+      "options": [
+        "are deserving",
+        "are being deserved",
+        "deserves",
+        "deserve"
+      ],
+      "correctIndex": 2,
+      "explanation": "'As well as' যুক্ত বাক্যে প্রথম subject অনুসারে verb বসে; এখানে singular subject 'Bibha' অনুসারে 'deserves' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "CPGCBL উপ-সহকারী প্রকৌশলী ২০২০ • Q5"
+    }
+  ]
+}

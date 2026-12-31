@@ -2,11 +2,17 @@
   "id": "english-grammar-article",
   "subject": "english",
   "partId": "english-grammar",
-  "title": "01. Article (BCS + Phenom's IBA + Hard Exceptions)",
-  "subtitle": "All 14 authentic BCS & Phenom's IBA Article MCQs + deep pattern analysis + 46 hard exceptions & exam-trap MCQs (60 MCQs)",
-  "examTakers": ["BPSC", "IBA", "BIBM", "BUET", "GENERAL"],
+  "title": "01. Article (BCS + Phenom's IBA + Petrobangla + BUET + Hard Exceptions)",
+  "subtitle": "All 14 BCS & Phenom's IBA + 8 Petrobangla/BUET Article MCQs + 46 hard exceptions & traps (68 MCQs)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
   "createdAt": "2026-12-30",
-  "sourceNote": "Combined from 10th–45th BCS English Grammar (6 MCQs) + Phenom's IBA JS English pp. 3–4 (8 MCQs) + 46 high-yield hard exceptions & traps",
+  "sourceNote": "Combined from 10th–45th BCS English Grammar + Phenom's IBA JS English + Petrobangla Prev + BUET Non-Dept Prev + 46 hard exceptions",
   "notesMarkdown": "## 1. Exam Pattern Analysis (BCS + Phenom's IBA — 14 Real Questions)\n\nAcross all **6 BCS Previous** and **8 Phenom's IBA / Bank** Article questions, examiners repeatedly test **7 core traps** — never random trivia:\n\n| # | Pattern Tested | Source Question Example | Key Takeaway |\n|---|---|---|---|\n| 1 | **Sound vs. Spelling (`a/an`)** | `a unique case` (BCS), `an effective strategy` & `an important field` (Phenom's/NCC Bank) | Always check **pronunciation sound** (`/ju:/`, `/w/` → `a`; vowel sound / silent `h` → `an`). |\n| 2 | **`the + Noun + of` (Specificity)** | `mastering the art of mould-breaking innovation` (Payra Port 2020) | Prepositional phrases starting with `of` usually make the preceding noun specific → `the`. |\n| 3 | **Defining Appositive (`a/an`)** | `forms a patina, a thin green crust` (One Bank SCO 2022) | After a comma, defining an indefinite singular countable noun takes `a/an`, not `the`. |\n| 4 | **Ordinals & Superlatives (`the`)** | `the first port` (BADC 2017), `the longest river` (BCS) | Ordinals (`first, second, last`) & superlatives take `the`. |\n| 5 | **Countries, Rivers & Continents** | `Canada, the USA` (DAE 2011), `The Nile ... in Africa` (BCS) | Single-word countries & continents → `Ø`; `States / Kingdom / Republic / Union` & rivers → `the`. |\n| 6 | **Language vs. Nationality & Class** | `English like the English` (BCS), `The rich are` (BCS) | Language → `Ø`; nationality people & `the + adj` (plural class) → `the` (+ plural verb). |\n| 7 | **Primary Purpose & Word Order** | `went to hospital` (BCS), `in hospital for six weeks` (BCS), `the broken watch` (BWDB 2019), `the parliament` (BPSC 2022) | Institution for primary purpose → `Ø`; modifier order → `article + adj + noun`. |\n\n---\n\n## 2. Hard Exceptions & Must-Memorize Cheat-Sheet\n\n### A. `A` vs. `An` — Sound Exceptions (The #1 Trap!)\n| Rule | Must-Memorize Examples | Common Trap |\n|---|---|---|\n| **Vowel letter, consonant `/ju:/` or `/w/` sound → `a`** | `a unique`, `a university`, `a uniform`, `a union`, `a useful`, `a ubiquitous`, `a European`, `a eulogy`, `a euphemism`, `a ewe`, `a one-eyed man`, `a one-taka note`, `a once-in-a-lifetime` | Never write `an unique`, `an European`, `an one-eyed`! |\n| **Silent `h` → `an`** | `an hour`, `an honest man`, `an heir`, `an heiress`, `an honor`, `an honorable`, `an herb` *(US)* | Compare with sounded `h`: `a hotel`, `a horse`, `a historian` (modern usage prefers `a`). |\n| **Abbreviations starting with vowel *sound* → `an`** | `an MBA`, `an MBBS`, `an LLB`, `an MA`, `an MSc`, `an MP`, `an SP`, `an FRCS`, `an X-ray`, `an NGO`, `an FBI agent`, `an SOS`, `an L-shaped room`, `an F-16`, `an R-rated movie` | Letters whose **name** starts with a vowel sound: **A, E, F, H, I, L, M, N, O, R, S, X**! |\n| **Abbreviations pronounced as a word with consonant sound → `a`** | `a B.A.`, `a BSc`, `a PhD`, `a UNESCO project`, `a NATO member`, `a FIFA official`, `a SAARC summit` | `UNESCO` sounds like *You-nes-co* (`/ju:/`) → **`a UNESCO`**, NOT `an`! |\n\n### B. Primary vs. Secondary Purpose (`Ø` vs. `The`)\n| Place | Primary Purpose (**NO article `Ø`**) | Secondary / Visiting Purpose (**`the`**) |\n|---|---|---|\n| `school / college / university` | Student goes to study: `go to school` | Parent goes to meet teacher: `go to the school` |\n| `hospital` | Patient admitted for treatment: `in hospital` | Friend visiting a patient: `went to the hospital` |\n| `prison / jail` | Criminal jailed: `sent to prison` | Lawyer visiting client: `went to the prison` |\n| `church / mosque / temple` | Worshipper praying: `go to mosque` | Repairman fixing roof: `went to the mosque` |\n| `bed` | Going to sleep: `go to bed` | Sitting/looking for phone: `sat on the bed` |\n| `court` | Legal trial: `appear in court` | Visiting building: `near the court` |\n| `market / sea` | Shopping / sailing: `at sea` | Specific location: `by the sea` |\n\n### C. Geography, Countries, Universities & Wars\n| Always **`the`** | Always **Zero Article (`Ø`)** |\n|---|---|\n| **River names:** `the Nile`, `the Padma`, `the Amazon` | **Continents:** `Africa`, `Asia`, `Europe` |\n| **Seas, oceans, gulfs, canals:** `the Bay of Bengal`, `the Pacific`, `the Suez Canal` | **Single-word countries:** `Bangladesh`, `Canada`, `France`, `Japan` |\n| **Mountain *ranges*:** `the Himalayas`, `the Alps`, `the Andes` | **Single mountain *peaks*:** `Mount Everest`, `K2`, `Keokradong` |\n| **Island *groups*:** `the Andaman Islands`, `the Maldives`, `the Philippines`, `the West Indies` | **Single islands:** `Sandwip`, `Sri Lanka`, `Java`, `St. Martin's Island` |\n| **Deserts:** `the Sahara`, `the Thar`, `the Gobi` | **Single lakes:** `Lake Baikal`, `Lake Superior`, `Kaptai Lake` |\n| **Countries with plural / political noun:** `the USA`, `the UK`, `the Netherlands`, `the Czech Republic`, `the UAE` | **Countries with `New`/direction word:** `New Zealand`, `South Africa`, `North Korea`, `Great Britain` *(classic exception!)* |\n| **Special regions:** `the Punjab`, `the Sudan` (older), `the Gambia`, `the Congo`, `the Deccan`, `the Hague` | **States/cities:** `Florida`, `Dhaka`, `London` |\n| **`the` + Univ. + `of`:** `the University of Dhaka`, `the College of Arts` | **Proper noun first:** `Dhaka University`, `Oxford University` |\n| **Ordinal before war:** `the First World War`, `the Second World War` | **Cardinal after war:** `World War I`, `World War II`, `Chapter Three` |\n\n### D. High-Trap Word Order, Idioms & Grammar Exceptions\n| Pattern | Rule | Hard Example |\n|---|---|---|\n| **Abstract quality inside** | `the + common noun` = inner feeling/quality | `The mother in her rose` / `Check the beast in you` |\n| **Proper noun as common** | `a/an` (like X) • `the` (famous X of place Y) | `You are a Nazrul` • `Kalidas is the Shakespeare of India` |\n| **Double & 'of the two' comparatives** | `the + comp` before *both* clauses or `of the two` | `The more you read, the more you learn` • `She is the wiser of the two` |\n| **Single vs. Two people** | One `the` = 1 person (`is`) • Two `the` = 2 people (`are`) | `The Principal and Secretary is coming` vs `The Principal and the Secretary are coming` |\n| **`so/too/as/how` order** | `so/too/as/how + adj + a/an + noun` | `too difficult a task` • `so honest a man` • `as good a player as` |\n| **`such / what / quite / rather`** | `such/what + a/an + adj + noun` | `such an important field` • `What a pity!` |\n| **`many a`** | `many a + singular noun + singular verb` | `Many a student has failed.` |\n| **`kind / sort / type of`** | Drop `a/an` after `of` in formal exams | `What kind of man is he?` (NOT `a man`) |\n| **Diseases** | Most = `Ø` (`cancer, malaria, fever`); `the measles, the mumps, the flu`; `a headache, a cold, a heart attack` | `She has the measles.` / `He died of cancer.` |\n| **Instruments vs. Sports** | `play the piano/flute/violin` vs `play Ø cricket/football` | `I like playing the piano.` vs `He plays chess.` |\n| **Transport & Media** | `by Ø bus/train/air/phone` vs `on the bus / over the phone` • `watch Ø TV` vs `listen to the radio` | `She came by train.` / `I heard it on the radio.` |\n| **Truth vs. Lie** | `speak the truth` vs `tell a lie` | Never mix them! |\n| **Official titles as complement** | After `elect/appoint/make/choose/become` → `Ø` | `They elected him chairman.` |\n| **`few / a few / the few`** | `few` = almost none • `a few` = some • `the few` = all the specific ones | Same for `little / a little / the little` (uncountable). |\n| **Generic `man` / `woman` / Meals** | `Man is mortal` (`Ø`) • `have breakfast/lunch/dinner` (`Ø`) | Unless modified: `a delicious dinner`, `the dinner we had`. |\n| **Unique celestial & documents** | `the sun, the moon, the earth, the Constitution, the Magna Carta, the Quran` | **Wait:** No `the` before `Heaven, Hell, Parliament` (general), `nature` (general), `society`! |",
   "summaryPoints": [
     "Always choose 'a' vs 'an' by PRONUNCIATION SOUND, never spelling letter (a unique, a European, a one-eyed man, a UNESCO vs. an hour, an heir, an MBA, an X-ray, an LLB).",
@@ -1054,6 +1060,134 @@
       "examTaker": "IBA",
       "difficulty": "Analytical",
       "yearTag": "Exam Trap"
+    },
+    {
+      "id": "eng-tw-article-extra-001",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "Identify the missing word: Currently the banking sector is one of largest job providers in Bangladesh.",
+      "options": [
+        "the",
+        "credit",
+        "financial",
+        "remuneration"
+      ],
+      "correctIndex": 0,
+      "explanation": "Superlative degree-এর পূর্বে এবং 'one of the + superlative + plural noun' গঠনে 'the' বসে। তাই 'one of the largest' হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "Petrobangla Job Exam 2011 • Q19"
+    },
+    {
+      "id": "eng-tw-article-extra-002",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "I'm unaware of the facts of ____ case.",
+      "options": [
+        "the",
+        "a",
+        "with",
+        "within"
+      ],
+      "correctIndex": 0,
+      "explanation": "নির্দিষ্ট মামলার সত্যতা বোঝাতে 'facts of the case' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q18"
+    },
+    {
+      "id": "eng-tw-article-extra-003",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "____ earth is round.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "noun"
+      ],
+      "correctIndex": 2,
+      "explanation": "চন্দ্র, সূর্য, পৃথিবী ইত্যাদি অদ্বিতীয় বস্তুর পূর্বে নির্দিষ্টতা বোঝাতে 'The' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q17"
+    },
+    {
+      "id": "eng-tw-article-extra-004",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "Are you attending ____ reception today? Fill in the gap with appropriate article.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "no article"
+      ],
+      "correctIndex": 1,
+      "explanation": "নির্দিষ্ট সংবর্ধনা অনুষ্ঠান বোঝাতে Definite Article 'the' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGFL Sub-Assistant Engineer 2021 • Q1"
+    },
+    {
+      "id": "eng-tw-article-extra-005",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "No article is used before –",
+      "options": [
+        "a pronoun",
+        "an adjective",
+        "a noun",
+        "a verb"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adjective, noun এবং adverb-এর পূর্বে article বসতে পারে, কিন্তু pronoun-এর পূর্বে কোনো article বসে না (যেমন: The he/A her হয় না)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Line Crew Level-1 2023 • Q20"
+    },
+    {
+      "id": "eng-tw-article-extra-006",
+      "topic": "Petrobangla • Article",
+      "difficulty": "Standard",
+      "question": "Zaman gave me ____ one-taka note.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "No article"
+      ],
+      "correctIndex": 1,
+      "explanation": "কোনো শব্দের প্রথম বর্ণ vowel (o) হওয়া সত্ত্বেও তার উচ্চারণ 'ওয়া'-এর মতো হলে তার পূর্বে 'an' না বসে 'a' বসে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "CPGCBL উপ-সহকারী প্রকৌশলী ২০২০ • Q6"
+    },
+    {
+      "id": "eng-tw-article-extra-007",
+      "topic": "BUET Non-Dept • Article",
+      "difficulty": "Standard",
+      "question": "He took ___ boy by ___ ear?",
+      "options": [
+        "a, a",
+        "a, an",
+        "the, the",
+        "an, a"
+      ],
+      "correctIndex": 2,
+      "explanation": "A specific person and body parts in prepositional phrases like 'by the ear' take the definite article 'the'.",
+      "examTaker": "BUET",
+      "sourceTag": "CPGCBL SAE (23-09-2022) • Q25"
+    },
+    {
+      "id": "eng-tw-article-extra-008",
+      "topic": "BUET Non-Dept • Article",
+      "difficulty": "Standard",
+      "question": "Choose the right one for blank \"I saw ___ beggar\"",
+      "options": [
+        "an one-eyed",
+        "an one-eye",
+        "a one-eye",
+        "a one-eyed"
+      ],
+      "correctIndex": 3,
+      "explanation": "'One' begins with a consonant /w/ sound, so it takes 'a', and the compound adjective is 'one-eyed'.",
+      "examTaker": "BUET",
+      "sourceTag": "BREB SAE (26-05-2023) • Q10"
     }
   ],
   "written": []

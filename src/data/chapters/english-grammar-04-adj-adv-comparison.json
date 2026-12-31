@@ -1,0 +1,432 @@
+{
+  "id": "english-grammar-04-adj-adv-comparison",
+  "subject": "english",
+  "partId": "english-grammar",
+  "title": "04. Adjective, Adverb & Comparison",
+  "subtitle": "Combined 22 MCQs — Phenom's IBA (4) • BCS (6) • Petrobangla (9) • BUET (3)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS English, 10th–45th BCS English, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## Source Breakdown (All 4 Combined Sources)\n\n| Source | MCQs |\n|---|---|\n| Phenom's IBA JS English | 4 |\n| Prev BCS English (10th–45th) | 6 |\n| Petrobangla Prev (Eminent) | 9 |\n| BUET Based Non-Dept Prev | 3 |\n| **Total** | **22** |\n\n---\n\n## Quick Exam Cheat-Sheet: Adjective, Adverb & Comparison\n\n| Pattern | Rule | Example / Trap |\n|---|---|---|\n| **Linking Verbs** | `be, seem, appear, look, feel, smell, taste, sound, become, remain, stay` + **Adjective** (NOT adverb!) | `She feels bad.` *(not badly)* • `The rose smells sweet.` *(not sweetly)* |\n| **Latin Comparatives** | `senior, junior, superior, inferior, prior, prefer, preferable` take **`to`** (NOT `than`!) and NO `more` | `He is senior to me.` *(never `more senior than me`)* |\n| **Double Comparative** | `The + comparative..., the + comparative...` | `The sooner, the better.` • `The more you read, the more you learn.` |\n| **`of the two`** | Use **`the + comparative`** (NOT superlative!) | `He is the better of the two players.` |\n| **Tricky Adverb Pairs** | `hard` (diligently) vs `hardly` (scarcely/barely) • `late` (not on time) vs `lately` (recently) • `near` vs `nearly` (almost) | `Hardly had he arrived when...` *(negative — no extra `not`!)* |\n| **`enough` Order** | `adjective/adverb + ENOUGH` • `ENOUGH + noun` | `strong enough` vs `enough money` |\n| **Comparison Balance** | Compare apples to apples — use **`that of` / `those of`** | `The climate of Dhaka is hotter than that of Sylhet.` |",
+  "summaryPoints": [
+    "Linking verbs (look, feel, smell, taste, sound, seem, become) take adjectives, not -ly adverbs.",
+    "Latin adjectives (senior, junior, superior, inferior, prior, prefer) take 'to' instead of 'than' and never 'more'.",
+    "'hardly', 'scarcely', 'barely', 'seldom', 'rarely' are negative adverbs — never pair them with 'not'.",
+    "Place 'enough' AFTER adjectives/adverbs (tall enough) and BEFORE nouns (enough time)."
+  ],
+  "quickFormulasOrRules": [
+    "Linking Verb + ADJ (tastes good, feels bad, smells sweet).",
+    "Latin Adj (senior/junior/superior/inferior/prior/prefer) + TO (no 'more', no 'than').",
+    "of the two → THE + comparative (-er / more).",
+    "ADJ + enough • enough + NOUN."
+  ],
+  "flashcards": [
+    {
+      "id": "eng-tw-adj-adv-fc-01",
+      "front": "Why is 'The soup tastes delicious' right instead of 'deliciously'?",
+      "back": "'taste' is a linking verb here describing the subject 'soup', so it takes an adjective.",
+      "mnemonic": "Linking verb = adjective!",
+      "tag": "Linking"
+    },
+    {
+      "id": "eng-tw-adj-adv-fc-02",
+      "front": "Preposition after senior, junior, superior, inferior, prior, prefer?",
+      "back": "'to' (NEVER 'than', and NEVER 'more senior').",
+      "mnemonic": "Latin -ior → TO!",
+      "tag": "Comparison"
+    },
+    {
+      "id": "eng-tw-adj-adv-fc-03",
+      "front": "Difference between 'hard' vs 'hardly' and 'late' vs 'lately'?",
+      "back": "hard = with effort; hardly = almost not. late = after expected time; lately = recently.",
+      "mnemonic": "-ly changes the meaning!",
+      "tag": "Adverb Trap"
+    },
+    {
+      "id": "eng-tw-adj-adv-fc-04",
+      "front": "Where does 'enough' go with adjectives vs nouns?",
+      "back": "After adjectives/adverbs ('smart enough'), before nouns ('enough time').",
+      "mnemonic": "Adj-Enough-Noun!",
+      "tag": "Order"
+    },
+    {
+      "id": "eng-tw-adj-adv-fc-05",
+      "front": "Fix: 'The population of Bangladesh is larger than Nepal.'",
+      "back": "'...larger than THAT OF Nepal.' Compare population with population.",
+      "mnemonic": "Singular → that of • Plural → those of!",
+      "tag": "Logical Comp"
+    },
+    {
+      "id": "eng-tw-adj-adv-fc-06",
+      "front": "What goes in '___ you study, ___ you score'?",
+      "back": "'The more you study, the higher you score.' (The + comparative on both sides.)",
+      "mnemonic": "Double comp = THE on both!",
+      "tag": "Double Comp"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "eng-tw-adj-adv-001",
+      "topic": "Phenom's IBA • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Helal's luck could not have been _____ than Ahnaf.",
+      "options": [
+        "worst",
+        "worser",
+        "worse",
+        "worsted"
+      ],
+      "correctIndex": 2,
+      "explanation": "Than sentence cornparative degree answer worse I",
+      "examTaker": "IBA",
+      "sourceTag": "Adjective & Adverb",
+      "yearTag": "Phenom's IBA Q.17"
+    },
+    {
+      "id": "eng-tw-adj-adv-002",
+      "topic": "Phenom's IBA • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Which underlined word is an adverb?",
+      "options": [
+        "This house is",
+        "This Shirt suits rne fine",
+        "The bottle has to be",
+        "He has to pay a fine"
+      ],
+      "correctIndex": 1,
+      "explanation": "This shirt suits me fine. Sentence 'fine' word 'suit' verb modifr a, fine adverb I",
+      "examTaker": "IBA",
+      "sourceTag": "Adjective & Adverb",
+      "yearTag": "Phenom's IBA Q.29"
+    },
+    {
+      "id": "eng-tw-adj-adv-003",
+      "topic": "Phenom's IBA • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "earlier we leave",
+      "options": [
+        "we will get there earlier",
+        "the earlier we will get there",
+        "we will go there early",
+        "early we will get there"
+      ],
+      "correctIndex": 1,
+      "explanation": "The earlier + present Simple + the earlier + Future simple. lhe earlier we leave, the earlier we will get there. @ The invoster carried on for so long because she would conduct herself as though she",
+      "examTaker": "IBA",
+      "sourceTag": "Tense",
+      "yearTag": "Phenom's IBA Q.72"
+    },
+    {
+      "id": "eng-tw-adj-adv-004",
+      "topic": "Phenom's IBA • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Rima is very sincere in her belief that women are suitable for some types of work than men.",
+      "options": [
+        "more",
+        "None",
+        "thoroughly",
+        "despite"
+      ],
+      "correctIndex": 0,
+      "explanation": "qmt;lhan comparative adjective more suitable more I 'more suitable' I",
+      "examTaker": "IBA",
+      "sourceTag": "Reading Comprehension",
+      "yearTag": "Omi Bank Bangladesh Ltd. (PO-2017"
+    },
+    {
+      "id": "eng-tw-adj-adv-005",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Select the correct comparative form of the sentence 'A string of pearls was not so bright as her teeth.'",
+      "options": [
+        "Her teeth was more brighter than a string of pearls.",
+        "Her teeth were brighter than a string of pearls.",
+        "A string of pearls was brighter than her teeth.",
+        "A string of pearls were very bright than her teeth."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Teeth' is plural (were) and 'brighter' is the comparative form of 'bright'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q30"
+    },
+    {
+      "id": "eng-tw-adj-adv-006",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Honey is ___ sweet.",
+      "options": [
+        "very",
+        "too much",
+        "much too",
+        "excessive"
+      ],
+      "correctIndex": 0,
+      "explanation": "Positive adjectives ('sweet') are modified by 'very'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q97"
+    },
+    {
+      "id": "eng-tw-adj-adv-007",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Dhaka is becoming one of the ___ cities in Asia.",
+      "options": [
+        "more busy",
+        "busy",
+        "busiest",
+        "most busiest"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One of the + superlative + plural noun' -> 'busiest'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q103"
+    },
+    {
+      "id": "eng-tw-adj-adv-008",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Price for bicycles can run ___ Tk. 2,000.",
+      "options": [
+        "as high as",
+        "so high as",
+        "as high to",
+        "as high for"
+      ],
+      "correctIndex": 0,
+      "explanation": "Affirmative equal/upper-limit comparison uses 'as high as'.",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q179"
+    },
+    {
+      "id": "eng-tw-adj-adv-009",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "A seventeen year old is not ___ to vote in an election.",
+      "options": [
+        "old enough",
+        "as old enough",
+        "enough old",
+        "enough old as"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Enough' always follows an adjective ('old enough').",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q182"
+    },
+    {
+      "id": "eng-tw-adj-adv-010",
+      "topic": "BCS Prev • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Which of the following is a correct sentence?",
+      "options": [
+        "He was too clever not to miss the point",
+        "He was so clever to miss the point",
+        "He was too clever to miss the point",
+        "He was too clever to grasp the point"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Too + adjective + to + V1' carries a negative meaning ('too clever to miss the point' = so clever that he didn't miss it).",
+      "examTaker": "BPSC",
+      "sourceTag": "10th–45th BCS • Q195"
+    },
+    {
+      "id": "eng-tw-adj-adv-011",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Replace the underlined part with the grammatically correct option: [Arguably one of the worse crises in living memory], the present pandemic has claimed lives across the world.",
+      "options": [
+        "Arguably one of the worse crises in living memory.",
+        "Arguably one of the worse crises in living memories.",
+        "By being arguably one of the worse crises in living memory.",
+        "Arguably one of the worst crises in living memory."
+      ],
+      "correctIndex": 3,
+      "explanation": "'one of the'-এর পর superlative degree ব্যবহৃত হয়; bad-এর superlative রূপ হলো worst, তাই অপশন D সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL AM (General) 2021 • Q16"
+    },
+    {
+      "id": "eng-tw-adj-adv-012",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "He is ____ weak to go to office.",
+      "options": [
+        "all",
+        "too",
+        "quiet",
+        "quite"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Sub + be verb + too + adj + to + V1' গঠন অনুযায়ী নেতিবাচক অর্থ প্রকাশে শূন্যস্থানে 'too' বসবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "PGCL AM (Admin) 2021 • Q24"
+    },
+    {
+      "id": "eng-tw-adj-adv-013",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "When their body size is considered, mammals and birds have much larger brain than ____.",
+      "options": [
+        "other vertebrates do",
+        "that other vertebrates have",
+        "are other vertebrates",
+        "other are vetebrates"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত বাক্যে 'mammals and birds have...' এর সাথে তুলনা করতে than-এর পরে subject + auxiliary verb হিসেবে 'other vertebrates do' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q14"
+    },
+    {
+      "id": "eng-tw-adj-adv-014",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Select the phrase that produces the most correct sentence: The performance of our football players was rather [worst than I had expected].",
+      "options": [
+        "worst than what I had epxected",
+        "worse than what I had expected",
+        "worst than expectation",
+        "worst than what was expected"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাক্যে 'than' থাকায় এর পূর্বে adjective-এর comparative form ('worse') বসবে, যা অপশন B-তে রয়েছে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BGFCL AM (General) 2021 • Q16"
+    },
+    {
+      "id": "eng-tw-adj-adv-015",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "After it was repaired, the car ____ again.",
+      "options": [
+        "ran perfect",
+        "run perfect",
+        "ran perfectly",
+        "runs perfect"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাক্যটির দুটি clause-ই past tense-এ হবে এবং 'ran' verb-টিকে modify করতে adverb 'perfectly' বসবে। তাই 'ran perfectly' সঠিক।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Coordinator Officer (Logistics/Admin) 2020 • Q11"
+    },
+    {
+      "id": "eng-tw-adj-adv-016",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Of the two movies, this one is the best. (Select the best phrasing for 'this one is the best')",
+      "options": [
+        "this one is the best",
+        "this one is best",
+        "this one is better",
+        "this one is good"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুটি movie-র মধ্যে তুলনা বোঝাচ্ছে বলে superlative-এর পরিবর্তে comparative adjective 'this one is better' ব্যবহার করতে হবে।",
+      "examTaker": "GENERAL",
+      "sourceTag": "GTCL Assistant Officer (Accounts/Finance) 2016 • Q24"
+    },
+    {
+      "id": "eng-tw-adj-adv-017",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Which of the following is incorrect?",
+      "options": [
+        "Talelst",
+        "largest",
+        "Biggest",
+        "Huggest"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Huggest' শব্দটি ভুল (Huge-এর superlative হলো Hugest); তাই সঠিক উত্তর D।",
+      "examTaker": "GENERAL",
+      "sourceTag": "TGTDCL Technician / Electrician / Draftsman 2023 • Q27"
+    },
+    {
+      "id": "eng-tw-adj-adv-018",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "The roads of Dhaka are wider –",
+      "options": [
+        "than Barishal",
+        "of Barishal",
+        "than that of Barishal",
+        "than those of Barishal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plural countable noun (roads)-এর পুনরাবৃত্তি এড়াতে তুলনার ক্ষেত্রে 'than those of' ব্যবহৃত হয়।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q20"
+    },
+    {
+      "id": "eng-tw-adj-adv-019",
+      "topic": "Petrobangla • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "It is easier said ____ done.",
+      "options": [
+        "before",
+        "than",
+        "to",
+        "more than"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comparative degree 'easier'-এর পর তুলনা বোঝাতে 'than' বসে (বলা সহজ, করা কঠিন)।",
+      "examTaker": "GENERAL",
+      "sourceTag": "SGCL Senior Technician / Draftsman 2023 • Q21"
+    },
+    {
+      "id": "eng-tw-adj-adv-020",
+      "topic": "BUET Non-Dept • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Which is the superlative degree of 'bad'?",
+      "options": [
+        "Worst",
+        "bast",
+        "Worse",
+        "best"
+      ],
+      "correctIndex": 0,
+      "explanation": "The irregular comparison of 'bad' is bad (positive), worse (comparative), and worst (superlative).",
+      "examTaker": "BUET",
+      "sourceTag": "BADC SAE 2022 • Q8"
+    },
+    {
+      "id": "eng-tw-adj-adv-021",
+      "topic": "BUET Non-Dept • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "Which one is incorrect sentence?",
+      "options": [
+        "Mina is one of the tallest girls in the class.",
+        "Very few girls in the class are as tall as Mina.",
+        "Mina is one of the tall girls in the class.",
+        "Mina is taller than most other girls in the class"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One of the' requires a superlative adjective ('tallest'), not the positive degree ('tall').",
+      "examTaker": "BUET",
+      "sourceTag": "BUET Non-Dept (Diagonal Set) • Q4"
+    },
+    {
+      "id": "eng-tw-adj-adv-022",
+      "topic": "BUET Non-Dept • Adj, Adv & Comparison",
+      "difficulty": "Standard",
+      "question": "She is beautiful but she is ___ her mother.",
+      "options": [
+        "as beautiful",
+        "most beautiful",
+        "less beautiful",
+        "not so beautiful as"
+      ],
+      "correctIndex": 3,
+      "explanation": "In negative comparative degree, the structure 'not so + adjective + as' is used to compare two people.",
+      "examTaker": "BUET",
+      "sourceTag": "ERLB AE (02-12-2022) • Q18"
+    }
+  ]
+}

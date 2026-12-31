@@ -1,0 +1,284 @@
+{
+  "id": "bangla-topic-16-paribhashik-anubad",
+  "subject": "bangla",
+  "partId": "bangla-topic-wise",
+  "title": "১৬. পারিভাষিক শব্দ ও অনুবাদ",
+  "subtitle": "মোট 14টি যাচাইকৃত MCQ — Phenom's IBA (12) • Petrobangla (2) • BUET (0)",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM",
+    "BUET",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Combined topic-wise from Phenom's IBA JS Bangla, Petrobangla Prev (Eminent), and BUET Non-Dept Prev",
+  "notesMarkdown": "## উৎসভিত্তিক পরিসংখ্যান (৩টি উৎস একত্রে)\n\n| উৎস | MCQ সংখ্যা |\n|---|---|\n| Phenom's IBA JS Bangla | 12 |\n| Petrobangla Prev (Eminent) | 2 |\n| BUET Based Non-Dept Prev | 0 |\n| **মোট** | **14** |\n\n---\n\n## সংক্ষিপ্ত নোট: শীর্ষ পরীক্ষায় আসা পারিভাষিক শব্দ\n\n| ইংরেজি | বাংলা পরিভাষা | ইংরেজি | বাংলা পরিভাষা |\n|---|---|---|---|\n| `Agenda` | **আলোচ্যসূচি** | `Minutes` | **কার্যবিবরণী** |\n| `Ad-hoc` | **তদর্থক** | `Manifesto` | **ইশতেহার** |\n| `Bail` | **জামিন** | `Memorandum` | **স্মারকলিপি** |\n| `Bill` | **বিল / খসড়া আইন** | `Ordinance` | **অধ্যাদেশ** |\n| `Bureaucracy` | **আমলাতন্ত্র** | `Gazette` | **সরকারি বিজ্ঞপ্তি/গেজেট** |\n| `Circular` | **পরিপত্র** | `Plaintiff` | **বাদী** |\n| `Deputation` | **প্রেষণ** | `Defendant` | **বিবাদী** |\n| `Embargo` | **অবরোধ / নিষেধাজ্ঞা** | `Quorum` | **গণপূর্তি / কোরাম** |\n| `Honorarium` | **সম্মানী** | `Sub-judice` | **বিচারাধীন** |\n| `Lease` | **ইজারা** | `Ultra-vires` | **ক্ষমতাবহির্ভূত** |",
+  "summaryPoints": [
+    "প্রশাসনিক ও সরকারি চাকরির পরীক্ষায় Agenda (আলোচ্যসূচি), Minutes (কার্যবিবরণী), Circular (পরিপত্র), Deputation (প্রেষণ), Ordinance (অধ্যাদেশ) অত্যন্ত গুরুত্বপূর্ণ।",
+    "আইনি পরিভাষা: Plaintiff (বাদী), Defendant (বিবাদী), Bail (জামিন), Sub-judice (বিচারাধীন), Ultra-vires (ক্ষমতাবহির্ভূত)।",
+    "অনুবাদে আক্ষরিক শব্দ নয় — স্বাভাবিক, ভাবানুসারী বাংলা বাক্য বেছে নাও।"
+  ],
+  "quickFormulasOrRules": [
+    "Agenda = আলোচ্যসূচি • Minutes = কার্যবিবরণী • Circular = পরিপত্র।",
+    "Deputation = প্রেষণ • Ordinance = অধ্যাদেশ • Ad-hoc = তদর্থক।",
+    "Plaintiff = বাদী • Defendant = বিবাদী • Sub-judice = বিচারাধীন।"
+  ],
+  "flashcards": [
+    {
+      "id": "ban-tw-paribhashik-fc-01",
+      "front": "Agenda, Minutes, Circular, Deputation — পরিভাষা?",
+      "back": "আলোচ্যসূচি, কার্যবিবরণী, পরিপত্র, প্রেষণ।",
+      "mnemonic": "৪টি অফিসিয়াল হিট!",
+      "tag": "পারিভাষিক"
+    },
+    {
+      "id": "ban-tw-paribhashik-fc-02",
+      "front": "Ordinance, Manifesto, Memorandum, Honorarium?",
+      "back": "অধ্যাদেশ, ইশতেহার, স্মারকলিপি, সম্মানী।",
+      "mnemonic": "সংবিধান ও অফিস!",
+      "tag": "পারিভাষিক"
+    },
+    {
+      "id": "ban-tw-paribhashik-fc-03",
+      "front": "Plaintiff, Defendant, Sub-judice, Ultra-vires?",
+      "back": "বাদী, বিবাদী, বিচারাধীন, ক্ষমতাবহির্ভূত।",
+      "mnemonic": "আদালত/আইন!",
+      "tag": "পারিভাষিক"
+    },
+    {
+      "id": "ban-tw-paribhashik-fc-04",
+      "front": "Ad-hoc, Embargo, Lease, Bureaucracy?",
+      "back": "তদর্থক, নিষেধাজ্ঞা/অবরোধ, ইজারা, আমলাতন্ত্র।",
+      "mnemonic": "Ad-hoc = তদর্থক!",
+      "tag": "পারিভাষিক"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "ban-tw-paribhashik-001",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Manifesto' শব্দের বাংলা পরিভাষা কোনটি?",
+      "options": [
+        "প্রস্তাব",
+        "প্রজ্ঞাপন",
+        "ইশতেহার",
+        "বিজ্ঞাপন"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Manifesto' শব্দের বাংলা পরিভাষা ইশতেহার।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ সেতু কর্তৃপক্ষের সহকারী পরিচালক ২০২০ (Ch 07 • Q1)"
+    },
+    {
+      "id": "ban-tw-paribhashik-002",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "Sponsor শব্দের পারিভাষিক অর্থ কোনটি?",
+      "options": [
+        "কৌশল",
+        "অনুদান",
+        "পোষক",
+        "পুরস্কার"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sponsor শব্দের পারিভাষিক অর্থ পোষক এবং Donation অর্থ অনুদান।",
+      "examTaker": "IBA",
+      "sourceTag": "বেসামরিক বিমান চলাচল কর্তৃপক্ষের হিসাব নিরীক্ষক/হিসাবরক্ষক/খাজাঞ্চি ২০১৭ (Ch 07 • Q2)"
+    },
+    {
+      "id": "ban-tw-paribhashik-003",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Civil' শব্দের পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "কেরানি",
+        "দেওয়ানি",
+        "দেশীয়",
+        "নাগরিক"
+      ],
+      "correctIndex": 1,
+      "explanation": "Civil এর পারিভাষিক শব্দ দেওয়ানি বা অসামরিক। অন্যদিকে Clerk অর্থ কেরানি, Indigenous অর্থ দেশীয় এবং Military অর্থ সামরিক।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ গ্যাস ফিল্ডস কোম্পানি লিমিটেড-এর সহকারী ব্যবস্থাপক ২০১৭ (Ch 07 • Q3)"
+    },
+    {
+      "id": "ban-tw-paribhashik-004",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Wisdom' শব্দের বাংলা অর্থ কোনটি?",
+      "options": [
+        "জ্ঞান",
+        "মেধা",
+        "বুদ্ধি",
+        "প্রজ্ঞা"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wisdom শব্দের বাংলা পরিভাষা প্রজ্ঞা। Knowledge অর্থ জ্ঞান, Talent/Intellect অর্থ মেধা এবং Consideration অর্থ বিবেচনা।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ পরিসংখ্যান ব্যুরোর পরিসংখ্যান অ্যাসিস্ট্যান্ট অফিসার ২০১৪ (Ch 07 • Q4)"
+    },
+    {
+      "id": "ban-tw-paribhashik-005",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Basin' পরিভাষাটির বাংলা প্রতিশব্দ কী?",
+      "options": [
+        "জলধারা",
+        "অববাহিকা",
+        "উপদ্বীপ",
+        "মৈত্রীজোট"
+      ],
+      "correctIndex": 1,
+      "explanation": "Basin এর বাংলা প্রতিশব্দ অববাহিকা। Peninsula অর্থ উপদ্বীপ এবং Alliance অর্থ মৈত্রীজোট।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ পানি উন্নয়ন বোর্ড (BWDB)-এর ডাটা এন্ট্রি অপারেটর ২০১৯ (Ch 07 • Q5)"
+    },
+    {
+      "id": "ban-tw-paribhashik-006",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Bribe' শব্দের বাংলা পরিভাষা-",
+      "options": [
+        "উপহার",
+        "সেলামী",
+        "সাহসী",
+        "উৎকোচ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bribe শব্দের বাংলা পরিভাষা উৎকোচ বা ঘুষ। উপহার অর্থ Gift এবং সাহসী অর্থ Brave।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশনের স্টোর কিপার ২০১৭ (Ch 07 • Q6)"
+    },
+    {
+      "id": "ban-tw-paribhashik-007",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Code' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "নীতি",
+        "নিয়ম",
+        "সংকেত",
+        "বিধি"
+      ],
+      "correctIndex": 2,
+      "explanation": "Code শব্দের পরিভাষা সংকেত, সংকেতলিপি বা আইনের সংকলনগ্রন্থ। Rule/Provision অর্থ নিয়ম বা বিধান এবং Policy/Principle অর্থ নীতি।",
+      "examTaker": "IBA",
+      "sourceTag": "NSI (Junior Field Officer-2019) (Ch 07 • Q7)"
+    },
+    {
+      "id": "ban-tw-paribhashik-008",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "পারিভাষিক শব্দ কোনটি?",
+      "options": [
+        "মেঘালয়",
+        "বিচারালয়",
+        "সচিবালয়",
+        "হিমালয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলা ভাষায় প্রচলিত বিদেশি শব্দের ভাবানুবাদ প্রতিশব্দকে পারিভাষিক শব্দ বলে। যেমন- Secretariat এর পারিভাষিক শব্দ সচিবালয়।",
+      "examTaker": "IBA",
+      "sourceTag": "ঢাকা ইলেকট্রিক সাপ্লাই কোম্পানি (DESCO)-এর অ্যাসিস্ট্যান্ট কমপ্লেইন্ট সুপারভাইজার ২০১৯ (Ch 07 • Q10)"
+    },
+    {
+      "id": "ban-tw-paribhashik-009",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Etiquette' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "নিয়মানুবর্তিতা",
+        "নিয়ম নীতি",
+        "সদাচরণ",
+        "শৃঙ্খলা"
+      ],
+      "correctIndex": 2,
+      "explanation": "Etiquette শব্দের পরিভাষা শিষ্টাচার বা সদাচরণ।",
+      "examTaker": "IBA",
+      "sourceTag": "কন্ট্রোলার জেনারেল ডিফেন্স ফাইন্যান্স (CGDF)-এর কার্যালয়ের অধীন অডিটর ২০১৯ (Ch 07 • Q8)"
+    },
+    {
+      "id": "ban-tw-paribhashik-010",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Subconscious' শব্দের সঠিক পরিভাষা কোনটি?",
+      "options": [
+        "সচেতন",
+        "অচেতন",
+        "অবচেতন",
+        "অর্ধচেতন"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subconscious শব্দের পারিভাষিক অর্থ অবচেতন। Conscious অর্থ সচেতন, Unconscious অর্থ অচেতন এবং Semi-conscious অর্থ অর্ধচেতন।",
+      "examTaker": "IBA",
+      "sourceTag": "বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প কর্পোরেশন (BSCIC)-এর সম্প্রসারণ অফিসার, পরিদর্শন অফিসার ও অন্যান্য পদ ২০১৮ (Ch 07 • Q9)"
+    },
+    {
+      "id": "ban-tw-paribhashik-011",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "Glossary শব্দের বাংলা অর্থ কী?",
+      "options": [
+        "সূচক",
+        "নির্ঘণ্ট",
+        "ভঙ্গুর",
+        "টীকাপঞ্জি"
+      ],
+      "correctIndex": 3,
+      "explanation": "Glossary শব্দের বাংলা অর্থ শব্দপঞ্জি, টীকাপঞ্জি বা শব্দকোষ। Index অর্থ সূচক এবং Fragile/Brittle অর্থ ভঙ্গুর।",
+      "examTaker": "IBA",
+      "sourceTag": "কৃষি সম্প্রসারণ অধিদপ্তরের ক্যাশিয়ার ২০১৮ (Ch 07 • Q11)"
+    },
+    {
+      "id": "ban-tw-paribhashik-012",
+      "topic": "Phenom's IBA • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Quack'-এর পরিভাষা কোনটি?",
+      "options": [
+        "ভূমিকম্প",
+        "দ্রুতগামী",
+        "হাতুড়ে",
+        "ভূমিধস"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Quack' শব্দের বাংলা পরিভাষা হাতুড়ে বা অশিক্ষিত চিকিৎসক।",
+      "examTaker": "IBA",
+      "sourceTag": "রাজধানী উন্নয়ন কর্তৃপক্ষ (রাজউক)-এর সহকারী পরিচালক ২০২২ (Ch 07 • Q12)"
+    },
+    {
+      "id": "ban-tw-paribhashik-013",
+      "topic": "Petrobangla • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "'Hand out'-এর শুদ্ধ বাংলা পরিভাষা হচ্ছে:",
+      "options": [
+        "জ্ঞাপনপত্র",
+        "তথ্যপত্র",
+        "প্রচারপত্র",
+        "হস্তপত্র"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Hand out'-এর শুদ্ধ বাংলা পরিভাষা হলো 'জ্ঞাপনপত্র'। অন্যদিকে Hand bill হলো প্রচারপত্র এবং Hand note হলো হস্তচিঠি।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB AGM (Finance-Accounts/Revenue) 2024 • Q10"
+    },
+    {
+      "id": "ban-tw-paribhashik-014",
+      "topic": "Petrobangla • পারিভাষিক ও অনুবাদ",
+      "difficulty": "Standard",
+      "question": "Custom শব্দের বাংলা পরিভাষা কোনটি?",
+      "options": [
+        "আইন",
+        "প্রথা",
+        "শুল্ক",
+        "রাজস্বনীতি"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Custom' শব্দের বাংলা পরিভাষা হলো 'প্রথা'। অন্যদিকে 'Customs' অর্থ শুল্ক এবং 'Act' অর্থ আইন।",
+      "examTaker": "GENERAL",
+      "sourceTag": "BREB Asst Secretary / AD (Admin) 2023 • Q7"
+    }
+  ]
+}
