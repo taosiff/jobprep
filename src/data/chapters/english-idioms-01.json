@@ -395,423 +395,423 @@
   "mcqs": [
     {
       "id": "english-idioms-01-q1",
-      "question": "If a student decides to study 'balls to the wall' for the final month, how are they studying?",
+      "question": "With the central bank's compliance deadline forty-eight hours away, the treasury task force worked __________, deploying every analyst on round-the-clock shifts.",
       "options": [
-        "Studying casually whenever they feel bored",
-        "Giving 100% effort at full speed without holding back",
-        "Memorizing only the easiest chapters first",
-        "Avoiding difficult topics until the night before"
+        "half cocked",
+        "by the seat of their pants",
+        "balls to the wall",
+        "on a wing and a prayer"
       ],
-      "correctIndex": 1,
-      "explanation": "'Balls to the wall' means pushing to the limit and going all out at full speed, named after pushing ball-topped fighter plane throttles all the way to the front cockpit wall.",
+      "correctIndex": 2,
+      "explanation": "'Balls to the wall' means applying maximum effort and full speed without holding back, which fits deploying every analyst around the clock. 'By the seat of their pants' implies improvising without a plan, 'half cocked' means unprepared, and 'on a wing and a prayer' emphasizes slim odds rather than all-out exertion.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Aircraft & Aviation"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Aircraft & Aviation"
     },
     {
       "id": "english-idioms-01-q2",
-      "question": "What does 'flying by the seat of their pants' mean?",
+      "question": "Rather than adhering to stress-tested liquidity models, the fledgling fintech appeared to be __________, adjusting credit limits purely on founder intuition until regulators ________.",
       "options": [
-        "Following an exact written checklist step by step",
-        "Buying expensive airline tickets at the last minute",
-        "Doing something without planning and figuring it out as you go",
-        "Refusing to take any risks during an emergency"
+        "flying by the seat of its pants / dropped the hammer",
+        "pushing the envelope / passed the buck",
+        "working balls to the wall / put their two cents in",
+        "going in half cocked / held their feet to the fire"
       ],
-      "correctIndex": 2,
-      "explanation": "Before modern instruments, pilots steered by feeling the plane's movements through their seats; thus the idiom means acting without a plan and improvising.",
+      "correctIndex": 0,
+      "explanation": "'Flying by the seat of its pants' captures improvising without reliable instruments or models (adjusting purely on intuition), and 'dropped the hammer' fits regulators imposing a decisive, punitive crackdown. The tempting distractor 'pushing the envelope / passed the buck' reverses regulatory enforcement into blame-shifting.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Aircraft & Aviation"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Aircraft & Aviation"
     },
     {
       "id": "english-idioms-01-q3",
-      "question": "Which phrase best describes an engineer who approaches or exceeds known performance boundaries?",
+      "question": "By testing solid-state battery densities well past established thermal thresholds, the R&D consortium is deliberately __________ of commercial aviation engineering.",
       "options": [
-        "Pushing the envelope",
-        "Sitting duck",
-        "Half cocked",
-        "Above board"
+        "barking up the wrong tree",
+        "pushing the envelope",
+        "flying by the seat of its pants",
+        "scraping the bottom of the barrel"
       ],
-      "correctIndex": 0,
-      "explanation": "'Pushing the envelope' comes from US Air Force test pilots flying at or beyond an aircraft's mapped performance envelope (limits of speed, altitude, and stress).",
+      "correctIndex": 1,
+      "explanation": "'Pushing the envelope' means operating at or beyond previously established performance boundaries—exactly matching testing past thermal thresholds. 'Flying by the seat of its pants' implies lack of planning rather than deliberate frontier research, and 'barking up the wrong tree' implies pursuing a false lead.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Aircraft & Aviation"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Aircraft & Aviation"
     },
     {
       "id": "english-idioms-01-q4",
-      "question": "Driving across the country in a broken-down car on 'a wing and a prayer' means:",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Despite severe turbulence and dwindling cash reserves, (B) the regional carrier kept its routes open (C) throughout the winter quarter, (D) operating largely on a wing and prayer.",
       "options": [
-        "Traveling in complete luxury and comfort",
-        "Being confident of success with plenty of backup",
-        "Hoping to succeed even though the chances are very slim",
-        "Canceling a trip before it even begins"
+        "(A) Despite severe turbulence and dwindling cash reserves,",
+        "(B) the regional carrier kept its routes open",
+        "(C) throughout the winter quarter,",
+        "(D) operating largely on a wing and prayer."
       ],
-      "correctIndex": 2,
-      "explanation": "Coined after a WWI pilot landed safely with a badly damaged wing, 'wing and a prayer' means hopeful yet unlikely to succeed.",
+      "correctIndex": 3,
+      "explanation": "The fixed idiom requires the indefinite article before both nouns: 'on a wing and a prayer' (not 'on a wing and prayer'). Segments (A), (B), and (C) are grammatically sound and contextually coherent.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Aircraft & Aviation"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Aircraft & Aviation"
     },
     {
       "id": "english-idioms-01-q5",
-      "question": "When someone tells you, 'You are a dead ringer for that famous actor,' they mean:",
+      "question": "Which sentence uses the idiom 'dead ringer' CORRECTLY?",
       "options": [
-        "You talk much louder than the actor",
-        "You look almost exactly like the actor",
-        "You are competing for the same job",
-        "You dislike the actor's movies"
+        "After the bell malfunctioned during the market close, the exchange technician repaired the dead ringer.",
+        "Forensic auditors noted that the forged signature was a dead ringer for the managing director's authentic endorsement.",
+        "Because the veteran envoy missed every diplomatic cue, colleagues dismissed him as a dead ringer in negotiations.",
+        "Having won seven straight tenders, the contractor was considered a dead ringer to lose the final bid."
       ],
       "correctIndex": 1,
-      "explanation": "In horse racing, a 'ringer' was an identical-looking fast horse secretly swapped in for a slow one, so 'dead ringer' means an exact look-alike.",
+      "explanation": "'Dead ringer' means an exact look-alike or indistinguishable duplicate, making it precise for a forged signature matching the real one. Option A misreads 'ringer' literally as a bell; Option C confuses it with 'dead weight'; Option D confuses it with 'shoo-in' (and contradicts winning).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q6",
-      "question": "What does a 'dicey situation' refer to?",
+      "question": "Extending unhedged foreign-currency loans during an acute balance-of-payments squeeze placed the mid-tier lender in a decidedly __________.",
       "options": [
-        "A boring routine with guaranteed results",
-        "A risky and potentially dangerous situation",
-        "A joyful celebration among old friends",
-        "A neatly organized financial budget"
+        "dicey situation",
+        "boot camp",
+        "flash in the pan",
+        "straight and narrow"
       ],
-      "correctIndex": 1,
-      "explanation": "Derived from risky betting games played with dice, a 'dicey situation' is uncertain, risky, and potentially dangerous.",
+      "correctIndex": 0,
+      "explanation": "A 'dicey situation' is a risky, uncertain, and potentially dangerous predicament—apt for unhedged FX exposure during a currency crunch. 'Flash in the pan' denotes brief, fading success, while 'boot camp' refers to intensive foundational training.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q7",
-      "question": "A manager who always blames junior staff whenever a project fails is quick to:",
+      "question": "When non-performing loans spiked, the regional credit head tried to __________ onto branch officers, whereas the incoming CEO declared that __________ and froze executive bonuses.",
       "options": [
-        "Lock and load",
-        "Pass the buck",
-        "Put two cents in",
-        "Feel in the pink"
+        "drop the hammer / he was under the gun",
+        "go in half cocked / the chips were down",
+        "pass the buck / the buck stops here",
+        "put his two cents in / he was above board"
       ],
-      "correctIndex": 1,
-      "explanation": "'Pass the buck' means passing responsibility or blame onto someone else, from passing the poker dealer's marker ('buck') to the next player.",
+      "correctIndex": 2,
+      "explanation": "The sharp contrast between evading accountability ('pass the buck') and owning ultimate responsibility ('the buck stops here') fits the 'whereas' structure cleanly. Option A pairs blame-shifting poorly with 'drop the hammer' (punish/execute) and 'under the gun' (pressured by deadline).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q8",
-      "question": "What does 'put my two cents in' mean in a conversation?",
+      "question": "Although the junior analyst was invited merely to record the minutes, she politely asked if she could __________ regarding the sovereign bond yield assumption.",
       "options": [
-        "Pay off an old debt immediately",
-        "Refuse to speak until paid",
-        "State my own opinion or advice",
-        "Ask someone else to leave the room"
+        "pass the buck",
+        "lock and load",
+        "go over the top",
+        "put her two cents in"
       ],
-      "correctIndex": 2,
-      "explanation": "Rooted in poker's small opening bet ('put my two bits in'), 'put my two cents in' means offering your opinion.",
+      "correctIndex": 3,
+      "explanation": "'Put one's two cents in' means offering an opinion or small piece of advice in a discussion. 'Go over the top' means acting excessively, 'pass the buck' means shifting blame, and 'lock and load' means preparing for imminent action.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q9",
-      "question": "If a candidate is called a 'shoe in' for the scholarship, what does that mean?",
+      "question": "Given her unmatched record in sovereign debt restructuring and unanimous backing from the board, Dr. Rahman was widely viewed as a __________ for the governor's post.",
       "options": [
-        "They will likely be disqualified for cheating",
-        "They are a sure winner",
-        "They joined the competition too late",
-        "They need much more training to qualify"
+        "shoe in",
+        "sitting duck",
+        "loose cannon",
+        "dead ringer"
       ],
-      "correctIndex": 1,
-      "explanation": "'Shoe in' (originally 'shoo-in' from rigged horse races where one horse was urged to win) means a sure winner.",
+      "correctIndex": 0,
+      "explanation": "'Shoe in' (from 'shoo-in') denotes a candidate virtually guaranteed to win. 'Dead ringer' means an identical look-alike (a frequent confusable in IBA exams), 'sitting duck' means an easy target, and 'loose cannon' means an unpredictable liability.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q10",
-      "question": "If you want the real story, get it 'straight from the horse's mouth.' What does this idiom mean?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Unwilling to rely on anonymous brokerage rumors, (B) the investigative journalist insisted on getting confirmation straight from a horse's mouth (C) before releasing the sensitive merger report (D) to the financial press.",
       "options": [
-        "Get the information directly from the original source",
-        "Ask several neighbors to guess what happened",
-        "Read an unverified rumor on social media",
-        "Wait until everyone forgets the incident"
+        "(A) Unwilling to rely on anonymous brokerage rumors,",
+        "(B) the investigative journalist insisted on getting confirmation straight from a horse's mouth",
+        "(C) before releasing the sensitive merger report",
+        "(D) to the financial press."
       ],
-      "correctIndex": 0,
-      "explanation": "From racetrack tipsters claiming they heard tips from the horses themselves, this phrase means getting facts directly from the primary source.",
+      "correctIndex": 1,
+      "explanation": "The fixed idiom requires the definite article 'the': 'straight from the horse's mouth' (not 'from a horse's mouth'). Segments (A), (C), and (D) are idiomatic and grammatically accurate.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q11",
-      "question": "President Harry Truman kept a sign reading 'The buck stops here' on his desk to show that he:",
+      "question": "Unlike committees where diffused authority lets officials __________, an effective crisis czar must insist that __________ whenever public funds are misallocated.",
       "options": [
-        "Refused to spend money on new projects",
-        "Accepted full responsibility and would not pass blame",
-        "Wanted his advisors to handle every tough decision",
-        "Disliked playing card games in the White House"
+        "push the envelope / they are in the pink",
+        "fly by the seat of their pants / they drop the hammer",
+        "bark up the wrong tree / everything is stem to stern",
+        "pass the buck / the buck stops here"
       ],
-      "correctIndex": 1,
-      "explanation": "Stopping the poker 'buck' marker means refusing to pass dealing responsibility along — hence 'the buck stops here' means taking full responsibility.",
+      "correctIndex": 3,
+      "explanation": "'Pass the buck' (evading blame when authority is diffused) contrasts directly with 'the buck stops here' (taking sole accountability). None of the other pairs establish this exact responsibility contrast.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q12",
-      "question": "True friends stand beside you 'when the chips are down.' What does 'when the chips are down' mean?",
+      "question": "Fair-weather shareholders rush to praise quarterly dividends, yet true institutional partners prove their mettle __________ and liquidity evaporates.",
       "options": [
-        "When dinner is finally served on the table",
-        "During tough, critical times when things look bleak",
-        "Right after winning a huge prize",
-        "When everyone agrees on an easy plan"
+        "when everything is above board",
+        "while they are in the pink",
+        "when the chips are down",
+        "once they put two cents in"
       ],
-      "correctIndex": 1,
-      "explanation": "In gambling, having very few chips left means you are losing badly; thus 'when the chips are down' refers to tough times and crises.",
+      "correctIndex": 2,
+      "explanation": "'When the chips are down' refers to critical, bleak moments when stakes are highest and failure looms—paired directly with 'and liquidity evaporates'. 'In the pink' means in peak health, and 'above board' means honest and transparent.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Gambling"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Gambling"
     },
     {
       "id": "english-idioms-01-q13",
-      "question": "If a detective is 'barking up the wrong tree,' what is happening?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) By attributing inflation solely to retail markups, the brief is barking up on the wrong tree (B) while overlooking the structural supply bottlenecks (C) already documented in the central bank's quarterly review (D) and corroborated by customs data.",
       "options": [
-        "They are about to catch the real culprit easily",
-        "They are following a wrong lead or false assumption",
-        "They are taking a well-earned break outdoors",
-        "They are questioning an honest witness politely"
+        "(A) By attributing inflation solely to retail markups, the brief is barking up on the wrong tree",
+        "(B) while overlooking the structural supply bottlenecks",
+        "(C) already documented in the central bank's quarterly review",
+        "(D) and corroborated by customs data."
       ],
-      "correctIndex": 1,
-      "explanation": "Like foxhounds barking up an empty tree where no fox is hiding, 'barking up the wrong tree' means pursuing an incorrect lead or dead-end path.",
+      "correctIndex": 0,
+      "explanation": "The correct idiom is 'barking up the wrong tree'—inserting the extra preposition 'on' ('barking up on the wrong tree') is unidiomatic. Segments (B), (C), and (D) are completely standard.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q14",
-      "question": "The phrase 'cold enough to freeze the balls off a brass monkey' means:",
+      "question": "Which sentence uses the idiom 'cold enough to freeze the balls off a brass monkey' CORRECTLY?",
       "options": [
-        "A mild, pleasant spring breeze",
-        "Extremely cold weather",
-        "A broken heating machine",
-        "An angry zoo animal"
+        "Because the audit committee's tone was cold enough to freeze the balls off a brass monkey, the CFO felt warmly welcomed.",
+        "Engineers added anti-freeze additives because the sub-zero lubricant became cold enough to freeze the balls off a brass monkey inside the boiler.",
+        "Out on the exposed deck during the North Atlantic gale, the wind was cold enough to freeze the balls off a brass monkey.",
+        "She kept her savings cold enough to freeze the balls off a brass monkey so that inflation could never touch them."
       ],
-      "correctIndex": 1,
-      "explanation": "Named after 1700s warship brass cannonball racks ('monkeys') that shrank in freezing cold and spilled the cannonballs, the idiom means very cold.",
+      "correctIndex": 2,
+      "explanation": "The idiom literally describes extreme, bitingly cold physical weather—fitting an exposed ship deck in a North Atlantic gale. Option A contradicts 'warmly welcomed' and misuses it for emotional warmth; Option B illogically applies it inside a boiler; Option D confuses 'cold' with financial asset freezing.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q15",
-      "question": "In the example 'the jury would drop the hammer and call for the death penalty,' what does 'drop the hammer' signify?",
+      "question": "Although defense attorneys expected leniency for the first-time offender, the tribunal opted to __________ rather than merely ________.",
       "options": [
-        "To build a new courtroom bench",
-        "To kill someone or impose a fatal strike",
-        "To forgive a criminal completely",
-        "To delay a trial for another year"
+        "put two cents in / lock and load",
+        "drop the hammer / issue a token reprimand",
+        "go in half cocked / pass the buck",
+        "push the envelope / buy the farm"
       ],
       "correctIndex": 1,
-      "explanation": "Pulling a gun's trigger drops the hammer onto the cartridge to fire, so 'drop the hammer' means to kill someone or deliver a fatal blow/penalty.",
+      "explanation": "'Drop the hammer' means delivering the harshest, most decisive penalty, creating a sharp contrast with 'issue a token reprimand'. Option D mixes innovation ('push the envelope') with death ('buy the farm').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q16",
-      "question": "A startup that raises huge excitement in week one and shuts down in week three is best described as a:",
+      "question": "Despite commanding a $40-million valuation at launch, the speculative crypto exchange collapsed within two quarters, proving to be little more than a __________.",
       "options": [
-        "Dead ringer",
-        "Flash in the pan",
-        "Boot camp",
-        "Feather in your cap"
+        "feather in its cap",
+        "dead ringer",
+        "boot camp",
+        "flash in the pan"
       ],
-      "correctIndex": 1,
-      "explanation": "Like gunpowder flaring up in a musket pan without firing the bullet, a 'flash in the pan' shows great promise then disappoints by ending too quickly.",
+      "correctIndex": 3,
+      "explanation": "A 'flash in the pan' shows dazzling initial promise followed by rapid failure without lasting impact. 'Feather in its cap' denotes a lasting honor, while 'dead ringer' means an exact look-alike.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q17",
-      "question": "Why shouldn't you go into a salary negotiation 'half cocked'?",
+      "question": "Rather than going into the merger talks __________ with unverified spreadsheets, the acquisitions lead insisted on auditing every ledger __________.",
       "options": [
-        "Because it means arriving overly formal in a suit",
-        "Because it means being less than fully prepared",
-        "Because it means asking for double the salary",
-        "Because it means bringing too many witnesses"
+        "half cocked / from stem to stern",
+        "in the pink / on a wing and a prayer",
+        "under the gun / over the top",
+        "balls to the wall / by the seat of her pants"
       ],
-      "correctIndex": 1,
-      "explanation": "At 'half cock,' a 17th-century flintlock musket was locked halfway back and couldn't fire; hence 'half cocked' means unprepared or acting prematurely.",
+      "correctIndex": 0,
+      "explanation": "'Half cocked' means acting hastily without full preparation, which contrasts logically with auditing every ledger 'from stem to stern' (thoroughly from start to finish). Option D contradicts thorough auditing with 'by the seat of her pants' (unplanned).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q18",
-      "question": "After months of marathon training, Nadia says she is feeling 'in the pink.' She means she is:",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Following six months of prudent fiscal consolidation, (B) the commercial bank's capital ratios are finally (C) on the pink, enabling (D) its board to resume dividend payouts.",
       "options": [
-        "Sunburned from running outside",
-        "In good health and ready to go",
-        "Embarrassed about her slow timing",
-        "Exhausted and ready to quit"
+        "(A) Following six months of prudent fiscal consolidation,",
+        "(B) the commercial bank's capital ratios are finally",
+        "(C) on the pink, enabling",
+        "(D) its board to resume dividend payouts."
       ],
-      "correctIndex": 1,
-      "explanation": "From English fox hunters wearing bright scarlet coats called 'pinks' when ready to ride, 'in the pink' means in good health and ready to go.",
+      "correctIndex": 2,
+      "explanation": "The correct idiom is 'in the pink' (not 'on the pink'), meaning in peak health or vigorous condition. Segments (A), (B), and (D) use accurate formal grammar and collocations.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q19",
-      "question": "When a team leader shouts, 'Lock and load, we need to go!', what are they telling the team to do?",
+      "question": "With the regulatory window opening at midnight sharp, the underwriting desk told all regional branches to __________ and prepare final prospectuses for submission.",
       "options": [
-        "Get completely ready right away",
-        "Lock the doors and stay inside",
-        "Unpack all heavy bags slowly",
-        "Cancel the trip until tomorrow"
+        "buy the farm",
+        "lock and load",
+        "pass the buck",
+        "bark up the wrong tree"
       ],
-      "correctIndex": 0,
-      "explanation": "Referring to locking a gun mechanism and loading ammunition, 'lock and load' simply means get ready for action.",
+      "correctIndex": 1,
+      "explanation": "'Lock and load' means completing final preparations so a team is completely ready for immediate action. 'Buy the farm' means to die, and 'pass the buck' means to evade responsibility.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q20",
-      "question": "Why is an unpredictable employee who insults clients called a 'loose cannon'?",
+      "question": "Because the newly appointed spokesperson frequently contradicted board resolutions during unscripted television interviews, senior partners feared he had become a __________.",
       "options": [
-        "Because they always follow strict company rules",
-        "Because they are out of control and likely to cause damage",
-        "Because they speak too softly during presentations",
-        "Because they fix broken equipment quickly"
+        "sitting duck",
+        "shoe in",
+        "dead ringer",
+        "loose cannon"
       ],
-      "correctIndex": 1,
-      "explanation": "An untied cannon on a rolling warship deck could smash sailors and gear unpredictably; thus a 'loose cannon' is an uncontrolled person who may cause harm.",
+      "correctIndex": 3,
+      "explanation": "A 'loose cannon' is an unpredictable, uncontrolled person whose erratic behavior risks harming their own organization. 'Sitting duck' refers to vulnerability to external attack, not self-inflicted chaos.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q21",
-      "question": "Dishonest salespeople look for a 'sitting duck' — someone who is:",
+      "question": "Operating legacy servers without multifactor authentication leaves a rural cooperative bank a __________ for ransomware syndicates, even if its physical branches appear __________.",
       "options": [
-        "Suspicious and checks every price online",
-        "Vulnerable and easy prey to trick",
-        "Always late for appointments",
-        "Too wealthy to care about money"
+        "sitting duck / above board",
+        "loose cannon / under the gun",
+        "flash in the pan / in the pink",
+        "shoe in / over the top"
       ],
-      "correctIndex": 1,
-      "explanation": "A duck sitting still on the water or ground is far easier to shoot than a flying duck, so 'sitting duck' means vulnerable, easy prey.",
+      "correctIndex": 0,
+      "explanation": "'Sitting duck' captures an unprotected, effortless target for cyberattackers, contrasting cleanly with physical operations appearing 'above board' (honest and legitimate). 'Loose cannon' refers to reckless internal actors rather than helpless targets.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q22",
-      "question": "I am 'under the gun' to finish this audit report before 9 a.m. What does 'under the gun' mean?",
+      "question": "Which sentence uses the idiom 'under the gun' CORRECTLY?",
       "options": [
-        "Working relaxed with no deadline at all",
-        "Having to perform under heavy pressure and a tight deadline",
-        "Delegating the entire report to an intern",
-        "Taking a peaceful walk outside the office"
+        "Because the central depository extended the filing deadline by six weeks, the compliance team felt under the gun.",
+        "Every afternoon after completing all daily reconciliations, the relaxed tellers sit under the gun.",
+        "With the IMF tranche review scheduled for Friday morning, the Ministry of Finance is under the gun to finalize the tax blueprint.",
+        "To keep sensitive client files safe from hackers, the archive room locks them under the gun."
       ],
-      "correctIndex": 1,
-      "explanation": "'Under the gun' pictures working under threat of a pointed gun, meaning you must perform quickly under a tight deadline.",
+      "correctIndex": 2,
+      "explanation": "'Under the gun' means working under severe time pressure or a looming deadline—matching an imminent IMF review. Options A and B describe zero pressure or relaxation, contradicting the idiom; Option D misreads it literally as under armed guard.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Hunting & Guns"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Hunting & Guns"
     },
     {
       "id": "english-idioms-01-q23",
-      "question": "What does the military idiom 'bought the farm' mean?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) When the test pilot's main chute failed to deploy over the desert range, (B) horrified ground crews realized he had purchased the farm (C) mere seconds before the telemetry signal (D) vanished from the control tower.",
       "options": [
-        "Retired happily to grow vegetables",
-        "Died",
-        "Won a huge agricultural loan",
-        "Got promoted to general"
+        "(A) When the test pilot's main chute failed to deploy over the desert range,",
+        "(B) horrified ground crews realized he had purchased the farm",
+        "(C) mere seconds before the telemetry signal",
+        "(D) vanished from the control tower."
       ],
       "correctIndex": 1,
-      "explanation": "In WWI, a fallen US soldier's death-benefit payout was often enough for his family to buy or pay off a farm; hence 'bought the farm' means to die.",
+      "explanation": "Idioms cannot freely swap synonyms: the military euphemism for dying is 'bought the farm', never 'purchased the farm'. Segments (A), (C), and (D) are grammatically accurate.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Military"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Military"
     },
     {
       "id": "english-idioms-01-q24",
-      "question": "Which phrase describes a tough starter training program designed to give beginners basic knowledge?",
+      "question": "Before newly recruited probationary officers are cleared to handle live corporate credit files, they must complete a rigorous six-week analytical __________.",
       "options": [
-        "Flash in the pan",
-        "Boot camp",
-        "Dead ringer",
-        "Wing and a prayer"
+        "loose cannon",
+        "flash in the pan",
+        "dicey situation",
+        "boot camp"
       ],
-      "correctIndex": 1,
-      "explanation": "Named after Navy/Marine recruits ('boots,' from their leggings) in the Spanish-American War, 'boot camp' is a strict basic training program for beginners.",
+      "correctIndex": 3,
+      "explanation": "'Boot camp' refers to an intensive, structured basic training program designed to instill core skills and discipline in beginners. None of the other idioms denotes a training regimen.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Military"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Military"
     },
     {
       "id": "english-idioms-01-q25",
-      "question": "Winning the national debate trophy was a real 'feather in your cap.' What does that mean?",
+      "question": "While securing the sovereign green-bond mandate was undoubtedly a __________, the managing director warned against __________ in the celebratory press campaign.",
       "options": [
-        "An achievement that gains approval and pride",
-        "A silly fashion mistake on stage",
-        "A heavy burden that slows you down",
-        "A minor problem nobody noticed"
+        "flash in the pan / pushing the envelope",
+        "sitting duck / locking and loading",
+        "feather in our cap / going over the top",
+        "dicey situation / passing the buck"
       ],
-      "correctIndex": 0,
-      "explanation": "Historically, warriors earned a feather for their helmet or cap as a sign of bravery and status, so 'feather in your cap' means gaining approval or honor.",
+      "correctIndex": 2,
+      "explanation": "'Feather in our cap' (a proud achievement earning praise) pairs coherently with cautioning against 'going over the top' (exaggerated, excessive publicity). Option A degrades a major win into a 'flash in the pan'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Military"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Military"
     },
     {
       "id": "english-idioms-01-q26",
-      "question": "Adding flashing neon lights and fireworks to a simple school presentation is 'over the top' — meaning:",
+      "question": "Which sentence uses the idiom 'over the top' CORRECTLY?",
       "options": [
-        "Understated and very quiet",
-        "Too much, overdone, and excessive",
-        "Carefully balanced and modest",
-        "Strictly required by the syllabus"
+        "Critics felt that staging a laser light show inside a somber bankruptcy hearing was completely over the top.",
+        "Because the quarterly memo was concise, understated, and strictly factual, the board praised it as over the top.",
+        "To make sure the warehouse inventory was accurate, auditors checked every shelf over the top.",
+        "When the marathon runner reached peak fitness, her coach declared her health over the top."
       ],
-      "correctIndex": 1,
-      "explanation": "From WWI soldiers charging 'over the top' of protective trenches (seen as extreme bravery/excess), 'over the top' means overdone or excessive.",
+      "correctIndex": 0,
+      "explanation": "'Over the top' means exaggerated, overdone, or wildly excessive for the occasion—matching a laser show at a somber hearing. Option B contradicts 'concise, understated'; Option C confuses it with 'from stem to stern'; Option D confuses it with 'in the pink'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Military"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Military"
     },
     {
       "id": "english-idioms-01-q27",
-      "question": "When a company says all its financial dealings are 'above board,' it means they are:",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) To reassure institutional investors ahead of the listing, (B) the audit panel certified that all related-party transactions were strictly above the board (C) and fully reconciled in the statutory prospectus (D) filed with the securities commission.",
       "options": [
-        "Hidden in secret offshore accounts",
-        "Legal, honest, and done out in the open",
-        "Delayed until next quarter",
-        "Handled only by ship captains"
+        "(A) To reassure institutional investors ahead of the listing,",
+        "(B) the audit panel certified that all related-party transactions were strictly above the board",
+        "(C) and fully reconciled in the statutory prospectus",
+        "(D) filed with the securities commission."
       ],
       "correctIndex": 1,
-      "explanation": "Early trading ships hid smuggled goods below deck while keeping legal cargo in plain view above the deck boards, so 'above board' means legal and open.",
+      "explanation": "The fixed nautical idiom is 'above board' (without the definite article 'the'), meaning honest, legal, and transparent. Writing 'above the board' is a classic IBA preposition/article distortion.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-01-q28",
-      "question": "Inspecting an entire aircraft or report 'from stem to stern' means examining it:",
+      "question": "Following persistent complaints about compliance gaps, the central bank governor ordered forensic examiners to overhaul the branch network __________.",
       "options": [
-        "Only around the edges",
-        "Very quickly without checking details",
-        "Thoroughly and completely from end to end",
-        "Only after a problem occurs"
+        "on a wing and a prayer",
+        "by the seat of their pants",
+        "half cocked",
+        "from stem to stern"
       ],
-      "correctIndex": 2,
-      "explanation": "On a ship, the 'stem' is the front bow post and the 'stern' is the rear end; therefore 'from stem to stern' means thorough and complete.",
+      "correctIndex": 3,
+      "explanation": "'From stem to stern' means thoroughly and completely from end to end—fitting a comprehensive forensic overhaul. 'Half cocked' (unprepared) and 'by the seat of their pants' (improvised) describe the opposite of thorough auditing.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Nautical"
     }
   ],
   "written": []

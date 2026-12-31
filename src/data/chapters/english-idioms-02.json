@@ -4,7 +4,12 @@
   "partId": "english-idioms",
   "title": "Set 02: Nautical, Religion, Sports and Games & Obsolete References (pp. 11–20)",
   "subtitle": "Visual Idioms & Phrases — 26 idioms with simple plain-word explanations, Bangla meanings, origin stories & daily checkpoints",
-  "examTakers": ["IBA", "BIBM", "BPSC", "BUET"],
+  "examTakers": [
+    "IBA",
+    "BIBM",
+    "BPSC",
+    "BUET"
+  ],
   "createdAt": "2026-12-31",
   "sourceNote": "Idioms and Phrases for Competitive Exam (pp. 11–20)",
   "heroImageUrl": "visuals/idioms-aviation-sports.jpg",
@@ -368,393 +373,393 @@
   "mcqs": [
     {
       "id": "english-idioms-02-q1",
-      "question": "What does the nautical idiom 'under the weather' mean?",
+      "question": "Although the chief economist appeared slightly __________ during the morning briefing, she refused to postpone the monetary policy announcement.",
       "options": [
-        "Feeling unwell or slightly ill",
-        "Enjoying a cool breeze on a ship deck",
-        "Getting caught in a sudden thunderstorm",
-        "Ignoring bad advice from a captain"
+        "dressed to the nines",
+        "under the weather",
+        "cooking with gas",
+        "armed to the teeth"
       ],
-      "correctIndex": 0,
-      "explanation": "'Under the weather' means to be ill (অসুস্থ হওয়া). Seasick passengers went below deck—literally under the rough weather—where the ship swayed less.",
+      "correctIndex": 1,
+      "explanation": "'Under the weather' means feeling slightly unwell or ill—explaining the contrast ('Although ... she refused to postpone'). 'Cooking with gas' means making rapid progress, and 'dressed to the nines' means extravagantly dressed.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-02-q2",
-      "question": "If a student 'passed with flying colors', how did they perform?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Despite rigorous stress testing by external actuaries, (B) the newly capitalized insurer satisfied every liquidity threshold (C) and cleared the central bank's inspection (D) with flying flags.",
       "options": [
-        "They barely scraped through on the final day",
-        "They succeeded far better than expected",
-        "They used colorful diagrams in their notebook",
-        "They withdrew before the final result"
+        "(A) Despite rigorous stress testing by external actuaries,",
+        "(B) the newly capitalized insurer satisfied every liquidity threshold",
+        "(C) and cleared the central bank's inspection",
+        "(D) with flying flags."
       ],
-      "correctIndex": 1,
-      "explanation": "'Passed with flying colors' means to exceed expectations (প্রত্যাশার চেয়েও ভালো করা). Sailing ships raised their bright flags ('colors') proudly when passing other vessels.",
+      "correctIndex": 3,
+      "explanation": "The fixed nautical idiom is 'passed/cleared with flying colors' (where 'colors' historically meant a ship's flags), not 'with flying flags'. Replacing 'colors' with 'flags' breaks the idiom.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-02-q3",
-      "question": "In 'The family takes round robin turns doing chores', what does 'round robin' mean?",
+      "question": "To prevent any single director from dominating the credit review, the committee adopted a __________ rotation so that members could not __________ by holding back dissenting votes indefinitely.",
       "options": [
-        "Refusing to share household work",
-        "Finishing all tasks simultaneously at once",
-        "Repeatedly taking turns in the same order",
-        "Appointing one permanent leader forever"
+        "round robin / gain the upper hand",
+        "hat trick / take a dive",
+        "square meal / drop a dime",
+        "white elephant / jump on the bandwagon"
       ],
-      "correctIndex": 2,
-      "explanation": "'Round robin' means taking successive turns in a repeating order (পালাক্রমে অংশ নেওয়া), from sailors signing mutiny petitions in a circle so no leader stood out.",
+      "correctIndex": 0,
+      "explanation": "'Round robin' denotes taking turns in a fixed repeating circle so everyone participates equally, logically preventing any single member from using procedural delays to 'gain the upper hand' (seize disproportionate control). None of the other pairs makes institutional sense.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-02-q4",
-      "question": "When someone finally 'shows their true colors', what do they do?",
+      "question": "Which sentence uses the idiom 'show your true colors' CORRECTLY?",
       "options": [
-        "Paint their house in bright shades",
-        "Hide their real motives behind politeness",
-        "Hoist a foreign flag to confuse rivals",
-        "Reveal their real intentions, personality, or behavior"
+        "Before entering the diplomatic gala, every ambassador had to show his true colors to the fashion photographers.",
+        "The textile exporter promised to show its true colors by submitting dyed fabric swatches before Friday.",
+        "For months he posed as a champion of transparency, but when the whistleblower report leaked, he showed his true colors by ordering a cover-up.",
+        "Because the traffic signal malfunctioned at dawn, drivers waited for it to show its true colors."
       ],
-      "correctIndex": 3,
-      "explanation": "'Show your true colors' means revealing your genuine character or intentions (প্রকৃত রূপ প্রকাশ করা), like warships hoisting their true national flag before battle.",
+      "correctIndex": 2,
+      "explanation": "'Show your true colors' means revealing one's genuine character or hidden motives after keeping up a facade—perfectly illustrated by a supposed reformer ordering a cover-up. Options A, B, and D trap the reader with literal color/outfit/light interpretations.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-02-q5",
-      "question": "Which phrase describes a filling, balanced, and nutritious meal?",
+      "question": "Public-health nutritionists warned that subsidizing sugary snacks without protein staples leaves rural schoolchildren far short of a daily __________.",
       "options": [
-        "Square meal",
-        "Round robin",
-        "Upper hand",
-        "White elephant"
+        "square meal",
+        "hat trick",
+        "round robin",
+        "white elephant"
       ],
       "correctIndex": 0,
-      "explanation": "A 'square meal' is a nutritious, substantial meal (পুষ্টিকর খাবার), named after the square wooden trays used to serve hot meat dinners on 1700s British warships.",
+      "explanation": "A 'square meal' is a full, nutritious, well-balanced meal rather than empty snacks. 'White elephant' refers to a costly useless asset, and 'round robin' denotes turn-taking.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Nautical"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Nautical"
     },
     {
       "id": "english-idioms-02-q6",
-      "question": "Why do people say 'knock on wood' right after mentioning good news?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Our treasury desk has avoided foreign-exchange losses (B) for eleven consecutive quarters, (C) tap on wood, thanks to disciplined hedging (D) and strict counterparty limits.",
       "options": [
-        "To announce that they are leaving the room",
-        "To hope good luck continues and ward off misfortune",
-        "To test whether a wooden table is hollow",
-        "To signal the start of a formal meeting"
+        "(A) Our treasury desk has avoided foreign-exchange losses",
+        "(B) for eleven consecutive quarters,",
+        "(C) tap on wood, thanks to disciplined hedging",
+        "(D) and strict counterparty limits."
       ],
-      "correctIndex": 1,
-      "explanation": "'Knock on wood' means 'if good luck is willing' (ভাগ্য সুপ্রসন্ন হলে), linked to the medieval habit of touching wooden relics for blessing and protection.",
+      "correctIndex": 2,
+      "explanation": "The established English idiom is 'knock on wood' (or British 'touch wood'), never 'tap on wood'. Substituting 'tap' breaks the fixed expression.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Religion"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Religion"
     },
     {
       "id": "english-idioms-02-q7",
-      "question": "What does 'staying on the straight and narrow' mean?",
+      "question": "Having served a three-year suspension for insider trading, the broker vowed to stay on the __________ rather than __________ into speculative arbitrage.",
       "options": [
-        "Traveling only along paved highways",
-        "Arguing stubbornly over tiny details",
-        "Living honestly and staying out of trouble",
-        "Following a strict low-calorie diet"
+        "upper hand / taking a dive",
+        "straight and narrow / drifting back",
+        "bandwagon / holding his feet to the fire",
+        "wire / cooking with gas"
       ],
-      "correctIndex": 2,
-      "explanation": "'Straight and narrow' means staying out of trouble on an honest path (সৎ ও ঝামেলামুক্ত পথে থাকা), drawn from Matthew 7:14 and 'The Pilgrim's Progress'.",
+      "correctIndex": 1,
+      "explanation": "Staying on the 'straight and narrow' means adhering strictly to an honest, law-abiding path—fitting a broker returning from suspension who refuses to drift back into questionable practices. Option A mixes control with intentional defeat.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Religion"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Religion"
     },
     {
       "id": "english-idioms-02-q8",
-      "question": "An unused stadium that costs millions in upkeep is best called a:",
+      "question": "Built at a cost of $1.2 billion yet operating at under four percent capacity, the regional convention complex has become an unmistakable fiscal __________.",
       "options": [
-        "Hat trick",
-        "Square meal",
-        "Bandwagon",
-        "White elephant"
+        "hat trick",
+        "upper hand",
+        "square meal",
+        "white elephant"
       ],
       "correctIndex": 3,
-      "explanation": "A 'white elephant' is something costly to obtain or maintain that gives little practical value (ব্যয়বহুল অথচ অকার্যকর বস্তু), from sacred Burmese elephants that could not be worked.",
+      "explanation": "A 'white elephant' is an extravagant possession whose upkeep drains resources while yielding negligible practical return. 'Hat trick' signifies three consecutive successes, which contradicts 4% capacity.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Religion"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Religion"
     },
     {
       "id": "english-idioms-02-q9",
-      "question": "If a contract negotiation goes 'down to the wire', it is:",
+      "question": "With the rival consortium matching every bid increment until two minutes before market close, the sovereign bond auction went right __________.",
       "options": [
-        "Undecided until the very last minute",
-        "Canceled early due to poor planning",
-        "Signed weeks ahead of the deadline",
-        "Sent over a telegraph wire for speed"
+        "to the nines",
+        "on the straight and narrow",
+        "down to the wire",
+        "clear as a bell"
       ],
-      "correctIndex": 0,
-      "explanation": "'Down to the wire' means undecided until the end (শেষ মুহূর্ত পর্যন্ত অনিশ্চিত), referring to the string or tape stretched across a race finish line.",
+      "correctIndex": 2,
+      "explanation": "'Down to the wire' means remaining undecided until the very final moment, fitting an auction contested until two minutes before close. 'To the nines' refers to extravagant dress, and 'clear as a bell' means unmistakable.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Sports and games"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Sports and games"
     },
     {
       "id": "english-idioms-02-q10",
-      "question": "Originally from cricket, what does 'hat trick' mean in general English?",
+      "question": "Which sentence uses the idiom 'hat trick' CORRECTLY?",
       "options": [
-        "Pulling a rabbit out of a magician's hat",
-        "Accomplishing three successes or wins in a row",
-        "Wearing formal headwear to a stadium",
-        "Losing three matches by a narrow margin"
+        "By winning Best Emerging Bank in 2024, 2025, and 2026, the institution completed a rare three-year hat trick.",
+        "After failing the preliminary audit twice and passing on the third attempt, the branch celebrated a hat trick.",
+        "To look formal at the convocation, the keynote speaker performed a subtle hat trick before taking the podium.",
+        "Because three separate borrowers defaulted in unrelated sectors, the regulator praised the bank's hat trick."
       ],
-      "correctIndex": 1,
-      "explanation": "A 'hat trick' means three consecutive wins or achievements (পরপর তিনটি সাফল্য), from a cricket bowler dismissing three batsmen with three straight balls.",
+      "correctIndex": 0,
+      "explanation": "'Hat trick' means achieving three consecutive wins or notable successes—matching three straight annual awards. Option B involves two failures; Option C misreads 'hat' literally; Option D misapplies a positive triumph idiom to loan defaults.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Sports and games"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Sports and games"
     },
     {
       "id": "english-idioms-02-q11",
-      "question": "What does it mean when a competitor decides to 'take a dive'?",
+      "question": "Suspecting that the favored bidder intentionally __________ by submitting a flawed technical proposal so an affiliated firm would win, procurement watchdogs vowed to __________.",
       "options": [
-        "They jump into a swimming pool to celebrate",
-        "They train twice as hard before the final",
-        "They intentionally fail or lose a game on purpose",
-        "They protest an unfair referee decision"
+        "jumped on the bandwagon / keep their shirts on",
+        "kept its pants on / drop a dime",
+        "held a candle / pass with flying colors",
+        "took a dive / hold its executives' feet to the fire"
       ],
-      "correctIndex": 2,
-      "explanation": "'Take a dive' means to throw a match intentionally (ইচ্ছা করে হেরে যাওয়া), from bribed boxers falling dramatically onto the mat to fake a knockout.",
+      "correctIndex": 3,
+      "explanation": "'Take a dive' means losing or failing deliberately to rig an outcome (fitting bid-rigging via an intentionally flawed proposal), and 'hold [someone's] feet to the fire' means strictly enforcing accountability. None of the other pairs captures intentional failure plus strict investigation.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Sports and games"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Sports and games"
     },
     {
       "id": "english-idioms-02-q12",
-      "question": "Which idiom means 'control or advantage in a situation'?",
+      "question": "Once the antitrust regulator uncovered internal emails proving price collusion, the plaintiffs immediately gained the __________ in settlement talks.",
       "options": [
-        "Round robin",
-        "Close but no cigar",
-        "Drop a dime",
-        "Upper hand"
+        "round robin",
+        "upper hand",
+        "white elephant",
+        "hat trick"
       ],
-      "correctIndex": 3,
-      "explanation": "'Upper hand' means having control or the advantage (পরিস্থিতি নিয়ন্ত্রণ করা), from sandlot baseball players alternating hands up a bat to decide who bats first.",
+      "correctIndex": 1,
+      "explanation": "Having the 'upper hand' means holding the decisive advantage or control in a negotiation or contest—directly resulting from damning discovery emails. 'Round robin' means circular turn-taking, and 'white elephant' means a burdensome asset.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Sports and games"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Sports and games"
     },
     {
       "id": "english-idioms-02-q13",
-      "question": "What does 'armed to the teeth' mean?",
+      "question": "Anticipating fierce cross-examination from the parliamentary inquiry, the central bank legal team arrived __________ with certified ledgers and statutory precedents.",
       "options": [
-        "Heavily armed with many weapons",
-        "Suffering from severe dental pain",
-        "Speaking harshly without thinking",
-        "Unprepared for a sudden emergency"
+        "dressed to a tea",
+        "under the weather",
+        "armed to the teeth",
+        "close but no cigar"
       ],
-      "correctIndex": 0,
-      "explanation": "'Armed to the teeth' means heavily armed (অস্ত্রে সুসজ্জিত হওয়া), recalling 1600s pirates who carried multiple pistols and held a knife in their teeth.",
+      "correctIndex": 2,
+      "explanation": "'Armed to the teeth' means thoroughly equipped and ready for an intense confrontation—used figuratively here for legal preparation with ledgers and precedents. 'Dressed to a tea' refers strictly to neat attire.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q14",
-      "question": "If someone says 'I am just busting your chops', what are they doing?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Don't take offense at the managing partner's dry remark; he was only busting your chop (B) rather than genuinely questioning your competence, (C) as senior colleagues routinely trade playful banter (D) after exhausting quarterly audits.",
       "options": [
-        "Offering you a hearty meat dinner",
-        "Teasing or saying things to annoy you playfully",
-        "Praising your work in front of the boss",
-        "Helping you shave thick sideburns"
+        "(A) Don't take offense at the managing partner's dry remark; he was only busting your chop",
+        "(B) rather than genuinely questioning your competence,",
+        "(C) as senior colleagues routinely trade playful banter",
+        "(D) after exhausting quarterly audits."
       ],
-      "correctIndex": 1,
-      "explanation": "'Busting your chops' means teasing or harassing someone with remarks (খোঁচা দিয়ে বিরক্ত করা), derived from old 'mutton chop' sideburns and a figurative punch in the face.",
+      "correctIndex": 0,
+      "explanation": "The fixed idiom requires the plural noun: 'busting your chops' (derived from 'mutton chops' sideburns), never singular 'busting your chop'. Segments (B), (C), and (D) are grammatically sound.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q15",
-      "question": "In 'Our old laptop can't hold a candle to this new workstation', what does the idiom mean?",
+      "question": "While the legacy database engine was __________ upon launch, its rigid rulebook simply __________ the real-time anomaly detection of the new risk platform.",
       "options": [
-        "It cannot stay lit during a power cut",
-        "It overheats whenever used at night",
-        "It is far less capable or inferior in skill/quality",
-        "It costs exactly the same as the new model"
+        "clear as a bell / took a dive against",
+        "ahead of its time / cannot hold a candle to",
+        "cooking with gas / gained the upper hand over",
+        "dressed to the nines / jumped on the bandwagon of"
       ],
-      "correctIndex": 2,
-      "explanation": "'Can't hold a candle to' means being far less skilled or inferior (সমকক্ষ না হওয়া)—an unskilled helper wasn't even trusted to hold the candle for a master worker.",
+      "correctIndex": 1,
+      "explanation": "'Cannot hold a candle to' means being vastly inferior in capability compared with a superior benchmark—fitting a dated legacy tool beside a real-time platform. Option C ('gained the upper hand over') reverses the superiority relationship.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q16",
-      "question": "Which idiom means 'easily and completely understood'?",
+      "question": "Although the tariff annex ran forty pages long, the commissioner's three-sentence summary made the compliance obligation __________.",
       "options": [
-        "Under the weather",
-        "Take a dive",
-        "Dressed to the nines",
-        "Clear as a bell"
+        "armed to the teeth",
+        "down to the wire",
+        "dressed to the nines",
+        "clear as a bell"
       ],
       "correctIndex": 3,
-      "explanation": "'Clear as a bell' means unmistakably clear and easy to understand (সুস্পষ্ট), like the pure single note of a large church bell ringing across a town.",
+      "explanation": "'Clear as a bell' means unmistakably audible or completely easy to understand without ambiguity—matching a crisp three-sentence summary of a dense annex. 'Dressed to the nines' means extravagantly attired.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q17",
-      "question": "What does 'close but no cigar' express?",
+      "question": "Scoring 78.5 against a 79.0 cutoff was a case of __________, yet instead of despairing, the candidate chose to __________ and prepare for the next intake.",
       "options": [
-        "Nearly achieving success, yet falling slightly short",
-        "Winning first prize effortlessly",
-        "Refusing to smoke in public places",
-        "Missing a target by a huge distance"
+        "close but no cigar / keep her shirt on",
+        "cooking with gas / take a dive",
+        "clear as a bell / jump on the bandwagon",
+        "a hat trick / show her true colors"
       ],
       "correctIndex": 0,
-      "explanation": "'Close but no cigar' means almost succeeding without quite winning (সাফল্যের দ্বারপ্রান্তে পৌঁছেও ব্যর্থ হওয়া), from carnival games that awarded cigars only for exact hits.",
+      "explanation": "'Close but no cigar' captures narrowly missing a goal by a tiny margin (78.5 vs 79.0), while 'keep her shirt on' means staying calm and composed rather than losing temper or panicking.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q18",
-      "question": "When a team is finally 'cooking with gas', what is happening?",
+      "question": "After weeks of sluggish manual reconciliations, automating the clearing pipeline meant the back-office settlement team was finally __________.",
       "options": [
-        "They are taking a long lunch break",
-        "They are working fast and making rapid progress",
-        "They are wasting expensive fuel carelessly",
-        "They are arguing over old kitchen equipment"
+        "taking a dive",
+        "under the weather",
+        "cooking with gas",
+        "busting its chops"
       ],
-      "correctIndex": 1,
-      "explanation": "'Cooking with gas' means working quickly and efficiently (খুব দ্রুত কাজ করা), coming from 1800s stove ads praising gas as faster than wood.",
+      "correctIndex": 2,
+      "explanation": "'Cooking with gas' means operating rapidly, smoothly, and making swift progress—contrasting with weeks of sluggish manual work. 'Taking a dive' means losing intentionally.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q19",
-      "question": "How does someone look if they are 'dressed to a tea'?",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) For the diplomatic reception at the governor's residence, (B) the newly appointed attaché arrived dressed to the tea (C) in a tailored charcoal suit (D) and polished Oxford brogues.",
       "options": [
-        "Casually dressed in stained garden clothes",
-        "Wearing an oversized raincoat in summer",
-        "Very neatly dressed with careful attention to detail",
-        "Dressed in a hurry without combing their hair"
+        "(A) For the diplomatic reception at the governor's residence,",
+        "(B) the newly appointed attaché arrived dressed to the tea",
+        "(C) in a tailored charcoal suit",
+        "(D) and polished Oxford brogues."
       ],
-      "correctIndex": 2,
-      "explanation": "'Dressed to a tea' means well dressed with attention to every detail (কেতাদুরস্ত ও পরিপাটি), from Victorian formal attire worn when 'dressed for a tea'.",
+      "correctIndex": 1,
+      "explanation": "The fixed idiom is 'dressed to a tea' (using the indefinite article 'a', not 'the'), meaning impeccably and neatly attired with attention to detail. Segments (A), (C), and (D) are completely accurate.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q20",
-      "question": "What does 'dressed to the nines' mean?",
+      "question": "Which sentence uses the idiom 'dressed to the nines' CORRECTLY?",
       "options": [
-        "Arriving at a party at nine o'clock sharp",
-        "Wearing nine layers of winter sweaters",
-        "Dressing plainly to avoid drawing attention",
-        "Dressed flamboyantly in one's finest, showy clothes"
+        "Because the gala invitation specified casual beachwear, every guest arrived dressed to the nines in flip-flops.",
+        "To avoid standing out in the crowded subway, the undercover inspector went out dressed to the nines.",
+        "Our procurement division verified that the textile shipment was dressed to the nines before customs clearance.",
+        "For the sovereign awards banquet, the dignitaries arrived dressed to the nines in bespoke silk and tailored eveningwear."
       ],
       "correctIndex": 3,
-      "explanation": "'Dressed to the nines' means dressed flamboyantly and impeccably (জাঁকজমকপূর্ণভাবে সজ্জিত), linked to top-grade suits crafted from nine full yards of fine fabric.",
+      "explanation": "'Dressed to the nines' means dressed in one's most glamorous, show-stopping, formal attire—fitting a sovereign awards banquet. Option A contradicts flip-flops; Option B contradicts blending in; Option C misapplies an attire idiom to cargo inspection.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q21",
-      "question": "What does the old-school idiom 'drop a dime' mean?",
+      "question": "Suspecting illicit bid rigging inside the regional procurement office, an anonymous insider decided to __________ on the syndicate by phoning the anti-corruption hotline.",
       "options": [
-        "Make a phone call",
-        "Lose spare change on the street",
-        "Leave a generous tip at a café",
-        "Cancel a bank account immediately"
+        "drop a dime",
+        "knock on wood",
+        "keep his pants on",
+        "pass with flying colors"
       ],
       "correctIndex": 0,
-      "explanation": "'Drop a dime' means to make a phone call (ফোন কল করা), from the era when public pay phones cost 10 cents (one dime) per call.",
+      "explanation": "'Drop a dime' means making a phone call—specifically including phoning authorities to inform on someone's wrongdoing. 'Knock on wood' expresses hope for continued good luck.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q22",
-      "question": "If your manager says 'I will hold your feet to the fire on this deadline', what does she mean?",
+      "question": "Because earlier borrowers exploited vague forbearance clauses, the new loan covenant will __________ whenever debt-service ratios slip, leaving no room to __________.",
       "options": [
-        "She will warm up the office heater for you",
-        "She will strictly hold you accountable to keep your commitment",
-        "She will forgive any delay without asking questions",
-        "She will transfer your project to another department"
+        "take a dive / keep their shirts on",
+        "cook with gas / jump on the bandwagon",
+        "hold borrowers' feet to the fire / shirk repayment obligations",
+        "drop a dime / pass with flying colors"
       ],
-      "correctIndex": 1,
-      "explanation": "'Hold your feet to the fire' means holding someone strictly accountable for a promise (প্রতিশ্রুতি রক্ষায় দায়বদ্ধ করা), traced back to medieval Crusade interrogations.",
+      "correctIndex": 2,
+      "explanation": "'Hold [someone's] feet to the fire' means strictly enforcing accountability and compelling adherence to a commitment—logically preventing borrowers from shirking obligations. None of the other pairs fits strict covenant enforcement.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q23",
-      "question": "Someone who has 'several irons in the fire' is:",
+      "question": "Identify the segment containing an error in grammar, idiom, or usage:\n(A) Rather than staking her entire career on one uncertain fellowship, (B) the policy researcher kept several irons on the fire (C) across multilateral think tanks (D) and sovereign advisory panels.",
       "options": [
-        "Accidentally burning clothes while ironing",
-        "Stuck with only one risky backup option",
-        "Pursuing multiple opportunities or plans simultaneously",
-        "Refusing to start any new project until next year"
+        "(A) Rather than staking her entire career on one uncertain fellowship,",
+        "(B) the policy researcher kept several irons on the fire",
+        "(C) across multilateral think tanks",
+        "(D) and sovereign advisory panels."
       ],
-      "correctIndex": 2,
-      "explanation": "'Irons in the fire' means having several active opportunities at once (একই সাথে একাধিক সুযোগ হাতে রাখা), just as blacksmiths heated multiple iron pieces together.",
+      "correctIndex": 1,
+      "explanation": "The fixed blacksmithing idiom requires 'in', not 'on': 'irons in the fire' (heating iron rods inside the forge). Writing 'irons on the fire' is an unidiomatic preposition error.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q24",
-      "question": "What does it mean to 'jump on the bandwagon'?",
+      "question": "Although skeptical of generative analytics a year ago, nearly every mid-sized brokerage rushed to __________ once early adopters posted double-digit fee growth.",
       "options": [
-        "Start a lonely protest against public opinion",
-        "Learn to play brass instruments in a parade",
-        "Walk away from a winning sports team",
-        "Do whatever everyone else is doing because it is popular"
+        "stay on the straight and narrow",
+        "take a dive",
+        "show its true colors",
+        "jump on the bandwagon"
       ],
       "correctIndex": 3,
-      "explanation": "'Jump on the bandwagon' means copying the crowd and backing whatever is trendy (জনপ্রিয় স্রোতে গা ভাসানো), from crowds climbing onto a winning politician's parade band wagon.",
+      "explanation": "'Jump on the bandwagon' means belatedly adopting a trend or backing whatever has suddenly become popular and profitable. 'Stay on the straight and narrow' denotes ethical discipline, not trend-chasing.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q25",
-      "question": "When someone tells an impatient friend 'Keep your pants on!', what are they asking?",
+      "question": "When retail depositors panicked over unverified social-media rumors, the bank chairman urged them to __________ rather than __________ at a steep penalty.",
       "options": [
-        "Calm down and be patient",
-        "Run faster so you don't miss the bus",
-        "Change into formal trousers right away",
-        "Speak louder on the telephone"
+        "keep their pants on / liquidating fixed deposits prematurely",
+        "show their true colors / knocking on wood",
+        "go down to the wire / cooking with gas",
+        "pass with flying colors / dropping a dime"
       ],
       "correctIndex": 0,
-      "explanation": "'Keep your pants on' means calm down and wait patiently (ধৈর্য ধারণ করা)—a playful modern variation of the older phrase 'keep your shirt on'.",
+      "explanation": "'Keep your pants on' means calm down, slow down, and wait patiently—directly contrasting with panicking and liquidating deposits prematurely at a penalty. The other options pair unrelated idioms.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obsolete References"
     },
     {
       "id": "english-idioms-02-q26",
-      "question": "Why did 'keep your shirt on' originally come to mean 'calm down, don't lose your temper'?",
+      "question": "Which sentence uses the idiom 'keep your shirt on' CORRECTLY?",
       "options": [
-        "Because sailors wore bright shirts to signal peace",
-        "Because people about to start a fight took off expensive shirts so they wouldn't tear",
-        "Because tailors banned shirtless customers from shops",
-        "Because cold weather made shirtless men sneeze"
+        "Because the boardroom air conditioning was broken in July, the director told everyone to keep their shirt on for warmth.",
+        "To maintain a neat dress code during the video conference, HR reminded interns to keep your shirt on.",
+        "Seeing the trader erupt over a two-minute system lag, the desk head calmly told him to keep his shirt on until the server rebooted.",
+        "Having lost his temper completely, the agitated litigant proved he knew how to keep his shirt on."
       ],
-      "correctIndex": 1,
-      "explanation": "'Keep your shirt on' means calm down and be patient (মাথা ঠান্ডা রাখা). Handmade shirts used to be expensive, so men gearing up for a fight stripped them off first to protect them.",
+      "correctIndex": 2,
+      "explanation": "'Keep your shirt on' means control your temper and remain patient rather than flying into a rage—accurately used when calming an agitated trader during a brief lag. Options A and B interpret it literally as clothing; Option D contradicts 'Having lost his temper completely'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obsolete References"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obsolete References"
     }
   ],
   "written": []

@@ -362,378 +362,378 @@
   "mcqs": [
     {
       "id": "english-idioms-06-q1",
-      "question": "If a corrupt official walks away from court 'scot free,' it means he:",
+      "question": "Despite overwhelming documentary evidence of insider trading, a procedural lapse by prosecutors allowed the prime suspect to walk away ______, without paying a single taka in penalties.",
       "options": [
-        "Got away without paying any price or punishment",
-        "Was forced to move to Scotland immediately",
-        "Paid a double fine to the tax office",
-        "Was jailed for several years"
+        "on the hook",
+        "scot free",
+        "under a cloud",
+        "in the lurch"
       ],
-      "correctIndex": 0,
-      "explanation": "'Scot' was a Scottish tax or pub-bill slate; getting off 'scot free' means escaping completely without paying a price or facing punishment.",
+      "correctIndex": 1,
+      "explanation": "'Scot free' ('scot' = old tax or bill slate) means escaping completely without punishment or payment. 'On the hook' means held liable, 'under a cloud' means under suspicion, and 'in the lurch' means abandoned in trouble.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q2",
-      "question": "Why did the driver call the person ahead of him on the highway a 'slow poke'?",
+      "question": "Identify the segment containing an error in idiomatic usage: Frustrated by a (A) bottleneck at customs, the exporter complained that a (B) slow spoke at the clearance desk was (C) dragging his feet and causing perishable shipments to (D) miss the boat.",
       "options": [
-        "The driver was speeding recklessly",
-        "The person was moving very slowly",
-        "The driver kept honking loudly",
-        "The person stopped to ask for directions"
+        "(A) bottleneck at customs",
+        "(B) slow spoke at the clearance desk",
+        "(C) dragging his feet",
+        "(D) miss the boat"
       ],
       "correctIndex": 1,
-      "explanation": "From the old verb 'poke' (to move slowly or aimlessly), a 'slow poke' is a person who is slow.",
+      "explanation": "The idiom for a sluggish person is 'slow poke' (from the old verb 'poke', meaning to move lazily), not 'slow spoke' (a wheel part). Segments (A), (C), and (D) use standard idioms properly.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q3",
-      "question": "A mentor tells a top graduate, 'You have great skills—now the world is your oyster.' She means:",
+      "question": "Addressing the graduating cohort of central bank fellows, the governor noted that with quantitative credentials and global mobility, ______—every strategic career path lay open to them.",
       "options": [
-        "You must start working in the seafood industry",
-        "Life will be hard and tightly closed to you",
-        "You have the ability to achieve anything you want",
-        "You should travel only by sea from now on"
+        "the writing is on the wall",
+        "the devil is in the details",
+        "the world is your oyster",
+        "the grass is always greener"
       ],
       "correctIndex": 2,
-      "explanation": "Just as an oyster opens easily to give up a valuable pearl, 'the world is your oyster' means you can achieve anything you want.",
+      "explanation": "'The world is your oyster' means you have the power and opportunity to achieve anything you desire. 'The writing is on the wall' signals impending doom, and 'the grass is always greener' warns against envy.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q4",
-      "question": "When two rival politicians keep trading identical insults back and forth, they are playing a game of:",
+      "question": "Rather than ______ to de-escalate the border tariff dispute, both ministries locked themselves into a destructive cycle of ______, matching each levy with an identical surcharge.",
       "options": [
-        "Topsy turvy",
-        "Scot free",
-        "Can it",
-        "Tit for tat"
+        "burning their bridges ... quid pro quo",
+        "turning the tables ... tit for tat",
+        "throwing in the towel ... fair play",
+        "extending an olive branch ... tit for tat"
       ],
       "correctIndex": 3,
-      "explanation": "'Tit for tat' (from 'this for that') means to reciprocate in kind—returning the exact same treatment you received.",
+      "explanation": "'Extending an olive branch' (offering peace) contrasts with 'tit for tat' (retaliating in the exact same way). 'Burning their bridges' prevents reconciliation and contradicts 'to de-escalate.'",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q5",
-      "question": "After the sudden storm, all the furniture in the room ended up 'topsy turvy'—meaning:",
+      "question": "When sudden currency controls froze import letters of credit overnight, established supply chains were thrown ______, leaving inventory schedules upside down across every port warehouse.",
       "options": [
-        "Flipped upside down and completely disordered",
-        "Neatly arranged along the walls",
-        "Locked safely inside the basement",
-        "Freshly painted in bright colors"
+        "spick and span",
+        "topsy turvy",
+        "cut and dried",
+        "par for the course"
       ],
-      "correctIndex": 0,
-      "explanation": "'Turvy' is an old word meaning 'to invert'; therefore 'topsy turvy' means flipped over or upside down.",
+      "correctIndex": 1,
+      "explanation": "'Topsy turvy' ('turvy' = invert) means flipped upside down and thrown into complete disorder. 'Cut and dried' means settled in advance, and 'spick and span' means neat and spotless.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q6",
-      "question": "The whole stadium watched the final penalty kick 'with bated breath.' What does this mean?",
+      "question": "Identify the segment containing an error in idiomatic usage: Market participants watched the Monetary Policy Committee's live briefing (A) with baited breath, (B) bracing for a rate hike after inflation figures (C) hit the roof and (D) sent bond yields soaring.",
       "options": [
-        "Laughing loudly without caring about the score",
-        "Waiting anxiously with great anticipation",
-        "Walking out before the match ended",
-        "Breathing heavily after running around the track"
+        "(A) with baited breath",
+        "(B) bracing for a rate hike",
+        "(C) hit the roof",
+        "(D) sent bond yields soaring"
       ],
-      "correctIndex": 1,
-      "explanation": "'Bated' is short for 'abated' (slowed down); waiting 'with bated breath' means holding your breath anxiously in great anticipation.",
+      "correctIndex": 0,
+      "explanation": "The idiom is 'with bated breath' ('bated' = shortened from 'abated', meaning slowed/held back in anxious suspense), never 'baited' (fishing bait). The other three segments are accurate.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Obscure Definitions"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Obscure Definitions"
     },
     {
       "id": "english-idioms-06-q7",
-      "question": "When a teacher tells noisy students in the back row to 'can it,' she wants them to:",
+      "question": "Which sentence uses the idiom 'can it' CORRECTLY?",
       "options": [
-        "Pack their lunchboxes neatly",
-        "Repeat the lesson aloud together",
-        "Stop what they are doing or saying",
-        "Throw their notebooks in the bin"
+        "After listening to twenty minutes of noisy complaints in the breakroom, the shift supervisor snapped, 'Can it and get back to your stations.'",
+        "Because quarterly revenue fell short, the board voted unanimously to can it the entire overseas expansion strategy.",
+        "Before winter arrives, rural households carefully can it seasonal produce inside sterilized glass jars.",
+        "Though the debate grew heated, the diplomat politely asked the ambassador to can it his formal objections until Friday."
       ],
-      "correctIndex": 2,
-      "explanation": "Short for 'cancel it' (or sealing something away in a can), 'can it' means stop what you are doing or saying.",
+      "correctIndex": 0,
+      "explanation": "'Can it' (short for 'cancel it') is an informal imperative telling someone to stop talking or making noise right now. It cannot take a direct noun object ('can it the strategy') and does not mean jarring food.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q8",
-      "question": "Why is a smooth-talking swindler called a 'con artist'?",
+      "question": "Posing as a sovereign wealth advisor, the charismatic ______ cultivated deep personal trust among retirees before vanishing with forty crore taka in bogus bond subscriptions.",
       "options": [
-        "Because they paint portraits at concerts",
-        "Because they oppose every creative idea",
-        "Because they only work inside prisons",
-        "Because 'con' is short for 'confidence'—they win trust and then cheat victims"
+        "whistleblower",
+        "paper tiger",
+        "con artist",
+        "dark horse"
       ],
-      "correctIndex": 3,
-      "explanation": "A 'con artist' (confidence artist) gains the victim's trust and confidence first, then betrays it to cheat or swindle them.",
+      "correctIndex": 2,
+      "explanation": "A 'con artist' ('con' = confidence) gains a victim's trust specifically to swindle them. 'Whistleblower' exposes fraud, and 'paper tiger' describes something superficially threatening but weak.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q9",
-      "question": "If an outdated laptop 'just doesn't cut the mustard' for modern video editing, it:",
+      "question": "Although the legacy credit-scoring model performed adequately in stable markets, regulators concluded it simply could not ______ under stress-test scenarios involving rapid interest-rate shocks.",
       "options": [
-        "Fails to meet expectations or required standards",
-        "Runs far faster than every newer model",
-        "Costs less than a simple kitchen knife",
-        "Overheats only when used in kitchens"
+        "spill the beans",
+        "rock the boat",
+        "foot the bill",
+        "cut the mustard"
       ],
-      "correctIndex": 0,
-      "explanation": "Altered from the military phrase 'pass muster' (pass inspection), 'cut the mustard' means to meet expectations.",
+      "correctIndex": 3,
+      "explanation": "'Cut the mustard' (altered from military 'pass muster') means meeting required standards or performing adequately. 'Rock the boat' means causing disruption, and 'foot the bill' means paying the cost.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q10",
-      "question": "Your friend claims a UFO stole his alarm clock so he missed the exam. That sounds like a:",
+      "question": "Summoned to explain why three containers of electronics vanished from the bonded warehouse, the logistics clerk offered a ______ about phantom GPS glitches that no auditor could credit.",
       "options": [
-        "Ring of truth",
-        "Cock and bull story",
-        "Feather in his cap",
-        "Proof in the pudding"
+        "cock and bull story",
+        "watershed moment",
+        "open secret",
+        "acid test"
       ],
-      "correctIndex": 1,
-      "explanation": "A 'cock and bull story' (altered from 'concocted and bully/exaggerated story') is a fabricated, exaggerated tale meant to deceive.",
+      "correctIndex": 0,
+      "explanation": "A 'cock and bull story' (from 'concocted and bully/exaggerated story') is an absurd, fabricated excuse meant to deceive. 'Open secret' refers to a widely known fact rather than an unbelievable invention.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q11",
-      "question": "When someone gloats, 'Eat your heart out, I got the scholarship!', they want the listener to:",
+      "question": "Which sentence uses the idiom 'eat your heart out' CORRECTLY?",
       "options": [
-        "Enjoy a healthy homemade breakfast",
-        "Forget about applying to universities",
-        "Feel bitter envy or pain over something out of reach",
-        "Celebrate their friend's award cheerfully"
+        "To prove his remorse after the accounting scandal, the disgraced director promised to eat his heart out before the shareholders.",
+        "Doctors warned the stressed executive that skipping lunch and worrying constantly would make him eat his heart out with indigestion.",
+        "Eat your heart out, rivals—our fintech just cleared central bank licensing three months ahead of every competitor!",
+        "Volunteers stayed late all weekend to eat their heart out assembling relief kits for flood-affected districts."
       ],
       "correctIndex": 2,
-      "explanation": "'Eat your heart out' is intended to make someone feel bitterness or envious pain as they long for something they could not get.",
+      "explanation": "'Eat your heart out' is a teasing challenge inviting someone to feel bitter envy over a success they missed out on. It never means expressing remorse, suffering stomach trouble, or working tirelessly.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q12",
-      "question": "After boasting he would score 100%, Karim failed the mock test and had to:",
+      "question": "Having spent months ______ about his unerring market instincts, the hedge-fund strategist ended the quarter ______ after his leveraged currency bet collapsed.",
       "options": [
-        "Be in high cotton",
-        "Go scot free",
-        "Get his goat",
-        "Eat humble pie"
+        "eating humble pie ... feathering his nest",
+        "blowing his own trumpet ... eating humble pie",
+        "keeping his own counsel ... resting on his laurels",
+        "biting the bullet ... blowing his own trumpet"
       ],
-      "correctIndex": 3,
-      "explanation": "'Eating humble pie' (from medieval 'umble pie' made of cheap deer innards) means being proven wrong and humbled after boasting.",
+      "correctIndex": 1,
+      "explanation": "'Blowing his own trumpet' (boasting) pairs logically with the reversal into 'eating humble pie' (being proven wrong and humbled). 'Feathering his nest' implies self-enrichment, which contradicts a collapsed bet.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q13",
-      "question": "Rude drivers honk behind you trying to 'get your goat,' which means they are trying to:",
+      "question": "Opposition lawmakers repeatedly interrupted the minister with trivial procedural objections, clearly hoping to ______ and provoke an unguarded outburst on live television.",
       "options": [
-        "Trigger an angry, emotional reaction",
-        "Buy livestock from a nearby farm",
-        "Help you reach your office faster",
-        "Make you laugh peacefully"
+        "get his goat",
+        "hold his horses",
+        "steal his thunder",
+        "pull his leg"
       ],
       "correctIndex": 0,
-      "explanation": "Possibly from 'get your goad' (a rod used to poke cattle into action), 'get your goat' means to irritate someone into an angry response.",
+      "explanation": "'Get someone's goat' (from 'get your goad', a cattle-prodding stick) means irritating someone deliberately to trigger an angry reaction. 'Steal his thunder' means upstaging an achievement, and 'pull his leg' means playful teasing.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q14",
-      "question": "If a startup founder says, 'Once this deal closes, we'll be in high cotton,' she means they will be:",
+      "question": "During its bootstrapping phase the agri-tech venture survived ______, sharing one cramped office; five years after its IPO, however, its early employees are ______.",
       "options": [
-        "Searching for cheaper office clothes",
-        "Wealthy and financially prosperous",
-        "Exhausted from working in the sun",
-        "Forced to close their business"
+        "in the lap of luxury ... down on their luck",
+        "in high cotton ... out at elbows",
+        "at the end of its tether ... in the red",
+        "living hand to mouth ... in high cotton"
       ],
-      "correctIndex": 1,
-      "explanation": "Named after tall, healthy cotton plants producing a rich bumper harvest, 'in high cotton' means to be wealthy.",
+      "correctIndex": 3,
+      "explanation": "'Living hand to mouth' (barely scraping by) contrasts with 'in high cotton' (wealthy and prosperous). 'Out at elbows' and 'in the red' signify financial hardship rather than post-IPO success.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q15",
-      "question": "With a cup of hot tea and a quiet rainy evening, Tariq is 'happy as a clam.' He feels:",
+      "question": "While leveraged equity traders remained ______ ahead of the election verdict, long-term sovereign bondholders with locked-in yields stayed ______.",
       "options": [
-        "Nervous about an upcoming storm",
-        "Deeply bored with nothing to do",
-        "Very satisfied and content",
-        "Eager to argue with his neighbors"
+        "happy as a clam ... up in arms",
+        "cool under fire ... at daggers drawn",
+        "on pins and needles ... happy as a clam",
+        "in hot water ... on edge"
       ],
       "correctIndex": 2,
-      "explanation": "Shortened from 'happy as a clam at high tide' (when clam diggers cannot reach them), 'happy as a clam' means very satisfied.",
+      "explanation": "'On pins and needles' (anxiously tense) contrasts with 'happy as a clam' (completely relaxed, safe, and satisfied—short for 'happy as a clam at high tide').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q16",
-      "question": "When an examiner warns, 'Careful with question ten—it's a Doozy!', she means it is:",
+      "question": "Identify the segment containing an error in idiomatic usage: The newly released Basel compliance audit was (A) a real doozy, exposing (B) systemic blind spots so severe that several directors (C) felt completely doozy and called for an (D) emergency board overhaul.",
       "options": [
-        "Completely empty and easy to skip",
-        "Outdated and removed from the syllabus",
-        "Too blurry to read clearly",
-        "Extraordinary, unusually tough, or impressive"
+        "(A) a real doozy",
+        "(B) systemic blind spots",
+        "(C) felt completely doozy",
+        "(D) emergency board overhaul"
       ],
-      "correctIndex": 3,
-      "explanation": "'Doozy' comes from the impressive Duesenberg luxury car and means an extraordinary, standout, or unusually big example.",
+      "correctIndex": 2,
+      "explanation": "'Doozy' (from Duesenberg luxury cars) is a noun meaning an extraordinary or standout example, as correctly used in (A). Saying someone 'felt doozy' in (C) confuses it with 'woozy' or 'dizzy.'",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q17",
-      "question": "My ten-year-old refrigerator finally 'kicked the bucket' last night. What happened to it?",
+      "question": "After sixteen years of nonstop clearinghouse processing, the bank's aging backup generator finally ______ during Tuesday's grid outage, forcing an immediate switch to cloud failover.",
       "options": [
-        "It stopped working completely",
-        "It leaked cold water onto a mop bucket",
-        "It started freezing food twice as fast",
-        "It was upgraded with new shelves"
+        "turned the corner",
+        "kicked the bucket",
+        "passed the baton",
+        "weathered the storm"
       ],
-      "correctIndex": 0,
-      "explanation": "From animals kicking the 'buchet' (butcher's hanging bar), 'kick the bucket' means to die or stop working permanently.",
+      "correctIndex": 1,
+      "explanation": "'Kick the bucket' means to die or, for an old machine, break down permanently. 'Weathered the storm' (survived a crisis) and 'turned the corner' (began improving) convey the opposite result.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q18",
-      "question": "A director tells her team, 'Make no bones about it, deadlines will be strict this month.' She is:",
+      "question": "Identify the segment containing an error in idiomatic usage: Addressing the underwriting team, the managing director (A) laid his cards on the table and warned, 'Any analyst who (B) cuts corners on KYC verification will (C) face immediate dismissal—(D) make no bone about it.'",
       "options": [
-        "Serving soup during the staff meeting",
-        "Speaking frankly without leaving any doubt",
-        "Hinting softly without giving details",
-        "Postponing the project indefinitely"
+        "(A) laid his cards on the table",
+        "(B) cuts corners",
+        "(C) face immediate dismissal",
+        "(D) make no bone about it"
       ],
-      "correctIndex": 1,
-      "explanation": "Here 'bones' is short for 'boners' (mistakes); 'make no bones about it' means speak frankly with no misunderstanding.",
+      "correctIndex": 3,
+      "explanation": "The fixed idiom requires the plural 'bones'—'make no bones about it' (shortened from 'boners'/mistakes), meaning speak frankly without hesitation or doubt.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q19",
-      "question": "Fresh graduates who work hard during a booming job market are 'making hay'—meaning they are:",
+      "question": "Whereas cautious rivals kept ______ until borrowing costs rose again, agile exporters spent the low-interest window ______, expanding factory capacity at record speed.",
       "options": [
-        "Wasting valuable months doing farm chores",
-        "Waiting passively until winter arrives",
-        "Being highly productive while a limited chance exists",
-        "Complaining about low starting salaries"
+        "dragging their feet ... making hay",
+        "making hay ... spinning their wheels",
+        "burning the candle ... sitting on the fence",
+        "striking while the iron was hot ... dragging their feet"
       ],
-      "correctIndex": 2,
-      "explanation": "Short for 'making hay while the sun shines,' 'making hay' means being highly productive during a limited window of opportunity.",
+      "correctIndex": 0,
+      "explanation": "'Dragging their feet' (delaying hesitantly) contrasts cleanly with 'making hay' (short for 'making hay while the sun shines'—working productively while a brief opportunity window is open).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q20",
-      "question": "Unlike a carefully written speech, a remark made 'on the fly' is created:",
+      "question": "Our disaster-recovery drills are normally rehearsed ______ using strict checklists; however, when the submarine cable snapped mid-session, engineers had to improvise traffic rerouting ______.",
       "options": [
-        "Months in advance by a committee",
-        "Only after reading ten textbooks",
-        "Inside an airport waiting lounge",
-        "Instantly on the spot without planning ahead"
+        "on the fly ... by the book",
+        "off the cuff ... to the letter",
+        "out of hand ... across the board",
+        "by the book ... on the fly"
       ],
       "correctIndex": 3,
-      "explanation": "Shortened from 'flying by the seat of your pants,' 'on the fly' means responding or deciding without planning ahead.",
+      "explanation": "'By the book' (following formal checklists) contrasts with 'on the fly' (creating or adjusting solutions instantaneously without prior preparation).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q21",
-      "question": "What does it mean if someone has been 'on the wagon' for two years?",
+      "question": "Which sentence uses the idiom 'on the wagon' CORRECTLY?",
       "options": [
-        "They have been abstaining completely from alcohol",
-        "They have been traveling across rural villages",
-        "They have been working as a delivery driver",
-        "They have been drinking more at every party"
+        "Once AI startups surged in valuation, every traditional bank rushed to climb on the wagon by launching a chatbot.",
+        "Ever since the hospital warned him about liver strain, the retired diplomat has stayed strictly on the wagon, ordering only sparkling water at receptions.",
+        "After three sober months, he sadly fell on the wagon again at the year-end gala and drank heavily.",
+        "Because freight trains were delayed, regional distributors moved perishable goods on the wagon across rural highways."
       ],
-      "correctIndex": 0,
-      "explanation": "Altered from 'on the water wagon' (drinking water instead of liquor), 'on the wagon' means abstaining from alcoholic beverages.",
+      "correctIndex": 1,
+      "explanation": "'On the wagon' (short for 'on the water wagon') specifically means abstaining completely from alcohol. Distractors confuse it with 'jump on the bandwagon' (join a trend) and 'fall off the wagon' (relapse into drinking).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q22",
-      "question": "The witness's story sounded odd, yet it had a 'ring of truth'—meaning it seemed:",
+      "question": "Though the whistleblower's handwritten memo lacked polished formatting, its exact timestamps and internal voucher numbers gave the testimony an unmistakable ______ that prompted an urgent inquiry.",
       "options": [
-        "Completely fake and rehearsed",
-        "Genuine, accurate, and believable",
-        "Too loud for the courtroom",
-        "Impossible to verify in any way"
+        "grain of salt",
+        "leap of faith",
+        "ring of truth",
+        "change of heart"
       ],
-      "correctIndex": 1,
-      "explanation": "Like a true bell ringing at the exact right note ('ring true'), a 'ring of truth' means sounding correct and genuine.",
+      "correctIndex": 2,
+      "explanation": "A 'ring of truth' (from 'ring true', like a genuine bell) means sounding honest, accurate, and believable. 'Grain of salt' signals skepticism, and 'leap of faith' means trusting without proof.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q23",
-      "question": "Ever since receiving a heavy traffic fine, Rafiq has stayed 'straight as an arrow,' which means he:",
+      "question": "Identify the segment containing an error in idiomatic usage: Ever since a steep regulatory fine nearly cost him his brokerage license, Karim has stayed (A) straight like an arrow, ensuring every client disclosure is (B) above board and (C) free of any (D) conflict of interest.",
       "options": [
-        "Joined an archery club every weekend",
-        "Drives only on straight empty highways",
-        "Stays honest and out of trouble",
-        "Refuses to listen to police officers"
+        "(A) straight like an arrow",
+        "(B) above board",
+        "(C) free of any",
+        "(D) conflict of interest"
       ],
-      "correctIndex": 2,
-      "explanation": "Likely altered from the 'straight and narrow' path, 'straight as an arrow' means staying honest and out of trouble.",
+      "correctIndex": 0,
+      "explanation": "The fixed idiom is 'straight as an arrow' (or 'as straight as an arrow'), using 'as', never 'like.' All other marked segments are standard and error-free.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q24",
-      "question": "The committee praised the new app's design, but 'the proof is in the pudding'—meaning:",
+      "question": "Consultants praised the sleek user interface of the state bank's new mobile remittance portal, yet the governor cautioned that ______—real adoption would only be proven after six months of rural transactions.",
       "options": [
-        "Only expensive desserts win tech awards",
-        "Good marketing matters more than real quality",
-        "The design looks impressive even if it crashes",
-        "Only the final real-world result proves success or failure"
+        "the tip of the iceberg",
+        "the calm before the storm",
+        "the writing is on the wall",
+        "the proof is in the pudding"
       ],
       "correctIndex": 3,
-      "explanation": "Short for 'the proof of the pudding is in the eating,' it means the end result or finished product determines success or failure.",
+      "explanation": "'The proof is in the pudding' (short for 'the proof of the pudding is in the eating') means only actual real-world results prove success. 'Tip of the iceberg' denotes a small visible fraction of a larger hidden problem.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Altered Phrases"
     },
     {
       "id": "english-idioms-06-q25",
-      "question": "When your teammate says, 'There are many ways to skin a cat,' what is she reminding you?",
+      "question": "Which sentence uses the idiom 'to skin a cat' CORRECTLY?",
       "options": [
-        "There are multiple techniques to solve the same task",
-        "Only one strict method should ever be used",
-        "The project is impossible and should be dropped",
-        "Pets should never be allowed near the office"
+        "When the legacy API blocked bulk transfers, the systems architect noted there is more than one way to skin a cat and built a batch-export workaround.",
+        "Naive investors who signed unverified margin contracts quickly learned how brokers can skin a cat out of their life savings.",
+        "Because strict municipal guidelines left no room for deviation, the inspector insisted there was only one way to skin a cat.",
+        "Faced with rising grain spoilage, warehouse supervisors adopted humane traps rather than trying to skin a cat inside the silos."
       ],
       "correctIndex": 0,
-      "explanation": "Shortened from 'to skin a catfish' (whose tough skin required various methods to peel cleanly), it refers to techniques for doing something.",
+      "explanation": "'More than one way to skin a cat' (originally 'skin a catfish') means there are multiple clever methods to accomplish a task. The distractors confuse it with fleecing someone, negate its meaning of flexibility, or read it literally.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Altered Phrases"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Altered Phrases"
     }
   ],
   "written": []

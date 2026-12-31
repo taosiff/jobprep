@@ -1036,7 +1036,7 @@
   "mcqs": [
     {
       "id": "english-prep-04-c-q1",
-      "question": "With proper training, every trainee in this batch is capable _____ handling complex bank audits.",
+      "question": "Only auditors certified in Basel III liquidity stress-testing are deemed capable _____ evaluating sovereign bond portfolios under acute interest-rate shocks.",
       "options": [
         "of",
         "to",
@@ -1044,1180 +1044,1180 @@
         "in"
       ],
       "correctIndex": 0,
-      "explanation": "'Capable' always takes 'of' (never 'to') followed by a noun or -ing verb.",
+      "explanation": "'Capable' always takes 'of' followed by a noun or gerund ('capable of evaluating'), never 'to' or 'for'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q2",
-      "question": "During the busy exam month, remember to take proper care _____ your sleep and diet.",
+      "question": "An independent trustee who genuinely cares _____ fiduciary integrity will take scrupulous care _____ minority shareholders' voting rights during a hostile tender offer.",
       "options": [
-        "for",
-        "of",
-        "about",
-        "on"
+        "of ... for",
+        "for ... of",
+        "about ... with",
+        "with ... about"
       ],
       "correctIndex": 1,
-      "explanation": "The idiom 'take care of' means to look after or protect; 'care for' means to love/like, and 'care about' means to feel concern.",
+      "explanation": "'Care for' expresses value, affection, or high regard ('cares for fiduciary integrity'), while the idiom 'take care of' means to safeguard or look after ('take care of voting rights').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q3",
-      "question": "Crossing a flooded road without checking the depth shows he is careless _____ his safety.",
+      "question": "Identify the segment with a preposition error:\n(A) Although the maritime underwriter was extraordinarily careful about (B) hull-damage clauses, he proved shockingly careless toward (C) currency-hedging covenants in (D) the cross-border freight facility.",
       "options": [
-        "to",
-        "for",
-        "of",
-        "with"
+        "(A) Although the maritime underwriter was extraordinarily careful about",
+        "(B) hull-damage clauses, he proved shockingly careless toward",
+        "(C) currency-hedging covenants in",
+        "(D) the cross-border freight facility"
       ],
-      "correctIndex": 2,
-      "explanation": "Both 'careful' and 'careless' take 'of' or 'about' before the thing being guarded or neglected.",
+      "correctIndex": 1,
+      "explanation": "Both 'careful' and 'careless' pair with 'of' or 'about' ('careless of/about covenants'), never 'toward'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q4",
-      "question": "Every medical test is normal, so there is really no cause _____ anxiety.",
+      "question": "Once forensic accountants isolated the structural cause _____ the treasury liquidity shortfall, the central bank assured depositors there was no cause _____ systemic panic.",
       "options": [
-        "of",
-        "to",
-        "on",
-        "for"
+        "for ... of",
+        "to ... about",
+        "of ... for",
+        "of ... with"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'cause for' for a justification or ground for feeling something (anxiety, alarm), and 'cause of' for what triggered an event.",
+      "correctIndex": 2,
+      "explanation": "Use 'cause of' for the origin or reason of an event ('cause of the shortfall') and 'cause for' for grounds justifying an emotion or action ('cause for panic/anxiety').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q5",
-      "question": "A polite diplomat is always cautious _____ giving offense during tense negotiations.",
+      "question": "Mindful of volatile diplomatic protocols, the trade envoy remained exceedingly cautious _____ making any premature tariff concessions during the plenary.",
       "options": [
-        "of",
         "against",
         "for",
-        "to"
+        "at",
+        "of"
       ],
-      "correctIndex": 0,
-      "explanation": "The adjective 'cautious' takes 'of' (careful not to do something), whereas 'caution' takes 'against'.",
+      "correctIndex": 3,
+      "explanation": "'Cautious of' means careful to avoid a mistake or pitfall ('cautious of making concessions'). 'Against' pairs with the noun/verb 'caution', not the adjective 'cautious'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q6",
-      "question": "The village health worker cautioned all families _____ drinking untreated pond water.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "of",
-        "against",
-        "from",
-        "with"
+        "The cybersecurity directorate cautioned retail clearing banks against unverified SWIFT routing requests.",
+        "The cybersecurity directorate cautioned retail clearing banks of unverified SWIFT routing requests.",
+        "The cybersecurity directorate cautioned retail clearing banks from unverified SWIFT routing requests.",
+        "The cybersecurity directorate cautioned retail clearing banks for unverified SWIFT routing requests."
       ],
-      "correctIndex": 1,
-      "explanation": "Both the verb and noun 'caution' take 'against' when warning to guard against a danger.",
+      "correctIndex": 0,
+      "explanation": "Both the noun and verb 'caution' take 'against' when warning of a danger or threat ('cautioned banks against requests'). 'From' and 'of' are common traps.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q7",
-      "question": "Having checked every calculation twice, I am completely certain _____ our final answer.",
+      "question": "Having cross-examined three customs appraisers under oath, the prosecution appeared wholly certain _____ securing an indictment before the special tribunal.",
       "options": [
-        "with",
-        "for",
+        "about",
         "of",
-        "to"
+        "with",
+        "for"
       ],
-      "correctIndex": 2,
-      "explanation": "The adjective 'certain' takes 'of' (or 'about') when expressing complete sureness.",
+      "correctIndex": 1,
+      "explanation": "'Certain' takes 'of' when expressing complete conviction regarding an outcome or fact ('certain of securing an indictment').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q8",
-      "question": "Because the monsoon arrived late, there is no certainty _____ next week's flight schedule.",
+      "question": "Identify the segment with a preposition error:\n(A) Given conflicting satellite crop yields, (B) agricultural economists cautioned that there is no certainty on (C) domestic grain prices stabilizing prior to (D) the winter harvest.",
       "options": [
-        "to",
-        "with",
-        "in",
-        "about"
+        "(A) Given conflicting satellite crop yields",
+        "(B) agricultural economists cautioned that there is no certainty on",
+        "(C) domestic grain prices stabilizing prior to",
+        "(D) the winter harvest"
       ],
-      "correctIndex": 3,
-      "explanation": "The noun 'certainty' takes 'of' or 'about' before the event in doubt.",
+      "correctIndex": 1,
+      "explanation": "The noun 'certainty' pairs with 'of' or 'about' ('no certainty of/about domestic grain prices'), never 'on'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q9",
-      "question": "Every applicant must submit a character certificate _____ good conduct from the college principal.",
+      "question": "Before assuming custody of municipal pension funds, every applicant must submit a notarized certificate _____ integrity issued by the bar council.",
       "options": [
-        "of",
-        "to",
         "for",
-        "on"
+        "to",
+        "of",
+        "in"
       ],
-      "correctIndex": 0,
-      "explanation": "The noun 'certificate' takes 'of' ('certificate of character/conduct'), whereas the verb 'certify' takes 'to'.",
+      "correctIndex": 2,
+      "explanation": "A 'certificate of' names the quality, qualification, or status attested in the document ('certificate of character/integrity').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q10",
-      "question": "Having supervised him for ten years, I can gladly certify _____ his honesty.",
+      "question": "In a signed affidavit filed before the high court, the senior registrar formally certified _____ the authenticity of the disputed land-registry ledger.",
       "options": [
+        "with",
         "of",
-        "to",
         "for",
-        "with"
+        "to"
       ],
-      "correctIndex": 1,
-      "explanation": "The verb 'certify' takes 'to' when officially attesting to someone's character or honesty.",
+      "correctIndex": 3,
+      "explanation": "The verb 'certify' takes 'to' when officially attesting to someone's honesty or the truth of a fact ('certify to his honesty / the authenticity'). Note the contrast with the noun 'certificate of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q11",
-      "question": "The newly promoted officer immediately took charge _____ the entire regional branch.",
+      "question": "Pending adjudication of the embezzlement charge _____ the suspended branch controller, an interim compliance officer took charge _____ the regional vault.",
       "options": [
-        "against",
-        "with",
-        "of",
-        "on"
+        "against ... of",
+        "with ... over",
+        "on ... for",
+        "for ... of"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'charge' takes 'of' for taking responsibility, and 'against' for an accusation.",
+      "correctIndex": 0,
+      "explanation": "As a noun, 'charge' takes 'against' for an accusation ('charge against the controller') and 'of' for custodial responsibility ('took charge of the vault').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q12",
-      "question": "After reviewing the CCTV footage, the cashier was officially charged _____ embezzlement.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "on",
-        "for",
-        "to",
-        "with"
+        "Following a joint central-bank inspection, the clearing agent was formally charged of wire-transfer fraud.",
+        "Following a joint central-bank inspection, the clearing agent was formally charged with wire-transfer fraud.",
+        "Following a joint central-bank inspection, the clearing agent was formally charged for wire-transfer fraud.",
+        "Following a joint central-bank inspection, the clearing agent was formally charged against wire-transfer fraud."
       ],
-      "correctIndex": 3,
-      "explanation": "When the accused person is the object of the verb 'charge', use 'with' before the offense.",
+      "correctIndex": 1,
+      "explanation": "When a person is the grammatical object/subject of passive accusation, 'charge (a person) with (an offense)' is required ('charged with fraud'). 'Of' is confused with 'accused of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q13",
-      "question": "The serious crime of forgery was directly charged _____ the former clerk.",
+      "question": "When the whistleblower's encrypted recordings surfaced, gross procurement negligence was directly charged _____ the outgoing logistics commissioner.",
       "options": [
-        "on",
         "with",
-        "to",
-        "for"
+        "against",
+        "on",
+        "at"
       ],
-      "correctIndex": 0,
-      "explanation": "When the offense comes first ('the crime was charged ...'), use 'on' before the accused person.",
+      "correctIndex": 2,
+      "explanation": "When the fault or offense is placed first ('negligence was charged ...'), the preposition is 'on' ('charged on the commissioner'), contrasting with 'charged (a person) with (a fault)'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q14",
-      "question": "Please send the stationery supplies to room 402 and charge the total cost _____ my department.",
+      "question": "Identify the segment with a preposition error:\n(A) Per the diplomatic protocol memorandum, (B) chartered air-freight surcharges for emergency medical kits (C) must be charged on (D) the ministry's contingency ledger.",
       "options": [
-        "on",
-        "to",
-        "with",
-        "for"
+        "(A) Per the diplomatic protocol memorandum",
+        "(B) chartered air-freight surcharges for emergency medical kits",
+        "(C) must be charged on",
+        "(D) the ministry's contingency ledger"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'charge [a payment] to [a person or account]' when billing someone.",
+      "correctIndex": 2,
+      "explanation": "To debit or bill a payment or expense to an account, use 'charge (a payment) to' ('charged to the ministry's contingency ledger'), not 'on'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q15",
-      "question": "The naive farmer was cheated _____ his hard-earned savings by a fake broker.",
+      "question": "Investigators uncovered a shell-invoicing cartel through which smallholder cotton growers had systematically been cheated _____ their rightful export rebates.",
       "options": [
         "from",
         "with",
-        "out of",
-        "away from"
+        "by",
+        "of"
       ],
-      "correctIndex": 2,
-      "explanation": "'Cheat someone of' or 'out of' means to trick them into losing money or rightful dues.",
+      "correctIndex": 3,
+      "explanation": "'Cheat' takes 'of' (or 'out of') when someone is defrauded of money or rights ('cheated of their rebates'). 'From' and 'with' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q16",
-      "question": "After the shipping delay, the importer's formal claim _____ damage was approved by the insurer.",
+      "question": "While the deposed director asserted no legal claim _____ the escrowed dividend shares, his formal claim _____ reputational damages was admitted by the commercial bench.",
       "options": [
-        "to",
-        "upon",
-        "against",
-        "for"
+        "to ... for",
+        "of ... on",
+        "for ... to",
+        "on ... against"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'claim for' compensation/damage, 'claim to' ownership of money/property, and 'claim upon/against' a person.",
+      "correctIndex": 0,
+      "explanation": "Use 'claim to' for asserting ownership or right over money/property ('claim to the shares'), and 'claim for' when demanding compensation ('claim for damages').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q17",
-      "question": "If you want a peaceful college life, keep clear _____ dishonest and quarrelsome companions.",
+      "question": "To insulate its sovereign bond desk from insider-trading inquiries, the investment bank instructed analysts to keep strictly clear _____ speculative WhatsApp syndicates.",
       "options": [
-        "of",
         "from",
+        "of",
         "off",
-        "with"
+        "away"
       ],
-      "correctIndex": 0,
-      "explanation": "'Keep clear of' means to stay completely away from danger, blame, or bad company.",
+      "correctIndex": 1,
+      "explanation": "'Keep clear of' means to stay free from or avoid contact with risky people or trouble ('clear of syndicates'). 'From' is a frequent distractor.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q18",
-      "question": "Even when the storm raged outside, the frightened child clung tightly _____ his mother.",
+      "question": "Identify the segment with a preposition error:\n(A) Despite severe liquidity compression across regional lenders, (B) the steadfast executive board defended (C) its conservative capital-preservation mandate and (D) resolutely clung with prudent reserve ratios.",
       "options": [
-        "with",
-        "to",
-        "on",
-        "by"
+        "(A) Despite severe liquidity compression across regional lenders",
+        "(B) the steadfast executive board defended",
+        "(C) its conservative capital-preservation mandate and",
+        "(D) resolutely clung with prudent reserve ratios"
       ],
-      "correctIndex": 1,
-      "explanation": "'Cling' always takes 'to' when holding tightly onto a person, object, or belief.",
+      "correctIndex": 3,
+      "explanation": "'Cling' always takes 'to' ('clung to its mandate'), never 'with' or 'on'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q19",
-      "question": "Recognizing how fair the buyout terms were, the founder quickly closed _____ the offer.",
+      "question": "Recognizing that rival bidders might soon withdraw, the sovereign wealth fund promptly closed _____ the consortium's discounted infrastructure offer.",
       "options": [
         "on",
-        "to",
+        "at",
         "with",
-        "at"
+        "upon"
       ],
       "correctIndex": 2,
-      "explanation": "The verb phrase 'close with' means to accept an offer or reach an agreement.",
+      "explanation": "'Close with' is an idiomatic banking/legal expression meaning to accept an offer or strike a bargain ('closed with the offer'). 'Close on' has a different modern real-estate sense, whereas IBA tests 'close with (an offer)'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q20",
-      "question": "Exposed in front of the whole assembly, he left the hall clothed _____ shame.",
+      "question": "Clothed _____ palpable remorse over the failed merger, the disgraced CFO stepped before the parliamentary committee clothed _____ sober charcoal attire.",
       "options": [
-        "in",
-        "by",
-        "under",
-        "with"
+        "in ... with",
+        "by ... in",
+        "of ... by",
+        "with ... in"
       ],
       "correctIndex": 3,
-      "explanation": "Use 'clothed with' figuratively for qualities or feelings like shame or glory, and 'clothed in' literally for clothing or colors.",
+      "explanation": "Use 'clothed with' figuratively for emotions or authority ('clothed with shame/remorse'), and 'clothed in' literally for garments or color ('clothed in charcoal attire').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q21",
-      "question": "The torn train ticket found near the gate gave investigators their first clue _____ the mystery.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "of",
-        "for",
-        "about"
+        "Archived telex dispatches provided the decisive clue to the missing sovereign bearer bonds.",
+        "Archived telex dispatches provided the decisive clue for the missing sovereign bearer bonds.",
+        "Archived telex dispatches provided the decisive clue about the missing sovereign bearer bonds.",
+        "Archived telex dispatches provided the decisive clue of the missing sovereign bearer bonds."
       ],
       "correctIndex": 0,
-      "explanation": "'Clue' takes 'to' (not 'of') when pointing toward the solution of a mystery or puzzle.",
+      "explanation": "'Clue' takes 'to' when pointing toward the solution of a mystery or puzzle ('clue to the mystery / missing bonds'). 'Of' and 'for' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q22",
-      "question": "Every detail in the witness's statement coincides _____ the security log.",
+      "question": "Curiously, the whistleblower's encrypted timestamp metadata coincided _____ the exact hour at which the offshore wire transfer cleared Frankfurt.",
       "options": [
         "to",
         "with",
-        "on",
-        "by"
+        "by",
+        "on"
       ],
       "correctIndex": 1,
-      "explanation": "'Coincide' always takes 'with' to mean match, agree, or happen at the same time.",
+      "explanation": "'Coincide' always pairs with 'with' when two accounts, events, or dates align or occur together ('coincided with').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q23",
-      "question": "In the literature exam, students were asked to comment _____ a short poem by Jibanananda Das.",
+      "question": "The Monetary Policy Committee declined to comment _____ pending exchange-rate litigation until the appellate bench issued its stay order.",
       "options": [
-        "to",
-        "at",
+        "against",
+        "for",
         "upon",
-        "for"
+        "to"
       ],
       "correctIndex": 2,
-      "explanation": "'Comment' takes 'upon' (or 'on') when giving remarks or explanations about a text or event.",
+      "explanation": "'Comment upon' (or 'on') means to offer an observation or opinion regarding a topic ('comment upon litigation'). 'For' and 'to' do not collocate here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q24",
-      "question": "The annual convocation ceremony commenced _____ a brief recitation from the holy scriptures.",
+      "question": "Pursuant to the gazette notification, the central bank's treasury-bill auction will commence _____ the 15th of next month and commence _____ a non-competitive bidding window.",
       "options": [
-        "on",
-        "by",
-        "from",
-        "with"
+        "at ... by",
+        "from ... on",
+        "in ... with",
+        "on ... with"
       ],
       "correctIndex": 3,
-      "explanation": "Use 'commence with' for the opening activity or item, and 'commence on' for a calendar date.",
+      "explanation": "Use 'commence on' before a specific calendar date ('on the 15th') and 'commence with' for the opening action or component ('with a bidding window').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q25",
-      "question": "Before the viva board, try to commit these key constitutional articles _____ memory.",
+      "question": "Identify the segment with a preposition error:\n(A) Ahead of the oral viva examination, (B) every probationary officer candidate was instructed (C) to commit into memory the statutory reserve ratios (D) outlined in the Banking Companies Act.",
       "options": [
-        "to",
-        "in",
-        "into",
-        "on"
+        "(A) Ahead of the oral viva examination",
+        "(B) every probationary officer candidate was instructed",
+        "(C) to commit into memory the statutory reserve ratios",
+        "(D) outlined in the Banking Companies Act"
       ],
-      "correctIndex": 0,
-      "explanation": "'Commit to memory' is the fixed idiomatic expression meaning to memorize thoroughly.",
+      "correctIndex": 2,
+      "explanation": "The fixed idiom is 'commit to memory' ('commit the ratios to memory'), not 'commit into memory'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q26",
-      "question": "In geometry, side AB is common _____ both adjacent triangles.",
+      "question": "Liquidity mismatches resulting from short-term wholesale borrowing are an institutional vulnerability common _____ both frontier commercial banks and shadow lenders.",
       "options": [
-        "with",
         "to",
+        "among",
         "for",
-        "between"
+        "with"
       ],
-      "correctIndex": 1,
-      "explanation": "'Common' takes 'to' when something is shared equally by two or more items or groups.",
+      "correctIndex": 0,
+      "explanation": "'Common to' means shared by two or more entities ('common to both banks and shadow lenders'). 'Common with' is a frequent trap.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q27",
-      "question": "Please communicate this urgent schedule change _____ the regional manager immediately.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "for",
-        "to",
-        "on"
+        "The compliance secretariat must immediately communicate any suspicious-transaction alert with the financial intelligence unit.",
+        "The compliance secretariat must immediately communicate any suspicious-transaction alert to the financial intelligence unit.",
+        "The compliance secretariat must immediately communicate any suspicious-transaction alert for the financial intelligence unit.",
+        "The compliance secretariat must immediately communicate any suspicious-transaction alert toward the financial intelligence unit."
       ],
-      "correctIndex": 2,
-      "explanation": "Use 'communicate [information] to [a person]' when the message comes before the receiver.",
+      "correctIndex": 1,
+      "explanation": "Use 'communicate (something) to (someone)' when transmitting news or data to a recipient ('communicate an alert to the unit'). 'Communicate with' takes a person, not the thing communicated.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q28",
-      "question": "I will communicate _____ the project director on this sensitive budget issue tomorrow.",
+      "question": "Identify the segment with a preposition error:\n(A) Before signing the bilateral swap extension, (B) the governor promised to communicate to (C) his regional counterparts on (D) coordinated anti-inflation liquidity curbs.",
       "options": [
-        "to",
-        "for",
-        "by",
-        "with"
+        "(A) Before signing the bilateral swap extension",
+        "(B) the governor promised to communicate to",
+        "(C) his regional counterparts on",
+        "(D) coordinated anti-inflation liquidity curbs"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'communicate with [a person] on [a matter]' when speaking or writing directly to someone.",
+      "correctIndex": 1,
+      "explanation": "When followed directly by a person/interlocutor and a topic ('on'), the verb requires 'communicate with' ('communicate with his counterparts on curbs'), not 'communicate to'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q29",
-      "question": "In poetry, sudden human anger is often compared _____ a raging forest fire.",
+      "question": "Economists frequently compare Bangladesh's textile export trajectory _____ Vietnam's industrial ascent, yet hyperinflation has often been compared _____ a corrosive hidden tax.",
       "options": [
-        "to",
-        "with",
-        "by",
-        "as"
+        "to ... with",
+        "against ... like",
+        "with ... to",
+        "with ... as"
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'compare to' when likening two unlike things (anger to fire), and 'compare with' when examining two similar things.",
+      "correctIndex": 2,
+      "explanation": "Use 'compare with' to examine similarities/differences between two things of the same class (two countries' export paths), and 'compare to' to liken two dissimilar things metaphorically (hyperinflation to a tax).",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q30",
-      "question": "The courier company generously compensated the customer _____ the damaged parcel.",
+      "question": "Under the marine insurance settlement, the underwriters compensated the exporter _____ the storm-damaged cargo _____ equivalent sovereign treasury vouchers.",
       "options": [
-        "with",
-        "for",
-        "to",
-        "of"
+        "of ... by",
+        "against ... through",
+        "to ... by",
+        "for ... with"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'compensate [someone] for [a loss]', and 'with [a substitute]' for the replacement given.",
+      "correctIndex": 3,
+      "explanation": "One compensates someone 'for' a loss ('compensated the exporter for the cargo') and compensates a loss 'with' a substitute or payment ('with treasury vouchers').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q31",
-      "question": "After completing two internships, Farhan is fully competent _____ the junior analyst post.",
+      "question": "Unless an applicant demonstrates proven proficiency in quantitative credit modeling, the selection board will not deem her competent _____ the chief risk officer post.",
       "options": [
-        "to",
-        "in",
         "for",
+        "of",
+        "to",
         "with"
       ],
-      "correctIndex": 2,
-      "explanation": "'Competent' takes 'for' when describing fitness or qualification for a post or task.",
+      "correctIndex": 0,
+      "explanation": "'Competent' takes 'for' before a role, office, or task ('competent for the post'). Contrast this with 'capable of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q32",
-      "question": "Over four hundred graduates competed _____ each other for just five banking officer seats.",
+      "question": "Over four hundred honors graduates competed fiercely _____ one another _____ twelve coveted management-trainee slots at the multinational bank.",
       "options": [
-        "against",
-        "to",
-        "among",
-        "with"
+        "against ... to",
+        "with ... for",
+        "to ... about",
+        "by ... for"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'compete with' an opponent or rival, and 'compete for' the prize or post.",
+      "correctIndex": 1,
+      "explanation": "The standard appropriate-preposition pairing is 'compete with (a rival) for (a prize or position)' ('competed with one another for slots').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q33",
-      "question": "Several passengers complained _____ severe dizziness after the bus climbed the steep hill.",
+      "question": "Distressed bondholders formally complained _____ the securities ombudsman _____ irregular collateral valuations engineered by the trustee.",
       "options": [
-        "of",
-        "to",
-        "against",
-        "for"
+        "at ... for",
+        "with ... about",
+        "to ... of",
+        "against ... for"
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'complain of' a symptom or grievance, 'complain to' a listener, and 'complain against' an offender.",
+      "correctIndex": 2,
+      "explanation": "You 'complain to' an authority ('to the ombudsman') 'against' a wrongdoer or 'of' a grievance/wrongdoing ('of irregular valuations'). 'With ... about' fails strict IBA usage here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q34",
-      "question": "All registered candidates must strictly comply _____ the examination hall instructions.",
+      "question": "Identify the segment with a preposition error:\n(A) Should any licensed remittance house fail to comply to (B) quarterly anti-money-laundering reporting thresholds, (C) the central bank may revoke its operating permit (D) without further notice.",
       "options": [
-        "to",
-        "with",
-        "by",
-        "for"
+        "(A) Should any licensed remittance house fail to comply to",
+        "(B) quarterly anti-money-laundering reporting thresholds",
+        "(C) the central bank may revoke its operating permit",
+        "(D) without further notice"
       ],
-      "correctIndex": 1,
-      "explanation": "'Comply' always takes 'with' (never 'to') to mean obey or agree to follow.",
+      "correctIndex": 0,
+      "explanation": "'Comply' always takes 'with' ('comply with thresholds'), never 'to'. Students often confuse 'comply with' with 'conform to'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q35",
-      "question": "Pure water is chemically composed _____ hydrogen and oxygen in a two-to-one ratio.",
+      "question": "The sovereign stabilization tranche is composed _____ thirty percent Special Drawing Rights and seventy percent investment-grade municipal debt.",
       "options": [
         "with",
         "by",
-        "of",
-        "from"
+        "from",
+        "of"
       ],
-      "correctIndex": 2,
-      "explanation": "'Composed of' indicates the parts or elements that make up a whole.",
+      "correctIndex": 3,
+      "explanation": "'Composed of' means made up of specific constituent parts ('composed of thirty percent SDRs'). 'Composed with' and 'from' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q36",
-      "question": "He tried hard to conceal his disappointment _____ his elderly parents.",
+      "question": "By routing contingent liabilities through offshore special-purpose vehicles, the conglomerate deliberately concealed its true leverage _____ statutory auditors.",
       "options": [
+        "from",
         "of",
-        "to",
         "against",
-        "from"
+        "to"
       ],
-      "correctIndex": 3,
-      "explanation": "'Conceal' takes 'from' when keeping a fact or feeling hidden from someone.",
+      "correctIndex": 0,
+      "explanation": "'Conceal' always takes 'from' when keeping information or objects hidden from someone ('concealed its leverage from auditors').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q37",
-      "question": "No compassionate person can even conceive _____ such cold-blooded cruelty.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "of",
-        "to",
-        "for",
-        "at"
+        "Veteran central bankers could scarcely conceive for such reckless fiscal profligacy during an inflationary spiral.",
+        "Veteran central bankers could scarcely conceive of such reckless fiscal profligacy during an inflationary spiral.",
+        "Veteran central bankers could scarcely conceive about such reckless fiscal profligacy during an inflationary spiral.",
+        "Veteran central bankers could scarcely conceive into such reckless fiscal profligacy during an inflationary spiral."
       ],
-      "correctIndex": 0,
-      "explanation": "'Conceive of' means to imagine or form a mental idea of something.",
+      "correctIndex": 1,
+      "explanation": "'Conceive of' means to imagine or form a mental idea of something ('conceive of such profligacy'). 'For', 'about', and 'into' are wrong here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q38",
-      "question": "Police discovered that five insiders were directly concerned _____ the bank vault plot.",
+      "question": "Although three junior clerks were secretly concerned _____ the forged bill-of-lading conspiracy, the branch manager was deeply concerned _____ the sudden erosion of depositor confidence.",
       "options": [
-        "for",
-        "in",
-        "at",
-        "about"
+        "with ... on",
+        "about ... with",
+        "in ... at",
+        "for ... in"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'concerned in' for involvement in a plot/crime, 'concerned at/about' for worry over an event, and 'concerned for' someone's welfare.",
+      "correctIndex": 2,
+      "explanation": "'Concerned in' means implicated or involved in a plot ('concerned in the conspiracy'), whereas 'concerned at' means troubled or alarmed by an adverse event ('concerned at the erosion').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q39",
-      "question": "After reading the draft policy, all board members concurred _____ the chairperson's decision.",
+      "question": "After scrutinizing the revised macroeconomic forecast, the dissenting governor unexpectedly concurred _____ the majority committee _____ tightening overnight repo rates.",
       "options": [
-        "with",
-        "to",
-        "in",
-        "for"
+        "to ... on",
+        "with ... at",
+        "by ... for",
+        "with ... in"
       ],
-      "correctIndex": 2,
-      "explanation": "Use 'concur with' a person, 'concur in' a decision, and 'concur on' a point.",
+      "correctIndex": 3,
+      "explanation": "One 'concurs with' a person or group 'in' a decision or course of action (or 'on' a point). 'With ... in' is the exact standard form here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q40",
-      "question": "The ruthless criminal was condemned _____ life imprisonment for his crimes.",
+      "question": "Under medieval maritime statutes, captains convicted of mutiny were summarily condemned _____ lifelong penal servitude _____ treason against the crown.",
       "options": [
-        "for",
-        "with",
-        "by",
-        "to"
+        "to ... for",
+        "into ... of",
+        "for ... to",
+        "with ... by"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'condemn to' before the punishment, and 'condemn for' before the crime.",
+      "correctIndex": 0,
+      "explanation": "'Condemn to' specifies the punishment imposed ('condemned to penal servitude'), and 'for' specifies the crime or offense ('for treason').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q41",
-      "question": "All his office colleagues visited his home to condole _____ him on his father's passing.",
+      "question": "Identify the segment with a preposition error:\n(A) Upon learning of the devastating warehouse fire, (B) rival textile associations formally condoled with (C) the bereaved proprietor for (D) his irreparable industrial loss.",
       "options": [
-        "with",
-        "to",
-        "for",
-        "at"
+        "(A) Upon learning of the devastating warehouse fire",
+        "(B) rival textile associations formally condoled with",
+        "(C) the bereaved proprietor for",
+        "(D) his irreparable industrial loss"
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'condole with [someone] on [a loss]' to express sympathy.",
+      "correctIndex": 2,
+      "explanation": "You 'condole with' someone 'on' their loss ('condoled with the proprietor on his loss'), never 'for'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q42",
-      "question": "A quiet library environment is highly conducive _____ deep concentration.",
+      "question": "Predictable statutory tax incentives and transparent customs clearance are widely recognized as conducive _____ sustained foreign direct investment.",
       "options": [
         "for",
         "to",
-        "with",
-        "in"
+        "toward",
+        "with"
       ],
       "correctIndex": 1,
-      "explanation": "'Conducive' always takes 'to' (never 'for') when something helps bring about a good result.",
+      "explanation": "'Conducive' always takes 'to' when expressing that something helps bring about a favorable outcome ('conducive to investment/health').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q43",
-      "question": "The academy will confer a lifetime achievement award _____ the veteran journalist tonight.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "with",
-        "on",
-        "for"
+        "Before deciding whether to confer honorary citizenship to the economist, the senate conferred with legal counsel about constitutional precedents.",
+        "Before deciding whether to confer honorary citizenship upon the economist, the senate conferred to legal counsel about constitutional precedents.",
+        "Before deciding whether to confer honorary citizenship on the economist, the senate conferred with legal counsel about constitutional precedents.",
+        "Before deciding whether to confer honorary citizenship for the economist, the senate conferred with legal counsel about constitutional precedents."
       ],
       "correctIndex": 2,
-      "explanation": "Use 'confer [a prize/honor] on' someone to grant an award; use 'confer with' someone when consulting together.",
+      "explanation": "'Confer (an honor/degree) on (a person)' means to award, whereas 'confer with (someone) about (a matter)' means to consult together. Using 'to' or 'for' with 'confer' is wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q44",
-      "question": "Although shy at first, he openly confessed _____ his weakness in public speaking.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "of",
-        "for",
-        "with",
-        "to"
+        "Although the broker refused to confess for insider trading, his handwritten memorandum amounted to a confession for gross negligence.",
+        "Although the broker refused to confess to insider trading, his handwritten memorandum amounted to a confession for gross negligence.",
+        "Although the broker refused to confess of insider trading, his handwritten memorandum amounted to a confession of gross negligence.",
+        "Although the broker refused to confess to insider trading, his handwritten memorandum amounted to a confession of gross negligence."
       ],
       "correctIndex": 3,
-      "explanation": "The verb 'confess' takes 'to' ('confess to a weakness'), while the noun 'confession' takes 'of'.",
+      "explanation": "The verb 'confess' takes 'to' ('confess to insider trading'), whereas the noun 'confession' takes 'of' ('a confession of negligence').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q45",
-      "question": "You can safely confide _____ a loyal friend who has stood by you for years.",
+      "question": "Because the senior regulator knew he could confide _____ his deputy's unshakeable discretion, he promptly confided the confidential bank-resolution dossier _____ her.",
       "options": [
-        "in",
-        "to",
-        "with",
-        "on"
+        "in ... to",
+        "on ... to",
+        "to ... in",
+        "with ... for"
       ],
       "correctIndex": 0,
-      "explanation": "Use 'confide in [a person]' to mean trust them; use 'confide [a secret] to [a person]' when sharing a secret.",
+      "explanation": "Use 'confide in' when trusting a person ('confide in his deputy's discretion') and 'confide (something) to (someone)' when entrusting a secret or sensitive item ('confided the dossier to her').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q46",
-      "question": "Having practiced dozens of mock tests, Nadia felt confident _____ success.",
+      "question": "Bolstered by oversubscribed institutional demand in London, the sovereign debt arrangers remained quietly confident _____ pricing the Eurobond below six percent.",
       "options": [
-        "in",
+        "about",
         "of",
         "for",
-        "to"
+        "in"
       ],
       "correctIndex": 1,
-      "explanation": "'Confident' takes 'of' before success, victory, or an outcome.",
+      "explanation": "'Confident' takes 'of' before a noun or gerund expressing expected success ('confident of pricing/success').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q47",
-      "question": "Following the knee surgery, my grandfather was confined _____ bed for three weeks.",
+      "question": "While his co-conspirator remained confined _____ a maximum-security correctional facility, the elderly financier was confined _____ a hospital bed by acute cardiac arrhythmia.",
       "options": [
-        "in",
-        "on",
-        "to",
-        "at"
+        "to ... in",
+        "at ... on",
+        "in ... to",
+        "inside ... on"
       ],
       "correctIndex": 2,
-      "explanation": "Use 'confined to' bed or limits, and 'confined in' a room or jail.",
+      "explanation": "Use 'confined in' for enclosure within a prison or room ('confined in a facility/jail') and 'confined to' for restriction to a bed or narrow limit ('confined to bed').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q48",
-      "question": "Every member of the club is expected to conform _____ the published code of conduct.",
+      "question": "Identify the segment with a preposition error:\n(A) Although I largely conform with you on capital-adequacy ratios, (B) every subsidiary must strictly conform with (C) statutory audit rules and act in conformity with (D) central bank directives.",
       "options": [
-        "with",
-        "by",
-        "on",
-        "to"
+        "(A) Although I largely conform with you on capital-adequacy ratios",
+        "(B) every subsidiary must strictly conform with",
+        "(C) statutory audit rules and act in conformity with",
+        "(D) central bank directives"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'conform to' rules or laws, and 'conform with' a person 'on' views.",
+      "correctIndex": 1,
+      "explanation": "Use 'conform with (a person) on (a point)', 'in conformity with (a law)', and 'conform to (rules/regulations)'. In segment (B), following rules requires 'conform to statutory audit rules', not 'conform with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q49",
-      "question": "Beginners often confuse the word 'affect' _____ 'effect' in grammar tests.",
+      "question": "Novice equity analysts frequently confuse temporary cyclical revenue windfalls _____ sustainable structural improvements in operating leverage.",
       "options": [
-        "with",
         "to",
-        "from",
-        "by"
+        "for",
+        "into",
+        "with"
       ],
-      "correctIndex": 0,
-      "explanation": "'Confuse [one thing] with [another]' means to mistake one for the other.",
+      "correctIndex": 3,
+      "explanation": "In standard IBA appropriate-preposition usage, 'confuse (one thing) with (another)' means to mistake two distinct concepts ('confuse liberty with license / windfalls with improvements').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q50",
-      "question": "The fresh coastal breeze of Cox's Bazar proved very congenial _____ his recovery.",
+      "question": "Predictable regulatory jurisprudence and low sovereign borrowing spreads create an institutional climate highly congenial _____ long-horizon pension capital.",
       "options": [
-        "for",
         "to",
         "with",
-        "on"
+        "for",
+        "toward"
       ],
-      "correctIndex": 1,
-      "explanation": "'Congenial' takes 'to' (never 'for') to mean pleasant or favorable to someone's health or taste.",
+      "correctIndex": 0,
+      "explanation": "'Congenial' always takes 'to' when meaning pleasant, compatible, or well-suited to someone or something ('congenial to health / pension capital').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q51",
-      "question": "We warmly congratulate you _____ winning first place in the national debate.",
+      "question": "Identify the segment with a preposition error:\n(A) In a formal diplomatic cable dispatched from Geneva, (B) the senior trade representative warmly (C) congratulated the negotiating delegation for securing (D) duty-free access for domestic pharmaceuticals.",
       "options": [
-        "for",
-        "with",
-        "on",
-        "at"
+        "(A) In a formal diplomatic cable dispatched from Geneva",
+        "(B) the senior trade representative warmly",
+        "(C) congratulated the negotiating delegation for securing",
+        "(D) duty-free access for domestic pharmaceuticals"
       ],
       "correctIndex": 2,
-      "explanation": "'Congratulate' always takes 'on' (not 'for') before someone's achievement.",
+      "explanation": "'Congratulate' always takes 'on' ('congratulated the delegation on securing'), never 'for'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q52",
-      "question": "Investigators found no connection _____ the two separate software failures.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "to",
-        "among",
-        "between"
+        "Although the former auditor was once connected to that brokerage, investigators proved there was no connection between the two offshore trusts.",
+        "Although the former auditor was once connected with that brokerage, investigators proved there was no connection between the two offshore trusts.",
+        "Although the former auditor was once connected with that brokerage, investigators proved there was no connection among the two offshore trusts.",
+        "Although the former auditor was once connected by that brokerage, investigators proved there was no connection between the two offshore trusts."
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'connection between' when referring to two items, and 'connection with' when linking one item to another.",
+      "correctIndex": 1,
+      "explanation": "Use 'connected with' (and 'connection with') for association with an organization or person, and 'connection between' when linking two entities.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q53",
-      "question": "A mature learner is always conscious _____ his own weak areas and works to fix them.",
+      "question": "Even amid laudatory quarterly earnings coverage, the chief risk officer remained acutely conscious _____ latent maturity mismatches in the mortgage book.",
       "options": [
-        "of",
         "about",
         "to",
+        "of",
         "with"
       ],
-      "correctIndex": 0,
-      "explanation": "'Conscious' takes 'of' to mean aware of something.",
+      "correctIndex": 2,
+      "explanation": "'Conscious' always pairs with 'of' when expressing awareness of a fact, flaw, or condition ('conscious of mismatches').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q54",
-      "question": "In consideration _____ his long, spotless service, the committee waived the late penalty.",
+      "question": "Out of genuine consideration _____ the apprentice's unblemished prior record, the disciplinary panel waived expulsion in consideration _____ his voluntary restitution.",
       "options": [
-        "for",
-        "of",
-        "to",
-        "about"
+        "of ... for",
+        "to ... of",
+        "about ... with",
+        "for ... of"
       ],
-      "correctIndex": 1,
-      "explanation": "'In consideration of' means taking something into account; 'consideration for' means showing kindness toward someone.",
+      "correctIndex": 3,
+      "explanation": "'Consideration for' expresses thoughtful regard or sympathy ('consideration for his youth/record'), whereas 'in consideration of' means taking into account or in return for ('in consideration of restitution').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q55",
-      "question": "Sages remind us that lasting peace consists _____ contentment rather than endless wealth.",
+      "question": "While the appellate tribunal consists _____ five retired high-court justices, genuine judicial independence consists _____ unwavering fidelity to constitutional evidence.",
       "options": [
-        "of",
-        "with",
-        "in",
-        "by"
+        "of ... in",
+        "with ... in",
+        "in ... of",
+        "of ... on"
       ],
-      "correctIndex": 2,
-      "explanation": "Use 'consist in' when naming the core essence or meaning of something, and 'consist of' for parts or members.",
+      "correctIndex": 0,
+      "explanation": "'Consist of' lists component parts or members ('consists of five justices'), whereas 'consist in' defines the essence or core nature of something ('consists in fidelity').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q56",
-      "question": "Accepting expensive gifts from vendors is not consistent _____ our company's ethics policy.",
+      "question": "Rejecting the discretionary bailout plea, the governor insisted that every liquidity injection remain strictly consistent _____ counter-inflationary monetary targets.",
       "options": [
         "to",
+        "with",
         "of",
-        "for",
-        "with"
+        "by"
       ],
-      "correctIndex": 3,
-      "explanation": "'Consistent' takes 'with' to mean matching or in harmony with principles.",
+      "correctIndex": 1,
+      "explanation": "'Consistent' takes 'with' when denoting harmony or agreement with rules, facts, or principles ('consistent with monetary targets').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q57",
-      "question": "During the heated debate, the lazy representative was conspicuous _____ his absence.",
+      "question": "Normally conspicuous _____ his incisive cross-examination during parliamentary budget hearings, the opposition whip was oddly conspicuous _____ his absence during the banking-amendment vote.",
       "options": [
-        "by",
-        "for",
-        "with",
-        "in"
+        "by ... for",
+        "with ... in",
+        "for ... by",
+        "in ... with"
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'conspicuous by' in 'conspicuous by absence', and 'conspicuous for' a notable quality like courage or memory.",
+      "correctIndex": 2,
+      "explanation": "Use 'conspicuous for' when standing out due to a positive trait or skill ('conspicuous for his cross-examination') and 'conspicuous by' in the fixed idiom 'conspicuous by his absence'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q58",
-      "question": "Before signing the lease, please consult _____ a legal expert about that clause.",
+      "question": "Prior to triggering the sovereign debt standstill, the finance secretary consulted _____ multilateral bondholders regarding an orderly maturity extension.",
       "options": [
         "to",
-        "with",
-        "by",
-        "from"
+        "among",
+        "against",
+        "with"
       ],
-      "correctIndex": 1,
-      "explanation": "'Consult with' a person 'on/about' a matter means to seek advice and discuss together.",
+      "correctIndex": 3,
+      "explanation": "In formal IBA usage, 'consult with' someone (on/about a matter) means to deliberate together and seek advice ('consulted with bondholders').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q59",
-      "question": "Since moving abroad ten years ago, I have had no contact _____ my old schoolmate.",
+      "question": "Identify the segment with a preposition error:\n(A) Under strict Chinese-wall compliance protocols, (B) equity research analysts are barred prior to (C) an initial public offering from maintaining (D) any informal contact to investment-banking deal teams.",
       "options": [
-        "to",
-        "of",
-        "with",
-        "between"
+        "(A) Under strict Chinese-wall compliance protocols",
+        "(B) equity research analysts are barred prior to",
+        "(C) an initial public offering from maintaining",
+        "(D) any informal contact to investment-banking deal teams"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'contact' takes 'with' when speaking of communication or touch.",
+      "correctIndex": 3,
+      "explanation": "The noun 'contact' takes 'with' ('contact with investment-banking teams'), never 'to'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q60",
-      "question": "The Romantic poet John Keats was a contemporary _____ Percy Bysshe Shelley.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "to",
-        "by",
-        "of"
+        "Adam Smith was a contemporary of David Hume, and his economic treatises were contemporary with the Scottish Enlightenment.",
+        "Adam Smith was a contemporary with David Hume, and his economic treatises were contemporary of the Scottish Enlightenment.",
+        "Adam Smith was a contemporary to David Hume, and his economic treatises were contemporary for the Scottish Enlightenment.",
+        "Adam Smith was a contemporary of David Hume, and his economic treatises were contemporary to the Scottish Enlightenment."
       ],
-      "correctIndex": 3,
-      "explanation": "The noun 'a contemporary' takes 'of', whereas the adjective 'contemporary' takes 'with'.",
+      "correctIndex": 0,
+      "explanation": "As a noun, 'a contemporary' takes 'of' ('a contemporary of Hume'); as an adjective, 'contemporary' takes 'with' ('contemporary with the Enlightenment').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q61",
-      "question": "Wise people live peacefully because they are contented _____ what they earn honestly.",
+      "question": "Recognizing that speculative overexpansion had ruined rival conglomerates, the cautious founders remained contented _____ steady, single-digit organic margins.",
       "options": [
-        "with",
-        "in",
         "of",
-        "by"
+        "with",
+        "by",
+        "about"
       ],
-      "correctIndex": 0,
-      "explanation": "'Contented' takes 'with' to mean satisfied and happy with what one has.",
+      "correctIndex": 1,
+      "explanation": "'Contented' takes 'with' when satisfied with what one has ('contented with steady margins').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q62",
-      "question": "My uncle's brick house is directly contiguous _____ the central botanical garden.",
+      "question": "Because the newly gazetted special economic zone lies directly contiguous _____ the deep-water container terminal, inland drayage costs fell sharply.",
       "options": [
         "with",
+        "by",
         "to",
-        "beside",
-        "by"
+        "near"
       ],
-      "correctIndex": 1,
-      "explanation": "'Contiguous' takes 'to' to mean touching or sharing a border right next to.",
+      "correctIndex": 2,
+      "explanation": "'Contiguous' always pairs with 'to' when sharing an adjacent border or lying immediately next to something ('contiguous to the terminal'). 'With' is a common distractor.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q63",
-      "question": "His rude public behavior stands in sharp contrast _____ his polite online messages.",
+      "question": "Identify the segment with a preposition error:\n(A) While there is a stark contrast between the bank's glossy ESG pledge (B) and its coal-financing ledger, (C) its reckless lending stands in sharp contrast of (D) its stated fiduciary ethos.",
       "options": [
-        "between",
-        "against",
-        "with",
-        "of"
+        "(A) While there is a stark contrast between the bank's glossy ESG pledge",
+        "(B) and its coal-financing ledger",
+        "(C) its reckless lending stands in sharp contrast of",
+        "(D) its stated fiduciary ethos"
       ],
       "correctIndex": 2,
-      "explanation": "Say 'in contrast with' (or 'a contrast to') when highlighting a difference; 'contrast between' is used when two items follow.",
+      "explanation": "Use 'contrast between' two items, 'a contrast to', or 'in contrast with' ('in sharp contrast with its ethos'), never 'in contrast of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q64",
-      "question": "Sports analysts often contrast Maradona's dribbling flair _____ Pele's clinical finishing.",
+      "question": "In her keynote econometric address, the visiting professor contrasted Singapore's sovereign port governance _____ Buenos Aires's volatile tariff regime.",
       "options": [
         "to",
         "against",
-        "between",
+        "from",
         "with"
       ],
       "correctIndex": 3,
-      "explanation": "As a verb, 'contrast [A] with [B]' compares two things to highlight their differences.",
+      "explanation": "As a transitive verb, 'contrast (one thing) with (another)' places two items side by side to highlight differences ('contrasted Singapore's governance with Buenos Aires's').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q65",
-      "question": "Parking on the main highway is strictly contrary _____ traffic regulations.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "with",
-        "against",
-        "from"
+        "By extending unsecured insider credit, the branch director acted directly contrary to statutory central-bank circulars.",
+        "By extending unsecured insider credit, the branch director acted directly contrary against statutory central-bank circulars.",
+        "By extending unsecured insider credit, the branch director acted directly contrary from statutory central-bank circulars.",
+        "By extending unsecured insider credit, the branch director acted directly contrary with statutory central-bank circulars."
       ],
       "correctIndex": 0,
-      "explanation": "'Contrary' always takes 'to' (never 'against' or 'with') to mean opposite to rules or orders.",
+      "explanation": "'Contrary' always takes 'to' ('contrary to orders/circulars'). 'With', 'against', and 'from' are unidiomatic.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q66",
-      "question": "Every employee contributed generously _____ the flood relief fund.",
+      "question": "Under the new corporate social responsibility charter, scheduled commercial banks must contribute two percent of net profits _____ rural climate-resilience funds.",
       "options": [
         "for",
         "to",
-        "with",
-        "on"
+        "into",
+        "with"
       ],
       "correctIndex": 1,
-      "explanation": "'Contribute' takes 'to' when giving money, time, or effort toward a cause or fund.",
+      "explanation": "'Contribute' takes 'to' before the recipient fund, cause, or publication ('contribute to rural funds'). 'For' is a frequent trap.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q67",
-      "question": "When provoked, a hot-tempered person often loses control _____ himself.",
+      "question": "Identify the segment with a preposition error:\n(A) Because the parent holding company exercised inadequate control on (B) its leveraged regional subsidiaries, (C) speculative currency bets wiped out (D) half of its consolidated reserves.",
       "options": [
-        "to",
-        "with",
-        "over",
-        "on"
+        "(A) Because the parent holding company exercised inadequate control on",
+        "(B) its leveraged regional subsidiaries",
+        "(C) speculative currency bets wiped out",
+        "(D) half of its consolidated reserves"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'control' takes 'of' or 'over' when referring to mastery or restraint.",
+      "correctIndex": 0,
+      "explanation": "The noun 'control' takes 'of' or 'over' ('control over/of its subsidiaries'), never 'on'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q68",
-      "question": "Having worked at the central bank for twenty years, she is conversant _____ monetary policy.",
+      "question": "To chair the cross-border insolvency bench effectively, an arbitrator must be thoroughly conversant _____ both maritime lien law and sovereign immunity jurisprudence.",
       "options": [
         "in",
-        "to",
         "about",
+        "on",
         "with"
       ],
       "correctIndex": 3,
-      "explanation": "'Conversant' takes 'with' to mean well-acquainted or thoroughly familiar with a subject.",
+      "explanation": "'Conversant' always takes 'with' when meaning well-informed or thoroughly familiar with a field or case ('conversant with maritime law').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q69",
-      "question": "During lunch, the visiting professor conversed warmly _____ the students about research ethics.",
+      "question": "During the diplomatic reception, the treasury attaché briefly conversed _____ the visiting IMF mission chief about sovereign debt-restructuring benchmarks.",
       "options": [
         "with",
         "to",
-        "at",
-        "for"
+        "against",
+        "at"
       ],
       "correctIndex": 0,
-      "explanation": "'Converse with [someone] on/about [a subject]' means to hold a conversation.",
+      "explanation": "'Converse with (someone) on/about (a topic)' means to hold a conversation ('conversed with the mission chief'). 'To' is wrong here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q70",
-      "question": "When the bad news arrived, the family's festive joy was suddenly converted _____ sorrow.",
+      "question": "Having gradually been converted _____ prudent fiscal orthodoxy by years of hyperinflation, the ministry successfully converted short-term treasury bills _____ long-dated infrastructure bonds.",
       "options": [
-        "to",
-        "into",
-        "for",
-        "with"
+        "into ... to",
+        "to ... into",
+        "by ... into",
+        "toward ... onto"
       ],
       "correctIndex": 1,
-      "explanation": "Use 'converted into' for changing one thing/state into another, and 'converted to' for adopting a religion or viewpoint.",
+      "explanation": "Use 'converted to' for adopting a belief, faith, or doctrine ('converted to fiscal orthodoxy'), and 'converted into' for transforming a substance or financial instrument into another form ('converted bills into bonds').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q71",
-      "question": "After a fair trial, the ring leader was convicted _____ smuggling antique coins.",
+      "question": "Identify the segment with a preposition error:\n(A) Following three months of forensic testimony, (B) the former procurement chief stood before the tribunal (C) where he was formally convicted for (D) embezzling municipal flood-embankment funds.",
       "options": [
-        "for",
-        "with",
-        "of",
-        "by"
+        "(A) Following three months of forensic testimony",
+        "(B) the former procurement chief stood before the tribunal",
+        "(C) where he was formally convicted for",
+        "(D) embezzling municipal flood-embankment funds"
       ],
       "correctIndex": 2,
-      "explanation": "'Convicted' takes 'of' (never 'for') before the crime.",
+      "explanation": "Like 'accused' and 'acquitted', 'convicted' takes 'of' before the crime ('convicted of embezzling'), never 'for'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q72",
-      "question": "Seeing the signed audit logs, the director was fully convinced _____ his assistant's honesty.",
+      "question": "Only after reconciling every correspondent-bank ledger entry was the chief compliance officer convinced _____ the branch's adherence to sanction rules.",
       "options": [
-        "with",
         "about",
+        "with",
         "for",
         "of"
       ],
       "correctIndex": 3,
-      "explanation": "'Convinced' takes 'of' when someone is satisfied or persuaded of a fact or quality.",
+      "explanation": "'Convinced' takes 'of' when fully persuaded of a truth or quality ('convinced of the branch's adherence').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q73",
-      "question": "Without extra staff, the small clinic cannot cope _____ the sudden surge of patients.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "up",
-        "for",
-        "against"
+        "Without automated real-time clearing rails, legacy rural branches simply cannot cope with peak remittance volume before Eid.",
+        "Without automated real-time clearing rails, legacy rural branches simply cannot cope against peak remittance volume before Eid.",
+        "Without automated real-time clearing rails, legacy rural branches simply cannot cope up with peak remittance volume before Eid.",
+        "Without automated real-time clearing rails, legacy rural branches simply cannot cope over peak remittance volume before Eid."
       ],
       "correctIndex": 0,
-      "explanation": "'Cope with' (never 'cope up with') means to handle or manage a difficult situation.",
+      "explanation": "One of the most famous IBA traps: 'cope with' (never 'cope up with') means to handle or manage a heavy workload or difficulty.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q74",
-      "question": "Biologists note that the wings of a bird correspond _____ the forelimbs of a mammal.",
+      "question": "While our compliance counsel will formally correspond _____ the European clearing house about settlement delays, the revised reserve ratios must correspond _____ Basel III standards.",
       "options": [
-        "for",
-        "to",
-        "about",
-        "by"
+        "to ... with",
+        "with ... to",
+        "by ... for",
+        "on ... with"
       ],
       "correctIndex": 1,
-      "explanation": "Use 'correspond to' when two things match in structure or function, and 'correspond with' when exchanging letters or agreeing.",
+      "explanation": "Use 'correspond with' a person/entity when exchanging letters ('correspond with the clearing house'), and 'correspond to' when something matches, equals, or is analogous to another ('correspond to standards').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q75",
-      "question": "In an emergency, I know I can always count _____ your timely help.",
+      "question": "Identify the segment with a preposition error:\n(A) Even though cautionary actuarial warnings counted for nothing with the speculative board, (B) central-bank supervisors maintained strict oversight (C) and continued to count over (D) senior trustees to enforce statutory solvency buffers.",
       "options": [
-        "for",
-        "to",
-        "upon",
-        "with"
+        "(A) Even though cautionary actuarial warnings counted for nothing with the speculative board",
+        "(B) central-bank supervisors maintained strict oversight",
+        "(C) and continued to count over",
+        "(D) senior trustees to enforce statutory solvency buffers"
       ],
       "correctIndex": 2,
-      "explanation": "Use 'count upon' (or 'on') to mean depend on; 'count for' shows value ('counts for nothing').",
+      "explanation": "'Count for' expresses value ('counted for nothing'), whereas relying on someone requires 'count upon' (or 'count on'), never 'count over'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q76",
-      "question": "A greedy miser is endlessly covetous _____ other people's wealth.",
+      "question": "Historically, mercantilist empires proved relentlessly covetous _____ maritime spice monopolies and bullion reserves.",
       "options": [
         "for",
-        "with",
-        "to",
+        "about",
+        "over",
         "of"
       ],
       "correctIndex": 3,
-      "explanation": "'Covetous' always takes 'of' when describing greedy desire for what others own.",
+      "explanation": "'Covetous' always takes 'of' when describing greedy desire for wealth or possessions ('covetous of monopolies').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q77",
-      "question": "Even after becoming wealthy, he still craves _____ greater power and fame.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "for",
-        "of",
-        "to",
-        "with"
+        "Volatile sovereign debt markets persistently crave for unambiguous forward guidance from central-bank governors.",
+        "Volatile sovereign debt markets persistently crave of unambiguous forward guidance from central-bank governors.",
+        "Volatile sovereign debt markets persistently crave about unambiguous forward guidance from central-bank governors.",
+        "Volatile sovereign debt markets persistently crave to unambiguous forward guidance from central-bank governors."
       ],
       "correctIndex": 0,
-      "explanation": "'Crave for' means to desire or long eagerly for something.",
+      "explanation": "In traditional appropriate-preposition grammar tested in Bangladesh Bank/IBA drills, 'crave' takes 'for' ('craves for wealth / forward guidance').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q78",
-      "question": "Good morning—please credit my savings account _____ the refund amount immediately.",
+      "question": "Please credit the matured sovereign coupon _____ my escrow settlement account, just as seasoned analysts rightly credit the governor _____ restoring exchange-rate stability.",
       "options": [
-        "to",
-        "with",
-        "for",
-        "by"
+        "with ... to",
+        "on ... with",
+        "in ... for",
+        "to ... with"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'credit [an account] with [an amount]' when the account comes first, and 'credit [an amount] to [an account]' when the money comes first.",
+      "correctIndex": 3,
+      "explanation": "Use 'credit (an amount) to (an account)' when depositing funds, and 'credit (a person) with (a merit/achievement)' when attributing success or good sense ('credit the governor with restoring stability').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     },
     {
       "id": "english-prep-04-c-q79",
-      "question": "Scientists are still searching for an effective cure _____ this rare tropical disease.",
+      "question": "Identify the segment with a preposition error:\n(A) Although the agricultural sector was eventually cured from (B) chronic fertilizer hoarding through digital vouchers, (C) economists warned there is no instant cure for (D) entrenched supply-chain cartels.",
       "options": [
-        "of",
-        "to",
-        "for",
-        "from"
+        "(A) Although the agricultural sector was eventually cured from",
+        "(B) chronic fertilizer hoarding through digital vouchers",
+        "(C) economists warned there is no instant cure for",
+        "(D) entrenched supply-chain cartels"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'cure' takes 'for' ('a cure for a disease'), whereas the verb 'cure' takes 'of' ('cured of a disease').",
+      "correctIndex": 0,
+      "explanation": "The verb 'cure' takes 'of' ('cured of an illness/hoarding'), never 'from', whereas the noun 'cure' takes 'for' ('cure for cartels').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter C"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter C"
     }
   ],
   "written": []

@@ -592,633 +592,633 @@
   "mcqs": [
     {
       "id": "english-prep-01-a1-q1",
-      "question": "Students should always abide _____ the rules of the school.",
+      "question": "Although licensed commercial banks must strictly abide _____ statutory capital adequacy directives, foreign expatriate officers who abide _____ Dhaka must also file annual residency disclosures.",
       "options": [
-        "by",
-        "in",
-        "to",
-        "with"
+        "by ... in",
+        "to ... at",
+        "with ... in",
+        "by ... at"
       ],
       "correctIndex": 0,
-      "explanation": "'Abide by' means to obey or follow rules, whereas 'abide in' means to live in a place.",
+      "explanation": "'Abide by' means to obey or follow a rule, directive, or decision, whereas 'abide in' means to reside or live in a city or place. 'Abide to' and 'abide with' are incorrect for rules.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q2",
-      "question": "Everyone should abstain _____ smoking for the sake of good health.",
+      "question": "Citing an irreconcilable conflict of interest in the consortium bid, two independent board members formally elected to abstain _____ voting on the acquisition resolution.",
       "options": [
         "of",
+        "against",
         "from",
-        "with",
-        "to"
+        "with"
       ],
-      "correctIndex": 1,
-      "explanation": "'Abstain' always takes 'from' when holding back or keeping away from something.",
+      "correctIndex": 2,
+      "explanation": "'Abstain' always takes 'from' when refraining or holding back from an action such as voting. 'Against' or 'of' is unidiomatic after 'abstain'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q3",
-      "question": "Our rivers abound _____ fish during the monsoon season.",
+      "question": "Coastal delta estuaries still abound _____ commercially prized crustacean stocks, whereas endangered mangrove orchids abound _____ the sheltered upper tidal creeks.",
       "options": [
-        "of",
-        "by",
-        "with",
-        "on"
+        "in ... with",
+        "of ... in",
+        "with ... in",
+        "with ... at"
       ],
       "correctIndex": 2,
-      "explanation": "When the place comes first ('rivers'), use 'abound with'. When the thing comes first ('fish'), use 'abound in'.",
+      "explanation": "Use 'abound with' when the place comes first ('estuaries abound with stocks'), and 'abound in' when the plentiful item comes first ('orchids abound in the creeks'). Reversing them ('in ... with') violates this contrast.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q4",
-      "question": "He was absent _____ school yesterday because of fever.",
+      "question": "Identify the segment with a preposition error:\n(A) Without prior written exemption from the secretariat, (B) three senior commissioners remained absent in (C) the statutory tariff-review hearing (D) convened ahead of the fiscal budget.",
       "options": [
-        "at",
-        "in",
-        "to",
-        "from"
+        "(A) Without prior written exemption from the secretariat",
+        "(B) three senior commissioners remained absent in",
+        "(C) the statutory tariff-review hearing",
+        "(D) convened ahead of the fiscal budget"
       ],
-      "correctIndex": 3,
-      "explanation": "'Absent' always pairs with 'from' to show the place or event missed.",
+      "correctIndex": 1,
+      "explanation": "'Absent' always pairs with 'from' ('absent from the hearing'), never 'in' or 'at', when denoting non-attendance at an event or place.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q5",
-      "question": "The suspect was accused _____ theft by the shop owner.",
+      "question": "Following a six-month forensic audit of offshore letters of credit, the former treasury director was formally accused _____ falsifying customs valuation invoices.",
       "options": [
-        "of",
         "for",
         "with",
-        "on"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Accused' takes 'of' before the crime or wrongdoing.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q6",
-      "question": "I am quite accustomed _____ waking up early in the morning.",
-      "options": [
-        "with",
-        "to",
-        "for",
-        "in"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Accustomed to' means used to or familiar with a habit or lifestyle.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q7",
-      "question": "Are you acquainted _____ the new branch manager?",
-      "options": [
-        "to",
-        "of",
-        "with",
-        "by"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Acquainted with' means knowing or being familiar with a person or subject.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q8",
-      "question": "After reviewing the evidence, the court acquitted him _____ the charge.",
-      "options": [
-        "from",
-        "for",
-        "with",
+        "by",
         "of"
       ],
       "correctIndex": 3,
-      "explanation": "Like 'accused of', 'acquit' takes 'of' before the charge or offense.",
+      "explanation": "'Accused' always takes 'of' before the alleged offense or wrongdoing ('accused of falsifying'). Using 'for' or 'with' (as in 'charged with') is a classic IBA trap.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
-      "id": "english-prep-01-a1-q9",
-      "question": "He travelled to Dhaka accompanied _____ his father.",
+      "id": "english-prep-01-a1-q6",
+      "question": "Identify the segment with a preposition error:\n(A) Having operated in emerging sovereign debt markets for decades, (B) the underwriting syndicate was accustomed with (C) pricing default risk during (D) periods of acute currency volatility.",
       "options": [
-        "by",
-        "from",
-        "to",
-        "of"
+        "(A) Having operated in emerging sovereign debt markets for decades",
+        "(B) the underwriting syndicate was accustomed with",
+        "(C) pricing default risk during",
+        "(D) periods of acute currency volatility"
       ],
-      "correctIndex": 0,
-      "explanation": "'Accompanied by' is used when one person goes along with another.",
+      "correctIndex": 1,
+      "explanation": "'Accustomed' always takes 'to' ('accustomed to pricing'), never 'with'. Note that 'to' here is a preposition followed by the gerund 'pricing'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
-      "id": "english-prep-01-a1-q10",
-      "question": "He completed the project according _____ his teacher's advice.",
+      "id": "english-prep-01-a1-q7",
+      "question": "Before assuming oversight of cross-border derivatives desks, newly inducted compliance analysts must become thoroughly acquainted _____ Basel III liquidity coverage standards.",
       "options": [
         "with",
         "to",
-        "by",
-        "for"
+        "into",
+        "about"
       ],
-      "correctIndex": 1,
-      "explanation": "'According to' means following or matching someone's instructions or a source.",
+      "correctIndex": 0,
+      "explanation": "'Acquainted' takes 'with' when meaning familiar with a person, subject, or regulatory framework. 'To' and 'about' are incorrect distractors.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q8",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "Upon reviewing the corroborated ledger entries, the appellate tribunal acquitted the chief accountant from negligent misrepresentation.",
+        "Upon reviewing the corroborated ledger entries, the appellate tribunal acquitted the chief accountant for negligent misrepresentation.",
+        "Upon reviewing the corroborated ledger entries, the appellate tribunal acquitted the chief accountant of negligent misrepresentation.",
+        "Upon reviewing the corroborated ledger entries, the appellate tribunal acquitted the chief accountant against negligent misrepresentation."
+      ],
+      "correctIndex": 2,
+      "explanation": "Like 'accuse', 'acquit' takes 'of' before the charge ('acquitted someone of a charge'). 'From', 'for', and 'against' are wrong after 'acquit'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q9",
+      "question": "The Finance Secretary arrived at the multilateral donor summit accompanied _____ a panel of senior macroeconomic advisors and sovereign debt negotiators.",
+      "options": [
+        "with",
+        "along",
+        "beside",
+        "by"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Accompanied by' is standard when a person travels or appears with a companion. 'Accompanied with' is reserved for things/symptoms (e.g., fever accompanied with chills), not people.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q10",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "According to me, the monetary policy committee should defer any benchmark rate hike until core inflation stabilizes.",
+        "According with the revised procurement manual, all turnkey bids exceeding ten crore taka require open tendering.",
+        "According for the central bank's circular, commercial lenders must maintain a higher statutory liquidity ratio.",
+        "According to the audited statutory filings, non-performing loans declined by two percentage points over the quarter."
+      ],
+      "correctIndex": 3,
+      "explanation": "'According to' cites an external authority, report, or rule ('according to the audited filings'). Never use 'according to me' for personal opinion (use 'in my opinion'), nor 'according with/for'.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q11",
-      "question": "Only authorized staff have access _____ the main server room.",
+      "question": "Identify the segment with a preposition error:\n(A) Under the amended cybersecurity protocol, (B) junior analysts are denied direct access into (C) the encrypted settlement gateway (D) outside official clearing hours.",
       "options": [
-        "in",
-        "at",
+        "(A) Under the amended cybersecurity protocol",
+        "(B) junior analysts are denied direct access into",
+        "(C) the encrypted settlement gateway",
+        "(D) outside official clearing hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "The noun 'access' takes 'to' ('access to the gateway'), never 'into' or 'in', even though 'enter' implies going inside.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q12",
+      "question": "Originally adapted _____ an econometric scoring model developed in Singapore, the credit-assessment tool was later adapted _____ rural micro-merchants lacking formal collateral.",
+      "options": [
+        "from ... for",
+        "to ... from",
+        "for ... to",
+        "from ... into"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use 'adapted from' to denote the original source ('from an econometric model') and 'adapted for' to indicate the new target audience or purpose ('for rural micro-merchants').",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q13",
+      "question": "Unless the disputed late-filing penalty is formally waived by the appellate commissioner, compounding statutory interest will be added _____ the taxpayer's principal arrears.",
+      "options": [
+        "with",
+        "upon",
         "to",
         "into"
       ],
       "correctIndex": 2,
-      "explanation": "The noun 'access' takes 'to' when referring to entry or permission.",
+      "explanation": "'Add ... to ...' is the required structure when combining an amount or figure onto an existing total. 'With' and 'into' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q12",
-      "question": "This Bangla play was adapted _____ a classic short story by Rabindranath Tagore.",
-      "options": [
-        "to",
-        "by",
-        "with",
-        "from"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Adapted from' points to the original source work; 'adapted for' shows the target audience, and 'adapted to' means suited to an ability.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q13",
-      "question": "Please add this final figure _____ the total amount.",
-      "options": [
-        "to",
-        "with",
-        "on",
-        "in"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Add ... to ...' is used when combining one number or item with another.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q14",
-      "question": "Unfortunately, the young man became addicted _____ gambling.",
+      "question": "Sovereign bond strategists cautioned that frontier economies chronically addicted _____ short-term external borrowing face severe refinancing shocks when global yields surge.",
       "options": [
-        "with",
-        "to",
         "in",
-        "for"
+        "for",
+        "with",
+        "to"
       ],
-      "correctIndex": 1,
-      "explanation": "'Addicted' always takes 'to' before a harmful habit or substance.",
+      "correctIndex": 3,
+      "explanation": "'Addicted' always takes 'to' before a harmful habit or dependency ('addicted to short-term borrowing'). 'With' and 'in' fail here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q15",
-      "question": "She is adept _____ classical music and plays the sitar well.",
+      "question": "The boutique advisory firm recruited a quantitative strategist adept _____ structuring cross-border currency hedging instruments for sovereign borrowers.",
       "options": [
-        "to",
-        "for",
         "in",
-        "of"
+        "on",
+        "of",
+        "with"
       ],
-      "correctIndex": 2,
-      "explanation": "'Adept in' means highly skilled or proficient in a field or subject.",
+      "correctIndex": 0,
+      "explanation": "'Adept' takes 'in' (or 'at') when describing high proficiency in a domain or skill. 'On', 'of', and 'with' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q16",
-      "question": "Is this monthly allowance adequate _____ your basic needs?",
+      "question": "Identify the segment with a preposition error:\n(A) Although the emergency liquidity facility appeared generous on paper, (B) the disbursed tranche proved scarcely adequate with (C) the systemic capital shortfall facing (D) mid-tier commercial lenders.",
       "options": [
-        "with",
-        "in",
-        "of",
-        "to"
+        "(A) Although the emergency liquidity facility appeared generous on paper",
+        "(B) the disbursed tranche proved scarcely adequate with",
+        "(C) the systemic capital shortfall facing",
+        "(D) mid-tier commercial lenders"
       ],
-      "correctIndex": 3,
-      "explanation": "'Adequate to' means sufficient to meet a need or want.",
+      "correctIndex": 1,
+      "explanation": "'Adequate' takes 'to' (or 'for') to express sufficiency for a need ('adequate to the shortfall'), never 'with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q17",
-      "question": "Despite difficulties, I will adhere _____ my original study plan.",
+      "question": "Signatory financial institutions must strictly adhere _____ anti-money-laundering disclosure protocols or risk forfeiting international correspondent banking privileges.",
       "options": [
-        "to",
         "by",
         "with",
+        "to",
         "on"
       ],
-      "correctIndex": 0,
-      "explanation": "'Adhere to' means to stick firmly to a rule, belief, or plan.",
+      "correctIndex": 2,
+      "explanation": "'Adhere' always pairs with 'to' ('adhere to protocols'). Unlike 'abide by', 'adhere' never takes 'by' or 'with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q18",
-      "question": "His new house is adjacent _____ the central park.",
+      "question": "Identify the segment with a preposition error:\n(A) To streamline containerized freight clearance, (B) the port authority approved a bonded logistics park (C) on land directly adjacent with (D) the southern customs terminal.",
       "options": [
-        "with",
-        "to",
-        "beside",
-        "from"
+        "(A) To streamline containerized freight clearance",
+        "(B) the port authority approved a bonded logistics park",
+        "(C) on land directly adjacent with",
+        "(D) the southern customs terminal"
       ],
-      "correctIndex": 1,
-      "explanation": "'Adjacent' takes 'to' to mean next to or right beside.",
+      "correctIndex": 2,
+      "explanation": "'Adjacent' always takes 'to' ('adjacent to the terminal'), never 'with' or 'from'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q19",
-      "question": "Because of the storm, the committee meeting was adjourned _____ next Sunday.",
+      "question": "After protracted debate over the capital-gains tax amendment, the parliamentary standing committee formally adjourned the session _____ the following Thursday.",
       "options": [
-        "at",
-        "on",
         "to",
-        "with"
+        "for",
+        "at",
+        "on"
       ],
-      "correctIndex": 2,
-      "explanation": "'Adjourned to' means postponed until a later specified date.",
+      "correctIndex": 0,
+      "explanation": "'Adjourned to' specifies the future date or time to which a meeting or hearing is postponed. 'On' or 'for' is a frequent trap when indicating the rescheduled date.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q20",
-      "question": "Your careless conduct admits _____ no excuse.",
+      "question": "Because the statutory prohibition on insider trading is framed in unequivocal terms, the licensing breach admits _____ no administrative exemption.",
       "options": [
         "to",
         "for",
-        "with",
+        "into",
         "of"
       ],
       "correctIndex": 3,
-      "explanation": "'Admit of' means to leave room for or allow (used with abstract nouns like 'excuse' or 'delay').",
+      "explanation": "'Admit of' (used with abstract subjects like conduct, rules, or breaches) means to leave room for or allow ('admits of no exemption'). 'Admit to' means confess or enroll, not 'allow room for'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q21",
-      "question": "After passing the entrance test, she was admitted _____ class VIII.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "of",
-        "for",
-        "on"
+        "After presenting her security credentials, the envoy was admitted to the deliberation chamber, having earlier been admitted into the diplomatic academy.",
+        "After presenting her security credentials, the envoy was admitted into the deliberation chamber, having earlier been admitted to the diplomatic academy.",
+        "After presenting her security credentials, the envoy was admitted inside the deliberation chamber, having earlier been admitted in the diplomatic academy.",
+        "After presenting her security credentials, the envoy was admitted in the deliberation chamber, having earlier been admitted for the diplomatic academy."
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'admitted to' for enrolling in a class or institution, and 'admitted into' for physically entering a room.",
+      "correctIndex": 1,
+      "explanation": "Use 'admitted into' for physical entry into an enclosed room or hall ('into the deliberation chamber') and 'admitted to' for enrollment or acceptance into an institution or program ('to the diplomatic academy').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q22",
-      "question": "Through smart marketing, our company gained a clear advantage _____ its rivals.",
+      "question": "By taking prompt advantage _____ temporary bond-yield arbitrage windows, the treasury desk gained a decisive advantage _____ slower institutional competitors.",
       "options": [
-        "of",
-        "over",
-        "with",
-        "to"
+        "of ... over",
+        "over ... of",
+        "from ... against",
+        "of ... upon"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'take advantage of' an opportunity, but 'gain an advantage over' a competitor.",
+      "correctIndex": 0,
+      "explanation": "'Take advantage of' means to capitalize on an opportunity, whereas 'gain an advantage over' means to outperform or get ahead of a rival.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q23",
-      "question": "The new flexible schedule will be advantageous _____ working students.",
+      "question": "Trade economists contended that phased tariff liberalization on raw inputs would prove highly advantageous _____ export-oriented pharmaceutical manufacturers.",
       "options": [
         "for",
         "with",
         "to",
-        "of"
+        "toward"
       ],
       "correctIndex": 2,
-      "explanation": "'Advantageous' takes 'to' before the person or group who benefits.",
+      "explanation": "'Advantageous' takes 'to' before the person or sector receiving the benefit ('advantageous to manufacturers'). 'For' is a common distractor.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q24",
-      "question": "His short-term proposal is adverse _____ our long-term interests.",
+      "question": "Identify the segment with a preposition error:\n(A) The sovereign credit-rating agency cautioned that (B) unbudgeted fiscal subsidies remain deeply adverse against (C) long-term debt sustainability (D) amid widening current-account deficits.",
       "options": [
-        "against",
-        "with",
-        "from",
-        "to"
+        "(A) The sovereign credit-rating agency cautioned that",
+        "(B) unbudgeted fiscal subsidies remain deeply adverse against",
+        "(C) long-term debt sustainability",
+        "(D) amid widening current-account deficits"
       ],
-      "correctIndex": 3,
-      "explanation": "'Adverse' takes 'to' (never 'against') to mean opposed or harmful to something.",
+      "correctIndex": 1,
+      "explanation": "'Adverse' always takes 'to' ('adverse to long-term debt sustainability'), never 'against'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q25",
-      "question": "Grandparents always feel deep affection _____ their grandchildren.",
+      "question": "Despite harboring deep affection _____ his junior clerks, the stern chief magistrate rarely appeared affectionate _____ litigants seeking procedural leniency.",
       "options": [
-        "for",
-        "to",
-        "on",
-        "with"
+        "to ... for",
+        "of ... with",
+        "with ... to",
+        "for ... towards"
       ],
-      "correctIndex": 0,
-      "explanation": "The noun 'affection' takes 'for', whereas the adjective 'affectionate' takes 'to' or 'towards'.",
+      "correctIndex": 3,
+      "explanation": "Watch the part-of-speech shift: the noun 'affection' takes 'for' ('affection for his clerks'), while the adjective 'affectionate' takes 'to' or 'towards' ('affectionate towards litigants').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q26",
-      "question": "Please affix this postage stamp _____ the corner of the envelope.",
+      "question": "Every cross-border standby letter of credit becomes legally enforceable only after an authorized signatory affixes the corporate seal _____ the original instrument.",
       "options": [
-        "with",
         "to",
-        "at",
-        "by"
+        "with",
+        "into",
+        "at"
       ],
-      "correctIndex": 1,
-      "explanation": "'Affix' takes 'to' (or 'on') when attaching a stamp, seal, or label.",
+      "correctIndex": 0,
+      "explanation": "'Affix ... to' (or 'on') is used when attaching a seal, stamp, or signature onto a document. 'With', 'into', and 'at' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q27",
-      "question": "The poor old man has been afflicted _____ gout for several years.",
+      "question": "Already afflicted _____ a debilitating pulmonary ailment, the retired jurist was further afflicted _____ the sudden insolvency of his family endowment.",
       "options": [
-        "at",
-        "by",
-        "with",
-        "of"
+        "by ... for",
+        "with ... at",
+        "from ... with",
+        "at ... by"
       ],
-      "correctIndex": 2,
-      "explanation": "Use 'afflicted with' for an illness or disease, and 'afflicted at' for grief over a sad event.",
+      "correctIndex": 1,
+      "explanation": "Use 'afflicted with' for a physical disease or chronic illness, and 'afflicted at' for grief or shock caused by a tragic event or loss.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q28",
-      "question": "Do not be afraid _____ making mistakes when speaking English.",
+      "question": "Identify the segment with a preposition error:\n(A) Reluctant to trigger premature capital flight, (B) risk-averse depositors became increasingly afraid from (C) keeping unhedged balances in (D) undercapitalized regional banks.",
       "options": [
-        "from",
-        "to",
-        "with",
-        "of"
+        "(A) Reluctant to trigger premature capital flight",
+        "(B) risk-averse depositors became increasingly afraid from",
+        "(C) keeping unhedged balances in",
+        "(D) undercapitalized regional banks"
       ],
-      "correctIndex": 3,
-      "explanation": "'Afraid' always takes 'of' (never 'from') before what causes fear.",
+      "correctIndex": 1,
+      "explanation": "'Afraid' always takes 'of' ('afraid of keeping'), never 'from'. 'Afraid from' is a classic L1 interference error tested in IBA exams.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q29",
-      "question": "I agree _____ you on this point, though others may doubt it.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "to",
-        "on",
-        "for"
+        "While the external auditors agreed to the CFO on the asset depreciation schedule, they refused to agree with the proposed goodwill write-off.",
+        "While the external auditors agreed with the CFO about the asset depreciation schedule, they refused to agree for the proposed goodwill write-off.",
+        "While the external auditors agreed with the CFO on the asset depreciation schedule, they refused to agree to the proposed goodwill write-off.",
+        "While the external auditors agreed on the CFO with the asset depreciation schedule, they refused to agree at the proposed goodwill write-off."
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'agree with' a person, 'agree on' a point/issue, and 'agree to' a proposal.",
+      "correctIndex": 2,
+      "explanation": "Use 'agree with' a person, 'agree on' a shared point or topic ('on the schedule'), and 'agree to' a formal proposal or terms ('to the write-off').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q30",
-      "question": "The cool mountain climate of Sylhet is very agreeable _____ me.",
+      "question": "Following marathon mediation at the labour tribunal, corporate counsel drafted a phased severance formula agreeable _____ all syndicate union delegates.",
       "options": [
-        "with",
         "to",
+        "with",
         "for",
-        "of"
+        "by"
       ],
-      "correctIndex": 1,
-      "explanation": "'Agreeable' takes 'to' when something feels pleasant or suitable to someone.",
+      "correctIndex": 0,
+      "explanation": "'Agreeable' takes 'to' ('agreeable to all delegates') when meaning acceptable or pleasant to someone. 'Agreeable with' is a frequent trap.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q31",
-      "question": "The photographer aimed his camera _____ the flying kingfisher.",
+      "question": "The central bank's tighter macroprudential reserve mandates are primarily aimed _____ curbing speculative real-estate lending before asset bubbles form.",
       "options": [
-        "on",
         "to",
-        "at",
-        "for"
+        "for",
+        "on",
+        "at"
       ],
-      "correctIndex": 2,
-      "explanation": "'Aim' takes 'at' when pointing directly toward a target.",
+      "correctIndex": 3,
+      "explanation": "'Aim' takes 'at' before a target or gerund goal ('aimed at curbing'). Avoid using 'aimed to curbing' or 'aimed for curbing'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q32",
-      "question": "What I felt watching him struggle was something akin _____ pity.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "of",
-        "for",
-        "to"
+        "Credit analysts warned that opaque off-balance-sheet guarantees are functionally akin with undisclosed sovereign debt.",
+        "Credit analysts warned that opaque off-balance-sheet guarantees are functionally akin to undisclosed sovereign debt.",
+        "Credit analysts warned that opaque off-balance-sheet guarantees are functionally akin from undisclosed sovereign debt.",
+        "Credit analysts warned that opaque off-balance-sheet guarantees are functionally akin of undisclosed sovereign debt."
       ],
-      "correctIndex": 3,
-      "explanation": "'Akin' takes 'to' to mean similar or closely related in nature.",
+      "correctIndex": 1,
+      "explanation": "'Akin' always takes 'to' when denoting similarity or closeness in nature ('akin to undisclosed debt'). 'With', 'from', and 'of' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q33",
-      "question": "The mother was deeply alarmed _____ her child's safety in the flood.",
+      "question": "Deeply alarmed _____ the abrupt widening of sovereign bond spreads, institutional trustees grew equally alarmed _____ the safety of municipal pension reserves.",
       "options": [
-        "for",
-        "at",
-        "by",
-        "of"
+        "with ... about",
+        "for ... at",
+        "at ... for",
+        "of ... over"
       ],
-      "correctIndex": 0,
-      "explanation": "Use 'alarmed for' when worried about someone's safety, and 'alarmed at/by' when shocked by sudden news.",
+      "correctIndex": 2,
+      "explanation": "Use 'alarmed at' (or 'by') for the event or news causing shock ('alarmed at the widening'), and 'alarmed for' when anxious about someone's or something's safety ('alarmed for the safety').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q34",
-      "question": "Sadly, he has been alienated _____ his closest friends after the dispute.",
+      "question": "Arbitrary asset confiscation is wholly alien _____ constitutional jurisprudence, and any administration pursuing it soon finds itself alienated _____ credible multilateral lenders.",
       "options": [
-        "to",
-        "from",
-        "of",
-        "with"
+        "from ... to",
+        "with ... by",
+        "against ... of",
+        "to ... from"
       ],
-      "correctIndex": 1,
-      "explanation": "'Alienated' takes 'from' (cut off from people), while 'alien' takes 'to' (foreign to one's nature).",
+      "correctIndex": 3,
+      "explanation": "Use 'alien to' when something is foreign or contrary to a nature/principle, and 'alienated from' when a party is estranged or cut off from allies.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q35",
-      "question": "At sunrise, the Buriganga river is alive _____ colourful country boats.",
+      "question": "Because monetary policymakers remained keenly alive _____ latent inflationary pressures, the bond trading floor stayed alive _____ frantic hedging orders throughout the session.",
       "options": [
-        "to",
-        "of",
-        "with",
-        "by"
+        "to ... with",
+        "with ... to",
+        "of ... in",
+        "for ... by"
       ],
-      "correctIndex": 2,
-      "explanation": "'Alive with' means bustling and full of activity; 'alive to' means conscious or aware of.",
+      "correctIndex": 0,
+      "explanation": "'Alive to' means fully alert and aware of a danger or duty, whereas 'alive with' means bustling or teeming with activity.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q36",
-      "question": "The two neighbouring nations formed a trade alliance _____ each other.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "for",
-        "by",
-        "with"
+        "After forming a strategic alliance to regional transit operators, the conglomerate noted its rail freight was closely allied with cold-chain logistics.",
+        "After forming a strategic alliance with regional transit operators, the conglomerate noted its rail freight was closely allied to cold-chain logistics.",
+        "After forming a strategic alliance for regional transit operators, the conglomerate noted its rail freight was closely allied against cold-chain logistics.",
+        "After forming a strategic alliance of regional transit operators, the conglomerate noted its rail freight was closely allied from cold-chain logistics."
       ],
-      "correctIndex": 3,
-      "explanation": "'Alliance with' and 'allied with' refer to partnering up; 'allied to' means similar in nature.",
+      "correctIndex": 1,
+      "explanation": "'Alliance with' and 'allied with' refer to partners/nations teaming up, whereas 'allied to' describes two things or operations sharing a close functional or conceptual nature ('allied to cold-chain logistics').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q37",
-      "question": "Fifty company shares were allotted _____ each senior employee.",
+      "question": "Under the heavily oversubscribed initial public offering, only fifteen percent of the equity shares were formally allotted _____ general retail investors.",
       "options": [
-        "to",
         "for",
         "with",
+        "to",
         "on"
       ],
-      "correctIndex": 0,
-      "explanation": "'Allot' takes 'to' when assigning a share or portion to someone.",
+      "correctIndex": 2,
+      "explanation": "'Allot ... to ...' is the standard pairing when assigning a fixed share, quota, or portion to a recipient. 'For' is a common distractor.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q38",
-      "question": "In her opening speech, the principal alluded _____ the school's founding story.",
+      "question": "Without naming any defaulting conglomerate, the central bank governor subtly alluded _____ entrenched governance lapses across several private commercial banks.",
       "options": [
         "at",
-        "to",
         "on",
-        "about"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Allude' always takes 'to' when referring indirectly to something.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q39",
-      "question": "Wise students keep aloof _____ bad company before exams.",
-      "options": [
-        "of",
-        "off",
-        "from",
-        "with"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Aloof' takes 'from' to mean staying away or keeping a safe distance.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-01-a1-q40",
-      "question": "Solar power is a clean alternative _____ fossil fuels.",
-      "options": [
-        "with",
-        "from",
         "for",
         "to"
       ],
       "correctIndex": 3,
-      "explanation": "The noun/adjective 'alternative' takes 'to', while the verb 'alternate' takes 'with'.",
+      "explanation": "'Allude' always takes 'to' ('alluded to governance lapses') when referring indirectly to something. 'At' and 'on' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q39",
+      "question": "Identify the segment with a preposition error:\n(A) To preserve the judicial impartiality of the inquiry, (B) the newly appointed banking ombudsman stayed strictly aloof of (C) partisan lobbying by (D) competing trade associations.",
+      "options": [
+        "(A) To preserve the judicial impartiality of the inquiry",
+        "(B) the newly appointed banking ombudsman stayed strictly aloof of",
+        "(C) partisan lobbying by",
+        "(D) competing trade associations"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Aloof' always takes 'from' ('aloof from partisan lobbying'), never 'of'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-01-a1-q40",
+      "question": "Because rapid credit booms inevitably alternate _____ sharp liquidity contractions, sovereign treasuries must maintain a credible alternative _____ pro-cyclical fiscal austerity.",
+      "options": [
+        "with ... to",
+        "to ... with",
+        "against ... for",
+        "by ... of"
+      ],
+      "correctIndex": 0,
+      "explanation": "The verb 'alternate' takes 'with' when two states take turns ('alternate with contractions'), whereas the noun 'alternative' takes 'to' ('alternative to austerity').",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q41",
-      "question": "Everyone in the hall was amazed _____ her calm courage.",
+      "question": "Seasoned bond underwriters were genuinely amazed _____ the speed with which domestic retail savers absorbed the municipal green-bond issuance.",
       "options": [
-        "at",
-        "on",
-        "to",
-        "of"
+        "with",
+        "for",
+        "of",
+        "at"
       ],
-      "correctIndex": 0,
-      "explanation": "'Amazed at' expresses wonder or surprise at someone's conduct or skill.",
+      "correctIndex": 3,
+      "explanation": "'Amazed' takes 'at' (or 'by') when expressing astonishment at a surprising outcome ('amazed at the speed'). 'With' and 'for' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-01-a1-q42",
-      "question": "He is fiercely ambitious _____ high rank in the civil service.",
+      "question": "Although the deputy governor harbored no personal ambition _____ political office, she remained fiercely ambitious _____ comprehensive banking-sector reform.",
       "options": [
-        "for",
-        "of",
-        "to",
-        "with"
+        "of ... for",
+        "to ... of",
+        "for ... of",
+        "after ... to"
       ],
-      "correctIndex": 1,
-      "explanation": "The adjective 'ambitious' takes 'of', whereas the noun 'ambition' takes 'for'.",
+      "correctIndex": 2,
+      "explanation": "Mind the word form: the noun 'ambition' takes 'for' ('ambition for office'), whereas the adjective 'ambitious' takes 'of' ('ambitious of reform').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     }
   ],
   "written": []

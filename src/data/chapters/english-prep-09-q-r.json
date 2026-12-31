@@ -652,708 +652,708 @@
   "mcqs": [
     {
       "id": "english-prep-09-q-r-q1",
-      "question": "After finishing his MBA, he is fully qualified _____ the senior analyst post.",
+      "question": "Having completed both CFA Level III and seven years in sovereign debt restructuring, the candidate is eminently qualified _____ the directorate of risk analytics.",
       "options": [
-        "to",
         "for",
+        "to",
         "with",
         "in"
       ],
-      "correctIndex": 1,
-      "explanation": "'Qualified for' means having the required skill or eligibility for a post or role.",
+      "correctIndex": 0,
+      "explanation": "'Qualified for' is the required idiom when stating that someone meets the eligibility criteria for a post, role, or responsibility. 'Qualified to' only precedes an infinitive verb (e.g., 'qualified to sign'), not a noun phrase.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter Q"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter Q"
     },
     {
       "id": "english-prep-09-q-r-q2",
-      "question": "The young accountant is remarkably quick _____ figures and mental math.",
+      "question": "A seasoned treasury dealer must remain exceptionally quick _____ multi-currency arbitrage calculations while staying equally quick _____ grasping subtle shifts in central bank forward guidance.",
       "options": [
-        "at",
-        "on",
-        "by",
-        "from"
+        "of ... at",
+        "in ... for",
+        "at ... of",
+        "with ... in"
       ],
-      "correctIndex": 0,
-      "explanation": "'Quick at' is used with skills or activities such as figures or sports.",
+      "correctIndex": 2,
+      "explanation": "'Quick at' describes speed and skill with tasks or numbers ('quick at calculations'), whereas 'quick of' pairs with abstract faculties of mind ('quick of understanding/grasping'). Reversing them ('of ... at') is wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter Q"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter Q"
     },
     {
       "id": "english-prep-09-q-r-q3",
-      "question": "The two brothers should not quarrel _____ each other over a small piece of land.",
+      "question": "Rather than letting joint-venture partners quarrel _____ each other _____ petty licensing royalties, the arbitrator proposed a tiered revenue-sharing schedule.",
       "options": [
-        "to",
-        "against",
-        "with",
-        "from"
+        "against ... for",
+        "with ... over",
+        "to ... about",
+        "among ... against"
       ],
-      "correctIndex": 2,
-      "explanation": "We always 'quarrel with' a person and 'about/for/over' a thing or issue.",
+      "correctIndex": 1,
+      "explanation": "One always 'quarrels with' a person or counterparty and quarrels 'over' (or 'about') a disputed issue or asset. 'Quarrel against' and 'quarrel to' are unidiomatic traps.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter Q"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter Q"
     },
     {
       "id": "english-prep-09-q-r-q4",
-      "question": "Pack your bags quickly; our team must be ready _____ departure by six.",
+      "question": "Although the newly inducted actuarial associate is remarkably ready _____ statistical modeling, the underwriting syndicate is not yet ready _____ an immediate initial public offering.",
       "options": [
-        "at",
-        "for",
-        "with",
-        "in"
+        "for ... at",
+        "with ... to",
+        "in ... with",
+        "at ... for"
       ],
-      "correctIndex": 1,
-      "explanation": "'Ready for' means prepared for an action or event such as departure or an exam.",
+      "correctIndex": 3,
+      "explanation": "'Ready at' denotes quick proficiency in a skill ('ready at figures/modeling'), while 'ready for' means fully prepared for an upcoming event or action ('ready for an IPO').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q5",
-      "question": "Could you explain your real reason _____ leaving the meeting so early?",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "of",
-        "to",
-        "for",
-        "with"
+        "The compliance officer stated his reason for suspending the facility, though he agreed to reason with the client about the compliance breach.",
+        "The compliance officer refused to reason to the appellant over the frozen escrow account despite repeated petitions.",
+        "The compliance officer explained his reason of suspending the facility, yet declined to reason against the client.",
+        "The compliance officer offered no valid reason about the suspension and would not reason for the aggrieved borrower."
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'reason' takes 'for' before the action or cause.",
+      "correctIndex": 0,
+      "explanation": "As a noun, 'reason' takes 'for' ('reason for suspending'); as a verb, 'reason with' a person 'about' a matter means to discuss logically. 'Reason of/about' (noun) and 'reason to/against/for' (verb) are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q6",
-      "question": "Tired of unfair taxes, the villagers decided to rebel _____ the cruel ruler.",
+      "question": "When the conglomerate unilaterally slashed statutory severance benefits, regional plant supervisors threatened to rebel _____ the headquarters mandate.",
       "options": [
         "against",
-        "on",
-        "to",
-        "with"
+        "upon",
+        "over",
+        "from"
       ],
       "correctIndex": 0,
-      "explanation": "'Rebel against' means to resist or fight against an authority or rule.",
+      "explanation": "'Rebel against' is the fixed collocation for resisting or rising up in defiance of authority, rules, or mandates. 'Rebel upon' and 'rebel from' are erroneous.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q7",
-      "question": "After years of struggle, she finally became reconciled _____ her difficult situation.",
+      "question": "After months of court-mandated mediation, the estranged co-founders finally became reconciled _____ each other, even as minority shareholders remained reluctant to reconcile themselves _____ the dilution of voting equity.",
       "options": [
-        "at",
-        "with",
-        "for",
-        "to"
+        "to ... with",
+        "by ... for",
+        "with ... to",
+        "with ... at"
       ],
-      "correctIndex": 3,
-      "explanation": "'Reconciled to' means accepting an unpleasant situation or fate calmly.",
+      "correctIndex": 2,
+      "explanation": "We become 'reconciled with' a person (restoring harmony) and 'reconciled to' an unwelcome fate, loss, or circumstance. Swapping them ('to ... with') reverses the standard distinction.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q8",
-      "question": "With proper rest and medicine, he quickly recovered _____ his severe illness.",
+      "question": "Identify the segment with a preposition error:\n(A) Despite severe supply-chain disruptions across coastal ports, (B) the export-oriented pharmaceutical sector, (C) aided by emergency working-capital lines, recovered out of (D) its third-quarter liquidity squeeze ahead of projections.",
       "options": [
-        "of",
-        "from",
-        "by",
-        "with"
+        "(A) Despite severe supply-chain disruptions across coastal ports",
+        "(B) the export-oriented pharmaceutical sector",
+        "(C) aided by emergency working-capital lines, recovered out of",
+        "(D) its third-quarter liquidity squeeze ahead of projections."
       ],
-      "correctIndex": 1,
-      "explanation": "'Recover' always takes 'from' when coming out of an illness, shock, or loss.",
+      "correctIndex": 2,
+      "explanation": "'Recover' takes 'from' when bouncing back from illness, loss, or economic distress ('recovered from its squeeze'), never 'out of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q9",
-      "question": "After losing his business in the flood, the merchant was reduced _____ poverty.",
+      "question": "Following consecutive crop failures and predatory micro-lending defaults, once-prosperous agrarian cooperatives were reduced _____ near-insolvency.",
       "options": [
-        "in",
         "into",
-        "to",
-        "at"
+        "toward",
+        "under",
+        "to"
       ],
-      "correctIndex": 2,
-      "explanation": "'Reduced to' shows a drop into a lower or poorer condition such as poverty or silence.",
+      "correctIndex": 3,
+      "explanation": "'Reduced to' indicates being forced down into a worse state or condition ('reduced to near-insolvency/poverty'). 'Into' and 'under' are common distractors.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q10",
-      "question": "Please refer this complex legal case _____ the senior committee for review.",
+      "question": "Because the procurement irregularity involved cross-border shell entities, the board resolved to refer the dossier _____ the Anti-Corruption Commission _____ forensic inquiry.",
       "options": [
-        "to",
-        "at",
-        "with",
-        "on"
+        "at ... to",
+        "to ... for",
+        "into ... upon",
+        "with ... toward"
       ],
-      "correctIndex": 0,
-      "explanation": "We 'refer' a matter or person 'to' an authority, often 'for' inquiry or action.",
+      "correctIndex": 1,
+      "explanation": "One 'refers' a matter 'to' an authority 'for' review or inquiry. Using 'at' or 'into' after 'refer' violates the standard legal construction.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q11",
-      "question": "Out of respect for the guests, please refrain _____ making rude remarks.",
+      "question": "Identify the segment with a preposition error:\n(A) Senior treasury economists chose to refrain against (B) issuing speculative forecasts during (C) the statutory blackout period preceding (D) the central bank's quarterly policy statement.",
       "options": [
-        "of",
-        "to",
-        "against",
-        "from"
+        "(A) Senior treasury economists chose to refrain against",
+        "(B) issuing speculative forecasts during",
+        "(C) the statutory blackout period preceding",
+        "(D) the central bank's quarterly policy statement."
       ],
-      "correctIndex": 3,
-      "explanation": "'Refrain from' means to hold back and avoid doing or saying something.",
+      "correctIndex": 0,
+      "explanation": "'Refrain' always takes 'from' followed by a noun or gerund ('refrain from issuing'), never 'against' or 'of'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q12",
-      "question": "Every honest citizen should have genuine regard _____ the laws of the country.",
+      "question": "Even rival investment bankers express profound regard _____ the former governor's uncompromising defence of central-bank independence.",
       "options": [
-        "to",
-        "for",
-        "with",
-        "on"
+        "toward",
+        "of",
+        "upon",
+        "for"
       ],
-      "correctIndex": 1,
-      "explanation": "The noun 'regard' takes 'for' when it means respect or esteem.",
+      "correctIndex": 3,
+      "explanation": "As a noun meaning esteem or respect, 'regard' takes 'for' ('have regard for someone/something'). 'Regard of' and 'regard upon' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q13",
-      "question": "With regard _____ your recent application, our office will reply next Monday.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "for",
-        "of",
-        "to",
-        "on"
+        "In regards to the syndicated bridge loan, the legal counsel declined to waive the sovereign guarantee clause.",
+        "In regard to the syndicated bridge loan, the legal counsel declined to waive the sovereign guarantee clause.",
+        "With regard of the syndicated bridge loan, the legal counsel declined to waive the sovereign guarantee clause.",
+        "With regards for the syndicated bridge loan, the legal counsel declined to waive the sovereign guarantee clause."
       ],
-      "correctIndex": 2,
-      "explanation": "The fixed phrases 'in regard to' and 'with regard to' always end with 'to'.",
+      "correctIndex": 1,
+      "explanation": "The only standard formal idioms are 'in regard to' or 'with regard to' (singular 'regard', followed by 'to'). Adding '-s' ('in regards to') or replacing 'to' with 'of/for' is grammatically wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q14",
-      "question": "A truly selfish person acts regardless _____ the feelings of others.",
+      "question": "Operating completely regardless _____ statutory environmental safeguards, the unauthorized tannery discharged untreated effluents directly into the river basin.",
       "options": [
-        "of",
         "to",
-        "for",
-        "from"
+        "of",
+        "from",
+        "about"
       ],
-      "correctIndex": 0,
-      "explanation": "Both 'regardful' and 'regardless' take the preposition 'of'.",
+      "correctIndex": 1,
+      "explanation": "Both 'regardless' and 'regardful' strictly govern 'of' ('regardless of safeguards'). Using 'to' or 'from' is a classic test-maker trap.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q15",
-      "question": "The whole nation rejoiced _____ the cricket team's historic victory.",
+      "question": "Institutional bondholders rejoiced _____ the unexpected upgrade of the nation's sovereign credit rating from stable to positive.",
       "options": [
+        "over",
         "with",
-        "for",
         "at",
-        "by"
+        "upon"
       ],
       "correctIndex": 2,
-      "explanation": "'Rejoice at' (or 'rejoice in') expresses great joy over an event or success.",
+      "explanation": "'Rejoice at' (or 'rejoice in') is the standard appropriate preposition for celebrating news, success, or a favourable event. 'Over' and 'upon' are incorrect here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q16",
-      "question": "Can you explain the scientific relation _____ the moon and the ocean tides?",
+      "question": "In the econometric annex, the research team first quantified the direct relation _____ policy interest rates to domestic credit growth before examining the subtler relation _____ core inflation and exchange-rate pass-through.",
       "options": [
-        "among",
-        "between",
-        "with",
-        "for"
+        "of ... between",
+        "between ... of",
+        "from ... among",
+        "to ... between"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'relation between' when comparing two things joined by 'and'.",
+      "correctIndex": 0,
+      "explanation": "Use 'the relation of A to B' when linking two nouns with 'to', and 'the relation between A and B' when joining them with 'and'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q17",
-      "question": "Bangladesh maintains friendly trade relations _____ neighbouring countries.",
+      "question": "Although the disputed memorandum does not directly relate _____ off-balance-sheet liabilities, the bank's external relations _____ sovereign rating agencies remain strained.",
       "options": [
-        "to",
-        "at",
-        "with",
-        "for"
+        "with ... to",
+        "for ... among",
+        "about ... toward",
+        "to ... with"
       ],
-      "correctIndex": 2,
-      "explanation": "'Relations' (dealings or ties between people/nations) takes 'with'; 'related' takes 'to'.",
+      "correctIndex": 3,
+      "explanation": "The verb 'relate' (and adjective 'related') takes 'to' ('relate to liabilities'), whereas the plural noun 'relations' (dealings between parties) takes 'with' ('relations with agencies').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q18",
-      "question": "Please keep your arguments strictly relevant _____ the topic under discussion.",
+      "question": "Identify the segment with a preposition error:\n(A) During cross-examination before the banking tribunal, (B) defense counsel objected that (C) the leaked email was not relevant for (D) the narrower issue of fiduciary negligence.",
       "options": [
-        "to",
-        "with",
-        "for",
-        "of"
+        "(A) During cross-examination before the banking tribunal",
+        "(B) defense counsel objected that",
+        "(C) the leaked email was not relevant for",
+        "(D) the narrower issue of fiduciary negligence."
       ],
-      "correctIndex": 0,
-      "explanation": "'Relevant' always takes 'to' when showing connection to a subject or point.",
+      "correctIndex": 2,
+      "explanation": "'Relevant' always takes 'to' ('relevant to the narrower issue'), never 'for' or 'with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q19",
-      "question": "This gentle medicine will quickly relieve the patient _____ severe pain.",
+      "question": "Pending the outcome of the departmental inquiry into the misappropriated treasury vouchers, the deputy controller was formally relieved _____ his supervisory duties.",
       "options": [
-        "with",
+        "of",
+        "out of",
         "by",
-        "at",
-        "of"
+        "away from"
       ],
-      "correctIndex": 3,
-      "explanation": "'Relieve' takes 'of' (or 'from') when removing pain, anxiety, or a burden.",
+      "correctIndex": 0,
+      "explanation": "To 'relieve someone of' a duty, post, or burden is the fixed formal idiom ('relieved of his duties'). 'Relieved by' would refer to the incoming person taking over, not the duties stripped away.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q20",
-      "question": "You can always rely _____ Rafiq to finish his part of the project on time.",
+      "question": "Because historical default models fail during systemic liquidity panics, risk committees cannot rely exclusively _____ backward-looking stress tests.",
       "options": [
-        "with",
-        "on",
+        "at",
         "to",
-        "for"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Rely' takes 'on' (or 'upon') to mean trust or depend on someone.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q21",
-      "question": "Sundarbans is remarkable _____ its rich mangrove forest and Royal Bengal Tigers.",
-      "options": [
-        "with",
-        "of",
-        "for",
-        "to"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Remarkable for' highlights the special quality someone or something is noted for.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q22",
-      "question": "Strict traffic enforcement is the best remedy _____ daily road congestion.",
-      "options": [
-        "for",
-        "of",
-        "to",
-        "against"
-      ],
-      "correctIndex": 0,
-      "explanation": "The noun 'remedy' takes 'for' before a disease or problem.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q23",
-      "question": "Thank you for reminding me _____ the important deadline tomorrow morning.",
-      "options": [
-        "for",
-        "about",
-        "to",
-        "of"
-      ],
-      "correctIndex": 3,
-      "explanation": "The standard appropriate preposition pattern is 'remind someone of something'.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q24",
-      "question": "The exam asked candidates to render the short Bangla passage _____ English.",
-      "options": [
-        "to",
-        "into",
         "in",
-        "by"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Render into' means to translate from one language into another.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q25",
-      "question": "If you genuinely repent _____ your mistake, people will forgive you.",
-      "options": [
-        "for",
-        "at",
-        "of",
-        "from"
-      ],
-      "correctIndex": 2,
-      "explanation": "The verb 'repent' takes 'of', whereas the noun 'repentance' takes 'for'.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q26",
-      "question": "The office decided to replace the outdated printers _____ faster laser models.",
-      "options": [
-        "with",
-        "to",
-        "for",
-        "of"
-      ],
-      "correctIndex": 0,
-      "explanation": "We 'replace' an old item 'with' (or 'by') a new one.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q27",
-      "question": "Have you sent an official reply _____ the client's urgent inquiry yet?",
-      "options": [
-        "for",
-        "with",
-        "of",
-        "to"
-      ],
-      "correctIndex": 3,
-      "explanation": "Both the verb and noun 'reply' take 'to' before a question, letter, or person.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q28",
-      "question": "Wise leaders repose complete confidence _____ honest and hardworking teammates.",
-      "options": [
-        "on",
-        "in",
-        "at",
-        "with"
-      ],
-      "correctIndex": 1,
-      "explanation": "We 'repose confidence or trust in' a person, while we rest a head 'on' a pillow.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q29",
-      "question": "Strict honesty and punctuality are required _____ every officer in this department.",
-      "options": [
-        "to",
-        "with",
-        "of",
-        "by"
-      ],
-      "correctIndex": 2,
-      "explanation": "The standard idiom is 'require [something] of [someone]'.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q30",
-      "question": "After trying every option, the old man resigned himself _____ his fate.",
-      "options": [
-        "to",
-        "with",
-        "at",
-        "in"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Resign oneself to' means to submit patiently to an unavoidable situation.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q31",
-      "question": "In algebra class, we learned how to resolve a long expression _____ simple factors.",
-      "options": [
-        "to",
-        "on",
-        "for",
-        "into"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Resolve into' means to break down or separate into parts or factors.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q32",
-      "question": "Good teachers never resort _____ harsh punishment when patience can solve the problem.",
-      "options": [
-        "with",
-        "to",
-        "on",
-        "in"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Resort to' means to adopt an extreme or backup course of action.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q33",
-      "question": "Students always feel deep respect _____ teachers who listen patiently.",
-      "options": [
-        "to",
-        "with",
-        "for",
-        "at"
-      ],
-      "correctIndex": 2,
-      "explanation": "The noun 'respect' takes 'for' before the person or rule respected.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q34",
-      "question": "He is junior to me in respect _____ length of service in the bank.",
-      "options": [
-        "of",
-        "to",
-        "for",
-        "with"
-      ],
-      "correctIndex": 0,
-      "explanation": "Remember the pair: 'in respect of' (concerning an aspect), 'with respect to' (about a matter).",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q35",
-      "question": "Young people should always be polite and respectful _____ their elders.",
-      "options": [
-        "for",
-        "with",
-        "of",
-        "to"
-      ],
-      "correctIndex": 3,
-      "explanation": "Notice the shift: noun 'respect FOR', but adjective 'respectful TO'.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q36",
-      "question": "All applicants must respond _____ the interview call within forty-eight hours.",
-      "options": [
-        "at",
-        "to",
-        "for",
-        "with"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Respond' takes 'to' when answering or reacting to something.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q37",
-      "question": "As branch manager, you are directly responsible to the board _____ every transaction.",
-      "options": [
-        "of",
-        "with",
-        "for",
-        "at"
-      ],
-      "correctIndex": 2,
-      "explanation": "Use 'responsible to' a person/authority and 'responsible for' an action or duty.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q38",
-      "question": "Whether to approve the leave or not now rests entirely _____ the director.",
-      "options": [
-        "with",
-        "by",
-        "for",
-        "to"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Rest with [someone]' means the decision or responsibility belongs to that person.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q39",
-      "question": "The honest police officer restored the stolen bag _____ its grateful owner.",
-      "options": [
-        "at",
-        "with",
-        "for",
-        "to"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Restore [something] to [someone]' means to return it to its rightful owner.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q40",
-      "question": "Entry to the laboratory is strictly restricted _____ authorized research staff.",
-      "options": [
-        "for",
-        "to",
-        "with",
-        "in"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Restrict' takes 'to' to show the limit or allowed group.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q41",
-      "question": "Careless driving on wet highways often results _____ tragic accidents.",
-      "options": [
-        "from",
-        "of",
-        "in",
-        "to"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Result in' points forward to the consequence; 'result from' points backward to the cause.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q42",
-      "question": "After thirty-five years of teaching, Mr. Karim retired _____ service last June.",
-      "options": [
-        "from",
-        "on",
-        "to",
-        "in"
-      ],
-      "correctIndex": 0,
-      "explanation": "We 'retire from' a job or service, 'on' a pension, 'into' seclusion, and 'to' bed.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
-    },
-    {
-      "id": "english-prep-09-q-r-q43",
-      "question": "He swore to take revenge _____ his rival for spreading false rumours.",
-      "options": [
-        "at",
-        "with",
-        "for",
         "on"
       ],
       "correctIndex": 3,
-      "explanation": "Take 'revenge on' a person 'for' a wrong or injury.",
+      "explanation": "'Rely' always takes 'on' (or 'upon') when expressing dependence or trust ('rely on stress tests'). 'In' and 'to' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q21",
+      "question": "Identify the segment with a preposition error:\n(A) Despite modest capital reserves compared with state-owned giants, (B) the regional microfinance institution maintained strict underwriting standards (C) among women-led rural enterprises and (D) became remarkable by its near-zero default rate.",
+      "options": [
+        "(A) Despite modest capital reserves compared with state-owned giants",
+        "(B) the regional microfinance institution maintained strict underwriting standards",
+        "(C) among women-led rural enterprises and",
+        "(D) became remarkable by its near-zero default rate."
+      ],
+      "correctIndex": 3,
+      "explanation": "'Remarkable' takes 'for' to introduce the distinguishing quality or achievement ('remarkable for its near-zero default rate'), not 'by'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q22",
+      "question": "Monetary hawks argued that temporary import subsidies offer no structural remedy _____ persistent balance-of-payments deficits.",
+      "options": [
+        "against",
+        "for",
+        "toward",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "The noun 'remedy' pairs with 'for' when naming the problem or ailment being cured ('remedy for deficits'). 'Against' and 'of' are wrong distractors.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q23",
+      "question": "In a sternly worded circular, the securities regulator reminded listed conglomerates _____ their statutory obligation to disclose related-party transactions within forty-eight hours.",
+      "options": [
+        "about",
+        "to",
+        "of",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Remind someone of something' is the required formal structure ('reminded listed conglomerates of their obligation'). 'Remind to' and 'remind for' are incorrect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q24",
+      "question": "Before the bilateral investment treaty could be ratified by Parliament, sworn legal translators had to render every operative clause _____ Bengali.",
+      "options": [
+        "into",
+        "to",
+        "in",
+        "toward"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Render ... into' is the standard verb collocation for translating a text from one language into another ('render clauses into Bengali'). 'In' or 'to' is incorrect here.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q25",
+      "question": "Although the indicted trader claimed to repent _____ his unauthorized algorithmic trades, the disciplinary panel saw no genuine repentance _____ the losses inflicted on retail clients.",
+      "options": [
+        "for ... of",
+        "at ... from",
+        "of ... for",
+        "over ... to"
+      ],
+      "correctIndex": 2,
+      "explanation": "The verb 'repent' takes 'of' ('repent of one's wrongdoing'), whereas the corresponding noun 'repentance' takes 'for' ('repentance for the losses'). Swapping them ('for ... of') is a classic IBA trap.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q26",
+      "question": "Under the Basel transition roadmap, legacy manual clearing ledgers will be progressively replaced _____ real-time gross settlement protocols.",
+      "options": [
+        "for",
+        "from",
+        "into",
+        "by"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Replace [old] by/with [new]' takes 'by' (or 'with') to introduce the new substitute. 'For', 'from', and 'into' are incorrect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q27",
+      "question": "Identify the segment with a preposition error:\n(A) Within seven business days of receiving the show-cause notice, (B) the brokerage house submitted a point-by-point reply against (C) every allegation cited in (D) the exchange's surveillance report.",
+      "options": [
+        "(A) Within seven business days of receiving the show-cause notice",
+        "(B) the brokerage house submitted a point-by-point reply against",
+        "(C) every allegation cited in",
+        "(D) the exchange's surveillance report."
+      ],
+      "correctIndex": 1,
+      "explanation": "Both the noun and verb 'reply' take 'to' ('a reply to every allegation'), never 'against' or 'for'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q28",
+      "question": "Depositors will only repose lasting confidence _____ a regulatory framework whose credibility does not repose _____ fragile political assurances.",
+      "options": [
+        "in ... on",
+        "on ... in",
+        "to ... upon",
+        "with ... at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Repose' takes 'in' when placing trust or confidence in someone/something ('repose confidence in'), and 'on/upon' when resting physically or figuratively upon a foundation ('repose on assurances').",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q29",
+      "question": "The amended corporate governance charter requires uncompromising fiduciary transparency _____ every independent member serving on the audit committee.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "In formal and legal prose, 'require [something] of [someone]' ('requires transparency of every member') is the standard idiomatic construction. 'To', 'for', and 'with' are incorrect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q30",
+      "question": "Once the appellate bench upheld the sovereign debt restructuring haircut, dissenting bondholders reluctantly resigned themselves _____ the reduced payout schedule.",
+      "options": [
+        "with",
+        "toward",
+        "at",
+        "to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Resign oneself to' means to accept an unavoidable outcome calmly ('resigned themselves to the reduced payout'). 'With' and 'at' are wrong.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q31",
+      "question": "Once analysts resolve the aggregate default spike _____ regional and sectoral components, the credit board will remain resolved _____ tightening margin-lending caps.",
+      "options": [
+        "upon ... into",
+        "into ... upon",
+        "to ... over",
+        "for ... with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Resolve ... into' means to break down or analyze into constituent parts, whereas 'be resolved upon' means to be firmly determined on a course of action.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q32",
+      "question": "Identify the segment with a preposition error:\n(A) Threatened with exclusion from the upstream basin, (B) downstream provinces resolved to resort upon (C) binding multilateral arbitration before (D) the Permanent Court in The Hague.",
+      "options": [
+        "(A) Threatened with exclusion from the upstream basin",
+        "(B) downstream provinces resolved to resort upon",
+        "(C) binding multilateral arbitration before",
+        "(D) the Permanent Court in The Hague."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Resort' always takes 'to' when turning to a fallback measure or legal action ('resort to binding arbitration'), never 'upon' or 'into'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q33",
+      "question": "Even his sharpest parliamentary critics retained genuine respect _____ the late finance minister's intellectual rigour during budget debates.",
+      "options": [
+        "for",
+        "toward",
+        "of",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "The noun 'respect' (meaning admiration or esteem) takes 'for' ('respect for his rigour'). 'Respect of' is wrong here (note the separate phrase 'in respect of').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q34",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "Although junior in respect to age, she outranks three deputies in respect of seniority and wishes to confer with respect of the audit charter.",
+        "Although junior in respect of age, she outranks three deputies with respect to seniority and wishes to confer in respect for the audit charter.",
+        "Although junior with respect of age, she outranks three deputies in respect to tenure, and we held a briefing with respect on the new audit charter.",
+        "Although junior in respect of age, she outranks three deputies in respect of tenure, and we held a briefing with respect to the new audit charter."
+      ],
+      "correctIndex": 3,
+      "explanation": "The two correct idiomatic phrases are 'in respect of' (regarding a specific point/attribute) and 'with respect to' (concerning a matter). Mixing them into 'with respect of' or 'in respect to' violates the pairing.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q35",
+      "question": "While cross-examining hostile witnesses, a seasoned appellate advocate remains unfailingly respectful _____ the bench's procedural rulings.",
+      "options": [
+        "with",
+        "to",
+        "of",
+        "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "In standard appropriate-preposition usage, 'respectful to' (elders, superiors, or institutions) expresses courteous deference ('respectful to the bench'). 'With' and 'for' are incorrect.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q36",
+      "question": "Econometric data indicate that rural manufacturing wages rarely respond rapidly _____ modest reductions in urban policy interest rates.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "toward"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Respond' always takes 'to' when reacting to a stimulus, policy, or call ('respond to reductions'). 'Toward' and 'for' are distractors.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q37",
+      "question": "Under the updated Bank Company Act, the managing director is legally responsible _____ the board of directors _____ any breach of single-borrower exposure limits.",
+      "options": [
+        "for ... to",
+        "with ... over",
+        "before ... of",
+        "to ... for"
+      ],
+      "correctIndex": 3,
+      "explanation": "One is 'responsible to' a superior body or authority 'for' an action, duty, or outcome ('responsible to the board for any breach'). Reversing them ('for ... to') fails.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q38",
+      "question": "Whether the sovereign guarantee is invoked rests entirely _____ the finance ministry's discretion, though investors continue to rest _____ the treasury's written undertaking.",
+      "options": [
+        "with ... upon",
+        "upon ... with",
+        "in ... to",
+        "at ... over"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Rest with' means to depend on someone's authority or decision ('rests with the ministry'), whereas 'rest upon' means to rely confidently on a promise or assurance ('rest upon the undertaking').",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q39",
+      "question": "Identify the segment with a preposition error:\n(A) Upon quashing the unlawful attachment order, (B) the High Court bench directed that (C) the customs collectorate restore the seized consignment into (D) its rightful importer without demurrage.",
+      "options": [
+        "(A) Upon quashing the unlawful attachment order",
+        "(B) the High Court bench directed that",
+        "(C) the customs collectorate restore the seized consignment into",
+        "(D) its rightful importer without demurrage."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Restore' takes 'to' when returning property or rights to the lawful owner ('restore the consignment to its rightful importer'), never 'into'.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q40",
+      "question": "Under the central bank's foreign-exchange guidelines, access to the concessional export-development fund is restricted exclusively _____ verified value-added manufacturers.",
+      "options": [
+        "for",
+        "to",
+        "among",
+        "with"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Restrict ... to' limits eligibility or access to a specified group ('restricted to verified manufacturers'). 'For' and 'among' are common traps.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q41",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "Lax credit appraisal often results from ballooning non-performing loans, just as severe capital erosion results in reckless insider lending.",
+        "Lax credit appraisal often results into ballooning non-performing loans, while the final result from the audit remains confidential.",
+        "The result for the forensic audit shows that systemic insolvency results of reckless lending rather than external shocks.",
+        "The result of the forensic audit confirms that capital erosion often results from reckless lending, which in turn results in systemic insolvency."
+      ],
+      "correctIndex": 3,
+      "explanation": "Noun 'result of' gives the outcome; 'result from' introduces the cause ('erosion results from reckless lending'); 'result in' introduces the effect ('lending results in insolvency'). Option D nails all three.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q42",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "After retiring out of judicial service under a modest pension, the former justice retired to deep solitude before retiring in bed.",
+        "After retiring of judicial service with a modest pension, the former justice retired at quiet solitude for the rest of his life.",
+        "After retiring from judicial service on a modest pension, the former justice retired into quiet solitude rather than entering corporate lobbying.",
+        "After retiring from judicial service at a modest pension, the former justice retired upon quiet solitude in his ancestral village."
+      ],
+      "correctIndex": 2,
+      "explanation": "One 'retires from' active service 'on' a pension, and 'retires into' solitude/private life (or 'retires to' bed). 'Retiring out of/of' and 'at/under a pension' are erroneous.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
+    },
+    {
+      "id": "english-prep-09-q-r-q43",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
+      "options": [
+        "Rather than taking revenge on the whistleblower for disclosing the accounting fraud, the board enacted stronger compliance controls.",
+        "Rather than taking revenge against the whistleblower over disclosing the accounting fraud, the board enacted stronger compliance controls.",
+        "Rather than taking revenge upon the whistleblower about disclosing the accounting fraud, the board enacted stronger compliance controls.",
+        "Rather than taking revenge to the whistleblower of disclosing the accounting fraud, the board enacted stronger compliance controls."
+      ],
+      "correctIndex": 0,
+      "explanation": "The idiomatic pattern is 'take revenge on [a person] for [an act/offense]'. 'Revenge against/to' and 'over/about/of' fail this exact pairing.",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q44",
-      "question": "The grateful manager rewarded the honest guard _____ a handsome bonus for his bravery.",
+      "question": "Identify the segment with a preposition error:\n(A) For her decisive leadership during the interbank liquidity crisis, (B) the board praised her prudence and (C) rewarded the treasurer by a senior directorship (D) in charge of asset-liability management.",
       "options": [
-        "by",
-        "with",
-        "to",
-        "from"
+        "(A) For her decisive leadership during the interbank liquidity crisis",
+        "(B) the board praised her prudence and",
+        "(C) rewarded the treasurer by a senior directorship",
+        "(D) in charge of asset-liability management."
       ],
-      "correctIndex": 1,
-      "explanation": "The pattern is 'reward [someone] with [a gift/prize] for [a service]'.",
+      "correctIndex": 2,
+      "explanation": "The active structure is 'reward [someone] with [a prize/post] for [service]', so 'by a senior directorship' must be 'with a senior directorship'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q45",
-      "question": "Fresh oranges and guavas are naturally rich _____ vitamin C.",
+      "question": "Geologists confirmed that the offshore basin is exceptionally rich _____ deep-water natural gas reserves capable of lowering industrial energy imports.",
       "options": [
-        "with",
         "of",
-        "in",
-        "by"
+        "with",
+        "by",
+        "in"
       ],
-      "correctIndex": 2,
-      "explanation": "'Rich' takes 'in' when describing abundance in minerals, vitamins, or resources.",
+      "correctIndex": 3,
+      "explanation": "'Rich in' expresses abundance of natural resources, minerals, or qualities ('rich in gas reserves'). 'Rich with' and 'rich of' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q46",
-      "question": "Daily exercise and early rising will help you get rid _____ laziness.",
+      "question": "Identify the segment with a preposition error:\n(A) Having struggled to get rid from (B) legacy non-performing loans carried on (C) their balance sheets for years, (D) state banks finally initiated bulk asset auctions.",
       "options": [
-        "of",
-        "from",
-        "with",
-        "by"
+        "(A) Having struggled to get rid from",
+        "(B) legacy non-performing loans carried on",
+        "(C) their balance sheets for years",
+        "(D) state banks finally initiated bulk asset auctions."
       ],
       "correctIndex": 0,
-      "explanation": "'Get rid of' (or 'rid of') always uses 'of' before the unwanted thing.",
+      "explanation": "'Rid' always takes 'of' ('get rid of legacy loans'), never 'from' (even though 'free from' takes 'from').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter R"
     },
     {
       "id": "english-prep-09-q-r-q47",
-      "question": "Two masked robbers stopped the traveler and robbed him _____ his watch and cash.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "from",
-        "with",
-        "by",
-        "of"
+        "Investigators proved that a coordinated cyber syndicate had robbed the clearing bank from forty million dollars in reserves.",
+        "Investigators proved that a coordinated cyber syndicate had robbed the clearing bank of forty million dollars in reserves.",
+        "Investigators proved that a coordinated cyber syndicate had robbed forty million dollars off the clearing bank's reserves.",
+        "Investigators proved that a coordinated cyber syndicate had robbed the clearing bank with forty million dollars in reserves."
       ],
-      "correctIndex": 3,
-      "explanation": "We 'steal [a thing] from [a person]', but we 'rob [a person] of [a thing]'.",
+      "correctIndex": 1,
+      "explanation": "The verb 'rob' takes the pattern 'rob [victim] of [property/sum]' ('robbed the bank of forty million dollars'). 'Rob ... from/off/with' is incorrect (unlike 'steal [thing] from [victim]').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter R"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter R"
     }
   ],
   "written": []

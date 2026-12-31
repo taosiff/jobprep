@@ -580,22 +580,22 @@
   "mcqs": [
     {
       "id": "english-prep-02-a2-q1",
-      "question": "Even after hours of calm discussion, he remained not amenable _____ reason.",
+      "question": "Unlike previous corporate defaulters, the newly restructured textile conglomerate proved remarkably amenable _____ independent forensic oversight.",
       "options": [
         "to",
         "with",
         "for",
-        "at"
+        "by"
       ],
       "correctIndex": 0,
-      "explanation": "'Amenable' always takes 'to' when meaning willing to listen to or obey reason/advice.",
+      "explanation": "'Amenable' always takes 'to' when meaning willing to accept advice, discipline, or oversight ('amenable to oversight'). 'With' and 'for' are incorrect distractors.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q2",
-      "question": "Her polite excuse really amounted _____ a complete refusal of our offer.",
+      "question": "Senior legal counsel cautioned the directors that deliberately withholding material audit disclosures could legally amount _____ willful corporate fraud.",
       "options": [
         "into",
         "to",
@@ -603,595 +603,595 @@
         "with"
       ],
       "correctIndex": 1,
-      "explanation": "'Amount to' means to equal or have the same practical meaning as.",
+      "explanation": "'Amount to' means to be equivalent in effect or legal significance ('amount to fraud'). 'Into' and 'with' are unidiomatic here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q3",
-      "question": "The little children were hugely amused _____ the magician's funny tricks.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "on",
-        "to",
-        "at",
-        "for"
+        "Even seasoned diplomats were visibly amused for the envoy's dry remark about bureaucratic inertia.",
+        "Even seasoned diplomats were visibly amused of the envoy's dry remark about bureaucratic inertia.",
+        "Even seasoned diplomats were visibly amused at the envoy's dry remark about bureaucratic inertia.",
+        "Even seasoned diplomats were visibly amused into the envoy's dry remark about bureaucratic inertia."
       ],
       "correctIndex": 2,
-      "explanation": "'Amused' takes 'at', 'by', or 'with' when entertained by something funny.",
+      "explanation": "'Amused' takes 'at', 'by', or 'with' ('amused at the remark'), never 'for', 'of', or 'into'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q4",
-      "question": "My brother is still angry _____ me for breaking his headphones.",
+      "question": "The board chairman was openly angry _____ the chief risk officer, yet he appeared even angrier _____ the glaring failure to hedge foreign-exchange liabilities.",
       "options": [
-        "at",
-        "on",
-        "to",
-        "with"
+        "at ... with",
+        "for ... about",
+        "on ... at",
+        "with ... at"
       ],
       "correctIndex": 3,
-      "explanation": "Use 'angry with' a person, 'for' the action done, and 'at/about' a thing or situation.",
+      "explanation": "Use 'angry with' before a person ('with the chief risk officer') and 'angry at' (or 'about') before a thing, conduct, or failure ('at the glaring failure').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q5",
-      "question": "Please annex this signed receipt _____ the official application letter.",
+      "question": "Before notarizing the bilateral transit agreement, registry clerks must formally annex the revised customs valuation schedule _____ the principal treaty.",
       "options": [
         "to",
         "with",
-        "on",
-        "in"
+        "upon",
+        "into"
       ],
       "correctIndex": 0,
-      "explanation": "'Annex ... to ...' means to attach or append an extra document onto a main one.",
+      "explanation": "'Annex ... to ...' is used when appending an additional schedule, slip, or clause onto a primary document. 'With' and 'into' are traps.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q6",
-      "question": "The quiet librarian was clearly annoyed _____ the student's loud conduct.",
+      "question": "Identify the segment with a preposition error:\n(A) Already strained by protracted tariff negotiations, (B) the trade delegation grew visibly annoyed upon (C) the abrupt withdrawal of (D) previously agreed customs concessions.",
       "options": [
-        "with",
-        "at",
-        "to",
-        "of"
+        "(A) Already strained by protracted tariff negotiations",
+        "(B) the trade delegation grew visibly annoyed upon",
+        "(C) the abrupt withdrawal of",
+        "(D) previously agreed customs concessions"
       ],
       "correctIndex": 1,
-      "explanation": "Use 'annoyed at' for behavior or conduct, and 'annoyed with' for a person.",
+      "explanation": "'Annoyed' takes 'at' before an event, remark, or conduct ('annoyed at the withdrawal') and 'with' before a person—never 'upon'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q7",
-      "question": "Every officer must answer _____ their own conduct before the board.",
+      "question": "Although the seized consignment clearly answers _____ the manifest description, the clearing agent must still answer _____ the missing customs seals.",
       "options": [
-        "to",
-        "at",
-        "for",
-        "of"
+        "for ... to",
+        "with ... for",
+        "to ... for",
+        "to ... about"
       ],
       "correctIndex": 2,
-      "explanation": "'Answer for' means to explain or take responsibility for one's actions; 'answer to' means respond to a call or match a description.",
+      "explanation": "'Answer to' means to correspond to or match a description, whereas 'answer for' means to be held accountable or explain a fault.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q8",
-      "question": "Many doctors develop a strong antipathy _____ smoking after seeing its harm.",
+      "question": "While the senior magistrate harbored a settled antipathy _____ speculative derivatives trading, he bore no personal antipathy _____ the defense counsel.",
       "options": [
-        "with",
-        "from",
-        "of",
-        "to"
+        "against ... of",
+        "for ... with",
+        "with ... to",
+        "to ... against"
       ],
       "correctIndex": 3,
-      "explanation": "'Antipathy' takes 'to' (or 'against' for a person) to express strong dislike.",
+      "explanation": "Use 'antipathy to' for things, practices, or habits ('antipathy to trading'), and 'antipathy against' (or 'to') when speaking of hostility toward a person.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q9",
-      "question": "Before the viva results came out, every candidate felt anxious _____ the outcome.",
+      "question": "While bondholders remain deeply anxious _____ widening fiscal deficits, emerging-market issuers remain equally anxious _____ an immediate upgrade in sovereign ratings.",
       "options": [
-        "about",
-        "to",
-        "at",
-        "of"
+        "about ... for",
+        "for ... about",
+        "of ... to",
+        "over ... with"
       ],
       "correctIndex": 0,
-      "explanation": "'Anxious about' means worried or uneasy, whereas 'anxious for' means eagerly desiring something.",
+      "explanation": "'Anxious about' expresses worry or apprehension ('about widening deficits'), whereas 'anxious for' expresses eager desire or longing ('for an upgrade').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q10",
-      "question": "He politely apologised _____ his supervisor for submitting the report late.",
+      "question": "Identify the segment with a preposition error:\n(A) In a formal disclosure to the stock exchange, (B) the brokerage house apologised before retail investors (C) for the algorithmic settlement delay (D) during Tuesday's closing auction.",
       "options": [
-        "at",
-        "to",
-        "with",
-        "before"
+        "(A) In a formal disclosure to the stock exchange",
+        "(B) the brokerage house apologised before retail investors",
+        "(C) for the algorithmic settlement delay",
+        "(D) during Tuesday's closing auction"
       ],
       "correctIndex": 1,
-      "explanation": "You always 'apologise to' a person 'for' a mistake or delay.",
+      "explanation": "'Apologise' always takes 'to' before the offended party ('apologised to retail investors') and 'for' before the fault. 'Apologised before' is incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q11",
-      "question": "The lawyer announced that her client would appeal _____ the harsh decision.",
+      "question": "Aggrieved minority shareholders resolved to appeal _____ the Appellate Division _____ the arbitrary suspension of annual dividend payouts.",
       "options": [
-        "to",
-        "for",
-        "against",
-        "with"
+        "before ... for",
+        "at ... over",
+        "to ... against",
+        "for ... against"
       ],
       "correctIndex": 2,
-      "explanation": "Use 'appeal against' a ruling/decision, 'appeal to' a person/court, and 'appeal for' help/redress.",
+      "explanation": "Use 'appeal to' a higher court or authority, 'for' help or relief, and 'against' an adverse ruling or decision ('appeal to ... against ...').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q12",
-      "question": "The accused man finally appeared _____ the magistrate's court this morning.",
+      "question": "Summoned to appear _____ the parliamentary public-accounts committee, the former managing director offered justifications that appeared _____ independent auditors wholly unconvincing.",
       "options": [
-        "in",
-        "to",
-        "on",
-        "before"
+        "in ... before",
+        "at ... for",
+        "to ... before",
+        "before ... to"
       ],
       "correctIndex": 3,
-      "explanation": "'Appear before' means to present oneself publicly in front of a judge or court.",
+      "explanation": "'Appear before' means to stand formally in front of a court or tribunal, while 'appear to' means to seem to an observer ('appeared to auditors').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q13",
-      "question": "After recovering from the flu, she had very little appetite _____ spicy food.",
+      "question": "Amid elevated global bond yields and geopolitical uncertainty, institutional asset managers displayed scant appetite _____ unrated frontier-market equities.",
       "options": [
         "for",
         "of",
         "to",
-        "in"
+        "towards"
       ],
       "correctIndex": 0,
-      "explanation": "'Appetite' always takes 'for' before food or anything strongly desired.",
+      "explanation": "The noun 'appetite' always takes 'for' ('appetite for equities'), never 'of' or 'to'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q14",
-      "question": "I applied _____ the Headmaster for three days' sick leave.",
+      "question": "Any payment-service startup seeking regulatory sandbox entry must formally apply _____ the Payment Systems Department _____ a provisional operating license.",
       "options": [
-        "at",
-        "to",
-        "with",
-        "before"
+        "at ... to",
+        "to ... for",
+        "for ... to",
+        "with ... for"
       ],
       "correctIndex": 1,
-      "explanation": "You 'apply to' an authority or person 'for' a job, grant, or leave.",
+      "explanation": "'Apply to' specifies the authority or office receiving the request, and 'for' indicates the post, leave, or license requested.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q15",
-      "question": "Following the final interview, she was appointed _____ the post of Assistant Director.",
+      "question": "Identify the segment with a preposition error:\n(A) Following an exhaustive vetting process, (B) a veteran monetary economist was appointed on (C) the newly created post of (D) chief macroprudential advisor.",
       "options": [
-        "in",
-        "on",
-        "to",
-        "for"
+        "(A) Following an exhaustive vetting process",
+        "(B) a veteran monetary economist was appointed on",
+        "(C) the newly created post of",
+        "(D) chief macroprudential advisor"
       ],
-      "correctIndex": 2,
-      "explanation": "'Appointed' takes 'to' before a specific post or office.",
+      "correctIndex": 1,
+      "explanation": "'Appointed' takes 'to' before an official post or position ('appointed to the post'), never 'on' or 'in'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q16",
-      "question": "In that sentence, the second noun phrase stands in apposition _____ the first.",
+      "question": "In statutory drafting, an explanatory parenthetical clause frequently stands in direct apposition _____ the antecedent noun phrase it defines.",
       "options": [
+        "of",
         "for",
-        "on",
-        "at",
-        "to"
+        "to",
+        "against"
       ],
-      "correctIndex": 3,
-      "explanation": "'Apposition' takes 'to' or 'with' when one phrase sits beside another to explain it.",
+      "correctIndex": 2,
+      "explanation": "'In apposition' takes 'to' (or 'with') when one grammatical element sits beside another to explain it ('in apposition to the noun phrase'). 'Of' and 'for' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q17",
-      "question": "Without proper preparation, students naturally feel apprehensive _____ failure.",
+      "question": "Citing fragile shipping corridors, multinational corporate treasurers grew increasingly apprehensive _____ an abrupt tightening in trade-finance credit lines.",
       "options": [
-        "of",
-        "about",
         "for",
-        "from"
+        "about",
+        "from",
+        "of"
       ],
-      "correctIndex": 0,
-      "explanation": "'Apprehensive' takes 'of' when meaning fearful or anxious about a bad outcome.",
+      "correctIndex": 3,
+      "explanation": "'Apprehensive' pairs with 'of' when expressing fear or anxiety about a negative outcome ('apprehensive of a tightening'). 'For' and 'from' fail here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q18",
-      "question": "All branch managers were duly apprised _____ the sudden policy change.",
+      "question": "Under mandatory capital-market disclosure norms, listed corporations must promptly apprise shareholders _____ any material litigation threatening net earnings.",
       "options": [
-        "with",
         "of",
         "about",
-        "to"
+        "with",
+        "for"
       ],
-      "correctIndex": 1,
-      "explanation": "'Apprise' takes 'of' (inform someone of an event or fact).",
+      "correctIndex": 0,
+      "explanation": "'Apprise (someone) of (something)' is the formal equivalent of 'inform someone of'. Unlike 'inform', 'apprise' strictly requires 'of', not 'about' or 'with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q19",
-      "question": "Keep your speech short, respectful, and appropriate _____ the solemn occasion.",
+      "question": "Identify the segment with a preposition error:\n(A) Senior arbitrators reminded counsel that (B) inflammatory partisan remarks were scarcely appropriate with (C) the solemnity of (D) a sovereign investment tribunal.",
       "options": [
-        "with",
-        "at",
-        "to",
-        "of"
+        "(A) Senior arbitrators reminded counsel that",
+        "(B) inflammatory partisan remarks were scarcely appropriate with",
+        "(C) the solemnity of",
+        "(D) a sovereign investment tribunal"
       ],
-      "correctIndex": 2,
-      "explanation": "'Appropriate' takes 'to' (or 'for') when fitting a particular occasion.",
+      "correctIndex": 1,
+      "explanation": "'Appropriate' takes 'to' (or 'for') when fitting an occasion or setting ('appropriate to the solemnity'), never 'with'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q20",
-      "question": "The young accountant is remarkably apt _____ quick mental figures.",
+      "question": "Although the junior actuary is remarkably apt _____ theoretical probability, her colleagues note she is even more apt _____ rapid mental stress-testing during live auctions.",
       "options": [
-        "for",
-        "to",
-        "with",
-        "at"
+        "at ... in",
+        "for ... at",
+        "in ... at",
+        "to ... in"
       ],
-      "correctIndex": 3,
-      "explanation": "Use 'apt at' for quick specific skills like figures, and 'apt in' for broader subjects like mathematics.",
+      "correctIndex": 2,
+      "explanation": "Use 'apt in' for a broad academic subject ('apt in probability') and 'apt at' for a quick practical skill or task ('apt at rapid calculations').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q21",
-      "question": "She showed an early aptitude _____ music and learned five instruments.",
+      "question": "Standardized bank-recruitment batteries evaluate whether candidates possess genuine quantitative aptitude _____ complex credit-risk modeling.",
       "options": [
-        "for",
         "in",
         "at",
-        "of"
+        "to",
+        "for"
       ],
-      "correctIndex": 0,
-      "explanation": "The noun 'aptitude' always takes 'for' before a natural talent or skill.",
+      "correctIndex": 3,
+      "explanation": "While the adjective 'apt' takes 'in/at', the noun 'aptitude' always takes 'for' before the skill or field ('aptitude for modeling').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q22",
-      "question": "You should never feel ashamed _____ asking honest questions in class.",
+      "question": "Identify the segment with a preposition error:\n(A) Following the leak of internal compliance memos, (B) reputable syndicate partners felt deeply ashamed from (C) their inadvertent association with (D) an unverified offshore intermediary.",
       "options": [
-        "for",
-        "of",
-        "at",
-        "from"
+        "(A) Following the leak of internal compliance memos",
+        "(B) reputable syndicate partners felt deeply ashamed from",
+        "(C) their inadvertent association with",
+        "(D) an unverified offshore intermediary"
       ],
       "correctIndex": 1,
-      "explanation": "'Ashamed' always takes 'of' before what causes embarrassment or guilt.",
+      "explanation": "'Ashamed' always takes 'of' ('ashamed of their association'), never 'from'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q23",
-      "question": "In an emergency, he asked a small loan _____ his neighbour.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "to",
-        "from",
-        "of",
-        "for"
+        "Facing acute working-capital strain, the municipal utility asked an emergency bridge guarantee for the national treasury.",
+        "Facing acute working-capital strain, the municipal utility asked an emergency bridge guarantee to the national treasury.",
+        "Facing acute working-capital strain, the municipal utility asked an emergency bridge guarantee with the national treasury.",
+        "Facing acute working-capital strain, the municipal utility asked an emergency bridge guarantee of the national treasury."
       ],
-      "correctIndex": 2,
-      "explanation": "When the thing requested comes right after 'ask' ('asked a loan'), use 'of' before the person.",
+      "correctIndex": 3,
+      "explanation": "When the requested item directly follows 'ask' ('asked a guarantee'), use 'of' before the person or body ('of the treasury'). Use 'for' only when the person precedes the item ('asked the treasury for a guarantee').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q24",
-      "question": "In an emergency, he asked his neighbour _____ a small loan.",
+      "question": "Before syndicating the municipal infrastructure bond, the lead arranger formally asked the port authority _____ audited five-year cash-flow projections.",
       "options": [
         "of",
+        "for",
         "to",
-        "about",
-        "for"
+        "about"
       ],
-      "correctIndex": 3,
-      "explanation": "When the person comes right after 'ask' ('asked his neighbour'), use 'for' before the thing requested.",
+      "correctIndex": 1,
+      "explanation": "When the person or institution follows 'ask' directly ('asked the authority'), use 'for' before the thing requested ('for projections'). Contrast this with 'ask <thing> of <person>'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q25",
-      "question": "Your old classmate called this morning and asked _____ your health.",
+      "question": "At the conclusion of the bilateral economic summit, the visiting finance minister courteously asked _____ the convalescing central bank governor's health.",
       "options": [
-        "after",
+        "for",
         "of",
-        "to",
-        "at"
+        "after",
+        "on"
       ],
-      "correctIndex": 0,
-      "explanation": "'Ask after' (or 'ask about') means to inquire politely about someone's health or well-being.",
+      "correctIndex": 2,
+      "explanation": "'Ask after' (or 'ask about') means to inquire politely regarding someone's health or well-being. 'Ask for' means to request something, not inquire after health.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q26",
-      "question": "Many bright graduates aspire _____ a high post in Bangladesh Bank.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "for",
-        "to",
-        "at",
-        "of"
+        "Few emerging financial hubs can realistically aspire for the regulatory credibility enjoyed by established clearing houses.",
+        "Few emerging financial hubs can realistically aspire of the regulatory credibility enjoyed by established clearing houses.",
+        "Few emerging financial hubs can realistically aspire in the regulatory credibility enjoyed by established clearing houses.",
+        "Few emerging financial hubs can realistically aspire to the regulatory credibility enjoyed by established clearing houses."
       ],
-      "correctIndex": 1,
-      "explanation": "The verb 'aspire' takes 'to' or 'after', whereas the noun 'aspiration' takes 'for' or 'after'.",
+      "correctIndex": 3,
+      "explanation": "The verb 'aspire' takes 'to' or 'after' ('aspire to credibility'), whereas 'for' belongs to the noun 'aspiration', not the verb 'aspire'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q27",
-      "question": "The modest monk had no aspiration _____ worldly riches or fame.",
+      "question": "Despite decades of steady manufacturing expansion, the landlocked republic harbored no realistic aspiration _____ becoming a regional maritime transshipment hub.",
       "options": [
+        "for",
         "to",
         "of",
-        "for",
-        "with"
+        "at"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'aspiration' takes 'for' or 'after' before what is desired.",
+      "correctIndex": 0,
+      "explanation": "Watch the noun-verb shift: while the verb 'aspire' takes 'to/after', the noun 'aspiration' takes 'for' or 'after' ('aspiration for becoming'), not 'to'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q28",
-      "question": "After reviewing the budget, the board assented _____ the proposal.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "with",
-        "on",
-        "for",
-        "to"
+        "After reviewing the constitutional safeguards, the upper chamber formally assented with the sovereign debt-ceiling bill.",
+        "After reviewing the constitutional safeguards, the upper chamber formally assented to the sovereign debt-ceiling bill.",
+        "After reviewing the constitutional safeguards, the upper chamber formally assented on the sovereign debt-ceiling bill.",
+        "After reviewing the constitutional safeguards, the upper chamber formally assented for the sovereign debt-ceiling bill."
       ],
-      "correctIndex": 3,
-      "explanation": "'Assent' always takes 'to' when agreeing to a proposal, plan, or request.",
+      "correctIndex": 1,
+      "explanation": "'Assent' always takes 'to' when formally approving or agreeing to a bill, proposal, or request ('assented to the bill'). 'With', 'on', and 'for' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q29",
-      "question": "The team leader assigned the toughest coding task _____ me.",
+      "question": "To preclude internal conflicts of interest, the banking regulator assigned the special forensic inspection _____ an independent out-of-state audit consortium.",
       "options": [
-        "to",
         "for",
-        "on",
-        "with"
+        "with",
+        "to",
+        "upon"
       ],
-      "correctIndex": 0,
-      "explanation": "'Assign ... to ...' means to allot a duty or task to a person.",
+      "correctIndex": 2,
+      "explanation": "'Assign ... to ...' is required when delegating a duty, task, or jurisdiction to a person or team. 'For' and 'upon' are incorrect distractors.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q30",
-      "question": "Witnesses testified that he was closely associated _____ the main suspect in the plot.",
+      "question": "Forensic investigators established that three offshore nominee directors were closely associated _____ the former procurement chief _____ the inflated tender scheme.",
       "options": [
-        "to",
-        "with",
-        "by",
-        "for"
+        "to ... for",
+        "in ... with",
+        "by ... at",
+        "with ... in"
       ],
-      "correctIndex": 1,
-      "explanation": "Use 'associated with' a person and 'in' a business, plot, or activity.",
+      "correctIndex": 3,
+      "explanation": "Use 'associated with' before the partner or accomplice and 'in' before the shared enterprise, project, or conspiracy ('associated with X in the scheme').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q31",
-      "question": "Before the trek began, the guide assured us _____ his full support.",
+      "question": "Identify the segment with a preposition error:\n(A) During the emergency press briefing, (B) the central bank spokesperson assured depositors for (C) full statutory protection of (D) insured retail balances.",
       "options": [
-        "for",
-        "with",
-        "of",
-        "to"
+        "(A) During the emergency press briefing",
+        "(B) the central bank spokesperson assured depositors for",
+        "(C) full statutory protection of",
+        "(D) insured retail balances"
       ],
-      "correctIndex": 2,
-      "explanation": "'Assure (someone) of (something)' means to promise or make someone confident about it.",
+      "correctIndex": 1,
+      "explanation": "'Assure (someone)' always takes 'of' before the thing promised ('assured depositors of full protection'), never 'for' or 'about'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q32",
-      "question": "Even the veteran rescuers were astonished _____ the young swimmer's courage.",
+      "question": "Identify the segment with a preposition error:\n(A) Even veteran bond strategists were astonished on (B) the abruptness of (C) the sovereign yield inversion (D) following the surprise rate hike.",
       "options": [
-        "on",
-        "to",
-        "with",
-        "at"
+        "(A) Even veteran bond strategists were astonished on",
+        "(B) the abruptness of",
+        "(C) the sovereign yield inversion",
+        "(D) following the surprise rate hike"
       ],
-      "correctIndex": 3,
-      "explanation": "'Astonished' takes 'at' when expressing great surprise at something.",
+      "correctIndex": 0,
+      "explanation": "'Astonished' takes 'at' (or 'by') before the surprising event ('astonished at the abruptness'), never 'on'.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q33",
-      "question": "He worked tirelessly to atone _____ the mistakes of his youth.",
+      "question": "Consumer-protection advocates insisted that hefty restitution fines alone cannot adequately atone _____ years of predatory micro-lending practices.",
       "options": [
-        "for",
         "of",
         "to",
-        "at"
+        "for",
+        "on"
       ],
-      "correctIndex": 0,
-      "explanation": "'Atone' always takes 'for' (to make amends for a sin or mistake).",
+      "correctIndex": 2,
+      "explanation": "'Atone' always takes 'for' ('atone for predatory practices') when making amends for a wrong or offense. 'Of' and 'to' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q34",
-      "question": "Remember to attach your passport-size photograph _____ the registration form.",
+      "question": "No syndicated loan disbursal instruction is valid unless the borrower attaches a certified tax-clearance certificate _____ the formal drawdown request.",
       "options": [
         "with",
-        "to",
         "on",
-        "at"
+        "to",
+        "into"
       ],
-      "correctIndex": 1,
-      "explanation": "'Attach ... to ...' means to fasten or join one item onto another.",
+      "correctIndex": 2,
+      "explanation": "'Attach ... to ...' is the proper pairing when fastening or appending a supporting document onto another. 'With' is a frequent distractor.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q35",
-      "question": "Just before the final exam, the poor boy was attacked _____ a sudden high fever.",
+      "question": "While transporting bullion near the border outpost, the armored courier was attacked _____ armed insurgents hours before its commander was attacked _____ acute dengue fever.",
       "options": [
-        "by",
-        "from",
-        "with",
-        "of"
+        "with ... by",
+        "by ... by",
+        "from ... with",
+        "by ... with"
       ],
-      "correctIndex": 2,
-      "explanation": "Use 'attacked with' for an illness or fever, and 'attacked by' for a person or animal.",
+      "correctIndex": 3,
+      "explanation": "Use 'attacked by' for a physical assailant (person, robber, animal) and 'attacked with' when a sudden illness or fever strikes someone.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q36",
-      "question": "Through quiet perseverance, the scholar attained _____ true greatness.",
+      "question": "Only through decades of disciplined fiscal stewardship and transparent governance can a developing central bank attain _____ enduring international credibility.",
       "options": [
+        "to",
         "at",
-        "for",
-        "in",
-        "to"
+        "with",
+        "into"
       ],
-      "correctIndex": 3,
-      "explanation": "'Attain to' means to reach or achieve a high level after effort.",
+      "correctIndex": 0,
+      "explanation": "'Attain' takes 'to' (or a direct object without a preposition) when reaching a high status, rank, or excellence ('attain to credibility'). 'At' and 'into' are incorrect.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q37",
-      "question": "Two dedicated nurses attended _____ the recovering patient day and night.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "upon",
-        "to",
-        "at",
-        "for"
+        "While senior clinicians attended to the convalescing diplomat, administrative aides attended upon the incoming diplomatic cables.",
+        "While senior clinicians attended upon the convalescing diplomat, administrative aides attended to the incoming diplomatic cables.",
+        "While senior clinicians attended at the convalescing diplomat, administrative aides attended for the incoming diplomatic cables.",
+        "While senior clinicians attended for the convalescing diplomat, administrative aides attended on the incoming diplomatic cables."
       ],
-      "correctIndex": 0,
-      "explanation": "'Attend upon' (or 'on') means to serve or look after someone; 'attend to' means listen/pay attention; 'attend at' means be present/wait at a place.",
+      "correctIndex": 1,
+      "explanation": "'Attend on/upon' means to nurse, serve, or wait on a person ('attended upon the diplomat'), whereas 'attend to' means to pay attention to or deal with a task ('attended to the cables').",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q38",
-      "question": "The manager unfairly attributed the entire financial loss _____ the junior clerk.",
-      "options": [
-        "on",
-        "to",
-        "with",
-        "for"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Attribute ... to ...' means to regard something as caused by or belonging to someone.",
-      "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
-    },
-    {
-      "id": "english-prep-02-a2-q39",
-      "question": "Professor Rahman is widely regarded as a leading authority _____ national education policy.",
+      "question": "Macroeconomic researchers largely attributed the unexpected third-quarter export contraction _____ synchronized monetary tightening in major buyer markets.",
       "options": [
         "for",
-        "over",
         "on",
+        "to",
         "with"
       ],
       "correctIndex": 2,
-      "explanation": "Use 'authority on' for an expert in a subject, 'authority for' for evidence, and 'authority over' for control.",
+      "explanation": "'Attribute ... to ...' assigns a result or loss to a specific cause ('attributed the contraction to tightening'). 'On' and 'with' are wrong.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
+    },
+    {
+      "id": "english-prep-02-a2-q39",
+      "question": "Widely cited as a foremost authority _____ sovereign insolvency law, the jurist grounded her arbitral opinion on the authority _____ settled treaty precedents.",
+      "options": [
+        "of ... on",
+        "for ... over",
+        "in ... with",
+        "on ... of"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use 'authority on' for a subject-matter expert ('authority on insolvency law') and 'on the authority of' when citing an authoritative source or text ('authority of precedents').",
+      "examTaker": "IBA",
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q40",
-      "question": "In the old legend, the prince vowed to avenge himself _____ his treacherous uncle.",
+      "question": "Choose the sentence that uses prepositions CORRECTLY:",
       "options": [
-        "at",
-        "to",
-        "over",
-        "on"
+        "Vowing never to let the breach go unpunished, the ousted director sought to avenge himself on his former partners through aggressive litigation.",
+        "Vowing never to let the breach go unpunished, the ousted director sought to avenge himself against his former partners through aggressive litigation.",
+        "Vowing never to let the breach go unpunished, the ousted director sought to avenge himself to his former partners through aggressive litigation.",
+        "Vowing never to let the breach go unpunished, the ousted director sought to avenge himself for his former partners through aggressive litigation."
       ],
-      "correctIndex": 3,
-      "explanation": "'Avenge oneself on' means to take revenge on someone.",
+      "correctIndex": 0,
+      "explanation": "'Avenge (oneself)' takes 'on' before the wrongdoer ('avenge himself on his partners'). 'Against', 'to', and 'for' are incorrect here.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "Analytical",
+      "yearTag": "IBA Hard • Letter A"
     },
     {
       "id": "english-prep-02-a2-q41",
-      "question": "Every bank candidate must be fully aware _____ recent monetary policy updates.",
+      "question": "Identify the segment with a preposition error:\n(A) Although senior underwriters were fully aware about (B) the borrower's unhedged dollar liabilities, (C) they nonetheless approved (D) the syndicated credit extension.",
       "options": [
-        "of",
-        "about",
-        "for",
-        "with"
+        "(A) Although senior underwriters were fully aware about",
+        "(B) the borrower's unhedged dollar liabilities",
+        "(C) they nonetheless approved",
+        "(D) the syndicated credit extension"
       ],
       "correctIndex": 0,
-      "explanation": "'Aware' always takes 'of' when meaning conscious or informed about a fact.",
+      "explanation": "'Aware' strictly takes 'of' ('aware of the liabilities'), never 'about' or 'for'. 'Aware about' is one of the highest-frequency IBA error-detection traps.",
       "examTaker": "IBA",
-      "difficulty": "Standard",
-      "yearTag": "Appropriate Preposition • Letter A"
+      "difficulty": "High",
+      "yearTag": "IBA Hard • Letter A"
     }
   ],
   "written": []
