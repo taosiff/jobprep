@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-24c",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "24th BCS (Cancelled) — All Math (10 MCQs)",
+  "subtitle": "Complete 24th BCS (Cancelled) Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 24th BCS (Cancelled) math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-24c-q1",
+      "question": "কে গণিতবিদ নন?",
+      "options": [
+        "ওমর খৈয়াম",
+        "আল খারিজমী",
+        "ইবনে খালদুন",
+        "উলুগ-বেগ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ওমর খৈয়াম, আল-খারিজমী ও উলুগ বেগ প্রখ্যাত গণিতবিদ ও জ্যোতির্বিজ্ঞানী ছিলেন। অপরদিকে ইবনে খালদুন ছিলেন একজন বিখ্যাত ঐতিহাসিক ও সমাজবিজ্ঞানী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • গণিতের ইতিহাস"
+    },
+    {
+      "id": "math-bcs-exam-24c-q2",
+      "question": "২ এবং ৩২ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
+      "options": [
+        "১১টি",
+        "৯টি",
+        "৮টি",
+        "১০টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "২ এবং ৩২-এর মধ্যবর্তী মৌলিক সংখ্যাগুলো হলো: ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯, ৩১ — মোট ১০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-24c-q3",
+      "question": "১, ১, ২, ৩, ৫, ৮ ...... এই সংখ্যা পরম্পরায় অষ্টম পদ কত?",
+      "options": [
+        "২১",
+        "১৩",
+        "১৯",
+        "১৬"
+      ],
+      "correctIndex": 0,
+      "explanation": "এটি ফিবোনাচ্চি ধারা, যেখানে প্রতিটি পদ পূর্ববর্তী দুটি পদের সমষ্টি। ৭ম পদ = ৫ + ৮ = ১৩ এবং ৮ম পদ = ৮ + ১৩ = ২১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ফিবোনাচ্চি ধারা"
+    },
+    {
+      "id": "math-bcs-exam-24c-q4",
+      "question": "টিপুর বোনের বয়স টিপুর বয়সের ও তার বাবার বয়সের মধ্য সমানুপাতী। টিপুর বয়স ১২ বৎসর, বাবার বয়স ৪৮ বৎসর হলে বোনের বয়স কত?",
+      "options": [
+        "১৬ বৎসর",
+        "২৪ বৎসর",
+        "১৮ বৎসর",
+        "২০ বৎসর"
+      ],
+      "correctIndex": 1,
+      "explanation": "মধ্য সমানুপাতী = √(প্রথম রাশি × তৃতীয় রাশি) = √(১২ × ৪৮) = √৫৭৬ = ২৪ বৎসর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • বয়স ও সমানুপাত"
+    },
+    {
+      "id": "math-bcs-exam-24c-q5",
+      "question": "০.১ এর বর্গমূল কত?",
+      "options": [
+        "০.১",
+        "০.০১",
+        "০.২৫",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "√০.১ = √(১০/১০০) = (√১০)/১০ ≈ ০.৩১৬২, যা প্রদত্ত প্রথম তিনটি বিকল্পের কোনোটিই নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • বর্গমূল ও দশমিক"
+    },
+    {
+      "id": "math-bcs-exam-24c-q6",
+      "question": "২০০২ সংখ্যাটি কোন সংখ্যাগুচ্ছের ল.সা.গু নয়?",
+      "options": [
+        "১৩, ৭৭, ৯১, ১৪৩",
+        "৭, ২২, ২৬, ৯১",
+        "২৬, ৭৭, ১৪৩, ১৫৪",
+        "২, ৭, ১১, ১৩"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০০২ = ২ × ৭ × ১১ × ১৩। প্রথম গুচ্ছের (১৩, ৭৭, ৯১, ১৪৩) সব সংখ্যাই বিজোড়, তাই এদের ল.সা.গু-তে ২ গুণনীয়ক নেই (ল.সা.গু = ৭ × ১১ × ১৩ = ১০০১ ≠ ২০০২)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-24c-q7",
+      "question": "একজন শ্রমিক প্রতিদিন প্রথম ৮টি ঘণ্টা কাজের জন্য ঘণ্টায় ১০ টাকা করে এবং পরবর্তী সময়ে ঘণ্টায় ১৫ টাকা করে মজুরী পায়। দৈনিক ১০ ঘণ্টা কাজ করলে তার ঘণ্টাপ্রতি গড় মজুরী কত?",
+      "options": [
+        "১১ টাকা",
+        "১২ টাকা",
+        "১২.৫০ টাকা",
+        "১৩ টাকা"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রথম ৮ ঘণ্টার মজুরি = ৮ × ১০ = ৮০ টাকা এবং পরবর্তী ২ ঘণ্টার মজুরি = ২ × ১৫ = ৩০ টাকা। মোট ১০ ঘণ্টায় আয় = ৮০ + ৩০ = ১১০ টাকা। অতএব ঘণ্টাপ্রতি গড় মজুরি = ১১০ ÷ ১০ = ১১ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • গড়"
+    },
+    {
+      "id": "math-bcs-exam-24c-q8",
+      "question": "৬০ জন ছাত্রের মধ্যে ৪২ জন ফেল করলে পাশের হার কত?",
+      "options": [
+        "২৫%",
+        "২৮%",
+        "৩০%",
+        "৩২%"
+      ],
+      "correctIndex": 2,
+      "explanation": "পাশ করেছে = ৬০ − ৪২ = ১৮ জন। পাশের হার = (১৮/৬০) × ১০০% = ৩০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • শতকরা"
+    },
+    {
+      "id": "math-bcs-exam-24c-q9",
+      "question": "কোন সংখ্যাটি ক্ষুদ্রতম?",
+      "options": [
+        "১/১১",
+        "৩/৩১",
+        "২/২১",
+        "√০.০২"
+      ],
+      "correctIndex": 0,
+      "explanation": "দশমিকে মান: ১/১১ ≈ ০.০৯০৯, ২/২১ ≈ ০.০৯৫২, ৩/৩১ ≈ ০.০৯৬৮ এবং √০.০২ ≈ ০.১৪১৪। সুতরাং ক্ষুদ্রতম সংখ্যাটি ১/১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-exam-24c-q10",
+      "question": "ঢাকা থেকে চট্টগ্রামের দূরত্ব ১৮৫ মাইল। চট্টগ্রাম থেকে একটি বাস ২ ঘণ্টায় প্রথম ৮৫ মাইল যাওয়ার পর পরবর্তী ১০০ মাইল কত সময়ে গেলে গড়ে ঘণ্টায় ৫০ মাইল যাওয়া যাবে?",
+      "options": [
+        "১০০ মিনিট",
+        "১০২ মিনিট",
+        "১১০ মিনিট",
+        "১১২ মিনিট"
+      ],
+      "correctIndex": 1,
+      "explanation": "ঘণ্টায় ৫০ মাইল বেগে ১৮৫ মাইল যেতে মোট সময় লাগে (১৮৫/৫০) ঘণ্টা = ৩.৭ ঘণ্টা = ২২২ মিনিট। প্রথম ২ ঘণ্টা = ১২০ মিনিট ব্যয় হয়েছে। অতএব বাকি ১০০ মাইল যেতে হবে (২২২ − ১২০) = ১০২ মিনিটে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • দূরত্ব, সময় ও গতিবেগ"
+    }
+  ],
+  "written": []
+}

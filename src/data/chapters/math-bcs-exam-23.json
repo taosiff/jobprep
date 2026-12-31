@@ -1,0 +1,81 @@
+{
+  "id": "math-bcs-exam-23",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "23rd BCS — All Math (4 MCQs)",
+  "subtitle": "Complete 23rd BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 23rd BCS math paper: 4 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-23-q1",
+      "question": "৭২ কেজি ওজন বিশিষ্ট একটি মিশ্রণ A এর ১৭ ভাগ, B এর ৩ ভাগ এবং C এর ৪ ভাগ দ্বারা গঠিত। মিশ্রণে B কতটুকু আছে?",
+      "options": [
+        "৯ কেজি",
+        "১২ কেজি",
+        "১৭ কেজি",
+        "৫১ কেজি"
+      ],
+      "correctIndex": 0,
+      "explanation": "অনুপাতের যোগফল = ১৭ + ৩ + ৪ = ২৪। মিশ্রণে B এর পরিমাণ = (৩/২৪) × ৭২ = ৯ কেজি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-exam-23-q2",
+      "question": "একজন মাঝি স্রোতের অনুকূলে ২ ঘণ্টায় ৫ মাইল যায় এবং ৪ ঘণ্টায় প্রাথমিক অবস্থানে ফিরে আসে। তার মোট ভ্রমণে প্রতি ঘণ্টায় গড়বেগ কত?",
+      "options": [
+        "৫/৬",
+        "১⅔",
+        "১⅞",
+        "৩¾"
+      ],
+      "correctIndex": 1,
+      "explanation": "মোট দূরত্ব = ৫ + ৫ = ১০ মাইল এবং মোট সময় = ২ + ৪ = ৬ ঘণ্টা। গড়বেগ = ১০/৬ = ৫/৩ = ১⅔ মাইল/ঘণ্টা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Boat, Stream & Average Speed"
+    },
+    {
+      "id": "math-bcs-exam-23-q3",
+      "question": "একটি সমদ্বিবাহু ত্রিভুজের ভূমি ১৬ একক এবং অপর প্রত্যেক বাহুদ্বয় ১০ একক। ত্রিভুজটির ক্ষেত্রফল কত বর্গ একক?",
+      "options": [
+        "২৪",
+        "৩৬",
+        "৪৮",
+        "৫০"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভূমির অর্ধেক = ১৬/২ = ৮। উচ্চতা = √(১০² − ৮²) = √৩৬ = ৬ একক। ক্ষেত্রফল = ½ × ১৬ × ৬ = ৪৮ বর্গ একক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Isosceles Triangle Area"
+    },
+    {
+      "id": "math-bcs-exam-23-q4",
+      "question": "২০ সদস্য বিশিষ্ট একটি ফুটবল দল থেকে একজন অধিনায়ক এবং একজন সহ-অধিনায়ক কতভাবে নির্বাচন করা যাবে?",
+      "options": [
+        "২০",
+        "১৯০",
+        "৩৮০",
+        "৭৬০"
+      ],
+      "correctIndex": 2,
+      "explanation": "অধিনায়ক ২০ ভাবে এবং অবশিষ্ট ১৯ জন থেকে সহ-অধিনায়ক ১৯ ভাবে নির্বাচন করা যায়। মোট উপায় = ²⁰P₂ = ২০ × ১৯ = ৩৮০। (দ্রষ্টব্য: পদবি ভিন্ন না হলে ২০C₂ = ১৯০ হতো)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Permutations"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,261 @@
+{
+  "id": "math-bcs-exam-10",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "10th BCS — All Math (16 MCQs)",
+  "subtitle": "Complete 10th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 10th BCS math paper: 16 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-10-q1",
+      "question": "নিচের কোন সংখ্যাটি মৌলিক?",
+      "options": [
+        "৯১",
+        "১৪৩",
+        "৪৭",
+        "৮৭"
+      ],
+      "correctIndex": 2,
+      "explanation": "৯১ = ৭ × ১৩, ১৪৩ = ১১ × ১৩ এবং ৮৭ = ৩ × ২৯ (যৌগিক)। কিন্তু ৪৭-কে ১ ও ৪৭ ছাড়া অন্য কোনো সংখ্যা দিয়ে ভাগ যায় না। শর্টকাট: √৪৭ ≈ ৬.৮, তাই ৭-এর নিচের মৌলিক সংখ্যা (২, ৩, ৫) দিয়ে ভাগ না গেলে সংখ্যাটি মৌলিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-10-q2",
+      "question": "কোনো একটি জিনিস নির্মাতা ২০% লাভে ও খুচরা বিক্রেতা ২০% লাভে বিক্রয় করে। ঐ জিনিসের নির্মাতা খরচ ১০০ টাকা হলে, খুচরা মূল্য কত?",
+      "options": [
+        "১৪০ টাকা",
+        "১২০ টাকা",
+        "১৪৪ টাকা",
+        "১২৪ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্মাতার বিক্রয়মূল্য = ১০০ + ১০০-এর ২০% = ১২০ টাকা। খুচরা বিক্রয়মূল্য = ১২০ + ১২০-এর ২০% = ১২০ × ১.২ = ১৪৪ টাকা। শর্টকাট: পরপর x% ও y% লাভে মোট বৃদ্ধি = x + y + (xy/১০০) = ২০ + ২০ + ৪ = ৪৪%, অর্থাৎ ১৪৪ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • লাভ ও ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-10-q3",
+      "question": "সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য যদি a হয়, তবে ক্ষেত্রফল হবে—",
+      "options": [
+        "(√3/4)a²",
+        "√(3/2)a²",
+        "a²",
+        "√(1/2)a²"
+      ],
+      "correctIndex": 0,
+      "explanation": "সমবাহু ত্রিভুজের উচ্চতা h = (√3/2)a। সুতরাং ক্ষেত্রফল = (1/2) × ভূমি × উচ্চতা = (1/2) × a × (√3/2)a = (√3/4)a²।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-10-q4",
+      "question": "১ হতে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় কত?",
+      "options": [
+        "২৩",
+        "২৪.৫",
+        "২৫",
+        "২৫.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্রমিক স্বাভাবিক সংখ্যার সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • গড়"
+    },
+    {
+      "id": "math-bcs-exam-10-q5",
+      "question": "টাকায় ৩টি করে আম ক্রয় করে, টাকায় ২টি করে বিক্রয় করলে শতকরা কত লাভ হবে?",
+      "options": [
+        "৫০%",
+        "৩৩%",
+        "৩০%",
+        "৩১%"
+      ],
+      "correctIndex": 0,
+      "explanation": "১টি আমের ক্রয়মূল্য = ১/৩ টাকা এবং বিক্রয়মূল্য = ১/২ টাকা। লাভ = ১/২ - ১/৩ = ১/৬ টাকা। শতকরা লাভ = [(১/৬) ÷ (১/৩)] × ১০০% = ৫০%। শর্টকাট: [(ক্রয় সংখ্যা - বিক্রয় সংখ্যা) ÷ বিক্রয় সংখ্যা] × ১০০% = [(৩ - ২)/২] × ১০০% = ৫০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • লাভ ও ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-10-q6",
+      "question": "ত্রিভুজ ABC-এর BE = EF = CF। ΔAEC-এর ক্ষেত্রফল ৪৮ বর্গফুট হলে, ΔABC-এর ক্ষেত্রফল কত বর্গফুট?",
+      "options": [
+        "৭২",
+        "৬০",
+        "৪৮",
+        "৬৪"
+      ],
+      "correctIndex": 0,
+      "explanation": "যেহেতু BE = EF = CF, তাই ΔABE, ΔAEF ও ΔAFC-এর ভূমি সমান এবং শীর্ষবিন্দু A অভিন্ন, ফলে তিনটির ক্ষেত্রফল সমান। ΔAEC = ΔAEF + ΔAFC = ৪৮ বর্গফুট ⇒ প্রতিটি অংশ = ২৪ বর্গফুট। সুতরাং ΔABC = ৩ × ২৪ = ৭২ বর্গফুট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-10-q7",
+      "question": "a + b = 5 এবং a - b = 3 হলে, ab এর মান কত?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: ab = {(a + b)/2}² - {(a - b)/2}² = (5/2)² - (3/2)² = 25/4 - 9/4 = 16/4 = 4। শর্টকাট: 4ab = (a+b)² - (a-b)² = 25 - 9 = 16 ⇒ ab = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-exam-10-q8",
+      "question": "৬০ লিটার কেরোসিন ও পেট্রোলের অনুপাত ৭ : ৩। ঐ মিশ্রণে আর কত লিটার পেট্রোল মিশালে অনুপাত ৩ : ৭ হবে?",
+      "options": [
+        "৭০",
+        "৮০",
+        "৯০",
+        "৯৮"
+      ],
+      "correctIndex": 1,
+      "explanation": "কেরোসিন = ৬০ × (৭/১০) = ৪২ লিটার এবং পেট্রোল = ১৮ লিটার। ধরি, x লিটার পেট্রোল মিশাতে হবে। শর্তমতে, ৪২ / (১৮ + x) = ৩/৭ ⇒ ৫৪ + ৩x = ২৯৪ ⇒ ৩x = ২৪০ ⇒ x = ৮০। শর্টকাট: [মোট মিশ্রণ ÷ ছোট অনুপাত] × অনুপাতের পার্থক্য = (৬০ ÷ ৩) × (৭ - ৩) = ৮০ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • অনুপাত ও মিশ্রণ"
+    },
+    {
+      "id": "math-bcs-exam-10-q9",
+      "question": "১ হতে ৩০ পর্যন্ত কয়টি মৌলিক সংখ্যা আছে?",
+      "options": [
+        "১১টি",
+        "০৮টি",
+        "১০টি",
+        "০৯টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ হতে ৩০ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: ২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯ — মোট ১০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-10-q10",
+      "question": "যদি তেলের মূল্য ২৫% বৃদ্ধি পায়, তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?",
+      "options": [
+        "২০%",
+        "১৫%",
+        "১১%",
+        "৯%"
+      ],
+      "correctIndex": 0,
+      "explanation": "শর্টকাট সূত্র: ব্যবহার হ্রাস = [বৃদ্ধি ÷ (১০০ + বৃদ্ধি)] × ১০০% = [২৫ ÷ (১০০ + ২৫)] × ১০০% = (২৫/১২৫) × ১০০% = ২০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • শতকরা"
+    },
+    {
+      "id": "math-bcs-exam-10-q11",
+      "question": "সরল সুদের হার শতকরা কত টাকা হলে যেকোনো মূলধন ৮ বৎসরে সুদ-আসলে তিনগুণ হবে?",
+      "options": [
+        "১২.৫০ টাকা",
+        "২০ টাকা",
+        "২৫ টাকা",
+        "১৫ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, আসল P = ১০০ টাকা, তাহলে সুদ-আসল = ৩০০ টাকা এবং সুদ I = ২০০ টাকা। হার r = (I × ১০০)/(P × n) = (২০০ × ১০০)/(১০০ × ৮) = ২৫%। শর্টকাট: r = [(যতগুণ - ১) × ১০০] ÷ সময় = [(৩ - ১) × ১০০] ÷ ৮ = ২৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • সরল সুদ"
+    },
+    {
+      "id": "math-bcs-exam-10-q12",
+      "question": "দুইটি সংখ্যার গুণফল ১৫৩৬। সংখ্যা দুইটির ল.সা.গু ৯৬ হলে গ.সা.গু কত?",
+      "options": [
+        "১৬",
+        "২৪",
+        "৩২",
+        "১২"
+      ],
+      "correctIndex": 0,
+      "explanation": "আমরা জানি, সংখ্যা দুটির গুণফল = ল.সা.গু × গ.সা.গু। সুতরাং গ.সা.গু = ১৫৩৬ ÷ ৯৬ = ১৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-10-q13",
+      "question": "(0.1 × 0.01 × 0.001) / (0.2 × 0.02 × 0.002) এর মান কত?",
+      "options": [
+        "1/80",
+        "1/800",
+        "1/8000",
+        "1/8"
+      ],
+      "correctIndex": 3,
+      "explanation": "(0.1/0.2) × (0.01/0.02) × (0.001/0.002) = (1/2) × (1/2) × (1/2) = 1/8। লব ও হর উভয় স্থানেই মোট ৬ ঘর পর দশমিক থাকায় দশমিক বিন্দু উঠে যায়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ভগ্নাংশ ও দশমিক"
+    },
+    {
+      "id": "math-bcs-exam-10-q14",
+      "question": "যদি (x - 5)(a + x) = x² - 25 হয়, তবে a এর মান কত?",
+      "options": [
+        "-5",
+        "5",
+        "25",
+        "-25"
+      ],
+      "correctIndex": 1,
+      "explanation": "ডানপক্ষ x² - 25 = (x - 5)(x + 5)। সুতরাং (x - 5)(a + x) = (x - 5)(x + 5) ⇒ a + x = x + 5 ⇒ a = 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-10-q15",
+      "question": "a + b + c = 0 হলে, a³ + b³ + c³ এর মান কত?",
+      "options": [
+        "abc",
+        "3abc",
+        "99",
+        "9abc"
+      ],
+      "correctIndex": 1,
+      "explanation": "a + b + c = 0 হলে a + b = -c। উভয় দিকে ঘন করে পাই: (a + b)³ = (-c)³ ⇒ a³ + b³ + 3ab(a + b) = -c³ ⇒ a³ + b³ + 3ab(-c) + c³ = 0 ⇒ a³ + b³ + c³ = 3abc।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-exam-10-q16",
+      "question": "ত্রিভুজের একটি কোণ এর অপর দুটি কোণের সমষ্টির সমান হলে, ত্রিভুজটি—",
+      "options": [
+        "সমকোণী",
+        "স্থূলকোণী",
+        "সমবাহু",
+        "সূক্ষ্মকোণী"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি, ∠A = ∠B + ∠C। যেহেতু ∠A + ∠B + ∠C = ১৮০°, তাই ২∠A = ১৮০° ⇒ ∠A = ৯০°। অতএব ত্রিভুজটি সমকোণী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ত্রিভুজ"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,424 @@
+{
+  "id": "math-bcs-topic-07-sets-func",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 07: Sets, Venn Diagram, Grid & Functions (23 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • সেট, ভেনচিত্র ও ফাংশন",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 23 (4.1% of BCS Math).",
+    "Bangla topic: সেট, ভেনচিত্র ও ফাংশন.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-01",
+      "front": "f(x) = x² + 1/x + 1 এর অনুরূপ কোনটি?",
+      "back": "f(1) = 3",
+      "mnemonic": "x = 1 বসালে পাই, f(1) = 1² + 1/1 + 1 = 1 + 1 + 1 = 3। সুতরাং f(1) = 3 সঠিক। (উল্লেখ্য, প্রদত্ত রাশিতে x = -1 বসালেও 1-1+1 = 1 হয়, তবে সরকারি উত্তর f(",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-02",
+      "front": "একটি ক্লাসে ৩০ জন ছাত্র আছে। তাদের মধ্যে ১৮ জন ফুটবল খেলে, ১৪ জন ক্রিকেট খেলে এবং ৫ জন কিছুই খেলে না। কতজন উভয়ই খেলে?",
+      "back": "৭",
+      "mnemonic": "অন্তত একটি খেলা খেলে = ৩০ − ৫ = ২৫ জন। উভয় খেলা খেলে = ১৮ + ১৪ − ২৫ = ৭ জন।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-03",
+      "front": "কোনো পরীক্ষায় পরীক্ষার্থী ৮০% গণিতে এবং ৭০% বাংলায় পাশ করল। উভয় বিষয়ে পাশ করল ৬০%, উভয় বিষয়ে শতকরা কতজন ফেল করল?",
+      "back": "১০%",
+      "mnemonic": "অন্তত এক বিষয়ে পাশ = ৮০% + ৭০% − ৬০% = ৯০%। উভয় বিষয়ে ফেল = ১০০% − ৯০% = ১০%।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-04",
+      "front": "f(x) = x³ + kx² - 6x - 9; k এর মান কত হলে f(3) = 0 হবে?",
+      "back": "0",
+      "mnemonic": "f(3) = 3³ + k(3)² - 6(3) - 9 = 27 + 9k - 18 - 9 = 9k। প্রশ্নমতে, f(3) = 0 ⇒ 9k = 0 ⇒ k = 0।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-05",
+      "front": "f(x) = x³ - 2x + 10 হলে f(0) কত?",
+      "back": "10",
+      "mnemonic": "x = 0 বসিয়ে পাই: f(0) = 0³ - 2(0) + 10 = 10।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-06",
+      "front": "সেট A = {x ∈ N : x² > 8, x³ < 30} হলে x এর সঠিক মান কোনটি?",
+      "back": "3",
+      "mnemonic": "স্বাভাবিক সংখ্যা N = {1, 2, 3, ...}: x = 2 হলে 2² = 4 > 8 নয়; x = 3 হলে 3² = 9 > 8 এবং 3³ = 27 < 30 (উভয় শর্ত পূরণ); x = 4 হলে 4³ = 64 < 30 নয়। তাই",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-07",
+      "front": "যদি সেট A = {5, 15, 20, 30} এবং B = {3, 5, 15, 20} হয়, তবে নিচের কোনটি A ∩ B নির্দেশ করবে?",
+      "back": "কোনটিই নয়",
+      "mnemonic": "A ∩ B = {5, 15, 20}, যা প্রথম তিনটি অপশনের কোনোটিতেই নেই। তাই সঠিক উত্তর 'কোনটিই নয়'।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-fc-08",
+      "front": "A = {1, 2, 3}, B = Ø হলে A∪B = কত?",
+      "back": "{1, 2, 3}",
+      "mnemonic": "যেকোনো সেট A এবং ফাঁকা সেট Ø-এর সংযোগ সেট (Union) মূল সেট A-ই হয়: A∪Ø = {1, 2, 3} ∪ {} = {1, 2, 3}।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-07-sets-func-q1",
+      "question": "f(x) = x² + 1/x + 1 এর অনুরূপ কোনটি?",
+      "options": [
+        "f(1) = 1",
+        "f(0) = 1",
+        "f(-1) = 1",
+        "f(1) = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "x = 1 বসালে পাই, f(1) = 1² + 1/1 + 1 = 1 + 1 + 1 = 3। সুতরাং f(1) = 3 সঠিক। (উল্লেখ্য, প্রদত্ত রাশিতে x = -1 বসালেও 1-1+1 = 1 হয়, তবে সরকারি উত্তর f(1) = 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Functions"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q2",
+      "question": "একটি ক্লাসে ৩০ জন ছাত্র আছে। তাদের মধ্যে ১৮ জন ফুটবল খেলে, ১৪ জন ক্রিকেট খেলে এবং ৫ জন কিছুই খেলে না। কতজন উভয়ই খেলে?",
+      "options": [
+        "৩",
+        "৫",
+        "৭",
+        "৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "অন্তত একটি খেলা খেলে = ৩০ − ৫ = ২৫ জন। উভয় খেলা খেলে = ১৮ + ১৪ − ২৫ = ৭ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Sets & Venn Diagrams"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q3",
+      "question": "কোনো পরীক্ষায় পরীক্ষার্থী ৮০% গণিতে এবং ৭০% বাংলায় পাশ করল। উভয় বিষয়ে পাশ করল ৬০%, উভয় বিষয়ে শতকরা কতজন ফেল করল?",
+      "options": [
+        "১৫%",
+        "১০%",
+        "১২%",
+        "১১%"
+      ],
+      "correctIndex": 1,
+      "explanation": "অন্তত এক বিষয়ে পাশ = ৮০% + ৭০% − ৬০% = ৯০%। উভয় বিষয়ে ফেল = ১০০% − ৯০% = ১০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Sets & Percentage"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q4",
+      "question": "f(x) = x³ + kx² - 6x - 9; k এর মান কত হলে f(3) = 0 হবে?",
+      "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "f(3) = 3³ + k(3)² - 6(3) - 9 = 27 + 9k - 18 - 9 = 9k। প্রশ্নমতে, f(3) = 0 ⇒ 9k = 0 ⇒ k = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • ফাংশন (Functions)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q5",
+      "question": "f(x) = x³ - 2x + 10 হলে f(0) কত?",
+      "options": [
+        "1",
+        "5",
+        "8",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "x = 0 বসিয়ে পাই: f(0) = 0³ - 2(0) + 10 = 10।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • ফাংশন (Functions)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q6",
+      "question": "সেট A = {x ∈ N : x² > 8, x³ < 30} হলে x এর সঠিক মান কোনটি?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "স্বাভাবিক সংখ্যা N = {1, 2, 3, ...}: x = 2 হলে 2² = 4 > 8 নয়; x = 3 হলে 3² = 9 > 8 এবং 3³ = 27 < 30 (উভয় শর্ত পূরণ); x = 4 হলে 4³ = 64 < 30 নয়। তাই x = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • সেট (Sets)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q7",
+      "question": "যদি সেট A = {5, 15, 20, 30} এবং B = {3, 5, 15, 20} হয়, তবে নিচের কোনটি A ∩ B নির্দেশ করবে?",
+      "options": [
+        "{3, 18, 30}",
+        "{3, 5, 15, 18, 20, 30}",
+        "{3, 15, 30}",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ∩ B = {5, 15, 20}, যা প্রথম তিনটি অপশনের কোনোটিতেই নেই। তাই সঠিক উত্তর 'কোনটিই নয়'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সেট (Sets)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q8",
+      "question": "A = {1, 2, 3}, B = Ø হলে A∪B = কত?",
+      "options": [
+        "{1, 2, 3}",
+        "{1, 2, Ø}",
+        "{2, 3, Ø}",
+        "Ø"
+      ],
+      "correctIndex": 0,
+      "explanation": "যেকোনো সেট A এবং ফাঁকা সেট Ø-এর সংযোগ সেট (Union) মূল সেট A-ই হয়: A∪Ø = {1, 2, 3} ∪ {} = {1, 2, 3}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • সেট সংযোগ (Set Union)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q9",
+      "question": "৫০ জন লোকের মধ্যে ৩৫ জন ইংরেজি, ২৫ জন ইংরেজি ও বাংলা উভয়ই এবং প্রত্যেকেই দুইটি ভাষার অন্তত একটি ভাষায় কথা বলতে পারেন, বাংলা ভাষায় কত জন কথা বলতে পারেন?",
+      "options": [
+        "১০ জন",
+        "১৫ জন",
+        "৪০ জন",
+        "৩০ জন"
+      ],
+      "correctIndex": 2,
+      "explanation": "n(E ∪ B) = n(E) + n(B) - n(E ∩ B) ⇒ ৫০ = ৩৫ + n(B) - ২৫ ⇒ n(B) = ৪০ জন।\nশর্টকাট: শুধু ইংরেজিতে কথা বলে (৩৫ - ২৫) = ১০ জন; তাই বাংলায় বলে (৫০ - ১০) = ৪০ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ভেনচিত্র ও সেট প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q10",
+      "question": "A = {x : x মৌলিক সংখ্যা এবং x ≤ 5} হলে, P(A) এর সদস্য সংখ্যা কত?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 বা তার ছোট মৌলিক সংখ্যাগুলো হলো A = {2, 3, 5}, অর্থাৎ উপাদান সংখ্যা n = 3।\nঅতএব শক্তি সেট P(A)-এর উপাদান সংখ্যা = 2ⁿ = 2³ = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • শক্তি সেট (Power Set)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q11",
+      "question": "A = {x | x ধনাত্মক পূর্ণসংখ্যা এবং x² < 25}, B = {x | x মৌলিক সংখ্যা এবং x² < 25}, C = {x | x মৌলিক সংখ্যা এবং x² = 25} হলে A∩B∩C = ?",
+      "options": [
+        "{1, 2, 3, 4}",
+        "{2, 3, 4}",
+        "{2, 3, 4, 5}",
+        "Ø"
+      ],
+      "correctIndex": 3,
+      "explanation": "এখানে A = {1, 2, 3, 4}, B = {2, 3} এবং C = {5}।\nতিনটি সেটে কোনো সাধারণ উপাদান না থাকায় A∩B∩C = Ø।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • ছেদ সেট (Set Intersection)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q12",
+      "question": "সেট A = {x : x Fibonacci সংখ্যা এবং x² < 64} হলে P(A)-এর উপাদান কয়টি?",
+      "options": [
+        "১২৮",
+        "৩২",
+        "৬৪",
+        "২৫৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "ফিবোনাচ্চি ধারা: 0, 1, 1, 2, 3, 5, 8, 13,...। x² < 64 অর্থাৎ x < 8 শর্তে A-এর ভিন্ন উপাদানগুলো {0, 1, 2, 3, 5}, মোট ৫টি। সুতরাং শক্তি সেট P(A)-এর উপাদান সংখ্যা = 2⁵ = ৩২টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • শক্তি সেট ও ফিবোনাচ্চি সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q13",
+      "question": "C = {x : x ঋণাত্মক পূর্ণ সংখ্যা এবং x² < 18} — C সেটের উপাদানগুলো হবে?",
+      "options": [
+        "1,2,3,5",
+        "1,3,5,7",
+        "2,4,6,8",
+        "1,2,3,4"
+      ],
+      "correctIndex": 3,
+      "explanation": "গাণিতিকভাবে ঋণাত্মক পূর্ণসংখ্যা হলে x² < 18 শর্তে সেটটি হতো {−4, −3, −2, −1}। তবে মূল ৩৯তম বিসিএস প্রশ্নে 'ধনাত্মক'-এর স্থলে 'ঋণাত্মক' মুদ্রণত্রুটি থাকায় অপশনগুলোতে কেবল ধনাত্মক সংখ্যা রয়েছে এবং মানের বিচারে 1²=1, 2²=4, 3²=9, 4²=16 < 18 হওয়ায় উত্তর 1,2,3,4 গৃহীত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • সেট গঠন পদ্ধতি"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q14",
+      "question": "P = {x : x, 12 এর গুণনীয়ক} এবং Q = {x : x, 3 এর গুণিতক এবং x ≤ 12} হলে, P − Q কত?",
+      "options": [
+        "{1, 2, 4}",
+        "{1, 3, 4}",
+        "{1, 3, 6}",
+        "{1, 2, 6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "P = {1, 2, 3, 4, 6, 12} এবং Q = {3, 6, 9, 12}। অতএব P − Q = P থেকে Q-এর উপাদান (3, 6, 12) বাদ দিলে থাকে {1, 2, 4}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • সেটের অন্তর"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q15",
+      "question": "A = {x ∈ ℕ : 2 < x ≤ 8}, B = {x ∈ ℕ : x বিজোড় এবং x ≤ 9} হলে A ∩ B = কত?",
+      "options": [
+        "{3, 5, 8}",
+        "{4, 5, 7}",
+        "{3, 4, 5}",
+        "{3, 5, 7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = {3, 4, 5, 6, 7, 8} এবং B = {1, 3, 5, 7, 9}।\n∴ A ∩ B = {3, 5, 7}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সেট প্রক্রিয়া"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q16",
+      "question": "একটি ফাংশন f : ℝ → ℝ, f(x) = 2x + 1 দ্বারা সংজ্ঞায়িত হলে f⁻¹(2) এর মান কত?",
+      "options": [
+        "0",
+        "1/2",
+        "5",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি f⁻¹(2) = x ⇒ f(x) = 2 ⇒ 2x + 1 = 2 ⇒ 2x = 1 ⇒ x = 1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • বিপরীত ফাংশন"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q17",
+      "question": "A = {x ∈ ℕ : x² − 5x − 14 = 0} হলে A = ?",
+      "options": [
+        "{6, 1}",
+        "{−2, 7}",
+        "{2, 7}",
+        "{7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "x² − 5x − 14 = 0 ⇒ (x − 7)(x + 2) = 0 ⇒ x = 7 অথবা x = −2।\nযেহেতু x ∈ ℕ (স্বাভাবিক সংখ্যা), তাই −2 গ্রহণযোগ্য নয়।\n∴ A = {7}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • সেট ও দ্বিঘাত সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q18",
+      "question": "যদি A = {x : x হলো 5, 7 দ্বারা বিভাজ্য এবং x < 150} হয় তবে P(A) এর সংখ্যা কত?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 ও 7 (ল.সা.গু 35) দ্বারা বিভাজ্য 150-এর চেয়ে ছোট স্বাভাবিক সংখ্যা: 35, 70, 105, 140 (৪টি)।\n∴ n(P(A)) = 2⁴ = 16।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • শক্তি সেট (Power Set)"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q19",
+      "question": "যদি A = {x ∈ ℕ : 2 < x ≤ 6} এবং B = {x ∈ ℕ : x জোড় সংখ্যা এবং x ≤ 8} হয়, তবে A ∩ B এর মান কত?",
+      "options": [
+        "{3, 2}",
+        "{4, 6}",
+        "{5, 6}",
+        "{4, 8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = {3, 4, 5, 6} এবং B = {2, 4, 6, 8}। উভয়ের সাধারণ উপাদান নিয়ে A ∩ B = {4, 6}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Set Intersection"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q20",
+      "question": "যদি U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, P = {1, 2, 5} এবং Q = {6, 7} হয়, তবে P ∩ Q' এর মান কত?",
+      "options": [
+        "P",
+        "Q",
+        "Q'",
+        "P'"
+      ],
+      "correctIndex": 0,
+      "explanation": "Q' = U − Q = {1, 2, 3, 4, 5, 8, 9, 10}। P ∩ Q' = {1, 2, 5} = P।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Set Complement & Intersection"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q21",
+      "question": "যদি M = {a, b, 1, 2} এবং N = {1, 2} হয় তবে N − M এর মান কত?",
+      "options": [
+        "{ }",
+        "(a, b)",
+        "{0}",
+        "(−a, −b)"
+      ],
+      "correctIndex": 0,
+      "explanation": "N এর সব উপাদান {1, 2} সেট M-এ বিদ্যমান। তাই N − M = {1, 2} − {a, b, 1, 2} = { } (ফাঁকা সেট)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Set Difference"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q22",
+      "question": "সেট {2, 3, 4} এর প্রকৃত উপসেট কয়টি?",
+      "options": [
+        "3",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "উপাদান সংখ্যা n = 3। প্রকৃত উপসেটের সংখ্যা = 2ⁿ − 1 = 2³ − 1 = 8 − 1 = 7।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Proper Subsets"
+    },
+    {
+      "id": "math-bcs-topic-07-sets-func-q23",
+      "question": "A = {x : x স্বাভাবিক সংখ্যা এবং x ≤ 5} হলে P(A) এর উপাদান সংখ্যা হবে?",
+      "options": [
+        "64",
+        "32",
+        "16",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = {1, 2, 3, 4, 5}, যেখানে উপাদান সংখ্যা n = 5। শক্তি সেট P(A) এর উপাদান সংখ্যা = 2⁵ = 32।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Power Set"
+    }
+  ],
+  "written": []
+}

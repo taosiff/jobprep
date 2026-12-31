@@ -1,0 +1,231 @@
+{
+  "id": "math-bcs-exam-17",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "17th BCS — All Math (14 MCQs)",
+  "subtitle": "Complete 17th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 17th BCS math paper: 14 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-17-q1",
+      "question": "f(x) = x² + 1/x + 1 এর অনুরূপ কোনটি?",
+      "options": [
+        "f(1) = 1",
+        "f(0) = 1",
+        "f(-1) = 1",
+        "f(1) = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "x = 1 বসালে পাই, f(1) = 1² + 1/1 + 1 = 1 + 1 + 1 = 3। সুতরাং f(1) = 3 সঠিক। (উল্লেখ্য, প্রদত্ত রাশিতে x = -1 বসালেও 1-1+1 = 1 হয়, তবে সরকারি উত্তর f(1) = 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Functions"
+    },
+    {
+      "id": "math-bcs-exam-17-q2",
+      "question": "x + y = 0, 2x - y + 3 = 0 সরল রেখা দুটি কোন বিন্দুতে ছেদ করেছে?",
+      "options": [
+        "(1/3, 1/3)",
+        "(1, 1)",
+        "(-3, 3)",
+        "(-1, 1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমীকরণ দুটি যোগ করে পাই: 3x + 3 = 0 ⇒ x = -1। অতএব y = -x = 1। ছেদবিন্দু (-1, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Intersection of Lines"
+    },
+    {
+      "id": "math-bcs-exam-17-q3",
+      "question": "একটি সোনার গহনার ওজন ১৬ গ্রাম, তাতে সোনার পরিমাণ : তামার পরিমাণ = ৩ : ১। তাতে আর কী পরিমাণ সোনা মেশালে অনুপাত ৪ : ১ হবে?",
+      "options": [
+        "১২ গ্রাম",
+        "৪ গ্রাম",
+        "৩ গ্রাম",
+        "৬ গ্রাম"
+      ],
+      "correctIndex": 1,
+      "explanation": "গহনায় সোনা = ১৬×(৩/৪) = ১২ গ্রাম ও তামা = ৪ গ্রাম। যেহেতু তামা অপরিবর্তিত (৪ গ্রাম), ৪:১ অনুপাতের জন্য সোনা লাগবে ৪×৪ = ১৬ গ্রাম। অতিরিক্ত সোনা = ১৬ − ১২ = ৪ গ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-exam-17-q4",
+      "question": "যদি x² + px + 6 = 0 এর মূল দুটি সমান এবং p > 0 হয়, তবে p এর মান কত?",
+      "options": [
+        "√48",
+        "0",
+        "√6",
+        "√24"
+      ],
+      "correctIndex": 3,
+      "explanation": "মূলদ্বয় সমান হলে নিশ্চায়ক p² - 4(1)(6) = 0 ⇒ p² = 24 ⇒ p = √24 (যেহেতু p > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Quadratic Equations"
+    },
+    {
+      "id": "math-bcs-exam-17-q5",
+      "question": "(125/27)^(-2/3) এর সহজ প্রকাশ—",
+      "options": [
+        "3/25",
+        "5/20",
+        "9/25",
+        "3/20"
+      ],
+      "correctIndex": 2,
+      "explanation": "(125/27)^(-2/3) = (27/125)^(2/3) = ((3/5)³)^(2/3) = (3/5)² = 9/25।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Exponents"
+    },
+    {
+      "id": "math-bcs-exam-17-q6",
+      "question": "দুটি লম্বালম্বি শক্তির পরিমাণ 5N এবং 4N; তাদের লব্ধি পরিমাণ কত?",
+      "options": [
+        "5N",
+        "√11N",
+        "√41N",
+        "3N"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুটি বল পরস্পর লম্ব হলে লব্ধি R = √(P² + Q²) = √(5² + 4²) = √(25 + 16) = √41N।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Pythagorean Resultant"
+    },
+    {
+      "id": "math-bcs-exam-17-q7",
+      "question": "নিম্নের কোন ক্ষুদ্রতম সংখ্যাকে ৩, ৫ ও ৬ দ্বারা ভাগ করলে ভাগশেষ হবে ১?",
+      "options": [
+        "৭১",
+        "৪১",
+        "৩১",
+        "৩৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "৩, ৫ ও ৬-এর ল.সা.গু = ৩০। প্রতিটি ক্ষেত্রে ভাগশেষ ১ থাকবে বলে নির্ণেয় ক্ষুদ্রতম সংখ্যা = ৩০ + ১ = ৩১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • LCM & Remainders"
+    },
+    {
+      "id": "math-bcs-exam-17-q8",
+      "question": "একটি ত্রিভুজাকৃতি ক্ষেত্রের ক্ষেত্রফল ৮৪ বর্গগজ। ত্রিভুজটির শীর্ষবিন্দু হতে ভূমির উপর অঙ্কিত লম্বের দৈর্ঘ্য ১২ গজ হলে, ভূমির দৈর্ঘ্য কত?",
+      "options": [
+        "১০ গজ",
+        "১২ গজ",
+        "১৪ গজ",
+        "৭ গজ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা ⇒ ৮৪ = ½ × ভূমি × ১২ ⇒ ভূমি = ৮৪ / ৬ = ১৪ গজ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Triangle Area"
+    },
+    {
+      "id": "math-bcs-exam-17-q9",
+      "question": "একটি কাঠের টুকরার দৈর্ঘ্য আরেকটি টুকরার দৈর্ঘ্যের ৩ গুণ। টুকরা দুটো সংযুক্ত করা হলে সংযুক্ত টুকরাটির দৈর্ঘ্য ছোট টুকরার চাইতে কত গুণ বড় হবে?",
+      "options": [
+        "৩ গুণ",
+        "৪ গুণ",
+        "৫ গুণ",
+        "৮ গুণ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছোট টুকরা x হলে বড় টুকরা ৩x। সংযুক্ত টুকরার দৈর্ঘ্য = x + ৩x = ৪x, যা ছোট টুকরার ৪ গুণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Linear Word Problems"
+    },
+    {
+      "id": "math-bcs-exam-17-q10",
+      "question": "x - [x - {x - (x + 1)}] এর মান কত?",
+      "options": [
+        "x + 1",
+        "1",
+        "-1",
+        "x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x - [x - {x - x - 1}] = x - [x - {-1}] = x - [x + 1] = x - x - 1 = -1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Algebraic Simplification"
+    },
+    {
+      "id": "math-bcs-exam-17-q11",
+      "question": "AB ও CD সরল রেখাদ্বয় O বিন্দুতে ছেদ করলে নিম্নের কোন গাণিতিক বাক্যটি সঠিক হবে?",
+      "options": [
+        "∠AOD = ∠BOC",
+        "∠AOD = ∠BOD",
+        "∠BOC = ∠AOC",
+        "∠AOD > ∠BOC"
+      ],
+      "correctIndex": 0,
+      "explanation": "দুটি সরলরেখা পরস্পর ছেদ করলে বিপ্রতীপ কোণদ্বয় সমান হয়। এখানে ∠AOD ও ∠BOC বিপ্রতীপ কোণ হওয়ায় ∠AOD = ∠BOC।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Lines & Angles"
+    },
+    {
+      "id": "math-bcs-exam-17-q12",
+      "question": "লুপ্ত সংখ্যাটি কত? ৮১, ২৭, ......, ৩, ১",
+      "options": [
+        "৬",
+        "৯",
+        "১২",
+        "১৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটিতে প্রতিটি পদকে ৩ দিয়ে ভাগ করে পরবর্তী পদ পাওয়া যাচ্ছে: ৮১ ÷ ৩ = ২৭, ২৭ ÷ ৩ = ৯, ৯ ÷ ৩ = ৩, ৩ ÷ ৩ = ১। সুতরাং লুপ্ত সংখ্যাটি ৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Geometric Series"
+    },
+    {
+      "id": "math-bcs-exam-17-q13",
+      "question": "ঢাকা ও চট্টগ্রাম এই দুই স্টেশন থেকে প্রতি ঘণ্টায় একটি ট্রেন এক স্টেশন থেকে অন্য স্টেশনের দিকে যাত্রা করে। সব ট্রেনগুলোই সমান গতিতে চলে এবং গন্তব্যস্থলে পৌঁছাতে প্রত্যেক ট্রেনের ৫ ঘণ্টা সময় লাগে। এক স্টেশন থেকে যাত্রা করে অন্য স্টেশনে পৌঁছা পর্যন্ত একটা ট্রেন কয়টি ট্রেনের দেখা পায়?",
+      "options": [
+        "৮",
+        "১০",
+        "১১",
+        "১২"
+      ],
+      "correctIndex": 1,
+      "explanation": "যাত্রার শুরুতে বিপরীত দিক থেকে পথে থাকা ৫টি ট্রেন এবং যাত্রাকালীন ৫ ঘণ্টায় প্রতি ঘণ্টায় ছাড়া ৫টি ট্রেন—মোট ৫ + ৫ = ১০টি ট্রেনের সাথে দেখা হবে (প্রান্তিক স্টেশনের ট্রেনসহ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Relative Motion & Trains"
+    },
+    {
+      "id": "math-bcs-exam-17-q14",
+      "question": "দুইটি সংখ্যার গ.সা.গু, অন্তর ও ল.সা.গু যথাক্রমে ১২, ৬০ ও ২৪৪৮; সংখ্যা দুটি কত?",
+      "options": [
+        "১০৪, ২০৪",
+        "১০৪, ১৪৪",
+        "১০৪, ২৪৪",
+        "১৪৪, ২০৪"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংখ্যা দুটি ১২x ও ১২y (সহমৌলিক) হলে ১২(x−y) = ৬০ ⇒ x−y = ৫ এবং ১২xy = ২৪৪৮ ⇒ xy = ২০৪। x = ১৭, y = ১২ হলে ১৭×১২ = ২০৪ ও ১২×১২ = ১৪৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • HCF & LCM"
+    }
+  ],
+  "written": []
+}

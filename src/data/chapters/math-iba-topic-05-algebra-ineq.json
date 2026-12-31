@@ -1,0 +1,439 @@
+{
+  "id": "math-iba-topic-05-algebra-ineq",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 05: Algebraic Expressions, Equations & Inequalities (24 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • বীজগণিত, সমীকরণ ও অসমতা",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 24 (15.6% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-01",
+      "front": "If 3 < x < 7 and 5 > y > 2, which of the following must be true?",
+      "back": "2x - y > 1",
+      "mnemonic": "Given 3 < x < 7 and 2 < y < 5, we have 6 < 2x < 14 and -5 < -y < -2. Adding gives 1 < 2x - y < 12, so 2x - y > 1 must always be true. The others can f",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-02",
+      "front": "If x < 10 and 2x - 3y = 8, which of the following must be true?",
+      "back": "y < 4",
+      "mnemonic": "From 2x - 3y = 8, we get 2x = 3y + 8. Since x < 10, 2x < 20, so 3y + 8 < 20 => 3y < 12 => y < 4.",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-03",
+      "front": "If x⁴ ≤ 16 and y² ≤ 36, then the maximum possible value of (x - y) is:",
+      "back": "8",
+      "mnemonic": "x⁴ ≤ 16 implies -2 ≤ x ≤ 2, and y² ≤ 36 implies -6 ≤ y ≤ 6. To maximize x - y, take x_max - y_min = 2 - (-6) = 8.",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-04",
+      "front": "If y = 2x + 3, then which of the following intervals consists of the values of x such that xy < 0?",
+      "back": "-3/2 < x < 0",
+      "mnemonic": "Substitute y = 2x + 3 into xy < 0: x(2x + 3) < 0. The boundary roots are x = -3/2 and x = 0. Since the product is strictly negative only when x and (2",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-05",
+      "front": "If a - b = 3 and a² + b² = 29, what is the value of ab?",
+      "back": "10",
+      "mnemonic": "Using (a - b)² = a² + b² - 2ab: 3² = 29 - 2ab => 9 = 29 - 2ab => 2ab = 20 => ab = 10.",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-06",
+      "front": "ax + by = a - b এবং bx - ay = a + b হলে, x এর মান কত?",
+      "back": "১",
+      "mnemonic": "প্রথম সমীকরণকে a এবং দ্বিতীয় সমীকরণকে b দ্বারা গুণ করে যোগ করলে: (a²x + aby) + (b²x - aby) = (a² - ab) + (ab + b²) => (a² + b²)x = a² + b² => x = ১।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-07",
+      "front": "একটি সংখ্যার বর্গের সাথে ৫ যোগ করলে যোগফল ৩০ হলে সংখ্যাটি কত?",
+      "back": "৫",
+      "mnemonic": "ধরি সংখ্যাটি x। প্রশ্নমতে, x² + ৫ = ৩০ => x² = ২৫ => x = ৫ (বিকল্প অনুযায়ী ধনাত্মক মান)।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-fc-08",
+      "front": "If the summation of roots of two integers is √(11 + 8√2), what is the summation of the squares of these two integers?",
+      "back": "57",
+      "mnemonic": "Let √x + √y = √(11 + 8√2). Squaring both sides: x + y + 2√(xy) = 11 + 8√2. Matching rational and irrational parts gives x + y = 11 and 2√(xy) = 8√2 =>",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q1",
+      "question": "If 3 < x < 7 and 5 > y > 2, which of the following must be true?",
+      "options": [
+        "x + y > 8",
+        "x - y > 0",
+        "x - 2y < 2",
+        "2x - y > 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Given 3 < x < 7 and 2 < y < 5, we have 6 < 2x < 14 and -5 < -y < -2. Adding gives 1 < 2x - y < 12, so 2x - y > 1 must always be true. The others can fail (e.g., x = 3.5, y = 4.5 makes x + y = 8 and x - y = -1; x = 6.9, y = 2.1 makes x - 2y = 2.7).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q2",
+      "question": "If x < 10 and 2x - 3y = 8, which of the following must be true?",
+      "options": [
+        "y < 4",
+        "y < 6",
+        "y > 5",
+        "y = 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 2x - 3y = 8, we get 2x = 3y + 8. Since x < 10, 2x < 20, so 3y + 8 < 20 => 3y < 12 => y < 4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q3",
+      "question": "If x⁴ ≤ 16 and y² ≤ 36, then the maximum possible value of (x - y) is:",
+      "options": [
+        "-4",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "x⁴ ≤ 16 implies -2 ≤ x ≤ 2, and y² ≤ 36 implies -6 ≤ y ≤ 6. To maximize x - y, take x_max - y_min = 2 - (-6) = 8.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q4",
+      "question": "If y = 2x + 3, then which of the following intervals consists of the values of x such that xy < 0?",
+      "options": [
+        "0 < x ≤ 3/2",
+        "-3/2 ≤ x < 0",
+        "-3/2 < x < 0",
+        "-3/2 < x < 3/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Substitute y = 2x + 3 into xy < 0: x(2x + 3) < 0. The boundary roots are x = -3/2 and x = 0. Since the product is strictly negative only when x and (2x + 3) have opposite signs, -3/2 < x < 0.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Inequalities"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q5",
+      "question": "If a - b = 3 and a² + b² = 29, what is the value of ab?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using (a - b)² = a² + b² - 2ab: 3² = 29 - 2ab => 9 = 29 - 2ab => 2ab = 20 => ab = 10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q6",
+      "question": "ax + by = a - b এবং bx - ay = a + b হলে, x এর মান কত?",
+      "options": [
+        "২",
+        "১.৫",
+        "১",
+        "২.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম সমীকরণকে a এবং দ্বিতীয় সমীকরণকে b দ্বারা গুণ করে যোগ করলে: (a²x + aby) + (b²x - aby) = (a² - ab) + (ab + b²) => (a² + b²)x = a² + b² => x = ১।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q7",
+      "question": "একটি সংখ্যার বর্গের সাথে ৫ যোগ করলে যোগফল ৩০ হলে সংখ্যাটি কত?",
+      "options": [
+        "৪",
+        "৫",
+        "৬",
+        "৮"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি সংখ্যাটি x। প্রশ্নমতে, x² + ৫ = ৩০ => x² = ২৫ => x = ৫ (বিকল্প অনুযায়ী ধনাত্মক মান)।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q8",
+      "question": "If the summation of roots of two integers is √(11 + 8√2), what is the summation of the squares of these two integers?",
+      "options": [
+        "49",
+        "55",
+        "57",
+        "63"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let √x + √y = √(11 + 8√2). Squaring both sides: x + y + 2√(xy) = 11 + 8√2. Matching rational and irrational parts gives x + y = 11 and 2√(xy) = 8√2 => xy = 32. Then x² + y² = (x + y)² - 2xy = 11² - 2(32) = 121 - 64 = 57.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q9",
+      "question": "If x = (2 - √2) / (2 + √2), find the value of (x - 3)².",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rationalize x: x = (2 - √2)² / (2² - (√2)²) = (4 - 4√2 + 2) / 2 = 3 - 2√2. Thus x - 3 = -2√2, and (x - 3)² = (-2√2)² = 8. (Note: the printed solution has a typo 'Ans: 15' despite correctly computing 8.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q10",
+      "question": "(x - 2)² + (x - 1)² + x² + (x + 1)² + (x + 2)² evaluates to which of the following?",
+      "options": [
+        "5x + x²",
+        "5x² + 10",
+        "5x² + 10x + 20",
+        "x² + 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Expanding and pairing symmetric terms: [(x - 2)² + (x + 2)²] + [(x - 1)² + (x + 1)²] + x² = (2x² + 8) + (2x² + 2) + x² = 5x² + 10. Shortcut: plug in x = 0 -> 4 + 1 + 0 + 1 + 4 = 10, eliminating A and C; plug in x = 1 -> 1 + 0 + 1 + 4 + 9 = 15, matching 5(1)² + 10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q11",
+      "question": "If √(9 + √y) = √(y + 3), then y could be equal to which of the following?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Square both sides: 9 + √y = y + 3 => √y = y - 6. Squaring again: y = y² - 12y + 36 => y² - 13y + 36 = 0 => (y - 9)(y - 4) = 0. Checking: y = 4 gives √11 ≠ √7 (extraneous), while y = 9 gives √(9 + 3) = √(9 + 3). Thus y = 9.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q12",
+      "question": "What is the minimum value of 4x² + 16x - 17?",
+      "options": [
+        "0",
+        "-29",
+        "-30",
+        "-33"
+      ],
+      "correctIndex": 3,
+      "explanation": "For f(x) = ax² + bx + c with a > 0, the minimum value is c - b²/(4a) = -17 - 16²/(4×4) = -17 - 16 = -33. Or complete the square: 4(x + 2)² - 33, which has minimum -33 at x = -2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Quadratic Equation - Min Value"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q13",
+      "question": "একটি ২৩.৩ মিটার দৈর্ঘ্যের তারকে এমনভাবে দুইভাগে কাটা হয় যাতে করে এক অংশ অন্য অংশ অপেক্ষা ৯.১ মিটার বড় হয়। বড় অংশের দৈর্ঘ্য কত মিটার?",
+      "options": [
+        "৭.১",
+        "১৮.২",
+        "১২.৮",
+        "১৬.২"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, বড় অংশ = L এবং ছোট অংশ = L - ৯.১।\nL + (L - ৯.১) = ২৩.৩\n⇒ ২L = ৩২.৪ ⇒ L = ১৬.২ মিটার।\nশর্টকাট: (২৩.৩ + ৯.১) ÷ ২ = ১৬.২।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q14",
+      "question": "একটি বাক্সে কিছু ৫০ টাকা, কিছু ২০ টাকা এবং কিছু ১০ টাকার নোট আছে যার আর্থিক মূল্য ৯৮০ টাকা। ঐ বাক্সে ২০ টাকার নোট ২০টি থাকলে সর্বোচ্চ কতটি ৫০ টাকার নোট আছে?",
+      "options": [
+        "৭টি",
+        "৮টি",
+        "৯টি",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০ টাকার ২০টি নোটের মূল্য = ২০ × ২০ = ৪০০ টাকা।\nবাকি মূল্য = ৯৮০ - ৪০০ = ৫৮০ টাকা।\n৫০ টাকা ও ১০ টাকার নোট থাকায় এবং ৫০ টাকার নোট সর্বোচ্চ নিতে হলে: ৫৮০ = ৫০ × ১১ + ১০ × ৩।\nসুতরাং ৫০ টাকার সর্বোচ্চ নোট = ১১টি, যা বিকল্পগুলোতে নেই (উত্তর: কোনোটিই নয়)।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q15",
+      "question": "একটি শ্রেণীর প্রতি বেঞ্চে ৪ জন করে ছাত্র বসলে ৩টি বেঞ্চ ফাঁকা থাকে। কিন্তু প্রতি বেঞ্চে ৩ জন করে বসলে ৬ জন ছাত্রের দাঁড়িয়ে থাকতে হয়। ঐ শ্রেণীর ছাত্র সংখ্যা কত?",
+      "options": [
+        "৫০",
+        "৬০",
+        "৭০",
+        "৮০"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, মোট বেঞ্চ = B।\nশর্তানুসারে: ৪(B - ৩) = ৩B + ৬\n⇒ ৪B - ১২ = ৩B + ৬ ⇒ B = ১৮।\nমোট ছাত্র = (১৮ - ৩) × ৪ = ১৫ × ৪ = ৬০ জন।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q16",
+      "question": "একটি রাস্তার পাশে এক সারিতে ৫৫টি গাছ লাগানো আছে। একটি গাছ থেকে আরেকটি গাছের দূরত্ব ১০ মিটার হলে প্রথম ও শেষ গাছ দুটির মধ্যে দূরত্ব কত?",
+      "options": [
+        "৫৫০ মিটার",
+        "৫২০ মিটার",
+        "৫৪০ মিটার",
+        "৫০০ মিটার"
+      ],
+      "correctIndex": 2,
+      "explanation": "৫৫টি গাছের মাঝে ফাঁকা স্থান = ৫৫ - ১ = ৫৪টি।\nমোট দূরত্ব = ৫৪ × ১০ = ৫৪০ মিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q17",
+      "question": "Apu, Babu, and Tipu bought a football. Apu paid the least amount of money. Tipu paid twice as much as Apu and Babu paid the most. Apu paid Tk 70 less than the difference between what Babu and Tipu paid. If Apu had paid twice as much as he did pay, Babu and Tipu would have each paid Tk 10 less. Which of the following equals the amount Babu paid?",
+      "options": [
+        "90",
+        "100",
+        "120",
+        "130"
+      ],
+      "correctIndex": 3,
+      "explanation": "If Apu paid twice as much, his extra payment equals his original payment, which saves Babu and Tipu Tk 10 each (total Tk 20).\nSo Apu = Tk 20, and Tipu = 2 × 20 = Tk 40.\nGiven (Babu - Tipu) - Apu = 70 ⇒ Babu - 40 - 20 = 70 ⇒ Babu = Tk 130.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q18",
+      "question": "The price of a mobile set is Tk 8,000 and that of a tab is 50% more than the price of a mobile set. If a total of 18 mobiles and tabs were sold for a total of Tk 188,000, how many tabs were sold?",
+      "options": [
+        "9",
+        "11",
+        "13",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mobile price = Tk 8,000; Tab price = 8,000 × 1.5 = Tk 12,000.\nLet number of tabs sold = t, so mobiles sold = 18 - t.\n12,000t + 8,000(18 - t) = 188,000\n⇒ 4,000t + 144,000 = 188,000 ⇒ 4,000t = 44,000 ⇒ t = 11.\nShortcut (alligation/option check): 11 × 12,000 + 7 × 8,000 = 132,000 + 56,000 = 188,000.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q19",
+      "question": "While on a holiday, X persons have decided to rent a van. The rent of the van is Tk D and each person is to pay an equal share. If Y persons cancel their trip, which of the following represents the additional amount of Tk per person that each remaining person must pay in order to still rent the van?",
+      "options": [
+        "YD/(X(X - Y))",
+        "D/(X - Y)",
+        "YD/(X - Y)",
+        "YD"
+      ],
+      "correctIndex": 0,
+      "explanation": "Original share per person = D/X.\nNew share per person = D/(X - Y).\nAdditional amount per person = D/(X - Y) - D/X = (DX - D(X - Y)) / (X(X - Y)) = YD / (X(X - Y)).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q20",
+      "question": "If x is equal to 2 more than the product of 4 and z, and y is equal to 3 less than the product of 5 and z, then 3x is how much greater than 2y when z is 3?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "When z = 3:\nx = 4z + 2 = 4(3) + 2 = 14\ny = 5z - 3 = 5(3) - 3 = 12\n3x - 2y = 3(14) - 2(12) = 42 - 24 = 18.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q21",
+      "question": "A certain car dealership sells only full-sized and mid-sized cars. One of its sales representatives received an annual salary of Tk 15,000. He also receives a commission of Tk 800 for each full-sized car he sells and Tk 500 for each mid-sized car he sells. What is the least number of cars he must sell in a year to receive total annual earnings of exactly Tk 25,000?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Required commission = 25,000 - 15,000 = Tk 10,000.\nLet full-sized = f and mid-sized = m: 800f + 500m = 10,000 ⇒ 8f + 5m = 100.\nTo minimize f + m, maximize f (the higher-commission car) so that 100 - 8f is divisible by 5.\nMax f = 10 gives 8(10) + 5m = 100 ⇒ m = 4.\nLeast number of cars = 10 + 4 = 14.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q22",
+      "question": "The price of each kindle egg candy is Tk 10. However, a kindle egg candy seller offered customers 1 candy for two returned candy shells. If a boy has Tk 80, how many candies can he get?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initial candies bought with Tk 80 = 80 ÷ 10 = 8 candies (8 shells).\n8 shells → 4 candies (4 shells) → 2 candies (2 shells) → 1 candy.\nTotal candies = 8 + 4 + 2 + 1 = 15.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q23",
+      "question": "Practice Perfect tuition center provides 45-minute classes at Tk 12 per class. If the number of minutes Durlov spent in tuition this month was 132 greater than the number of taka spent, how many classes did he attend?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the number of classes attended = x.\nMinutes spent = 45x, Taka spent = 12x.\nGiven 45x - 12x = 132 ⇒ 33x = 132 ⇒ x = 4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Simple Equation"
+    },
+    {
+      "id": "math-iba-topic-05-algebra-ineq-q24",
+      "question": "Akil has 5 fewer pens than Kibria. If Akil gives Kibria 5 pens, Kibria will then have 4 times as many pens as Akil. How many pens does Akil have?",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let Akil have x pens, so Kibria has x + 5 pens.\nAfter giving 5 pens: Akil has x - 5, Kibria has x + 10.\nGiven 4(x - 5) = x + 10 ⇒ 4x - 20 = x + 10 ⇒ 3x = 30 ⇒ x = 10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Simple Equation"
+    }
+  ],
+  "written": []
+}

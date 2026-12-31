@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-29",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "29th BCS — All Math (10 MCQs)",
+  "subtitle": "Complete 29th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 29th BCS math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-29-q1",
+      "question": "১০ থেকে ৬০ পর্যন্ত যে সকল মৌলিক সংখ্যার একক স্থানীয় অংক ৯ তাদের সমষ্টি কত?",
+      "options": [
+        "১৪৬",
+        "৯৯",
+        "১০৫",
+        "১০৭"
+      ],
+      "correctIndex": 3,
+      "explanation": "১০ থেকে ৬০ পর্যন্ত এককে ৯ থাকা সংখ্যাগুলো হলো ১৯, ২৯, ৩৯, ৪৯, ৫৯। এর মধ্যে ৩৯ (=৩×১৩) ও ৪৯ (=৭×৭) মৌলিক নয়। মৌলিক সংখ্যাগুলো ১৯, ২৯, ৫৯; সমষ্টি = ১৯ + ২৯ + ৫৯ = ১০৭।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-29-q2",
+      "question": "৪০ সংখ্যাটি a হতে ১১ কম। গাণিতিক আকারে প্রকাশ করলে কি হবে?",
+      "options": [
+        "a + ১১ = ৪০",
+        "a + ৪০ = ১১",
+        "a = ৪০ + ১১",
+        "a = ৪০ + ১"
+      ],
+      "correctIndex": 2,
+      "explanation": "৪০ সংখ্যাটি a হতে ১১ কম অর্থাৎ ৪০ = a − ১১ ⇒ a = ৪০ + ১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • বীজগাণিতিক সমীকরণ গঠন"
+    },
+    {
+      "id": "math-bcs-exam-29-q3",
+      "question": "পাঁচ অংকের ক্ষুদ্রতম সংখ্যা ও চার অংকের বৃহত্তম সংখ্যার অন্তর কত?",
+      "options": [
+        "৯",
+        "১০",
+        "১",
+        "-১"
+      ],
+      "correctIndex": 2,
+      "explanation": "পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা = ১০০০০ এবং চার অঙ্কের বৃহত্তম সংখ্যা = ৯৯৯৯। অন্তর = ১০০০০ − ৯৯৯৯ = ১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • অঙ্ক ও সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-29-q4",
+      "question": "১.১, .০১ ও .০০১১ এর সমষ্টি কত?",
+      "options": [
+        "০.০১১১১",
+        "১.১১১১",
+        "১১.১১০১",
+        "১.১০১১১"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমষ্টি = ১.১০০০ + ০.০১০০ + ০.০০১১ = ১.১১১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • দশমিক ভগ্নাংশের যোগ"
+    },
+    {
+      "id": "math-bcs-exam-29-q5",
+      "question": "১.১৬ এর সাধারণ ভগ্নাংশ কোনটি?",
+      "options": [
+        "১ ১/৬",
+        "১ ৮/৪৫",
+        "১ ১৬/৯৯",
+        "১ ৪/২৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "১.১৬ = ১১৬/১০০ = ১ + ১৬/১০০ = ১ + ৪/২৫ = ১ ৪/২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • দশমিক থেকে সাধারণ ভগ্নাংশ"
+    },
+    {
+      "id": "math-bcs-exam-29-q6",
+      "question": "৪টি ১ টাকার নোট ও ৮টি ২ টাকার নোট একত্রে ৮টি ৫ টাকার নোটের কত অংশ?",
+      "options": [
+        "১/৪",
+        "১/২",
+        "১/৮",
+        "১/১৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "৪টি ১ টাকার নোট + ৮টি ২ টাকার নোট = ৪ + ১৬ = ২০ টাকা। ৮টি ৫ টাকার নোট = ৪০ টাকা। নির্ণেয় অংশ = ২০/৪০ = ১/২ অংশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ভগ্নাংশের প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-exam-29-q7",
+      "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে, তাদের যোগফল হবে-",
+      "options": [
+        "৯",
+        "১২",
+        "১৪",
+        "১৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "১২০ = ৪ × ৫ × ৬ (পরপর তিনটি ক্রমিক সংখ্যা)। এদের যোগফল = ৪ + ৫ + ৬ = ১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ক্রমিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-29-q8",
+      "question": "Which of the following integers has the most divisors?",
+      "options": [
+        "88",
+        "91",
+        "95",
+        "99"
+      ],
+      "correctIndex": 0,
+      "explanation": "88 = 2³ × 11 ⇒ ভাজক (3+1)(1+1) = 8টি; 91 = 7 × 13 ⇒ 4টি; 95 = 5 × 19 ⇒ 4টি; 99 = 3² × 11 ⇒ (2+1)(1+1) = 6টি। সুতরাং 88-এর ভাজক সর্বাধিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ভাজক ও গুণনীয়ক"
+    },
+    {
+      "id": "math-bcs-exam-29-q9",
+      "question": "Successive discount of 20% and 15% are equal to a single discount of-",
+      "options": [
+        "30%",
+        "32%",
+        "34%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "সূত্র: একক ছাড় = a + b − (ab/100)% = 20 + 15 − (20 × 15)/100 = 35 − 3 = 32%। (অথবা 100 × 0.80 × 0.85 = 68 ⇒ ছাড় 32%)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • শতকরা ও ক্রমিক ছাড়"
+    },
+    {
+      "id": "math-bcs-exam-29-q10",
+      "question": "City B is 5 miles east of City A. City C is 10 miles, southeast of City B. Which of the following is the closest to the distance from City A to City C?",
+      "options": [
+        "11 miles",
+        "12 miles",
+        "13 miles",
+        "14 miles"
+      ],
+      "correctIndex": 3,
+      "explanation": "Southeast অর্থ পূর্ব-দক্ষিণ 45° কোণে। B থেকে C-এর পূর্বমুখী উপাংশ = 10 cos 45° = 5√2 এবং দক্ষিণমুখী উপাংশ = 5√2। পিথাগোরাসের উপপাদ্যে AC = √[(5 + 5√2)² + (5√2)²] = √(125 + 50√2) ≈ √195.71 ≈ 13.99 ≈ 14 miles।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • পিথাগোরাসের উপপাদ্য ও দূরত্ব"
+    }
+  ],
+  "written": []
+}

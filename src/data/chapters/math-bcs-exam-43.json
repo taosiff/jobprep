@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-43",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "43rd BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 43rd BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 43rd BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-43-q1",
+      "question": "বাস্তব সংখ্যায় 1/(3x − 5) < 1/3 অসমতাটির সমাধান—",
+      "options": [
+        "−∞ < x < 5/3",
+        "8/3 < x < ∞",
+        "−∞ < x < 5/2 অথবা 8/3 < x < ∞",
+        "−∞ < x < 5/2 এবং 8/3 < x < ∞"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধনাত্মক ক্ষেত্রে 3x − 5 > 0 ⇒ 3x − 5 > 3 ⇒ 3x > 8 ⇒ x > 8/3 অর্থাৎ 8/3 < x < ∞।\n(ঋণাত্মক ক্ষেত্রে x < 5/3 হলেও গ ও ঘ অপশনে ৫/৩-এর স্থলে ৫/২ থাকায় সঠিক উত্তর খ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • ভগ্নাংশ অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-43-q2",
+      "question": "একদল গরু প্রতিবার সমান সংখ্যায় ভাগ হয়ে তিন পথে গমন করে, সাত ঘাটে পানি পান করে, নয়টি বৃক্ষের নিচে ঘুমায় এবং বারো জন গোয়ালা সমান সংখ্যক গরুর দুধ দোয়ায়; তাহলে গরুর সংখ্যা কত?",
+      "options": [
+        "৫২২",
+        "২৫২",
+        "২২৫",
+        "১৫৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমান সংখ্যায় ভাগ করতে হলে সংখ্যাটি ৩, ৭, ৯ এবং ১২ দ্বারা বিভাজ্য হতে হবে।\n৩, ৭, ৯, ১২-এর ল.সা.গু = ৩ × ৩ × ৪ × ৭ = ২৫২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-43-q3",
+      "question": "২০% যৌগিক মুনাফায় মূলধন ১০০০০ টাকা ২ বছরের জন্য বিনিয়োগ করা হলো। যদি যৌগিক মুনাফা অর্ধবছর হিসেবে ধরা হয়, তাহলে চক্রবৃদ্ধি মূলধন কত?",
+      "options": [
+        "১২⁴",
+        "১১⁴",
+        "১০⁴",
+        "৯⁴"
+      ],
+      "correctIndex": 1,
+      "explanation": "অর্ধবছর হিসেবে: সুদের হার r = ২০%/২ = ১০% এবং সময় n = ২ × ২ = ৪ অর্ধবছর।\nচক্রবৃদ্ধি মূলধন C = ১০০০০ × (১ + ১০/১০০)⁴ = ১০⁴ × (১১/১০)⁴ = ১১⁴।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • চক্রবৃদ্ধি মুনাফা"
+    },
+    {
+      "id": "math-bcs-exam-43-q4",
+      "question": "x = √4 + √3 হলে x³ + 1/x³ এর মান কত?",
+      "options": [
+        "5√3",
+        "52",
+        "5√2",
+        "2√5"
+      ],
+      "correctIndex": 1,
+      "explanation": "x = √4 + √3 ⇒ 1/x = √4 − √3 (যেহেতু 4 − 3 = 1)।\n∴ x + 1/x = 2√4 = 4।\nসুতরাং x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 4³ − 3×4 = 64 − 12 = 52।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-43-q5",
+      "question": "একটি নৌকা পানির লেভেলে বাঁধা দড়ি দ্বারা একটি ডকের দিকে টানা হয়। নৌকাটি যখন ডক থেকে ১২ ফুট দূরে থাকে, তখন নৌকা থেকে ডক পর্যন্ত দড়ির দৈর্ঘ্য পানির উপর ডকের উচ্চতার দ্বিগুণের চেয়ে ৩ ফুট লম্বা হয়। তাহলে ডকের উচ্চতা কত?",
+      "options": [
+        "৯ ফুট",
+        "৮ ফুট",
+        "৫ ফুট",
+        "৪ ফুট"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, ডকের উচ্চতা = x ফুট ⇒ দড়ির দৈর্ঘ্য = 2x + 3 ফুট।\nপিথাগোরাস অনুযায়ী: x² + 12² = (2x + 3)²\n⇒ x² + 144 = 4x² + 12x + 9 ⇒ 3x² + 12x − 135 = 0\n⇒ x² + 4x − 45 = 0 ⇒ (x + 9)(x − 5) = 0 ⇒ x = 5 ফুট।\nশর্টকাট: (৫, ১২, ১৩) পিথাগোরীয় ত্রয়ী; 2(5) + 3 = 13।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • পিথাগোরাসের উপপাদ্য"
+    },
+    {
+      "id": "math-bcs-exam-43-q6",
+      "question": "5x − x² − 6 > 0 হলে, নিচের কোনটি সঠিক?",
+      "options": [
+        "x > 3, x < 2",
+        "2 > x > 3",
+        "x < 2",
+        "2 < x < 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "5x − x² − 6 > 0 ⇒ x² − 5x + 6 < 0 ⇒ (x − 2)(x − 3) < 0।\nগুণফল ঋণাত্মক হওয়ায় x মান ২ ও ৩-এর মধ্যবর্তী হবে: 2 < x < 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-43-q7",
+      "question": "4ˣ + 4¹⁻ˣ = 4 হলে, x = কত?",
+      "options": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি 4ˣ = a ⇒ a + 4/a = 4 ⇒ a² − 4a + 4 = 0 ⇒ (a − 2)² = 0 ⇒ a = 2।\n∴ 4ˣ = 2 ⇒ 2²ˣ = 2¹ ⇒ 2x = 1 ⇒ x = 1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-43-q8",
+      "question": "2^(log₂ 3 + log₂ 5) এর মান কত?",
+      "options": [
+        "8",
+        "2",
+        "15",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "2^(log₂ 3 + log₂ 5) = 2^(log₂(3×5)) = 2^(log₂ 15) = 15 (যেহেতু a^(log_a b) = b)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সূচক ও লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-43-q9",
+      "question": "(x − 2)/(x − 1) + 1/(x − 1) − 2 = 0 এর সমাধান সেট কোনটি?",
+      "options": [
+        "{φ}",
+        "{1}",
+        "{−1}",
+        "{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(x − 2 + 1)/(x − 1) = 2 ⇒ (x − 1)/(x − 1) = 2।\nx ≠ 1 শর্তে বামপক্ষ = 1 ≠ 2, যা অসম্ভব। x = 1 বসালেও হর শূন্য হয়।\n∴ সমাধান সেট ফাঁকা সেট {φ}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সমাধান সেট"
+    },
+    {
+      "id": "math-bcs-exam-43-q10",
+      "question": "1/4 − 1/6 + 1/9 − 2/27 + .... ধারাটির অসীম পদের সমষ্টি কত?",
+      "options": [
+        "S∞ = 20/3",
+        "S∞ = 3/20",
+        "S∞ = 20",
+        "S∞ = 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "এখানে ১ম পদ a = 1/4, সাধারণ অনুপাত r = (−1/6) ÷ (1/4) = −2/3 (|r| < 1)।\n∴ S∞ = a/(1 − r) = (1/4) ÷ (1 − (−2/3)) = (1/4) ÷ (5/3) = 3/20।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • অসীম গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-43-q11",
+      "question": "একটি কোণের মান তার সম্পূরক কোণের মানের অর্ধেকের সমান। কোণটির মান কত?",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "120°"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, কোণটি = x ⇒ সম্পূরক কোণ = 2x।\nপ্রশ্নমতে, x + 2x = 180° ⇒ 3x = 180° ⇒ x = 60°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সম্পূরক কোণ"
+    },
+    {
+      "id": "math-bcs-exam-43-q12",
+      "question": "O কেন্দ্রবিশিষ্ট বৃত্তে ABDC একটি বৃত্তস্থ চতুর্ভুজ; BC চাপের ওপর দণ্ডায়মান কেন্দ্রস্থ কোণ ∠BOC = 108° হলে বৃত্তস্থ কোণ ∠BDC = x এর মান কত?",
+      "options": [
+        "54°",
+        "72°",
+        "108°",
+        "126°"
+      ],
+      "correctIndex": 3,
+      "explanation": "একই চাপ BC-এর ওপর কেন্দ্রস্থ কোণ ∠BOC = 108° ⇒ বৃত্তস্থ কোণ ∠BAC = 108° ÷ 2 = 54°।\nABDC বৃত্তস্থ চতুর্ভুজের বিপরীত কোণদ্বয়ের সমষ্টি 180° ⇒ ∠BDC = x = 180° − 54° = 126°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • বৃত্তস্থ চতুর্ভুজ ও কোণ"
+    },
+    {
+      "id": "math-bcs-exam-43-q13",
+      "question": "A = {x ∈ ℕ : 2 < x ≤ 8}, B = {x ∈ ℕ : x বিজোড় এবং x ≤ 9} হলে A ∩ B = কত?",
+      "options": [
+        "{3, 5, 8}",
+        "{4, 5, 7}",
+        "{3, 4, 5}",
+        "{3, 5, 7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = {3, 4, 5, 6, 7, 8} এবং B = {1, 3, 5, 7, 9}।\n∴ A ∩ B = {3, 5, 7}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সেট প্রক্রিয়া"
+    },
+    {
+      "id": "math-bcs-exam-43-q14",
+      "question": "একটি অনুষ্ঠানে কিছু লোক উপস্থিত ছিল। তারা কেবল একজন মাত্র একজনের সাথে একবার করমর্দন করতে পারবে। যদি করমর্দনের সংখ্যা ৩০০ হয়, তাহলে ঐ অনুষ্ঠানে কতজন লোক ছিল?",
+      "options": [
+        "২০",
+        "২৫",
+        "৩০",
+        "৩৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "n জন লোকের মোট করমর্দন = ⁿC₂ = n(n − 1)/2 = 300\n⇒ n(n − 1) = 600 = 25 × 24 ⇒ n = 25 জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সমাবেশ (করমর্দন)"
+    },
+    {
+      "id": "math-bcs-exam-43-q15",
+      "question": "A এবং B দুটি ঘটনা যেন, P(A) = 1/2, P(A ∪ B) = 3/4 এবং P(Bᶜ) = 5/8। P(Aᶜ ∩ Bᶜ) = কত?",
+      "options": [
+        "1/8",
+        "1/6",
+        "1/4",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "ডি মরগানের সূত্রানুসারে, Aᶜ ∩ Bᶜ = (A ∪ B)ᶜ।\n∴ P(Aᶜ ∩ Bᶜ) = 1 − P(A ∪ B) = 1 − 3/4 = 1/4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সম্ভাব্যতা (ডি মরগান বিধি)"
+    }
+  ],
+  "written": []
+}

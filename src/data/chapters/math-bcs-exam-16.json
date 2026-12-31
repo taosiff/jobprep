@@ -1,0 +1,156 @@
+{
+  "id": "math-bcs-exam-16",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "16th BCS — All Math (9 MCQs)",
+  "subtitle": "Complete 16th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 16th BCS math paper: 9 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-16-q1",
+      "question": "নিম্নলিখিত চারটি সংখ্যার মধ্যে কোনটির ভাজক সংখ্যা বিজোড়?",
+      "options": [
+        "২০৪৮",
+        "৫১২",
+        "১০২৪",
+        "৪৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "শুধুমাত্র পূর্ণবর্গ সংখ্যার ভাজক সংখ্যা বিজোড় হয়। এখানে ২০৪৮ = ২¹¹, ৫১২ = ২⁹, ৪৮ = ২⁴×৩ এবং ১০২৪ = ২¹⁰ = ৩২²। একমাত্র ১০২৪ পূর্ণবর্গ হওয়ায় এর ভাজক সংখ্যা (১০+১) = ১১টি (বিজোড়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Divisors & Perfect Squares"
+    },
+    {
+      "id": "math-bcs-exam-16-q2",
+      "question": "কোন লঘিষ্ঠ সংখ্যার সহিত ৩ যোগ করলে যোগফল ২৪, ৩৬ এবং ৪৮ দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "৮৯",
+        "১৪১",
+        "২৪৮",
+        "১৭০"
+      ],
+      "correctIndex": 1,
+      "explanation": "২৪, ৩৬ ও ৪৮-এর ল.সা.গু = ১৪৪। শর্তানুযায়ী নির্ণেয় সংখ্যা = ১৪৪ - ৩ = ১৪১। (শর্টকাট: ল.সা.গু − যোগকৃত সংখ্যা = ১৪৪ − ৩ = ১৪১)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • LCM & Remainders"
+    },
+    {
+      "id": "math-bcs-exam-16-q3",
+      "question": "৫০০ টাকার ৪ বছরের সুদ এবং ৬০০ টাকার ৫ বছরের সুদ একত্রে ৫০০ টাকা হলে, সুদের হার কত?",
+      "options": [
+        "৫%",
+        "৬%",
+        "১০%",
+        "১২%"
+      ],
+      "correctIndex": 2,
+      "explanation": "সুদের হার r% হলে, (৫০০×৪×r)/১০০ + (৬০০×৫×r)/১০০ = ৫০০ ⇒ ২০r + ৩০r = ৫০০ ⇒ ৫০r = ৫০০ ⇒ r = ১০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Simple Interest"
+    },
+    {
+      "id": "math-bcs-exam-16-q4",
+      "question": "দুই ব্যক্তি একটি কাজ ৮ দিনে করতে পারে। প্রথম ব্যক্তি একাকী কাজটি ১২ দিনে করতে পারে। দ্বিতীয় ব্যক্তি একাকী কাজটি কত দিনে করতে পারবে?",
+      "options": [
+        "২০ দিন",
+        "২২ দিন",
+        "২৪ দিন",
+        "২৬ দিন"
+      ],
+      "correctIndex": 2,
+      "explanation": "দ্বিতীয় ব্যক্তির ১ দিনের কাজ = ১/৮ − ১/১২ = (৩−২)/২৪ = ১/২৪ অংশ ⇒ সময় = ২৪ দিন। (শর্টকাট: (১২×৮)/(১২−৮) = ৯৬/৪ = ২৪ দিন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Work & Time"
+    },
+    {
+      "id": "math-bcs-exam-16-q5",
+      "question": "a + b + c = 9 এবং a² + b² + c² = 29 হলে, ab + bc + ca এর মান কত?",
+      "options": [
+        "52",
+        "46",
+        "26",
+        "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: (a+b+c)² = a²+b²+c² + 2(ab+bc+ca) ⇒ ab+bc+ca = (9² − 29)/2 = (81 − 29)/2 = 52/2 = 26।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-exam-16-q6",
+      "question": "(a² + b² - c² + 2ab) / (a² - b² + c² + 2ac) = কত?",
+      "options": [
+        "a + b + c",
+        "(a + b - c) / (a - b + c)",
+        "(a - b + c) / (a + b - c)",
+        "(a + b - c) / ((c + a)² - a²)"
+      ],
+      "correctIndex": 1,
+      "explanation": "লব = (a+b)² - c² = (a+b+c)(a+b-c) এবং হর = (a+c)² - b² = (a+c+b)(a+c-b)। কাটাকাটি করে পাই (a+b-c)/(a-b+c)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Algebraic Fractions"
+    },
+    {
+      "id": "math-bcs-exam-16-q7",
+      "question": "a:b = 4:7 এবং b:c = 5:6 হলে, a:b:c = কত?",
+      "options": [
+        "4:7:6",
+        "20:35:24",
+        "20:35:42",
+        "24:35:30"
+      ],
+      "correctIndex": 2,
+      "explanation": "উভয় অনুপাতে b সমান করলে: a:b = (4×5):(7×5) = 20:35 এবং b:c = (5×7):(6×7) = 35:42। সুতরাং a:b:c = 20:35:42।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Compound Ratio"
+    },
+    {
+      "id": "math-bcs-exam-16-q8",
+      "question": "চতুর্ভুজের চার কোণের অনুপাত ১ : ২ : ২ : ৩ হলে, বৃহত্তম কোণের পরিমাণ হবে?",
+      "options": [
+        "১০০°",
+        "১১৫°",
+        "১৩৫°",
+        "২২৫°"
+      ],
+      "correctIndex": 2,
+      "explanation": "অনুপাতের যোগফল = ১+২+২+৩ = ৮। চতুর্ভুজের চার কোণের সমষ্টি ৩৬০° ⇒ বৃহত্তম কোণ = (৩/৮) × ৩৬০° = ৩ × ৪৫° = ১৩৫°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Quadrilaterals & Angles"
+    },
+    {
+      "id": "math-bcs-exam-16-q9",
+      "question": "দুটি ত্রিভুজের মধ্যে কোন উপাদানগুলো সমান হওয়া সত্ত্বেও ত্রিভুজ দুটি সর্বসম নাও হতে পারে?",
+      "options": [
+        "দুই বাহু ও অন্তর্ভুক্ত কোণ",
+        "তিন বাহু",
+        "দুই কোণ ও এক বাহু",
+        "তিন কোণ"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাহু-কোণ-বাহু (SAS), তিন বাহু (SSS) ও দুই কোণ-এক বাহু (ASA/AAS) সমান হলে ত্রিভুজ সর্বসম হয়। কিন্তু কেবল তিন কোণ (AAA) সমান হলে ত্রিভুজ দুটি সদৃশ হয়, সর্বসম নাও হতে পারে। (দ্রষ্টব্য: বইয়ের উত্তরমালায় ক মুদ্রিত ভুল রয়েছে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Triangle Congruence"
+    }
+  ],
+  "written": []
+}

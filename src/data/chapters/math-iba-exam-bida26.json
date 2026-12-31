@@ -1,0 +1,262 @@
+{
+  "id": "math-iba-exam-bida26",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "BIDA AD 2026 — All Math (16 MCQs)",
+  "subtitle": "Complete BIDA AD 2026 quantitative questions from IBA Recent Math Q Bank (SRS)",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS",
+  "summaryPoints": [
+    "Complete BIDA AD 2026 math section: 16 verified questions.",
+    "Authentic IBA/recent govt bank exam wording and traps."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-iba-exam-bida26-q1",
+      "question": "Which of the following is the smallest given that x > y > 1?",
+      "options": [
+        "x/y",
+        "(x + 2)/(y + 2)",
+        "(x + 1)/(y + 1)",
+        "(x + 1)/y"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because x > y > 1, x/y is an improper fraction (> 1). Adding the same positive number to both numerator and denominator pulls an improper fraction closer to 1 (decreases its value): (x + 2)/(y + 2) < (x + 1)/(y + 1) < x/y < (x + 1)/y < xy. Shortcut: plug in x = 3, y = 2 -> 5/4 = 1.25 is smallest.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-exam-bida26-q2",
+      "question": "If the average of four consecutive odd integers is x, then in terms of x, which is the smallest among the following options?",
+      "options": [
+        "x - 3",
+        "0.25x - 2",
+        "x - 4",
+        "None"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because x (the average of four consecutive odd integers, which is an even integer) can be positive, zero, or negative, no single expression is always the smallest. For {1, 3, 5, 7}, x = 4 and 0.25x - 2 = -1 is smallest; for {-7, -5, -3, -1}, x = -4 and x - 4 = -8 is smallest. Hence None of these is correct.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-exam-bida26-q3",
+      "question": "If x < 10 and 2x - 3y = 8, which of the following must be true?",
+      "options": [
+        "y < 4",
+        "y < 6",
+        "y > 5",
+        "y = 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 2x - 3y = 8, we get 2x = 3y + 8. Since x < 10, 2x < 20, so 3y + 8 < 20 => 3y < 12 => y < 4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Inequalities"
+    },
+    {
+      "id": "math-iba-exam-bida26-q4",
+      "question": "If x⁴ ≤ 16 and y² ≤ 36, then the maximum possible value of (x - y) is:",
+      "options": [
+        "-4",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "x⁴ ≤ 16 implies -2 ≤ x ≤ 2, and y² ≤ 36 implies -6 ≤ y ≤ 6. To maximize x - y, take x_max - y_min = 2 - (-6) = 8.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Inequalities"
+    },
+    {
+      "id": "math-iba-exam-bida26-q5",
+      "question": "When the positive integers x and y are divided by the positive integer z, they yield remainders 12 and 22, respectively. If (x + y) is divided by z, the remainder is 6. What is the value of z?",
+      "options": [
+        "12",
+        "15",
+        "24",
+        "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x = za + 12 and y = zb + 22 (so z > 22). Then x + y = z(a + b) + 34. Since dividing (x + y) by z leaves remainder 6, 34 - 6 = 28 must be divisible by z. Because z > 22, z = 28. Shortcut: divisor = r₁ + r₂ - r₃ = 12 + 22 - 6 = 28.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Remainder"
+    },
+    {
+      "id": "math-iba-exam-bida26-q6",
+      "question": "When a positive integer X is divided by Y, the quotient is 11 and the remainder is 5. When X is divided by (Y + 3), the quotient is 9 and the remainder is 2. What is the value of X?",
+      "options": [
+        "137",
+        "151",
+        "163",
+        "172"
+      ],
+      "correctIndex": 0,
+      "explanation": "From the two divisions: X = 11Y + 5 and X = 9(Y + 3) + 2 = 9Y + 29. Equating both: 11Y + 5 = 9Y + 29 => 2Y = 24 => Y = 12. Therefore X = 11(12) + 5 = 137.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Remainder"
+    },
+    {
+      "id": "math-iba-exam-bida26-q7",
+      "question": "In a class, 1/4 of the male students is equal to 3/5 of the female students. What fraction of the students in the room is female?",
+      "options": [
+        "4/15",
+        "7/20",
+        "5/17",
+        "8/21"
+      ],
+      "correctIndex": 2,
+      "explanation": "Given (1/4)M = (3/5)F, we get M = (12/5)F. The fraction of female students is F / (M + F) = F / ((12/5)F + F) = 1 / (17/5) = 5/17. Shortcut: M:F = 12:5, so female fraction = 5/(12 + 5) = 5/17.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-bida26-q8",
+      "question": "Apu was assigned to do 2 similar tasks. He completes the second task in two-thirds the time it takes him to complete the first task. If it took him an hour to complete both the tasks, in how many minutes did he complete the second task?",
+      "options": [
+        "20",
+        "24",
+        "30",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ratio of time for Task 1 to Task 2 is 3:2. Total time = 1 hour = 60 minutes. Time for the second task = 60 × (2/5) = 24 minutes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-bida26-q9",
+      "question": "The price of a mobile set is Tk 8,000 and that of a tab is 50% more than the price of a mobile set. If a total of 18 mobiles and tabs were sold for a total of Tk 188,000, how many tabs were sold?",
+      "options": [
+        "9",
+        "11",
+        "13",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mobile price = Tk 8,000; Tab price = 8,000 × 1.5 = Tk 12,000.\nLet number of tabs sold = t, so mobiles sold = 18 - t.\n12,000t + 8,000(18 - t) = 188,000\n⇒ 4,000t + 144,000 = 188,000 ⇒ 4,000t = 44,000 ⇒ t = 11.\nShortcut (alligation/option check): 11 × 12,000 + 7 × 8,000 = 132,000 + 56,000 = 188,000.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bida26-q10",
+      "question": "While on a holiday, X persons have decided to rent a van. The rent of the van is Tk D and each person is to pay an equal share. If Y persons cancel their trip, which of the following represents the additional amount of Tk per person that each remaining person must pay in order to still rent the van?",
+      "options": [
+        "YD/(X(X - Y))",
+        "D/(X - Y)",
+        "YD/(X - Y)",
+        "YD"
+      ],
+      "correctIndex": 0,
+      "explanation": "Original share per person = D/X.\nNew share per person = D/(X - Y).\nAdditional amount per person = D/(X - Y) - D/X = (DX - D(X - Y)) / (X(X - Y)) = YD / (X(X - Y)).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bida26-q11",
+      "question": "If x is equal to 2 more than the product of 4 and z, and y is equal to 3 less than the product of 5 and z, then 3x is how much greater than 2y when z is 3?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "When z = 3:\nx = 4z + 2 = 4(3) + 2 = 14\ny = 5z - 3 = 5(3) - 3 = 12\n3x - 2y = 3(14) - 2(12) = 42 - 24 = 18.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bida26-q12",
+      "question": "If 3x/4 = 1, then x is greater than 3/4 approximately by what percent?",
+      "options": [
+        "58",
+        "62",
+        "78",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "3x/4 = 1 ⇒ x = 4/3.\nPercentage greater than 3/4 = ((4/3 - 3/4) ÷ (3/4)) × 100%\n= ((7/12) ÷ (3/4)) × 100% = (7/9) × 100% = 77.78% ≈ 78%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-bida26-q13",
+      "question": "The price of an item was increased by 20% and then was reduced by 25% the next day. Which of these can be the new price of the item in Tk if all prices are integers?",
+      "options": [
+        "300",
+        "325",
+        "450",
+        "475"
+      ],
+      "correctIndex": 2,
+      "explanation": "Net multiplier = 1.20 × 0.75 = 0.90 = 9/10.\nSince all prices are integers, the final price must be a multiple of 9 (e.g., original Tk 500 → +20% Tk 600 → -25% Tk 450).\nAmong the options, only 450 is divisible by 9.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-bida26-q14",
+      "question": "A box contains 400 marbles, of which 40% are blue. You pick some marbles of which 25% are blue. Of the remaining marbles, 50% are blue marbles. How many marbles did you pick?",
+      "options": [
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initial blue = 40% of 400 = 160; non-blue = 240.\nLet x marbles be picked: 0.25x + 0.50(400 - x) = 160\n⇒ 200 - 0.25x = 160 ⇒ 0.25x = 40 ⇒ x = 160.\nShortcut (alligation): 40% from 25% and 50% gives ratio (50 - 40) : (40 - 25) = 10 : 15 = 2 : 3. Picked = (2/5) × 400 = 160.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-bida26-q15",
+      "question": "How many litres of water should be added to a 65 litre mixture of milk and water containing milk and water in the ratio of 8 : 5 such that the resultant mixture contains 50% water?",
+      "options": [
+        "15",
+        "20",
+        "22",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 65 litres with Milk : Water = 8 : 5 (13 parts, 1 part = 5 L):\nMilk = 8 × 5 = 40 L, Water = 5 × 5 = 25 L.\nFor 50% water, Milk and Water must be equal (40 L each).\nWater to be added = 40 - 25 = 15 litres.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Alligation & Mixture"
+    },
+    {
+      "id": "math-iba-exam-bida26-q16",
+      "question": "An 8 cm × 12 cm × 16 cm rectangular block is cut into an exact number of equal cubes using the entire block. What is the least possible number of cubes?",
+      "options": [
+        "6",
+        "11",
+        "15",
+        "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Largest cube edge = HCF(8, 12, 16) = 4 cm. Least number of cubes = (8/4)×(12/4)×(16/4) = 2×3×4 = 24.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Solid Geometry"
+    }
+  ],
+  "written": []
+}

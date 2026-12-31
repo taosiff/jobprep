@@ -1,0 +1,111 @@
+{
+  "id": "math-iba-topic-07-sets-func",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 07: Sets, Venn Diagram, Grid & Functions (4 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • সেট, ভেনচিত্র ও ফাংশন",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 4 (2.6% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-07-sets-func-fc-01",
+      "front": "If f(a) = a - 5 and g(b) = 5 - b, what is the value of the expression |f(x)| - |g(x)| + |f(g(x))|?",
+      "back": "|-x|",
+      "mnemonic": "We have |f(x)| = |x - 5| and |g(x)| = |5 - x| = |x - 5|, so |f(x)| - |g(x)| = 0. Next, f(g(x)) = (5 - x) - 5 = -x. Hence the expression equals |-x|.",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-fc-02",
+      "front": "একটি স্কুলের ৮০০ ছাত্রের ৬০% গণিতে ও ৭০% বাংলায় পাস করেছে, এবং ১০% ছাত্র দুটি বিষয়েই ফেল করেছে। শতকরা কতজন ছাত্র শুধু গণিতে ফেল করেছে?",
+      "back": "৩০%",
+      "mnemonic": "গণিতে ফেল করেছে = ১০০% - ৬০% = ৪০%।\nউভয় বিষয়ে ফেল করেছে = ১০%।\nশুধু গণিতে ফেল = গণিতে ফেল - উভয় বিষয়ে ফেল = ৪০% - ১০% = ৩০%।",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-fc-03",
+      "front": "A marketing agency is analyzing the performance of 60 different ad campaigns.\n- 32 campaigns used Social Media Ads.\n- Fewer than 35 campaigns used Email Marketing.\n- 12 campaigns used neither Social Media nor Email Marketing.\nWhich of the following could be the number of campaigns that used BOTH Social Media Ads and Email Marketing?",
+      "back": "17 & 18",
+      "mnemonic": "n(SM ∪ EM) = 60 - 12 = 48.\nGiven n(SM) = 32 and n(EM) ≤ 34.\nSince n(SM ∪ EM) = n(SM) + n(EM) - n(Both): 48 = 32 + n(EM) - n(Both) ⇒ n(Both) = n(EM) - ",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-fc-04",
+      "front": "In a club, 20% of the members are more than 20 years old and 60% of the men are less than or equal to 60 years old. Forty percent of the members are engineers by profession. If 25% of the members above the age of 60 are engineers, what percentage of the non-engineers are less than or equal to 60 years old?",
+      "back": "none of these",
+      "mnemonic": "The given data is contradictory/insufficient: '20% are more than 20 years old' implies 80% are ≤ 20, yet age ≤ 60 and > 60 breakdowns for all members ",
+      "tag": "Sets, Venn Diagram, Grid & Functions"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-07-sets-func-q1",
+      "question": "If f(a) = a - 5 and g(b) = 5 - b, what is the value of the expression |f(x)| - |g(x)| + |f(g(x))|?",
+      "options": [
+        "|x - 5|",
+        "2x + 15",
+        "|-x|",
+        "|2x - 3|"
+      ],
+      "correctIndex": 2,
+      "explanation": "We have |f(x)| = |x - 5| and |g(x)| = |5 - x| = |x - 5|, so |f(x)| - |g(x)| = 0. Next, f(g(x)) = (5 - x) - 5 = -x. Hence the expression equals |-x|.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Function"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-q2",
+      "question": "একটি স্কুলের ৮০০ ছাত্রের ৬০% গণিতে ও ৭০% বাংলায় পাস করেছে, এবং ১০% ছাত্র দুটি বিষয়েই ফেল করেছে। শতকরা কতজন ছাত্র শুধু গণিতে ফেল করেছে?",
+      "options": [
+        "১০%",
+        "১৫%",
+        "২০%",
+        "৩০%"
+      ],
+      "correctIndex": 3,
+      "explanation": "গণিতে ফেল করেছে = ১০০% - ৬০% = ৪০%।\nউভয় বিষয়ে ফেল করেছে = ১০%।\nশুধু গণিতে ফেল = গণিতে ফেল - উভয় বিষয়ে ফেল = ৪০% - ১০% = ৩০%।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Set & Venn Diagram"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-q3",
+      "question": "A marketing agency is analyzing the performance of 60 different ad campaigns.\n- 32 campaigns used Social Media Ads.\n- Fewer than 35 campaigns used Email Marketing.\n- 12 campaigns used neither Social Media nor Email Marketing.\nWhich of the following could be the number of campaigns that used BOTH Social Media Ads and Email Marketing?",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "17 & 18"
+      ],
+      "correctIndex": 3,
+      "explanation": "n(SM ∪ EM) = 60 - 12 = 48.\nGiven n(SM) = 32 and n(EM) ≤ 34.\nSince n(SM ∪ EM) = n(SM) + n(EM) - n(Both): 48 = 32 + n(EM) - n(Both) ⇒ n(Both) = n(EM) - 16.\nIf n(EM) = 34, Both = 18; if n(EM) = 33, Both = 17. Since n(EM) < 35, Both cannot be 19. Hence 17 & 18 (A & B) are possible.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Set & Venn Diagram"
+    },
+    {
+      "id": "math-iba-topic-07-sets-func-q4",
+      "question": "In a club, 20% of the members are more than 20 years old and 60% of the men are less than or equal to 60 years old. Forty percent of the members are engineers by profession. If 25% of the members above the age of 60 are engineers, what percentage of the non-engineers are less than or equal to 60 years old?",
+      "options": [
+        "54%",
+        "60%",
+        "64%",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "The given data is contradictory/insufficient: '20% are more than 20 years old' implies 80% are ≤ 20, yet age ≤ 60 and > 60 breakdowns for all members (not just men) are not provided. Thus it cannot be determined from the given options (none of these).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Set & Venn Diagram"
+    }
+  ],
+  "written": []
+}

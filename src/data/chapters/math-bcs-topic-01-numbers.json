@@ -1,0 +1,1429 @@
+{
+  "id": "math-bcs-topic-01-numbers",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 01: Number Properties, Primes, Remainder & LCM-HCF (90 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • সংখ্যা, মৌলিক, ভাগশেষ ও লসাগু-গসাগু",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 90 (16.0% of BCS Math).",
+    "Bangla topic: সংখ্যা, মৌলিক, ভাগশেষ ও লসাগু-গসাগু.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-01-numbers-fc-01",
+      "front": "নিচের কোন সংখ্যাটি মৌলিক?",
+      "back": "৪৭",
+      "mnemonic": "৯১ = ৭ × ১৩, ১৪৩ = ১১ × ১৩ এবং ৮৭ = ৩ × ২৯ (যৌগিক)। কিন্তু ৪৭-কে ১ ও ৪৭ ছাড়া অন্য কোনো সংখ্যা দিয়ে ভাগ যায় না। শর্টকাট: √৪৭ ≈ ৬.৮, তাই ৭-এর নিচের ম",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-02",
+      "front": "১ হতে ৩০ পর্যন্ত কয়টি মৌলিক সংখ্যা আছে?",
+      "back": "১০টি",
+      "mnemonic": "১ হতে ৩০ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: ২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯ — মোট ১০টি।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-03",
+      "front": "দুইটি সংখ্যার গুণফল ১৫৩৬। সংখ্যা দুইটির ল.সা.গু ৯৬ হলে গ.সা.গু কত?",
+      "back": "১৬",
+      "mnemonic": "আমরা জানি, সংখ্যা দুটির গুণফল = ল.সা.গু × গ.সা.গু। সুতরাং গ.সা.গু = ১৫৩৬ ÷ ৯৬ = ১৬।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-04",
+      "front": "(0.1 × 0.01 × 0.001) / (0.2 × 0.02 × 0.002) এর মান কত?",
+      "back": "1/8",
+      "mnemonic": "(0.1/0.2) × (0.01/0.02) × (0.001/0.002) = (1/2) × (1/2) × (1/2) = 1/8। লব ও হর উভয় স্থানেই মোট ৬ ঘর পর দশমিক থাকায় দশমিক বিন্দু উঠে যায়।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-05",
+      "front": "(১৫ ÷ ১৫ × ১৫) / (১৫ ÷ ১৫ এর ১৫) সরল করলে তার মান কত?",
+      "back": "২২৫",
+      "mnemonic": "BODMAS অনুযায়ী প্রথমে 'এর' কাজ: লব = (১৫ ÷ ১৫) × ১৫ = ১ × ১৫ = ১৫। হর = ১৫ ÷ (১৫ × ১৫) = ১৫ ÷ ২২৫ = ১/১৫। অতএব ভগ্নাংশ = ১৫ ÷ (১/১৫) = ১৫ × ১৫ = ২২৫।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-06",
+      "front": "একটি স্কুলে ছাত্রদের ড্রিল করার সময় ৮, ১০ এবং ১২ সারিতে সাজানো যায়। আবার, বর্গাকারেও সাজানো যায়, ঐ স্কুলে কমপক্ষে কত জন ছাত্র আছে?",
+      "back": "৩৬০০",
+      "mnemonic": "৮, ১০ ও ১২ এর ল.সা.গু = ১২০ = ২² × (২ × ৩ × ৫)। সংখ্যাটিকে পূর্ণবর্গ করতে (২ × ৩ × ৫) = ৩০ দ্বারা গুণ করতে হবে। সুতরাং সর্বনিম্ন ছাত্র সংখ্যা = ১২০ × ",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-07",
+      "front": "২০৫৭৩.৪ মিলিগ্রামে কত কিলোগ্রাম?",
+      "back": "০.০২০৫৭৩৪",
+      "mnemonic": "১ কিলোগ্রাম = ১০,০০,০০০ মিলিগ্রাম (১০⁶ মি.গ্রা)। সুতরাং ২০৫৭৩.৪ মিলিগ্রাম = ২০৫৭৩.৪ ÷ ১০⁶ = ০.০২০৫৭৩৪ কিলোগ্রাম।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-fc-08",
+      "front": "নিচের কোন সংখ্যাটি √2 এবং √3 এর মধ্যবর্তী মূলদ সংখ্যা?",
+      "back": "1.5",
+      "mnemonic": "√2 ≈ 1.414 এবং √3 ≈ 1.732। এদের মধ্যবর্তী মূলদ সংখ্যা হলো 1.5 (= 3/2)। (অপশন ক ও খ অমূলদ এবং 1.8 > √3)।",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-01-numbers-q1",
+      "question": "নিচের কোন সংখ্যাটি মৌলিক?",
+      "options": [
+        "৯১",
+        "১৪৩",
+        "৪৭",
+        "৮৭"
+      ],
+      "correctIndex": 2,
+      "explanation": "৯১ = ৭ × ১৩, ১৪৩ = ১১ × ১৩ এবং ৮৭ = ৩ × ২৯ (যৌগিক)। কিন্তু ৪৭-কে ১ ও ৪৭ ছাড়া অন্য কোনো সংখ্যা দিয়ে ভাগ যায় না। শর্টকাট: √৪৭ ≈ ৬.৮, তাই ৭-এর নিচের মৌলিক সংখ্যা (২, ৩, ৫) দিয়ে ভাগ না গেলে সংখ্যাটি মৌলিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q2",
+      "question": "১ হতে ৩০ পর্যন্ত কয়টি মৌলিক সংখ্যা আছে?",
+      "options": [
+        "১১টি",
+        "০৮টি",
+        "১০টি",
+        "০৯টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ হতে ৩০ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: ২, ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯ — মোট ১০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q3",
+      "question": "দুইটি সংখ্যার গুণফল ১৫৩৬। সংখ্যা দুইটির ল.সা.গু ৯৬ হলে গ.সা.গু কত?",
+      "options": [
+        "১৬",
+        "২৪",
+        "৩২",
+        "১২"
+      ],
+      "correctIndex": 0,
+      "explanation": "আমরা জানি, সংখ্যা দুটির গুণফল = ল.সা.গু × গ.সা.গু। সুতরাং গ.সা.গু = ১৫৩৬ ÷ ৯৬ = ১৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q4",
+      "question": "(0.1 × 0.01 × 0.001) / (0.2 × 0.02 × 0.002) এর মান কত?",
+      "options": [
+        "1/80",
+        "1/800",
+        "1/8000",
+        "1/8"
+      ],
+      "correctIndex": 3,
+      "explanation": "(0.1/0.2) × (0.01/0.02) × (0.001/0.002) = (1/2) × (1/2) × (1/2) = 1/8। লব ও হর উভয় স্থানেই মোট ৬ ঘর পর দশমিক থাকায় দশমিক বিন্দু উঠে যায়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ভগ্নাংশ ও দশমিক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q5",
+      "question": "(১৫ ÷ ১৫ × ১৫) / (১৫ ÷ ১৫ এর ১৫) সরল করলে তার মান কত?",
+      "options": [
+        "০",
+        "১",
+        "২২৫",
+        "১/২২৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "BODMAS অনুযায়ী প্রথমে 'এর' কাজ: লব = (১৫ ÷ ১৫) × ১৫ = ১ × ১৫ = ১৫। হর = ১৫ ÷ (১৫ × ১৫) = ১৫ ÷ ২২৫ = ১/১৫। অতএব ভগ্নাংশ = ১৫ ÷ (১/১৫) = ১৫ × ১৫ = ২২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • সরলীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q6",
+      "question": "একটি স্কুলে ছাত্রদের ড্রিল করার সময় ৮, ১০ এবং ১২ সারিতে সাজানো যায়। আবার, বর্গাকারেও সাজানো যায়, ঐ স্কুলে কমপক্ষে কত জন ছাত্র আছে?",
+      "options": [
+        "৩৬০০",
+        "২৪০০",
+        "১২০০",
+        "৩০০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "৮, ১০ ও ১২ এর ল.সা.গু = ১২০ = ২² × (২ × ৩ × ৫)। সংখ্যাটিকে পূর্ণবর্গ করতে (২ × ৩ × ৫) = ৩০ দ্বারা গুণ করতে হবে। সুতরাং সর্বনিম্ন ছাত্র সংখ্যা = ১২০ × ৩০ = ৩৬০০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • ল.সা.গু ও বর্গসংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q7",
+      "question": "২০৫৭৩.৪ মিলিগ্রামে কত কিলোগ্রাম?",
+      "options": [
+        "২.০৫৭৩৪",
+        "০.২০৫৭৩৪",
+        "০.০২০৫৭৩৪",
+        "২০.৫৭৩৪০"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ কিলোগ্রাম = ১০,০০,০০০ মিলিগ্রাম (১০⁶ মি.গ্রা)। সুতরাং ২০৫৭৩.৪ মিলিগ্রাম = ২০৫৭৩.৪ ÷ ১০⁶ = ০.০২০৫৭৩৪ কিলোগ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পরিমাপ ও একক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q8",
+      "question": "নিচের কোন সংখ্যাটি √2 এবং √3 এর মধ্যবর্তী মূলদ সংখ্যা?",
+      "options": [
+        "(√2 + √3)/2",
+        "(√2 · √3)/2",
+        "1.5",
+        "1.8"
+      ],
+      "correctIndex": 2,
+      "explanation": "√2 ≈ 1.414 এবং √3 ≈ 1.732। এদের মধ্যবর্তী মূলদ সংখ্যা হলো 1.5 (= 3/2)। (অপশন ক ও খ অমূলদ এবং 1.8 > √3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q9",
+      "question": "দুই অংক বিশিষ্ট একটি সংখ্যার এককের অঙ্ক দশকের অঙ্ক অপেক্ষা ৩ বেশি। সংখ্যাটি উহার অংকদ্বয়ের সমষ্টির তিনগুণ অপেক্ষা ৪ বেশি হলে সংখ্যাটি কত?",
+      "options": [
+        "৪৭",
+        "৩৬",
+        "২৫",
+        "১৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপশন টেস্ট: ২৫-এর এককের অঙ্ক ৫, দশকের অঙ্ক ২ (পার্থক্য ৩)। অঙ্কদ্বয়ের সমষ্টি = ২ + ৫ = ৭; ৭ × ৩ + ৪ = ২৫। সুতরাং সংখ্যাটি ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • সংখ্যা বিষয়ক সমস্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q10",
+      "question": "এক গোয়ালা তার n সংখ্যক গাভীকে চার পুত্রের মধ্যে নিম্নলিখিতভাবে বণ্টন করে দিল। প্রথম পুত্রকে ১/২ অংশ, দ্বিতীয় পুত্রকে ১/৪ অংশ, তৃতীয় পুত্রকে ১/৫ অংশ এবং বাকি ৭ গাভী চতুর্থ পুত্রকে দিল। ঐ গোয়ালার গাভীর সংখ্যা কত ছিল?",
+      "options": [
+        "১০০ টি",
+        "১৪০ টি",
+        "১৮০ টি",
+        "২০০ টি"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম তিন পুত্র পেল = ১/২ + ১/৪ + ১/৫ = (১০ + ৫ + ৪)/২০ = ১৯/২০ অংশ। অবশিষ্ট অংশ = ১ - ১৯/২০ = ১/২০ অংশ। শর্তমতে, n × (১/২০) = ৭ ⇒ n = ১৪০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • ভগ্নাংশ ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q11",
+      "question": "এক কুইন্টাল ওজন কত কিলোগ্রাম হয়?",
+      "options": [
+        "১ কি. গ্রাম",
+        "১০ কি. গ্রাম",
+        "১০০ কি. গ্রাম",
+        "১০০০ কি. গ্রাম"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ কুইন্টাল = ১০০ কিলোগ্রাম (এবং ১০ কুইন্টাল = ১ মেট্রিক টন = ১০০০ কি.গ্রা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • পরিমাপ ও একক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q12",
+      "question": "কোন সংখ্যাটি বৃহত্তম?",
+      "options": [
+        "0.3",
+        "√0.3",
+        "2/5",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "এখানে 0.3 = 0.30, 2/5 = 0.40, 1/3 ≈ 0.33 এবং √0.3 = √0.30 ≈ 0.548। সুতরাং √0.3 বৃহত্তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সংখ্যার তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q13",
+      "question": "নিম্নলিখিত চারটি সংখ্যার মধ্যে কোনটির ভাজক সংখ্যা বিজোড়?",
+      "options": [
+        "২০৪৮",
+        "৫১২",
+        "১০২৪",
+        "৪৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "শুধুমাত্র পূর্ণবর্গ সংখ্যার ভাজক সংখ্যা বিজোড় হয়। এখানে ২০৪৮ = ২¹¹, ৫১২ = ২⁹, ৪৮ = ২⁴×৩ এবং ১০২৪ = ২¹⁰ = ৩২²। একমাত্র ১০২৪ পূর্ণবর্গ হওয়ায় এর ভাজক সংখ্যা (১০+১) = ১১টি (বিজোড়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Divisors & Perfect Squares"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q14",
+      "question": "কোন লঘিষ্ঠ সংখ্যার সহিত ৩ যোগ করলে যোগফল ২৪, ৩৬ এবং ৪৮ দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "৮৯",
+        "১৪১",
+        "২৪৮",
+        "১৭০"
+      ],
+      "correctIndex": 1,
+      "explanation": "২৪, ৩৬ ও ৪৮-এর ল.সা.গু = ১৪৪। শর্তানুযায়ী নির্ণেয় সংখ্যা = ১৪৪ - ৩ = ১৪১। (শর্টকাট: ল.সা.গু − যোগকৃত সংখ্যা = ১৪৪ − ৩ = ১৪১)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • LCM & Remainders"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q15",
+      "question": "নিম্নের কোন ক্ষুদ্রতম সংখ্যাকে ৩, ৫ ও ৬ দ্বারা ভাগ করলে ভাগশেষ হবে ১?",
+      "options": [
+        "৭১",
+        "৪১",
+        "৩১",
+        "৩৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "৩, ৫ ও ৬-এর ল.সা.গু = ৩০। প্রতিটি ক্ষেত্রে ভাগশেষ ১ থাকবে বলে নির্ণেয় ক্ষুদ্রতম সংখ্যা = ৩০ + ১ = ৩১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • LCM & Remainders"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q16",
+      "question": "দুইটি সংখ্যার গ.সা.গু, অন্তর ও ল.সা.গু যথাক্রমে ১২, ৬০ ও ২৪৪৮; সংখ্যা দুটি কত?",
+      "options": [
+        "১০৪, ২০৪",
+        "১০৪, ১৪৪",
+        "১০৪, ২৪৪",
+        "১৪৪, ২০৪"
+      ],
+      "correctIndex": 3,
+      "explanation": "সংখ্যা দুটি ১২x ও ১২y (সহমৌলিক) হলে ১২(x−y) = ৬০ ⇒ x−y = ৫ এবং ১২xy = ২৪৪৮ ⇒ xy = ২০৪। x = ১৭, y = ১২ হলে ১৭×১২ = ২০৪ ও ১২×১২ = ১৪৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • HCF & LCM"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q17",
+      "question": "পরপর দশটি সংখ্যার প্রথম ৫টির যোগফল ৫৬০ হলে, শেষ ৫টির যোগফল কত?",
+      "options": [
+        "৫৮৫",
+        "৫৮০",
+        "৫৭৫",
+        "৫৭০"
+      ],
+      "correctIndex": 0,
+      "explanation": "পরপর ১০টি সংখ্যার শেষ ৫টির প্রতিটি প্রথম ৫টির অনুরূপ সংখ্যার চেয়ে ৫ বড়। তাই যোগফল বাড়বে ৫ × ৫ = ২৫। নির্ণেয় যোগফল = ৫৬০ + ২৫ = ৫৮৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Consecutive Numbers"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q18",
+      "question": "কোন ভগ্নাংশটি ২/৩ থেকে বড়?",
+      "options": [
+        "৩৩/৫০",
+        "৮/১১",
+        "৩/৫",
+        "১১/১৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "২/৩ ≈ ০.৬৬৭। অপশনগুলোতে ৩৩/৫০ = ০.৬৬, ৮/১১ ≈ ০.৭২৭, ৩/৫ = ০.৬০ ও ১১/১৭ ≈ ০.৬৪৭। একমাত্র ৮/১১ (> ০.৬৬৭) ভগ্নাংশটি ২/৩ থেকে বড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Fractions Comparison"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q19",
+      "question": "১২ ও ৯৬ এর মধ্যে (এই দুটি সংখ্যা সহ) কয়টি সংখ্যা ৪ দ্বারা বিভাজ্য?",
+      "options": [
+        "২১",
+        "২৩",
+        "২৪",
+        "২২"
+      ],
+      "correctIndex": 3,
+      "explanation": "পদসংখ্যা = (শেষ পদ − প্রথম পদ) / সাধারণ অন্তর + ১ = (৯৬ − ১২) / ৪ + ১ = ২১ + ১ = ২২টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Divisibility & Counting"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q20",
+      "question": "১৯৯৯৯৯ এর সঙ্গে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল ২, ৩, ৪, ৫ এবং ৬ দ্বারা নিঃশেষে বিভাজ্য হবে?",
+      "options": [
+        "২১",
+        "৩৯",
+        "৩৩",
+        "২৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "২, ৩, ৪, ৫ ও ৬-এর ল.সা.গু = ৬০। মূল ২১তম বিসিএস-এ সংখ্যাটি ছিল ৯৯৯৯৯৯; একে ৬০ দিয়ে ভাগ করলে ভাগশেষ থাকে ৩৯, তাই যোগ করতে হয় ৬০ − ৩৯ = ২১। (মুদ্রিত ১৯৯৯৯৯ ধরলে ভাগশেষ ১৯ এবং উত্তর হতো ৪১)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • LCM & Divisibility"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q21",
+      "question": "একটি সংখ্যা ৬৫০ থেকে যত বড় ৮২০ থেকে তত ছোট। সংখ্যাটি কত?",
+      "options": [
+        "৭৩০",
+        "৭৩৫",
+        "৮০০",
+        "৭৮০"
+      ],
+      "correctIndex": 1,
+      "explanation": "শর্টকাট: নির্ণেয় সংখ্যা = (৬৫০ + ৮২০)/২ = ১৪৭০/২ = ৭৩৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Number Properties"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q22",
+      "question": "কোন কোন স্বাভাবিক সংখ্যা দ্বারা ৩৪৬ কে ভাগ করলে প্রতি ক্ষেত্রে ৩১ অবশিষ্ট থাকে?",
+      "options": [
+        "৩৫, ৪৫, ৬৩, ১০৫, ৩১৫",
+        "৩৫, ৪০, ৬৫, ১১০, ৩১৫",
+        "৩৫, ৪৫, ৭০, ১০৫, ৩১৫",
+        "৩৫, ৪৫, ৬৩, ১১০, ৩১৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "৩৪৬ − ৩১ = ৩১৫। ভাজক অবশ্যই অবশিষ্ট ৩১ থেকে বড় এবং ৩১৫-এর গুণনীয়ক হতে হবে। ৩১৫-এর ৩১ অপেক্ষা বড় গুণনীয়কগুলো হলো ৩৫, ৪৫, ৬৩, ১০৫ ও ৩১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Factors & Remainders"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q23",
+      "question": "কোন সংখ্যাটি বৃহত্তম?",
+      "options": [
+        "০.৩",
+        "√০.৩",
+        "২/৫",
+        "১/৩"
+      ],
+      "correctIndex": 1,
+      "explanation": "০.৩ = ০.৩০, √০.৩ ≈ ০.৫৪৮, ২/৫ = ০.৪০ এবং ১/৩ ≈ ০.৩৩৩। সুতরাং বৃহত্তম সংখ্যা √০.৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Number Comparison"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q24",
+      "question": "দুইটি ক্রমিক সংখ্যার বর্গের অন্তর ১৯৯ হলে বড় সংখ্যাটি কত?",
+      "options": [
+        "৭০",
+        "৮০",
+        "৯০",
+        "১০০"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x+1)² − x² = ১৯৯ ⇒ ২x+১ = ১৯৯ ⇒ x = ৯৯। বড় সংখ্যা = ১০০। (শর্টকাট: (১৯৯ + ১)/২ = ১০০)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Consecutive Squares"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q25",
+      "question": "এক ব্যক্তি তার মোট সম্পত্তির ৩/৭ অংশ ব্যয় করার পরে অবশিষ্টের ৫/১২ অংশ ব্যয় করে দেখলেন যে তার নিকটে ১০০০ টাকা রয়েছে। তার সম্পত্তির মূল্য কত?",
+      "options": [
+        "২০০০",
+        "২৩০০",
+        "২৫০০",
+        "৩০০০"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথমে ৩/৭ অংশ ব্যয়ের পর অবশিষ্ট = ১ − ৩/৭ = ৪/৭ অংশ। এরপর ব্যয় = (৪/৭) × (৫/১২) = ৫/২১ অংশ। অবশিষ্ট থাকে ৪/৭ − ৫/২১ = (১২ − ৫)/২১ = ৭/২১ = ১/৩ অংশ। প্রশ্নমতে, ১/৩ অংশ = ১০০০ টাকা ⇒ মোট সম্পত্তি = ১০০০ × ৩ = ৩০০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • ভগ্নাংশের প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q26",
+      "question": "কোন ভগ্নাংশটি লঘিষ্ঠ আকারে প্রকাশিত?",
+      "options": [
+        "৭৭/১৪৩",
+        "১০২/২৮৯",
+        "১১৩/৩৫৫",
+        "১৪৩/১০০১"
+      ],
+      "correctIndex": 2,
+      "explanation": "৭৭/১৪৩ = (৭×১১)/(১৩×১১) = ৭/১৩; ১০২/২৮৯ = (৬×১৭)/(১৭×১৭) = ৬/১৭; ১৪৩/১০০১ = ১৪৩/(৭×১৪৩) = ১/৭। কিন্তু ১১৩ একটি মৌলিক সংখ্যা এবং ৩৫৫ = ৫ × ৭১, এদের গ.সা.গু ১। তাই ১১৩/৩৫৫ লঘিষ্ঠ আকারে প্রকাশিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • ভগ্নাংশ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q27",
+      "question": "কে গণিতবিদ নন?",
+      "options": [
+        "ওমর খৈয়াম",
+        "আল খারিজমী",
+        "ইবনে খালদুন",
+        "উলুগ-বেগ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ওমর খৈয়াম, আল-খারিজমী ও উলুগ বেগ প্রখ্যাত গণিতবিদ ও জ্যোতির্বিজ্ঞানী ছিলেন। অপরদিকে ইবনে খালদুন ছিলেন একজন বিখ্যাত ঐতিহাসিক ও সমাজবিজ্ঞানী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • গণিতের ইতিহাস"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q28",
+      "question": "২ এবং ৩২ এর মধ্যে মৌলিক সংখ্যা কয়টি?",
+      "options": [
+        "১১টি",
+        "৯টি",
+        "৮টি",
+        "১০টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "২ এবং ৩২-এর মধ্যবর্তী মৌলিক সংখ্যাগুলো হলো: ৩, ৫, ৭, ১১, ১৩, ১৭, ১৯, ২৩, ২৯, ৩১ — মোট ১০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q29",
+      "question": "০.১ এর বর্গমূল কত?",
+      "options": [
+        "০.১",
+        "০.০১",
+        "০.২৫",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "√০.১ = √(১০/১০০) = (√১০)/১০ ≈ ০.৩১৬২, যা প্রদত্ত প্রথম তিনটি বিকল্পের কোনোটিই নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • বর্গমূল ও দশমিক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q30",
+      "question": "২০০২ সংখ্যাটি কোন সংখ্যাগুচ্ছের ল.সা.গু নয়?",
+      "options": [
+        "১৩, ৭৭, ৯১, ১৪৩",
+        "৭, ২২, ২৬, ৯১",
+        "২৬, ৭৭, ১৪৩, ১৫৪",
+        "২, ৭, ১১, ১৩"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০০২ = ২ × ৭ × ১১ × ১৩। প্রথম গুচ্ছের (১৩, ৭৭, ৯১, ১৪৩) সব সংখ্যাই বিজোড়, তাই এদের ল.সা.গু-তে ২ গুণনীয়ক নেই (ল.সা.গু = ৭ × ১১ × ১৩ = ১০০১ ≠ ২০০২)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q31",
+      "question": "কোন সংখ্যাটি ক্ষুদ্রতম?",
+      "options": [
+        "১/১১",
+        "৩/৩১",
+        "২/২১",
+        "√০.০২"
+      ],
+      "correctIndex": 0,
+      "explanation": "দশমিকে মান: ১/১১ ≈ ০.০৯০৯, ২/২১ ≈ ০.০৯৫২, ৩/৩১ ≈ ০.০৯৬৮ এবং √০.০২ ≈ ০.১৪১৪। সুতরাং ক্ষুদ্রতম সংখ্যাটি ১/১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q32",
+      "question": "√2 সংখ্যাটি কি সংখ্যা?",
+      "options": [
+        "একটি স্বাভাবিক সংখ্যা",
+        "একটি পূর্ণ সংখ্যা",
+        "একটি মূলদ সংখ্যা",
+        "একটি অমূলদ সংখ্যা"
+      ],
+      "correctIndex": 3,
+      "explanation": "২ পূর্ণবর্গ সংখ্যা নয়, তাই √2-কে p/q আকারে (যেখানে p, q পূর্ণসংখ্যা এবং q ≠ 0) প্রকাশ করা যায় না। সুতরাং √2 একটি অমূলদ সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q33",
+      "question": "কোনো সংখ্যার ১/২ অংশের সাথে ৬ যোগ করলে সংখ্যাটির ২/৩ অংশ হবে। সংখ্যাটি কত?",
+      "options": [
+        "৫৩",
+        "৬৩",
+        "৩৫",
+        "৩৬"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি সংখ্যাটি x। প্রশ্নমতে, x/২ + ৬ = ২x/৩ ⇒ ২x/৩ − x/২ = ৬ ⇒ x/৬ = ৬ ⇒ x = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সংখ্যার ধারণা ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q34",
+      "question": "৪৩ থেকে ৬০ এর মধ্যে মৌলিক সংখ্যার সংখ্যা কয়টি?",
+      "options": [
+        "৫",
+        "৩",
+        "৭",
+        "৪"
+      ],
+      "correctIndex": 3,
+      "explanation": "৪৩ থেকে ৬০ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: ৪৩, ৪৭, ৫৩, ৫৯ — মোট ৪টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q35",
+      "question": "যদি P একটি মৌলিক সংখ্যা হয়, তবে √P কি?",
+      "options": [
+        "একটি স্বাভাবিক সংখ্যা",
+        "একটি পূর্ণ সংখ্যা",
+        "একটি মূলদ সংখ্যা",
+        "একটি অমূলদ সংখ্যা"
+      ],
+      "correctIndex": 3,
+      "explanation": "যেকোনো মৌলিক সংখ্যা পূর্ণবর্গ নয়। পূর্ণবর্গ নয় এমন স্বাভাবিক সংখ্যার বর্গমূল সর্বদা অমূলদ সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q36",
+      "question": "৭২ সংখ্যাটির মোট ভাজক আছে",
+      "options": [
+        "৯টি",
+        "১০টি",
+        "১১টি",
+        "১২টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "৭২ = ২³ × ৩²। মৌলিক উৎপাদকের ঘাতগুলোর সাথে ১ যোগ করে গুণ করলে মোট ভাজক সংখ্যা = (৩ + ১) × (২ + ১) = ৪ × ৩ = ১২টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • ভাজক ও গুণনীয়ক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q37",
+      "question": "দুইটি ক্রমিক পূর্ণ সংখ্যা নির্ণয় করুন, যাদের বর্গের অন্তর ৪৭-",
+      "options": [
+        "২১ ও ২২",
+        "২২ ও ২৩",
+        "২৩ ও ২৪",
+        "২৪ ও ২৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি সংখ্যা দুটি x ও x + ১। (x + ১)² − x² = ২x + ১ = ৪৭ ⇒ ২x = ৪৬ ⇒ x = ২৩। অতএব সংখ্যা দুটি ২৩ ও ২৪। শর্টকাট: (৪৭ − ১)/২ = ২৩ ও (৪৭ + ১)/২ = ২৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • ক্রমিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q38",
+      "question": "৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে-?",
+      "options": [
+        "৮",
+        "১২",
+        "১৮",
+        "১৪০"
+      ],
+      "correctIndex": 2,
+      "explanation": "৬০ থেকে ৮০-এর মধ্যে মৌলিক সংখ্যাগুলো হলো: ৬১, ৬৭, ৭১, ৭৩, ৭৯। ক্ষুদ্রতম = ৬১ এবং বৃহত্তম = ৭৯। অন্তর = ৭৯ − ৬১ = ১৮। (বইয়ের উত্তরমালায় ভুলক্রমে 'ঘ' মুদ্রিত রয়েছে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q39",
+      "question": "If you count 1 to 100, how many 5s will you pass on the way?",
+      "options": [
+        "10",
+        "11",
+        "18",
+        "19"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ থেকে ১০০ পর্যন্ত ৫ অঙ্কবিশিষ্ট সংখ্যা ১৯টি (৫, ১৫, ২৫, ৩৫, ৪৫, ৫০–৫৯, ৬৫, ৭৫, ৮৫, ৯৫) এবং ৫৫-তে দুটি ৫ থাকায় মোট ২০টি ৫ রয়েছে। প্রদত্ত অপশনের মধ্যে ২০ না থাকায় ৫-যুক্ত সংখ্যার গণনা হিসেবে ১৯ সঠিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • অঙ্ক ও সংখ্যা গণনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q40",
+      "question": "A farmer had 17 hens, all but 9 died. How many live hens were left?",
+      "options": [
+        "0",
+        "9",
+        "8",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "'All but 9 died' অর্থ ৯টি বাদে বাকি সব মারা গেছে। অতএব জীবিত মুরগির সংখ্যা ৯টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • গাণিতিক যুক্তি"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q41",
+      "question": "Divide 30 by half and add 10. What do you get?",
+      "options": [
+        "25",
+        "45",
+        "55",
+        "70"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Divide by half' অর্থ ১/২ (0.5) দিয়ে ভাগ করা। অতএব 30 ÷ (1/2) + 10 = 30 × 2 + 10 = 60 + 10 = 70।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • ভগ্নাংশের ভাগ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q42",
+      "question": "১০ থেকে ৬০ পর্যন্ত যে সকল মৌলিক সংখ্যার একক স্থানীয় অংক ৯ তাদের সমষ্টি কত?",
+      "options": [
+        "১৪৬",
+        "৯৯",
+        "১০৫",
+        "১০৭"
+      ],
+      "correctIndex": 3,
+      "explanation": "১০ থেকে ৬০ পর্যন্ত এককে ৯ থাকা সংখ্যাগুলো হলো ১৯, ২৯, ৩৯, ৪৯, ৫৯। এর মধ্যে ৩৯ (=৩×১৩) ও ৪৯ (=৭×৭) মৌলিক নয়। মৌলিক সংখ্যাগুলো ১৯, ২৯, ৫৯; সমষ্টি = ১৯ + ২৯ + ৫৯ = ১০৭।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q43",
+      "question": "পাঁচ অংকের ক্ষুদ্রতম সংখ্যা ও চার অংকের বৃহত্তম সংখ্যার অন্তর কত?",
+      "options": [
+        "৯",
+        "১০",
+        "১",
+        "-১"
+      ],
+      "correctIndex": 2,
+      "explanation": "পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা = ১০০০০ এবং চার অঙ্কের বৃহত্তম সংখ্যা = ৯৯৯৯। অন্তর = ১০০০০ − ৯৯৯৯ = ১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • অঙ্ক ও সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q44",
+      "question": "১.১, .০১ ও .০০১১ এর সমষ্টি কত?",
+      "options": [
+        "০.০১১১১",
+        "১.১১১১",
+        "১১.১১০১",
+        "১.১০১১১"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমষ্টি = ১.১০০০ + ০.০১০০ + ০.০০১১ = ১.১১১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • দশমিক ভগ্নাংশের যোগ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q45",
+      "question": "১.১৬ এর সাধারণ ভগ্নাংশ কোনটি?",
+      "options": [
+        "১ ১/৬",
+        "১ ৮/৪৫",
+        "১ ১৬/৯৯",
+        "১ ৪/২৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "১.১৬ = ১১৬/১০০ = ১ + ১৬/১০০ = ১ + ৪/২৫ = ১ ৪/২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • দশমিক থেকে সাধারণ ভগ্নাংশ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q46",
+      "question": "৪টি ১ টাকার নোট ও ৮টি ২ টাকার নোট একত্রে ৮টি ৫ টাকার নোটের কত অংশ?",
+      "options": [
+        "১/৪",
+        "১/২",
+        "১/৮",
+        "১/১৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "৪টি ১ টাকার নোট + ৮টি ২ টাকার নোট = ৪ + ১৬ = ২০ টাকা। ৮টি ৫ টাকার নোট = ৪০ টাকা। নির্ণেয় অংশ = ২০/৪০ = ১/২ অংশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ভগ্নাংশের প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q47",
+      "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে, তাদের যোগফল হবে-",
+      "options": [
+        "৯",
+        "১২",
+        "১৪",
+        "১৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "১২০ = ৪ × ৫ × ৬ (পরপর তিনটি ক্রমিক সংখ্যা)। এদের যোগফল = ৪ + ৫ + ৬ = ১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ক্রমিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q48",
+      "question": "Which of the following integers has the most divisors?",
+      "options": [
+        "88",
+        "91",
+        "95",
+        "99"
+      ],
+      "correctIndex": 0,
+      "explanation": "88 = 2³ × 11 ⇒ ভাজক (3+1)(1+1) = 8টি; 91 = 7 × 13 ⇒ 4টি; 95 = 5 × 19 ⇒ 4টি; 99 = 3² × 11 ⇒ (2+1)(1+1) = 6টি। সুতরাং 88-এর ভাজক সর্বাধিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • ভাজক ও গুণনীয়ক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q49",
+      "question": "কোন লঘিষ্ঠ সংখ্যার সাথে ২ যোগ করলে যোগফল ১২, ১৮ এবং ২৪ দ্বারা বিভাজ্য হবে?",
+      "options": [
+        "৮৯",
+        "৭০",
+        "১৭০",
+        "১৪২"
+      ],
+      "correctIndex": 1,
+      "explanation": "১২, ১৮ ও ২৪-এর ল.সা.গু = ৭২। যেহেতু সংখ্যাটির সাথে ২ যোগ করলে যোগফল ৭২ দ্বারা বিভাজ্য হবে, তাই নির্ণেয় লঘিষ্ঠ সংখ্যা = ৭২ - ২ = ৭০। শর্টকাট: ল.সা.গু থেকে যোগফল বিয়োগ করলেই উত্তর মেলে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • লসাগু ও বিভাজ্যতা (LCM & Divisibility)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q50",
+      "question": "নিচের কোনটি মৌলিক সংখ্যা?",
+      "options": [
+        "৯১",
+        "৮৭",
+        "৬৩",
+        "৫৯"
+      ],
+      "correctIndex": 3,
+      "explanation": "৯১ = ৭ × ১৩, ৮৭ = ৩ × ২৯ এবং ৬৩ = ৭ × ৯ — এগুলো যৌগিক সংখ্যা। কেবল ৫৯ কে ১ ও ৫৯ ছাড়া অন্য কোনো সংখ্যা দিয়ে ভাগ করা যায় না, তাই ৫৯ মৌলিক সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • মৌলিক সংখ্যা (Prime Numbers)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q51",
+      "question": "নিচের কোনটি ক্ষুদ্রতম সংখ্যা?",
+      "options": [
+        "০.৩",
+        "√০.৩",
+        "১/৩",
+        "২/৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "মানগুলো দশমিকে রূপান্তর করলে: ০.৩ = ০.৩০, √০.৩ ≈ ০.৫৫, ১/৩ ≈ ০.৩৩, ২/৫ = ০.৪০। সুতরাং ক্ষুদ্রতম সংখ্যা ০.৩। মনে রাখবেন: ০ < x < ১ হলে √x > x হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • দশমিক ও ভগ্নাংশের তুলনা (Comparing Decimals & Fractions)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q52",
+      "question": "একটি সংখ্যা ৩০১ হতে যত বড় ৩৮১ হতে তত ছোট। সংখ্যাটি কত?",
+      "options": [
+        "৩৪০",
+        "৩৪১",
+        "৩৪২",
+        "৩৪৪"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি সংখ্যাটি x। শর্তমতে, x - ৩০১ = ৩৮১ - x ⇒ ২x = ৬৮২ ⇒ x = ৩৪১। শর্টকাট: দুইটি সংখ্যার ঠিক মাঝের সংখ্যা বের করতে গড় নিন: (৩০১ + ৩৮১) ÷ ২ = ৩৪১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • সংখ্যা সমস্যা (Number Properties)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q53",
+      "question": "কোনটি সবচেয়ে ছোট?",
+      "options": [
+        "২/১১",
+        "৩/১১",
+        "২/১৩",
+        "৪/১৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "২/১১ ও ২/১৩-এর মধ্যে হর বড় হওয়ায় ২/১৩ ছোট। আবার আড়াআড়ি গুণে: ২/১৩ বনাম ৪/১৫ ⇒ ২×১৫ = ৩০ < ১৩×৪ = ৫২, অর্থাৎ ২/১৩ ছোট। দশমিকে: ২/১৩ ≈ ০.১৫৪, যা সবার চেয়ে ছোট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • ভগ্নাংশের তুলনা (Comparing Fractions)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q54",
+      "question": "যদি দুইটি সংখ্যার যোগফল এবং গুণফল যথাক্রমে 20 এবং 96 হয়, তবে সংখ্যা দুইটির ব্যস্তানুপাতিক যোগফল কত হবে?",
+      "options": [
+        "1/8",
+        "1/6",
+        "3/4",
+        "5/24"
+      ],
+      "correctIndex": 3,
+      "explanation": "ব্যস্তানুপাতিক যোগফল = 1/a + 1/b = (a + b)/(ab) = 20/96 = 5/24। শর্টকাট: যোগফল ÷ গুণফল = 20 ÷ 96 = 5/24।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • ব্যস্তানুপাত ও সংখ্যা (Numbers & Reciprocals)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q55",
+      "question": "0, 1, 2 এবং 3 দ্বারা গঠিত চার অংকের বৃহত্তম এবং ক্ষুদ্রতম সংখ্যার বিয়োগফল—",
+      "options": [
+        "3147",
+        "2287",
+        "2987",
+        "2187"
+      ],
+      "correctIndex": 3,
+      "explanation": "চার অঙ্কের বৃহত্তম সংখ্যা = 3210 এবং ক্ষুদ্রতম সংখ্যা = 1023 (শূন্য প্রথমে বসতে পারে না)। বিয়োগফল = 3210 - 1023 = 2187।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • অঙ্ক ও সংখ্যা গঠন (Digits & Number Formation)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q56",
+      "question": "x এবং y উভয়ই বিজোড় সংখ্যা হলে কোনটি জোড় সংখ্যা হবে?",
+      "options": [
+        "x + y + 1",
+        "xy",
+        "xy + 2",
+        "x + y"
+      ],
+      "correctIndex": 3,
+      "explanation": "দুটি বিজোড় সংখ্যার যোগফল সর্বদা জোড় হয়। যেমন x = 1, y = 3 ধরলে x + y = 4 (জোড়), বাকিগুলো বিজোড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • জোড় ও বিজোড় সংখ্যা (Even & Odd Numbers)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q57",
+      "question": "√2 / (√6 + 2) = কত?",
+      "options": [
+        "√3 + √2",
+        "3 - √2",
+        "√3 - √2",
+        "√3 + 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "লব ও হরকে (√6 - 2) দ্বারা গুণ করে: √2(√6 - 2) / (6 - 4) = (√12 - 2√2)/2 = (2√3 - 2√2)/2 = √3 - √2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • করণী ও মূলদকরণ (Surds & Rationalization)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q58",
+      "question": "কোন ভগ্নাংশটি ক্ষুদ্রতম?",
+      "options": [
+        "৫/৬",
+        "১২/১৫",
+        "১১/১৪",
+        "১৭/২১"
+      ],
+      "correctIndex": 2,
+      "explanation": "১২/১৫ = ৪/৫ = ০.৮০; ৫/৬ ≈ ০.৮৩৩; ১৭/২১ ≈ ০.৮১০; ১১/১৪ ≈ ০.৭৮৬। সুতরাং ১১/১৪ ক্ষুদ্রতম ভগ্নাংশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ভগ্নাংশের তুলনা (Comparing Fractions)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q59",
+      "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে তাদের মোট যোগফল কত?",
+      "options": [
+        "৯",
+        "১৪",
+        "১৫",
+        "১০"
+      ],
+      "correctIndex": 2,
+      "explanation": "১২০ = ৪ × ৫ × ৬ (পরপর তিনটি সংখ্যা)। অতএব তাদের যোগফল = ৪ + ৫ + ৬ = ১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ক্রমিক সংখ্যা (Consecutive Numbers)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q60",
+      "question": "০.৪৭̇ (৭ পৌনঃপুনিক) কে সাধারণ ভগ্নাংশে পরিণত করলে কত হবে?",
+      "options": [
+        "৪৭/৯০",
+        "৪৩/৯০",
+        "৪৩/৯৯",
+        "৪৭/৯৯"
+      ],
+      "correctIndex": 1,
+      "explanation": "পৌনঃপুনিক ভগ্নাংশের নিয়ম: ০.৪৭̇ = (৪৭ - ৪)/৯০ = ৪৩/৯০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • পৌনঃপুনিক ভগ্নাংশ (Recurring Decimals)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q61",
+      "question": "নিচের কোনটি (√5 - √3) এর সমান?",
+      "options": [
+        "√2",
+        "1/{2(√5 - √3)}",
+        "1/√5 + 1/√3",
+        "2/(√5 + √3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "(√5 - √3) = (√5 - √3)(√5 + √3)/(√5 + √3) = (5 - 3)/(√5 + √3) = 2/(√5 + √3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • করণী ও মূলদকরণ (Surds & Rationalization)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q62",
+      "question": "কোন সংখ্যার ০.১̇ (পৌনঃপুনিক) ভাগ এবং ০.১ ভাগের মধ্যে পার্থক্য ১.০ হলে সংখ্যাটি কত?",
+      "options": [
+        "১০",
+        "৯",
+        "৯০",
+        "১০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, সংখ্যাটি x। এখানে ০.১̇ = ১/৯ এবং ০.১ = ১/১০।\nপ্রশ্নমতে, x/৯ - x/১০ = ১ ⇒ (১০x - ৯x)/৯০ = ১ ⇒ x/৯০ = ১ ⇒ x = ৯০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • ভগ্নাংশ ও পৌনঃপুনিক দশমিক"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q63",
+      "question": "১৭ দিন আগে আব্দুর রহিম বলেছিল যে তার জন্মদিন আগামীকাল। আজ ২৩ তারিখ হলে তার জন্মদিন কোন তারিখে?",
+      "options": [
+        "৭",
+        "৮",
+        "৯",
+        "১০"
+      ],
+      "correctIndex": 0,
+      "explanation": "আজ ২৩ তারিখ হলে ১৭ দিন আগে তারিখ ছিল (২৩ - ১৭) = ৬ তারিখ।\nসেদিন সে বলেছিল আগামীকাল তার জন্মদিন, অর্থাৎ জন্মদিন = (৬ + ১) = ৭ তারিখ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • তারিখ ও দিন সংক্রান্ত সমস্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q64",
+      "question": "দুইটি সংখ্যার গ.সা.গু 11 এবং ল.সা.গু 7700। একটি সংখ্যা 275 হলে, অপর সংখ্যাটি কত?",
+      "options": [
+        "318",
+        "283",
+        "308",
+        "279"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপর সংখ্যা = (ল.সা.গু × গ.সা.গু) ÷ একটি সংখ্যা = (7700 × 11) ÷ 275 = 7700 ÷ 25 = 308।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q65",
+      "question": "দুটি সংখ্যার গুণফল ৩৩৮০ এবং গ.সা.গু ১৩ হলে সংখ্যা দুটির ল.সা.গু কত ?",
+      "options": [
+        "২৬০",
+        "৭৮০",
+        "১৬০",
+        "৪৯০"
+      ],
+      "correctIndex": 0,
+      "explanation": "ল.সা.গু = সংখ্যা দুটির গুণফল ÷ গ.সা.গু = ৩৩৮০ ÷ ১৩ = ২৬০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q66",
+      "question": "দুই অঙ্ক বিশিষ্ট একটি সংখ্যা অঙ্কদ্বয়ের স্থান বিনিময়ের ফলে 54 বৃদ্ধি পায়। অঙ্ক দুটির যোগফল 12 হলে সংখ্যাটি কত?",
+      "options": [
+        "57",
+        "75",
+        "39",
+        "93"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপশন টেস্ট: 39 সংখ্যার অঙ্কদ্বয়ের যোগফল 3 + 9 = 12 এবং স্থান বিনিময়ে 93 - 39 = 54 বৃদ্ধি পায়।\nশর্টকাট: অঙ্কদ্বয়ের পার্থক্য = 54 ÷ 9 = 6; যোগফল 12 হওয়ায় অঙ্ক দুটি (12 - 6)/2 = 3 ও 9 ⇒ 39।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • দুই অঙ্কের সংখ্যা সংক্রান্ত সমস্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q67",
+      "question": "দুইটি সংখ্যার অনুপাত ২:৩ এবং গ.সা.গু. ৪ হলে বৃহত্তম সংখ্যাটি কত?",
+      "options": [
+        "৬",
+        "১২",
+        "৮",
+        "১৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি সংখ্যা দুটি 2x ও 3x, যেখানে এদের গ.সা.গু. = x = ৪। অতএব বৃহত্তম সংখ্যাটি = 3x = ৩ × ৪ = ১২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • অনুপাত ও গ.সা.গু."
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q68",
+      "question": "দুইটি সংখ্যার অনুপাত ৭:৫ এবং তাদের ল.সা.গু. ১৪০ হলে সংখ্যা দুইটির গ.সা.গু. কত?",
+      "options": [
+        "৪",
+        "১২",
+        "৬",
+        "৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি সংখ্যা দুইটির গ.সা.গু. x; তাহলে সংখ্যা দুইটি 7x ও 5x। এদের ল.সা.গু. = 7 × 5 × x = 35x। প্রশ্নমতে, 35x = ১৪০ ⇒ x = ৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • ল.সা.গু. ও গ.সা.গু."
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q69",
+      "question": "যদি ৯ × ৭ = ৩৫৪৫ এবং ৪ × ৩ = ১৫২০ হয়, তবে ৬ × ৮ = ?",
+      "options": [
+        "৪০৩০",
+        "৬০৫০",
+        "৩০৪০",
+        "৫০৪০"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্যাটার্নটি হলো: (২য় সংখ্যা × ৫) পাশাপাশি (১ম সংখ্যা × ৫)। যেমন: ৭×৫=৩৫ ও ৯×৫=৪৫ ⇒ ৩৫৪৫; ৩×৫=১৫ ও ৪×৫=২০ ⇒ ১৫২০। একইভাবে ৮×৫=৪০ ও ৬×৫=৩০ ⇒ ৪০৩০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • সংখ্যার ধাঁধা ও প্যাটার্ন"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q70",
+      "question": "0.4 × 0.02 × 0.08 = ?",
+      "options": [
+        "০.৬৪০০০",
+        "০.৬৪০০",
+        "০.০০০৬৪",
+        "৬.৪০০০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "অঙ্কগুলোর গুণফল 4 × 2 × 8 = 64। দশমিকের পর মোট অঙ্ক = ১ + ২ + ২ = ৫টি। তাই উত্তর ০.০০০৬৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • দশমিকের গুণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q71",
+      "question": "যদি 2 × 3 = 812, 4 × 5 = 1620 হয় তবে 6 × 7 = ?",
+      "options": [
+        "42",
+        "1214",
+        "2420",
+        "2428"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রতিটি সংখ্যাকে ৪ দিয়ে গুণ করে পাশাপাশি বসানো হয়েছে: 2×4=8 ও 3×4=12 ⇒ 812; 4×4=16 ও 5×4=20 ⇒ 1620। অনুরূপভাবে 6×4=24 ও 7×4=28 ⇒ 2428।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • সংখ্যার ধাঁধা ও প্যাটার্ন"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q72",
+      "question": "নিচের কোনটি মৌলিক সংখ্যা?",
+      "options": [
+        "৯১",
+        "১৪৩",
+        "৪৭",
+        "৮৭"
+      ],
+      "correctIndex": 2,
+      "explanation": "৯১ = ৭ × ১৩, ১৪৩ = ১১ × ১৩ এবং ৮৭ = ৩ × ২৯ (যৌগিক)। একমাত্র ৪৭-এর ১ ও ৪৭ ছাড়া অন্য কোনো গুণনীয়ক নেই, তাই ৪৭ মৌলিক সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q73",
+      "question": "নিচের কোন ভগ্নাংশটি বৃহত্তম?",
+      "options": [
+        "3/5",
+        "5/8",
+        "6/11",
+        "8/14"
+      ],
+      "correctIndex": 1,
+      "explanation": "আড়গুণন করে: 3/5 ও 5/8 ⇒ 24 < 25 (5/8 বড়); 5/8 ও 6/11 ⇒ 55 > 48 (5/8 বড়); 5/8 ও 8/14 ⇒ 70 > 64 (5/8 বড়)। সুতরাং 5/8 বৃহত্তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q74",
+      "question": "নিচের কোন পূর্ণ সংখ্যাটিকে ৩, ৪, ৫ এবং ৬ দ্বারা ভাগ করলে যথাক্রমে ১, ২, ৩ ও ৪ অবশিষ্ট থাকে?",
+      "options": [
+        "৪৮",
+        "৫৪",
+        "৫৮",
+        "৬০"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রতি ক্ষেত্রে ভাজক ও ভাগশেষের পার্থক্য = ৩−১ = ৪−২ = ৫−৩ = ৬−৪ = ২। ৩, ৪, ৫ ও ৬-এর ল.সা.গু. = ৬০। সুতরাং নির্ণেয় ক্ষুদ্রতম সংখ্যা = ৬০ − ২ = ৫৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • ল.সা.গু. ও ভাগশেষ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q75",
+      "question": ".১ × .০১ × .০০১ = ?",
+      "options": [
+        "১.০০০১",
+        "০.১০০০১",
+        "০.০০০০১",
+        "০.০০০০০১"
+      ],
+      "correctIndex": 3,
+      "explanation": "দশমিকের পর মোট ঘর সংখ্যা = ১ + ২ + ৩ = ৬টি এবং ১ × ১ × ১ = ১। তাই ৬ ঘর পূর্বে দশমিক বসিয়ে পাই ০.০০০০০১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • দশমিকের গুণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q76",
+      "question": "যদি চ × G = ৮২, তবে J × ট = ?",
+      "options": [
+        "১২০",
+        "৯২",
+        "১১৫",
+        "১১০"
+      ],
+      "correctIndex": 3,
+      "explanation": "বাংলা ব্যঞ্জনবর্ণে 'চ' ৬ষ্ঠ ও 'ট' ১১তম বর্ণ এবং ইংরেজি বর্ণমালায় 'G' ৭ম ও 'J' ১০ম বর্ণ। এখানে চ × G = ৬ × ৭ = ৪২ (প্রশ্নে মুদ্রণত্রুটিতে ৮২ ছাপা ছিল)। অনুরূপভাবে J × ট = ১০ × ১১ = ১১০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • বর্ণ-সংখ্যা ধাঁধা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q77",
+      "question": "√(−8) × √(−2) = কত?",
+      "options": [
+        "4",
+        "4i",
+        "−4",
+        "−4i"
+      ],
+      "correctIndex": 2,
+      "explanation": "i = √(−1) ব্যবহার করে √(−8) = i√8 এবং √(−2) = i√2। গুণফল = i²√(8×2) = (−1) × √16 = −4। সতর্কতা: ঋণাত্মক সংখ্যার বর্গমূল একত্রে √((−8)(−2)) করা ভুল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • জটিল সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q78",
+      "question": "5/12, 6/13, 11/24 এবং 3/8 এর মধ্যে বড় ভগ্নাংশটি—",
+      "options": [
+        "5/12",
+        "6/13",
+        "11/24",
+        "3/8"
+      ],
+      "correctIndex": 1,
+      "explanation": "আড়গুণন করে: 5/12 ও 6/13 ⇒ 65 < 72 (6/13 বড়); 6/13 ও 11/24 ⇒ 144 > 143 (6/13 বড়); 6/13 ও 3/8 ⇒ 48 > 39 (6/13 বড়)। অতএব 6/13 বৃহত্তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q79",
+      "question": "নিচের কোনটি সবচেয়ে ছোট সংখ্যা?",
+      "options": [
+        "১৮/৩৬",
+        "৫/৩",
+        "১৬/৩১",
+        "৪/১২"
+      ],
+      "correctIndex": 3,
+      "explanation": "মান যাচাই: ১৮/৩৬ = ০.৫, ৫/৩ ≈ ১.৬৭, ১৬/৩১ ≈ ০.৫১৬, কিন্তু ৪/১২ = ১/৩ ≈ ০.৩৩। সুতরাং ৪/১২ সবচেয়ে ছোট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q80",
+      "question": ".১ × ৩.৩৩ × ৭.১ = ?",
+      "options": [
+        "৭.১৫",
+        "৫.১৮",
+        "২.৩৬",
+        "১.৯৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "০.১ × ৩.৩৩ × ৭.১ = ০.৩৩৩ × ৭.১ = ২.৩৬৪৩ ≈ ২.৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • দশমিকের গুণ"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q81",
+      "question": "১০০ থেকে ২০০ এর মধ্যে ৩ দ্বারা বিভাজ্য সংখ্যা কয়টি?",
+      "options": [
+        "৩১",
+        "৩২",
+        "৩৩",
+        "৩৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ থেকে ২০০ পর্যন্ত ৩ দ্বারা বিভাজ্য = ⌊২০০/৩⌋ = ৬৬টি এবং ১ থেকে ১০০ পর্যন্ত = ⌊১০০/৩⌋ = ৩৩টি। অতএব ১০০ থেকে ২০০-এর মধ্যে = ৬৬ − ৩৩ = ৩৩টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সংখ্যা ও বিভাজ্যতা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q82",
+      "question": "একদল গরু প্রতিবার সমান সংখ্যায় ভাগ হয়ে তিন পথে গমন করে, সাত ঘাটে পানি পান করে, নয়টি বৃক্ষের নিচে ঘুমায় এবং বারো জন গোয়ালা সমান সংখ্যক গরুর দুধ দোয়ায়; তাহলে গরুর সংখ্যা কত?",
+      "options": [
+        "৫২২",
+        "২৫২",
+        "২২৫",
+        "১৫৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমান সংখ্যায় ভাগ করতে হলে সংখ্যাটি ৩, ৭, ৯ এবং ১২ দ্বারা বিভাজ্য হতে হবে।\n৩, ৭, ৯, ১২-এর ল.সা.গু = ৩ × ৩ × ৪ × ৭ = ২৫২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q83",
+      "question": "6a²bc এবং 4a³b²c² এর সংখ্যা সহগের গ.সা.গু নিচের কোনটি?",
+      "options": [
+        "a²bc",
+        "2a²bc",
+        "2a²b²c²",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রশ্নটি শুধু সংখ্যা সহগের গ.সা.গু চেয়েছে (বীজগাণিতিক রাশির নয়)।\n6 ও 4-এর গ.সা.গু = 2, যা প্রথম তিনটি অপশনে নেই। তাই সঠিক উত্তর: কোনোটিই নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গ.সা.গু (সংখ্যা সহগ)"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q84",
+      "question": "i⁻⁴⁹ এর মান কত?",
+      "options": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "correctIndex": 3,
+      "explanation": "i⁴ = 1 হওয়ায় i⁴⁹ = (i⁴)¹² × i = i।\n∴ i⁻⁴⁹ = 1/i = i/i² = i/(−1) = −i।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • জটিল সংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q85",
+      "question": "নিচের কোন ভগ্নাংশটি ২/৩ হতে বড়?",
+      "options": [
+        "৩০/৫০",
+        "৮/১১",
+        "৩/৫",
+        "১৩/২৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "২/৩ ≈ ০.৬৬৭। ৩০/৫০ = ০.৬০, ৩/৫ = ০.৬০, ১৩/২৭ ≈ ০.৪৮, কিন্তু ৮/১১ ≈ ০.৭২৭ > ০.৬৬৭।\nশর্টকাট (আড়গুণন): ২/৩ ও ৮/১১ ⇒ ২×১১=২২ < ৩×৮=২৪, তাই ৮/১১ বড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q86",
+      "question": "১ থেকে বড় ১০০০ এর মধ্যে কতগুলো সংখ্যা আছে যারা ১৬ দ্বারা বিভাজ্য নয় কিন্তু ৩০ দ্বারা বিভাজ্য?",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "১০০০-এর মধ্যে ৩০ দ্বারা বিভাজ্য সংখ্যা = ⌊১০০০/৩০⌋ = ৩৩টি।\n১৬ ও ৩০-এর ল.সা.গু = ২৪০; ২৪০ দ্বারা বিভাজ্য সংখ্যা = ⌊১০০০/২৪০⌋ = ৪টি।\n∴ নির্ণেয় সংখ্যা = ৩৩ − ৪ = ২৯টি (মূল পরীক্ষায় অপশনগুলোতে ২৯ অনুপস্থিত ছিল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বিভাজ্যতা ও ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q87",
+      "question": "০.৬̇ কে ০.৯̇ দ্বারা ভাগ করলে, নিচের কোনটি সঠিক?",
+      "options": [
+        "০.৬̇",
+        "০.৯̇",
+        "০.২̇৩̇",
+        "০.৩̇"
+      ],
+      "correctIndex": 0,
+      "explanation": "০.৬̇ = ৬/৯ = ২/৩ এবং ০.৯̇ = ৯/৯ = ১। অতএব, ০.৬̇ ÷ ০.৯̇ = (২/৩) ÷ ১ = ২/৩ = ০.৬̇। শর্টকাট: ০.৯̇ = ১, তাই যেকোনো সংখ্যাকে ০.৯̇ দিয়ে ভাগ করলে মান অপরিবর্তিত থাকে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Recurring Decimals"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q88",
+      "question": "√(৯/৪) সংখ্যাটি—",
+      "options": [
+        "স্বাভাবিক সংখ্যা",
+        "মূলদ সংখ্যা",
+        "অমূলদ সংখ্যা",
+        "জটিল সংখ্যা"
+      ],
+      "correctIndex": 1,
+      "explanation": "√(৯/৪) = √(৩²/২²) = ৩/২, যা p/q (q ≠ 0) আকারের ভগ্নাংশ। তাই এটি একটি মূলদ সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Rational & Irrational Numbers"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q89",
+      "question": "০.৫ × ০.০৫ × ০.০০৫ = ?",
+      "options": [
+        "০.১২৫",
+        "০.০১২৫",
+        "০.০০১২৫",
+        "০.০০০১২৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "৫ × ৫ × ৫ = ১২৫। মোট দশমিক স্থান = ১ + ২ + ৩ = ৬ ঘর। তাই গুণফল = ০.০০০১২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Decimal Multiplication"
+    },
+    {
+      "id": "math-bcs-topic-01-numbers-q90",
+      "question": "2/5, 3/5 ও 6/15 ভগ্নাংশগুলোর লঘিষ্ঠ সাধারণ গুণিতক কত?",
+      "options": [
+        "7/5",
+        "6/5",
+        "1/15",
+        "6/15"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভগ্নাংশের ল.সা.গু = লবগুলোর ল.সা.গু ÷ হরগুলোর গ.সা.গু = ল.সা.গু(2, 3, 6) ÷ গ.সা.গু(5, 5, 15) = 6/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • LCM of Fractions"
+    }
+  ],
+  "written": []
+}

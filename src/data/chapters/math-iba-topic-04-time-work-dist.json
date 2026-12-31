@@ -1,0 +1,409 @@
+{
+  "id": "math-iba-topic-04-time-work-dist",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 04: Time & Work, Pipe, Distance, Train & Boat (22 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • কাজ, নল, দূরত্ব, ট্রেন ও নৌকা",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 22 (14.3% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-01",
+      "front": "মেশিন ক, খ ও গ একসাথে একটি কাজ ৪ ঘণ্টায় শেষ করে। মেশিন খ ও গ একসাথে কাজটি ৫ ঘণ্টায় শেষ করলে মেশিন ক একা কত ঘণ্টায় কাজটি করবে?",
+      "back": "২০",
+      "mnemonic": "ক-এর ১ ঘণ্টার কাজ = 1/4 − 1/5 = 1/20 অংশ। সুতরাং একা কাজটি করতে ২০ ঘণ্টা লাগবে।",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-02",
+      "front": "একটি চৌবাচ্চা ক নল দ্বারা ২৪ মিনিটে ও খ নল দ্বারা ৩২ মিনিটে পূর্ণ হয়। দুটি নল একত্রে খুলে দেওয়ার কত মিনিট পর খ নল বন্ধ করলে চৌবাচ্চাটি ১৮ মিনিটে পূর্ণ হবে?",
+      "back": "৮",
+      "mnemonic": "ক ১৮ মিনিটে পূর্ণ করে 18/24 = 3/4 অংশ। বাকি 1/4 অংশ খ পূর্ণ করে x/32 = 1/4 ⇒ x = 8 মিনিট।",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-03",
+      "front": "একদিনে জামাল যতটুকু কাজ করে, রহিম ও করিম একত্রে তার দ্বিগুণ কাজ করে। জামাল একা ৪ মাসে (১২০ দিনে) কাজটি করলে তিনজন একত্রে কত দিনে শেষ করবে?",
+      "back": "৪০",
+      "mnemonic": "তিনজনের মিলিত ক্ষমতা = ১ + ২ = ৩ গুণ জামালের। তাই সময় লাগবে 120 / 3 = ৪০ দিন।",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-04",
+      "front": "A seasoned worker is twice as efficient as an apprentice. Working together for 10 days they earn Tk. 45,000. What is the apprentice's daily wage?",
+      "back": "Tk. 1,500",
+      "mnemonic": "Efficiency ratio = 2:1, so apprentice gets 1/3 of 45,000 = Tk. 15,000 for 10 days ⇒ Tk. 1,500/day.",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-05",
+      "front": "Amir and Hannan together finish a job in 3 hours. Working alone, Hannan takes 3 times as long as Amir. How many hours does Hannan need alone?",
+      "back": "12",
+      "mnemonic": "Let Amir = T, Hannan = 3T. 1/T + 1/(3T) = 1/3 ⇒ 4/(3T) = 1/3 ⇒ T = 4 hrs, so Hannan = 3T = 12 hrs.",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-06",
+      "front": "Printers P, Q, and R finish a batch in 4, 8, and 16 hours respectively. How many Printers R are needed along with 1 P and 3 Q to finish the batch in 1 hour?",
+      "back": "6",
+      "mnemonic": "1-hour rates: P=1/4, Q=1/8, R=1/16. 1P + 3Q = 4/16 + 6/16 = 10/16. Remaining = 6/16 ⇒ 6 Printers R.",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-07",
+      "front": "৮ জন পুরুষ বা ১৮ জন বালক একটি কাজ ৩৬ দিনে করে। ১৬ জন পুরুষ ও ১৮ জন বালক দ্বিগুণ কাজ কত দিনে করবে?",
+      "back": "২৪",
+      "mnemonic": "8M = 18B ⇒ 16M + 18B = 36B + 18B = 54B (৩ গুণ লোক)। ১টি কাজ করবে 36/3 = ১২ দিনে, তাই দ্বিগুণ কাজ ২৪ দিনে।",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-fc-08",
+      "front": "2 men and 5 women finish 1/4 of a project in 3 days. Then 1 woman leaves and 1 man joins; the new team finishes another 1/4 in 2 days. How many days will 4 men take to finish the entire project?",
+      "back": "6",
+      "mnemonic": "2M+5W = 1/12 per day; 3M+4W = 1/8 per day. Multiply by 4 and 5: (15M+20W)−(8M+20W) = 5/8−1/3 ⇒ 7M = 7/24 ⇒ M = 1/24. So 4 men finish in 24/4 = 6 days.",
+      "tag": "Time & Work, Pipe, Distance, Train & Boat"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-04-time-work-dist-q1",
+      "question": "মেশিন ক, খ ও গ একসাথে একটি কাজ ৪ ঘণ্টায় শেষ করে। মেশিন খ ও গ একসাথে কাজটি ৫ ঘণ্টায় শেষ করলে মেশিন ক একা কত ঘণ্টায় কাজটি করবে?",
+      "options": [
+        "৬",
+        "১২",
+        "১৮",
+        "২০"
+      ],
+      "correctIndex": 3,
+      "explanation": "ক-এর ১ ঘণ্টার কাজ = 1/4 − 1/5 = 1/20 অংশ। সুতরাং একা কাজটি করতে ২০ ঘণ্টা লাগবে।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q2",
+      "question": "একটি চৌবাচ্চা ক নল দ্বারা ২৪ মিনিটে ও খ নল দ্বারা ৩২ মিনিটে পূর্ণ হয়। দুটি নল একত্রে খুলে দেওয়ার কত মিনিট পর খ নল বন্ধ করলে চৌবাচ্চাটি ১৮ মিনিটে পূর্ণ হবে?",
+      "options": [
+        "৪",
+        "৬",
+        "৮",
+        "১২"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক ১৮ মিনিটে পূর্ণ করে 18/24 = 3/4 অংশ। বাকি 1/4 অংশ খ পূর্ণ করে x/32 = 1/4 ⇒ x = 8 মিনিট।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Pipe & Cistern"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q3",
+      "question": "একদিনে জামাল যতটুকু কাজ করে, রহিম ও করিম একত্রে তার দ্বিগুণ কাজ করে। জামাল একা ৪ মাসে (১২০ দিনে) কাজটি করলে তিনজন একত্রে কত দিনে শেষ করবে?",
+      "options": [
+        "৩০",
+        "৪০",
+        "৫০",
+        "৬০"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মিলিত ক্ষমতা = ১ + ২ = ৩ গুণ জামালের। তাই সময় লাগবে 120 / 3 = ৪০ দিন।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q4",
+      "question": "A seasoned worker is twice as efficient as an apprentice. Working together for 10 days they earn Tk. 45,000. What is the apprentice's daily wage?",
+      "options": [
+        "Tk. 1,000",
+        "Tk. 1,200",
+        "Tk. 1,500",
+        "Tk. 1,600"
+      ],
+      "correctIndex": 2,
+      "explanation": "Efficiency ratio = 2:1, so apprentice gets 1/3 of 45,000 = Tk. 15,000 for 10 days ⇒ Tk. 1,500/day.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q5",
+      "question": "Amir and Hannan together finish a job in 3 hours. Working alone, Hannan takes 3 times as long as Amir. How many hours does Hannan need alone?",
+      "options": [
+        "6",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let Amir = T, Hannan = 3T. 1/T + 1/(3T) = 1/3 ⇒ 4/(3T) = 1/3 ⇒ T = 4 hrs, so Hannan = 3T = 12 hrs.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q6",
+      "question": "Printers P, Q, and R finish a batch in 4, 8, and 16 hours respectively. How many Printers R are needed along with 1 P and 3 Q to finish the batch in 1 hour?",
+      "options": [
+        "3",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "1-hour rates: P=1/4, Q=1/8, R=1/16. 1P + 3Q = 4/16 + 6/16 = 10/16. Remaining = 6/16 ⇒ 6 Printers R.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q7",
+      "question": "৮ জন পুরুষ বা ১৮ জন বালক একটি কাজ ৩৬ দিনে করে। ১৬ জন পুরুষ ও ১৮ জন বালক দ্বিগুণ কাজ কত দিনে করবে?",
+      "options": [
+        "২৪",
+        "২৬",
+        "২৮",
+        "৩০"
+      ],
+      "correctIndex": 0,
+      "explanation": "8M = 18B ⇒ 16M + 18B = 36B + 18B = 54B (৩ গুণ লোক)। ১টি কাজ করবে 36/3 = ১২ দিনে, তাই দ্বিগুণ কাজ ২৪ দিনে।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q8",
+      "question": "2 men and 5 women finish 1/4 of a project in 3 days. Then 1 woman leaves and 1 man joins; the new team finishes another 1/4 in 2 days. How many days will 4 men take to finish the entire project?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "2M+5W = 1/12 per day; 3M+4W = 1/8 per day. Multiply by 4 and 5: (15M+20W)−(8M+20W) = 5/8−1/3 ⇒ 7M = 7/24 ⇒ M = 1/24. So 4 men finish in 24/4 = 6 days.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q9",
+      "question": "Apu must finish a project in 40 days and hires 15 workers who take exactly 40 days to finish it. After how many days can Apu let 5 workers leave and still finish on time?",
+      "options": [
+        "20",
+        "25",
+        "27",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total work = 15×40 = 600 worker-days. Dropping to 10 workers before day 40 leaves the project short of 600 worker-days, so he cannot grant leave before completion ('none of these').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q10",
+      "question": "After a team works for 16 days, 25% of the workers leave. The remaining workers need as many days to finish the rest as the full team would have needed for the whole project. In how many total days is the project finished?",
+      "options": [
+        "45",
+        "56",
+        "72",
+        "80"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let full team time = D. Ratio 4:3 ⇒ 4D = 4(16) + 3D ⇒ D = 64. Total days = 16 + 64 = 80 days.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q11",
+      "question": "An 80 cm × 60 cm × 15 cm tank is filled by tap A at 680 cm³ every 2 minutes and emptied by tap B at 140 cm³/min. If both open at 2:30 pm, when will it be 1/3 full?",
+      "options": [
+        "3:45 pm",
+        "4:15 pm",
+        "4:30 pm",
+        "5:15 pm"
+      ],
+      "correctIndex": 2,
+      "explanation": "1/3 volume = (80×60×15)/3 = 24,000 cm³. Net rate = 340 − 140 = 200 cm³/min. Time = 24,000/200 = 120 min = 2 hrs ⇒ 4:30 pm.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Pipe & Cistern"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q12",
+      "question": "Asif finishes 40% of a job in 10 days, Baset finishes 60% in 12 days. They work together 8 days, then Chopol finishes the rest in 7 days. How many days would all three need together for 52% of the job?",
+      "options": [
+        "2.5 days",
+        "3 days",
+        "3.5 days",
+        "4 days"
+      ],
+      "correctIndex": 3,
+      "explanation": "Asif = 25d, Baset = 20d. In 8d they do 8/25 + 8/20 = 72%. Remaining 28% takes Chopol 7d ⇒ Chopol = 25d. Combined rate = 1/25 + 1/20 + 1/25 = 13/100 per day ⇒ 52% in 52/13 = 4 days.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q13",
+      "question": "Servers Alpha and Beta together process 2/3 of a dataset in 1 hr 20 min. Alpha crashes, and Beta alone finishes the remaining 1/3 in 50 min. How many hours would Alpha alone take for the full dataset?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Beta does 1/3 in 50 min ⇒ full job in 150 min. In 80 min Beta does 8/15, so Alpha did 2/3 − 8/15 = 2/15 in 80 min. Full job for Alpha = 80×15/2 = 600 min = 10 hours.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Work"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q14",
+      "question": "৮০ কি.মি. যাত্রার ৩/৪ অংশ ৩০ কি.মি./ঘণ্টা এবং বাকি অংশ ১০ কি.মি./ঘণ্টা বেগে গেলে গড় গতিবেগ কত কি.মি./ঘণ্টা?",
+      "options": [
+        "১০",
+        "১২",
+        "১৫",
+        "২০"
+      ],
+      "correctIndex": 3,
+      "explanation": "৬০ কি.মি. যেতে ২ ঘণ্টা + ২০ কি.মি. যেতে ২ ঘণ্টা = ৪ ঘণ্টা। গড় গতিবেগ = 80 / 4 = ২০ কি.মি./ঘণ্টা।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q15",
+      "question": "Walking at 3/5 of her normal speed, Zeba takes 10 minutes longer to reach school. How many minutes does she normally take?",
+      "options": [
+        "40",
+        "35",
+        "20",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Speed ratio 5:3 ⇒ time ratio 3:5. Difference 2 parts = 10 min ⇒ 1 part = 5 min ⇒ normal time = 3×5 = 15 minutes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q16",
+      "question": "Ratan (40 km/h) passes Pavel (30 km/h), cycles for c minutes, and then stops. How many minutes does Pavel take to reach him?",
+      "options": [
+        "2c",
+        "c",
+        "c/2",
+        "4c/3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Distance Ratan travels in c min = 40×(c/60) km. Pavel's time = (40c/60) ÷ (30/60) = 4c/3 minutes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q17",
+      "question": "Nabil ran the first 5 km of a 10 km race at 12 km/h and finished the entire race in 55 minutes. What was his constant speed (km/h) for the last 5 km?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "5/12 + 5/v = 55/60 = 11/12 ⇒ 5/v = 6/12 = 1/2 ⇒ v = 10 km/h.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q18",
+      "question": "Train T averages 100 km/h with a 10-min break every 80 km. Train N averages 50 km/h with a 2-min break every 20 km. Starting together, how far does N go by the time T completes 800 km?",
+      "options": [
+        "350 km",
+        "392 km",
+        "440 km",
+        "515 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "T takes 8 hrs + 9×10 min breaks = 9.5 hrs (570 min). N spends 24 min on last 20 km (no break); remaining 546 min at 26 min per 20 km gives (546/26)×20 = 420 km. Total = 440 km.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q19",
+      "question": "Zahir covers 58 km in 6.5 hrs (48 km cycling, rest walking). Doing 40 km cycling and rest walking takes 80 min longer. Find the ratio of cycling speed to walking speed.",
+      "options": [
+        "5:2",
+        "3:1",
+        "7:3",
+        "8:5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Replacing 8 km cycling by walking adds 80/60 = 4/3 hr ⇒ 8/w − 8/c = 4/3 ⇒ 1/w − 1/c = 1/6. Testing c:w = 3:1 (c=12, w=4): 1/4 − 1/12 = 2/12 = 1/6 ✓.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Distance"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q20",
+      "question": "A 250 m train passes a man running at 5 km/h in the opposite direction in 10 seconds. What is the train's speed in km/h?",
+      "options": [
+        "50",
+        "55",
+        "75",
+        "85"
+      ],
+      "correctIndex": 3,
+      "explanation": "Relative speed = 250/10 = 25 m/s = 25×(18/5) = 90 km/h. Since opposite direction, train speed = 90 − 5 = 85 km/h.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Train"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q21",
+      "question": "বিমল স্রোতের অনুকূলে ৪০ মি./মিনিট বেগে ১৫ মিনিটে গন্তব্যে পৌঁছায় এবং প্রতিকূলে ৫০ মিনিটে ফিরে আসে। স্রোতের বেগ (মি./মিনিট) কত?",
+      "options": [
+        "৯",
+        "১২",
+        "১৪",
+        "১৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "দূরত্ব = 40×15 = 600 মি.। প্রতিকূলে বেগ = 600/50 = 12 মি./মি.। স্রোতের বেগ = (40 − 12)/2 = ১৪ মি./মিনিট।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Boat & Stream"
+    },
+    {
+      "id": "math-iba-topic-04-time-work-dist-q22",
+      "question": "Farhan (2 rounds/hr) and Rafiq (3 rounds/hr) walk around a circular track in opposite directions starting at 6:30 am. How many times do they cross each other by 8:00 am?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Opposite-direction relative speed = 2 + 3 = 5 crossings/hr. In 1.5 hrs (6:30–8:00), total crossings = ⌊1.5 × 5⌋ = 7 times.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Circular Track"
+    }
+  ],
+  "written": []
+}

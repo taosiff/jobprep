@@ -1,0 +1,379 @@
+{
+  "id": "math-bcs-topic-10-coord-trig",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 10: Coordinate Geometry, Trigonometry & Mental Math (20 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • স্থানাঙ্ক জ্যামিতি ও ত্রিকোণমিতি",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 20 (3.6% of BCS Math).",
+    "Bangla topic: স্থানাঙ্ক জ্যামিতি ও ত্রিকোণমিতি.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-01",
+      "front": "y = 3x + 2, y = -3x + 2 এবং y = -2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কী?",
+      "back": "একটি সমদ্বিবাহু ত্রিভুজ",
+      "mnemonic": "রেখা তিনটির ছেদবিন্দু যথাক্রমে (0, 2), (4/3, -2) ও (-4/3, -2)। শীর্ষবিন্দু (0, 2) থেকে অপর দুই বিন্দুর দূরত্ব সমান = √{(4/3)² + 4²} = (4√10)/3, এবং ভূ",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-02",
+      "front": "১৮ ফুট উঁচু একটি খুঁটি এমনভাবে ভেঙ্গে গেল যে, ভাঙ্গা অংশটি বিচ্ছিন্ন না হয়ে ভূমির সঙ্গে ৩০° কোণ স্পর্শ করলো। খুঁটিটি মাটি থেকে কত ফুট উঁচুতে ভেঙ্গে গিয়েছিল?",
+      "back": "৬ ফুট",
+      "mnemonic": "ধরি, মাটি থেকে h ফুট উঁচুতে ভেঙেছিল, ভাঙা অংশ = (১৮ - h) ফুট। sin 30° = h/(১৮ - h) ⇒ ১/২ = h/(১৮ - h) ⇒ ৩h = ১৮ ⇒ h = ৬ ফুট। শর্টকাট (৩০° কোণে): ভাঙা ",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-03",
+      "front": "x + y - 1 = 0, x - y + 1 = 0 এবং y + 3 = 0 সরল রেখা তিনটি দ্বারা গঠিত ত্রিভুজটি—",
+      "back": "সমকোণী",
+      "mnemonic": "প্রথম রেখা y = -x + 1 (ঢাল m₁ = -1) এবং দ্বিতীয় রেখা y = x + 1 (ঢাল m₂ = 1)। যেহেতু m₁·m₂ = -1, রেখা দুটি পরস্পর লম্ব (৯০°)। সুতরাং ত্রিভুজটি সমকোণী।",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-04",
+      "front": "x + y = 0, 2x - y + 3 = 0 সরল রেখা দুটি কোন বিন্দুতে ছেদ করেছে?",
+      "back": "(-1, 1)",
+      "mnemonic": "সমীকরণ দুটি যোগ করে পাই: 3x + 3 = 0 ⇒ x = -1। অতএব y = -x = 1। ছেদবিন্দু (-1, 1)।",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-05",
+      "front": "একটি 48 মিটার লম্বা খুঁটি ভেঙ্গে গিয়ে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30° কোণ উৎপন্ন করে। খুঁটিটি কত উঁচুতে ভেঙ্গেছিল?",
+      "back": "16 মি.",
+      "mnemonic": "ধরি ভূমি থেকে h মিটার উঁচুতে ভেঙ্গেছিল, তবে ভাঙ্গা অংশের দৈর্ঘ্য = 48 − h। sin 30° = h/(48 − h) ⇒ 1/2 = h/(48 − h) ⇒ 2h = 48 − h ⇒ 3h = 48 ⇒ h = 16 মি",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-06",
+      "front": "y = 3x + 2, y = −3x + 2, y = −2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কোনটি হবে?",
+      "back": "একটি সমদ্বিবাহু ত্রিভুজ",
+      "mnemonic": "প্রথম দুটি রেখার ছেদবিন্দু (0, 2) এবং y = −2 রেখার সাথে ছেদবিন্দু দুটি (−4/3, −2) ও (4/3, −2)। শীর্ষবিন্দু (0, 2) থেকে ভূমি-বিন্দু দুটির দূরত্ব সমান [",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-07",
+      "front": "নিম্নের কোনটি বৃত্তের সমীকরণ?",
+      "back": "x² + y² = 16",
+      "mnemonic": "মূলবিন্দু (0, 0) কেন্দ্র ও r ব্যাসার্ধবিশিষ্ট বৃত্তের আদর্শ সমীকরণ x² + y² = r²। এখানে x² + y² = 16 = 4² একটি ৪ একক ব্যাসার্ধের বৃত্ত নির্দেশ করে (বাক",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-fc-08",
+      "front": "একটি মিনারের পাদদেশ হতে 20 মিটার দূরের একটি স্থান হতে মিনারটির শীর্ষবিন্দুর উন্নতি কোণ 30° হলে মিনারটির উচ্চতা কত?",
+      "back": "20/√3 মিটার",
+      "mnemonic": "tan(30°) = উচ্চতা / ভূমি ⇒ 1/√3 = h/20 ⇒ h = 20/√3 মিটার। শর্টকাট: 30° কোণের ক্ষেত্রে উচ্চতা = ভূমি ÷ √3 = 20/√3 মিটার।",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-10-coord-trig-q1",
+      "question": "y = 3x + 2, y = -3x + 2 এবং y = -2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কী?",
+      "options": [
+        "একটি সমবাহু ত্রিভুজ",
+        "একটি সমদ্বিবাহু ত্রিভুজ",
+        "একটি বিষমবাহু ত্রিভুজ",
+        "একটি সমকোণী ত্রিভুজ"
+      ],
+      "correctIndex": 1,
+      "explanation": "রেখা তিনটির ছেদবিন্দু যথাক্রমে (0, 2), (4/3, -2) ও (-4/3, -2)। শীর্ষবিন্দু (0, 2) থেকে অপর দুই বিন্দুর দূরত্ব সমান = √{(4/3)² + 4²} = (4√10)/3, এবং ভূমি = 8/3। তাই ত্রিভুজটি সমদ্বিবাহু।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • স্থানাঙ্ক জ্যামিতি"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q2",
+      "question": "১৮ ফুট উঁচু একটি খুঁটি এমনভাবে ভেঙ্গে গেল যে, ভাঙ্গা অংশটি বিচ্ছিন্ন না হয়ে ভূমির সঙ্গে ৩০° কোণ স্পর্শ করলো। খুঁটিটি মাটি থেকে কত ফুট উঁচুতে ভেঙ্গে গিয়েছিল?",
+      "options": [
+        "১২",
+        "৯ ফুট",
+        "৬ ফুট",
+        "৩ ফুট"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, মাটি থেকে h ফুট উঁচুতে ভেঙেছিল, ভাঙা অংশ = (১৮ - h) ফুট। sin 30° = h/(১৮ - h) ⇒ ১/২ = h/(১৮ - h) ⇒ ৩h = ১৮ ⇒ h = ৬ ফুট। শর্টকাট (৩০° কোণে): ভাঙা উচ্চতা = মোট দৈর্ঘ্য ÷ ৩ = ১৮ ÷ ৩ = ৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • ত্রিকোণমিতি ও উচ্চতা"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q3",
+      "question": "x + y - 1 = 0, x - y + 1 = 0 এবং y + 3 = 0 সরল রেখা তিনটি দ্বারা গঠিত ত্রিভুজটি—",
+      "options": [
+        "সমবাহু",
+        "বিষমবাহু",
+        "সমকোণী",
+        "সমদ্বিবাহু"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম রেখা y = -x + 1 (ঢাল m₁ = -1) এবং দ্বিতীয় রেখা y = x + 1 (ঢাল m₂ = 1)। যেহেতু m₁·m₂ = -1, রেখা দুটি পরস্পর লম্ব (৯০°)। সুতরাং ত্রিভুজটি সমকোণী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সরলরেখা ও স্থানাঙ্ক জ্যামিতি"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q4",
+      "question": "x + y = 0, 2x - y + 3 = 0 সরল রেখা দুটি কোন বিন্দুতে ছেদ করেছে?",
+      "options": [
+        "(1/3, 1/3)",
+        "(1, 1)",
+        "(-3, 3)",
+        "(-1, 1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমীকরণ দুটি যোগ করে পাই: 3x + 3 = 0 ⇒ x = -1। অতএব y = -x = 1। ছেদবিন্দু (-1, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Intersection of Lines"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q5",
+      "question": "একটি 48 মিটার লম্বা খুঁটি ভেঙ্গে গিয়ে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30° কোণ উৎপন্ন করে। খুঁটিটি কত উঁচুতে ভেঙ্গেছিল?",
+      "options": [
+        "14 মি.",
+        "16 মি.",
+        "18 মি.",
+        "20 মি."
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি ভূমি থেকে h মিটার উঁচুতে ভেঙ্গেছিল, তবে ভাঙ্গা অংশের দৈর্ঘ্য = 48 − h। sin 30° = h/(48 − h) ⇒ 1/2 = h/(48 − h) ⇒ 2h = 48 − h ⇒ 3h = 48 ⇒ h = 16 মিটার। শর্টকাট: sin 30° কোণে h = মোট দৈর্ঘ্য ÷ 3 = 48 ÷ 3 = 16 মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • ত্রিকোণমিতি (দূরত্ব ও উচ্চতা)"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q6",
+      "question": "y = 3x + 2, y = −3x + 2, y = −2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কোনটি হবে?",
+      "options": [
+        "একটি সমকোণী ত্রিভুজ",
+        "একটি সমবাহু ত্রিভুজ",
+        "একটি সমদ্বিবাহু ত্রিভুজ",
+        "একটি বিষমবাহু ত্রিভুজ"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম দুটি রেখার ছেদবিন্দু (0, 2) এবং y = −2 রেখার সাথে ছেদবিন্দু দুটি (−4/3, −2) ও (4/3, −2)। শীর্ষবিন্দু (0, 2) থেকে ভূমি-বিন্দু দুটির দূরত্ব সমান [√((4/3)² + 4²) = (4√10)/3] এবং ভূমির দৈর্ঘ্য 8/3। তাই ত্রিভুজটি সমদ্বিবাহু।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • স্থানাঙ্ক জ্যামিতি ও সরলরেখা"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q7",
+      "question": "নিম্নের কোনটি বৃত্তের সমীকরণ?",
+      "options": [
+        "ax² + bx + c = 0",
+        "y² = ax",
+        "x² + y² = 16",
+        "y² = 2x + 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "মূলবিন্দু (0, 0) কেন্দ্র ও r ব্যাসার্ধবিশিষ্ট বৃত্তের আদর্শ সমীকরণ x² + y² = r²। এখানে x² + y² = 16 = 4² একটি ৪ একক ব্যাসার্ধের বৃত্ত নির্দেশ করে (বাকিগুলো দ্বিঘাত সমীকরণ বা পরাবৃত্ত)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • বৃত্তের সমীকরণ (Equation of a Circle)"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q8",
+      "question": "একটি মিনারের পাদদেশ হতে 20 মিটার দূরের একটি স্থান হতে মিনারটির শীর্ষবিন্দুর উন্নতি কোণ 30° হলে মিনারটির উচ্চতা কত?",
+      "options": [
+        "20√3 মিটার",
+        "20/√3 মিটার",
+        "20 মিটার",
+        "10√3 মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "tan(30°) = উচ্চতা / ভূমি ⇒ 1/√3 = h/20 ⇒ h = 20/√3 মিটার। শর্টকাট: 30° কোণের ক্ষেত্রে উচ্চতা = ভূমি ÷ √3 = 20/√3 মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • উন্নতি কোণ ও ত্রিকোণমিতি (Trigonometry: Heights & Distances)"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q9",
+      "question": "(x - 4)² + (y + 3)² = 100 বৃত্তের কেন্দ্রীয় স্থানাঙ্ক কত?",
+      "options": [
+        "(0, 0)",
+        "(4, -3)",
+        "(-4, 3)",
+        "(10, 10)"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x - h)² + (y - k)² = r² সমীকরণের সাথে তুলনা করলে {x - 4}² + {y - (-3)}² = 10²। তাই কেন্দ্র (h, k) = (4, -3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • বৃত্তের স্থানাঙ্ক (Coordinate Geometry: Circles)"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q10",
+      "question": "ΔABC-এ ∠B = 90°, যদি AC = 2AB হয়, তবে ∠C এর মান কত?",
+      "options": [
+        "45°",
+        "22.5°",
+        "30°",
+        "60°"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠B = 90° হওয়ায় AC অতিভুজ এবং ∠C-এর বিপরীত বাহু AB। সুতরাং sin C = AB/AC = AB/(2AB) = 1/2 = sin 30°। অতএব ∠C = 30°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • সমকোণী ত্রিভুজ ও ত্রিকোণমিতি"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q11",
+      "question": "ঘড়িতে যখন ৮টা বাজে তখন ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যবর্তী কোণটি কত ডিগ্রি?",
+      "options": [
+        "৯০°",
+        "৯৫°",
+        "১০৫°",
+        "১২০°"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: কোণ = |(11M − 60H)/2|। এখানে H = 8, M = 0 ⇒ |0 − 480|/2 = 240°। ক্ষুদ্রতর মধ্যবর্তী কোণ = 360° − 240° = ১২০°। (নোট: মূল প্রশ্নের ঘ-অপশনে '১১০°' মুদ্রিত ছিল, কিন্তু প্রকৃত সঠিক উত্তর ১২০°।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • ঘড়ির কাঁটার মধ্যবর্তী কোণ"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q12",
+      "question": "cos(nπ/2) অনুক্রমটির চতুর্থ পদ কোনটি?",
+      "options": [
+        "−1",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "চতুর্থ পদের জন্য n = 4 বসিয়ে পাই cos(4π/2) = cos(2π) = cos(360°) = 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • ত্রিকোণমিতিক অনুক্রম"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q13",
+      "question": "secA + tanA = 5/2 হলে secA − tanA = ?",
+      "options": [
+        "1/2",
+        "1/5",
+        "2/5",
+        "5/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "আমরা জানি, sec²A − tan²A = 1\n⇒ (secA + tanA)(secA − tanA) = 1\n⇒ (5/2)(secA − tanA) = 1 ⇒ secA − tanA = 2/5।\nশর্টকাট: secA ± tanA পরস্পরের গুণাত্মক বিপরীত; তাই 5/2-এর বিপরীত 2/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • ত্রিকোণমিতিক অভেদ"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q14",
+      "question": "নিচের কোনটি সরলরেখার সমীকরণ?",
+      "options": [
+        "x/y = y/2",
+        "x² + y = 1",
+        "x/y = 1/2",
+        "x = 1/y"
+      ],
+      "correctIndex": 2,
+      "explanation": "সরলরেখার সমীকরণে x ও y উভয়ই একঘাতী হয় এবং গুণফল xy থাকে না।\nx/y = 1/2 ⇒ y = 2x, যা একটি একঘাতী সরলরেখার সমীকরণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • সরলরেখার সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q15",
+      "question": "যদি 1 + tan²θ = 4 এবং θ < 90° হয়, θ = ?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "0°"
+      ],
+      "correctIndex": 2,
+      "explanation": "tan²θ = 4 − 1 = 3 ⇒ tanθ = √3 (সূক্ষ্মকোণের জন্য ধনাত্মক) ⇒ θ = 60°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • ত্রিকোণমিতিক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q16",
+      "question": "(0, 0) এবং (3, 3) বিন্দুগামী সরলরেখার সমীকরণ কোনটি?",
+      "options": [
+        "y = x",
+        "y = 3x",
+        "y = x + 3",
+        "y = 3x + 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "মূলবিন্দু (0, 0) ও (3, 3) বিন্দুগামী রেখার ঢাল m = (3 − 0)/(3 − 0) = 1। সুতরাং সমীকরণ y = mx = x।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Straight Line Equation"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q17",
+      "question": "একটি গাছের পাদদেশ হতে ২৬√৩ মিটার দূরে একটি স্থানে গাছটির শীর্ষের উন্নতি কোণ ৩০° হলে গাছটির উচ্চতা কত মিটার?",
+      "options": [
+        "√৩/২৬",
+        "২৬/√৩",
+        "২৬",
+        "৭৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি উচ্চতা h। tan 30° = h / (26√3) ⇒ 1/√3 = h / (26√3) ⇒ h = ২৬ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Height & Distance"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q18",
+      "question": "x − 2y − 10 = 0 এবং 2x + y − 3 = 0 রেখাদ্বয়ের ঢালদ্বয়ের গুণফল—",
+      "options": [
+        "−2",
+        "2",
+        "−3",
+        "−1"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রেখার ঢাল m₁ = −1/(−2) = 1/2 এবং ২য় রেখার ঢাল m₂ = −2/1 = −2। গুণফল = (1/2) × (−2) = −1 (রেখাদ্বয় পরস্পর লম্ব)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Slope of Straight Lines"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q19",
+      "question": "A(1, −1), B(2, 2) এবং C(4, t) বিন্দুত্রয় সমরেখ হলে t এর মান কত?",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "সমরেখ হওয়ায় ঢাল সমান: AB এর ঢাল = (2 − (−1))/(2 − 1) = 3; BC এর ঢাল = (t − 2)/(4 − 2) = (t − 2)/2 = 3 ⇒ t − 2 = 6 ⇒ t = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Collinear Points"
+    },
+    {
+      "id": "math-bcs-topic-10-coord-trig-q20",
+      "question": "k এর কোন মানের জন্য 5x + 4y − 1 = 0 এবং 2x − ky − 7 = 0 সরলরেখা দুটি সমান্তরাল হবে?",
+      "options": [
+        "5/8",
+        "8/5",
+        "5/2",
+        "−8/5"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রেখার ঢাল m₁ = −5/4। ২য় রেখা 2x − ky − 7 = 0 ⇒ y = (2/k)x − 7/k এর ঢাল m₂ = 2/k। সমান্তরাল হওয়ার শর্ত m₁ = m₂ ⇒ −5/4 = 2/k ⇒ k = −8/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Parallel Lines"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,514 @@
+{
+  "id": "math-iba-topic-03-ratio-avg-age",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 03: Ratio, Mixture, Average, Age & Unitary (29 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • অনুপাত, মিশ্রণ, গড়, বয়স ও ঐকিক",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 29 (18.8% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-01",
+      "front": "ইস্পাতে লোহা ও কার্বনের অনুপাত ৪৯ : ১ হলে ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ কত?",
+      "back": "৪ কেজি",
+      "mnemonic": "অনুপাতের রাশিগুলোর যোগফল = ৪৯ + ১ = ৫০। ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ = ২০০ × (১/৫০) = ৪ কেজি।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-02",
+      "front": "৯০ মিটার দীর্ঘ একটি রশিকে ২: ৩: ৫ অনুপাতে ভাগ করলে সবচেয়ে বড় টুকরাটির দৈর্ঘ্য কত হবে?",
+      "back": "৪৫ মিটার",
+      "mnemonic": "অনুপাতের যোগফল = ২ + ৩ + ৫ = ১০। সবচেয়ে বড় টুকরাটির দৈর্ঘ্য = ৯০ × (৫/১০) = ৪৫ মিটার।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-03",
+      "front": "In a blueprint of a city, 0.5 cm represents 5.5 km. Two landmarks in the city are 72.5 cm apart in the map; what is the real-world distance in km between these two landmarks?",
+      "back": "797.5",
+      "mnemonic": "Since 0.5 cm represents 5.5 km, 1 cm represents 11 km. Therefore, 72.5 cm represents 72.5 × 11 = 797.5 km.",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-04",
+      "front": "In a wildfire haven, the ratio of giraffes to zebras is 37:43. If there are 300 more zebras than giraffes, how many giraffes are there?",
+      "back": "1850",
+      "mnemonic": "The difference in ratio parts is 43 - 37 = 6 parts, which corresponds to 300 animals. Thus 1 part = 300 ÷ 6 = 50, and the number of giraffes = 37 × 50",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-05",
+      "front": "A bag contains some bank notes of Tk 2, Tk 5, and Tk 10 denominations. The ratio of the values of these bank notes is 7:2:3. If the total amount of money is Tk 360, how many bank notes of Tk 5 are there in the bag?",
+      "back": "12",
+      "mnemonic": "Let the total values of Tk 2, Tk 5, and Tk 10 notes be 7x, 2x, and 3x. Then 7x + 2x + 3x = 12x = 360 => x = 30. Value of Tk 5 notes = 2(30) = Tk 60, s",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-06",
+      "front": "ছয় লিটার আমের শরবতে আম ও পানির অনুপাত ১:২। অন্য একটি পাত্রে ৩২ লিটার আমের শরবতে আম ও পানির অনুপাত ১:৩। দুটোকে একত্র করলে নতুন মিশ্রণে আম ও পানির অনুপাত কত হবে?",
+      "back": "৫:১৪",
+      "mnemonic": "প্রথম মিশ্রণে (৬ লি.) আম = ৬ × (১/৩) = ২ লি. এবং পানি = ৪ লি.। দ্বিতীয় মিশ্রণে (৩২ লি.) আম = ৩২ × (১/৪) = ৮ লি. এবং পানি = ২৪ লি.। একত্র করলে মোট আম ",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-07",
+      "front": "Two numbers A and B are such that the sum of 5% of A and 4% of B is two-third of the sum of 6% of A and 8% of B. Find the ratio of A and B?",
+      "back": "4:3",
+      "mnemonic": "5% of A + 4% of B = (2/3)(6% of A + 8% of B). Multiply by 300: 15A + 12B = 12A + 16B => 3A = 4B => A:B = 4:3.",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-fc-08",
+      "front": "In a college, the ratio of foreign to local students is 3:7. If three-fourths of the local students are female and one-quarter of the foreign students are female, what fraction of the combined students is female?",
+      "back": "60%",
+      "mnemonic": "Assume 100 total students: 30 foreign and 70 local. Female foreign = (1/4) × 30 = 7.5; female local = (3/4) × 70 = 52.5. Total females = 7.5 + 52.5 = ",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q1",
+      "question": "ইস্পাতে লোহা ও কার্বনের অনুপাত ৪৯ : ১ হলে ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ কত?",
+      "options": [
+        "৪০ কেজি",
+        "৪ কেজি",
+        "২০ কেজি",
+        "২ কেজি"
+      ],
+      "correctIndex": 1,
+      "explanation": "অনুপাতের রাশিগুলোর যোগফল = ৪৯ + ১ = ৫০। ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ = ২০০ × (১/৫০) = ৪ কেজি।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q2",
+      "question": "৯০ মিটার দীর্ঘ একটি রশিকে ২: ৩: ৫ অনুপাতে ভাগ করলে সবচেয়ে বড় টুকরাটির দৈর্ঘ্য কত হবে?",
+      "options": [
+        "১৮ মিটার",
+        "২৭ মিটার",
+        "৩০ মিটার",
+        "৪৫ মিটার"
+      ],
+      "correctIndex": 3,
+      "explanation": "অনুপাতের যোগফল = ২ + ৩ + ৫ = ১০। সবচেয়ে বড় টুকরাটির দৈর্ঘ্য = ৯০ × (৫/১০) = ৪৫ মিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q3",
+      "question": "In a blueprint of a city, 0.5 cm represents 5.5 km. Two landmarks in the city are 72.5 cm apart in the map; what is the real-world distance in km between these two landmarks?",
+      "options": [
+        "7.25",
+        "72.5",
+        "792",
+        "797.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 0.5 cm represents 5.5 km, 1 cm represents 11 km. Therefore, 72.5 cm represents 72.5 × 11 = 797.5 km.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q4",
+      "question": "In a wildfire haven, the ratio of giraffes to zebras is 37:43. If there are 300 more zebras than giraffes, how many giraffes are there?",
+      "options": [
+        "1560",
+        "1850",
+        "2060",
+        "2150"
+      ],
+      "correctIndex": 1,
+      "explanation": "The difference in ratio parts is 43 - 37 = 6 parts, which corresponds to 300 animals. Thus 1 part = 300 ÷ 6 = 50, and the number of giraffes = 37 × 50 = 1850.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q5",
+      "question": "A bag contains some bank notes of Tk 2, Tk 5, and Tk 10 denominations. The ratio of the values of these bank notes is 7:2:3. If the total amount of money is Tk 360, how many bank notes of Tk 5 are there in the bag?",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the total values of Tk 2, Tk 5, and Tk 10 notes be 7x, 2x, and 3x. Then 7x + 2x + 3x = 12x = 360 => x = 30. Value of Tk 5 notes = 2(30) = Tk 60, so number of Tk 5 notes = 60 ÷ 5 = 12.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q6",
+      "question": "ছয় লিটার আমের শরবতে আম ও পানির অনুপাত ১:২। অন্য একটি পাত্রে ৩২ লিটার আমের শরবতে আম ও পানির অনুপাত ১:৩। দুটোকে একত্র করলে নতুন মিশ্রণে আম ও পানির অনুপাত কত হবে?",
+      "options": [
+        "১৭:৫",
+        "৫:১৪",
+        "২:৫",
+        "৪:১২"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম মিশ্রণে (৬ লি.) আম = ৬ × (১/৩) = ২ লি. এবং পানি = ৪ লি.। দ্বিতীয় মিশ্রণে (৩২ লি.) আম = ৩২ × (১/৪) = ৮ লি. এবং পানি = ২৪ লি.। একত্র করলে মোট আম = ২ + ৮ = ১০ লি. এবং মোট পানি = ৪ + ২৪ = ২৮ লি.। অনুপাত = ১০ : ২৮ = ৫:১৪।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q7",
+      "question": "Two numbers A and B are such that the sum of 5% of A and 4% of B is two-third of the sum of 6% of A and 8% of B. Find the ratio of A and B?",
+      "options": [
+        "2:3",
+        "3:4",
+        "4:3",
+        "4:5"
+      ],
+      "correctIndex": 2,
+      "explanation": "5% of A + 4% of B = (2/3)(6% of A + 8% of B). Multiply by 300: 15A + 12B = 12A + 16B => 3A = 4B => A:B = 4:3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q8",
+      "question": "In a college, the ratio of foreign to local students is 3:7. If three-fourths of the local students are female and one-quarter of the foreign students are female, what fraction of the combined students is female?",
+      "options": [
+        "50%",
+        "60%",
+        "64%",
+        "85%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assume 100 total students: 30 foreign and 70 local. Female foreign = (1/4) × 30 = 7.5; female local = (3/4) × 70 = 52.5. Total females = 7.5 + 52.5 = 60 out of 100, which is 60%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q9",
+      "question": "In a class, 1/4 of the male students is equal to 3/5 of the female students. What fraction of the students in the room is female?",
+      "options": [
+        "4/15",
+        "7/20",
+        "5/17",
+        "8/21"
+      ],
+      "correctIndex": 2,
+      "explanation": "Given (1/4)M = (3/5)F, we get M = (12/5)F. The fraction of female students is F / (M + F) = F / ((12/5)F + F) = 1 / (17/5) = 5/17. Shortcut: M:F = 12:5, so female fraction = 5/(12 + 5) = 5/17.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q10",
+      "question": "When m liters of fuel were added to a tank that was already 1/3 full, it was filled to 7/9 of its capacity. In terms of m, what is the capacity of the tank in litres?",
+      "options": [
+        "10m/9",
+        "4m/3",
+        "3m/2",
+        "9m/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The added fuel m corresponds to (7/9 - 1/3) = (7/9 - 3/9) = 4/9 of the tank's capacity C. Thus (4/9)C = m => C = 9m/4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q11",
+      "question": "Apu was assigned to do 2 similar tasks. He completes the second task in two-thirds the time it takes him to complete the first task. If it took him an hour to complete both the tasks, in how many minutes did he complete the second task?",
+      "options": [
+        "20",
+        "24",
+        "30",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ratio of time for Task 1 to Task 2 is 3:2. Total time = 1 hour = 60 minutes. Time for the second task = 60 × (2/5) = 24 minutes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q12",
+      "question": "Raisa took one cup of half olive-oil and half vinegar and poured it in a jar that had equal parts of olive-oil, vinegar, and water. If the result is a three-cup mixture of salad dressing, what portion of the dressing is olive-oil?",
+      "options": [
+        "5/12",
+        "5/6",
+        "9/16",
+        "7/18"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 1 cup poured in contains 1/2 cup olive-oil. Since the final mixture is 3 cups, the jar originally held 3 - 1 = 2 cups in equal thirds (oil, vinegar, water), so it had 2/3 cup olive-oil. Total olive-oil = 1/2 + 2/3 = 7/6 cups. Portion of the 3-cup dressing = (7/6) ÷ 3 = 7/18.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q13",
+      "question": "Hamim and Milon were taking turns to shoot air guns. For every 3 shots by Milon, Hamim took 5 shots. The odds of hitting the target by Hamim and Milon are 1/3 and 1/2 respectively. If Milon ends up with 27 missed shots, how many targets did the duo hit together?",
+      "options": [
+        "40",
+        "57",
+        "59",
+        "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "Milon hits 1/2 and misses 1/2 of his shots. With 27 misses, Milon took 27 × 2 = 54 shots and hit 27 targets. Since Milon : Hamim shots = 3 : 5, Hamim took 54 × (5/3) = 90 shots and hit 90 × (1/3) = 30 targets. Together they hit 27 + 30 = 57 targets.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q14",
+      "question": "দশ বছর আগে রহিমের বয়স করিমের বয়সের অর্ধেক ছিল। তাদের বর্তমান বয়সের অনুপাত যদি ৩ : ৪ হয়, তাদের বর্তমান বয়সের সমষ্টি কত বছর হবে?",
+      "options": [
+        "৩০",
+        "৩৫",
+        "৪০",
+        "৪৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, রহিম ও করিমের বর্তমান বয়স যথাক্রমে 3x ও 4x।\n১০ বছর আগে: (3x - 10) × 2 = 4x - 10\n⇒ 6x - 20 = 4x - 10\n⇒ 2x = 10 ⇒ x = 5।\nবর্তমান বয়সের সমষ্টি = 3x + 4x = 7x = 7 × 5 = ৩৫ বছর।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Age"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q15",
+      "question": "প্রতি চার বছর অন্তর অন্তর জন্মগ্রহণ করা পাঁচটি শিশুর বয়সের যোগফল ৭৫ বছর। কনিষ্ঠ শিশুটির বয়স কত বছর?",
+      "options": [
+        "৪",
+        "৫",
+        "৬",
+        "৭"
+      ],
+      "correctIndex": 3,
+      "explanation": "৫টি শিশুর বয়সের সমষ্টি = ৭৫ বছর।\nমধ্যম (৩য়) শিশুটির বয়স = গড় বয়স = ৭৫ ÷ ৫ = ১৫ বছর।\n৪ বছর করে কমিয়ে কনিষ্ঠ (১ম) শিশুটির বয়স = ১৫ - ৪ - ৪ = ৭ বছর।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Age"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q16",
+      "question": "x years ago, Apu was one fifth as old as Topu. In x years, Topu will be twice as old as Apu. What is the ratio of Apu's current age to Topu's current age?",
+      "options": [
+        "2:5",
+        "5:7",
+        "3:7",
+        "5:13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x years ago, Apu's age = m and Topu's age = 5m.\nCurrent ages: Apu = m + x, Topu = 5m + x.\nIn x years: Apu = m + 2x, Topu = 5m + 2x.\nGiven 5m + 2x = 2(m + 2x) ⇒ 5m + 2x = 2m + 4x ⇒ 3m = 2x ⇒ x = 1.5m.\nCurrent age ratio (Apu : Topu) = (m + 1.5m) : (5m + 1.5m) = 2.5m : 6.5m = 5 : 13.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Age"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q17",
+      "question": "The ratio of the present ages of Raju, Kamal, and Jibon are 5:7:8. Eight years ago, the sum of their ages was 56. What will be their ages eight years later?",
+      "options": [
+        "20, 28, 32",
+        "28, 36, 40",
+        "16, 28, 36",
+        "24, 36, 44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let present ages be 5x, 7x, and 8x.\n8 years ago, sum = (5x - 8) + (7x - 8) + (8x - 8) = 20x - 24 = 56\n⇒ 20x = 80 ⇒ x = 4.\nPresent ages = 20, 28, 32.\nEight years later: 20 + 8 = 28, 28 + 8 = 36, 32 + 8 = 40 (28, 36, 40).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Age"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q18",
+      "question": "ক ও খ এর গড় আয় ৬০৫ টাকা, খ ও গ এর গড় আয় ৬৩৫ টাকা, এবং ক ও গ এর গড় আয় ৬২০ টাকা। ক, খ ও গ এর গড় আয় কত?",
+      "options": [
+        "৬১৫ টাকা",
+        "৬২০ টাকা",
+        "৬২৫ টাকা",
+        "৬৩০ টাকা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ক + খ = ৬০৫ × ২ = ১২১০\nখ + গ = ৬৩৫ × ২ = ১২৭০\nক + গ = ৬২০ × ২ = ১২৪০\nসবগুলো যোগ করে: ২(ক + খ + গ) = ৩৭২০ ⇒ ক + খ + গ = ১৮৬০।\nঅতএব গড় = ১৮৬০ ÷ ৩ = ৬২০ টাকা।\nশর্টকাট: (৬০৫ + ৬৩৫ + ৬২০) ÷ ৩ = ৬২০ টাকা।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q19",
+      "question": "The average of X and Y is 50, and the average of Y and Z is 35. What is the value of (X - Z)?",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "X + Y = 50 × 2 = 100\nY + Z = 35 × 2 = 70\nSubtracting: (X + Y) - (Y + Z) = X - Z = 100 - 70 = 30.\nShortcut: 2 × (50 - 35) = 30.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q20",
+      "question": "In the first 10 overs of a cricket game, the run rate was only 3.2. What should be the run rate in the remaining 40 overs to reach the target of 282 runs?",
+      "options": [
+        "6.25",
+        "6.5",
+        "6.75",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Runs scored in first 10 overs = 10 × 3.2 = 32.\nRemaining runs needed = 282 - 32 = 250.\nRequired run rate in 40 overs = 250 ÷ 40 = 6.25.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q21",
+      "question": "Kanban Inc. earned BDT 47000 in December, thereby reducing 12-month average earnings (from January to December) by BDT 2500. Find the new average earning in BDT.",
+      "options": [
+        "72000",
+        "73500",
+        "74500",
+        "76200"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the new 12-month average be A, so the 11-month average (Jan–Nov) was A + 2500.\nTotal for 12 months: 11(A + 2500) + 47000 = 12A\n⇒ A = 47000 + 11 × 2500 = 47000 + 27500 = 74500.\nShortcut: New average = 47000 + 11 × 2500 = 74500.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q22",
+      "question": "The average weight of 50 balls is 2 lbs. If the weight of the container is included, the average weight increases by 0.05 lbs. What is the weight of the container?",
+      "options": [
+        "2.55 lbs",
+        "3.25 lbs",
+        "4.55 lbs",
+        "5 lbs"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total weight of 50 balls = 50 × 2 = 100 lbs.\nWith container (51 items), new average = 2 + 0.05 = 2.05 lbs, so new total = 51 × 2.05 = 104.55 lbs.\nContainer weight = 104.55 - 100 = 4.55 lbs.\nShortcut: Old avg + new count × increase = 2 + 51 × 0.05 = 4.55 lbs.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q23",
+      "question": "Arib's Toyota Cross averages 25 km/liter inside the city and 40 km/liter on highway. Yesterday, he drove to his Gulshan office from the factory which is 105 km away. If Google Maps showed that he drove 25 km of this distance inside Dhaka, what was his average mileage?",
+      "options": [
+        "28",
+        "30",
+        "33",
+        "35"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fuel used inside Dhaka = 25 ÷ 25 = 1 liter.\nHighway distance = 105 - 25 = 80 km.\nFuel used on highway = 80 ÷ 40 = 2 liters.\nTotal fuel = 1 + 2 = 3 liters.\nAverage mileage = 105 ÷ 3 = 35 km/liter.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Average"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q24",
+      "question": "In what proportion should coffee costing Tk 12.5 per gram be blended with coffee costing Tk 14 per gram that the final blend costs Tk 13 per gram?",
+      "options": [
+        "1:2",
+        "2:1",
+        "4:5",
+        "5:3"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the rule of alligation:\n(Quantity of Tk 12.5 coffee) : (Quantity of Tk 14 coffee) = (14 - 13) : (13 - 12.5) = 1 : 0.5 = 2 : 1.\nCheck: (2 × 12.5 + 1 × 14) ÷ 3 = 39 ÷ 3 = Tk 13 per gram.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Alligation & Mixture"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q25",
+      "question": "How many litres of water should be added to a 65 litre mixture of milk and water containing milk and water in the ratio of 8 : 5 such that the resultant mixture contains 50% water?",
+      "options": [
+        "15",
+        "20",
+        "22",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 65 litres with Milk : Water = 8 : 5 (13 parts, 1 part = 5 L):\nMilk = 8 × 5 = 40 L, Water = 5 × 5 = 25 L.\nFor 50% water, Milk and Water must be equal (40 L each).\nWater to be added = 40 - 25 = 15 litres.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Alligation & Mixture"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q26",
+      "question": "Solution X is five percent salt by volume. To get a solution which is 4% salt how many cubic centimeters of a solution that is 3.5% salt will have to be added to 500 cubic centimeters of solution X?",
+      "options": [
+        "500",
+        "950",
+        "1000",
+        "1250"
+      ],
+      "correctIndex": 2,
+      "explanation": "By alligation:\n(Qty of 5% sol) : (Qty of 3.5% sol) = (4 - 3.5) : (5 - 4) = 0.5 : 1 = 1 : 2.\nSince Solution X (5%) = 500 cc, required 3.5% solution = 500 × 2 = 1000 cc.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Alligation & Mixture"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q27",
+      "question": "চার ঘণ্টায় ৪টি বই বাঁধাই করতে ৪ জন কারিগর দরকার হলে ৮০টি বই ২ ঘণ্টায় বাঁধাই করতে কতজন কারিগর দরকার?",
+      "options": [
+        "১০০",
+        "১২০",
+        "১৩০",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "(M₁×T₁)/W₁ = (M₂×T₂)/W₂ ⇒ (4×4)/4 = (M₂×2)/80 ⇒ M₂ = 160 জন। তাই সঠিক উত্তর কোনটিই নয়।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Unitary Method"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q28",
+      "question": "Twelve workers fold 60 sheets of cloth in 9 minutes. If each worker folds at the same constant rate, how many minutes will it take 27 workers to fold 180 sheets?",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "Time = 9 × (12/27) × (180/60) = 9 × (4/9) × 3 = 12 minutes, so 'none of these' is correct.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Unitary Method"
+    },
+    {
+      "id": "math-iba-topic-03-ratio-avg-age-q29",
+      "question": "A vending machine dispenses candles in a repeating cycle of 10 different colors. If 3 candles cost Tk. 25, what is the minimum amount needed to guarantee 3 candles of the same color?",
+      "options": [
+        "Tk. 100",
+        "Tk. 145",
+        "Tk. 175",
+        "Tk. 200"
+      ],
+      "correctIndex": 2,
+      "explanation": "Worst case (Pigeonhole Principle): 10 + 10 + 1 = 21 candles. Since 3 cost Tk. 25, 21 cost 7 × 25 = Tk. 175.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Unitary Method"
+    }
+  ],
+  "written": []
+}

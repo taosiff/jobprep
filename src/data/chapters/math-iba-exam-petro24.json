@@ -1,0 +1,247 @@
+{
+  "id": "math-iba-exam-petro24",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Petro Central AM 2024 — All Math (15 MCQs)",
+  "subtitle": "Complete Petro Central AM 2024 quantitative questions from IBA Recent Math Q Bank (SRS)",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS",
+  "summaryPoints": [
+    "Complete Petro Central AM 2024 math section: 15 verified questions.",
+    "Authentic IBA/recent govt bank exam wording and traps."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-iba-exam-petro24-q1",
+      "question": "If x = 5√5, y = 7 + √5, and z = 2 + 4√5, then which of the following is correct?",
+      "options": [
+        "x > y > z",
+        "x > z > y",
+        "y > x > z",
+        "z > x > y"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using √5 ≈ 2.236: x = 5 × 2.236 ≈ 11.18, y = 7 + 2.236 ≈ 9.24, and z = 2 + 4(2.236) ≈ 10.94. Thus x > z > y. Shortcut: z - y = 3√5 - 5 = √45 - √25 > 0, and x - z = √5 - 2 = √5 - √4 > 0, so x > z > y.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Number Properties - Radicals"
+    },
+    {
+      "id": "math-iba-exam-petro24-q2",
+      "question": "If 3 < x < 7 and 5 > y > 2, which of the following must be true?",
+      "options": [
+        "x + y > 8",
+        "x - y > 0",
+        "x - 2y < 2",
+        "2x - y > 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Given 3 < x < 7 and 2 < y < 5, we have 6 < 2x < 14 and -5 < -y < -2. Adding gives 1 < 2x - y < 12, so 2x - y > 1 must always be true. The others can fail (e.g., x = 3.5, y = 4.5 makes x + y = 8 and x - y = -1; x = 6.9, y = 2.1 makes x - 2y = 2.7).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Inequalities"
+    },
+    {
+      "id": "math-iba-exam-petro24-q3",
+      "question": "When the integer n is divided by 4, the quotient is p and the remainder is 1, but when it is divided by 6, the quotient is q and the remainder is 5. The value of (3q - 2p) is?",
+      "options": [
+        "-2",
+        "-1",
+        "1",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "We have n = 4p + 1 => 2p = (n - 1)/2, and n = 6q + 5 => 3q = (n - 5)/2. Subtracting gives 3q - 2p = (n - 5)/2 - (n - 1)/2 = -4/2 = -2. Shortcut: pick n = 5 -> p = 1, q = 0, so 3(0) - 2(1) = -2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Remainder"
+    },
+    {
+      "id": "math-iba-exam-petro24-q4",
+      "question": "What is the minimum value of 4x² + 16x - 17?",
+      "options": [
+        "0",
+        "-29",
+        "-30",
+        "-33"
+      ],
+      "correctIndex": 3,
+      "explanation": "For f(x) = ax² + bx + c with a > 0, the minimum value is c - b²/(4a) = -17 - 16²/(4×4) = -17 - 16 = -33. Or complete the square: 4(x + 2)² - 33, which has minimum -33 at x = -2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Quadratic Equation - Min Value"
+    },
+    {
+      "id": "math-iba-exam-petro24-q5",
+      "question": "In a college, the ratio of foreign to local students is 3:7. If three-fourths of the local students are female and one-quarter of the foreign students are female, what fraction of the combined students is female?",
+      "options": [
+        "50%",
+        "60%",
+        "64%",
+        "85%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assume 100 total students: 30 foreign and 70 local. Female foreign = (1/4) × 30 = 7.5; female local = (3/4) × 70 = 52.5. Total females = 7.5 + 52.5 = 60 out of 100, which is 60%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-petro24-q6",
+      "question": "When m liters of fuel were added to a tank that was already 1/3 full, it was filled to 7/9 of its capacity. In terms of m, what is the capacity of the tank in litres?",
+      "options": [
+        "10m/9",
+        "4m/3",
+        "3m/2",
+        "9m/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The added fuel m corresponds to (7/9 - 1/3) = (7/9 - 3/9) = 4/9 of the tank's capacity C. Thus (4/9)C = m => C = 9m/4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-petro24-q7",
+      "question": "x years ago, Apu was one fifth as old as Topu. In x years, Topu will be twice as old as Apu. What is the ratio of Apu's current age to Topu's current age?",
+      "options": [
+        "2:5",
+        "5:7",
+        "3:7",
+        "5:13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x years ago, Apu's age = m and Topu's age = 5m.\nCurrent ages: Apu = m + x, Topu = 5m + x.\nIn x years: Apu = m + 2x, Topu = 5m + 2x.\nGiven 5m + 2x = 2(m + 2x) ⇒ 5m + 2x = 2m + 4x ⇒ 3m = 2x ⇒ x = 1.5m.\nCurrent age ratio (Apu : Topu) = (m + 1.5m) : (5m + 1.5m) = 2.5m : 6.5m = 5 : 13.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Age"
+    },
+    {
+      "id": "math-iba-exam-petro24-q8",
+      "question": "Apu, Babu, and Tipu bought a football. Apu paid the least amount of money. Tipu paid twice as much as Apu and Babu paid the most. Apu paid Tk 70 less than the difference between what Babu and Tipu paid. If Apu had paid twice as much as he did pay, Babu and Tipu would have each paid Tk 10 less. Which of the following equals the amount Babu paid?",
+      "options": [
+        "90",
+        "100",
+        "120",
+        "130"
+      ],
+      "correctIndex": 3,
+      "explanation": "If Apu paid twice as much, his extra payment equals his original payment, which saves Babu and Tipu Tk 10 each (total Tk 20).\nSo Apu = Tk 20, and Tipu = 2 × 20 = Tk 40.\nGiven (Babu - Tipu) - Apu = 70 ⇒ Babu - 40 - 20 = 70 ⇒ Babu = Tk 130.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-petro24-q9",
+      "question": "The fee for a course was increased by x percent from that of the previous year. Arif, a meritorious student, got y percent waiver on his course fee for his extra-ordinary performance. If the fee collected from Arif is 60% of the course fee of the previous year, what is the value of y in terms of x?",
+      "options": [
+        "x + 40",
+        "100(x + 40)/(x + 100)",
+        "60x + 10",
+        "(x + 60)/(x + 100)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using successive % change: x - y - xy/100 = -40 (since final is 60%, a 40% net drop)\n⇒ x + 40 = y(1 + x/100) = y(x + 100)/100\n⇒ y = 100(x + 40)/(x + 100).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-petro24-q10",
+      "question": "A box contains 200 pens of which 25% are red and the rest are black. You sold a certain number of pens of which 60% were black. You then found that among the remaining pens, only 20% are red. How many pens did you sell?",
+      "options": [
+        "50",
+        "60",
+        "75",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Initial red pens = 25% of 200 = 50; black = 150.\nLet x pens be sold (60% black, so 40% red).\nRemaining red = 50 - 0.4x; remaining total = 200 - x.\n(50 - 0.4x) / (200 - x) = 20% = 0.2 ⇒ 50 - 0.4x = 40 - 0.2x ⇒ 0.2x = 10 ⇒ x = 50.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-petro24-q11",
+      "question": "A trader paid Tk 300 for a shipment of x identical pens. The trader gave two pens free of cost and sold each for Tk 5 more than the average cost of the pens. If the total revenue from the sale of the pens was Tk 120 more than the cost of the shipment, how many pens were in the shipment?",
+      "options": [
+        "20",
+        "24",
+        "25",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total revenue = 300 + 120 = Tk 420.\nPens sold = x - 2; selling price per pen = (300/x) + 5.\nSo (x - 2)((300/x) + 5) = 420.\nTesting x = 30: (30 - 2)((300/30) + 5) = 28 × 15 = 420.\nHence, x = 30.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-exam-petro24-q12",
+      "question": "A customer came to a shop and asked the shop manager to give a 20% discount on the listed price of a pen. Moreover, for every 10 pens purchased, he wanted two pens free of cost. The manager agreed to the customer's offer because he could still make a profit of 20% on cost price. If the cost price of a pen was x, what was the list price of the pen?",
+      "options": [
+        "1.75x",
+        "1.8x",
+        "1.9x",
+        "2x"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let list price = P. For 10 pens paid at 20% discount, revenue = 10 × 0.8P = 8P.\nCustomer receives 10 + 2 = 12 pens, whose total CP = 12x.\nFor 20% profit on CP: 8P = 1.20 × 12x = 14.4x ⇒ P = 14.4x ÷ 8 = 1.8x.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-exam-petro24-q13",
+      "question": "2 men and 5 women finish 1/4 of a project in 3 days. Then 1 woman leaves and 1 man joins; the new team finishes another 1/4 in 2 days. How many days will 4 men take to finish the entire project?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "2M+5W = 1/12 per day; 3M+4W = 1/8 per day. Multiply by 4 and 5: (15M+20W)−(8M+20W) = 5/8−1/3 ⇒ 7M = 7/24 ⇒ M = 1/24. So 4 men finish in 24/4 = 6 days.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-petro24-q14",
+      "question": "A 250 m train passes a man running at 5 km/h in the opposite direction in 10 seconds. What is the train's speed in km/h?",
+      "options": [
+        "50",
+        "55",
+        "75",
+        "85"
+      ],
+      "correctIndex": 3,
+      "explanation": "Relative speed = 250/10 = 25 m/s = 25×(18/5) = 90 km/h. Since opposite direction, train speed = 90 − 5 = 85 km/h.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Train"
+    },
+    {
+      "id": "math-iba-exam-petro24-q15",
+      "question": "If the average of 5 positive integers is 40 and the difference between the largest and the smallest of these 5 numbers is 10, what is the maximum value possible for the largest of these 5 integers?",
+      "options": [
+        "44",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sum of the 5 integers is 5 × 40 = 200. Let the smallest integer be x, so the largest is x + 10. To maximize x + 10, set the middle three integers to their minimum possible value x: 4x + (x + 10) = 200 ⇒ 5x = 190 ⇒ x = 38. Thus, the largest integer is at most 38 + 10 = 48.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Statistics (Mean, Median, Mode, SD)"
+    }
+  ],
+  "written": []
+}

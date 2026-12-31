@@ -1,0 +1,306 @@
+{
+  "id": "math-bcs-exam-41",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "41st BCS — All Math (19 MCQs)",
+  "subtitle": "Complete 41st BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 41st BCS math paper: 19 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-41-q1",
+      "question": "১ থেকে ৪৪০ পর্যন্ত সংখ্যাগুলোর একটি দৈবচয়ন পদ্ধতিতে নেওয়া হলে সংখ্যাটি বর্গসংখ্যা হওয়ার সম্ভাবনা কত?",
+      "options": [
+        "১/২২",
+        "১/৬৪",
+        "১/৬০",
+        "২/৬৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "যেহেতু 20² = 400 ≤ 440 < 441 = 21², তাই ১ থেকে ৪৪০-এর মধ্যে পূর্ণবর্গ সংখ্যা আছে ২০টি। অতএব সম্ভাবনা = ২০/৪৪০ = ১/২২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সম্ভাব্যতা"
+    },
+    {
+      "id": "math-bcs-exam-41-q2",
+      "question": "0.12 + 0.0012 + 0.000012 + ...... ধারাটির অসীম পদ পর্যন্ত যোগফল কত?",
+      "options": [
+        "৪/৩৩",
+        "৪/৯৯",
+        "১১২/৯৯",
+        "১৪/৯৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "এটি অসীম গুণোত্তর ধারা যার ১ম পদ a = 0.12 এবং সাধারণ অনুপাত r = 0.0012/0.12 = 0.01 < 1। অসীমতক সমষ্টি S∞ = a/(1 − r) = 0.12/(1 − 0.01) = 12/99 = ৪/৩৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • অসীম গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-41-q3",
+      "question": "√(−8) × √(−2) = কত?",
+      "options": [
+        "4",
+        "4i",
+        "−4",
+        "−4i"
+      ],
+      "correctIndex": 2,
+      "explanation": "i = √(−1) ব্যবহার করে √(−8) = i√8 এবং √(−2) = i√2। গুণফল = i²√(8×2) = (−1) × √16 = −4। সতর্কতা: ঋণাত্মক সংখ্যার বর্গমূল একত্রে √((−8)(−2)) করা ভুল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • জটিল সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-41-q4",
+      "question": "|x − 2| < 3 হলে m এবং n এর কোন মানের জন্য m < 3x + 5 < n হবে?",
+      "options": [
+        "m = 1, n = 10",
+        "m = 2, n = 20",
+        "m = 3, n = 30",
+        "m = 4, n = 40"
+      ],
+      "correctIndex": 1,
+      "explanation": "|x − 2| < 3 ⇒ −3 < x − 2 < 3 ⇒ −1 < x < 5। ৩ দ্বারা গুণ করে −3 < 3x < 15 এবং ৫ যোগ করে 2 < 3x + 5 < 20। অতএব m = 2, n = 20।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-41-q5",
+      "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ৫% বৃদ্ধি করলে তার ক্ষেত্রফল শতকরা কত ভাগ বৃদ্ধি পাবে?",
+      "options": [
+        "৫%",
+        "১০%",
+        "২০%",
+        "২৫%"
+      ],
+      "correctIndex": 0,
+      "explanation": "ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ। প্রস্থ অপরিবর্তিত রেখে দৈর্ঘ্য ৫% বৃদ্ধি করলে ক্ষেত্রফলও সরাসরি ৫% বৃদ্ধি পায়। সূত্রানুসারে a + b + ab/100 = 5 + 0 + 0 = ৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ক্ষেত্রফলের শতকরা পরিবর্তন"
+    },
+    {
+      "id": "math-bcs-exam-41-q6",
+      "question": "চিনির মূল্য ১০% কমে যাওয়ায় চিনির ব্যবহার শতকরা কত ভাগ বাড়ালে চিনি বাবদ খরচ একই থাকবে?",
+      "options": [
+        "৮%",
+        "৮ ১/৩%",
+        "১০%",
+        "১১ ১/৯%"
+      ],
+      "correctIndex": 3,
+      "explanation": "মূল্য ১০% কমে ৯০ টাকা হওয়ায় ৯০ টাকায় খরচ বাড়াতে হবে ১০ টাকা। শতকরা বৃদ্ধি = (১০/৯০) × ১০০% = ১০০/৯% = ১১ ১/৯%। শর্টকাট: [r/(100 − r)] × 100% = (10/90) × 100% = ১১ ১/৯%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • মূল্য হ্রাস-বৃদ্ধি"
+    },
+    {
+      "id": "math-bcs-exam-41-q7",
+      "question": "৬ সে.মি. ব্যাসার্ধ বিশিষ্ট বৃত্তের অন্তঃস্থ একটি সমবাহু ত্রিভুজের ক্ষেত্রফল কত?",
+      "options": [
+        "২১√৩ বর্গ সে.মি.",
+        "২৩√২ বর্গ সে.মি.",
+        "২৫√৩ বর্গ সে.মি.",
+        "২৭√৩ বর্গ সে.মি."
+      ],
+      "correctIndex": 3,
+      "explanation": "বৃত্তের অন্তঃস্থ সমবাহু ত্রিভুজের বাহু a এবং ব্যাসার্ধ R = a/√3 ⇒ a = R√3 = 6√3 সে.মি.। ক্ষেত্রফল = (√3/4)a² = (√3/4)(36 × 3) = ২৭√৩ বর্গ সে.মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • বৃত্তে অন্তর্লিখিত সমবাহু ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-41-q8",
+      "question": "ΔABC এর ∠A = 40° এবং ∠B = 80°। ∠C এর সমদ্বিখণ্ডক AB বাহুকে D বিন্দুতে ছেদ করলে ∠CDA = ?",
+      "options": [
+        "১১০°",
+        "১০০°",
+        "৯০°",
+        "৮০°"
+      ],
+      "correctIndex": 0,
+      "explanation": "∠C = 180° − (40° + 80°) = 60°। CD সমদ্বিখণ্ডক হওয়ায় ∠ACD = 30°। অতএব ΔACD-এ ∠CDA = 180° − (40° + 30°) = ১১০°। (বিকল্প: বহিঃস্থ ∠CDA = ∠B + ∠BCD = 80° + 30° = ১১০°)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ত্রিভুজের কোণ ও সমদ্বিখণ্ডক"
+    },
+    {
+      "id": "math-bcs-exam-41-q9",
+      "question": "৫ জন পুরুষ ও ৪ জন মহিলার একটি দল থেকে একজন পুরুষ ও দুইজন মহিলা নিয়ে কত প্রকারে একটি কমিটি গঠন করা যাবে?",
+      "options": [
+        "১০",
+        "১৫",
+        "২৫",
+        "৩০"
+      ],
+      "correctIndex": 3,
+      "explanation": "৫ জন পুরুষ থেকে ১ জন এবং ৪ জন মহিলা থেকে ২ জন বাছাইয়ের মোট উপায় = ⁵C₁ × ⁴C₂ = 5 × (4 × 3)/2 = ৫ × ৬ = ৩০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সমাবেশ (Combination)"
+    },
+    {
+      "id": "math-bcs-exam-41-q10",
+      "question": "x + 2^(1/3) + 2^(2/3) = 0 হলে x³ + 6 এর মান কত?",
+      "options": [
+        "4x",
+        "6x",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "x = −(2^(1/3) + 2^(2/3))। উভয় পক্ষে ঘন করে পাই x³ = −[2 + 4 + 3·2^(1/3)·2^(2/3)(2^(1/3) + 2^(2/3))] = −[6 + 3·2·(−x)] = −6 + 6x। অতএব x³ + 6 = 6x।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ঘন সংক্রান্ত বীজগাণিতিক সমস্যা"
+    },
+    {
+      "id": "math-bcs-exam-41-q11",
+      "question": "5ˣ + 8·5ˣ + 16·5ˣ = 1 হলে x এর মান কত?",
+      "options": [
+        "−3",
+        "−2",
+        "−1",
+        "1/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "বামপক্ষ থেকে 5ˣ কমন নিলে (1 + 8 + 16)·5ˣ = 1 ⇒ 25·5ˣ = 1 ⇒ 5²·5ˣ = 5⁰ ⇒ 5^(x+2) = 5⁰ ⇒ x + 2 = 0 ⇒ x = −2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সূচকীয় সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-41-q12",
+      "question": "5/12, 6/13, 11/24 এবং 3/8 এর মধ্যে বড় ভগ্নাংশটি—",
+      "options": [
+        "5/12",
+        "6/13",
+        "11/24",
+        "3/8"
+      ],
+      "correctIndex": 1,
+      "explanation": "আড়গুণন করে: 5/12 ও 6/13 ⇒ 65 < 72 (6/13 বড়); 6/13 ও 11/24 ⇒ 144 > 143 (6/13 বড়); 6/13 ও 3/8 ⇒ 48 > 39 (6/13 বড়)। অতএব 6/13 বৃহত্তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-exam-41-q13",
+      "question": "a + b = 7 এবং ab = 12 হলে 1/a² + 1/b² এর মান কত?",
+      "options": [
+        "3/25",
+        "25/144",
+        "31/144",
+        "11/9"
+      ],
+      "correctIndex": 1,
+      "explanation": "শর্টকাট: ৩ + ৪ = ৭ এবং ৩ × ৪ = ১২ হওয়ায় a, b = ৩, ৪। অতএব 1/3² + 1/4² = 1/9 + 1/16 = 25/144। (সূত্র: [(a + b)² − 2ab]/(ab)² = (49 − 24)/144 = 25/144)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • বীজগাণিতিক রাশির মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-41-q14",
+      "question": "বার্ষিক ১০% মুনাফায় ৮০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+      "options": [
+        "৯৪০ টাকা",
+        "৯৬০ টাকা",
+        "৯৬৮ টাকা",
+        "৯৮০ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "চক্রবৃদ্ধি মূলধন C = P(1 + r)ⁿ = ৮০০ × (১ + ১০/১০০)² = ৮০০ × (১১/১০) × (১১/১০) = ৮ × ১২১ = ৯৬৮ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • চক্রবৃদ্ধি মুনাফা"
+    },
+    {
+      "id": "math-bcs-exam-41-q15",
+      "question": "log₂(log_√e e²) = ?",
+      "options": [
+        "−2",
+        "−1",
+        "1",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "যেহেতু e² = (√e)⁴, তাই log_√e(e²) = 4। এরপর log₂(4) = log₂(2²) = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-41-q16",
+      "question": "নিচের কোনটি সবচেয়ে ছোট সংখ্যা?",
+      "options": [
+        "১৮/৩৬",
+        "৫/৩",
+        "১৬/৩১",
+        "৪/১২"
+      ],
+      "correctIndex": 3,
+      "explanation": "মান যাচাই: ১৮/৩৬ = ০.৫, ৫/৩ ≈ ১.৬৭, ১৬/৩১ ≈ ০.৫১৬, কিন্তু ৪/১২ = ১/৩ ≈ ০.৩৩। সুতরাং ৪/১২ সবচেয়ে ছোট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-exam-41-q17",
+      "question": ".১ × ৩.৩৩ × ৭.১ = ?",
+      "options": [
+        "৭.১৫",
+        "৫.১৮",
+        "২.৩৬",
+        "১.৯৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "০.১ × ৩.৩৩ × ৭.১ = ০.৩৩৩ × ৭.১ = ২.৩৬৪৩ ≈ ২.৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • দশমিকের গুণ"
+    },
+    {
+      "id": "math-bcs-exam-41-q18",
+      "question": "একজন ব্যক্তির বেতন ৫% কমেছে। কিন্তু এক বছর পর তা আবার ৫% বেড়েছে। মোটের উপর তার বেতন শতকরা কত বৃদ্ধি বা হ্রাস পেয়েছে?",
+      "options": [
+        "০.৫% বেড়েছে",
+        "০.২৫% বেড়েছে",
+        "০.২৫% কমেছে",
+        "০.৫% কমেছে"
+      ],
+      "correctIndex": 2,
+      "explanation": "শর্টকাট সূত্র: a + b + ab/100 = −5 + 5 + (−5 × 5)/100 = −0.25%। ঋণাত্মক চিহ্ন হ্রাস নির্দেশ করে, তাই ০.২৫% কমেছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • শতকরা হ্রাস-বৃদ্ধি"
+    },
+    {
+      "id": "math-bcs-exam-41-q19",
+      "question": "১০০ থেকে ২০০ এর মধ্যে ৩ দ্বারা বিভাজ্য সংখ্যা কয়টি?",
+      "options": [
+        "৩১",
+        "৩২",
+        "৩৩",
+        "৩৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ থেকে ২০০ পর্যন্ত ৩ দ্বারা বিভাজ্য = ⌊২০০/৩⌋ = ৬৬টি এবং ১ থেকে ১০০ পর্যন্ত = ⌊১০০/৩⌋ = ৩৩টি। অতএব ১০০ থেকে ২০০-এর মধ্যে = ৬৬ − ৩৩ = ৩৩টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সংখ্যা ও বিভাজ্যতা"
+    }
+  ],
+  "written": []
+}

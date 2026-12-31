@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-46",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "46th BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 46th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 46th BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-46-q1",
+      "question": "নিচের কোন ভগ্নাংশটি ২/৩ হতে বড়?",
+      "options": [
+        "৩০/৫০",
+        "৮/১১",
+        "৩/৫",
+        "১৩/২৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "২/৩ ≈ ০.৬৬৭। ৩০/৫০ = ০.৬০, ৩/৫ = ০.৬০, ১৩/২৭ ≈ ০.৪৮, কিন্তু ৮/১১ ≈ ০.৭২৭ > ০.৬৬৭।\nশর্টকাট (আড়গুণন): ২/৩ ও ৮/১১ ⇒ ২×১১=২২ < ৩×৮=২৪, তাই ৮/১১ বড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • ভগ্নাংশের তুলনা"
+    },
+    {
+      "id": "math-bcs-exam-46-q2",
+      "question": "বার্ষিক ৫% হার মুনাফায় ৪০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+      "options": [
+        "৪৪০",
+        "৪৪১",
+        "৪৪৫",
+        "৪৫০"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = P(1 + r)ⁿ = ৪০০ × (১ + ৫/১০০)² = ৪০০ × (২১/২০)² = ৪০০ × (৪৪১/৪০০) = ৪৪১ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • চক্রবৃদ্ধি মুনাফা"
+    },
+    {
+      "id": "math-bcs-exam-46-q3",
+      "question": "১০০ হতে বড় দুইটি পূর্ণসংখ্যার যোগফল ৩০০ হলে সংখ্যা দুইটির অনুপাত কত?",
+      "options": [
+        "১:৯",
+        "২:৫",
+        "২:৩",
+        "৩:৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "২:৩ অনুপাতে ভাগ করলে সংখ্যা দুটি = (৩০০×২)/৫ = ১২০ এবং (৩০০×৩)/৫ = ১৮০, যা উভয়ই ১০০ হতে বড় পূর্ণসংখ্যা (অন্য অনুপাতগুলো থেকে পূর্ণসংখ্যা বা > ১০০ পাওয়া যায় না)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • অনুপাত ও পূর্ণসংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-46-q4",
+      "question": "x² − 7x + 12 ≤ 0 এর সমাধান সেট...",
+      "options": [
+        "(∞, 3]",
+        "(3, 4)",
+        "[3, 4]",
+        "[4, ∞)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² − 7x + 12 ≤ 0 ⇒ (x − 3)(x − 4) ≤ 0।\n≤ চিহ্ন থাকায় প্রান্তবিন্দু 3 ও 4 অন্তর্ভুক্ত হবে। ∴ সমাধান সেট: [3, 4]।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-46-q5",
+      "question": "x² + y² + z² = 2, xy + yz + zx = 1 হলে (x + 2y)² + (y + 2z)² + (z + 2x)² এর মান কত?",
+      "options": [
+        "12",
+        "19",
+        "16",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x+2y)² + (y+2z)² + (z+2x)² = 5(x² + y² + z²) + 4(xy + yz + zx) = 5(2) + 4(1) = 10 + 4 = 14।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-46-q6",
+      "question": "3x − y = 3, 5x + y = 21 হলে (x, y) এর মান কত?",
+      "options": [
+        "(2, 5)",
+        "(2, 6)",
+        "(3, 5)",
+        "(3, 6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমীকরণ দুটি যোগ করে: 8x = 24 ⇒ x = 3।\n5(3) + y = 21 ⇒ y = 6। ∴ (x, y) = (3, 6)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • সরল সহসমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-46-q7",
+      "question": "(1/2) × 2ˣ⁻³ + 1 = 5 হলে x এর মান কত?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "2⁻¹ × 2ˣ⁻³ = 5 − 1 ⇒ 2ˣ⁻⁴ = 4 = 2² ⇒ x − 4 = 2 ⇒ x = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-46-q8",
+      "question": "log_(√8) x = 3⅓ হলে x এর মান কত?",
+      "options": [
+        "32",
+        "8",
+        "3",
+        "√8"
+      ],
+      "correctIndex": 0,
+      "explanation": "x = (√8)^(10/3) = (2^(3/2))^(10/3) = 2⁵ = 32।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-46-q9",
+      "question": "১ থেকে বড় ১০০০ এর মধ্যে কতগুলো সংখ্যা আছে যারা ১৬ দ্বারা বিভাজ্য নয় কিন্তু ৩০ দ্বারা বিভাজ্য?",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "১০০০-এর মধ্যে ৩০ দ্বারা বিভাজ্য সংখ্যা = ⌊১০০০/৩০⌋ = ৩৩টি।\n১৬ ও ৩০-এর ল.সা.গু = ২৪০; ২৪০ দ্বারা বিভাজ্য সংখ্যা = ⌊১০০০/২৪০⌋ = ৪টি।\n∴ নির্ণেয় সংখ্যা = ৩৩ − ৪ = ২৯টি (মূল পরীক্ষায় অপশনগুলোতে ২৯ অনুপস্থিত ছিল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বিভাজ্যতা ও ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-46-q10",
+      "question": "একটি সিলিন্ডারের বৃত্তীয় তলের ব্যাসার্ধ ২ সে.মি এবং উচ্চতা ৬ সে.মি হলে, উহার তলগুলির মোট ক্ষেত্রফল কত?",
+      "options": [
+        "16π বর্গ সে.মি",
+        "32π বর্গ সে.মি",
+        "36π বর্গ সে.মি",
+        "48π বর্গ সে.মি"
+      ],
+      "correctIndex": 1,
+      "explanation": "সিলিন্ডারের সমগ্রতলের ক্ষেত্রফল = 2πr(h + r) = 2π × 2 × (6 + 2) = 32π বর্গ সে.মি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • পরিমিতি (সিলিন্ডার)"
+    },
+    {
+      "id": "math-bcs-exam-46-q11",
+      "question": "কোনো একটি ত্রিভুজের দুইটি কোণের পরিমাণ ২৮° ও ৬২°। ত্রিভুজটি কোন ধরনের?",
+      "options": [
+        "সমকোণী",
+        "সূক্ষ্মকোণী",
+        "স্থূলকোণী",
+        "সমদ্বিবাহু সমকোণী"
+      ],
+      "correctIndex": 0,
+      "explanation": "তৃতীয় কোণ = ১৮০° − (২৮° + ৬২°) = ১৮০° − ৯০° = ৯০°।\nএকটি কোণ ৯০° হওয়ায় ত্রিভুজটি সমকোণী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • ত্রিভুজের প্রকারভেদ"
+    },
+    {
+      "id": "math-bcs-exam-46-q12",
+      "question": "৪ সে.মি বাহুবিশিষ্ট বর্গক্ষেত্রে পরিলিখিত বৃত্তের ক্ষেত্রফল কত?",
+      "options": [
+        "8π বর্গ সে.মি",
+        "6π বর্গ সে.মি",
+        "4π বর্গ সে.মি",
+        "2√2π বর্গ সে.মি"
+      ],
+      "correctIndex": 0,
+      "explanation": "বর্গক্ষেত্রের কর্ণ = পরিলিখিত বৃত্তের ব্যাস = 4√2 সে.মি ⇒ ব্যাসার্ধ r = 2√2 সে.মি।\n∴ বৃত্তের ক্ষেত্রফল = πr² = π(2√2)² = 8π বর্গ সে.মি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বর্গ ও পরিলিখিত বৃত্ত"
+    },
+    {
+      "id": "math-bcs-exam-46-q13",
+      "question": "CONIC শব্দটির অক্ষরগুলো নিয়ে গঠিত বিন্যাস সংখ্যা কত?",
+      "options": [
+        "24",
+        "40",
+        "60",
+        "120"
+      ],
+      "correctIndex": 2,
+      "explanation": "CONIC শব্দে মোট ৫টি বর্ণ আছে যার মধ্যে C আছে ২টি।\n∴ বিন্যাস সংখ্যা = 5! / 2! = 120 / 2 = 60।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বিন্যাস (পুনরাবৃত্তি)"
+    },
+    {
+      "id": "math-bcs-exam-46-q14",
+      "question": "যদি A = {x : x হলো 5, 7 দ্বারা বিভাজ্য এবং x < 150} হয় তবে P(A) এর সংখ্যা কত?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 ও 7 (ল.সা.গু 35) দ্বারা বিভাজ্য 150-এর চেয়ে ছোট স্বাভাবিক সংখ্যা: 35, 70, 105, 140 (৪টি)।\n∴ n(P(A)) = 2⁴ = 16।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • শক্তি সেট (Power Set)"
+    },
+    {
+      "id": "math-bcs-exam-46-q15",
+      "question": "একটি থলিতে ৫ টি নীল, ১০ টি সাদা, ২০ টি কালো বল আছে। দৈব চয়নের মাধ্যমে একটি বল তুললে সেটি সাদা হওয়ার সম্ভাবনা কত?",
+      "options": [
+        "৩/১০",
+        "২/৭",
+        "৭/৫",
+        "৭/১০"
+      ],
+      "correctIndex": 1,
+      "explanation": "মোট বল = ৫ + ১০ + ২০ = ৩৫টি।\nসাদা বল ১০টি ⇒ সাদা হওয়ার সম্ভাবনা = ১০/৩৫ = ২/৭।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • সম্ভাব্যতা"
+    }
+  ],
+  "written": []
+}

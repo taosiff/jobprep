@@ -1,0 +1,1234 @@
+{
+  "id": "math-bcs-topic-06-exp-log-series",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 06: Exponents, Roots, Logarithms & Series (77 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • সূচক, মূল, লগারিদম ও ধারা",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 77 (13.7% of BCS Math).",
+    "Bangla topic: সূচক, মূল, লগারিদম ও ধারা.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-01",
+      "front": "১৯, ৩৩, ৫১, ৭৩— পরবর্তী সংখ্যাটি কত?",
+      "back": "৯৯",
+      "mnemonic": "পার্থক্যগুলো হলো: ৩৩ - ১৯ = ১৪, ৫১ - ৩৩ = ১৮, ৭৩ - ৫১ = ২২। প্রতিবার পার্থক্য ৪ করে বাড়ছে। পরবর্তী পার্থক্য = ২২ + ৪ = ২৬। সুতরাং পরবর্তী সংখ্যা = ৭৩",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-02",
+      "front": "৮, ১১, ১৭, ২৯, ৫৩— পরবর্তী সংখ্যাটি কত?",
+      "back": "১০১",
+      "mnemonic": "পার্থক্যগুলো হলো: ৩, ৬, ১২, ২৪ (প্রতিবার দ্বিগুণ হচ্ছে)। পরবর্তী পার্থক্য = ২৪ × ২ = ৪৮। সুতরাং পরবর্তী সংখ্যা = ৫৩ + ৪৮ = ১০১।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-03",
+      "front": "৩২ এর ২ ভিত্তিক লগারিদম কত?",
+      "back": "৫",
+      "mnemonic": "log₂(32) = log₂(2⁵) = 5 × log₂(2) = 5 × 1 = 5।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-04",
+      "front": "[2 - 3(2 - 3)⁻¹]⁻¹ এর মান কত?",
+      "back": "1/5",
+      "mnemonic": "[2 - 3(-1)⁻¹]⁻¹ = [2 - 3(-1)]⁻¹ = [2 + 3]⁻¹ = 5⁻¹ = 1/5।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-05",
+      "front": "aᵐ · aⁿ = aᵐ⁺ⁿ কখন হবে?",
+      "back": "m ও n ধনাত্মক হলে",
+      "mnemonic": "সূচকের মৌলিক নিয়ম অনুযায়ী m ও n উভয়ই ধনাত্মক পূর্ণসংখ্যা হলে aᵐ · aⁿ = aᵐ⁺ⁿ সর্বদা প্রযোজ্য।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-06",
+      "front": "১ থেকে ৯৯ পর্যন্ত সংখ্যার যোগফল কত?",
+      "back": "৪৯৫০",
+      "mnemonic": "সমান্তর ধারার সমষ্টি = n(n + 1)/2 = (৯৯ × ১০০)/২ = ৯৯ × ৫০ = ৪৯৫০।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-07",
+      "front": "(125/27)^(-2/3) এর সহজ প্রকাশ—",
+      "back": "9/25",
+      "mnemonic": "(125/27)^(-2/3) = (27/125)^(2/3) = ((3/5)³)^(2/3) = (3/5)² = 9/25।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-fc-08",
+      "front": "লুপ্ত সংখ্যাটি কত? ৮১, ২৭, ......, ৩, ১",
+      "back": "৯",
+      "mnemonic": "ধারাটিতে প্রতিটি পদকে ৩ দিয়ে ভাগ করে পরবর্তী পদ পাওয়া যাচ্ছে: ৮১ ÷ ৩ = ২৭, ২৭ ÷ ৩ = ৯, ৯ ÷ ৩ = ৩, ৩ ÷ ৩ = ১। সুতরাং লুপ্ত সংখ্যাটি ৯।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q1",
+      "question": "১৯, ৩৩, ৫১, ৭৩— পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "৮৫",
+        "১২১",
+        "৯৯",
+        "৯৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "পার্থক্যগুলো হলো: ৩৩ - ১৯ = ১৪, ৫১ - ৩৩ = ১৮, ৭৩ - ৫১ = ২২। প্রতিবার পার্থক্য ৪ করে বাড়ছে। পরবর্তী পার্থক্য = ২২ + ৪ = ২৬। সুতরাং পরবর্তী সংখ্যা = ৭৩ + ২৬ = ৯৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • ধারা ও সংখ্যা ক্রম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q2",
+      "question": "৮, ১১, ১৭, ২৯, ৫৩— পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "১০১",
+        "১০২",
+        "৭৫",
+        "৫৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "পার্থক্যগুলো হলো: ৩, ৬, ১২, ২৪ (প্রতিবার দ্বিগুণ হচ্ছে)। পরবর্তী পার্থক্য = ২৪ × ২ = ৪৮। সুতরাং পরবর্তী সংখ্যা = ৫৩ + ৪৮ = ১০১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • ধারা ও সংখ্যা ক্রম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q3",
+      "question": "৩২ এর ২ ভিত্তিক লগারিদম কত?",
+      "options": [
+        "৩",
+        "৪",
+        "৫",
+        "৬"
+      ],
+      "correctIndex": 2,
+      "explanation": "log₂(32) = log₂(2⁵) = 5 × log₂(2) = 5 × 1 = 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q4",
+      "question": "[2 - 3(2 - 3)⁻¹]⁻¹ এর মান কত?",
+      "options": [
+        "5",
+        "-5",
+        "1/5",
+        "-1/5"
+      ],
+      "correctIndex": 2,
+      "explanation": "[2 - 3(-1)⁻¹]⁻¹ = [2 - 3(-1)]⁻¹ = [2 + 3]⁻¹ = 5⁻¹ = 1/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • সূচক"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q5",
+      "question": "aᵐ · aⁿ = aᵐ⁺ⁿ কখন হবে?",
+      "options": [
+        "m ধনাত্মক হলে",
+        "n ঋণাত্মক হলে",
+        "m ও n ধনাত্মক হলে",
+        "m ধনাত্মক এবং n ঋণাত্মক"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূচকের মৌলিক নিয়ম অনুযায়ী m ও n উভয়ই ধনাত্মক পূর্ণসংখ্যা হলে aᵐ · aⁿ = aᵐ⁺ⁿ সর্বদা প্রযোজ্য।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • সূচক"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q6",
+      "question": "১ থেকে ৯৯ পর্যন্ত সংখ্যার যোগফল কত?",
+      "options": [
+        "৪৮৫০",
+        "৪৯৫০",
+        "৫৭৫০",
+        "৫৯৫০"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমান্তর ধারার সমষ্টি = n(n + 1)/2 = (৯৯ × ১০০)/২ = ৯৯ × ৫০ = ৪৯৫০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q7",
+      "question": "(125/27)^(-2/3) এর সহজ প্রকাশ—",
+      "options": [
+        "3/25",
+        "5/20",
+        "9/25",
+        "3/20"
+      ],
+      "correctIndex": 2,
+      "explanation": "(125/27)^(-2/3) = (27/125)^(2/3) = ((3/5)³)^(2/3) = (3/5)² = 9/25।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Exponents"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q8",
+      "question": "লুপ্ত সংখ্যাটি কত? ৮১, ২৭, ......, ৩, ১",
+      "options": [
+        "৬",
+        "৯",
+        "১২",
+        "১৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটিতে প্রতিটি পদকে ৩ দিয়ে ভাগ করে পরবর্তী পদ পাওয়া যাচ্ছে: ৮১ ÷ ৩ = ২৭, ২৭ ÷ ৩ = ৯, ৯ ÷ ৩ = ৩, ৩ ÷ ৩ = ১। সুতরাং লুপ্ত সংখ্যাটি ৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Geometric Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q9",
+      "question": "১ হতে ১০০ পর্যন্ত সংখ্যাগুলোর যোগফল কত?",
+      "options": [
+        "৪৯৯৯",
+        "৫৫০১",
+        "৫০৫০",
+        "৫০০১"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার যোগফল = n(n+1)/2 = ১০০ × ১০১ / ২ = ৫০ × ১০১ = ৫০৫০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Arithmetic Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q10",
+      "question": "১² + ৩² + ৫² + ... + ৩১² সমান কত?",
+      "options": [
+        "২৫৮",
+        "২৫৬",
+        "২৫৪",
+        "২৫২"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রশ্নটিতে মুদ্রণজনিত ত্রুটি রয়েছে; ধারাটি বর্গ ছাড়া ১ + ৩ + ৫ + ... + ৩১ হলে পদসংখ্যা n = (৩১ − ১)/২ + ১ = ১৬। শর্টকাট: প্রথম n-সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি = n² = ১৬² = ২৫৬। (বর্গসহ সমষ্টি হয় ৫৪৫৬)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q11",
+      "question": "৯, ৩৬, ৮১, ১৪৪ ... এর পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "১৬৯",
+        "২২৫",
+        "২৫৬",
+        "২৭২"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটির পদগুলো যথাক্রমে ৩², ৬², ৯², ১২² অর্থাৎ ৩-এর গুণিতকের বর্গ। তাই পরবর্তী পদটি হবে ১৫² = ২২৫। (প্রশ্নব্যাংকে ২২৫-এর স্থলে ২২২ মুদ্রণত্রুটি রয়েছে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • সংখ্যার ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q12",
+      "question": "১, ১, ২, ৩, ৫, ৮ ...... এই সংখ্যা পরম্পরায় অষ্টম পদ কত?",
+      "options": [
+        "২১",
+        "১৩",
+        "১৯",
+        "১৬"
+      ],
+      "correctIndex": 0,
+      "explanation": "এটি ফিবোনাচ্চি ধারা, যেখানে প্রতিটি পদ পূর্ববর্তী দুটি পদের সমষ্টি। ৭ম পদ = ৫ + ৮ = ১৩ এবং ৮ম পদ = ৮ + ১৩ = ২১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • ফিবোনাচ্চি ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q13",
+      "question": "1 + 2 + 3 + 4 + ......... + 99 = কত?",
+      "options": [
+        "4650",
+        "4750",
+        "4850",
+        "4950"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথম n-সংখ্যক স্বাভাবিক সংখ্যার সমষ্টি = n(n + 1)/2। এখানে n = 99, তাই সমষ্টি = (99 × 100)/2 = 4950।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q14",
+      "question": "log 2 + log 4 + log 8 + ...... ধারাটির প্রথম দশটি পদের সমষ্টি কত?",
+      "options": [
+        "45 log 2",
+        "55 log 2",
+        "65 log 2",
+        "75 log 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটি = log 2 + log 2² + log 2³ + ... = (1 + 2 + 3 + ... + 10) log 2। প্রথম ১০টি পদের সমষ্টি = [10(10 + 1)/2] log 2 = 55 log 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • লগারিদম ও ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q15",
+      "question": "১, ৩, ৬, ১০, ১৫, ২১----- ধারাটির দশম পদ?",
+      "options": [
+        "৪৫",
+        "৫৫",
+        "৬২",
+        "৬৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটির n-তম পদ = n(n + 1)/2 (ত্রিভুজীয় সংখ্যা)। সুতরাং ১০ম পদ = (১০ × ১১)/২ = ৫৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সংখ্যার ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q16",
+      "question": "(√3 · √5)⁴ এর মান কত?",
+      "options": [
+        "30",
+        "60",
+        "225",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "(√3 · √5)⁴ = (√3)⁴ × (√5)⁴ = 3² × 5² = 9 × 25 = 225।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সূচক ও করণী"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q17",
+      "question": "১² + ২² + ৩² + ...... + ৫০² = কত?",
+      "options": [
+        "৩৫৭২৫",
+        "৪২৯২৫",
+        "৪৫৫০০",
+        "৪৭২২৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম n-সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি = n(n + 1)(2n + 1)/6। এখানে n = ৫০, তাই সমষ্টি = (৫০ × ৫১ × ১০১)/৬ = ২৫ × ১৭ × ১০১ = ৪২৯২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • বর্গের সমষ্টি ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q18",
+      "question": "logₐ(m/n) = কত?",
+      "options": [
+        "logₐm - logₐn",
+        "logₐm + logₐn",
+        "logₐm × logₐn",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 0,
+      "explanation": "লগারিদমের ভাগফল সূত্র অনুযায়ী, একই ভিত্তিতে ভাগের লগ হলো লগ-দ্বয়ের বিয়োগফল: logₐ(m/n) = logₐm - logₐn।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • লগারিদম (Logarithms)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q19",
+      "question": "log₂(1/32) এর মান—",
+      "options": [
+        "1/25",
+        "-5",
+        "1/5",
+        "-1/5"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/32 = 1/2⁵ = 2⁻⁵। অতএব log₂(2⁻⁵) = -5 log₂2 = -5 × 1 = -5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • লগারিদম (Logarithms)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q20",
+      "question": "যদি (64)^(2/3) + (625)^(1/2) = 3k হয়, তবে k এর মান—",
+      "options": [
+        "9⅔",
+        "11⅓",
+        "12⅔",
+        "13⅔"
+      ],
+      "correctIndex": 3,
+      "explanation": "(4³)^(2/3) + (25²)^(1/2) = 4² + 25 = 16 + 25 = 41। সুতরাং 3k = 41 ⇒ k = 41/3 = 13⅔।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • সূচক (Exponents)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q21",
+      "question": "1² + 2² + 3² + ...... + x² এর মান কত?",
+      "options": [
+        "x(x+1)(2x+1)/6",
+        "x(x+1)/2",
+        "x",
+        "{x(x+1)/2}²"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রথম x সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টির সূত্র: x(x + 1)(2x + 1)/6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • ধারা ও সমষ্টি (Series & Summation)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q22",
+      "question": "1, 3, 6, 10, 15, 21 ............ ধারাটির দশম পদ কত?",
+      "options": [
+        "45",
+        "55",
+        "62",
+        "65"
+      ],
+      "correctIndex": 1,
+      "explanation": "পদগুলোর পার্থক্য যথাক্রমে 2, 3, 4, 5, 6...। এটি ত্রিভুজাকার সংখ্যা (Triangular Numbers), যার n-তম পদ = n(n+1)/2। দশম পদ = 10×11/2 = 55।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • অনুক্রম ও ধারা (Sequences & Series)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q23",
+      "question": "log₂ 8 = কত?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "log₂ 8 = log₂(2³) = 3 log₂ 2 = 3 × 1 = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • লগারিদম (Logarithms)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q24",
+      "question": "(∛3 × ∛4)⁶ = কত?",
+      "options": [
+        "12",
+        "48",
+        "86",
+        "144"
+      ],
+      "correctIndex": 3,
+      "explanation": "(3^(1/3) × 4^(1/3))⁶ = 3² × 4² = 9 × 16 = 144। শর্টকাট: (∛12)⁶ = 12² = 144।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক ও মূল (Exponents & Roots)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q25",
+      "question": "যদি (a/b)^(x-3) = (b/a)^(x-5) হয়, তবে x এর মান কত?",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "(a/b)^(x-3) = (a/b)^(-(x-5)) = (a/b)^(5-x)। উভয় পক্ষের ভিত্তি সমান হওয়ায় x - 3 = 5 - x ⇒ 2x = 8 ⇒ x = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচকীয় সমীকরণ (Exponential Equations)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q26",
+      "question": "∛(∛a³) = কত?",
+      "options": [
+        "a",
+        "1",
+        "a^(1/3)",
+        "a³"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভিতরের ∛a³ = (a³)^(1/3) = a। এরপর বাইরের ঘনমূল: ∛a = a^(1/3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক ও মূল (Exponents & Roots)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q27",
+      "question": "4^x + 4^x + 4^x + 4^x এর মান নিচের কোনটি?",
+      "options": [
+        "16^x",
+        "4^(4x)",
+        "2^(2x+2)",
+        "2^(8x)"
+      ],
+      "correctIndex": 2,
+      "explanation": "4^x চারবার যোগ করলে = 4 × 4^x = 2² × (2²)^x = 2² × 2^(2x) = 2^(2x+2)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক (Exponents)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q28",
+      "question": "36 × 2^(3x-8) = 3² হলে x এর মান কত?",
+      "options": [
+        "7/3",
+        "3",
+        "8/3",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "2^(3x-8) = 9/36 = 1/4 = 2⁻² ⇒ 3x - 8 = -2 ⇒ 3x = 6 ⇒ x = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচকীয় সমীকরণ (Exponential Equations)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q29",
+      "question": "(5ⁿ⁺² + 35 × 5ⁿ⁻¹) ÷ (4 × 5ⁿ) এর মান কত?",
+      "options": [
+        "4",
+        "8",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "লব থেকে 5ⁿ কমন নিলে পাই: 5ⁿ(5² + 35/5) = 5ⁿ(25 + 7) = 32 × 5ⁿ।\nঅতএব, (32 × 5ⁿ) ÷ (4 × 5ⁿ) = 32 ÷ 4 = 8।\nশর্টকাট: n = 0 বসালে (5² + 35 × 5⁻¹) ÷ 4 = (25 + 7) ÷ 4 = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • সূচক (Exponents)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q30",
+      "question": "০.০৩, ০.১২, ০.৪৮, ... শূন্যস্থানে সংখ্যাটি কত হবে?",
+      "options": [
+        "০.৯৬",
+        "১.৪৮",
+        "১.৯২",
+        "১.৫০"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধারাটির প্রতিটি পদ আগের পদের ৪ গুণ: ০.০৩ × ৪ = ০.১২, ০.১২ × ৪ = ০.৪৮।\nসুতরাং পরবর্তী পদ = ০.৪৮ × ৪ = ১.৯২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • গুণোত্তর ধারা (Geometric Series)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q31",
+      "question": "log₃(1/9) এর মান কত?",
+      "options": [
+        "2",
+        "-2",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "log₃(1/9) = log₃(3⁻²) = -2 × log₃(3) = -2 × 1 = -2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • লগারিদম (Logarithm)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q32",
+      "question": "logₐ x = 1, logₐ y = 2 এবং logₐ z = 3 হলে logₐ(x³y²/z) এর মান কত?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "লগারিদমের নিয়ম অনুযায়ী: logₐ(x³y²/z) = 3logₐ x + 2logₐ y - logₐ z।\nমান বসিয়ে পাই: 3(1) + 2(2) - 3 = 3 + 4 - 3 = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • লগারিদমের সূত্র ও মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q33",
+      "question": "একটি গুণোত্তর অনুক্রমের দ্বিতীয় পদটি -48 এবং পঞ্চম পদটি 3/4 হলে, সাধারণ অনুপাত কত?",
+      "options": [
+        "1/2",
+        "-1/2",
+        "1/4",
+        "-1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি ১ম পদ a ও সাধারণ অনুপাত r। ২য় পদ ar = -48 এবং ৫ম পদ ar⁴ = 3/4।\nভাগ করে পাই: r³ = (3/4) ÷ (-48) = -1/64 = (-1/4)³ ⇒ r = -1/4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • গুণোত্তর অনুক্রম (Geometric Progression)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q34",
+      "question": "x⁻³ - 0.001 = 0 হলে, x² এর মান কত?",
+      "options": [
+        "100",
+        "1/10",
+        "10",
+        "1/100"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/x³ = 1/1000 ⇒ x³ = 1000 = 10³ ⇒ x = 10।\nঅতএব x² = 10² = 100।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q35",
+      "question": "1 + 3 + 5 + ····· + (2x - 1) কত?",
+      "options": [
+        "x(x - 1)",
+        "x(x + 1)/2",
+        "x(x + 1)",
+        "x²"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথম x সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি = x²।\n(পদসংখ্যা = [(2x - 1) - 1]/2 + 1 = x; সমষ্টি = [(1 + 2x - 1)/2] × x = x²)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • সমান্তর ধারা (Arithmetic Series)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q36",
+      "question": "log_(√3) 81 কত ?",
+      "options": [
+        "4",
+        "27√3",
+        "8",
+        "1/8"
+      ],
+      "correctIndex": 2,
+      "explanation": "81 = 3⁴ = (√3)⁸। তাই log_(√3) 81 = log_(√3) (√3)⁸ = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • লগারিদম (Logarithm)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q37",
+      "question": "যদি (25)²ˣ⁺³ = 5³ˣ⁺⁶ হয় তবে x = কত ?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "(5²)²ˣ⁺³ = 5³ˣ⁺⁶ ⇒ 5⁴ˣ⁺⁶ = 5³ˣ⁺⁶ ⇒ 4x + 6 = 3x + 6 ⇒ x = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q38",
+      "question": "একটি সমান্তর অনুক্রমে সাধারণ অন্তর 10 এবং 6 তম পদটি 52 হলে 15 তম পদটি ?",
+      "options": [
+        "40",
+        "142",
+        "148",
+        "150"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 তম পদ = 6 তম পদ + (15 - 6) × সাধারণ অন্তর = 52 + 9 × 10 = 52 + 90 = 142।\n(অথবা ১ম পদ a = 52 - 5×10 = 2 ⇒ 15তম পদ = 2 + 14×10 = 142)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • সমান্তর অনুক্রম (Arithmetic Progression)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q39",
+      "question": "একটি গুণোত্তর অনুক্রমে তৃতীয় পদটি হয় 20 এবং ষষ্ঠ (৬-তম) পদটি 160 হলে প্রথম পদটি কত ?",
+      "options": [
+        "6",
+        "10",
+        "8",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "ar² = 20 এবং ar⁵ = 160। ভাগ করে পাই r³ = 160 ÷ 20 = 8 ⇒ r = 2।\nঅতএব প্রথম পদ a = 20 ÷ 2² = 20 ÷ 4 = 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • গুণোত্তর অনুক্রম (Geometric Progression)"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q40",
+      "question": "logₓ(3/2) = -1/2 হলে x এর মান কত ?",
+      "options": [
+        "4/9",
+        "9/4",
+        "√3/2",
+        "√2/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ(3/2) = -1/2 ⇒ x⁻¹/² = 3/2 ⇒ √x = 2/3।\nউভয় পক্ষে বর্গ করে পাই: x = (2/3)² = 4/9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • লগারিদম সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q41",
+      "question": "logₓ(1/8) = −2 হলে x = কত?",
+      "options": [
+        "2",
+        "√2",
+        "2√2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "লগারিদমের সংজ্ঞানুসারে x⁻² = 1/8 ⇒ 1/x² = 1/8 ⇒ x² = 8। যেহেতু লগারিদমের ভিত্তি x > 0, তাই x = √8 = √(4×2) = 2√2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q42",
+      "question": "2ˣ + 2¹⁻ˣ = 3 হলে, x = কত?",
+      "options": [
+        "(1, 2)",
+        "(0, 2)",
+        "(1, 3)",
+        "(0, 1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি p = 2ˣ। তাহলে p + 2/p = 3 ⇒ p² − 3p + 2 = 0 ⇒ (p − 1)(p − 2) = 0। অতএব p = 1 ⇒ 2ˣ = 2⁰ ⇒ x = 0, এবং p = 2 ⇒ 2ˣ = 2¹ ⇒ x = 1। অর্থাৎ x = (0, 1)। শর্টকাট: অপশন বসিয়ে x = 0 ও x = 1 উভয়ই সমীকরণকে সিদ্ধ করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • সূচকীয় সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q43",
+      "question": "একটি সমান্তর ধারার অনুক্রমে ৫ম পদটি 18 এবং প্রথম 5টি পদের যোগফল 75 হলে প্রথম পদটি কত?",
+      "options": [
+        "২",
+        "১০",
+        "৪",
+        "১২"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি ১ম পদ a ও ৫ম পদ l = 18। সমান্তর ধারার প্রথম n পদের সমষ্টি Sₙ = (n/2)(a + l)। এখানে (5/2)(a + 18) = 75 ⇒ a + 18 = 30 ⇒ a = ১২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q44",
+      "question": "1/√2, 1, √2 ধারাটির কোন পদ 8√2 হবে?",
+      "options": [
+        "৯ তম পদ",
+        "১০ তম পদ",
+        "১১ তম পদ",
+        "১২ তম পদ"
+      ],
+      "correctIndex": 0,
+      "explanation": "এটি গুণোত্তর ধারা যার ১ম পদ a = 1/√2 এবং সাধারণ অনুপাত r = 1 ÷ (1/√2) = √2। n-তম পদ = a·rⁿ⁻¹ = (1/√2)(√2)ⁿ⁻¹ = (√2)ⁿ⁻²। প্রশ্নমতে (√2)ⁿ⁻² = 8√2 = (√2)⁶·√2 = (√2)⁷ ⇒ n − 2 = 7 ⇒ n = ৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q45",
+      "question": "কোন শর্তে logₐ(1) = 0?",
+      "options": [
+        "a > 0, a ≠ 1",
+        "a ≠ 0, a > 1",
+        "a > 0, a = 1",
+        "a ≠ 1, a < 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "লগারিদমের সংজ্ঞানুসারে logₐ(1) = 0 কেবল তখনই সংজ্ঞায়িত হয় যখন ভিত্তি a ধনাত্মক ও ১-এর অসমান হয়, অর্থাৎ a > 0 এবং a ≠ 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • লগারিদমের শর্ত"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q46",
+      "question": "0.12 + 0.0012 + 0.000012 + ...... ধারাটির অসীম পদ পর্যন্ত যোগফল কত?",
+      "options": [
+        "৪/৩৩",
+        "৪/৯৯",
+        "১১২/৯৯",
+        "১৪/৯৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "এটি অসীম গুণোত্তর ধারা যার ১ম পদ a = 0.12 এবং সাধারণ অনুপাত r = 0.0012/0.12 = 0.01 < 1। অসীমতক সমষ্টি S∞ = a/(1 − r) = 0.12/(1 − 0.01) = 12/99 = ৪/৩৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • অসীম গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q47",
+      "question": "5ˣ + 8·5ˣ + 16·5ˣ = 1 হলে x এর মান কত?",
+      "options": [
+        "−3",
+        "−2",
+        "−1",
+        "1/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "বামপক্ষ থেকে 5ˣ কমন নিলে (1 + 8 + 16)·5ˣ = 1 ⇒ 25·5ˣ = 1 ⇒ 5²·5ˣ = 5⁰ ⇒ 5^(x+2) = 5⁰ ⇒ x + 2 = 0 ⇒ x = −2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • সূচকীয় সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q48",
+      "question": "log₂(log_√e e²) = ?",
+      "options": [
+        "−2",
+        "−1",
+        "1",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "যেহেতু e² = (√e)⁴, তাই log_√e(e²) = 4। এরপর log₂(4) = log₂(2²) = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q49",
+      "question": "নিচের ধারার শেষ সংখ্যা কত? ৩, ৯, ২৭, ৮১, .......?",
+      "options": [
+        "২৪১",
+        "২৪৩",
+        "২৪৫",
+        "২৪৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "এটি একটি গুণোত্তর ধারা যার সাধারণ অনুপাত r = ৯ ÷ ৩ = ৩ (অর্থাৎ ৩¹, ৩², ৩³, ৩⁴, ...)।\n∴ পরবর্তী পদ = ৩⁵ = ৮১ × ৩ = ২৪৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q50",
+      "question": "5 + 8 + 11 + 14 + .... ধারাটির কত তম পদ 302?",
+      "options": [
+        "60 তম পদ",
+        "70 তম পদ",
+        "90 তম পদ",
+        "100 তম পদ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধারাটির ১ম পদ a = 5, সাধারণ অন্তর d = 8 − 5 = 3।\nn তম পদ = a + (n − 1)d = 302\n⇒ 5 + (n − 1)3 = 302 ⇒ 3(n − 1) = 297 ⇒ n − 1 = 99 ⇒ n = 100।\nশর্টকাট: n = (শেষ পদ − ১ম পদ)/অন্তর + 1 = (302 − 5)/3 + 1 = 99 + 1 = 100।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q51",
+      "question": "logₓ(1/9) = −2 হলে x এর মান কত?",
+      "options": [
+        "3",
+        "2",
+        "1/3",
+        "−1/9"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ(1/9) = −2 ⇒ x⁻² = 1/9 = 3⁻²।\n∴ x = 3 (ভিত্তি x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q52",
+      "question": "4ˣ + 4¹⁻ˣ = 4 হলে, x = কত?",
+      "options": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি 4ˣ = a ⇒ a + 4/a = 4 ⇒ a² − 4a + 4 = 0 ⇒ (a − 2)² = 0 ⇒ a = 2।\n∴ 4ˣ = 2 ⇒ 2²ˣ = 2¹ ⇒ 2x = 1 ⇒ x = 1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q53",
+      "question": "2^(log₂ 3 + log₂ 5) এর মান কত?",
+      "options": [
+        "8",
+        "2",
+        "15",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "2^(log₂ 3 + log₂ 5) = 2^(log₂(3×5)) = 2^(log₂ 15) = 15 (যেহেতু a^(log_a b) = b)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সূচক ও লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q54",
+      "question": "1/4 − 1/6 + 1/9 − 2/27 + .... ধারাটির অসীম পদের সমষ্টি কত?",
+      "options": [
+        "S∞ = 20/3",
+        "S∞ = 3/20",
+        "S∞ = 20",
+        "S∞ = 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "এখানে ১ম পদ a = 1/4, সাধারণ অনুপাত r = (−1/6) ÷ (1/4) = −2/3 (|r| < 1)।\n∴ S∞ = a/(1 − r) = (1/4) ÷ (1 − (−2/3)) = (1/4) ÷ (5/3) = 3/20।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • অসীম গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q55",
+      "question": "2 log₁₀ 5 + log₁₀ 36 − log₁₀ 9 = ?",
+      "options": [
+        "2",
+        "100",
+        "37",
+        "4.6"
+      ],
+      "correctIndex": 0,
+      "explanation": "log₁₀(5²) + log₁₀ 36 − log₁₀ 9 = log₁₀((25 × 36)/9) = log₁₀(100) = log₁₀(10²) = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q56",
+      "question": "1 − 1 + 1 − 1 + ..... + n সংখ্যক পদের যোগফল হবে—",
+      "options": [
+        "0",
+        "1",
+        "[1 + (−1)ⁿ]",
+        "(1/2)[1 − (−1)ⁿ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "এটি গুণোত্তর ধারা যেখানে ১ম পদ a = 1 এবং সাধারণ অনুপাত r = −1।\n∴ Sₙ = a(1 − rⁿ)/(1 − r) = 1·[1 − (−1)ⁿ]/(1 − (−1)) = (1/2)[1 − (−1)ⁿ]।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q57",
+      "question": "যদি −5, p, q, 16 সমান্তর অনুক্রমে থাকে, তাহলে p ও q এর মান হবে যথাক্রমে—",
+      "options": [
+        "−1, 9",
+        "2, 9",
+        "−2, −9",
+        "2, −9"
+      ],
+      "correctIndex": 1,
+      "explanation": "১ম পদ a = −5 এবং ৪র্থ পদ a + 3d = 16 ⇒ −5 + 3d = 16 ⇒ 3d = 21 ⇒ d = 7।\n∴ p = −5 + 7 = 2 এবং q = 2 + 7 = 9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সমান্তর অনুক্রম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q58",
+      "question": "যদি ⁴√(x³) = 2 হয়, তাহলে x^(3/2) = ?",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "64"
+      ],
+      "correctIndex": 2,
+      "explanation": "⁴√(x³) = x^(3/4) = 2।\nউভয় পক্ষে বর্গ করে: (x^(3/4))² = 2² ⇒ x^(3/2) = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সূচক"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q59",
+      "question": "যদি log₁₀ x = −1 হয়, তাহলে কোনটি x এর মান?",
+      "options": [
+        "0.1",
+        "0.01",
+        "1/1000",
+        "0.001"
+      ],
+      "correctIndex": 0,
+      "explanation": "log₁₀ x = −1 ⇒ x = 10⁻¹ = 1/10 = 0.1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q60",
+      "question": "যদি log(a/b) + log(b/a) = log(a + b) হয়, তবে—",
+      "options": [
+        "a + b = 1",
+        "a − b = 1",
+        "a = b",
+        "a² − b² = 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "log(a/b) + log(b/a) = log((a/b)×(b/a)) = log(1) = log(a + b)।\n∴ a + b = 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q61",
+      "question": "2ˣ⁺⁷ = 4ˣ⁺² হলে x এর মান কত?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "2ˣ⁺⁷ = (2²)ˣ⁺² = 2²ˣ⁺⁴ ⇒ x + 7 = 2x + 4 ⇒ x = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q62",
+      "question": "1/√3, −1, √3, ...... ধারাটির পঞ্চম পদ কত?",
+      "options": [
+        "−√3",
+        "9",
+        "−9√3",
+        "3√3"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম পদ a = 1/√3, সাধারণ অনুপাত r = −1 ÷ (1/√3) = −√3।\n৫ম পদ = ar⁴ = (1/√3) × (−√3)⁴ = (1/√3) × 9 = 3√3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q63",
+      "question": "(1/2) × 2ˣ⁻³ + 1 = 5 হলে x এর মান কত?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "2⁻¹ × 2ˣ⁻³ = 5 − 1 ⇒ 2ˣ⁻⁴ = 4 = 2² ⇒ x − 4 = 2 ⇒ x = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • সূচক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q64",
+      "question": "log_(√8) x = 3⅓ হলে x এর মান কত?",
+      "options": [
+        "32",
+        "8",
+        "3",
+        "√8"
+      ],
+      "correctIndex": 0,
+      "explanation": "x = (√8)^(10/3) = (2^(3/2))^(10/3) = 2⁵ = 32।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q65",
+      "question": "নিচের সিরিজের ফাঁকা জায়গায় কোন সংখ্যা হবে? 243, 81, ......., 9, 3, 1",
+      "options": [
+        "9",
+        "27",
+        "12",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রতিটি পদকে ৩ দ্বারা ভাগ করে পরবর্তী পদ পাওয়া যায়: 243 ÷ 3 = 81, 81 ÷ 3 = 27, 27 ÷ 3 = 9। সুতরাং ফাঁকা স্থানে 27 হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Number Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q66",
+      "question": "যদি logₓ 324 = 4 হয়, তবে x এর মান কত?",
+      "options": [
+        "3√2",
+        "4√2",
+        "5√2",
+        "√2"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ 324 = 4 ⇒ x⁴ = 324 = 81 × 4 = 3⁴ × (√2)⁴ = (3√2)⁴। যেহেতু লগের ভিত্তি x > 0, তাই x = 3√2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Logarithms"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q67",
+      "question": "একটি গুণোত্তর ধারার প্রথম ও দ্বিতীয় পদ যথাক্রমে 27 এবং 9 হলে, ধারাটির দশম পদ কত?",
+      "options": [
+        "1/3",
+        "1/525",
+        "1/729",
+        "1/615"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম পদ a = 27, সাধারণ অনুপাত r = 9/27 = 1/3। ১০ম পদ = ar⁹ = 27 × (1/3)⁹ = 3³ ÷ 3⁹ = 1/3⁶ = 1/729।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Geometric Progression"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q68",
+      "question": "1, 4, 9, 16, 25, ...... অনুক্রমটির পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "৬৬",
+        "৪৯",
+        "৩৬",
+        "৩৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "পদগুলো ক্রমিক স্বাভাবিক সংখ্যার বর্গ: 1², 2², 3², 4², 5²। পরবর্তী পদ = 6² = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Number Sequence"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q69",
+      "question": "যদি log₁₀ x = −3 হয়, তাহলে কোনটি x এর মান?",
+      "options": [
+        "0.1",
+        "0.01",
+        "0.001",
+        "0.0001"
+      ],
+      "correctIndex": 2,
+      "explanation": "log₁₀ x = −3 ⇒ x = 10⁻³ = 1/1000 = 0.001।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Logarithms"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q70",
+      "question": "log 2 + log 4 + log 8 + ...... ধারাটির অষ্টম পদ কোনটি?",
+      "options": [
+        "log 256",
+        "log 128",
+        "log 64",
+        "log 32"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধারাটি = log 2¹ + log 2² + log 2³ + ...। অষ্টম পদ = log 2⁸ = log 256।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Logarithmic Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q71",
+      "question": "logₓ 4 = −2 হলে x = কত?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ 4 = −2 ⇒ x⁻² = 4 ⇒ x² = 1/4 ⇒ x = 1/2 (যেহেতু লগের ভিত্তি x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Logarithms"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q72",
+      "question": "নিচের ধারাটির পরবর্তী সংখ্যা কোনটি? ১, √৯, ৫, √৪৯, .........",
+      "options": [
+        "৮",
+        "৫",
+        "৯",
+        "√৪৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধারাটির মানগুলো হলো ১, ৩, ৫, ৭, ... (বিজোড় সংখ্যার ধারা)। তাই পরবর্তী সংখ্যাটি হবে ৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Number Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q73",
+      "question": "একটি গুণোত্তর ধারার ৫ম পদটি ৩২ এবং ৮ম পদটি ২৫৬ হলে ধারার সাধারণ অনুপাত কত?",
+      "options": [
+        "৮",
+        "১৬",
+        "২",
+        "১/২"
+      ],
+      "correctIndex": 2,
+      "explanation": "ar⁷ ÷ ar⁴ = 256 ÷ 32 ⇒ r³ = 8 = 2³ ⇒ r = ২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Geometric Progression"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q74",
+      "question": "একটি সমান্তর ধারার ৪র্থ এবং ১২তম পদের যোগফল ২০। ঐ ধারার প্রথম ১৫টি পদের যোগফল কত?",
+      "options": [
+        "100",
+        "150",
+        "200",
+        "300"
+      ],
+      "correctIndex": 1,
+      "explanation": "(a + 3d) + (a + 11d) = 20 ⇒ 2a + 14d = 20। প্রথম ১৫ পদের যোগফল S₁₅ = (15/2)(2a + 14d) = (15/2) × 20 = 150।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Arithmetic Progression"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q75",
+      "question": "−1 + 1/2 − 1/4 + 1/8 − 1/16 + ... অসীম ধারাটির যোগফল হবে?",
+      "options": [
+        "−2/3",
+        "−3/2",
+        "2/3",
+        "3/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রথম পদ a = −1 এবং সাধারণ অনুপাত r = (1/2) ÷ (−1) = −1/2। যেহেতু |r| < 1, অসীম সমষ্টি S = a/(1 − r) = −1/(1 + 1/2) = −1/(3/2) = −2/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Infinite Geometric Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q76",
+      "question": "3 + 3/2 + 3/4 + ...... অসীম ধারাটির যোগফল হবে?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম পদ a = 3, সাধারণ অনুপাত r = (3/2)/3 = 1/2। অসীম ধারাটির যোগফল S = a/(1 − r) = 3/(1 − 1/2) = 3/(1/2) = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Infinite Geometric Series"
+    },
+    {
+      "id": "math-bcs-topic-06-exp-log-series-q77",
+      "question": "যদি logₓ 324 = 4 হয়, তবে x এর মান কত হবে?",
+      "options": [
+        "4",
+        "2√3",
+        "3√3",
+        "3√2"
+      ],
+      "correctIndex": 3,
+      "explanation": "x⁴ = 324 = 81 × 4 = (3√2)⁴ ⇒ x = 3√2 (যেহেতু x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Logarithms"
+    }
+  ],
+  "written": []
+}

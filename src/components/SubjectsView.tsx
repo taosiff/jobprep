@@ -236,6 +236,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       chapter.partId === 'english-idioms' ||
       chapter.partId === 'english-prepositions' ||
       chapter.partId === 'cliffs-toefl' ||
+      chapter.partId === 'math-bcs-prev' ||
+      chapter.partId === 'math-iba-recent' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
       chapter.partId === 'mp3-international' ||

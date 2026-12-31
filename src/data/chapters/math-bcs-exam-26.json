@@ -1,0 +1,321 @@
+{
+  "id": "math-bcs-exam-26",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "26th BCS — All Math (20 MCQs)",
+  "subtitle": "Complete 26th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 26th BCS math paper: 20 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-26-q1",
+      "question": "১, ৩, ৬, ১০, ১৫, ২১----- ধারাটির দশম পদ?",
+      "options": [
+        "৪৫",
+        "৫৫",
+        "৬২",
+        "৬৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটির n-তম পদ = n(n + 1)/2 (ত্রিভুজীয় সংখ্যা)। সুতরাং ১০ম পদ = (১০ × ১১)/২ = ৫৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সংখ্যার ধারা"
+    },
+    {
+      "id": "math-bcs-exam-26-q2",
+      "question": "পিতা ও মাতার বয়সের গড় ৪৫ বৎসর। আবার পিতা, মাতা ও এক পুত্রের বয়সের গড় ৩৬ বৎসর। পুত্রের বয়স--?",
+      "options": [
+        "৯ বছর",
+        "১৪ বছর",
+        "১৫ বছর",
+        "১৮ বছর"
+      ],
+      "correctIndex": 3,
+      "explanation": "পিতা, মাতা ও পুত্রের বয়সের সমষ্টি = ৩৬ × ৩ = ১০৮ বছর এবং পিতা ও মাতার বয়সের সমষ্টি = ৪৫ × ২ = ৯০ বছর। সুতরাং পুত্রের বয়স = ১০৮ − ৯০ = ১৮ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • গড় ও বয়স"
+    },
+    {
+      "id": "math-bcs-exam-26-q3",
+      "question": "একটি জারে দুধ ও পানির অনুপাত ৫:১, দুধের পরিমাণ যদি পানির পরিমাণ অপেক্ষা ৮ লিটার বেশি হয়, তবে পানির পরিমাণ কত?",
+      "options": [
+        "২ লিটার",
+        "৪ লিটার",
+        "৬ লিটার",
+        "৮ লিটার"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি দুধ ৫x ও পানি x লিটার। প্রশ্নমতে, ৫x − x = ৮ ⇒ ৪x = ৮ ⇒ x = ২ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • অনুপাত ও মিশ্রণ"
+    },
+    {
+      "id": "math-bcs-exam-26-q4",
+      "question": "টাকায় ৩টি করে লেবু কিনে টাকায় ২টি করে বিক্রি করলে শতকরা কত টাকা লাভ হবে?",
+      "options": [
+        "৫০%",
+        "৩০%",
+        "৩৩%",
+        "৩১%"
+      ],
+      "correctIndex": 0,
+      "explanation": "১টির ক্রয়মূল্য = ১/৩ টাকা এবং বিক্রয়মূল্য = ১/২ টাকা। লাভ = ১/২ − ১/৩ = ১/৬ টাকা। শতকরা লাভ = [(১/৬) ÷ (১/৩)] × ১০০% = ৫০%। শর্টকাট: [(৩ − ২)/২] × ১০০% = ৫০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • লাভ-ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-26-q5",
+      "question": "যদি ১২ জন শ্রমিক ৩ দিনে ৭২০ টাকা আয় করে। তবে ৯ জন শ্রমিক সমপরিমাণ টাকা আয় করবে-",
+      "options": [
+        "৫ দিনে",
+        "৪ দিনে",
+        "৬ দিনে",
+        "৩ দিনে"
+      ],
+      "correctIndex": 1,
+      "explanation": "আয় অপরিবর্তিত থাকায় M₁ × D₁ = M₂ × D₂ ⇒ ১২ × ৩ = ৯ × D₂ ⇒ D₂ = ৩৬ ÷ ৯ = ৪ দিনে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • কাজ ও সময় (ঐকিক নিয়ম)"
+    },
+    {
+      "id": "math-bcs-exam-26-q6",
+      "question": "(√3 · √5)⁴ এর মান কত?",
+      "options": [
+        "30",
+        "60",
+        "225",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "(√3 · √5)⁴ = (√3)⁴ × (√5)⁴ = 3² × 5² = 9 × 25 = 225।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সূচক ও করণী"
+    },
+    {
+      "id": "math-bcs-exam-26-q7",
+      "question": "a + 1/a = √3 হলে, a² + 1/a² এর মান কত?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: a² + 1/a² = (a + 1/a)² − 2 = (√3)² − 2 = 3 − 2 = 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-26-q8",
+      "question": "লঞ্চ ও স্রোতের গতিবেগ যথাক্রমে ঘণ্টায় ১৮ কি.মি ও ৬ কি.মি। নদী পথে ৪৮ কি.মি অতিক্রম করে পুনরায় ফিরে আসতে সময় লাগবে-",
+      "options": [
+        "১০ ঘণ্টা",
+        "৫ ঘণ্টা",
+        "৬ ঘণ্টা",
+        "৮ ঘণ্টা"
+      ],
+      "correctIndex": 2,
+      "explanation": "অনুকূলে বেগ = ১৮ + ৬ = ২৪ কি.মি/ঘণ্টা এবং প্রতিকূলে বেগ = ১৮ − ৬ = ১২ কি.মি/ঘণ্টা। মোট সময় = ৪৮/২৪ + ৪৮/১২ = ২ + ৪ = ৬ ঘণ্টা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • নৌকা ও স্রোত"
+    },
+    {
+      "id": "math-bcs-exam-26-q9",
+      "question": "কোনো সংখ্যার ১/২ অংশের সাথে ৬ যোগ করলে সংখ্যাটির ২/৩ অংশ হবে। সংখ্যাটি কত?",
+      "options": [
+        "৫৩",
+        "৬৩",
+        "৩৫",
+        "৩৬"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি সংখ্যাটি x। প্রশ্নমতে, x/২ + ৬ = ২x/৩ ⇒ ২x/৩ − x/২ = ৬ ⇒ x/৬ = ৬ ⇒ x = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • সংখ্যার ধারণা ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-26-q10",
+      "question": "৪৩ থেকে ৬০ এর মধ্যে মৌলিক সংখ্যার সংখ্যা কয়টি?",
+      "options": [
+        "৫",
+        "৩",
+        "৭",
+        "৪"
+      ],
+      "correctIndex": 3,
+      "explanation": "৪৩ থেকে ৬০ পর্যন্ত মৌলিক সংখ্যাগুলো হলো: ৪৩, ৪৭, ৫৩, ৫৯ — মোট ৪টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-26-q11",
+      "question": "যদি P একটি মৌলিক সংখ্যা হয়, তবে √P কি?",
+      "options": [
+        "একটি স্বাভাবিক সংখ্যা",
+        "একটি পূর্ণ সংখ্যা",
+        "একটি মূলদ সংখ্যা",
+        "একটি অমূলদ সংখ্যা"
+      ],
+      "correctIndex": 3,
+      "explanation": "যেকোনো মৌলিক সংখ্যা পূর্ণবর্গ নয়। পূর্ণবর্গ নয় এমন স্বাভাবিক সংখ্যার বর্গমূল সর্বদা অমূলদ সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-26-q12",
+      "question": "ক এবং খ একত্রে মিলে একটি কাজ ১২ দিনে করতে পারে। ক একা কাজটি ২০ দিনে করতে পারে, খ একা কাজটি করতে পারবে-",
+      "options": [
+        "২৫ দিনে",
+        "৩০ দিনে",
+        "৩৫ দিনে",
+        "৪০ দিনে"
+      ],
+      "correctIndex": 1,
+      "explanation": "খ-এর ১ দিনের কাজ = ১/১২ − ১/২০ = (৫ − ৩)/৬০ = ২/৬০ = ১/৩০ অংশ। অতএব খ একা কাজটি ৩০ দিনে করতে পারবে। শর্টকাট: (১২ × ২০)/(২০ − ১২) = ২৪০/৮ = ৩০ দিন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • কাজ ও সময়"
+    },
+    {
+      "id": "math-bcs-exam-26-q13",
+      "question": "৭২ সংখ্যাটির মোট ভাজক আছে",
+      "options": [
+        "৯টি",
+        "১০টি",
+        "১১টি",
+        "১২টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "৭২ = ২³ × ৩²। মৌলিক উৎপাদকের ঘাতগুলোর সাথে ১ যোগ করে গুণ করলে মোট ভাজক সংখ্যা = (৩ + ১) × (২ + ১) = ৪ × ৩ = ১২টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • ভাজক ও গুণনীয়ক"
+    },
+    {
+      "id": "math-bcs-exam-26-q14",
+      "question": "দুইটি ক্রমিক পূর্ণ সংখ্যা নির্ণয় করুন, যাদের বর্গের অন্তর ৪৭-",
+      "options": [
+        "২১ ও ২২",
+        "২২ ও ২৩",
+        "২৩ ও ২৪",
+        "২৪ ও ২৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি সংখ্যা দুটি x ও x + ১। (x + ১)² − x² = ২x + ১ = ৪৭ ⇒ ২x = ৪৬ ⇒ x = ২৩। অতএব সংখ্যা দুটি ২৩ ও ২৪। শর্টকাট: (৪৭ − ১)/২ = ২৩ ও (৪৭ + ১)/২ = ২৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • ক্রমিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-26-q15",
+      "question": "x + y = 8, x − y = 6 হলে, x² + y² এর মান কত?",
+      "options": [
+        "40",
+        "60",
+        "50",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: x² + y² = ½[(x + y)² + (x − y)²] = ½(8² + 6²) = ½(64 + 36) = 50।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-26-q16",
+      "question": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য ৮ ফুট হলে, ঐ বর্গক্ষেত্রের কর্ণের উপর অংকিত বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+      "options": [
+        "১৫৬ ব.ফুট",
+        "১৬৪ ব.ফুট",
+        "১২৮ ব.ফুট",
+        "২১৮ ব.ফুট"
+      ],
+      "correctIndex": 2,
+      "explanation": "বর্গের কর্ণ = ৮√২ ফুট। কর্ণের উপর অঙ্কিত বর্গের ক্ষেত্রফল = (৮√২)² = ৬৪ × ২ = ১২৮ বর্গফুট। শর্টকাট: কর্ণের বর্গ = ২ × বাহু² = ২ × ৬৪ = ১২৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বর্গক্ষেত্র"
+    },
+    {
+      "id": "math-bcs-exam-26-q17",
+      "question": "x² − 8x − 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণবর্গ হবে-",
+      "options": [
+        "−2xy",
+        "8xy",
+        "6xy",
+        "2xy"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + y − 4)² = x² + y² + 16 + 2xy − 8x − 8y। প্রদত্ত রাশিতে কেবল 2xy অনুপস্থিত, তাই 2xy যোগ করলে রাশিটি (x + y − 4)² আকারে পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-exam-26-q18",
+      "question": "x² − y² + 2y − 1 এর একটি উৎপাদক",
+      "options": [
+        "x + y + 1",
+        "x − y",
+        "x + y − 1",
+        "x − y − 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² − (y² − 2y + 1) = x² − (y − 1)² = (x + y − 1)(x − y + 1)। অতএব একটি উৎপাদক (x + y − 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • উৎপাদকে বিশ্লেষণ"
+    },
+    {
+      "id": "math-bcs-exam-26-q19",
+      "question": "১৩ সে.মি ব্যাসার্ধের বৃত্তের কেন্দ্র হতে ৫ সে.মি দূরত্বে অবস্থিত জ্যা এর দৈর্ঘ্য- সে.মি",
+      "options": [
+        "২৪ সে.মি",
+        "১৮ সে.মি",
+        "১৬ সে.মি",
+        "১২ সে.মি"
+      ],
+      "correctIndex": 0,
+      "explanation": "জ্যা-এর অর্ধেক = √(ব্যাসার্ধ² − দূরত্ব²) = √(১৩² − ৫²) = √(১৬৯ − ২৫) = √১৪৪ = ১২ সে.মি। অতএব পূর্ণ জ্যা-এর দৈর্ঘ্য = ২ × ১২ = ২৪ সে.মি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বৃত্ত ও জ্যা"
+    },
+    {
+      "id": "math-bcs-exam-26-q20",
+      "question": "বৃত্তের পরিধি ও ব্যাসের অনুপাত-",
+      "options": [
+        "৩",
+        "২২/৭",
+        "২৫/৯",
+        "৫ (প্রায়)"
+      ],
+      "correctIndex": 1,
+      "explanation": "বৃত্তের পরিধি = 2πr এবং ব্যাস = 2r। অনুপাত = 2πr ÷ 2r = π ≈ ২২/৭।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বৃত্ত"
+    }
+  ],
+  "written": []
+}

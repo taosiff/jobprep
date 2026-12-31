@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-22",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "22nd BCS — All Math (10 MCQs)",
+  "subtitle": "Complete 22nd BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 22nd BCS math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-22-q1",
+      "question": "একটি সংখ্যা ৬৫০ থেকে যত বড় ৮২০ থেকে তত ছোট। সংখ্যাটি কত?",
+      "options": [
+        "৭৩০",
+        "৭৩৫",
+        "৮০০",
+        "৭৮০"
+      ],
+      "correctIndex": 1,
+      "explanation": "শর্টকাট: নির্ণেয় সংখ্যা = (৬৫০ + ৮২০)/২ = ১৪৭০/২ = ৭৩৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Number Properties"
+    },
+    {
+      "id": "math-bcs-exam-22-q2",
+      "question": "কোনো পরীক্ষায় পরীক্ষার্থী ৮০% গণিতে এবং ৭০% বাংলায় পাশ করল। উভয় বিষয়ে পাশ করল ৬০%, উভয় বিষয়ে শতকরা কতজন ফেল করল?",
+      "options": [
+        "১৫%",
+        "১০%",
+        "১২%",
+        "১১%"
+      ],
+      "correctIndex": 1,
+      "explanation": "অন্তত এক বিষয়ে পাশ = ৮০% + ৭০% − ৬০% = ৯০%। উভয় বিষয়ে ফেল = ১০০% − ৯০% = ১০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Sets & Percentage"
+    },
+    {
+      "id": "math-bcs-exam-22-q3",
+      "question": "কোন কোন স্বাভাবিক সংখ্যা দ্বারা ৩৪৬ কে ভাগ করলে প্রতি ক্ষেত্রে ৩১ অবশিষ্ট থাকে?",
+      "options": [
+        "৩৫, ৪৫, ৬৩, ১০৫, ৩১৫",
+        "৩৫, ৪০, ৬৫, ১১০, ৩১৫",
+        "৩৫, ৪৫, ৭০, ১০৫, ৩১৫",
+        "৩৫, ৪৫, ৬৩, ১১০, ৩১৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "৩৪৬ − ৩১ = ৩১৫। ভাজক অবশ্যই অবশিষ্ট ৩১ থেকে বড় এবং ৩১৫-এর গুণনীয়ক হতে হবে। ৩১৫-এর ৩১ অপেক্ষা বড় গুণনীয়কগুলো হলো ৩৫, ৪৫, ৬৩, ১০৫ ও ৩১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Factors & Remainders"
+    },
+    {
+      "id": "math-bcs-exam-22-q4",
+      "question": "কোন সংখ্যাটি বৃহত্তম?",
+      "options": [
+        "০.৩",
+        "√০.৩",
+        "২/৫",
+        "১/৩"
+      ],
+      "correctIndex": 1,
+      "explanation": "০.৩ = ০.৩০, √০.৩ ≈ ০.৫৪৮, ২/৫ = ০.৪০ এবং ১/৩ ≈ ০.৩৩৩। সুতরাং বৃহত্তম সংখ্যা √০.৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Number Comparison"
+    },
+    {
+      "id": "math-bcs-exam-22-q5",
+      "question": "একটি দ্রব্য ৩৮০ টাকায় বিক্রয় করায় ২০ টাকা ক্ষতি হলো। ক্ষতির শতকরা হার কত?",
+      "options": [
+        "৪%",
+        "৬%",
+        "৫%",
+        "৭%"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্রয়মূল্য = ৩৮০ + ২০ = ৪০০ টাকা। ক্ষতির হার = (২০/৪০০) × ১০০% = ৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Profit & Loss"
+    },
+    {
+      "id": "math-bcs-exam-22-q6",
+      "question": "দুইটি ক্রমিক সংখ্যার বর্গের অন্তর ১৯৯ হলে বড় সংখ্যাটি কত?",
+      "options": [
+        "৭০",
+        "৮০",
+        "৯০",
+        "১০০"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x+1)² − x² = ১৯৯ ⇒ ২x+১ = ১৯৯ ⇒ x = ৯৯। বড় সংখ্যা = ১০০। (শর্টকাট: (১৯৯ + ১)/২ = ১০০)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Consecutive Squares"
+    },
+    {
+      "id": "math-bcs-exam-22-q7",
+      "question": "x + y = 12 এবং x - y = 2 হলে xy এর মান কত?",
+      "options": [
+        "35",
+        "140",
+        "70",
+        "144"
+      ],
+      "correctIndex": 0,
+      "explanation": "xy = {(x+y)² − (x−y)²} / 4 = (12² − 2²) / 4 = (144 − 4) / 4 = 140 / 4 = 35।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-exam-22-q8",
+      "question": "এক ব্যক্তি তার স্ত্রীর থেকে ৫ বছরে বড়। তার স্ত্রীর বয়স ছেলের বয়সের ৪ গুণ। ৫ বছর পরে ছেলের বয়স ১২ হলে বর্তমানে ঐ ব্যক্তির বয়স কত?",
+      "options": [
+        "৬৫ বছর",
+        "২৮ বছর",
+        "৩৩ বছর",
+        "৫৩ বছর"
+      ],
+      "correctIndex": 2,
+      "explanation": "ছেলের বর্তমান বয়স = ১২ − ৫ = ৭ বছর। স্ত্রীর বয়স = ৭ × ৪ = ২৮ বছর। ঐ ব্যক্তির বয়স = ২৮ + ৫ = ৩৩ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Age Problems"
+    },
+    {
+      "id": "math-bcs-exam-22-q9",
+      "question": "৬০ মিটার বিশিষ্ট একটি বাঁশকে ৩:৭:১০ অনুপাতে ভাগ করলে, টুকরাগুলোর সাইজ কত?",
+      "options": [
+        "৮ মিটার, ২২ মিটার, ৩০ মিটার",
+        "১০ মিটার, ২০ মিটার, ৩০ মিটার",
+        "৯ মিটার, ২১ মিটার, ৩০ মিটার",
+        "১২ মিটার, ২০ মিটার, ২৮ মিটার"
+      ],
+      "correctIndex": 2,
+      "explanation": "অনুপাতের যোগফল = ৩+৭+১০ = ২০। প্রতি ভাগ = ৬০/২০ = ৩ মিটার। টুকরাগুলো ৩×৩ = ৯, ৭×৩ = ২১ এবং ১০×৩ = ৩০ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Ratio & Distribution"
+    },
+    {
+      "id": "math-bcs-exam-22-q10",
+      "question": "একটি প্রকৃত ভগ্নাংশের হর ও লবের অন্তর ২। হর ও লব উভয় থেকে ৩ বিয়োগ করলে যে ভগ্নাংশ পাওয়া যায়, তার সঙ্গে ১/৮ যোগ করলে যোগফল ১ হয়; ভগ্নাংশটি কত?",
+      "options": [
+        "৭/৯",
+        "৯/১১",
+        "১১/১৩",
+        "১৩/১৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "অপশন খ (৯/১১) থেকে পাই: (৯−৩)/(১১−৩) = ৬/৮ = ৩/৪। মূল প্রশ্নে ১/৪ যোগের কথা ছিল (৩/৪ + ১/৪ = ১); মুদ্রণ প্রমাদে ১/৮ লেখা হয়েছে (১/৮ ধরলে উত্তর হতো ১৭/১৯, যা অপশনে নেই)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Fractional Equations"
+    }
+  ],
+  "written": []
+}

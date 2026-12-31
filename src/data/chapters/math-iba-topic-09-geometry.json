@@ -1,0 +1,229 @@
+{
+  "id": "math-iba-topic-09-geometry",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 09: Geometry, Mensuration & Solid Geometry (10 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • জ্যামিতি, পরিমিতি ও ঘনজ্যামিতি",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 10 (6.5% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-09-geometry-fc-01",
+      "front": "একটি আয়তাকার বাক্সের ধারণক্ষমতা ১২ ঘনফুট। দৈর্ঘ্য, প্রস্থ ও উচ্চতা দ্বিগুণ করলে নতুন ধারণক্ষমতা কত ঘনফুট হবে?",
+      "back": "কোনটিই নয়",
+      "mnemonic": "নতুন আয়তন = 2×2×2×12 = ৯৬ ঘনফুট, যা অপশনে নেই ⇒ সঠিক উত্তর কোনটিই নয়।",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-02",
+      "front": "A 9 cm × 8 cm × 15 cm ice block is melted to make identical cubes. If the total area of any 2 faces of each cube is 72 cm², how many cubes can be made?",
+      "back": "5",
+      "mnemonic": "1 face = 72/2 = 36 cm² ⇒ side a = 6 cm, cube vol = 216 cm³. Count = (9×8×15)/216 = 1080/216 = 5 cubes.",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-03",
+      "front": "An 8 cm × 12 cm × 16 cm rectangular block is cut into an exact number of equal cubes using the entire block. What is the least possible number of cubes?",
+      "back": "24",
+      "mnemonic": "Largest cube edge = HCF(8, 12, 16) = 4 cm. Least number of cubes = (8/4)×(12/4)×(16/4) = 2×3×4 = 24.",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-04",
+      "front": "আমিনুল বাসা থেকে বের হয়ে ২৪ কি.মি. উত্তরে যায় এবং পরবর্তীতে ৭ কি.মি. পূর্বে যায়। সর্বশেষ অবস্থান থেকে তার বাসার সর্বনিম্ন দূরত্ব কত?",
+      "back": "২৫",
+      "mnemonic": "উত্তর ও পূর্ব দিক পরস্পর লম্ব হওয়ায় পিথাগোরাসের উপপাদ্য অনুযায়ী সর্বনিম্ন দূরত্ব = √(২৪² + ৭²) = √(৫৭৬ + ৪৯) = √৬২৫ = ২৫ কি.মি.।",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-05",
+      "front": "সমকোণী ত্রিভুজাকৃতির একটি মাঠের অতিভুজ ও ভূমির দৈর্ঘ্য যথাক্রমে ১৩ মিটার ও ৫ মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
+      "back": "৩০",
+      "mnemonic": "সমকোণী ত্রিভুজের উচ্চতা = √(১৩² − ৫²) = √(১৬৯ − ২৫) = √১৪৪ = ১২ মিটার। অতএব মাঠটির ক্ষেত্রফল = (১/২) × ৫ × ১২ = ৩০ বর্গমিটার।",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-06",
+      "front": "একটি পুকুরের দৈর্ঘ্য ও প্রস্থ যথাক্রমে ১৫ মিটার ও ১০ মিটার। পুকুরের চারপাশে ৫ মিটার প্রশস্ত একটি রাস্তা প্রস্তুত করতে কত টাকা খরচ হবে, যদি প্রতি বর্গমিটার রাস্তার ব্যয় ১২০ টাকা হয়?",
+      "back": "৪২০০০",
+      "mnemonic": "রাস্তাসহ পুকুরের দৈর্ঘ্য = ১৫ + ২ × ৫ = ২৫ মিটার এবং প্রস্থ = ১০ + ২ × ৫ = ২০ মিটার। রাস্তার ক্ষেত্রফল = (২৫ × ২০) − (১৫ × ১০) = ৫০০ − ১৫০ = ৩৫০ বর্গম",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-07",
+      "front": "A rectangular parking area with sides 40 m and 25 m is surrounded by a walkway of uniform width. The walkway is paved except for a square flowerbed with sides 4 m placed at one corner of the walkway. The area of the paved pathway is 568 m². What is the width of the walkway in meters?",
+      "back": "4",
+      "mnemonic": "Let the uniform width be w meters. The outer rectangle measures (40 + 2w) by (25 + 2w). Subtracting the parking area (40 × 25 = 1000 m²) and the 4 m ×",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-fc-08",
+      "front": "Wall-to-Wall carpeting is installed in a hallway at a cost of Tk 425 per square feet. If the hallway's perimeter is 44% of its area and its length is 50 feet, determine total carpeting costs in Taka.",
+      "back": "106,250",
+      "mnemonic": "Let the width be w feet. With length = 50 ft, perimeter = 2(50 + w) and area = 50w. Since perimeter is 44% of area, 2(50 + w) = 0.44 × 50w ⇒ 100 + 2w ",
+      "tag": "Geometry, Mensuration & Solid Geometry"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-09-geometry-q1",
+      "question": "একটি আয়তাকার বাক্সের ধারণক্ষমতা ১২ ঘনফুট। দৈর্ঘ্য, প্রস্থ ও উচ্চতা দ্বিগুণ করলে নতুন ধারণক্ষমতা কত ঘনফুট হবে?",
+      "options": [
+        "২৫",
+        "৫৪",
+        "৭২",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "নতুন আয়তন = 2×2×2×12 = ৯৬ ঘনফুট, যা অপশনে নেই ⇒ সঠিক উত্তর কোনটিই নয়।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q2",
+      "question": "A 9 cm × 8 cm × 15 cm ice block is melted to make identical cubes. If the total area of any 2 faces of each cube is 72 cm², how many cubes can be made?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 face = 72/2 = 36 cm² ⇒ side a = 6 cm, cube vol = 216 cm³. Count = (9×8×15)/216 = 1080/216 = 5 cubes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q3",
+      "question": "An 8 cm × 12 cm × 16 cm rectangular block is cut into an exact number of equal cubes using the entire block. What is the least possible number of cubes?",
+      "options": [
+        "6",
+        "11",
+        "15",
+        "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Largest cube edge = HCF(8, 12, 16) = 4 cm. Least number of cubes = (8/4)×(12/4)×(16/4) = 2×3×4 = 24.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Solid Geometry"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q4",
+      "question": "আমিনুল বাসা থেকে বের হয়ে ২৪ কি.মি. উত্তরে যায় এবং পরবর্তীতে ৭ কি.মি. পূর্বে যায়। সর্বশেষ অবস্থান থেকে তার বাসার সর্বনিম্ন দূরত্ব কত?",
+      "options": [
+        "২৫",
+        "২৯",
+        "৩০",
+        "৪২"
+      ],
+      "correctIndex": 0,
+      "explanation": "উত্তর ও পূর্ব দিক পরস্পর লম্ব হওয়ায় পিথাগোরাসের উপপাদ্য অনুযায়ী সর্বনিম্ন দূরত্ব = √(২৪² + ৭²) = √(৫৭৬ + ৪৯) = √৬২৫ = ২৫ কি.মি.।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Pythagorean Theorem & Triangles"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q5",
+      "question": "সমকোণী ত্রিভুজাকৃতির একটি মাঠের অতিভুজ ও ভূমির দৈর্ঘ্য যথাক্রমে ১৩ মিটার ও ৫ মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
+      "options": [
+        "৬০",
+        "৬৫",
+        "৩০",
+        "৪৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমকোণী ত্রিভুজের উচ্চতা = √(১৩² − ৫²) = √(১৬৯ − ২৫) = √১৪৪ = ১২ মিটার। অতএব মাঠটির ক্ষেত্রফল = (১/২) × ৫ × ১২ = ৩০ বর্গমিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Pythagorean Theorem & Triangles"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q6",
+      "question": "একটি পুকুরের দৈর্ঘ্য ও প্রস্থ যথাক্রমে ১৫ মিটার ও ১০ মিটার। পুকুরের চারপাশে ৫ মিটার প্রশস্ত একটি রাস্তা প্রস্তুত করতে কত টাকা খরচ হবে, যদি প্রতি বর্গমিটার রাস্তার ব্যয় ১২০ টাকা হয়?",
+      "options": [
+        "১৬০০০",
+        "১৮০০০",
+        "২২৫০০",
+        "৪২০০০"
+      ],
+      "correctIndex": 3,
+      "explanation": "রাস্তাসহ পুকুরের দৈর্ঘ্য = ১৫ + ২ × ৫ = ২৫ মিটার এবং প্রস্থ = ১০ + ২ × ৫ = ২০ মিটার। রাস্তার ক্ষেত্রফল = (২৫ × ২০) − (১৫ × ১০) = ৫০০ − ১৫০ = ৩৫০ বর্গমিটার। সুতরাং মোট খরচ = ৩৫০ × ১২০ = ৪২,০০০ টাকা।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q7",
+      "question": "A rectangular parking area with sides 40 m and 25 m is surrounded by a walkway of uniform width. The walkway is paved except for a square flowerbed with sides 4 m placed at one corner of the walkway. The area of the paved pathway is 568 m². What is the width of the walkway in meters?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the uniform width be w meters. The outer rectangle measures (40 + 2w) by (25 + 2w). Subtracting the parking area (40 × 25 = 1000 m²) and the 4 m × 4 m flowerbed (16 m²) gives (40 + 2w)(25 + 2w) − 1016 = 568 ⇒ (40 + 2w)(25 + 2w) = 1584. Checking w = 4 yields 48 × 33 = 1584, so w = 4 meters.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q8",
+      "question": "Wall-to-Wall carpeting is installed in a hallway at a cost of Tk 425 per square feet. If the hallway's perimeter is 44% of its area and its length is 50 feet, determine total carpeting costs in Taka.",
+      "options": [
+        "182,950",
+        "125,500",
+        "106,250",
+        "72,165"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the width be w feet. With length = 50 ft, perimeter = 2(50 + w) and area = 50w. Since perimeter is 44% of area, 2(50 + w) = 0.44 × 50w ⇒ 100 + 2w = 22w ⇒ 20w = 100 ⇒ w = 5 ft. Thus area = 50 × 5 = 250 sq ft, and total cost = 250 × 425 = Tk 106,250.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q9",
+      "question": "In rectangle ABDC (with top side AB, bottom side CD, left side AC, and right side BD), points E and F lie on CD in the order C, E, F, D, and segment XY is parallel to AB with X on AC and Y on BD (intersecting BE at P and BF at Q). X is the middle point of AC. The areas of triangle EBF and triangle FDB are equal. If CE = EF and QY is 2 cm, what is the ratio of the area of quadrilateral ABEC to triangle BEF?",
+      "options": [
+        "4:1",
+        "5:1",
+        "6:1",
+        "5:2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Triangles EBF and FDB share the same height BD and have equal areas, so their bases are equal: EF = FD. Since CE = EF, we have CE = EF = FD = CD/3. Drawing diagonal CB, triangles CBE, EBF, and FDB have equal bases and the same height BD, so each has equal area (say, 1 unit). Because diagonal CB halves the rectangle, Area(△ABC) = Area(△CBD) = 3 units. Hence Area(quadrilateral ABEC) = Area(△ABC) + Area(△CBE) = 3 + 1 = 4 units, giving the ratio 4:1.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-topic-09-geometry-q10",
+      "question": "রাজশাহী বিমানবন্দরের রানওয়ের দৈর্ঘ্য ১.৫ কিলোমিটার ও প্রস্থ ৩০ মিটার। রানওয়ের চতুর্পাশে প্রতি ৩ মিটার অন্তর একটি লাইট প্রতিস্থাপন করা হলে মোট কতগুলো লাইট লাগবে?",
+      "options": [
+        "৫০০",
+        "৫১০",
+        "১০২০",
+        "১০২১"
+      ],
+      "correctIndex": 2,
+      "explanation": "রানওয়ের দৈর্ঘ্য = ১.৫ কি.মি. = ১৫০০ মিটার এবং প্রস্থ = ৩০ মিটার। অতএব পরিসীমা = ২ × (১৫০০ + ৩০) = ৩০৬০ মিটার। যেহেতু এটি একটি বদ্ধ আয়তাকার ক্ষেত্র, প্রতি ৩ মিটার অন্তর লাইট বসাতে মোট লাইট লাগবে = ৩০৬০ / ৩ = ১০২০টি।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Perimeter & Fencing"
+    }
+  ],
+  "written": []
+}

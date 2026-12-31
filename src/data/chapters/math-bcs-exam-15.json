@@ -1,0 +1,126 @@
+{
+  "id": "math-bcs-exam-15",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "15th BCS — All Math (7 MCQs)",
+  "subtitle": "Complete 15th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 15th BCS math paper: 7 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-15-q1",
+      "question": "একটি ৫০ মিটার লম্বা মই একটি খাড়া দেয়ালের সাথে হেলান দিয়ে রাখা হয়েছে। মইয়ের এক প্রান্ত মাটি হতে ৪০ মিটার উচ্চ দেয়ালকে স্পর্শ করে। মই-এর অপর প্রান্ত হতে দেয়ালের দূরত্ব (মিটারে)—",
+      "options": [
+        "১০",
+        "৩০",
+        "২০",
+        "২৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "পিথাগোরাসের সূত্র: ভূমি = √(অতিভুজ² - লম্ব²) = √(৫০² - ৪০²) = √(২৫০০ - ১৬০০) = √৯০০ = ৩০ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • পিথাগোরাসের উপপাদ্য"
+    },
+    {
+      "id": "math-bcs-exam-15-q2",
+      "question": "(2 + x) + 3 = 3(x + 2) হলে, x এর মান কত?",
+      "options": [
+        "-1/2",
+        "1/2",
+        "1/3",
+        "2/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "x + 5 = 3x + 6 ⇒ 3x - x = 5 - 6 ⇒ 2x = -1 ⇒ x = -1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সরল সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-15-q3",
+      "question": "কোন সংখ্যাটি বৃহত্তম?",
+      "options": [
+        "0.3",
+        "√0.3",
+        "2/5",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "এখানে 0.3 = 0.30, 2/5 = 0.40, 1/3 ≈ 0.33 এবং √0.3 = √0.30 ≈ 0.548। সুতরাং √0.3 বৃহত্তম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সংখ্যার তুলনা"
+    },
+    {
+      "id": "math-bcs-exam-15-q4",
+      "question": "a = 1, b = -1, c = 2, d = -2 হলে, a - (-b) - (-c) - (-d) এর মান কত?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "a - (-b) - (-c) - (-d) = a + b + c + d = 1 + (-1) + 2 + (-2) = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-15-q5",
+      "question": "১ থেকে ৯৯ পর্যন্ত সংখ্যার যোগফল কত?",
+      "options": [
+        "৪৮৫০",
+        "৪৯৫০",
+        "৫৭৫০",
+        "৫৯৫০"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমান্তর ধারার সমষ্টি = n(n + 1)/2 = (৯৯ × ১০০)/২ = ৯৯ × ৫০ = ৪৯৫০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-15-q6",
+      "question": "পরস্পর স্পর্শ করে আছে এমন তিনটি বৃত্তের কেন্দ্র P, Q, R এবং PQ = a, QR = b, RP = c হলে P কেন্দ্রিক বৃত্তের ব্যাস হবে—",
+      "options": [
+        "a + b + c",
+        "b + c - a",
+        "c + a - b",
+        "-a - b + c"
+      ],
+      "correctIndex": 2,
+      "explanation": "তিনটি বৃত্তের ব্যাসার্ধ যথাক্রমে r₁, r₂, r₃ হলে r₁ + r₂ = a, r₂ + r₃ = b, r₃ + r₁ = c। অতএব P কেন্দ্রিক বৃত্তের ব্যাস = 2r₁ = (r₁ + r₂) + (r₃ + r₁) - (r₂ + r₃) = a + c - b = c + a - b।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • বৃত্ত"
+    },
+    {
+      "id": "math-bcs-exam-15-q7",
+      "question": "x + y - 1 = 0, x - y + 1 = 0 এবং y + 3 = 0 সরল রেখা তিনটি দ্বারা গঠিত ত্রিভুজটি—",
+      "options": [
+        "সমবাহু",
+        "বিষমবাহু",
+        "সমকোণী",
+        "সমদ্বিবাহু"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম রেখা y = -x + 1 (ঢাল m₁ = -1) এবং দ্বিতীয় রেখা y = x + 1 (ঢাল m₂ = 1)। যেহেতু m₁·m₂ = -1, রেখা দুটি পরস্পর লম্ব (৯০°)। সুতরাং ত্রিভুজটি সমকোণী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সরলরেখা ও স্থানাঙ্ক জ্যামিতি"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-44",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "44th BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 44th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 44th BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-44-q1",
+      "question": "বাস্তব সংখ্যায় |3x + 2| < 7 অসমতাটির সমাধান:",
+      "options": [
+        "−3 < x < 3",
+        "−5/3 < x < 5/3",
+        "−3 < x < 5/3",
+        "5/3 < x < −5/3"
+      ],
+      "correctIndex": 2,
+      "explanation": "|3x + 2| < 7 ⇒ −7 < 3x + 2 < 7\n⇒ −9 < 3x < 5 ⇒ −3 < x < 5/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-44-q2",
+      "question": "6a²bc এবং 4a³b²c² এর সংখ্যা সহগের গ.সা.গু নিচের কোনটি?",
+      "options": [
+        "a²bc",
+        "2a²bc",
+        "2a²b²c²",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রশ্নটি শুধু সংখ্যা সহগের গ.সা.গু চেয়েছে (বীজগাণিতিক রাশির নয়)।\n6 ও 4-এর গ.সা.গু = 2, যা প্রথম তিনটি অপশনে নেই। তাই সঠিক উত্তর: কোনোটিই নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গ.সা.গু (সংখ্যা সহগ)"
+    },
+    {
+      "id": "math-bcs-exam-44-q3",
+      "question": "2 log₁₀ 5 + log₁₀ 36 − log₁₀ 9 = ?",
+      "options": [
+        "2",
+        "100",
+        "37",
+        "4.6"
+      ],
+      "correctIndex": 0,
+      "explanation": "log₁₀(5²) + log₁₀ 36 − log₁₀ 9 = log₁₀((25 × 36)/9) = log₁₀(100) = log₁₀(10²) = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-44-q4",
+      "question": "ক্রয়মূল্য বিক্রয়মূল্যের দ্বিগুণ হলে শতকরা লাভ বা ক্ষতির পরিমাণ কত?",
+      "options": [
+        "লাভ ২৫%",
+        "ক্ষতি ২৫%",
+        "লাভ ১০%",
+        "ক্ষতি ৫০%"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, বিক্রয়মূল্য = ১০০ টাকা ⇒ ক্রয়মূল্য = ২০০ টাকা।\nক্ষতি = ২০০ − ১০০ = ১০০ টাকা।\n∴ ক্ষতির হার = (১০০/২০০) × ১০০% = ৫০% (ক্ষতি ৫০%)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • লাভ-ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-44-q5",
+      "question": "i⁻⁴⁹ এর মান কত?",
+      "options": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "correctIndex": 3,
+      "explanation": "i⁴ = 1 হওয়ায় i⁴⁹ = (i⁴)¹² × i = i।\n∴ i⁻⁴⁹ = 1/i = i/i² = i/(−1) = −i।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • জটিল সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-44-q6",
+      "question": "১৮ এবং ৭২ এর গুণোত্তর গড় কোনটি?",
+      "options": [
+        "৪৫",
+        "১২৯৬",
+        "৩৬",
+        "৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুটি সংখ্যা a ও b-এর গুণোত্তর গড় = √(ab) = √(১৮ × ৭২) = √(৯ × ২ × ২ × ৩৬) = ৩ × ২ × ৬ = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গুণোত্তর গড়"
+    },
+    {
+      "id": "math-bcs-exam-44-q7",
+      "question": "1 − 1 + 1 − 1 + ..... + n সংখ্যক পদের যোগফল হবে—",
+      "options": [
+        "0",
+        "1",
+        "[1 + (−1)ⁿ]",
+        "(1/2)[1 − (−1)ⁿ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "এটি গুণোত্তর ধারা যেখানে ১ম পদ a = 1 এবং সাধারণ অনুপাত r = −1।\n∴ Sₙ = a(1 − rⁿ)/(1 − r) = 1·[1 − (−1)ⁿ]/(1 − (−1)) = (1/2)[1 − (−1)ⁿ]।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-44-q8",
+      "question": "একটি সুষম বহুভুজের প্রত্যেকটি কোণ ১৬৮°। এর বাহুসংখ্যা কতগুলো হবে?",
+      "options": [
+        "৩০",
+        "২০",
+        "১৮",
+        "১০"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রতিটি বহিঃস্থ কোণ = ১৮০° − ১৬৮° = ১২°।\n∴ বাহুসংখ্যা = ৩৬০° ÷ ১২° = ৩০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সুষম বহুভুজ"
+    },
+    {
+      "id": "math-bcs-exam-44-q9",
+      "question": "যদি −5, p, q, 16 সমান্তর অনুক্রমে থাকে, তাহলে p ও q এর মান হবে যথাক্রমে—",
+      "options": [
+        "−1, 9",
+        "2, 9",
+        "−2, −9",
+        "2, −9"
+      ],
+      "correctIndex": 1,
+      "explanation": "১ম পদ a = −5 এবং ৪র্থ পদ a + 3d = 16 ⇒ −5 + 3d = 16 ⇒ 3d = 21 ⇒ d = 7।\n∴ p = −5 + 7 = 2 এবং q = 2 + 7 = 9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সমান্তর অনুক্রম"
+    },
+    {
+      "id": "math-bcs-exam-44-q10",
+      "question": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ২ সে.মি এবং উচ্চতা x সে.মি হলে x এর মান কোনটি?",
+      "options": [
+        "√2",
+        "√3",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "সমবাহু ত্রিভুজের উচ্চতা x = (√3/2) × বাহু = (√3/2) × 2 = √3 সে.মি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সমবাহু ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-44-q11",
+      "question": "যদি ⁴√(x³) = 2 হয়, তাহলে x^(3/2) = ?",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "64"
+      ],
+      "correctIndex": 2,
+      "explanation": "⁴√(x³) = x^(3/4) = 2।\nউভয় পক্ষে বর্গ করে: (x^(3/4))² = 2² ⇒ x^(3/2) = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সূচক"
+    },
+    {
+      "id": "math-bcs-exam-44-q12",
+      "question": "একটি ফাংশন f : ℝ → ℝ, f(x) = 2x + 1 দ্বারা সংজ্ঞায়িত হলে f⁻¹(2) এর মান কত?",
+      "options": [
+        "0",
+        "1/2",
+        "5",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি f⁻¹(2) = x ⇒ f(x) = 2 ⇒ 2x + 1 = 2 ⇒ 2x = 1 ⇒ x = 1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • বিপরীত ফাংশন"
+    },
+    {
+      "id": "math-bcs-exam-44-q13",
+      "question": "যদি log₁₀ x = −1 হয়, তাহলে কোনটি x এর মান?",
+      "options": [
+        "0.1",
+        "0.01",
+        "1/1000",
+        "0.001"
+      ],
+      "correctIndex": 0,
+      "explanation": "log₁₀ x = −1 ⇒ x = 10⁻¹ = 1/10 = 0.1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-44-q14",
+      "question": "P(A) = 1/3, P(B) = 3/4, A ও B স্বাধীন হলে, P(A ∪ B) এর মান কত?",
+      "options": [
+        "3/4",
+        "1/3",
+        "5/6",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "স্বাধীন হওয়ায় P(A ∩ B) = (1/3)×(3/4) = 1/4।\n∴ P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 1/3 + 3/4 − 1/4 = 1/3 + 1/2 = 5/6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • সম্ভাব্যতা (স্বাধীন ঘটনা)"
+    },
+    {
+      "id": "math-bcs-exam-44-q15",
+      "question": "ABC ত্রিভুজে B কোণের পরিমাণ ৪৮° এবং AB = AC। যদি E এবং F, AB এবং AC-কে এমনভাবে ছেদ করে যেন EF || BC হয়, তাহলে ∠A + ∠AFE = ?",
+      "options": [
+        "132°",
+        "180°",
+        "108°",
+        "160°"
+      ],
+      "correctIndex": 0,
+      "explanation": "EF || BC হওয়ায় অনুরূপ কোণ ∠AEF = ∠B = 48°।\n△AEF-এ ∠A + ∠AFE = 180° − ∠AEF = 180° − 48° = 132°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • ত্রিভুজ ও সমান্তরাল রেখা"
+    }
+  ],
+  "written": []
+}

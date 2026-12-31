@@ -1,0 +1,351 @@
+{
+  "id": "math-bcs-exam-50",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "50th BCS — All Math (22 MCQs)",
+  "subtitle": "Complete 50th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 50th BCS math paper: 22 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-50-q1",
+      "question": "৪০ থেকে ৫০ এর মধ্যে একটি সংখ্যা দৈবভাবে নেয়া হলে এটি একটি মৌলিক সংখ্যা হওয়ার সম্ভাবনা কত?",
+      "options": [
+        "৩/১১",
+        "১/২",
+        "৫/১১",
+        "৮/১১"
+      ],
+      "correctIndex": 0,
+      "explanation": "৪০ থেকে ৫০ পর্যন্ত মোট সংখ্যা ১১টি। এর মধ্যে মৌলিক সংখ্যা ৩টি (৪১, ৪৩, ৪৭)। অতএব সংখ্যাটি মৌলিক হওয়ার সম্ভাবনা = ৩/১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Probability & Primes"
+    },
+    {
+      "id": "math-bcs-exam-50-q2",
+      "question": "২, ৩, ৪ এবং ৭ সংখ্যাগুলির গড় বিচ্যুতি কত?",
+      "options": [
+        "০",
+        "২/৩",
+        "৩/২",
+        "৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "গড় = (২ + ৩ + ৪ + ৭)/৪ = ১৬/৪ = ৪। গড় বিচ্যুতি = (|২ − ৪| + |৩ − ৪| + |৪ − ৪| + |৭ − ৪|)/৪ = (২ + ১ + ০ + ৩)/৪ = ৬/৪ = ৩/২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Mean Deviation"
+    },
+    {
+      "id": "math-bcs-exam-50-q3",
+      "question": "−1 + 1/2 − 1/4 + 1/8 − 1/16 + ... অসীম ধারাটির যোগফল হবে?",
+      "options": [
+        "−2/3",
+        "−3/2",
+        "2/3",
+        "3/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রথম পদ a = −1 এবং সাধারণ অনুপাত r = (1/2) ÷ (−1) = −1/2। যেহেতু |r| < 1, অসীম সমষ্টি S = a/(1 − r) = −1/(1 + 1/2) = −1/(3/2) = −2/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Infinite Geometric Series"
+    },
+    {
+      "id": "math-bcs-exam-50-q4",
+      "question": "সেট {2, 3, 4} এর প্রকৃত উপসেট কয়টি?",
+      "options": [
+        "3",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "উপাদান সংখ্যা n = 3। প্রকৃত উপসেটের সংখ্যা = 2ⁿ − 1 = 2³ − 1 = 8 − 1 = 7।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Proper Subsets"
+    },
+    {
+      "id": "math-bcs-exam-50-q5",
+      "question": "(x² − 2 + 1/x²)⁷ এর বিস্তৃতিতে মধ্যপদ কততম পদটি?",
+      "options": [
+        "পঞ্চম",
+        "সপ্তম",
+        "অষ্টম",
+        "নবম"
+      ],
+      "correctIndex": 2,
+      "explanation": "(x² − 2 + 1/x²)⁷ = {(x − 1/x)²}⁷ = (x − 1/x)¹⁴। এখানে ঘাত n = 14 (জোড়), তাই মধ্যপদ = (14/2 + 1) = অষ্টম পদ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Binomial Expansion"
+    },
+    {
+      "id": "math-bcs-exam-50-q6",
+      "question": "k এর কোন মানের জন্য 5x + 4y − 1 = 0 এবং 2x − ky − 7 = 0 সরলরেখা দুটি সমান্তরাল হবে?",
+      "options": [
+        "5/8",
+        "8/5",
+        "5/2",
+        "−8/5"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রেখার ঢাল m₁ = −5/4। ২য় রেখা 2x − ky − 7 = 0 ⇒ y = (2/k)x − 7/k এর ঢাল m₂ = 2/k। সমান্তরাল হওয়ার শর্ত m₁ = m₂ ⇒ −5/4 = 2/k ⇒ k = −8/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Parallel Lines"
+    },
+    {
+      "id": "math-bcs-exam-50-q7",
+      "question": "2x² + 3x + 1 এর ক্ষুদ্রতম মান হবে?",
+      "options": [
+        "−3/4",
+        "−1/8",
+        "1/8",
+        "3/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "ax² + bx + c (a > 0) এর ক্ষুদ্রতম মান = (4ac − b²)/(4a) = (4×2×1 − 3²)/(4×2) = (8 − 9)/8 = −1/8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Minimum of Quadratic"
+    },
+    {
+      "id": "math-bcs-exam-50-q8",
+      "question": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ৮ মিটার হলে এর ক্ষেত্রফল হবে?",
+      "options": [
+        "8√3",
+        "8√5",
+        "16√3",
+        "16√5"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3/4) × a² = (√3/4) × 8² = (√3/4) × 64 = 16√3 বর্গমিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Equilateral Triangle Area"
+    },
+    {
+      "id": "math-bcs-exam-50-q9",
+      "question": "x² − (p + q)x + pq = 0 এর সমাধান সেট হবে?",
+      "options": [
+        "{p, q}",
+        "{p, −q}",
+        "{−p, q}",
+        "{−p, −q}"
+      ],
+      "correctIndex": 0,
+      "explanation": "x² − px − qx + pq = 0 ⇒ (x − p)(x − q) = 0 ⇒ x = p, q। সমাধান সেট = {p, q}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Quadratic Equations"
+    },
+    {
+      "id": "math-bcs-exam-50-q10",
+      "question": "3 + 3/2 + 3/4 + ...... অসীম ধারাটির যোগফল হবে?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম পদ a = 3, সাধারণ অনুপাত r = (3/2)/3 = 1/2। অসীম ধারাটির যোগফল S = a/(1 − r) = 3/(1 − 1/2) = 3/(1/2) = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Infinite Geometric Series"
+    },
+    {
+      "id": "math-bcs-exam-50-q11",
+      "question": "যদি 0 < x < 1 হয়, তবে নিচের কোনটি সবচেয়ে বড় হবে?",
+      "options": [
+        "x",
+        "2x",
+        "x²",
+        "x + 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "0 < x < 1 হলে (x + 1) − 2x = 1 − x > 0 অর্থাৎ x + 1 > 2x > x > x²। (যেমন x = 0.5 হলে x + 1 = 1.5 সবচেয়ে বড়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Inequalities Comparison"
+    },
+    {
+      "id": "math-bcs-exam-50-q12",
+      "question": "একটি ত্রিভুজের তিনটি কোণের পরিমাণ x, x/2 ও 3x/2। ক্ষুদ্রতম কোণের মান রেডিয়ানে নির্ণয় করুন।",
+      "options": [
+        "π/6",
+        "π/3",
+        "π/2",
+        "2π/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "ত্রিভুজের তিন কোণের সমষ্টি π রেডিয়ান। x + x/2 + 3x/2 = π ⇒ 3x = π ⇒ x = π/3। ক্ষুদ্রতম কোণ = x/2 = π/6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Triangle Angles in Radians"
+    },
+    {
+      "id": "math-bcs-exam-50-q13",
+      "question": "ABSCISSA শব্দটির বর্ণগুলি নিচের কোন প্রকারে বিন্যাস করা যাবে?",
+      "options": [
+        "10080",
+        "6720",
+        "3360",
+        "3359"
+      ],
+      "correctIndex": 2,
+      "explanation": "ABSCISSA শব্দটিতে মোট ৮টি বর্ণ আছে, যেখানে S আছে ৩টি এবং A আছে ২টি। মোট বিন্যাস = 8!/(3! × 2!) = 40320 ÷ 12 = 3360।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Permutations"
+    },
+    {
+      "id": "math-bcs-exam-50-q14",
+      "question": "মুনাফার হার কত হলে কিছু পরিমাণ টাকা চক্রবৃদ্ধি হারে ১০ বছরে দ্বিগুণ হবে?",
+      "options": [
+        "5.17%",
+        "6.17%",
+        "7.17%",
+        "8.17%"
+      ],
+      "correctIndex": 2,
+      "explanation": "(1 + r)¹⁰ = 2 ⇒ 1 + r = 2^(1/10) ≈ 1.07177 ⇒ r ≈ 7.17%। (শর্টকাট: Rule of 72 অনুযায়ী 72 ÷ 10 ≈ 7.2%, সবচেয়ে কাছাকাছি 7.17%)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Compound Interest Doubling"
+    },
+    {
+      "id": "math-bcs-exam-50-q15",
+      "question": "যদি x + 1/x = 0 হয় তবে √x + 1/√x এর মান কত?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "√2"
+      ],
+      "correctIndex": 3,
+      "explanation": "(√x + 1/√x)² = x + 2 + 1/x = 0 + 2 = 2। অতএব √x + 1/√x = √2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-exam-50-q16",
+      "question": "|3x − 1| < 2 এর সমাধান সেট হবে?",
+      "options": [
+        "(−1/3, 1)",
+        "(−1/3, ∞)",
+        "[−1/3, 1]",
+        "(−∞, −1/3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "−2 < 3x − 1 < 2 ⇒ −1 < 3x < 3 ⇒ −1/3 < x < 1। নির্ণেয় সমাধান সেট = (−1/3, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Absolute Value Inequalities"
+    },
+    {
+      "id": "math-bcs-exam-50-q17",
+      "question": "x⁴ − 2x + 1 কে x − 3 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+      "options": [
+        "2",
+        "81",
+        "0",
+        "76"
+      ],
+      "correctIndex": 3,
+      "explanation": "ভাগশেষ উপপাদ্য অনুযায়ী x = 3 বসালে ভাগশেষ f(3) = 3⁴ − 2(3) + 1 = 81 − 6 + 1 = 76।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Remainder Theorem"
+    },
+    {
+      "id": "math-bcs-exam-50-q18",
+      "question": "যদি a/b = b/c = 2/3 হয়, তবে a : c এর মান কত হবে?",
+      "options": [
+        "2 : 3",
+        "3 : 4",
+        "4 : 9",
+        "9 : 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "a/c = (a/b) × (b/c) = (2/3) × (2/3) = 4/9। অতএব a : c = 4 : 9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Ratio"
+    },
+    {
+      "id": "math-bcs-exam-50-q19",
+      "question": "যদি logₓ 324 = 4 হয়, তবে x এর মান কত হবে?",
+      "options": [
+        "4",
+        "2√3",
+        "3√3",
+        "3√2"
+      ],
+      "correctIndex": 3,
+      "explanation": "x⁴ = 324 = 81 × 4 = (3√2)⁴ ⇒ x = 3√2 (যেহেতু x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Logarithms"
+    },
+    {
+      "id": "math-bcs-exam-50-q20",
+      "question": "০.৫ × ০.০৫ × ০.০০৫ = ?",
+      "options": [
+        "০.১২৫",
+        "০.০১২৫",
+        "০.০০১২৫",
+        "০.০০০১২৫"
+      ],
+      "correctIndex": 3,
+      "explanation": "৫ × ৫ × ৫ = ১২৫। মোট দশমিক স্থান = ১ + ২ + ৩ = ৬ ঘর। তাই গুণফল = ০.০০০১২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Decimal Multiplication"
+    },
+    {
+      "id": "math-bcs-exam-50-q21",
+      "question": "2/5, 3/5 ও 6/15 ভগ্নাংশগুলোর লঘিষ্ঠ সাধারণ গুণিতক কত?",
+      "options": [
+        "7/5",
+        "6/5",
+        "1/15",
+        "6/15"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভগ্নাংশের ল.সা.গু = লবগুলোর ল.সা.গু ÷ হরগুলোর গ.সা.গু = ল.সা.গু(2, 3, 6) ÷ গ.সা.গু(5, 5, 15) = 6/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • LCM of Fractions"
+    },
+    {
+      "id": "math-bcs-exam-50-q22",
+      "question": "A = {x : x স্বাভাবিক সংখ্যা এবং x ≤ 5} হলে P(A) এর উপাদান সংখ্যা হবে?",
+      "options": [
+        "64",
+        "32",
+        "16",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = {1, 2, 3, 4, 5}, যেখানে উপাদান সংখ্যা n = 5। শক্তি সেট P(A) এর উপাদান সংখ্যা = 2⁵ = 32।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Power Set"
+    }
+  ],
+  "written": []
+}

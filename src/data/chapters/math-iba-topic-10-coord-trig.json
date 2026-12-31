@@ -1,0 +1,111 @@
+{
+  "id": "math-iba-topic-10-coord-trig",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 10: Coordinate Geometry, Trigonometry & Mental Math (4 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • স্থানাঙ্ক জ্যামিতি ও ত্রিকোণমিতি",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 4 (2.6% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-10-coord-trig-fc-01",
+      "front": "Two survey posts, A and B, are located at coordinates (4, -5) and (-8, 7) on a mapping grid. A separate equilateral triangle LMN is constructed so that its height is exactly equal to the distance between posts A and B. What is the area of the triangle LMN?",
+      "back": "96√3",
+      "mnemonic": "The distance between A(4, −5) and B(−8, 7) is √((−8 − 4)² + (7 − (−5))²) = √(144 + 144) = 12√2. Thus the height of equilateral triangle LMN is h = 12√",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-fc-02",
+      "front": "When the lines y = 3x, y = -3x + 12, and y = 0 intersect in the coordinate plane, they enclose a triangular region. What is the area of this triangle?",
+      "back": "12",
+      "mnemonic": "The three lines intersect at (0, 0) (from y = 3x and y = 0), (4, 0) (from y = −3x + 12 and y = 0), and (2, 6) (since 3x = −3x + 12 ⇒ x = 2, y = 6). Th",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-fc-03",
+      "front": "The graph of which of the following equations is a straight line that is parallel to line M (passing through (4, 0) and (0, -3)) and intersects the positive direction of the Y-axis?",
+      "back": "4y - 3x = 4",
+      "mnemonic": "Line M passes through (4, 0) and (0, −3), so its slope is (−3 − 0)/(0 − 4) = 3/4. A parallel line must have slope 3/4 and, to intersect the positive y",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-fc-04",
+      "front": "A surveyor is mapping three landmarks—P, Q, and R—along a straight rural road, starting from a reference post marked 0, where 0 < P < Q < R. The gaps between the post and P, between P and Q, and between P and R follow the proportion 1: 2: 3, respectively. Later, she measures how far each landmark is from a nearby town located at coordinate 15 on the same line. She finds that landmark Q is exactly twice as far from the town as landmark P is. Based on this information, what is the absolute coordinate value of landmark R?",
+      "back": "36",
+      "mnemonic": "Let the distance from 0 to P be k (k > 0). From (P − 0) : (Q − P) : (R − P) = 1 : 2 : 3, we have P = k, Q = k + 2k = 3k, and R = k + 3k = 4k. Since Q ",
+      "tag": "Coordinate Geometry, Trigonometry & Mental Math"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-10-coord-trig-q1",
+      "question": "Two survey posts, A and B, are located at coordinates (4, -5) and (-8, 7) on a mapping grid. A separate equilateral triangle LMN is constructed so that its height is exactly equal to the distance between posts A and B. What is the area of the triangle LMN?",
+      "options": [
+        "288",
+        "432√3 / 4",
+        "96√3",
+        "576√3 / 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The distance between A(4, −5) and B(−8, 7) is √((−8 − 4)² + (7 − (−5))²) = √(144 + 144) = 12√2. Thus the height of equilateral triangle LMN is h = 12√2, so its side is a = 2h/√3 = 8√6, and its area is (√3/4)a² = h²/√3 = (12√2)²/√3 = 288/√3 = 96√3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-q2",
+      "question": "When the lines y = 3x, y = -3x + 12, and y = 0 intersect in the coordinate plane, they enclose a triangular region. What is the area of this triangle?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "The three lines intersect at (0, 0) (from y = 3x and y = 0), (4, 0) (from y = −3x + 12 and y = 0), and (2, 6) (since 3x = −3x + 12 ⇒ x = 2, y = 6). The enclosed triangle has base 4 along the x-axis and height 6, so its area is (1/2) × 4 × 6 = 12.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-q3",
+      "question": "The graph of which of the following equations is a straight line that is parallel to line M (passing through (4, 0) and (0, -3)) and intersects the positive direction of the Y-axis?",
+      "options": [
+        "4y + 3x = 2",
+        "4y - 3x = -2",
+        "4y - 3x = 4",
+        "4y - 3x = -4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Line M passes through (4, 0) and (0, −3), so its slope is (−3 − 0)/(0 − 4) = 3/4. A parallel line must have slope 3/4 and, to intersect the positive y-axis, a positive y-intercept. Rewriting 4y − 3x = 4 gives y = (3/4)x + 1, which has slope 3/4 and positive y-intercept 1.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Coordinate Geometry"
+    },
+    {
+      "id": "math-iba-topic-10-coord-trig-q4",
+      "question": "A surveyor is mapping three landmarks—P, Q, and R—along a straight rural road, starting from a reference post marked 0, where 0 < P < Q < R. The gaps between the post and P, between P and Q, and between P and R follow the proportion 1: 2: 3, respectively. Later, she measures how far each landmark is from a nearby town located at coordinate 15 on the same line. She finds that landmark Q is exactly twice as far from the town as landmark P is. Based on this information, what is the absolute coordinate value of landmark R?",
+      "options": [
+        "9",
+        "27",
+        "36",
+        "45"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the distance from 0 to P be k (k > 0). From (P − 0) : (Q − P) : (R − P) = 1 : 2 : 3, we have P = k, Q = k + 2k = 3k, and R = k + 3k = 4k. Since Q is twice as far from 15 as P is, |3k − 15| = 2|k − 15|. With k > 0, the only valid solution occurs when 5 < k < 15: 3k − 15 = 2(15 − k) ⇒ 5k = 45 ⇒ k = 9. Therefore, R = 4 × 9 = 36.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    }
+  ],
+  "written": []
+}

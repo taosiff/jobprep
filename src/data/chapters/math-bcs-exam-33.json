@@ -1,0 +1,291 @@
+{
+  "id": "math-bcs-exam-33",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "33rd BCS — All Math (18 MCQs)",
+  "subtitle": "Complete 33rd BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 33rd BCS math paper: 18 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-33-q1",
+      "question": "তিন সদস্যের একটি বিতর্ক দলের সদস্যদের গড় বয়স ২৪ বছর। যদি কোন সদস্যের বয়সই ২১ বছরের নিচে না হয়, তবে তাদের কোনো একজনের সর্বোচ্চ বয়স কত হতে পারে?",
+      "options": [
+        "২৫",
+        "৩০",
+        "২৮",
+        "৩২"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মোট বয়স = ৩ × ২৪ = ৭২ বছর। একজনের বয়স সর্বোচ্চ হতে হলে বাকি দুজনের বয়স সর্বনিম্ন (২১ করে) হতে হবে। অতএব সর্বোচ্চ বয়স = ৭২ - (২১ + ২১) = ৩০ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • গড় ও বয়স (Average & Age)"
+    },
+    {
+      "id": "math-bcs-exam-33-q2",
+      "question": "(∛3 × ∛4)⁶ = কত?",
+      "options": [
+        "12",
+        "48",
+        "86",
+        "144"
+      ],
+      "correctIndex": 3,
+      "explanation": "(3^(1/3) × 4^(1/3))⁶ = 3² × 4² = 9 × 16 = 144। শর্টকাট: (∛12)⁶ = 12² = 144।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক ও মূল (Exponents & Roots)"
+    },
+    {
+      "id": "math-bcs-exam-33-q3",
+      "question": "একটি সমকোণী ত্রিভুজের লম্ব ভূমি অপেক্ষা ২ সে.মি. ছোট, কিন্তু অতিভুজ ভূমি অপেক্ষা ২ সে.মি. বড়। অতিভুজের দৈর্ঘ্য কত?",
+      "options": [
+        "১০ সে.মি.",
+        "৮ সে.মি.",
+        "৪ সে.মি.",
+        "৬ সে.মি."
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি ভূমি = x, লম্ব = x - 2, অতিভুজ = x + 2। পিথাগোরাস থেকে: x² + (x - 2)² = (x + 2)² ⇒ x² = 8x ⇒ x = 8। তাই অতিভুজ = 8 + 2 = ১০ সে.মি.। শর্টকাট: (6, 8, 10) সমকোণী ত্রয়ী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সমকোণী ত্রিভুজ (Right Triangles)"
+    },
+    {
+      "id": "math-bcs-exam-33-q4",
+      "question": "m সংখ্যক সংখ্যার গড় x এবং n সংখ্যক সংখ্যার গড় y হলে সব সংখ্যার গড় কত?",
+      "options": [
+        "(x + y)/(mn)",
+        "(x + y)/(m + n)",
+        "(mx + ny)/(m + n)",
+        "(mx + ny)/(mn)"
+      ],
+      "correctIndex": 2,
+      "explanation": "m সংখ্যক সংখ্যার সমষ্টি = mx এবং n সংখ্যক সংখ্যার সমষ্টি = ny। মোট (m + n)টি সংখ্যার গড় = (mx + ny)/(m + n)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • গড় (Average)"
+    },
+    {
+      "id": "math-bcs-exam-33-q5",
+      "question": "যদি (a/b)^(x-3) = (b/a)^(x-5) হয়, তবে x এর মান কত?",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "(a/b)^(x-3) = (a/b)^(-(x-5)) = (a/b)^(5-x)। উভয় পক্ষের ভিত্তি সমান হওয়ায় x - 3 = 5 - x ⇒ 2x = 8 ⇒ x = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচকীয় সমীকরণ (Exponential Equations)"
+    },
+    {
+      "id": "math-bcs-exam-33-q6",
+      "question": "∛(∛a³) = কত?",
+      "options": [
+        "a",
+        "1",
+        "a^(1/3)",
+        "a³"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভিতরের ∛a³ = (a³)^(1/3) = a। এরপর বাইরের ঘনমূল: ∛a = a^(1/3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক ও মূল (Exponents & Roots)"
+    },
+    {
+      "id": "math-bcs-exam-33-q7",
+      "question": "4^x + 4^x + 4^x + 4^x এর মান নিচের কোনটি?",
+      "options": [
+        "16^x",
+        "4^(4x)",
+        "2^(2x+2)",
+        "2^(8x)"
+      ],
+      "correctIndex": 2,
+      "explanation": "4^x চারবার যোগ করলে = 4 × 4^x = 2² × (2²)^x = 2² × 2^(2x) = 2^(2x+2)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচক (Exponents)"
+    },
+    {
+      "id": "math-bcs-exam-33-q8",
+      "question": "যদি সেট A = {5, 15, 20, 30} এবং B = {3, 5, 15, 20} হয়, তবে নিচের কোনটি A ∩ B নির্দেশ করবে?",
+      "options": [
+        "{3, 18, 30}",
+        "{3, 5, 15, 18, 20, 30}",
+        "{3, 15, 30}",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ∩ B = {5, 15, 20}, যা প্রথম তিনটি অপশনের কোনোটিতেই নেই। তাই সঠিক উত্তর 'কোনটিই নয়'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সেট (Sets)"
+    },
+    {
+      "id": "math-bcs-exam-33-q9",
+      "question": "রকিব সাহেব ৩,৭৩,৮৯৯ টাকা ব্যাংকে রাখলেন। ৭½ বছর পর তিনি আসল টাকার ১¼ অংশ সুদ পেলেন। ব্যাংকের সুদের হার কত?",
+      "options": [
+        "১২½%",
+        "১৬⅔%",
+        "৮⅔%",
+        "১১(১/৯)%"
+      ],
+      "correctIndex": 1,
+      "explanation": "আসল P ধরলে সুদ I = (৫/৪)P এবং সময় t = ১৫/২ বছর। সুদের হার r = (I × ১০০)/(P × t) = {(৫/৪) × ১০০} ÷ (১৫/২) = (১২৫ × ২)/১৫ = ৫০/৩ = ১৬⅔%। (আসল টাকার মান ছাড়াই অনুপাত থেকে উত্তর আসে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সরল সুদ (Simple Interest)"
+    },
+    {
+      "id": "math-bcs-exam-33-q10",
+      "question": "নিচের কোনটি (√5 - √3) এর সমান?",
+      "options": [
+        "√2",
+        "1/{2(√5 - √3)}",
+        "1/√5 + 1/√3",
+        "2/(√5 + √3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "(√5 - √3) = (√5 - √3)(√5 + √3)/(√5 + √3) = (5 - 3)/(√5 + √3) = 2/(√5 + √3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • করণী ও মূলদকরণ (Surds & Rationalization)"
+    },
+    {
+      "id": "math-bcs-exam-33-q11",
+      "question": "৫ জন তাঁত শ্রমিক ৫ দিনে ৫টি কাপড় বুনতে পারে। একই ধরনের ৭টি কাপড় বুনতে ৭ জন শ্রমিকের কত দিন লাগবে?",
+      "options": [
+        "৫ দিন",
+        "২৫/৪৯ দিন",
+        "৪৯/২৫ দিন",
+        "৭ দিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "(M₁ × D₁)/W₁ = (M₂ × D₂)/W₂ সূত্রমতে, (৫ × ৫)/৫ = (৭ × D₂)/৭ ⇒ D₂ = ৫ দিন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • ঐকিক নিয়ম ও কাজ (Unitary Method & Work)"
+    },
+    {
+      "id": "math-bcs-exam-33-q12",
+      "question": "36 × 2^(3x-8) = 3² হলে x এর মান কত?",
+      "options": [
+        "7/3",
+        "3",
+        "8/3",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "2^(3x-8) = 9/36 = 1/4 = 2⁻² ⇒ 3x - 8 = -2 ⇒ 3x = 6 ⇒ x = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • সূচকীয় সমীকরণ (Exponential Equations)"
+    },
+    {
+      "id": "math-bcs-exam-33-q13",
+      "question": "একটি ত্রিভুজের দুটি কোণের পরিমাণ ৩৫° ও ৫৫°। ত্রিভুজটি কোন ধরনের?",
+      "options": [
+        "সমকোণী",
+        "সমবাহু",
+        "সমদ্বিবাহু",
+        "স্থূলকোণী"
+      ],
+      "correctIndex": 0,
+      "explanation": "তৃতীয় কোণ = ১৮০° - (৩৫° + ৫৫°) = ১৮০° - ৯০° = ৯০°। যেহেতু একটি কোণ সমকোণ, তাই ত্রিভুজটি সমকোণী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • ত্রিভুজের প্রকারভেদ (Types of Triangles)"
+    },
+    {
+      "id": "math-bcs-exam-33-q14",
+      "question": "(x - y, 3) = (0, x + 2y) হলে (x, y) = কত?",
+      "options": [
+        "(1, 1)",
+        "(1, 3)",
+        "(-1, -1)",
+        "(-3, 1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ক্রমজোড়ের শর্তানুযায়ী x - y = 0 ⇒ x = y এবং x + 2y = 3। x = y বসিয়ে পাই 3y = 3 ⇒ y = 1 ও x = 1। তাই (x, y) = (1, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • ক্রমজোড় ও সহসমীকরণ (Ordered Pairs & Simultaneous Equations)"
+    },
+    {
+      "id": "math-bcs-exam-33-q15",
+      "question": "x/y এর সাথে কত যোগ করলে যোগফল y/x হবে?",
+      "options": [
+        "(x² - y²)/(xy)",
+        "(2x² - y²)/(xy)",
+        "(y² - x²)/(xy)",
+        "(x² - 2y²)/(xy)"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্ণেয় যোগফল থেকে প্রদত্ত রাশি বিয়োগ করে: y/x - x/y = (y² - x²)/(xy)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • বীজগাণিতিক ভগ্নাংশ (Algebraic Fractions)"
+    },
+    {
+      "id": "math-bcs-exam-33-q16",
+      "question": "একটি আয়তাকার ঘরের প্রস্থ তার দৈর্ঘ্যের ২/৩ অংশ। ঘরটির পরিসীমা ৪০ মিটার হলে তার ক্ষেত্রফল কত?",
+      "options": [
+        "৬০ বর্গ মিটার",
+        "৯৬ বর্গ মিটার",
+        "৭২ বর্গ মিটার",
+        "৬৪ বর্গ মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি দৈর্ঘ্য ৩x ও প্রস্থ ২x। পরিসীমা = ২(৩x + ২x) = ১০x = ৪০ ⇒ x = ৪। দৈর্ঘ্য = ১২ মি., প্রস্থ = ৮ মি.। ক্ষেত্রফল = ১২ × ৮ = ৯৬ বর্গ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • আয়তক্ষেত্র (Rectangles)"
+    },
+    {
+      "id": "math-bcs-exam-33-q17",
+      "question": "৩ সে.মি., ৪ সে.মি. ও ৫ সে.মি. বাহুবিশিষ্ট তিনটি ঘনক গলিয়ে নতুন একটি ঘনক তৈরি করা হলো। নতুন ঘনকের বাহুর দৈর্ঘ্য কত হবে?",
+      "options": [
+        "৭.৫ সে.মি.",
+        "৬.৫ সে.মি.",
+        "৬ সে.মি.",
+        "৭ সে.মি."
+      ],
+      "correctIndex": 2,
+      "explanation": "নতুন ঘনকের আয়তন = ৩³ + ৪³ + ৫³ = ২৭ + ৬৪ + ১২৫ = ২১৬ ঘন সে.মি.। অতএব বাহুর দৈর্ঘ্য = ∛২১৬ = ৬ সে.মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • ঘনক ও আয়তন (Cubes & Volume)"
+    },
+    {
+      "id": "math-bcs-exam-33-q18",
+      "question": "একটি রম্বসের কর্ণদ্বয়ের দৈর্ঘ্য ৮ সে.মি. ও ৯ সে.মি.। এই রম্বসের ক্ষেত্রফলের সমান ক্ষেত্রফল বিশিষ্ট বর্গক্ষেত্রের পরিসীমা কত?",
+      "options": [
+        "২৪ সে.মি.",
+        "১৮ সে.মি.",
+        "৩৬ সে.মি.",
+        "১২ সে.মি."
+      ],
+      "correctIndex": 0,
+      "explanation": "রম্বসের ক্ষেত্রফল = ½ × ৮ × ৯ = ৩৬ বর্গ সে.মি. = বর্গের ক্ষেত্রফল। তাই বর্গের এক বাহু = √৩৬ = ৬ সে.মি. এবং পরিসীমা = ৪ × ৬ = ২৪ সে.মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • রম্বস ও বর্গক্ষেত্র (Rhombus & Squares)"
+    }
+  ],
+  "written": []
+}

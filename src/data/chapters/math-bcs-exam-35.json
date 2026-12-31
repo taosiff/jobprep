@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-35",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "35th BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 35th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 35th BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-35-q1",
+      "question": "৬০ লিটার ফলের রসে আম ও কমলার অনুপাত ২ : ১। কমলার রসের পরিমাণ কত লিটার বৃদ্ধি করলে অনুপাতটি ১ : ২ হবে?",
+      "options": [
+        "৪০ লি.",
+        "৫০ লি.",
+        "৬০ লি.",
+        "৭০ লি."
+      ],
+      "correctIndex": 2,
+      "explanation": "৬০ লিটারে আম = ৬০ × (২/৩) = ৪০ লিটার এবং কমলা = ২০ লিটার।\nনতুন অনুপাত ১ : ২ করতে ৪০ লিটার আমের সাথে কমলা লাগবে ৪০ × ২ = ৮০ লিটার।\nঅতএব কমলার রস বাড়াতে হবে = (৮০ - ২০) = ৬০ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • মিশ্রণ ও অনুপাত"
+    },
+    {
+      "id": "math-bcs-exam-35-q2",
+      "question": "কলার দাম ২০% কমে যাওয়ায় ১২ টাকায় পূর্ব অপেক্ষা ২টি কলা বেশি পাওয়া গেলে বর্তমানে একটি কলার দাম কত?",
+      "options": [
+        "১.৫০ টাকা",
+        "২.৫০ টাকা",
+        "৩.০০ টাকা",
+        "১.২ টাকা"
+      ],
+      "correctIndex": 3,
+      "explanation": "১২ টাকার ২০% = ১২ × (২০/১০০) = ২.৪ টাকা সাশ্রয়ে ২টি কলা বেশি পাওয়া যায়।\nঅতএব বর্তমানে ১টি কলার দাম = ২.৪ ÷ ২ = ১.২ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • শতকরা ও দ্রব্যমূল্য"
+    },
+    {
+      "id": "math-bcs-exam-35-q3",
+      "question": "৫০ জন লোকের মধ্যে ৩৫ জন ইংরেজি, ২৫ জন ইংরেজি ও বাংলা উভয়ই এবং প্রত্যেকেই দুইটি ভাষার অন্তত একটি ভাষায় কথা বলতে পারেন, বাংলা ভাষায় কত জন কথা বলতে পারেন?",
+      "options": [
+        "১০ জন",
+        "১৫ জন",
+        "৪০ জন",
+        "৩০ জন"
+      ],
+      "correctIndex": 2,
+      "explanation": "n(E ∪ B) = n(E) + n(B) - n(E ∩ B) ⇒ ৫০ = ৩৫ + n(B) - ২৫ ⇒ n(B) = ৪০ জন।\nশর্টকাট: শুধু ইংরেজিতে কথা বলে (৩৫ - ২৫) = ১০ জন; তাই বাংলায় বলে (৫০ - ১০) = ৪০ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ভেনচিত্র ও সেট প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-exam-35-q4",
+      "question": "১০০ জন শিক্ষার্থীর পরিসংখ্যানে গড় নম্বর ৭০। এদের মধ্যে ৬০ জন ছাত্রীর গড় নম্বর ৭৫ হলে, ছাত্রদের গড় নম্বর কত?",
+      "options": [
+        "৬২.৫",
+        "৬৫.৫",
+        "২৫০০",
+        "২৬০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "১০০ জনের মোট নম্বর = ১০০ × ৭০ = ৭০০০ এবং ৬০ জন ছাত্রীর মোট নম্বর = ৬০ × ৭৫ = ৪৫০০।\nবাকি ৪০ জন ছাত্রের মোট নম্বর = ৭০০০ - ৪৫০০ = ২৫০০।\nছাত্রদের গড় নম্বর = ২৫০০ ÷ ৪০ = ৬২.৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • গড় (Average)"
+    },
+    {
+      "id": "math-bcs-exam-35-q5",
+      "question": "CALCUTTA শব্দটির বর্ণগুলোকে একত্রে নিয়ে বিন্যাস সংখ্যা AMERICA শব্দটির বর্ণগুলো একত্রে নিয়ে বিন্যাস সংখ্যার কতগুণ?",
+      "options": [
+        "২",
+        "৩",
+        "৪",
+        "৫"
+      ],
+      "correctIndex": 0,
+      "explanation": "CALCUTTA (৮টি বর্ণ; C ২টি, A ২টি, T ২টি)-এর বিন্যাস = 8! ÷ (2!×2!×2!) = ৪০৩২০ ÷ ৮ = ৫০৪০।\nAMERICA (৭টি বর্ণ; A ২টি)-এর বিন্যাস = 7! ÷ 2! = ৫০৪০ ÷ ২ = ২৫২০।\nঅনুপাত = ৫০৪০ ÷ ২৫২০ = ২ গুণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • বিন্যাস (Permutation)"
+    },
+    {
+      "id": "math-bcs-exam-35-q6",
+      "question": "দুইটি সংখ্যার গ.সা.গু 11 এবং ল.সা.গু 7700। একটি সংখ্যা 275 হলে, অপর সংখ্যাটি কত?",
+      "options": [
+        "318",
+        "283",
+        "308",
+        "279"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপর সংখ্যা = (ল.সা.গু × গ.সা.গু) ÷ একটি সংখ্যা = (7700 × 11) ÷ 275 = 7700 ÷ 25 = 308।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-35-q7",
+      "question": "x - y = 2 এবং xy = 24 হলে, x এর ধনাত্মক মানটি-",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + y)² = (x - y)² + 4xy = 2² + 4×24 = 4 + 96 = 100 ⇒ x + y = ±10।\nx + y = 10 ও x - y = 2 যোগ করলে 2x = 12 ⇒ x = 6 (ধনাত্মক মান)।\nশর্টকাট: 24 = 6 × 4 যেখানে 6 - 4 = 2; তাই x = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • বীজগাণিতিক সূত্র ও মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-35-q8",
+      "question": "3/x + 4/(x + 1) = 2 হলে, x এর মান কত-",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপশন টেস্ট: x = 3 বসালে 3/3 + 4/(3 + 1) = 1 + 1 = 2 (সিদ্ধ হয়)।\nবীজগাণিতিকভাবে: 3(x + 1) + 4x = 2x(x + 1) ⇒ 2x² - 5x - 3 = 0 ⇒ (x - 3)(2x + 1) = 0 ⇒ x = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ভগ্নাংশ সমীকরণ সমাধান"
+    },
+    {
+      "id": "math-bcs-exam-35-q9",
+      "question": "log₃(1/9) এর মান কত?",
+      "options": [
+        "2",
+        "-2",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "log₃(1/9) = log₃(3⁻²) = -2 × log₃(3) = -2 × 1 = -2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • লগারিদম (Logarithm)"
+    },
+    {
+      "id": "math-bcs-exam-35-q10",
+      "question": "১৪ জন খেলোয়াড়ের মধ্য থেকে নির্দিষ্ট একজন অধিনায়ক সহ ১১ জনের একটি ক্রিকেট দল কত ভাবে বাছাই করা যায়?",
+      "options": [
+        "৭২৮",
+        "২৮৬",
+        "৩৬৪",
+        "১০০১"
+      ],
+      "correctIndex": 1,
+      "explanation": "অধিনায়ক নির্দিষ্ট থাকায় বাকি (১৪ - ১) = ১৩ জন থেকে (১১ - ১) = ১০ জন বাছাই করতে হবে।\nউপায় = ¹³C₁₀ = ¹³C₃ = (13 × 12 × 11) ÷ (3 × 2 × 1) = 13 × 22 = ২৮৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • শর্তযুক্ত সমাবেশ (Combination)"
+    },
+    {
+      "id": "math-bcs-exam-35-q11",
+      "question": "2 সে.মি ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের অন্তঃস্থ একটি বর্গক্ষেত্রের 4টি বাহু এবং বৃত্তটি দ্বারা আবদ্ধ অঞ্চলের ক্ষেত্রফল কত বর্গ সে.মি ?",
+      "options": [
+        "4π - 8",
+        "2π - 4",
+        "4π + 8",
+        "2π + 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "বৃত্তের ক্ষেত্রফল = πr² = π(2)² = 4π বর্গ সে.মি.।\nবৃত্তের ব্যাস = 2×2 = 4 সে.মি., যা অন্তর্লিখিত বর্গের কর্ণ। বর্গের ক্ষেত্রফল = (কর্ণ)²/2 = 4²/2 = 8।\nঅতএব আবদ্ধ অঞ্চলের ক্ষেত্রফল = (4π - 8) বর্গ সে.মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • বৃত্ত ও অন্তর্লিখিত বর্গক্ষেত্র"
+    },
+    {
+      "id": "math-bcs-exam-35-q12",
+      "question": "logₐ x = 1, logₐ y = 2 এবং logₐ z = 3 হলে logₐ(x³y²/z) এর মান কত?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "লগারিদমের নিয়ম অনুযায়ী: logₐ(x³y²/z) = 3logₐ x + 2logₐ y - logₐ z।\nমান বসিয়ে পাই: 3(1) + 2(2) - 3 = 3 + 4 - 3 = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • লগারিদমের সূত্র ও মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-35-q13",
+      "question": "|x - 3| < 5 হলে-",
+      "options": [
+        "2 < x < 8",
+        "-2 < x < 8",
+        "-8 < x < -2",
+        "-4 < x < -2"
+      ],
+      "correctIndex": 1,
+      "explanation": "|x - 3| < 5 ⇒ -5 < x - 3 < 5।\nসব পাশে 3 যোগ করে পাই: -5 + 3 < x < 5 + 3 ⇒ -2 < x < 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • পরম মান ও অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-35-q14",
+      "question": "একটি গুণোত্তর অনুক্রমের দ্বিতীয় পদটি -48 এবং পঞ্চম পদটি 3/4 হলে, সাধারণ অনুপাত কত?",
+      "options": [
+        "1/2",
+        "-1/2",
+        "1/4",
+        "-1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি ১ম পদ a ও সাধারণ অনুপাত r। ২য় পদ ar = -48 এবং ৫ম পদ ar⁴ = 3/4।\nভাগ করে পাই: r³ = (3/4) ÷ (-48) = -1/64 = (-1/4)³ ⇒ r = -1/4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • গুণোত্তর অনুক্রম (Geometric Progression)"
+    },
+    {
+      "id": "math-bcs-exam-35-q15",
+      "question": "x⁻³ - 0.001 = 0 হলে, x² এর মান কত?",
+      "options": [
+        "100",
+        "1/10",
+        "10",
+        "1/100"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/x³ = 1/1000 ⇒ x³ = 1000 = 10³ ⇒ x = 10।\nঅতএব x² = 10² = 100।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • সূচক সমীকরণ"
+    }
+  ],
+  "written": []
+}

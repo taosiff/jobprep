@@ -1,0 +1,321 @@
+{
+  "id": "math-bcs-exam-32",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "32nd BCS — All Math (20 MCQs)",
+  "subtitle": "Complete 32nd BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 32nd BCS math paper: 20 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-32-q1",
+      "question": "x এবং y উভয়ই বিজোড় সংখ্যা হলে কোনটি জোড় সংখ্যা হবে?",
+      "options": [
+        "x + y + 1",
+        "xy",
+        "xy + 2",
+        "x + y"
+      ],
+      "correctIndex": 3,
+      "explanation": "দুটি বিজোড় সংখ্যার যোগফল সর্বদা জোড় হয়। যেমন x = 1, y = 3 ধরলে x + y = 4 (জোড়), বাকিগুলো বিজোড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • জোড় ও বিজোড় সংখ্যা (Even & Odd Numbers)"
+    },
+    {
+      "id": "math-bcs-exam-32-q2",
+      "question": "৭ সে.মি. ব্যাসার্ধ বিশিষ্ট বৃত্তের অন্তর্লিখিত বর্গক্ষেত্রের ক্ষেত্রফল কত?",
+      "options": [
+        "৯৮ বর্গ সে.মি.",
+        "৪৯ বর্গ সে.মি.",
+        "১৯৬ বর্গ সে.মি.",
+        "১৪৬ বর্গ সে.মি."
+      ],
+      "correctIndex": 0,
+      "explanation": "বৃত্তে অন্তর্লিখিত বর্গের কর্ণ = বৃত্তের ব্যাস = ২ × ৭ = ১৪ সে.মি.। বর্গের ক্ষেত্রফল = (কর্ণ)² ÷ ২ = ১৪² ÷ ২ = ১৯৬ ÷ ২ = ৯৮ বর্গ সে.মি.। শর্টকাট: ২r² = ২ × ৭² = ৯৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বৃত্ত ও বর্গক্ষেত্র (Circles & Squares)"
+    },
+    {
+      "id": "math-bcs-exam-32-q3",
+      "question": "কোনো ত্রিভুজের তিনটি বাহুকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণ তিনটির সমষ্টি কত?",
+      "options": [
+        "১৮০°",
+        "১৫০°",
+        "২৭০°",
+        "৩৬০°"
+      ],
+      "correctIndex": 3,
+      "explanation": "যেকোনো উত্তল বহুভুজের (ত্রিভুজসহ) বহিঃস্থ কোণগুলোর সমষ্টি সর্বদা ৩৬০°। প্রমাণ: ৩×১৮০° - ১৮০° = ৩৬০°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ত্রিভুজের কোণ (Triangle Angles)"
+    },
+    {
+      "id": "math-bcs-exam-32-q4",
+      "question": "1, 3, 6, 10, 15, 21 ............ ধারাটির দশম পদ কত?",
+      "options": [
+        "45",
+        "55",
+        "62",
+        "65"
+      ],
+      "correctIndex": 1,
+      "explanation": "পদগুলোর পার্থক্য যথাক্রমে 2, 3, 4, 5, 6...। এটি ত্রিভুজাকার সংখ্যা (Triangular Numbers), যার n-তম পদ = n(n+1)/2। দশম পদ = 10×11/2 = 55।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • অনুক্রম ও ধারা (Sequences & Series)"
+    },
+    {
+      "id": "math-bcs-exam-32-q5",
+      "question": "√2 / (√6 + 2) = কত?",
+      "options": [
+        "√3 + √2",
+        "3 - √2",
+        "√3 - √2",
+        "√3 + 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "লব ও হরকে (√6 - 2) দ্বারা গুণ করে: √2(√6 - 2) / (6 - 4) = (√12 - 2√2)/2 = (2√3 - 2√2)/2 = √3 - √2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • করণী ও মূলদকরণ (Surds & Rationalization)"
+    },
+    {
+      "id": "math-bcs-exam-32-q6",
+      "question": "x² - 8x - 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "6xy",
+        "8xy"
+      ],
+      "correctIndex": 1,
+      "explanation": "রাশিটি = (x + y)² - 2xy - 8(x + y) + 4² = (x + y - 4)² - 2xy। অতএব এর সাথে 2xy যোগ করলে যোগফল (x + y - 4)² পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • পূর্ণবর্গ রাশি (Perfect Square Expressions)"
+    },
+    {
+      "id": "math-bcs-exam-32-q7",
+      "question": "টাকায় ৩টি করে লেবু কিনে টাকায় ২টি করে বিক্রি করলে শতকরা কত লাভ হবে?",
+      "options": [
+        "৫০%",
+        "২০%",
+        "৩০%",
+        "৩৩%"
+      ],
+      "correctIndex": 0,
+      "explanation": "১টির ক্রয়মূল্য ১/৩ টাকা ও বিক্রয়মূল্য ১/২ টাকা। লাভ = ১/২ - ১/৩ = ১/৬ টাকা। শতকরা লাভ = {(১/৬) ÷ (১/৩)} × ১০০% = ৫০%। শর্টকাট: {(৩ - ২)/২} × ১০০% = ৫০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • লাভ-ক্ষতি (Profit & Loss)"
+    },
+    {
+      "id": "math-bcs-exam-32-q8",
+      "question": "বৃত্তের ব্যাস তিনগুণ বৃদ্ধি পেলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+      "options": [
+        "৩ গুণ",
+        "৯ গুণ",
+        "১২ গুণ",
+        "১৬ গুণ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ব্যাস ৩ গুণ হলে ব্যাসার্ধও ৩ গুণ (3r) হয়। তখন নতুন ক্ষেত্রফল = π(3r)² = 9πr², যা পূর্বের ক্ষেত্রফলের ৯ গুণ। শর্টকাট: ব্যাস/ব্যাসার্ধ n গুণ হলে ক্ষেত্রফল n² = ৩² = ৯ গুণ হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বৃত্তের ক্ষেত্রফল (Area of a Circle)"
+    },
+    {
+      "id": "math-bcs-exam-32-q9",
+      "question": "একটি গাড়ির চাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে চাকাটি কত ডিগ্রী ঘুরবে?",
+      "options": [
+        "১৮০°",
+        "২৭০°",
+        "৩৬০°",
+        "৫৪০°"
+      ],
+      "correctIndex": 3,
+      "explanation": "৬০ সেকেন্ডে ঘোরে ৯০ বার ⇒ ১ সেকেন্ডে ঘোরে ৯০/৬০ = ১.৫ বার। ১ বার ঘুরলে ৩৬০°, তাই ১.৫ বার ঘুরলে ১.৫ × ৩৬০° = ৫৪০° ঘুরবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ঘূর্ণন ও গতি (Rotational Speed)"
+    },
+    {
+      "id": "math-bcs-exam-32-q10",
+      "question": "ABCD চতুর্ভুজে AB || CD, AC = BD এবং ∠A = 90° হলে সঠিক চতুর্ভুজ কোনটি?",
+      "options": [
+        "সামান্তরিক",
+        "রম্বস",
+        "ট্রাপিজিয়াম",
+        "আয়তক্ষেত্র"
+      ],
+      "correctIndex": 3,
+      "explanation": "AB || CD ও ∠A = 90° হওয়ায় AD বাহু AB ও CD উভয়ের ওপর লম্ব। আবার কর্ণ AC = BD হওয়ায় AD² + CD² = AD² + AB² ⇒ AB = CD। বিপরীত বাহু সমান ও সমান্তরাল এবং প্রতিটি কোণ ৯০° হওয়ায় এটি একটি আয়তক্ষেত্র।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • চতুর্ভুজ (Quadrilaterals)"
+    },
+    {
+      "id": "math-bcs-exam-32-q11",
+      "question": "কোন ভগ্নাংশটি ক্ষুদ্রতম?",
+      "options": [
+        "৫/৬",
+        "১২/১৫",
+        "১১/১৪",
+        "১৭/২১"
+      ],
+      "correctIndex": 2,
+      "explanation": "১২/১৫ = ৪/৫ = ০.৮০; ৫/৬ ≈ ০.৮৩৩; ১৭/২১ ≈ ০.৮১০; ১১/১৪ ≈ ০.৭৮৬। সুতরাং ১১/১৪ ক্ষুদ্রতম ভগ্নাংশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ভগ্নাংশের তুলনা (Comparing Fractions)"
+    },
+    {
+      "id": "math-bcs-exam-32-q12",
+      "question": "পরপর তিনটি সংখ্যার গুণফল ১২০ হলে তাদের মোট যোগফল কত?",
+      "options": [
+        "৯",
+        "১৪",
+        "১৫",
+        "১০"
+      ],
+      "correctIndex": 2,
+      "explanation": "১২০ = ৪ × ৫ × ৬ (পরপর তিনটি সংখ্যা)। অতএব তাদের যোগফল = ৪ + ৫ + ৬ = ১৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • ক্রমিক সংখ্যা (Consecutive Numbers)"
+    },
+    {
+      "id": "math-bcs-exam-32-q13",
+      "question": "০.৪৭̇ (৭ পৌনঃপুনিক) কে সাধারণ ভগ্নাংশে পরিণত করলে কত হবে?",
+      "options": [
+        "৪৭/৯০",
+        "৪৩/৯০",
+        "৪৩/৯৯",
+        "৪৭/৯৯"
+      ],
+      "correctIndex": 1,
+      "explanation": "পৌনঃপুনিক ভগ্নাংশের নিয়ম: ০.৪৭̇ = (৪৭ - ৪)/৯০ = ৪৩/৯০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • পৌনঃপুনিক ভগ্নাংশ (Recurring Decimals)"
+    },
+    {
+      "id": "math-bcs-exam-32-q14",
+      "question": "x² - y² + 2y - 1 এর একটি উৎপাদক—",
+      "options": [
+        "x² + y² + 1",
+        "x - y",
+        "x + y - 1",
+        "x - y - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² - (y² - 2y + 1) = x² - (y - 1)² = (x + y - 1)(x - y + 1)। তাই একটি উৎপাদক (x + y - 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • উৎপাদকে বিশ্লেষণ (Factorization)"
+    },
+    {
+      "id": "math-bcs-exam-32-q15",
+      "question": "log₂ 8 = কত?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "log₂ 8 = log₂(2³) = 3 log₂ 2 = 3 × 1 = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • লগারিদম (Logarithms)"
+    },
+    {
+      "id": "math-bcs-exam-32-q16",
+      "question": "x³ + x²y, x²y + xy² এর ল.সা.গু কোনটি?",
+      "options": [
+        "xy",
+        "x + y",
+        "xy(x + y)",
+        "x²y(x + y)"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রাশি = x²(x + y), ২য় রাশি = xy(x + y)। সর্বোচ্চ ঘাতসহ সকল উৎপাদকের গুণফল বা ল.সা.গু = x²y(x + y)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বীজগাণিতিক ল.সা.গু (Algebraic LCM)"
+    },
+    {
+      "id": "math-bcs-exam-32-q17",
+      "question": "একটি আয়তাকার ঘরের দৈর্ঘ্য প্রস্থ অপেক্ষা ৪ মিটার বেশি। ঘরটির পরিসীমা ৩২ মিটার হলে ঘরটির দৈর্ঘ্য কত?",
+      "options": [
+        "৬ মিটার",
+        "১০ মিটার",
+        "১৮ মিটার",
+        "১২ মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "দৈর্ঘ্য + প্রস্থ = পরিসীমা ÷ ২ = ৩২ ÷ ২ = ১৬ মিটার। যেহেতু দৈর্ঘ্য - প্রস্থ = ৪ মিটার, তাই দৈর্ঘ্য = (১৬ + ৪) ÷ ২ = ১০ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • আয়তক্ষেত্র ও পরিসীমা (Rectangles & Perimeter)"
+    },
+    {
+      "id": "math-bcs-exam-32-q18",
+      "question": "একটি সমবাহু ত্রিভুজের বাহুর প্রত্যেকটির দৈর্ঘ্য ২ মিটার বাড়ালে এর ক্ষেত্রফল 3√3 বর্গ মিটার বেড়ে যায়। সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য কত?",
+      "options": [
+        "১ মিটার",
+        "২ মিটার",
+        "৩ মিটার",
+        "৪ মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "(√3/4)(a + 2)² - (√3/4)a² = 3√3 ⇒ (a² + 4a + 4 - a²) = 12 ⇒ 4a + 4 = 12 ⇒ 4a = 8 ⇒ a = ২ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • সমবাহু ত্রিভুজ (Equilateral Triangles)"
+    },
+    {
+      "id": "math-bcs-exam-32-q19",
+      "question": "x - 1/x = 7 হলে, x³ - (1/x)³ এর মান কত?",
+      "options": [
+        "334",
+        "154",
+        "364",
+        "512"
+      ],
+      "correctIndex": 2,
+      "explanation": "x³ - 1/x³ = (x - 1/x)³ + 3(x - 1/x) = 7³ + 3×7 = 343 + 21 = 364। শর্টকাট: k³ + 3k = 343 + 21 = 364।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বীজগাণিতিক মান নির্ণয় (Algebraic Values)"
+    },
+    {
+      "id": "math-bcs-exam-32-q20",
+      "question": "সেট A = {x ∈ N : x² > 8, x³ < 30} হলে x এর সঠিক মান কোনটি?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "স্বাভাবিক সংখ্যা N = {1, 2, 3, ...}: x = 2 হলে 2² = 4 > 8 নয়; x = 3 হলে 3² = 9 > 8 এবং 3³ = 27 < 30 (উভয় শর্ত পূরণ); x = 4 হলে 4³ = 64 < 30 নয়। তাই x = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • সেট (Sets)"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,1594 @@
+{
+  "id": "math-bcs-topic-05-algebra-ineq",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 05: Algebraic Expressions, Equations & Inequalities (101 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • বীজগণিত, সমীকরণ ও অসমতা",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 101 (18.0% of BCS Math).",
+    "Bangla topic: বীজগণিত, সমীকরণ ও অসমতা.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-01",
+      "front": "a + b = 5 এবং a - b = 3 হলে, ab এর মান কত?",
+      "back": "4",
+      "mnemonic": "সূত্র: ab = {(a + b)/2}² - {(a - b)/2}² = (5/2)² - (3/2)² = 25/4 - 9/4 = 16/4 = 4। শর্টকাট: 4ab = (a+b)² - (a-b)² = 25 - 9 = 16 ⇒ ab = 4।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-02",
+      "front": "যদি (x - 5)(a + x) = x² - 25 হয়, তবে a এর মান কত?",
+      "back": "5",
+      "mnemonic": "ডানপক্ষ x² - 25 = (x - 5)(x + 5)। সুতরাং (x - 5)(a + x) = (x - 5)(x + 5) ⇒ a + x = x + 5 ⇒ a = 5।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-03",
+      "front": "a + b + c = 0 হলে, a³ + b³ + c³ এর মান কত?",
+      "back": "3abc",
+      "mnemonic": "a + b + c = 0 হলে a + b = -c। উভয় দিকে ঘন করে পাই: (a + b)³ = (-c)³ ⇒ a³ + b³ + 3ab(a + b) = -c³ ⇒ a³ + b³ + 3ab(-c) + c³ = 0 ⇒ a³ + b³ + c³ = 3abc।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-04",
+      "front": "প্রতিটি ক্রিকেট দলের যতজন স্ট্যাম্প আউট হলো তার দেড়গুণ কট আউট হলো এবং মোট উইকেটের অর্ধেক বোল্ড আউট হলো। এই দলের কতজন কট আউট হলো?",
+      "back": "৩ জন",
+      "mnemonic": "ক্রিকেট দলের মোট উইকেট = ১০টি। অর্ধেক অর্থাৎ ৫ জন বোল্ড আউট। বাকি ৫টি উইকেটে ধরি স্ট্যাম্প আউট = x জন এবং কট আউট = ১.৫x জন। শর্তমতে, x + ১.৫x = ৫ ⇒ ২.",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-05",
+      "front": "যদি a³ - b³ = 513 এবং a - b = 3 হয়, তবে ab এর মান কত?",
+      "back": "54",
+      "mnemonic": "সূত্র: a³ - b³ = (a - b)³ + 3ab(a - b) ⇒ 513 = 3³ + 3ab(3) ⇒ 513 = 27 + 9ab ⇒ 9ab = 486 ⇒ ab = 54।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-06",
+      "front": "(x + 3)(x - 3) কে x² - 6 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+      "back": "-3",
+      "mnemonic": "(x + 3)(x - 3) = x² - 9 = (x² - 6) - 3। একে (x² - 6) দিয়ে ভাগ করলে ভাগফল 1 এবং ভাগশেষ থাকে -3।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-07",
+      "front": "P এর মান কত হলে 4x² - Px + 9 একটি পূর্ণ বর্গ হবে?",
+      "back": "12",
+      "mnemonic": "4x² - Px + 9 = (2x)² - 2·(2x)·3 + 3² তুলনা করলে পাই, Px = 12x ⇒ P = 12।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-fc-08",
+      "front": "x² - 8x - 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল পূর্ণ বর্গ হবে?",
+      "back": "2xy",
+      "mnemonic": "(x + y - 4)² = x² + y² + 16 + 2xy - 8x - 8y। প্রদত্ত রাশিটিতে 2xy কম আছে, তাই 2xy যোগ করলে এটি পূর্ণবর্গ হবে।",
+      "tag": "Algebraic Expressions, Equations & Inequalities"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q1",
+      "question": "a + b = 5 এবং a - b = 3 হলে, ab এর মান কত?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: ab = {(a + b)/2}² - {(a - b)/2}² = (5/2)² - (3/2)² = 25/4 - 9/4 = 16/4 = 4। শর্টকাট: 4ab = (a+b)² - (a-b)² = 25 - 9 = 16 ⇒ ab = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q2",
+      "question": "যদি (x - 5)(a + x) = x² - 25 হয়, তবে a এর মান কত?",
+      "options": [
+        "-5",
+        "5",
+        "25",
+        "-25"
+      ],
+      "correctIndex": 1,
+      "explanation": "ডানপক্ষ x² - 25 = (x - 5)(x + 5)। সুতরাং (x - 5)(a + x) = (x - 5)(x + 5) ⇒ a + x = x + 5 ⇒ a = 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q3",
+      "question": "a + b + c = 0 হলে, a³ + b³ + c³ এর মান কত?",
+      "options": [
+        "abc",
+        "3abc",
+        "99",
+        "9abc"
+      ],
+      "correctIndex": 1,
+      "explanation": "a + b + c = 0 হলে a + b = -c। উভয় দিকে ঘন করে পাই: (a + b)³ = (-c)³ ⇒ a³ + b³ + 3ab(a + b) = -c³ ⇒ a³ + b³ + 3ab(-c) + c³ = 0 ⇒ a³ + b³ + c³ = 3abc।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q4",
+      "question": "প্রতিটি ক্রিকেট দলের যতজন স্ট্যাম্প আউট হলো তার দেড়গুণ কট আউট হলো এবং মোট উইকেটের অর্ধেক বোল্ড আউট হলো। এই দলের কতজন কট আউট হলো?",
+      "options": [
+        "৪ জন",
+        "৩ জন",
+        "২ জন",
+        "৫ জন"
+      ],
+      "correctIndex": 1,
+      "explanation": "ক্রিকেট দলের মোট উইকেট = ১০টি। অর্ধেক অর্থাৎ ৫ জন বোল্ড আউট। বাকি ৫টি উইকেটে ধরি স্ট্যাম্প আউট = x জন এবং কট আউট = ১.৫x জন। শর্তমতে, x + ১.৫x = ৫ ⇒ ২.৫x = ৫ ⇒ x = ২। সুতরাং কট আউট = ১.৫ × ২ = ৩ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • সমীকরণ গঠন"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q5",
+      "question": "যদি a³ - b³ = 513 এবং a - b = 3 হয়, তবে ab এর মান কত?",
+      "options": [
+        "54",
+        "35",
+        "45",
+        "55"
+      ],
+      "correctIndex": 0,
+      "explanation": "সূত্র: a³ - b³ = (a - b)³ + 3ab(a - b) ⇒ 513 = 3³ + 3ab(3) ⇒ 513 = 27 + 9ab ⇒ 9ab = 486 ⇒ ab = 54।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q6",
+      "question": "(x + 3)(x - 3) কে x² - 6 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+      "options": [
+        "-6",
+        "3",
+        "6",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + 3)(x - 3) = x² - 9 = (x² - 6) - 3। একে (x² - 6) দিয়ে ভাগ করলে ভাগফল 1 এবং ভাগশেষ থাকে -3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • বহুপদী ও ভাগশেষ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q7",
+      "question": "P এর মান কত হলে 4x² - Px + 9 একটি পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "16",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "4x² - Px + 9 = (2x)² - 2·(2x)·3 + 3² তুলনা করলে পাই, Px = 12x ⇒ P = 12।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q8",
+      "question": "x² - 8x - 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "6xy",
+        "8xy"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x + y - 4)² = x² + y² + 16 + 2xy - 8x - 8y। প্রদত্ত রাশিটিতে 2xy কম আছে, তাই 2xy যোগ করলে এটি পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q9",
+      "question": "2x² - x - 15 এর উৎপাদক কত?",
+      "options": [
+        "(x+6)(x-5)",
+        "(x-5)(x-6)",
+        "(x+3)(2x-5)",
+        "(2x+5)(x-3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "2x² - x - 15 = 2x² - 6x + 5x - 15 = 2x(x - 3) + 5(x - 3) = (2x + 5)(x - 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • উৎপাদকে বিশ্লেষণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q10",
+      "question": "যদি x³ + hx + 10 = 0 এর একটি সমাধান 2 হয়, তবে h এর মান কত?",
+      "options": [
+        "10",
+        "9",
+        "-9",
+        "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমীকরণটিতে x = 2 বসিয়ে পাই: 2³ + h(2) + 10 = 0 ⇒ 8 + 2h + 10 = 0 ⇒ 2h = -18 ⇒ h = -9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • বহুপদী সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q11",
+      "question": "(1/2){(a + b)² + (a - b)²} = কত?",
+      "options": [
+        "a² + b²",
+        "a² - b²",
+        "(a+b)²/2 - (a-b)²/2",
+        "(a + b)² + (a - b)²"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a + b)² + (a - b)² = 2(a² + b²)। সুতরাং (1/2) × 2(a² + b²) = a² + b²।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q12",
+      "question": "(2 + x) + 3 = 3(x + 2) হলে, x এর মান কত?",
+      "options": [
+        "-1/2",
+        "1/2",
+        "1/3",
+        "2/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "x + 5 = 3x + 6 ⇒ 3x - x = 5 - 6 ⇒ 2x = -1 ⇒ x = -1/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • সরল সমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q13",
+      "question": "a = 1, b = -1, c = 2, d = -2 হলে, a - (-b) - (-c) - (-d) এর মান কত?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "a - (-b) - (-c) - (-d) = a + b + c + d = 1 + (-1) + 2 + (-2) = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS • মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q14",
+      "question": "a + b + c = 9 এবং a² + b² + c² = 29 হলে, ab + bc + ca এর মান কত?",
+      "options": [
+        "52",
+        "46",
+        "26",
+        "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: (a+b+c)² = a²+b²+c² + 2(ab+bc+ca) ⇒ ab+bc+ca = (9² − 29)/2 = (81 − 29)/2 = 52/2 = 26।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q15",
+      "question": "(a² + b² - c² + 2ab) / (a² - b² + c² + 2ac) = কত?",
+      "options": [
+        "a + b + c",
+        "(a + b - c) / (a - b + c)",
+        "(a - b + c) / (a + b - c)",
+        "(a + b - c) / ((c + a)² - a²)"
+      ],
+      "correctIndex": 1,
+      "explanation": "লব = (a+b)² - c² = (a+b+c)(a+b-c) এবং হর = (a+c)² - b² = (a+c+b)(a+c-b)। কাটাকাটি করে পাই (a+b-c)/(a-b+c)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Algebraic Fractions"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q16",
+      "question": "যদি x² + px + 6 = 0 এর মূল দুটি সমান এবং p > 0 হয়, তবে p এর মান কত?",
+      "options": [
+        "√48",
+        "0",
+        "√6",
+        "√24"
+      ],
+      "correctIndex": 3,
+      "explanation": "মূলদ্বয় সমান হলে নিশ্চায়ক p² - 4(1)(6) = 0 ⇒ p² = 24 ⇒ p = √24 (যেহেতু p > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Quadratic Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q17",
+      "question": "একটি কাঠের টুকরার দৈর্ঘ্য আরেকটি টুকরার দৈর্ঘ্যের ৩ গুণ। টুকরা দুটো সংযুক্ত করা হলে সংযুক্ত টুকরাটির দৈর্ঘ্য ছোট টুকরার চাইতে কত গুণ বড় হবে?",
+      "options": [
+        "৩ গুণ",
+        "৪ গুণ",
+        "৫ গুণ",
+        "৮ গুণ"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছোট টুকরা x হলে বড় টুকরা ৩x। সংযুক্ত টুকরার দৈর্ঘ্য = x + ৩x = ৪x, যা ছোট টুকরার ৪ গুণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Linear Word Problems"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q18",
+      "question": "x - [x - {x - (x + 1)}] এর মান কত?",
+      "options": [
+        "x + 1",
+        "1",
+        "-1",
+        "x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x - [x - {x - x - 1}] = x - [x - {-1}] = x - [x + 1] = x - x - 1 = -1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Algebraic Simplification"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q19",
+      "question": "একটি সংখ্যার তিনগুণের সাথে দ্বিগুণ যোগ করলে ৯০ হয়। সংখ্যাটি কত?",
+      "options": [
+        "১৬",
+        "১৮",
+        "২০",
+        "২৪"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংখ্যাটি x হলে, ৩x + ২x = ৯০ ⇒ ৫x = ৯০ ⇒ x = ১৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Linear Word Problems"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q20",
+      "question": "x + 5y = 16 এবং x = -3y হলে, y = ?",
+      "options": [
+        "24",
+        "-2",
+        "8",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "x = -3y বসিয়ে পাই: -3y + 5y = 16 ⇒ 2y = 16 ⇒ y = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q21",
+      "question": "'ক' ও 'খ' দুটি সংখ্যা। 'ক' এর ১/২ এবং 'খ' এর ১/৩ যোগ করলে ৪৫ হয়। 'খ' এর ১/২ এবং 'ক' এর ১/৫ যোগ করলে ৪০ হয়। 'ক' ও 'খ' এর মান কত?",
+      "options": [
+        "ক = ৫০, খ = ৬০",
+        "ক = ৬০, খ = ৫০",
+        "ক = ৪০, খ = ৪৮",
+        "ক = ৬০, খ = ৪৮"
+      ],
+      "correctIndex": 0,
+      "explanation": "অপশন টেস্ট: ক = ৫০ ও খ = ৬০ হলে ৫০/২ + ৬০/৩ = ২৫ + ২০ = ৪৫ এবং ৬০/২ + ৫০/৫ = ৩০ + ১০ = ৪০। উভয় শর্ত সিদ্ধ হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q22",
+      "question": "x/y এর সঙ্গে কত যোগ করলে যোগফল 2y/x হবে?",
+      "options": [
+        "(2y² - x²) / xy",
+        "(x² - 2y²) / xy",
+        "(x² + 2y²) / xy",
+        "(x² - y²) / xy"
+      ],
+      "correctIndex": 0,
+      "explanation": "নির্ণেয় রাশি = 2y/x − x/y = (2y² − x²) / xy।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Algebraic Fractions"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q23",
+      "question": "x + y = 12 এবং x - y = 2 হলে xy এর মান কত?",
+      "options": [
+        "35",
+        "140",
+        "70",
+        "144"
+      ],
+      "correctIndex": 0,
+      "explanation": "xy = {(x+y)² − (x−y)²} / 4 = (12² − 2²) / 4 = (144 − 4) / 4 = 140 / 4 = 35।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q24",
+      "question": "একটি প্রকৃত ভগ্নাংশের হর ও লবের অন্তর ২। হর ও লব উভয় থেকে ৩ বিয়োগ করলে যে ভগ্নাংশ পাওয়া যায়, তার সঙ্গে ১/৮ যোগ করলে যোগফল ১ হয়; ভগ্নাংশটি কত?",
+      "options": [
+        "৭/৯",
+        "৯/১১",
+        "১১/১৩",
+        "১৩/১৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "অপশন খ (৯/১১) থেকে পাই: (৯−৩)/(১১−৩) = ৬/৮ = ৩/৪। মূল প্রশ্নে ১/৪ যোগের কথা ছিল (৩/৪ + ১/৪ = ১); মুদ্রণ প্রমাদে ১/৮ লেখা হয়েছে (১/৮ ধরলে উত্তর হতো ১৭/১৯, যা অপশনে নেই)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Fractional Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q25",
+      "question": "x + y = 7 এবং xy = 10 হলে, (x − y)² এর মান কত?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: (x − y)² = (x + y)² − 4xy = 7² − 4 × 10 = 49 − 40 = 9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • বীজগাণিতিক সূত্রাবলি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q26",
+      "question": "2x² + x − 15 এর উৎপাদক কোনটি-",
+      "options": [
+        "(x + 3)(2x − 5)",
+        "(x − 3)(2x − 5)",
+        "(x − 3)(2x + 5)",
+        "(x + 3)(2x + 5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "2x² + x − 15 = 2x² + 6x − 5x − 15 = 2x(x + 3) − 5(x + 3) = (x + 3)(2x − 5)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS • উৎপাদকে বিশ্লেষণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q27",
+      "question": "x + 1/x = √3 হলে, x³ + 1/x³ এর মান কত?",
+      "options": [
+        "2",
+        "4",
+        "0",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = (√3)³ − 3√3 = 3√3 − 3√3 = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q28",
+      "question": "x² − 11x + 30 এবং x³ − 4x² − 2x − 15 এর গ.সা.গু কত?",
+      "options": [
+        "x − 5",
+        "x − 6",
+        "x² + x + 3",
+        "x² − x + 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "১ম রাশি: x² − 11x + 30 = (x − 5)(x − 6)। ২য় রাশিতে x = 5 বসালে 125 − 100 − 10 − 15 = 0 হয়, অর্থাৎ (x − 5) এর একটি উৎপাদক (x³ − 4x² − 2x − 15 = (x − 5)(x² + x + 3))। অতএব গ.সা.গু = x − 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • বীজগাণিতিক গ.সা.গু ও ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q29",
+      "question": "a + 1/a = √3 হলে, a² + 1/a² এর মান কত?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: a² + 1/a² = (a + 1/a)² − 2 = (√3)² − 2 = 3 − 2 = 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q30",
+      "question": "x + y = 8, x − y = 6 হলে, x² + y² এর মান কত?",
+      "options": [
+        "40",
+        "60",
+        "50",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: x² + y² = ½[(x + y)² + (x − y)²] = ½(8² + 6²) = ½(64 + 36) = 50।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q31",
+      "question": "x² − 8x − 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণবর্গ হবে-",
+      "options": [
+        "−2xy",
+        "8xy",
+        "6xy",
+        "2xy"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + y − 4)² = x² + y² + 16 + 2xy − 8x − 8y। প্রদত্ত রাশিতে কেবল 2xy অনুপস্থিত, তাই 2xy যোগ করলে রাশিটি (x + y − 4)² আকারে পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q32",
+      "question": "x² − y² + 2y − 1 এর একটি উৎপাদক",
+      "options": [
+        "x + y + 1",
+        "x − y",
+        "x + y − 1",
+        "x − y − 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² − (y² − 2y + 1) = x² − (y − 1)² = (x + y − 1)(x − y + 1)। অতএব একটি উৎপাদক (x + y − 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • উৎপাদকে বিশ্লেষণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q33",
+      "question": "শিক্ষা সফরে যাওয়ার জন্য ২৪০০ টাকায় বাস ভাড়া করা হলো, এবং প্রত্যেক ছাত্র-ছাত্রী সমান ভাড়া বহন করবে ঠিক হলো। অতিরিক্ত ১০ জন ছাত্রছাত্রী যাওয়ায় প্রতিজনের ভাড়া ৮ টাকা কমে গেলো। বাসে কত জন ছাত্রছাত্রী গিয়েছিলো?",
+      "options": [
+        "৪০ জন",
+        "৪৮ জন",
+        "৫০ জন",
+        "৬০ জন"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি পূর্বে ছাত্রছাত্রী ছিল x জন। ২৪০০/x − ২৪০০/(x + ১০) = ৮ ⇒ ৩০০০ = x(x + ১০) ⇒ x = ৫০। অতএব বাসে গিয়েছিল = ৫০ + ১০ = ৬০ জন। (যাচাই: ২৪০০/৫০ − ২৪০০/৬০ = ৪৮ − ৪০ = ৮)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • দ্বিঘাত সমীকরণ ও বাস্তব সমস্যা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q34",
+      "question": "যদি (x − y)² = 14 এবং xy = 2 হয়, তবে x² + y² = কত?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: x² + y² = (x − y)² + 2xy = 14 + 2(2) = 18।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • বীজগাণিতিক সূত্রাবলি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q35",
+      "question": "৪০ সংখ্যাটি a হতে ১১ কম। গাণিতিক আকারে প্রকাশ করলে কি হবে?",
+      "options": [
+        "a + ১১ = ৪০",
+        "a + ৪০ = ১১",
+        "a = ৪০ + ১১",
+        "a = ৪০ + ১"
+      ],
+      "correctIndex": 2,
+      "explanation": "৪০ সংখ্যাটি a হতে ১১ কম অর্থাৎ ৪০ = a − ১১ ⇒ a = ৪০ + ১১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS • বীজগাণিতিক সমীকরণ গঠন"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q36",
+      "question": "x > y এবং z < 0 হলে নিচের কোনটি সঠিক?",
+      "options": [
+        "xz > yz",
+        "x/z > y/z",
+        "z/x < z/y",
+        "xz < yz"
+      ],
+      "correctIndex": 3,
+      "explanation": "অসমতার উভয় পক্ষকে ঋণাত্মক সংখ্যা (z < 0) দিয়ে গুণ বা ভাগ করলে অসমতার চিহ্ন উল্টে যায়। তাই x > y থেকে z গুণ করে পাই xz < yz। উদাহরণ: x = 2, y = 1, z = -1 ধরলে xz = -2 < -1 = yz।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • অসমতা (Inequalities)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q37",
+      "question": "a + 1/a = 3 হলে a³ + 1/a³ এর মান কত?",
+      "options": [
+        "9",
+        "18",
+        "27",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "সূত্র: a³ + 1/a³ = (a + 1/a)³ - 3(a + 1/a) = 3³ - 3×3 = 27 - 9 = 18। শর্টকাট: k³ - 3k = 27 - 9 = 18। (বি.দ্র.: মূল ৩০তম বিসিএস প্রশ্নে মুদ্রণত্রুটিবশত 'a - 1/a = 3' ছাপা হয়েছিল; সঠিক প্রশ্ন 'a + 1/a = 3' ধরে উত্তর 18)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • বীজগাণিতিক মান নির্ণয় (Algebraic Values)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q38",
+      "question": "a + b = 7 এবং a² + b² = 25 হলে নিচের কোনটি ab এর মান হবে?",
+      "options": [
+        "12",
+        "10",
+        "6",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 0,
+      "explanation": "2ab = (a + b)² - (a² + b²) = 7² - 25 = 49 - 25 = 24 ⇒ ab = 24 ÷ 2 = 12। শর্টকাট: (3, 4) জোড় ধরলে 3 + 4 = 7 ও 9 + 16 = 25 মেলে, তাই ab = 3 × 4 = 12।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • বীজগাণিতিক সূত্রাবলি (Algebraic Identities)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q39",
+      "question": "3x³ + 2x² - 21x - 20 রাশিটির একটি উৎপাদক হচ্ছে—",
+      "options": [
+        "x + 2",
+        "x - 2",
+        "x + 1",
+        "x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভাগশেষ উপপাদ্য অনুযায়ী, x = -1 বসালে: 3(-1)³ + 2(-1)² - 21(-1) - 20 = -3 + 2 + 21 - 20 = 0। তাই x - (-1) = x + 1 একটি উৎপাদক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • উৎপাদকে বিশ্লেষণ (Factorization)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q40",
+      "question": "(4x² - 16) এবং 6x² + 24x + 24 এর গ.সা.গু—",
+      "options": [
+        "x + 2",
+        "x + 4",
+        "x - 2",
+        "2(x + 2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রাশি: 4(x² - 4) = 2 × 2(x + 2)(x - 2)। ২য় রাশি: 6(x² + 4x + 4) = 2 × 3(x + 2)²। সাধারণ উৎপাদকগুলোর গুণফল বা গ.সা.গু = 2(x + 2)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • বীজগাণিতিক গ.সা.গু (Algebraic GCD)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q41",
+      "question": "x³ - x² কে x - 2 দ্বারা ভাগ করলে অবশেষ থাকবে—",
+      "options": [
+        "2",
+        "4",
+        "-6",
+        "-8"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভাজক x - 2 = 0 ⇒ x = 2। রাশিতে x = 2 বসিয়ে পাই: 2³ - 2² = 8 - 4 = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • ভাগশেষ উপপাদ্য (Remainder Theorem)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q42",
+      "question": "যদি a² + 1/a² = 51 হয়, তবে a - 1/a এর মান কত?",
+      "options": [
+        "±9",
+        "±7",
+        "±5",
+        "±3"
+      ],
+      "correctIndex": 1,
+      "explanation": "(a - 1/a)² = a² + 1/a² - 2 = 51 - 2 = 49 ⇒ a - 1/a = ±√49 = ±7।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • বীজগাণিতিক মান নির্ণয় (Algebraic Values)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q43",
+      "question": "দুইটি সংখ্যার যোগফল 48 এবং তাদের গুণফল 432, তবে বড় সংখ্যাটি কত?",
+      "options": [
+        "36",
+        "37",
+        "38",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "অপশন টেস্ট/উৎপাদক: 36 × 12 = 432 এবং 36 + 12 = 48। অথবা (a - b)² = 48² - 4×432 = 2304 - 1728 = 576 ⇒ a - b = 24 ⇒ বড় সংখ্যা = (48 + 24)/2 = 36।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • সংখ্যা সমস্যা (Number Problems)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q44",
+      "question": "3x - 7y + 10 = 0 এবং y - 2x - 3 = 0 এর সমাধান—",
+      "options": [
+        "x = 1, y = -1",
+        "x = 1, y = 1",
+        "x = -1, y = -1",
+        "x = -1, y = 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "২য় সমীকরণ থেকে y = 2x + 3। ১ম সমীকরণে বসিয়ে: 3x - 7(2x + 3) + 10 = 0 ⇒ -11x - 11 = 0 ⇒ x = -1 এবং y = 2(-1) + 3 = 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • সহসমীকরণ (Simultaneous Equations)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q45",
+      "question": "যদি a + b = 2, ab = 1 হয়, তবে a এবং b এর মান যথাক্রমে—",
+      "options": [
+        "(0, 2)",
+        "(1, 1)",
+        "(-1, 3)",
+        "(-3, -4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "(a - b)² = (a + b)² - 4ab = 2² - 4(1) = 0 ⇒ a = b। যেহেতু a + b = 2, তাই a = 1 এবং b = 1। শর্টকাট: অপশন টেস্টে 1 + 1 = 2 ও 1 × 1 = 1 মেলে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • বীজগাণিতিক সমীকরণ (Algebraic Equations)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q46",
+      "question": "x² - 8x - 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "6xy",
+        "8xy"
+      ],
+      "correctIndex": 1,
+      "explanation": "রাশিটি = (x + y)² - 2xy - 8(x + y) + 4² = (x + y - 4)² - 2xy। অতএব এর সাথে 2xy যোগ করলে যোগফল (x + y - 4)² পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • পূর্ণবর্গ রাশি (Perfect Square Expressions)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q47",
+      "question": "x² - y² + 2y - 1 এর একটি উৎপাদক—",
+      "options": [
+        "x² + y² + 1",
+        "x - y",
+        "x + y - 1",
+        "x - y - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² - (y² - 2y + 1) = x² - (y - 1)² = (x + y - 1)(x - y + 1)। তাই একটি উৎপাদক (x + y - 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • উৎপাদকে বিশ্লেষণ (Factorization)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q48",
+      "question": "x³ + x²y, x²y + xy² এর ল.সা.গু কোনটি?",
+      "options": [
+        "xy",
+        "x + y",
+        "xy(x + y)",
+        "x²y(x + y)"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম রাশি = x²(x + y), ২য় রাশি = xy(x + y)। সর্বোচ্চ ঘাতসহ সকল উৎপাদকের গুণফল বা ল.সা.গু = x²y(x + y)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বীজগাণিতিক ল.সা.গু (Algebraic LCM)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q49",
+      "question": "x - 1/x = 7 হলে, x³ - (1/x)³ এর মান কত?",
+      "options": [
+        "334",
+        "154",
+        "364",
+        "512"
+      ],
+      "correctIndex": 2,
+      "explanation": "x³ - 1/x³ = (x - 1/x)³ + 3(x - 1/x) = 7³ + 3×7 = 343 + 21 = 364। শর্টকাট: k³ + 3k = 343 + 21 = 364।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS • বীজগাণিতিক মান নির্ণয় (Algebraic Values)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q50",
+      "question": "(x - y, 3) = (0, x + 2y) হলে (x, y) = কত?",
+      "options": [
+        "(1, 1)",
+        "(1, 3)",
+        "(-1, -1)",
+        "(-3, 1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "ক্রমজোড়ের শর্তানুযায়ী x - y = 0 ⇒ x = y এবং x + 2y = 3। x = y বসিয়ে পাই 3y = 3 ⇒ y = 1 ও x = 1। তাই (x, y) = (1, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • ক্রমজোড় ও সহসমীকরণ (Ordered Pairs & Simultaneous Equations)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q51",
+      "question": "x/y এর সাথে কত যোগ করলে যোগফল y/x হবে?",
+      "options": [
+        "(x² - y²)/(xy)",
+        "(2x² - y²)/(xy)",
+        "(y² - x²)/(xy)",
+        "(x² - 2y²)/(xy)"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্ণেয় যোগফল থেকে প্রদত্ত রাশি বিয়োগ করে: y/x - x/y = (y² - x²)/(xy)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • বীজগাণিতিক ভগ্নাংশ (Algebraic Fractions)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q52",
+      "question": "x + y = 2, x² + y² = 4 হলে, x³ + y³ = কত?",
+      "options": [
+        "8",
+        "9",
+        "16",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "2xy = (x + y)² - (x² + y²) = 2² - 4 = 0 ⇒ xy = 0।\nঅতএব, x³ + y³ = (x + y)³ - 3xy(x + y) = 2³ - 0 = 8।\nশর্টকাট: x = 2, y = 0 ধরলে 2³ + 0³ = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • বীজগাণিতিক রাশির মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q53",
+      "question": "একটি শ্রেণীতে যতজন ছাত্র-ছাত্রী আছে, প্রত্যেকে তত পয়সার চেয়ে আরও ২৫ পয়সা বেশি করে চাঁদা দেওয়ায় মোট ৭৫ টাকা উঠল। ঐ শ্রেণীতে ছাত্র-ছাত্রীর সংখ্যা কত?",
+      "options": [
+        "৭০",
+        "৮৫",
+        "৭৫",
+        "১০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, ছাত্র-ছাত্রীর সংখ্যা x। প্রত্যেকে (x + ২৫) পয়সা দিলে, x(x + ২৫) = ৭৫ × ১০০ = ৭৫০০।\n⇒ x² + ২৫x - ৭৫০০ = 0 ⇒ (x + ১০০)(x - ৭৫) = 0 ⇒ x = ৭৫।\nঅপশন টেস্ট: ৭৫ × (৭৫ + ২৫) = ৭৫ × ১০০ = ৭৫০০ পয়সা = ৭৫ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • দ্বিঘাত সমীকরণ গঠন ও সমাধান"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q54",
+      "question": "মামুন 240 টাকায় একই রকম কতগুলি কলম কিনে দেখল যে, যদি সে একটি কলম বেশি পেত তাহলে প্রতিটির কলমের মূল্য 1 টাকা কম পড়ত। সে কতগুলি কলম কিনেছিল?",
+      "options": [
+        "13 টি",
+        "14 টি",
+        "15 টি",
+        "16 টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধরি, সে xটি কলম কিনেছিল। শর্তমতে, 240/x - 240/(x + 1) = 1 ⇒ x(x + 1) = 240।\n240 = 15 × 16 হওয়ায় x = 15 টি।\nঅপশন টেস্ট: 240/15 = 16 টাকা, 240/16 = 15 টাকা (পার্থক্য 1 টাকা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • সমীকরণ গঠন (মূল্য ও সংখ্যা)"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q55",
+      "question": "x - y = 2 এবং xy = 24 হলে, x এর ধনাত্মক মানটি-",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + y)² = (x - y)² + 4xy = 2² + 4×24 = 4 + 96 = 100 ⇒ x + y = ±10।\nx + y = 10 ও x - y = 2 যোগ করলে 2x = 12 ⇒ x = 6 (ধনাত্মক মান)।\nশর্টকাট: 24 = 6 × 4 যেখানে 6 - 4 = 2; তাই x = 6।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • বীজগাণিতিক সূত্র ও মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q56",
+      "question": "3/x + 4/(x + 1) = 2 হলে, x এর মান কত-",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "অপশন টেস্ট: x = 3 বসালে 3/3 + 4/(3 + 1) = 1 + 1 = 2 (সিদ্ধ হয়)।\nবীজগাণিতিকভাবে: 3(x + 1) + 4x = 2x(x + 1) ⇒ 2x² - 5x - 3 = 0 ⇒ (x - 3)(2x + 1) = 0 ⇒ x = 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • ভগ্নাংশ সমীকরণ সমাধান"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q57",
+      "question": "|x - 3| < 5 হলে-",
+      "options": [
+        "2 < x < 8",
+        "-2 < x < 8",
+        "-8 < x < -2",
+        "-4 < x < -2"
+      ],
+      "correctIndex": 1,
+      "explanation": "|x - 3| < 5 ⇒ -5 < x - 3 < 5।\nসব পাশে 3 যোগ করে পাই: -5 + 3 < x < 5 + 3 ⇒ -2 < x < 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • পরম মান ও অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q58",
+      "question": "x - 1/x = 1 হলে x³ - 1/x³ এর মান কত?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "x³ - 1/x³ = (x - 1/x)³ + 3(x - 1/x) = 1³ + 3×1 = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • ঘন সংক্রান্ত বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q59",
+      "question": "a - [a - {a - (a - (a - 1))}] = কত?",
+      "options": [
+        "1",
+        "-1",
+        "a - 1",
+        "a + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধাপে ধাপে বন্ধনী খুললে: a - (a - 1) = 1 ⇒ {a - 1} ⇒ [a - (a - 1)] = 1 ⇒ a - 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • বন্ধনীর সরলীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q60",
+      "question": "x² + y² = 185, x - y = 3 এর একটি সমাধান হলো ?",
+      "options": [
+        "(7, 4)",
+        "(9, 6)",
+        "(10, 7)",
+        "(11, 8)"
+      ],
+      "correctIndex": 3,
+      "explanation": "অপশন টেস্ট: (11, 8) এর জন্য 11 - 8 = 3 এবং 11² + 8² = 121 + 64 = 185।\n(অথবা 2xy = 185 - 9 = 176 ⇒ (x + y)² = 185 + 176 = 361 ⇒ x + y = 19 ⇒ x = 11, y = 8)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS • সহসমীকরণ ও মান যাচাই"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q61",
+      "question": "x² - 3x + 1 = 0 হলে (x² - 1/x²) এর মান কত?",
+      "options": [
+        "5√3",
+        "3√5",
+        "4√5",
+        "6√5"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1 = 3x ⇒ x + 1/x = 3।\nতাই x - 1/x = √((x + 1/x)² - 4) = √(9 - 4) = √5।\nঅতএব x² - 1/x² = (x + 1/x)(x - 1/x) = 3√5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • বীজগাণিতিক রাশির মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q62",
+      "question": "x² - 5x + 6 < 0 হলে সমাধান কোনটি?",
+      "options": [
+        "2 < x < 3",
+        "-3 < x < -2",
+        "x < 2",
+        "x < 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "উৎপাদকে বিশ্লেষণ করে: (x - 2)(x - 3) < 0।\nদুটি উৎপাদকের গুণফল ঋণাত্মক হওয়ায় x-এর মান 2 ও 3-এর মাঝে থাকবে: 2 < x < 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q63",
+      "question": "x = √3 + √2 হলে, x³ + 1/x³ এর মান কত?",
+      "options": [
+        "3√2",
+        "18√3",
+        "12√3",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "x = √3 + √2 এবং (√3)² − (√2)² = 1 হওয়ায় 1/x = √3 − √2। সুতরাং x + 1/x = 2√3। শর্টকাট: k = x + 1/x হলে x³ + 1/x³ = k³ − 3k = (2√3)³ − 3(2√3) = 24√3 − 6√3 = 18√3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • বীজগাণিতিক রাশির ঘন"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q64",
+      "question": "বাস্তব সংখ্যায় |2x − 3| ≤ 1 অসমতাটির সমাধান কী?",
+      "options": [
+        "1 < x < 2",
+        "x ≤ 1",
+        "1 ≤ x ≤ 2",
+        "−1 ≤ x ≤ 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "|2x − 3| ≤ 1 ⇒ −1 ≤ 2x − 3 ≤ 1। সব পক্ষে ৩ যোগ করে পাই 2 ≤ 2x ≤ 4। ২ দিয়ে ভাগ করে পাই 1 ≤ x ≤ 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q65",
+      "question": "|1 − 2x| < 1 হলে এর সমাধান কত?",
+      "options": [
+        "−2 < x < 1",
+        "−1 < x < 0",
+        "0 < x < 1",
+        "−1 < x < 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "|1 − 2x| < 1 ⇒ −1 < 1 − 2x < 1 ⇒ −2 < −2x < 0। −2 দিয়ে ভাগ করলে অসমতার চিহ্ন উল্টে যায়: 0 < x < 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q66",
+      "question": "((০.৯)³ + (০.৪)³) / (০.৯ + ০.৪) এর মান কত?",
+      "options": [
+        "০.৩৬",
+        "০.৫১",
+        "০.৮১",
+        "০.৬১"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: (a³ + b³)/(a + b) = a² − ab + b²। এখানে a = ০.৯ ও b = ০.৪ বসালে পাই (০.৯)² − (০.৯ × ০.৪) + (০.৪)² = ০.৮১ − ০.৩৬ + ০.১৬ = ০.৬১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • বীজগাণিতিক সূত্রের প্রয়োগ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q67",
+      "question": "3x − 2 > 2x − 1 এর সমাধান সেট কোনটি?",
+      "options": [
+        "(1, ∞)",
+        "[1, ∞)",
+        "{1/2, ∞}",
+        "{−1, ∞}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3x − 2 > 2x − 1 ⇒ 3x − 2x > 2 − 1 ⇒ x > 1। যেহেতু x strictly ১-এর বড়, তাই খোলা ব্যবধি (1, ∞) সঠিক সমাধান। (বইয়ের মুদ্রণে ক ও খ উভয়ই {1, ∞} ছাপা হয়েছিল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • অসমতার সমাধান সেট"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q68",
+      "question": "6x² − 7x − 4 = 0 সমীকরণে মূলদ্বয়ের প্রকৃতি কোনটি?",
+      "options": [
+        "বাস্তব ও সমান",
+        "বাস্তব ও অসমান",
+        "অবাস্তব",
+        "পূর্ণ বর্গসংখ্যা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ax² + bx + c = 0-এর সাথে তুলনা করে a = 6, b = −7, c = −4। নিশ্চায়ক D = b² − 4ac = (−7)² − 4(6)(−4) = 49 + 96 = 145 > 0 (এবং পূর্ণবর্গ নয়)। যেহেতু D > 0, মূলদ্বয় বাস্তব ও অসমান।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • দ্বিঘাত সমীকরণের মূলের প্রকৃতি"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q69",
+      "question": "যদি x⁴ − x² + 1 = 0 হয়, তবে x³ + 1/x³ = ?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "x² দিয়ে ভাগ করে পাই x² + 1/x² = 1 ⇒ (x + 1/x)² = 1 + 2 = 3 ⇒ x + 1/x = ±√3। অতএব x³ + 1/x³ = (±√3)³ − 3(±√3) = 0। শর্টকাট: x² − 1 + 1/x² = 0 হলে উভয় পক্ষে (x + 1/x) গুণ করলে x³ + 1/x³ = 0 পাওয়া যায়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • বীজগাণিতিক রাশির মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q70",
+      "question": "|x − 2| < 3 হলে m এবং n এর কোন মানের জন্য m < 3x + 5 < n হবে?",
+      "options": [
+        "m = 1, n = 10",
+        "m = 2, n = 20",
+        "m = 3, n = 30",
+        "m = 4, n = 40"
+      ],
+      "correctIndex": 1,
+      "explanation": "|x − 2| < 3 ⇒ −3 < x − 2 < 3 ⇒ −1 < x < 5। ৩ দ্বারা গুণ করে −3 < 3x < 15 এবং ৫ যোগ করে 2 < 3x + 5 < 20। অতএব m = 2, n = 20।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q71",
+      "question": "x + 2^(1/3) + 2^(2/3) = 0 হলে x³ + 6 এর মান কত?",
+      "options": [
+        "4x",
+        "6x",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "x = −(2^(1/3) + 2^(2/3))। উভয় পক্ষে ঘন করে পাই x³ = −[2 + 4 + 3·2^(1/3)·2^(2/3)(2^(1/3) + 2^(2/3))] = −[6 + 3·2·(−x)] = −6 + 6x। অতএব x³ + 6 = 6x।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • ঘন সংক্রান্ত বীজগাণিতিক সমস্যা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q72",
+      "question": "a + b = 7 এবং ab = 12 হলে 1/a² + 1/b² এর মান কত?",
+      "options": [
+        "3/25",
+        "25/144",
+        "31/144",
+        "11/9"
+      ],
+      "correctIndex": 1,
+      "explanation": "শর্টকাট: ৩ + ৪ = ৭ এবং ৩ × ৪ = ১২ হওয়ায় a, b = ৩, ৪। অতএব 1/3² + 1/4² = 1/9 + 1/16 = 25/144। (সূত্র: [(a + b)² − 2ab]/(ab)² = (49 − 24)/144 = 25/144)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "41st BCS • বীজগাণিতিক রাশির মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q73",
+      "question": "x² − 3x − 10 > 0 অসমতাটির সমাধান কত?",
+      "options": [
+        "(−∞, −1) ∪ (4, +∞)",
+        "(−∞, −2) ∪ (5, +∞)",
+        "(∞, 2) ∪ (5, +∞)",
+        "(−5, −∞) ∪ (∞, 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² − 3x − 10 > 0 ⇒ (x − 5)(x + 2) > 0।\nসন্ধিবিন্দু −2 ও 5। ধনাত্মক মানের জন্য x < −2 অথবা x > 5।\n∴ সমাধান: (−∞, −2) ∪ (5, +∞)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q74",
+      "question": "বাস্তব সংখ্যায় 1/(3x − 5) < 1/3 অসমতাটির সমাধান—",
+      "options": [
+        "−∞ < x < 5/3",
+        "8/3 < x < ∞",
+        "−∞ < x < 5/2 অথবা 8/3 < x < ∞",
+        "−∞ < x < 5/2 এবং 8/3 < x < ∞"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধনাত্মক ক্ষেত্রে 3x − 5 > 0 ⇒ 3x − 5 > 3 ⇒ 3x > 8 ⇒ x > 8/3 অর্থাৎ 8/3 < x < ∞।\n(ঋণাত্মক ক্ষেত্রে x < 5/3 হলেও গ ও ঘ অপশনে ৫/৩-এর স্থলে ৫/২ থাকায় সঠিক উত্তর খ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • ভগ্নাংশ অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q75",
+      "question": "x = √4 + √3 হলে x³ + 1/x³ এর মান কত?",
+      "options": [
+        "5√3",
+        "52",
+        "5√2",
+        "2√5"
+      ],
+      "correctIndex": 1,
+      "explanation": "x = √4 + √3 ⇒ 1/x = √4 − √3 (যেহেতু 4 − 3 = 1)।\n∴ x + 1/x = 2√4 = 4।\nসুতরাং x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 4³ − 3×4 = 64 − 12 = 52।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q76",
+      "question": "5x − x² − 6 > 0 হলে, নিচের কোনটি সঠিক?",
+      "options": [
+        "x > 3, x < 2",
+        "2 > x > 3",
+        "x < 2",
+        "2 < x < 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "5x − x² − 6 > 0 ⇒ x² − 5x + 6 < 0 ⇒ (x − 2)(x − 3) < 0।\nগুণফল ঋণাত্মক হওয়ায় x মান ২ ও ৩-এর মধ্যবর্তী হবে: 2 < x < 3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q77",
+      "question": "(x − 2)/(x − 1) + 1/(x − 1) − 2 = 0 এর সমাধান সেট কোনটি?",
+      "options": [
+        "{φ}",
+        "{1}",
+        "{−1}",
+        "{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(x − 2 + 1)/(x − 1) = 2 ⇒ (x − 1)/(x − 1) = 2।\nx ≠ 1 শর্তে বামপক্ষ = 1 ≠ 2, যা অসম্ভব। x = 1 বসালেও হর শূন্য হয়।\n∴ সমাধান সেট ফাঁকা সেট {φ}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS • সমাধান সেট"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q78",
+      "question": "বাস্তব সংখ্যায় |3x + 2| < 7 অসমতাটির সমাধান:",
+      "options": [
+        "−3 < x < 3",
+        "−5/3 < x < 5/3",
+        "−3 < x < 5/3",
+        "5/3 < x < −5/3"
+      ],
+      "correctIndex": 2,
+      "explanation": "|3x + 2| < 7 ⇒ −7 < 3x + 2 < 7\n⇒ −9 < 3x < 5 ⇒ −3 < x < 5/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • পরম মান অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q79",
+      "question": "x²y + xy² এবং x² + xy রাশিদ্বয়ের ল.সা.গু এবং গ.সা.গু এর গুণফল কত?",
+      "options": [
+        "x²y²(x + y)",
+        "xy(x² + y²)",
+        "x²y(x + y)²",
+        "xy²(x² + y)"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ম রাশি = xy(x + y), ২য় রাশি = x(x + y)।\nরাশিদ্বয়ের ল.সা.গু × গ.সা.গু = রাশিদ্বয়ের গুণফল = xy(x + y) × x(x + y) = x²y(x + y)²।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • ল.সা.গু ও গ.সা.গু"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q80",
+      "question": "(x + 5)² = x² + bx + c সমীকরণে b ও c এর মান কত হলে সমীকরণটির অভেদ হবে?",
+      "options": [
+        "3, 10",
+        "10, 15",
+        "15, 25",
+        "10, 25"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + 5)² = x² + 10x + 25।\nউভয় পক্ষের সহগ তুলনা করে: b = 10, c = 25।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • বীজগাণিতিক অভেদ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q81",
+      "question": "p + q = 5 এবং p − q = 3 হলে p² + q² এর মান কত?",
+      "options": [
+        "8",
+        "17",
+        "19",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "2(p² + q²) = (p + q)² + (p − q)² = 5² + 3² = 25 + 9 = 34।\n∴ p² + q² = 34 ÷ 2 = 17।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q82",
+      "question": "x² − 7x + 12 ≤ 0 এর সমাধান সেট...",
+      "options": [
+        "(∞, 3]",
+        "(3, 4)",
+        "[3, 4]",
+        "[4, ∞)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² − 7x + 12 ≤ 0 ⇒ (x − 3)(x − 4) ≤ 0।\n≤ চিহ্ন থাকায় প্রান্তবিন্দু 3 ও 4 অন্তর্ভুক্ত হবে। ∴ সমাধান সেট: [3, 4]।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q83",
+      "question": "x² + y² + z² = 2, xy + yz + zx = 1 হলে (x + 2y)² + (y + 2z)² + (z + 2x)² এর মান কত?",
+      "options": [
+        "12",
+        "19",
+        "16",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x+2y)² + (y+2z)² + (z+2x)² = 5(x² + y² + z²) + 4(xy + yz + zx) = 5(2) + 4(1) = 10 + 4 = 14।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q84",
+      "question": "3x − y = 3, 5x + y = 21 হলে (x, y) এর মান কত?",
+      "options": [
+        "(2, 5)",
+        "(2, 6)",
+        "(3, 5)",
+        "(3, 6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমীকরণ দুটি যোগ করে: 8x = 24 ⇒ x = 3।\n5(3) + y = 21 ⇒ y = 6। ∴ (x, y) = (3, 6)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • সরল সহসমীকরণ"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q85",
+      "question": "যদি x = √5 + √3 হয়, তবে x³ + 8/x³ এর মান কত?",
+      "options": [
+        "18√5",
+        "22√5",
+        "28√5",
+        "32√5"
+      ],
+      "correctIndex": 2,
+      "explanation": "1/x = 1/(√5 + √3) = (√5 − √3)/2 ⇒ 2/x = √5 − √3। সুতরাং x + 2/x = 2√5। অতএব, x³ + (2/x)³ = (x + 2/x)³ − 3·x·(2/x)(x + 2/x) = (2√5)³ − 6(2√5) = 40√5 − 12√5 = 28√5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q86",
+      "question": "|x − 5| < 2, x ∈ ℕ অসমতাটির সমাধান সেট কোনটি?",
+      "options": [
+        "(3, 7)",
+        "[3, 7]",
+        "{4, 5, 6}",
+        "{3, 4, 5, 6, 7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "|x − 5| < 2 ⇒ −2 < x − 5 < 2 ⇒ 3 < x < 7। যেহেতু x ∈ ℕ (স্বাভাবিক সংখ্যা), তাই সমাধান সেট = {4, 5, 6}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Absolute Value Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q87",
+      "question": "যদি 5x³ − 2x² + x + k = 0 এর একটি উৎপাদক (x − 3) হয়, তাহলে k এর মান কত?",
+      "options": [
+        "50",
+        "60",
+        "−120",
+        "−60"
+      ],
+      "correctIndex": 2,
+      "explanation": "(x − 3) উৎপাদক হওয়ায় x = 3 বসালে রাশিটির মান শূন্য হবে: 5(3)³ − 2(3)² + 3 + k = 0 ⇒ 135 − 18 + 3 + k = 0 ⇒ 120 + k = 0 ⇒ k = −120।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "47th BCS • Factor Theorem"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q88",
+      "question": "x + 1/x = 2 হলে x⁴ + 1/x⁴ এর মান কত?",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "শর্টকাট: x + 1/x = 2 হলে সর্বদা x = 1 হয়। তাই x⁴ + 1/x⁴ = 1⁴ + 1/1⁴ = 1 + 1 = 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Algebraic Values"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q89",
+      "question": "|3x − 4| ≤ 2 এর সমাধান:",
+      "options": [
+        "2/3 ≤ x ≤ 2",
+        "2/3 ≤ x < 2",
+        "2/3 < x ≤ 2",
+        "2/3 < x < 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "−2 ≤ 3x − 4 ≤ 2 ⇒ 2 ≤ 3x ≤ 6 ⇒ 2/3 ≤ x ≤ 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Absolute Value Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q90",
+      "question": "k এর মান কত হলে kx² + 3x + 4 রাশিটি পূর্ণবর্গ হবে?",
+      "options": [
+        "−16/9",
+        "−9/16",
+        "9/16",
+        "16/9"
+      ],
+      "correctIndex": 2,
+      "explanation": "পূর্ণবর্গ হওয়ার শর্ত, নিশ্চয়ক b² − 4ac = 0 ⇒ 3² − 4·k·4 = 0 ⇒ 16k = 9 ⇒ k = 9/16।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Quadratic Discriminant"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q91",
+      "question": "সমাধান করুন: 1/(x − 1) + 2/(x − 2) = 3/(x − 3)",
+      "options": [
+        "3/2",
+        "2/3",
+        "5/1",
+        "2/5"
+      ],
+      "correctIndex": 0,
+      "explanation": "(3x − 4)/{(x − 1)(x − 2)} = 3/(x − 3) ⇒ (3x − 4)(x − 3) = 3(x² − 3x + 2) ⇒ 3x² − 13x + 12 = 3x² − 9x + 6 ⇒ 4x = 6 ⇒ x = 3/2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Rational Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q92",
+      "question": "x² + 6x − 27 < 0 অসমতাটির সমাধান সেট নিচের কোনটি?",
+      "options": [
+        "[−9, 3)",
+        "[3, ∞)",
+        "(−9, 3)",
+        "(0, −9)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² + 9x − 3x − 27 < 0 ⇒ (x + 9)(x − 3) < 0 ⇒ −9 < x < 3। সমাধান সেট = (−9, 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Quadratic Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q93",
+      "question": "ax + by = a², bx − ay = ab এই সমীকরণের (x, y) এর মান কত?",
+      "options": [
+        "(a, b)",
+        "(b, a)",
+        "(0, a)",
+        "(a, 0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "(১ম সমীকরণ × a) + (২য় সমীকরণ × b) ⇒ x(a² + b²) = a(a² + b²) ⇒ x = a। x = a বসালে a² + by = a² ⇒ y = 0। অতএব (x, y) = (a, 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q94",
+      "question": "দুটি সংখ্যার ল.সা.গু 4x³ + 12x² − 16x − 48, গ.সা.গু 2x + 4। একটি সংখ্যা 4x² + 20x + 24 হলে, অপরটি কত?",
+      "options": [
+        "(x² − 4)",
+        "2(x² − 4)",
+        "4(x² − 4)",
+        "(x + 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "ল.সা.গু = 4(x² − 4)(x + 3), গ.সা.গু = 2(x + 2) এবং একটি সংখ্যা = 4(x + 2)(x + 3)। অপর সংখ্যা = {4(x² − 4)(x + 3) × 2(x + 2)} ÷ {4(x + 2)(x + 3)} = 2(x² − 4)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Algebraic LCM & HCF"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q95",
+      "question": "(x² − 2 + 1/x²)⁷ এর বিস্তৃতিতে মধ্যপদ কততম পদটি?",
+      "options": [
+        "পঞ্চম",
+        "সপ্তম",
+        "অষ্টম",
+        "নবম"
+      ],
+      "correctIndex": 2,
+      "explanation": "(x² − 2 + 1/x²)⁷ = {(x − 1/x)²}⁷ = (x − 1/x)¹⁴। এখানে ঘাত n = 14 (জোড়), তাই মধ্যপদ = (14/2 + 1) = অষ্টম পদ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Binomial Expansion"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q96",
+      "question": "2x² + 3x + 1 এর ক্ষুদ্রতম মান হবে?",
+      "options": [
+        "−3/4",
+        "−1/8",
+        "1/8",
+        "3/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "ax² + bx + c (a > 0) এর ক্ষুদ্রতম মান = (4ac − b²)/(4a) = (4×2×1 − 3²)/(4×2) = (8 − 9)/8 = −1/8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Minimum of Quadratic"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q97",
+      "question": "x² − (p + q)x + pq = 0 এর সমাধান সেট হবে?",
+      "options": [
+        "{p, q}",
+        "{p, −q}",
+        "{−p, q}",
+        "{−p, −q}"
+      ],
+      "correctIndex": 0,
+      "explanation": "x² − px − qx + pq = 0 ⇒ (x − p)(x − q) = 0 ⇒ x = p, q। সমাধান সেট = {p, q}।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Quadratic Equations"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q98",
+      "question": "যদি 0 < x < 1 হয়, তবে নিচের কোনটি সবচেয়ে বড় হবে?",
+      "options": [
+        "x",
+        "2x",
+        "x²",
+        "x + 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "0 < x < 1 হলে (x + 1) − 2x = 1 − x > 0 অর্থাৎ x + 1 > 2x > x > x²। (যেমন x = 0.5 হলে x + 1 = 1.5 সবচেয়ে বড়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Inequalities Comparison"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q99",
+      "question": "যদি x + 1/x = 0 হয় তবে √x + 1/√x এর মান কত?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "√2"
+      ],
+      "correctIndex": 3,
+      "explanation": "(√x + 1/√x)² = x + 2 + 1/x = 0 + 2 = 2। অতএব √x + 1/√x = √2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Algebraic Identities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q100",
+      "question": "|3x − 1| < 2 এর সমাধান সেট হবে?",
+      "options": [
+        "(−1/3, 1)",
+        "(−1/3, ∞)",
+        "[−1/3, 1]",
+        "(−∞, −1/3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "−2 < 3x − 1 < 2 ⇒ −1 < 3x < 3 ⇒ −1/3 < x < 1। নির্ণেয় সমাধান সেট = (−1/3, 1)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Absolute Value Inequalities"
+    },
+    {
+      "id": "math-bcs-topic-05-algebra-ineq-q101",
+      "question": "x⁴ − 2x + 1 কে x − 3 দিয়ে ভাগ করলে ভাগশেষ কত হবে?",
+      "options": [
+        "2",
+        "81",
+        "0",
+        "76"
+      ],
+      "correctIndex": 3,
+      "explanation": "ভাগশেষ উপপাদ্য অনুযায়ী x = 3 বসালে ভাগশেষ f(3) = 3⁴ − 2(3) + 1 = 81 − 6 + 1 = 76।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Remainder Theorem"
+    }
+  ],
+  "written": []
+}

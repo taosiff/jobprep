@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-25",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "25th BCS — All Math (10 MCQs)",
+  "subtitle": "Complete 25th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 25th BCS math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-25-q1",
+      "question": "√2 সংখ্যাটি কি সংখ্যা?",
+      "options": [
+        "একটি স্বাভাবিক সংখ্যা",
+        "একটি পূর্ণ সংখ্যা",
+        "একটি মূলদ সংখ্যা",
+        "একটি অমূলদ সংখ্যা"
+      ],
+      "correctIndex": 3,
+      "explanation": "২ পূর্ণবর্গ সংখ্যা নয়, তাই √2-কে p/q আকারে (যেখানে p, q পূর্ণসংখ্যা এবং q ≠ 0) প্রকাশ করা যায় না। সুতরাং √2 একটি অমূলদ সংখ্যা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-25-q2",
+      "question": "১ মিটার কত ইঞ্চির সমান?",
+      "options": [
+        "৩৯.৪৭ ইঞ্চি",
+        "৩৭.৩৯ ইঞ্চি",
+        "৩৯.৩৭ ইঞ্চি",
+        "৩৭.৪৯ ইঞ্চি"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ ইঞ্চি = ২.৫৪ সেমি এবং ১ মিটার = ১০০ সেমি। সুতরাং ১ মিটার = ১০০ ÷ ২.৫৪ ≈ ৩৯.৩৭ ইঞ্চি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • পরিমাপ ও একক রূপান্তর"
+    },
+    {
+      "id": "math-bcs-exam-25-q3",
+      "question": "x + 1/x = √3 হলে, x³ + 1/x³ এর মান কত?",
+      "options": [
+        "2",
+        "4",
+        "0",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = (√3)³ − 3√3 = 3√3 − 3√3 = 0।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • বীজগাণিতিক মান নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-25-q4",
+      "question": "৩ দিনে একটি কাজের ১/২৭ অংশ শেষ হলে ঐ কাজের ৩ গুণ কাজ করতে কত দিন লাগবে?",
+      "options": [
+        "৮১ দিন",
+        "৯ দিন",
+        "২৪৩ দিন",
+        "২৭ দিন"
+      ],
+      "correctIndex": 2,
+      "explanation": "১/২৭ অংশ করতে লাগে ৩ দিন ⇒ ১ অংশ (সম্পূর্ণ কাজ) করতে লাগে ৩ × ২৭ = ৮১ দিন। সুতরাং ৩ গুণ কাজ করতে লাগবে ৮১ × ৩ = ২৪৩ দিন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • কাজ ও সময়"
+    },
+    {
+      "id": "math-bcs-exam-25-q5",
+      "question": "x² − 11x + 30 এবং x³ − 4x² − 2x − 15 এর গ.সা.গু কত?",
+      "options": [
+        "x − 5",
+        "x − 6",
+        "x² + x + 3",
+        "x² − x + 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "১ম রাশি: x² − 11x + 30 = (x − 5)(x − 6)। ২য় রাশিতে x = 5 বসালে 125 − 100 − 10 − 15 = 0 হয়, অর্থাৎ (x − 5) এর একটি উৎপাদক (x³ − 4x² − 2x − 15 = (x − 5)(x² + x + 3))। অতএব গ.সা.গু = x − 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • বীজগাণিতিক গ.সা.গু ও ল.সা.গু"
+    },
+    {
+      "id": "math-bcs-exam-25-q6",
+      "question": "1 + 2 + 3 + 4 + ......... + 99 = কত?",
+      "options": [
+        "4650",
+        "4750",
+        "4850",
+        "4950"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথম n-সংখ্যক স্বাভাবিক সংখ্যার সমষ্টি = n(n + 1)/2। এখানে n = 99, তাই সমষ্টি = (99 × 100)/2 = 4950।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-25-q7",
+      "question": "log 2 + log 4 + log 8 + ...... ধারাটির প্রথম দশটি পদের সমষ্টি কত?",
+      "options": [
+        "45 log 2",
+        "55 log 2",
+        "65 log 2",
+        "75 log 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধারাটি = log 2 + log 2² + log 2³ + ... = (1 + 2 + 3 + ... + 10) log 2। প্রথম ১০টি পদের সমষ্টি = [10(10 + 1)/2] log 2 = 55 log 2।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • লগারিদম ও ধারা"
+    },
+    {
+      "id": "math-bcs-exam-25-q8",
+      "question": "একটি 48 মিটার লম্বা খুঁটি ভেঙ্গে গিয়ে সম্পূর্ণভাবে বিচ্ছিন্ন না হয়ে ভূমির সাথে 30° কোণ উৎপন্ন করে। খুঁটিটি কত উঁচুতে ভেঙ্গেছিল?",
+      "options": [
+        "14 মি.",
+        "16 মি.",
+        "18 মি.",
+        "20 মি."
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি ভূমি থেকে h মিটার উঁচুতে ভেঙ্গেছিল, তবে ভাঙ্গা অংশের দৈর্ঘ্য = 48 − h। sin 30° = h/(48 − h) ⇒ 1/2 = h/(48 − h) ⇒ 2h = 48 − h ⇒ 3h = 48 ⇒ h = 16 মিটার। শর্টকাট: sin 30° কোণে h = মোট দৈর্ঘ্য ÷ 3 = 48 ÷ 3 = 16 মি.।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • ত্রিকোণমিতি (দূরত্ব ও উচ্চতা)"
+    },
+    {
+      "id": "math-bcs-exam-25-q9",
+      "question": "একটি আয়তাকার ঘরের দৈর্ঘ্য বিস্তারের দ্বিগুণ এর ক্ষেত্রফল 512 বর্গমিটার হলে- পরিসীমা কত?",
+      "options": [
+        "98 মিটার",
+        "96 মিটার",
+        "94 মিটার",
+        "92 মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি বিস্তার x মিটার, তবে দৈর্ঘ্য 2x মিটার। 2x × x = 512 ⇒ x² = 256 ⇒ x = 16 এবং দৈর্ঘ্য = 32। পরিসীমা = 2(32 + 16) = 96 মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • আয়তক্ষেত্র"
+    },
+    {
+      "id": "math-bcs-exam-25-q10",
+      "question": "y = 3x + 2, y = −3x + 2, y = −2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কোনটি হবে?",
+      "options": [
+        "একটি সমকোণী ত্রিভুজ",
+        "একটি সমবাহু ত্রিভুজ",
+        "একটি সমদ্বিবাহু ত্রিভুজ",
+        "একটি বিষমবাহু ত্রিভুজ"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম দুটি রেখার ছেদবিন্দু (0, 2) এবং y = −2 রেখার সাথে ছেদবিন্দু দুটি (−4/3, −2) ও (4/3, −2)। শীর্ষবিন্দু (0, 2) থেকে ভূমি-বিন্দু দুটির দূরত্ব সমান [√((4/3)² + 4²) = (4√10)/3] এবং ভূমির দৈর্ঘ্য 8/3। তাই ত্রিভুজটি সমদ্বিবাহু।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "25th BCS • স্থানাঙ্ক জ্যামিতি ও সরলরেখা"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,261 @@
+{
+  "id": "math-bcs-exam-12",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "12th BCS — All Math (16 MCQs)",
+  "subtitle": "Complete 12th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 12th BCS math paper: 16 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-12-q1",
+      "question": "ABD বৃত্তে AB এবং CD দুইটি সমান জ্যা পরস্পর P বিন্দুতে ছেদ করলে কোনটি সত্য?",
+      "options": [
+        "PC = PD",
+        "PB = PD",
+        "PB = PA",
+        "PC = PB"
+      ],
+      "correctIndex": 1,
+      "explanation": "বৃত্তের দুটি সমান জ্যা AB ও CD পরস্পর P বিন্দুতে ছেদ করলে একটির খণ্ডিত অংশদ্বয় অপরটির অনুরূপ খণ্ডিত অংশদ্বয়ের সমান হয় (PA = PC এবং PB = PD)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • বৃত্ত"
+    },
+    {
+      "id": "math-bcs-exam-12-q2",
+      "question": "একটি সমবাহু ত্রিভুজের একটি বাহু ১৬ মিটার। ত্রিভুজটির ক্ষেত্রফল কত?",
+      "options": [
+        "৬৪√৩ ব.মি",
+        "১৯২ ব.মি",
+        "৬৪ ব.মি",
+        "৩২√৩ ব.মি"
+      ],
+      "correctIndex": 0,
+      "explanation": "সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3/4)a² = (√3/4) × ১৬² = (√3/4) × ২৫৬ = ৬৪√৩ বর্গমিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-12-q3",
+      "question": "৫:১৮, ৭:২, এবং ৩:৬ এর মিশ্র অনুপাত কত?",
+      "options": [
+        "৭২:১০৫",
+        "৭২:৩৫",
+        "৩৫:৭২",
+        "১০৫:৭২"
+      ],
+      "correctIndex": 2,
+      "explanation": "মিশ্র অনুপাত = (পূর্বরাশিগুলোর গুণফল) : (উত্তররাশিগুলোর গুণফল) = (৫ × ৭ × ৩) : (১৮ × ২ × ৬) = ১০৫ : ২১৬ = ৩৫ : ৭২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • মিশ্র অনুপাত"
+    },
+    {
+      "id": "math-bcs-exam-12-q4",
+      "question": "একটি স্কুলে ছাত্রদের ড্রিল করার সময় ৮, ১০ এবং ১২ সারিতে সাজানো যায়। আবার, বর্গাকারেও সাজানো যায়, ঐ স্কুলে কমপক্ষে কত জন ছাত্র আছে?",
+      "options": [
+        "৩৬০০",
+        "২৪০০",
+        "১২০০",
+        "৩০০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "৮, ১০ ও ১২ এর ল.সা.গু = ১২০ = ২² × (২ × ৩ × ৫)। সংখ্যাটিকে পূর্ণবর্গ করতে (২ × ৩ × ৫) = ৩০ দ্বারা গুণ করতে হবে। সুতরাং সর্বনিম্ন ছাত্র সংখ্যা = ১২০ × ৩০ = ৩৬০০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • ল.সা.গু ও বর্গসংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-12-q5",
+      "question": "সুষম বহুভুজের একটি অন্তঃকোণের পরিমাণ ১৩৫° হলে এর বাহুর সংখ্যা কত?",
+      "options": [
+        "4",
+        "7",
+        "9",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "অন্তঃকোণ ১৩৫° হলে প্রতিটি বহিঃকোণ = ১৮০° - ১৩৫° = ৪৫°। শর্টকাট: বাহুর সংখ্যা n = ৩৬০° ÷ বহিঃকোণ = ৩৬০° ÷ ৪৫° = ৮টি। (বইয়ে প্রিন্টিং ত্রুটিবশত ৮ অনুপস্থিত ছিল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • বহুভুজ"
+    },
+    {
+      "id": "math-bcs-exam-12-q6",
+      "question": "২০৫৭৩.৪ মিলিগ্রামে কত কিলোগ্রাম?",
+      "options": [
+        "২.০৫৭৩৪",
+        "০.২০৫৭৩৪",
+        "০.০২০৫৭৩৪",
+        "২০.৫৭৩৪০"
+      ],
+      "correctIndex": 2,
+      "explanation": "১ কিলোগ্রাম = ১০,০০,০০০ মিলিগ্রাম (১০⁶ মি.গ্রা)। সুতরাং ২০৫৭৩.৪ মিলিগ্রাম = ২০৫৭৩.৪ ÷ ১০⁶ = ০.০২০৫৭৩৪ কিলোগ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পরিমাপ ও একক"
+    },
+    {
+      "id": "math-bcs-exam-12-q7",
+      "question": "৮, ১১, ১৭, ২৯, ৫৩— পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "১০১",
+        "১০২",
+        "৭৫",
+        "৫৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "পার্থক্যগুলো হলো: ৩, ৬, ১২, ২৪ (প্রতিবার দ্বিগুণ হচ্ছে)। পরবর্তী পার্থক্য = ২৪ × ২ = ৪৮। সুতরাং পরবর্তী সংখ্যা = ৫৩ + ৪৮ = ১০১।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • ধারা ও সংখ্যা ক্রম"
+    },
+    {
+      "id": "math-bcs-exam-12-q8",
+      "question": "নৌকা ও স্রোতের বেগ ঘণ্টায় যথাক্রমে ১০ ও ৫ কি.মি। নদী পথে ৪৫ কি.মি. দীর্ঘপথ একবার অতিক্রম করে ফিরে আসতে কত ঘণ্টা সময় লাগবে?",
+      "options": [
+        "৯ ঘণ্টা",
+        "১২ ঘণ্টা",
+        "১০ ঘণ্টা",
+        "১৮ ঘণ্টা"
+      ],
+      "correctIndex": 1,
+      "explanation": "অনুকূলে বেগ = ১০ + ৫ = ১৫ কি.মি/ঘণ্টা এবং প্রতিকূলে বেগ = ১০ - ৫ = ৫ কি.মি/ঘণ্টা। মোট সময় = (৪৫/১৫) + (৪৫/৫) = ৩ + ৯ = ১২ ঘণ্টা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • নৌকা ও স্রোত"
+    },
+    {
+      "id": "math-bcs-exam-12-q9",
+      "question": "P এর মান কত হলে 4x² - Px + 9 একটি পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "16",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "4x² - Px + 9 = (2x)² - 2·(2x)·3 + 3² তুলনা করলে পাই, Px = 12x ⇒ P = 12।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-exam-12-q10",
+      "question": "x² - 8x - 8y + 16 + y² এর সাথে কত যোগ করলে যোগফল পূর্ণ বর্গ হবে?",
+      "options": [
+        "4xy",
+        "2xy",
+        "6xy",
+        "8xy"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x + y - 4)² = x² + y² + 16 + 2xy - 8x - 8y। প্রদত্ত রাশিটিতে 2xy কম আছে, তাই 2xy যোগ করলে এটি পূর্ণবর্গ হবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • পূর্ণবর্গ রাশি"
+    },
+    {
+      "id": "math-bcs-exam-12-q11",
+      "question": "2x² - x - 15 এর উৎপাদক কত?",
+      "options": [
+        "(x+6)(x-5)",
+        "(x-5)(x-6)",
+        "(x+3)(2x-5)",
+        "(2x+5)(x-3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "2x² - x - 15 = 2x² - 6x + 5x - 15 = 2x(x - 3) + 5(x - 3) = (2x + 5)(x - 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • উৎপাদকে বিশ্লেষণ"
+    },
+    {
+      "id": "math-bcs-exam-12-q12",
+      "question": "নিচের কোন সংখ্যাটি √2 এবং √3 এর মধ্যবর্তী মূলদ সংখ্যা?",
+      "options": [
+        "(√2 + √3)/2",
+        "(√2 · √3)/2",
+        "1.5",
+        "1.8"
+      ],
+      "correctIndex": 2,
+      "explanation": "√2 ≈ 1.414 এবং √3 ≈ 1.732। এদের মধ্যবর্তী মূলদ সংখ্যা হলো 1.5 (= 3/2)। (অপশন ক ও খ অমূলদ এবং 1.8 > √3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "id": "math-bcs-exam-12-q13",
+      "question": "চার সমান বাহু দ্বারা সীমাবদ্ধ একটি ক্ষেত্র যার একটি কোণও সমকোণ নয়, এরূপ চিত্রকে বলে—",
+      "options": [
+        "বর্গক্ষেত্র",
+        "চতুর্ভুজ",
+        "রম্বস",
+        "সামান্তরিক"
+      ],
+      "correctIndex": 2,
+      "explanation": "যে চতুর্ভুজের চারটি বাহুই পরস্পর সমান কিন্তু কোনো কোণই সমকোণ (৯০°) নয়, তাকে রম্বস বলে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • চতুর্ভুজ"
+    },
+    {
+      "id": "math-bcs-exam-12-q14",
+      "question": "যদি চিনির মূল্য ২৫% বৃদ্ধি পায়, তবে চিনির ব্যবহার শতকরা কত কমালে চিনি বাবদ খরচ বৃদ্ধি পাবে না?",
+      "options": [
+        "২০%",
+        "১৫%",
+        "১১%",
+        "৯%"
+      ],
+      "correctIndex": 0,
+      "explanation": "শর্টকাট সূত্র: ব্যবহার হ্রাস = [বৃদ্ধি ÷ (১০০ + বৃদ্ধি)] × ১০০% = (২৫ ÷ ১২৫) × ১০০% = ২০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • শতকরা"
+    },
+    {
+      "id": "math-bcs-exam-12-q15",
+      "question": "বার্ষিক পরীক্ষায় একটি ছাত্র মোট x সংখ্যক প্রশ্নের প্রথম ২০টি প্রশ্নের মধ্যে ১৫টির নির্ভুল উত্তর দিল। বাকি যা রইল তার ১/৩ অংশ সে নির্ভুল উত্তর দিল। সমস্ত প্রশ্নের মান সমান। যদি ছাত্র শতকরা ৭৫ ভাগ নম্বর পায়, তবে প্রশ্নের সংখ্যা কত ছিল?",
+      "options": [
+        "১৫টি",
+        "২০টি",
+        "২৫টি",
+        "১৮টি"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রশ্নমতে, ১৫ + (x - ২০)/৩ = x × (৭৫/১০০) = ৩x/৪। উভয় দিকে ১২ দিয়ে গুণ করে পাই: ১৮০ + ৪x - ৮০ = ৯x ⇒ ৫x = ১০০ ⇒ x = ২০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • শতকরা ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-12-q16",
+      "question": "যদি তেলের মূল্য ২৫% বৃদ্ধি পায়, তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?",
+      "options": [
+        "২০%",
+        "১৫%",
+        "১১%",
+        "৯%"
+      ],
+      "correctIndex": 0,
+      "explanation": "শর্টকাট সূত্র: ব্যবহার হ্রাস = [২৫ ÷ (১০০ + ২৫)] × ১০০% = (২৫ ÷ ১২৫) × ১০০% = ২০%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • শতকরা"
+    }
+  ],
+  "written": []
+}

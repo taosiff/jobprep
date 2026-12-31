@@ -1,0 +1,439 @@
+{
+  "id": "math-iba-topic-01-numbers",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 01: Number Properties, Primes, Remainder & LCM-HCF (24 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • সংখ্যা, মৌলিক, ভাগশেষ ও লসাগু-গসাগু",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 24 (15.6% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-01-numbers-fc-01",
+      "front": "If x is a positive integer, which of the following must be odd?",
+      "back": "x³ - x + 1",
+      "mnemonic": "Factor x³ - x = x(x - 1)(x + 1), which is the product of three consecutive integers and therefore always even. Adding 1 gives an odd integer for every",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-02",
+      "front": "৩⁴¹ + ৩⁴² + ৩⁴³ = ?",
+      "back": "১৩×(৩⁴¹)",
+      "mnemonic": "৩⁴¹ কমন নিলে পাই: ৩⁴¹ × (১ + ৩¹ + ৩²) = ৩⁴¹ × (১ + ৩ + ৯) = ১৩×(৩⁴¹)। (দ্রষ্টব্য: মূল সমাধান পৃষ্ঠায় ৩⁴¹-কে ভুলবশত 341 ধরে ৩×(৩⁴²) দেখানো হয়েছে, যা ",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-03",
+      "front": "The sum of 25 consecutive integers is 5⁴. What is the median of these integers?",
+      "back": "25",
+      "mnemonic": "For any set of consecutive integers, the median equals the mean (average). Median = Sum / Count = 5⁴ / 25 = 5⁴ / 5² = 5² = 25.",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-04",
+      "front": "List A has 8 consecutive even integers, and list B has 6 consecutive odd integers. The smallest number in List A is 5 more than the smallest number in B. How larger is the mean of the numbers in A than the mean of the numbers in B?",
+      "back": "7",
+      "mnemonic": "Let the smallest odd integer in B be b; the 6 numbers are b, b+2, ..., b+10, so Mean(B) = b + 5. The smallest even integer in A is b + 5, so the 8 num",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-05",
+      "front": "A set consists of x consecutive integers, including 2. The sum of the integers in the set is -11. What is (are) the possible value(s) of x?",
+      "back": "11 and 22",
+      "mnemonic": "For x consecutive integers with sum -11, x × average = -11, so 2x × average = -22, meaning x must divide 22 (possible x ∈ {1, 2, 11, 22}). Since 2 mus",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-06",
+      "front": "What is the least integer that can be expressed as a product of four different integers, each of which has a value between -5 and 4, inclusive?",
+      "back": "-240",
+      "mnemonic": "To minimize the product, make it negative with the largest possible magnitude by choosing three distinct negative integers of largest magnitude and on",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-07",
+      "front": "If -1 < m < 0, which of the following must be true?",
+      "back": "m⁹ < m⁴",
+      "mnemonic": "Since -1 < m < 0, any odd power of m is negative while any even power of m is positive. Therefore m⁹ < 0 < m⁴, so m⁹ < m⁴ must be true. Note that m⁷ <",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-fc-08",
+      "front": "Which of the following is the smallest given that x > y > 1?",
+      "back": "(x + 2)/(y + 2)",
+      "mnemonic": "Because x > y > 1, x/y is an improper fraction (> 1). Adding the same positive number to both numerator and denominator pulls an improper fraction clo",
+      "tag": "Number Properties, Primes, Remainder & LCM-HCF"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-01-numbers-q1",
+      "question": "If x is a positive integer, which of the following must be odd?",
+      "options": [
+        "x + 1",
+        "x⁴ - 4x²",
+        "x³ - x + 1",
+        "x³ + 2x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factor x³ - x = x(x - 1)(x + 1), which is the product of three consecutive integers and therefore always even. Adding 1 gives an odd integer for every integer x. Shortcut: test x = 1 (odd) and x = 2 (even); only x³ - x + 1 stays odd in both cases.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Number Properties - Odd-Even"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q2",
+      "question": "৩⁴¹ + ৩⁴² + ৩⁴³ = ?",
+      "options": [
+        "২×(৩⁴²)",
+        "৫×(৩⁴³)",
+        "১৩×(৩⁴¹)",
+        "৩×(৩⁴²)"
+      ],
+      "correctIndex": 2,
+      "explanation": "৩⁴¹ কমন নিলে পাই: ৩⁴¹ × (১ + ৩¹ + ৩²) = ৩⁴¹ × (১ + ৩ + ৯) = ১৩×(৩⁴¹)। (দ্রষ্টব্য: মূল সমাধান পৃষ্ঠায় ৩⁴¹-কে ভুলবশত 341 ধরে ৩×(৩⁴²) দেখানো হয়েছে, যা গাণিতিকভাবে সঠিক নয়।)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Number Properties - Consecutive"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q3",
+      "question": "The sum of 25 consecutive integers is 5⁴. What is the median of these integers?",
+      "options": [
+        "25",
+        "75",
+        "125",
+        "625"
+      ],
+      "correctIndex": 0,
+      "explanation": "For any set of consecutive integers, the median equals the mean (average). Median = Sum / Count = 5⁴ / 25 = 5⁴ / 5² = 5² = 25.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Number Properties - Consecutive"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q4",
+      "question": "List A has 8 consecutive even integers, and list B has 6 consecutive odd integers. The smallest number in List A is 5 more than the smallest number in B. How larger is the mean of the numbers in A than the mean of the numbers in B?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the smallest odd integer in B be b; the 6 numbers are b, b+2, ..., b+10, so Mean(B) = b + 5. The smallest even integer in A is b + 5, so the 8 numbers are b+5, b+7, ..., b+19, giving Mean(A) = (b+5 + b+19)/2 = b + 12. Difference = (b + 12) - (b + 5) = 7. Shortcut: test B = {1, 3, 5, 7, 9, 11} (mean 6) and A = {6, 8, ..., 20} (mean 13); 13 - 6 = 7.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Number Properties - Consecutive"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q5",
+      "question": "A set consists of x consecutive integers, including 2. The sum of the integers in the set is -11. What is (are) the possible value(s) of x?",
+      "options": [
+        "10",
+        "11",
+        "22",
+        "11 and 22"
+      ],
+      "correctIndex": 3,
+      "explanation": "For x consecutive integers with sum -11, x × average = -11, so 2x × average = -22, meaning x must divide 22 (possible x ∈ {1, 2, 11, 22}). Since 2 must be in the set: x = 1 gives {-11}; x = 2 gives {-6, -5}; x = 11 gives {-6, -5, ..., 4} (includes 2, sum = -11); x = 22 gives {-11, -10, ..., 10} (includes 2, sum = -11). Thus both 11 and 22 are valid.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Consecutive"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q6",
+      "question": "What is the least integer that can be expressed as a product of four different integers, each of which has a value between -5 and 4, inclusive?",
+      "options": [
+        "-360",
+        "-240",
+        "-180",
+        "-120"
+      ],
+      "correctIndex": 1,
+      "explanation": "To minimize the product, make it negative with the largest possible magnitude by choosing three distinct negative integers of largest magnitude and one positive integer of largest magnitude: (-5) × (-4) × (-3) × 4 = -240.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q7",
+      "question": "If -1 < m < 0, which of the following must be true?",
+      "options": [
+        "m⁹ < m⁴",
+        "m⁷ > m²",
+        "m⁹ > 1 - m",
+        "m⁷ > m⁹"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since -1 < m < 0, any odd power of m is negative while any even power of m is positive. Therefore m⁹ < 0 < m⁴, so m⁹ < m⁴ must be true. Note that m⁷ < m⁹ (e.g., for m = -1/2, -1/128 < -1/512).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q8",
+      "question": "Which of the following is the smallest given that x > y > 1?",
+      "options": [
+        "x/y",
+        "(x + 2)/(y + 2)",
+        "(x + 1)/(y + 1)",
+        "(x + 1)/y"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because x > y > 1, x/y is an improper fraction (> 1). Adding the same positive number to both numerator and denominator pulls an improper fraction closer to 1 (decreases its value): (x + 2)/(y + 2) < (x + 1)/(y + 1) < x/y < (x + 1)/y < xy. Shortcut: plug in x = 3, y = 2 -> 5/4 = 1.25 is smallest.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q9",
+      "question": "If the average of four consecutive odd integers is x, then in terms of x, which is the smallest among the following options?",
+      "options": [
+        "x - 3",
+        "0.25x - 2",
+        "x - 4",
+        "None"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because x (the average of four consecutive odd integers, which is an even integer) can be positive, zero, or negative, no single expression is always the smallest. For {1, 3, 5, 7}, x = 4 and 0.25x - 2 = -1 is smallest; for {-7, -5, -3, -1}, x = -4 and x - 4 = -8 is smallest. Hence None of these is correct.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q10",
+      "question": "In a video game, a player earns 1 rank point for every 6 monsters defeated, and 1 badge point for every 9 monsters defeated. However, there is no fractional rank point or badge point, implying that defeating 8 monsters will earn 1 rank point and zero badge point. 'n' is a positive integer that represents the number of monsters defeated. How many different values 'n' can have given that the player ends up with the same number of rank points and badge points?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "∞"
+      ],
+      "correctIndex": 0,
+      "explanation": "We need ⌊n/6⌋ = ⌊n/9⌋ for positive integer n. Both equal 0 when n ∈ {1, 2, 3, 4, 5} (5 values). Both equal 1 when 6 ≤ n ≤ 11 and 9 ≤ n ≤ 17, giving n ∈ {9, 10, 11} (3 values). For n ≥ 12, ⌊n/6⌋ ≥ 2 while ⌊n/9⌋ ≤ 1 until n = 18, where ⌊18/6⌋ = 3 > 2 = ⌊18/9⌋, and rank points always stay strictly ahead thereafter. Total = 5 + 3 = 8.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q11",
+      "question": "If x = 5√5, y = 7 + √5, and z = 2 + 4√5, then which of the following is correct?",
+      "options": [
+        "x > y > z",
+        "x > z > y",
+        "y > x > z",
+        "z > x > y"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using √5 ≈ 2.236: x = 5 × 2.236 ≈ 11.18, y = 7 + 2.236 ≈ 9.24, and z = 2 + 4(2.236) ≈ 10.94. Thus x > z > y. Shortcut: z - y = 3√5 - 5 = √45 - √25 > 0, and x - z = √5 - 2 = √5 - √4 > 0, so x > z > y.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Number Properties - Radicals"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q12",
+      "question": "নিচের কোন সংখ্যাটি ১৪৮ এর মৌলিক গুণনীয়কগুলোর যোগফল?",
+      "options": [
+        "১৫",
+        "২৩",
+        "২৯",
+        "৩৯"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৪৮ = ৪ × ৩৭ = ২² × ৩৭। সুতরাং ১৪৮-এর মৌলিক গুণনীয়কগুলো হলো ২ এবং ৩৭। এদের যোগফল = ২ + ৩৭ = ৩৯।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Number Properties - Prime Factorization"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q13",
+      "question": "For positive integers x, y, and z, the function (x ? y ? z) means that z/xʸ is an integer, but z/xʸ⁺¹ is not. If (x ? 2 ? 144), then which of the following is NOT a possible value of x?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here y = 2 and z = 144 = 2⁴ × 3², so 144/x² must be an integer while 144/x³ is not an integer. Testing x = 2: 144/2² = 36 (integer) and 144/2³ = 18 (also an integer!), which violates the condition. For x = 3, 4, 6, 12, x² divides 144 but x³ does not. Thus x cannot be 2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Number Properties - Prime Factorization"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q14",
+      "question": "A two-digit number is such that the product of the digits is 8. When 18 is added to the number, then the digits are reversed. What is the number?",
+      "options": [
+        "18",
+        "24",
+        "42",
+        "81"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the number be 10a + b with ab = 8. Adding 18 reverses the digits: (10a + b) + 18 = 10b + a => 9(b - a) = 18 => b - a = 2. With ab = 8, the digits are 2 and 4, giving 24. Shortcut: check options -> 2 × 4 = 8 and 24 + 18 = 42.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Number Properties - Digits"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q15",
+      "question": "What percentage of numbers from 1 to 70 has 1 or 9 in the units digit?",
+      "options": [
+        "10%",
+        "14%",
+        "20%",
+        "21%"
+      ],
+      "correctIndex": 2,
+      "explanation": "In each block of 10 numbers (1–10, 11–20, ..., 61–70), exactly 2 numbers end in 1 or 9 (e.g., 1 and 9). Across 7 blocks (70 numbers), there are 7 × 2 = 14 such numbers. Percentage = (14/70) × 100% = 20%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Number Properties - Digits"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q16",
+      "question": "If P and Q are positive integers and the difference between PQ and QP is three times the sum of P and Q, then how many pairs of P and Q are possible?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Treating PQ and QP as two-digit numbers with PQ > QP: (10P + Q) - (10Q + P) = 3(P + Q) => 9P - 9Q = 3P + 3Q => 6P = 12Q => P = 2Q. For single-digit positive integers, the 4 pairs are (2,1), (4,2), (6,3), and (8,4). Note: As noted in the solution book, if |PQ - QP| is used (allowing QP > PQ so Q = 2P), there are 4 additional reversed pairs giving 8 total pairs, which was not among the original exam's options.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Number Properties - Digits"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q17",
+      "question": "৪১০ কে ৭ দ্বারা ভাগ করলে ভাগশেষ হবে?",
+      "options": [
+        "৪",
+        "২",
+        "১",
+        "০"
+      ],
+      "correctIndex": 0,
+      "explanation": "৪১০ = ৭ × ৫৮ + ৪ = ৪০৬ + ৪। অতএব, ৪১০-কে ৭ দ্বারা ভাগ করলে ভাগশেষ ৪ হবে। (দ্রষ্টব্য: সমাধান পৃষ্ঠায় মুদ্রণ ত্রুটিবশত '৪'-এর পরিবর্তে '8' লেখা হয়েছে।)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Remainder"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q18",
+      "question": "Find the remainder when 7¹¹ + 7¹¹¹ + 7¹¹¹¹ is divided by 8?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 7 ≡ -1 (mod 8), any odd power of 7 gives remainder -1 (or 7) when divided by 8. All three exponents (11, 111, 1111) are odd, so (7 + 7 + 7) = 21. Dividing 21 by 8 leaves remainder 5 (21 = 8 × 2 + 5).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Remainder"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q19",
+      "question": "When the integer n is divided by 4, the quotient is p and the remainder is 1, but when it is divided by 6, the quotient is q and the remainder is 5. The value of (3q - 2p) is?",
+      "options": [
+        "-2",
+        "-1",
+        "1",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "We have n = 4p + 1 => 2p = (n - 1)/2, and n = 6q + 5 => 3q = (n - 5)/2. Subtracting gives 3q - 2p = (n - 5)/2 - (n - 1)/2 = -4/2 = -2. Shortcut: pick n = 5 -> p = 1, q = 0, so 3(0) - 2(1) = -2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Remainder"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q20",
+      "question": "When the positive integers x and y are divided by the positive integer z, they yield remainders 12 and 22, respectively. If (x + y) is divided by z, the remainder is 6. What is the value of z?",
+      "options": [
+        "12",
+        "15",
+        "24",
+        "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x = za + 12 and y = zb + 22 (so z > 22). Then x + y = z(a + b) + 34. Since dividing (x + y) by z leaves remainder 6, 34 - 6 = 28 must be divisible by z. Because z > 22, z = 28. Shortcut: divisor = r₁ + r₂ - r₃ = 12 + 22 - 6 = 28.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Remainder"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q21",
+      "question": "When a positive integer X is divided by Y, the quotient is 11 and the remainder is 5. When X is divided by (Y + 3), the quotient is 9 and the remainder is 2. What is the value of X?",
+      "options": [
+        "137",
+        "151",
+        "163",
+        "172"
+      ],
+      "correctIndex": 0,
+      "explanation": "From the two divisions: X = 11Y + 5 and X = 9(Y + 3) + 2 = 9Y + 29. Equating both: 11Y + 5 = 9Y + 29 => 2Y = 24 => Y = 12. Therefore X = 11(12) + 5 = 137.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Remainder"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q22",
+      "question": "নিচের কোনটি চার অঙ্কের বৃহত্তম সংখ্যা যাকে ৭৭০০ এর সাথে যোগ করলে যোগফল ২২, ২৫, ৩২ দ্বারা নিঃশেষে বিভাজ্য হবে?",
+      "options": [
+        "১১০০",
+        "২২০০",
+        "৮৮০০",
+        "৯৯০০"
+      ],
+      "correctIndex": 3,
+      "explanation": "২২, ২৫ ও ৩২-এর লসাগু = ৮৮০০। ৮৮০০-এর গুণিতকগুলো হলো ৮৮০০, ১৭৬০০, ২৬৪০০...। ৭৭০০ বিয়োগ করলে প্রয়োজনীয় সংখ্যাগুলো হয় ১১০০, ৯৯০০, ১৮৭০০...। যেহেতু প্রশ্নানুযায়ী চার অঙ্কের বৃহত্তম সংখ্যা চাওয়া হয়েছে, সঠিক উত্তর ৯৯০০ (৭৭০০ + ৯৯০০ = ১৭৬০০ = ২ × ৮৮০০)। (দ্রষ্টব্য: মূল সমাধান বইয়ে ক্ষুদ্রতম ৪ অঙ্কের সংখ্যা ১১০০-কে উত্তর হিসেবে দেখানো হয়েছে।)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • LCM-HCF"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q23",
+      "question": "In a certain fraction, the denominator is 4 times of the numerator. If 6 is added to both the numerator and denominator, the resulting fraction is equal to 1/2. What is the value of the original denominator?",
+      "options": [
+        "8",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the original numerator = x, so the original denominator = 4x.\nGiven (x + 6) / (4x + 6) = 1/2\n⇒ 2(x + 6) = 4x + 6\n⇒ 2x + 12 = 4x + 6\n⇒ 2x = 6 ⇒ x = 3.\nOriginal denominator = 4x = 4 × 3 = 12.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Fraction"
+    },
+    {
+      "id": "math-iba-topic-01-numbers-q24",
+      "question": "A fraction is such that if the numerator is multiplied by 3 and the denominator is reduced by 3, we get 18/11, but if the numerator is increased by 8 and the denominator is doubled, we get 2/5. What is the fraction?",
+      "options": [
+        "11/21",
+        "12/25",
+        "12/33",
+        "15/19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the fraction be n/d.\n1) 3n / (d - 3) = 18/11 ⇒ n / (d - 3) = 6/11 ⇒ 11n = 6d - 18.\n2) (n + 8) / (2d) = 2/5 ⇒ 5n + 40 = 4d ⇒ d = (5n + 40)/4.\nSubstituting d or testing options: for 12/25, (3×12)/(25 - 3) = 36/22 = 18/11, and (12 + 8)/(2×25) = 20/50 = 2/5.\nHence, n = 12 and d = 25, so the fraction is 12/25.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Fraction"
+    }
+  ],
+  "written": []
+}

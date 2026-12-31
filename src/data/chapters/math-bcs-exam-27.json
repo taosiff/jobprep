@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-27",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "27th BCS — All Math (10 MCQs)",
+  "subtitle": "Complete 27th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 27th BCS math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-27-q1",
+      "question": "১² + ২² + ৩² + ...... + ৫০² = কত?",
+      "options": [
+        "৩৫৭২৫",
+        "৪২৯২৫",
+        "৪৫৫০০",
+        "৪৭২২৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম n-সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি = n(n + 1)(2n + 1)/6। এখানে n = ৫০, তাই সমষ্টি = (৫০ × ৫১ × ১০১)/৬ = ২৫ × ১৭ × ১০১ = ৪২৯২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • বর্গের সমষ্টি ধারা"
+    },
+    {
+      "id": "math-bcs-exam-27-q2",
+      "question": "৪ টাকায় ৫টি করে কিনে ৫ টাকায় ৪টি করে বিক্রয় করলে শতকরা কত লাভ হবে?",
+      "options": [
+        "৪৫%",
+        "৪৮.৫০%",
+        "৫২.৭৫%",
+        "৫৬.২৫%"
+      ],
+      "correctIndex": 3,
+      "explanation": "১টির ক্রয়মূল্য = ৪/৫ = ০.৮০ টাকা এবং বিক্রয়মূল্য = ৫/৪ = ১.২৫ টাকা। লাভ = (০.৪৫/০.৮০) × ১০০% = ৫৬.২৫%। শর্টকাট: [(৫×৫ − ৪×৪)/(৪×৪)] × ১০০% = (৯/১৬) × ১০০% = ৫৬.২৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • লাভ-ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-27-q3",
+      "question": "একজন ব্যবসায়ী একটি পণ্যের মূল্য ২৫% বাড়ালো, অতঃপর বর্ধিত মূল্য থেকে ২৫% কমালো। সর্বশেষ মূল্য সর্বপ্রথম মূল্যের তুলনায়",
+      "options": [
+        "৪৫% কমানো হয়েছে",
+        "৬.২৫% কমানো হয়েছে",
+        "৫% বাড়ানো হয়েছে",
+        "৬.২৫% বাড়ানো হয়েছে"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি প্রথম মূল্য ১০০ টাকা। ২৫% বাড়ালে হয় ১২৫ টাকা; এরপর ২৫% কমালে হয় ১২৫ × ০.৭৫ = ৯৩.৭৫ টাকা। মোট কমেছে (১০০ − ৯৩.৭৫)% = ৬.২৫%। শর্টকাট: x²/১০০% হ্রাস = ২৫²/১০০% = ৬.২৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • শতকরা ক্রমিক পরিবর্তন"
+    },
+    {
+      "id": "math-bcs-exam-27-q4",
+      "question": "যদি একটি কাজ ৯ জন লোক ১২ দিনে করতে পারে, অতিরিক্ত ৩ জন লোক নিয়োগ করলে কাজটি কত দিনে শেষ হবে?",
+      "options": [
+        "৭ দিন",
+        "৯ দিন",
+        "১০ দিন",
+        "১২ দিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "নতুন লোকসংখ্যা = ৯ + ৩ = ১২ জন। M₁D₁ = M₂D₂ ⇒ ৯ × ১২ = ১২ × D₂ ⇒ D₂ = ৯ দিন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • কাজ ও সময়"
+    },
+    {
+      "id": "math-bcs-exam-27-q5",
+      "question": "শিক্ষা সফরে যাওয়ার জন্য ২৪০০ টাকায় বাস ভাড়া করা হলো, এবং প্রত্যেক ছাত্র-ছাত্রী সমান ভাড়া বহন করবে ঠিক হলো। অতিরিক্ত ১০ জন ছাত্রছাত্রী যাওয়ায় প্রতিজনের ভাড়া ৮ টাকা কমে গেলো। বাসে কত জন ছাত্রছাত্রী গিয়েছিলো?",
+      "options": [
+        "৪০ জন",
+        "৪৮ জন",
+        "৫০ জন",
+        "৬০ জন"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি পূর্বে ছাত্রছাত্রী ছিল x জন। ২৪০০/x − ২৪০০/(x + ১০) = ৮ ⇒ ৩০০০ = x(x + ১০) ⇒ x = ৫০। অতএব বাসে গিয়েছিল = ৫০ + ১০ = ৬০ জন। (যাচাই: ২৪০০/৫০ − ২৪০০/৬০ = ৪৮ − ৪০ = ৮)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • দ্বিঘাত সমীকরণ ও বাস্তব সমস্যা"
+    },
+    {
+      "id": "math-bcs-exam-27-q6",
+      "question": "পিতা, মাতা ও পুত্রের বয়সের গড় ৩৭ বছর। আবার পিতা ও পুত্রের বয়সের গড় ৩৫ বছর। মাতার বয়স কত?",
+      "options": [
+        "৩৮ বছর",
+        "৪১ বছর",
+        "৪৫ বছর",
+        "৪৮ বছর"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মোট বয়স = ৩৭ × ৩ = ১১১ বছর এবং পিতা ও পুত্রের মোট বয়স = ৩৫ × ২ = ৭০ বছর। অতএব মাতার বয়স = ১১১ − ৭০ = ৪১ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • গড় ও বয়স"
+    },
+    {
+      "id": "math-bcs-exam-27-q7",
+      "question": "বৃত্তের ব্যাস তিনগুণ বৃদ্ধি করলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+      "options": [
+        "৪",
+        "৯",
+        "১২",
+        "১৬"
+      ],
+      "correctIndex": 1,
+      "explanation": "বৃত্তের ক্ষেত্রফল ∝ (ব্যাস)²। ব্যাস ৩ গুণ করলে ক্ষেত্রফল ৩² = ৯ গুণ হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • বৃত্তের ক্ষেত্রফল"
+    },
+    {
+      "id": "math-bcs-exam-27-q8",
+      "question": "যদি (x − y)² = 14 এবং xy = 2 হয়, তবে x² + y² = কত?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "সূত্র: x² + y² = (x − y)² + 2xy = 14 + 2(2) = 18।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • বীজগাণিতিক সূত্রাবলি"
+    },
+    {
+      "id": "math-bcs-exam-27-q9",
+      "question": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের অতিভুজের দৈর্ঘ্য ১২ সে.মি হলে ত্রিভুজের ক্ষেত্রফল কত বর্গ সে.মি?",
+      "options": [
+        "৩৬",
+        "৪৮",
+        "৫৬",
+        "৭২"
+      ],
+      "correctIndex": 0,
+      "explanation": "সমান বাহু দুটির দৈর্ঘ্য x হলে x² + x² = ১২² ⇒ ২x² = ১৪৪ ⇒ x² = ৭২। ক্ষেত্রফল = ½x² = ½ × ৭২ = ৩৬ বর্গ সে.মি। শর্টকাট: (অতিভুজ)² ÷ ৪ = ১৪৪ ÷ ৪ = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • সমকোণী ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-exam-27-q10",
+      "question": "৬০ থেকে ৮০ এর মধ্যবর্তী বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর হবে-?",
+      "options": [
+        "৮",
+        "১২",
+        "১৮",
+        "১৪০"
+      ],
+      "correctIndex": 2,
+      "explanation": "৬০ থেকে ৮০-এর মধ্যে মৌলিক সংখ্যাগুলো হলো: ৬১, ৬৭, ৭১, ৭৩, ৭৯। ক্ষুদ্রতম = ৬১ এবং বৃহত্তম = ৭৯। অন্তর = ৭৯ − ৬১ = ১৮। (বইয়ের উত্তরমালায় ভুলক্রমে 'ঘ' মুদ্রিত রয়েছে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • মৌলিক সংখ্যা"
+    }
+  ],
+  "written": []
+}

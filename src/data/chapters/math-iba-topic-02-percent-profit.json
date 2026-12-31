@@ -1,0 +1,364 @@
+{
+  "id": "math-iba-topic-02-percent-profit",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 02: Percentage, Profit-Loss & Interest (19 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • শতকরা, লাভ-ক্ষতি ও সুদকষা",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 19 (12.3% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-01",
+      "front": "If 6x + 5y = 70% of 10y, what is the value of y/x?",
+      "back": "3",
+      "mnemonic": "6x + 5y = 70% of 10y = 7y\n⇒ 6x = 7y - 5y = 2y\n⇒ y/x = 6/2 = 3.",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-02",
+      "front": "If 3x/4 = 1, then x is greater than 3/4 approximately by what percent?",
+      "back": "78",
+      "mnemonic": "3x/4 = 1 ⇒ x = 4/3.\nPercentage greater than 3/4 = ((4/3 - 3/4) ÷ (3/4)) × 100%\n= ((7/12) ÷ (3/4)) × 100% = (7/9) × 100% = 77.78% ≈ 78%.",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-03",
+      "front": "The fee for a course was increased by x percent from that of the previous year. Arif, a meritorious student, got y percent waiver on his course fee for his extra-ordinary performance. If the fee collected from Arif is 60% of the course fee of the previous year, what is the value of y in terms of x?",
+      "back": "100(x + 40)/(x + 100)",
+      "mnemonic": "Using successive % change: x - y - xy/100 = -40 (since final is 60%, a 40% net drop)\n⇒ x + 40 = y(1 + x/100) = y(x + 100)/100\n⇒ y = 100(x + 40)/(x + 1",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-04",
+      "front": "The price of an item was increased by 20% and then was reduced by 25% the next day. Which of these can be the new price of the item in Tk if all prices are integers?",
+      "back": "450",
+      "mnemonic": "Net multiplier = 1.20 × 0.75 = 0.90 = 9/10.\nSince all prices are integers, the final price must be a multiple of 9 (e.g., original Tk 500 → +20% Tk 60",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-05",
+      "front": "Zaid's mother contributes to her son's savings by giving him 10% of his total savings. If Zaid saves Tk 200 in June, Tk 250 in July and Tk 150 in August, how much will he have in savings at the end of August?",
+      "back": "Tk 660",
+      "mnemonic": "Total amount Zaid saved himself = 200 + 250 + 150 = Tk 600.\nMother's contribution = 10% of 600 = Tk 60.\nTotal savings = 600 + 60 = Tk 660.",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-06",
+      "front": "In a small town, there were 3300 registered voters, 75 percent of whom voted in an election. If Hanson received 594 votes, what percent of the vote did he receive?",
+      "back": "24%",
+      "mnemonic": "Total votes cast = 3300 × 75% = 3300 × (3/4) = 2475.\nHanson's percentage = (594 ÷ 2475) × 100% = (18 ÷ 75) × 100% = 24%.",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-07",
+      "front": "During the Fall 2025 semester, 30 percent of the students who enrolled in classes at University of Dhaka enrolled in a science course. If no student enrolled in more than one science course, and if 20 percent of the students who enrolled in science enrolled in chemistry, what percentage of the students who enrolled in classes that semester enrolled in a science course other than chemistry?",
+      "back": "24%",
+      "mnemonic": "Let total students = 100.\nScience students = 30.\nChemistry students = 20% of 30 = 6.\nScience other than chemistry = 30 - 6 = 24, i.e., 24%.",
+      "tag": "Percentage, Profit-Loss & Interest"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-fc-08",
+      "front": "An employee of Sicily is entitled to a disability benefit equal to the sum of 60 percent of the first Tk 2,000 of monthly salary and 40 percent of the amount of monthly salary in excess of Tk 2,000. What is the monthly salary of an employee in Tk who receives Tk 1,400 in disability benefits under this plan?",
+      "back": "2,500",
+      "mnemonic": "Benefit from first Tk 2,000 = 60% × 2,000 = Tk 1,200.\nRemaining benefit = 1,400 - 1,200 = Tk 200.\nLet excess salary over Tk 2,000 be x: 40% of x = 200",
+      "tag": "Percentage, Profit-Loss & Interest"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-02-percent-profit-q1",
+      "question": "If 6x + 5y = 70% of 10y, what is the value of y/x?",
+      "options": [
+        "6/5",
+        "5/2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "6x + 5y = 70% of 10y = 7y\n⇒ 6x = 7y - 5y = 2y\n⇒ y/x = 6/2 = 3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q2",
+      "question": "If 3x/4 = 1, then x is greater than 3/4 approximately by what percent?",
+      "options": [
+        "58",
+        "62",
+        "78",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "3x/4 = 1 ⇒ x = 4/3.\nPercentage greater than 3/4 = ((4/3 - 3/4) ÷ (3/4)) × 100%\n= ((7/12) ÷ (3/4)) × 100% = (7/9) × 100% = 77.78% ≈ 78%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q3",
+      "question": "The fee for a course was increased by x percent from that of the previous year. Arif, a meritorious student, got y percent waiver on his course fee for his extra-ordinary performance. If the fee collected from Arif is 60% of the course fee of the previous year, what is the value of y in terms of x?",
+      "options": [
+        "x + 40",
+        "100(x + 40)/(x + 100)",
+        "60x + 10",
+        "(x + 60)/(x + 100)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using successive % change: x - y - xy/100 = -40 (since final is 60%, a 40% net drop)\n⇒ x + 40 = y(1 + x/100) = y(x + 100)/100\n⇒ y = 100(x + 40)/(x + 100).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q4",
+      "question": "The price of an item was increased by 20% and then was reduced by 25% the next day. Which of these can be the new price of the item in Tk if all prices are integers?",
+      "options": [
+        "300",
+        "325",
+        "450",
+        "475"
+      ],
+      "correctIndex": 2,
+      "explanation": "Net multiplier = 1.20 × 0.75 = 0.90 = 9/10.\nSince all prices are integers, the final price must be a multiple of 9 (e.g., original Tk 500 → +20% Tk 600 → -25% Tk 450).\nAmong the options, only 450 is divisible by 9.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q5",
+      "question": "Zaid's mother contributes to her son's savings by giving him 10% of his total savings. If Zaid saves Tk 200 in June, Tk 250 in July and Tk 150 in August, how much will he have in savings at the end of August?",
+      "options": [
+        "Tk 630",
+        "Tk 640",
+        "Tk 650",
+        "Tk 660"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total amount Zaid saved himself = 200 + 250 + 150 = Tk 600.\nMother's contribution = 10% of 600 = Tk 60.\nTotal savings = 600 + 60 = Tk 660.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q6",
+      "question": "In a small town, there were 3300 registered voters, 75 percent of whom voted in an election. If Hanson received 594 votes, what percent of the vote did he receive?",
+      "options": [
+        "21%",
+        "24%",
+        "26%",
+        "28%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total votes cast = 3300 × 75% = 3300 × (3/4) = 2475.\nHanson's percentage = (594 ÷ 2475) × 100% = (18 ÷ 75) × 100% = 24%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q7",
+      "question": "During the Fall 2025 semester, 30 percent of the students who enrolled in classes at University of Dhaka enrolled in a science course. If no student enrolled in more than one science course, and if 20 percent of the students who enrolled in science enrolled in chemistry, what percentage of the students who enrolled in classes that semester enrolled in a science course other than chemistry?",
+      "options": [
+        "6%",
+        "10%",
+        "14%",
+        "24%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let total students = 100.\nScience students = 30.\nChemistry students = 20% of 30 = 6.\nScience other than chemistry = 30 - 6 = 24, i.e., 24%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q8",
+      "question": "An employee of Sicily is entitled to a disability benefit equal to the sum of 60 percent of the first Tk 2,000 of monthly salary and 40 percent of the amount of monthly salary in excess of Tk 2,000. What is the monthly salary of an employee in Tk who receives Tk 1,400 in disability benefits under this plan?",
+      "options": [
+        "2,200",
+        "2,240",
+        "2,500",
+        "3,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benefit from first Tk 2,000 = 60% × 2,000 = Tk 1,200.\nRemaining benefit = 1,400 - 1,200 = Tk 200.\nLet excess salary over Tk 2,000 be x: 40% of x = 200 ⇒ x = 500.\nTotal monthly salary = 2,000 + 500 = Tk 2,500.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q9",
+      "question": "A box contains 200 pens of which 25% are red and the rest are black. You sold a certain number of pens of which 60% were black. You then found that among the remaining pens, only 20% are red. How many pens did you sell?",
+      "options": [
+        "50",
+        "60",
+        "75",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Initial red pens = 25% of 200 = 50; black = 150.\nLet x pens be sold (60% black, so 40% red).\nRemaining red = 50 - 0.4x; remaining total = 200 - x.\n(50 - 0.4x) / (200 - x) = 20% = 0.2 ⇒ 50 - 0.4x = 40 - 0.2x ⇒ 0.2x = 10 ⇒ x = 50.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q10",
+      "question": "A box contains 400 marbles, of which 40% are blue. You pick some marbles of which 25% are blue. Of the remaining marbles, 50% are blue marbles. How many marbles did you pick?",
+      "options": [
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initial blue = 40% of 400 = 160; non-blue = 240.\nLet x marbles be picked: 0.25x + 0.50(400 - x) = 160\n⇒ 200 - 0.25x = 160 ⇒ 0.25x = 40 ⇒ x = 160.\nShortcut (alligation): 40% from 25% and 50% gives ratio (50 - 40) : (40 - 25) = 10 : 15 = 2 : 3. Picked = (2/5) × 400 = 160.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BIDA AD 2026 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q11",
+      "question": "Hamid sold a certain number of B-grade papers for Tk 1.00 each and a certain number of A-grade papers for Tk 1.25 each. He did not sell any other type. If r percent of the store's revenues came from B-grade paper and if p percent of the papers sold were B-graded, which of the following expresses r in terms of p?",
+      "options": [
+        "100p/(125 - p)",
+        "p/(500 - 100p)",
+        "400p/(500 - p)",
+        "500p/(125 - 100p)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let total papers sold = 100. B-grade = p, A-grade = 100 - p.\nRevenue from B = p × 1 = p.\nRevenue from A = (100 - p) × 1.25 = (5/4)(100 - p).\nTotal revenue = p + (500 - 5p)/4 = (500 - p)/4.\nSo r = [p ÷ ((500 - p)/4)] × 100 = 400p/(500 - p).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Percentage"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q12",
+      "question": "একজন দোকানদার একটি পণ্য ৩৫% ছাড়ে ১৯৫ টাকায় বিক্রয় করে। পণ্যটি ২৫% ছাড়ে বিক্রি করতে চাইলে বিক্রয়মূল্য কত টাকা হবে?",
+      "options": [
+        "২২০",
+        "২৩৫",
+        "২৪৫",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "৩৫% ছাড়ে বিক্রয়মূল্য = লিখিত মূল্যের ৬৫% = ১৯৫ টাকা।\n১% = ১৯৫ ÷ ৬৫ = ৩ টাকা।\n২৫% ছাড়ে (অর্থাৎ ৭৫% মূল্যে) বিক্রয়মূল্য = ৩ × ৭৫ = ২২৫ টাকা।\nযেহেতু ২২৫ অপশনে নেই, সঠিক উত্তর 'কোনটিই নয়'।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q13",
+      "question": "আলিফ এন্টারপ্রাইজ প্রতি প্যাকেট লাঞ্চ ৭৫ টাকায় বানিয়ে মোট ১৫০টি লাঞ্চ প্যাকেট একটি অফিসে সরবরাহ করে। যদি ২/৩ লাঞ্চ প্যাকেট ১৫০ টাকায় এবং বাকিগুলো ২০০ টাকায় বিক্রয় করা হয়, তবে লাভের পরিমাণ কত টাকা?",
+      "options": [
+        "১০২৫০",
+        "১২৭৫০",
+        "১৩৭৫০",
+        "১৬৫০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "মোট ক্রয়মূল্য = ১৫০ × ৭৫ = ১১,২৫০ টাকা।\n(২/৩) × ১৫০ = ১০০টি বিক্রি = ১০০ × ১৫০ = ১৫,০০০ টাকা।\nবাকি ৫০টি বিক্রি = ৫০ × ২০০ = ১০,০০০ টাকা।\nমোট বিক্রয়মূল্য = ১৫,০০০ + ১০,০০০ = ২৫,০০০ টাকা।\nমোট লাভ = ২৫,০০০ - ১১,২৫০ = ১৩,৭৫০ টাকা।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q14",
+      "question": "The cost of 18 articles is the same as the selling price of n articles. If the profit is 20%. Then what is the value of n?",
+      "options": [
+        "23",
+        "21",
+        "15",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 × CP = n × SP, and SP = 1.2 × CP.\nSo 18 = 1.2n ⇒ n = 18 ÷ 1.2 = 15.\nShortcut: Profit % = ((Bought - Sold)/Sold) × 100 ⇒ 20 = ((18 - n)/n) × 100 ⇒ n = 15.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q15",
+      "question": "Babu imports pens and sells them at a profit of 80%. However, due to the recent change in dollar exchange rate, his import cost has increased by 20%. If he does not change his selling price, what should be his profit now?",
+      "options": [
+        "40%",
+        "48%",
+        "50%",
+        "52%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let initial CP = 100, so SP = 180.\nNew CP = 100 + 20% = 120; SP remains 180.\nNew profit % = ((180 - 120) ÷ 120) × 100% = (60 ÷ 120) × 100% = 50%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q16",
+      "question": "Fedora Technologies acquired 60 hard-drives and tried selling them at BDT 2400 a piece at 20 percent markup on cost price. After 3 months, 6 remained unsold and were returned to the manufacturer at 50 percent refund of cost. Find out Fedora's approximate profit margin as percentage of initial acquisition cost of the 60 hard-drives.",
+      "options": [
+        "7.5%",
+        "10%",
+        "12.5%",
+        "None"
+      ],
+      "correctIndex": 3,
+      "explanation": "SP = 2400 at 20% markup ⇒ CP = 2400 ÷ 1.20 = BDT 2000.\nTotal acquisition cost of 60 drives = 60 × 2000 = BDT 120,000.\nProfit on 54 sold drives = 54 × 400 = +21,600.\nLoss on 6 returned drives (50% refund) = 6 × 1000 = -6,000.\nNet profit = 21,600 - 6,000 = 15,600.\nProfit margin = (15,600 ÷ 120,000) × 100% = 13%, which is not among the choices (None).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q17",
+      "question": "Anwar bought a pen and sold it at 10% profit. If the purchase price was 10% less and the selling price was Tk. 5 less, then he would have made a profit of 20%. What was the cost of the pen?",
+      "options": [
+        "Tk 200",
+        "Tk 250",
+        "Tk 300",
+        "Tk 350"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let CP = 100x, so initial SP = 110x.\nNew CP = 90x; new SP at 20% profit = 90x × 1.20 = 108x.\nDifference in SP = 110x - 108x = 2x = Tk 5 ⇒ x = 2.5.\nCost price = 100 × 2.5 = Tk 250.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q18",
+      "question": "A trader paid Tk 300 for a shipment of x identical pens. The trader gave two pens free of cost and sold each for Tk 5 more than the average cost of the pens. If the total revenue from the sale of the pens was Tk 120 more than the cost of the shipment, how many pens were in the shipment?",
+      "options": [
+        "20",
+        "24",
+        "25",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total revenue = 300 + 120 = Tk 420.\nPens sold = x - 2; selling price per pen = (300/x) + 5.\nSo (x - 2)((300/x) + 5) = 420.\nTesting x = 30: (30 - 2)((300/30) + 5) = 28 × 15 = 420.\nHence, x = 30.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-topic-02-percent-profit-q19",
+      "question": "A customer came to a shop and asked the shop manager to give a 20% discount on the listed price of a pen. Moreover, for every 10 pens purchased, he wanted two pens free of cost. The manager agreed to the customer's offer because he could still make a profit of 20% on cost price. If the cost price of a pen was x, what was the list price of the pen?",
+      "options": [
+        "1.75x",
+        "1.8x",
+        "1.9x",
+        "2x"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let list price = P. For 10 pens paid at 20% discount, revenue = 10 × 0.8P = 8P.\nCustomer receives 10 + 2 = 12 pens, whose total CP = 12x.\nFor 20% profit on CP: 8P = 1.20 × 12x = 14.4x ⇒ P = 14.4x ÷ 8 = 1.8x.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Profit & Loss"
+    }
+  ],
+  "written": []
+}

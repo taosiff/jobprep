@@ -48,6 +48,8 @@ export default defineConfig({
           if (id.includes('src/data/chapters/english-')) return 'data-eng-other';
           if (id.includes('src/data/chapters/bangla-class9-')) return 'data-bangla-class9';
           if (id.includes('src/data/chapters/bangla-')) return 'data-bangla';
+          if (id.includes('src/data/chapters/math-bcs-')) return 'data-math-bcs';
+          if (id.includes('src/data/chapters/math-iba-')) return 'data-math-iba';
           if (id.includes('src/data/chapters/math-')) return 'data-math';
           if (id.includes('src/data/chapters/cse-bank-')) return 'data-cse-bank';
           if (id.includes('src/data/chapters/cse-')) return 'data-cse';

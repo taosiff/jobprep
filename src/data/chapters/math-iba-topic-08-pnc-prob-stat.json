@@ -1,0 +1,229 @@
+{
+  "id": "math-iba-topic-08-pnc-prob-stat",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 08: Permutation, Combination, Probability & Stats (10 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • বিন্যাস, সমাবেশ, সম্ভাবনা ও পরিসংখ্যান",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 10 (6.5% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-01",
+      "front": "From 4 engineers and 6 technicians, how many teams of 3 can be formed with at least 1 engineer?",
+      "back": "100",
+      "mnemonic": "Total ways − teams with 0 engineers = C(10,3) − C(6,3) = 120 − 20 = 100.",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-02",
+      "front": "A 4-digit code (digits 0–9, no repetition) must start with 4 and contain digit 1 in exactly one of positions 2–4. How many valid codes exist?",
+      "back": "168",
+      "mnemonic": "Choose position for '1' in 3 ways. Fill remaining 2 slots from the remaining 8 digits (excluding 4 and 1): 8×7 = 56. Total = 3 × 56 = 168.",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-03",
+      "front": "A jar contains 60 jelly beans - 40 white beans, 'Y' yellow beans, 'R' red beans, and 'P' purple beans. If a jelly bean is to be chosen at random, the probability that the jelly bean is neither red nor purple is 0.85. What is the value of 'Y'?",
+      "back": "11",
+      "mnemonic": "A bean that is neither red nor purple must be either white or yellow. Thus, (40 + Y) / 60 = 0.85 ⇒ 40 + Y = 51 ⇒ Y = 11.",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-04",
+      "front": "Five digits - 0, 5, 6, 7, and 9 - are entered into a security panel in some random order, but the system blocks any arrangement that begins with the digit 0. From all the allowed sequences, one is selected at random. What is the probability that the code appearing in the second position is 9?",
+      "back": "3/16",
+      "mnemonic": "Total valid 5-digit arrangements not starting with 0 are 5! − 4! = 120 − 24 = 96. For 9 to be in the second position, the first position can be 5, 6, ",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-05",
+      "front": "A factory produced a small batch of 5 hard drives. Unfortunately, due to a machine error, 2 of the drives are defective, while the other 3 are working perfectly. A quality control manager randomly selects 2 hard drives from the batch to test, one at a time (without putting them back). What is the probability that at least one of the tested drives is defective?",
+      "back": "7/10",
+      "mnemonic": "Using the complement, the probability that both selected drives work is C(3, 2) / C(5, 2) = 3/10. Therefore, the probability that at least one tested ",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-06",
+      "front": "তিন অঙ্কের সকল ধনাত্মক সংখ্যা থেকে দৈবভাবে একটি সংখ্যা নির্বাচন করলে সংখ্যাটির মধ্যে \"৭\" এক বা একাধিকবার পাওয়ার সম্ভাবনা কত?",
+      "back": "৭/২৫",
+      "mnemonic": "মোট তিন অঙ্কের ধনাত্মক সংখ্যা = ৯৯৯ − ১০০ + ১ = ৯০০টি। '৭' অঙ্কটি ছাড়া তিন অঙ্কের সংখ্যা তৈরি করা যায় = ৮ × ৯ × ৯ = ৬৪৮টি (শতকের স্থানে ০ ও ৭ বাদে ৮টি",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-07",
+      "front": "If the average of 5 positive integers is 40 and the difference between the largest and the smallest of these 5 numbers is 10, what is the maximum value possible for the largest of these 5 integers?",
+      "back": "48",
+      "mnemonic": "The sum of the 5 integers is 5 × 40 = 200. Let the smallest integer be x, so the largest is x + 10. To maximize x + 10, set the middle three integers ",
+      "tag": "Permutation, Combination, Probability & Stats"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-fc-08",
+      "front": "The average of six non-zero positive integers is 15 and the median is 18. The modal value is less than the median. What is the maximum possible value of the largest of the six integers?",
+      "back": "32",
+      "mnemonic": "The sum of the 6 positive integers is 6 × 15 = 90, and the median (average of the 3rd and 4th terms) is 18, so the 3rd and 4th terms sum to 36. To max",
+      "tag": "Permutation, Combination, Probability & Stats"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q1",
+      "question": "From 4 engineers and 6 technicians, how many teams of 3 can be formed with at least 1 engineer?",
+      "options": [
+        "100",
+        "112",
+        "120",
+        "130"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total ways − teams with 0 engineers = C(10,3) − C(6,3) = 120 − 20 = 100.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Permutation & Combination"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q2",
+      "question": "A 4-digit code (digits 0–9, no repetition) must start with 4 and contain digit 1 in exactly one of positions 2–4. How many valid codes exist?",
+      "options": [
+        "56",
+        "112",
+        "168",
+        "192"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choose position for '1' in 3 ways. Fill remaining 2 slots from the remaining 8 digits (excluding 4 and 1): 8×7 = 56. Total = 3 × 56 = 168.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Permutation & Combination"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q3",
+      "question": "A jar contains 60 jelly beans - 40 white beans, 'Y' yellow beans, 'R' red beans, and 'P' purple beans. If a jelly bean is to be chosen at random, the probability that the jelly bean is neither red nor purple is 0.85. What is the value of 'Y'?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "A bean that is neither red nor purple must be either white or yellow. Thus, (40 + Y) / 60 = 0.85 ⇒ 40 + Y = 51 ⇒ Y = 11.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Probability"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q4",
+      "question": "Five digits - 0, 5, 6, 7, and 9 - are entered into a security panel in some random order, but the system blocks any arrangement that begins with the digit 0. From all the allowed sequences, one is selected at random. What is the probability that the code appearing in the second position is 9?",
+      "options": [
+        "1/2",
+        "3/16",
+        "9/10",
+        "3/11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total valid 5-digit arrangements not starting with 0 are 5! − 4! = 120 − 24 = 96. For 9 to be in the second position, the first position can be 5, 6, or 7 (3 choices, excluding 0 and 9), and the remaining 3 digits can be arranged in 3! = 6 ways, giving 3 × 6 = 18 favorable codes. Probability = 18/96 = 3/16.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Probability"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q5",
+      "question": "A factory produced a small batch of 5 hard drives. Unfortunately, due to a machine error, 2 of the drives are defective, while the other 3 are working perfectly. A quality control manager randomly selects 2 hard drives from the batch to test, one at a time (without putting them back). What is the probability that at least one of the tested drives is defective?",
+      "options": [
+        "2/5",
+        "3/5",
+        "7/10",
+        "9/10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the complement, the probability that both selected drives work is C(3, 2) / C(5, 2) = 3/10. Therefore, the probability that at least one tested drive is defective is 1 − 3/10 = 7/10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Probability"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q6",
+      "question": "তিন অঙ্কের সকল ধনাত্মক সংখ্যা থেকে দৈবভাবে একটি সংখ্যা নির্বাচন করলে সংখ্যাটির মধ্যে \"৭\" এক বা একাধিকবার পাওয়ার সম্ভাবনা কত?",
+      "options": [
+        "৬৩/১০০",
+        "৭/২৫",
+        "৭০/১২৫",
+        "৭৭৮/১০০"
+      ],
+      "correctIndex": 1,
+      "explanation": "মোট তিন অঙ্কের ধনাত্মক সংখ্যা = ৯৯৯ − ১০০ + ১ = ৯০০টি। '৭' অঙ্কটি ছাড়া তিন অঙ্কের সংখ্যা তৈরি করা যায় = ৮ × ৯ × ৯ = ৬৪৮টি (শতকের স্থানে ০ ও ৭ বাদে ৮টি এবং দশক ও এককের স্থানে ৭ বাদে ৯টি করে অঙ্ক)। সুতরাং অন্তত একবার '৭' আছে এমন সংখ্যা = ৯০০ − ৬৪৮ = ২৫২টি। নির্ণেয় সম্ভাবনা = ২৫২/৯০০ = ৭/২৫।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Probability"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q7",
+      "question": "If the average of 5 positive integers is 40 and the difference between the largest and the smallest of these 5 numbers is 10, what is the maximum value possible for the largest of these 5 integers?",
+      "options": [
+        "44",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sum of the 5 integers is 5 × 40 = 200. Let the smallest integer be x, so the largest is x + 10. To maximize x + 10, set the middle three integers to their minimum possible value x: 4x + (x + 10) = 200 ⇒ 5x = 190 ⇒ x = 38. Thus, the largest integer is at most 38 + 10 = 48.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Statistics (Mean, Median, Mode, SD)"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q8",
+      "question": "The average of six non-zero positive integers is 15 and the median is 18. The modal value is less than the median. What is the maximum possible value of the largest of the six integers?",
+      "options": [
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "The sum of the 6 positive integers is 6 × 15 = 90, and the median (average of the 3rd and 4th terms) is 18, so the 3rd and 4th terms sum to 36. To maximize the largest integer while keeping a unique mode strictly less than 18, minimize the first five terms as 1, 1, 17, 19, and 20 (mode = 1 < 18, median = (17 + 19)/2 = 18). Then the largest integer is 90 − (1 + 1 + 17 + 19 + 20) = 32.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Statistics (Mean, Median, Mode, SD)"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q9",
+      "question": "A researcher records temperature ratios for three different climate zones across five consecutive days. For each zone, the five ratios are treated as five separate numbers.\n\nZone A: 14/15, 15/16, 16/17, 17/18, 18/19\nZone B: 15/14, 16/15, 17/16, 18/17, 19/18\nZone C: 5/13, 6/13, 7/13, 8/13, 9/13\n\nIn how many of the zones is the arithmetic mean of the five recorded ratios strictly less than the median of those ratios?",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B and C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Zone A, the terms are 1 − 1/15, 1 − 1/16, 1 − 1/17, 1 − 1/18, and 1 − 1/19 with median 1 − 1/17. Because 1/15 + 1/19 > 2/17 and 1/16 + 1/18 > 2/17, the mean is strictly less than the median. In Zone B (terms 1 + 1/n), the same inequality makes the mean strictly greater than the median. In Zone C, the terms form an arithmetic progression, so mean = median = 7/13. Thus, only Zone A has mean < median.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Statistics (Mean, Median, Mode, SD)"
+    },
+    {
+      "id": "math-iba-topic-08-pnc-prob-stat-q10",
+      "question": "If the distribution of movie durations is symmetric around the mean of 1.5 hours following a bell curve and if the standard deviation is 20 minutes, approximately what percentage of all movies are longer than 110 minutes?",
+      "options": [
+        "12",
+        "16",
+        "20",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "The mean is 1.5 hours = 90 minutes and the standard deviation is 20 minutes, so 110 minutes is (110 − 90)/20 = 1 standard deviation above the mean. By the empirical rule for a normal distribution, roughly 68% of values fall within ±1 standard deviation of the mean, leaving 32% in both tails combined. By symmetry, 32% / 2 = 16% of movies are longer than 110 minutes.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Statistics (Mean, Median, Mode, SD)"
+    }
+  ],
+  "written": []
+}

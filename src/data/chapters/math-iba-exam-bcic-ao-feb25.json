@@ -1,0 +1,247 @@
+{
+  "id": "math-iba-exam-bcic-ao-feb25",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "BCIC AO 2025 (Feb) — All Math (15 MCQs)",
+  "subtitle": "Complete BCIC AO 2025 (Feb) quantitative questions from IBA Recent Math Q Bank (SRS)",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS",
+  "summaryPoints": [
+    "Complete BCIC AO 2025 (Feb) math section: 15 verified questions.",
+    "Authentic IBA/recent govt bank exam wording and traps."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q1",
+      "question": "ax + by = a - b এবং bx - ay = a + b হলে, x এর মান কত?",
+      "options": [
+        "২",
+        "১.৫",
+        "১",
+        "২.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম সমীকরণকে a এবং দ্বিতীয় সমীকরণকে b দ্বারা গুণ করে যোগ করলে: (a²x + aby) + (b²x - aby) = (a² - ab) + (ab + b²) => (a² + b²)x = a² + b² => x = ১।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q2",
+      "question": "একটি সংখ্যার বর্গের সাথে ৫ যোগ করলে যোগফল ৩০ হলে সংখ্যাটি কত?",
+      "options": [
+        "৪",
+        "৫",
+        "৬",
+        "৮"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি সংখ্যাটি x। প্রশ্নমতে, x² + ৫ = ৩০ => x² = ২৫ => x = ৫ (বিকল্প অনুযায়ী ধনাত্মক মান)।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q3",
+      "question": "ইস্পাতে লোহা ও কার্বনের অনুপাত ৪৯ : ১ হলে ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ কত?",
+      "options": [
+        "৪০ কেজি",
+        "৪ কেজি",
+        "২০ কেজি",
+        "২ কেজি"
+      ],
+      "correctIndex": 1,
+      "explanation": "অনুপাতের রাশিগুলোর যোগফল = ৪৯ + ১ = ৫০। ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ = ২০০ × (১/৫০) = ৪ কেজি।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q4",
+      "question": "৯০ মিটার দীর্ঘ একটি রশিকে ২: ৩: ৫ অনুপাতে ভাগ করলে সবচেয়ে বড় টুকরাটির দৈর্ঘ্য কত হবে?",
+      "options": [
+        "১৮ মিটার",
+        "২৭ মিটার",
+        "৩০ মিটার",
+        "৪৫ মিটার"
+      ],
+      "correctIndex": 3,
+      "explanation": "অনুপাতের যোগফল = ২ + ৩ + ৫ = ১০। সবচেয়ে বড় টুকরাটির দৈর্ঘ্য = ৯০ × (৫/১০) = ৪৫ মিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q5",
+      "question": "দশ বছর আগে রহিমের বয়স করিমের বয়সের অর্ধেক ছিল। তাদের বর্তমান বয়সের অনুপাত যদি ৩ : ৪ হয়, তাদের বর্তমান বয়সের সমষ্টি কত বছর হবে?",
+      "options": [
+        "৩০",
+        "৩৫",
+        "৪০",
+        "৪৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, রহিম ও করিমের বর্তমান বয়স যথাক্রমে 3x ও 4x।\n১০ বছর আগে: (3x - 10) × 2 = 4x - 10\n⇒ 6x - 20 = 4x - 10\n⇒ 2x = 10 ⇒ x = 5।\nবর্তমান বয়সের সমষ্টি = 3x + 4x = 7x = 7 × 5 = ৩৫ বছর।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Age"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q6",
+      "question": "প্রতি চার বছর অন্তর অন্তর জন্মগ্রহণ করা পাঁচটি শিশুর বয়সের যোগফল ৭৫ বছর। কনিষ্ঠ শিশুটির বয়স কত বছর?",
+      "options": [
+        "৪",
+        "৫",
+        "৬",
+        "৭"
+      ],
+      "correctIndex": 3,
+      "explanation": "৫টি শিশুর বয়সের সমষ্টি = ৭৫ বছর।\nমধ্যম (৩য়) শিশুটির বয়স = গড় বয়স = ৭৫ ÷ ৫ = ১৫ বছর।\n৪ বছর করে কমিয়ে কনিষ্ঠ (১ম) শিশুটির বয়স = ১৫ - ৪ - ৪ = ৭ বছর।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Age"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q7",
+      "question": "ক ও খ এর গড় আয় ৬০৫ টাকা, খ ও গ এর গড় আয় ৬৩৫ টাকা, এবং ক ও গ এর গড় আয় ৬২০ টাকা। ক, খ ও গ এর গড় আয় কত?",
+      "options": [
+        "৬১৫ টাকা",
+        "৬২০ টাকা",
+        "৬২৫ টাকা",
+        "৬৩০ টাকা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ক + খ = ৬০৫ × ২ = ১২১০\nখ + গ = ৬৩৫ × ২ = ১২৭০\nক + গ = ৬২০ × ২ = ১২৪০\nসবগুলো যোগ করে: ২(ক + খ + গ) = ৩৭২০ ⇒ ক + খ + গ = ১৮৬০।\nঅতএব গড় = ১৮৬০ ÷ ৩ = ৬২০ টাকা।\nশর্টকাট: (৬০৫ + ৬৩৫ + ৬২০) ÷ ৩ = ৬২০ টাকা।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Average"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q8",
+      "question": "একটি বাক্সে কিছু ৫০ টাকা, কিছু ২০ টাকা এবং কিছু ১০ টাকার নোট আছে যার আর্থিক মূল্য ৯৮০ টাকা। ঐ বাক্সে ২০ টাকার নোট ২০টি থাকলে সর্বোচ্চ কতটি ৫০ টাকার নোট আছে?",
+      "options": [
+        "৭টি",
+        "৮টি",
+        "৯টি",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "২০ টাকার ২০টি নোটের মূল্য = ২০ × ২০ = ৪০০ টাকা।\nবাকি মূল্য = ৯৮০ - ৪০০ = ৫৮০ টাকা।\n৫০ টাকা ও ১০ টাকার নোট থাকায় এবং ৫০ টাকার নোট সর্বোচ্চ নিতে হলে: ৫৮০ = ৫০ × ১১ + ১০ × ৩।\nসুতরাং ৫০ টাকার সর্বোচ্চ নোট = ১১টি, যা বিকল্পগুলোতে নেই (উত্তর: কোনোটিই নয়)।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q9",
+      "question": "একটি শ্রেণীর প্রতি বেঞ্চে ৪ জন করে ছাত্র বসলে ৩টি বেঞ্চ ফাঁকা থাকে। কিন্তু প্রতি বেঞ্চে ৩ জন করে বসলে ৬ জন ছাত্রের দাঁড়িয়ে থাকতে হয়। ঐ শ্রেণীর ছাত্র সংখ্যা কত?",
+      "options": [
+        "৫০",
+        "৬০",
+        "৭০",
+        "৮০"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, মোট বেঞ্চ = B।\nশর্তানুসারে: ৪(B - ৩) = ৩B + ৬\n⇒ ৪B - ১২ = ৩B + ৬ ⇒ B = ১৮।\nমোট ছাত্র = (১৮ - ৩) × ৪ = ১৫ × ৪ = ৬০ জন।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q10",
+      "question": "একটি রাস্তার পাশে এক সারিতে ৫৫টি গাছ লাগানো আছে। একটি গাছ থেকে আরেকটি গাছের দূরত্ব ১০ মিটার হলে প্রথম ও শেষ গাছ দুটির মধ্যে দূরত্ব কত?",
+      "options": [
+        "৫৫০ মিটার",
+        "৫২০ মিটার",
+        "৫৪০ মিটার",
+        "৫০০ মিটার"
+      ],
+      "correctIndex": 2,
+      "explanation": "৫৫টি গাছের মাঝে ফাঁকা স্থান = ৫৫ - ১ = ৫৪টি।\nমোট দূরত্ব = ৫৪ × ১০ = ৫৪০ মিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q11",
+      "question": "বিশেষ ক্রমানুযায়ী সাজানো ১, ৩, ৬, ১১, ১৮, ২৯, ৪২, ............ ধারাটির পরবর্তী সংখ্যাটি কত হবে?",
+      "options": [
+        "৫৯",
+        "৬৬",
+        "৬৪",
+        "৭২"
+      ],
+      "correctIndex": 0,
+      "explanation": "পদগুলোর পার্থক্য যথাক্রমে ২, ৩, ৫, ৭, ১১, ১৩ (ধারাবাহিক মৌলিক সংখ্যা)।\nপরবর্তী মৌলিক সংখ্যা = ১৭।\nঅতএব পরবর্তী সংখ্যা = ৪২ + ১৭ = ৫৯।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Series"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q12",
+      "question": "একটি স্কুলের ৮০০ ছাত্রের ৬০% গণিতে ও ৭০% বাংলায় পাস করেছে, এবং ১০% ছাত্র দুটি বিষয়েই ফেল করেছে। শতকরা কতজন ছাত্র শুধু গণিতে ফেল করেছে?",
+      "options": [
+        "১০%",
+        "১৫%",
+        "২০%",
+        "৩০%"
+      ],
+      "correctIndex": 3,
+      "explanation": "গণিতে ফেল করেছে = ১০০% - ৬০% = ৪০%।\nউভয় বিষয়ে ফেল করেছে = ১০%।\nশুধু গণিতে ফেল = গণিতে ফেল - উভয় বিষয়ে ফেল = ৪০% - ১০% = ৩০%।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Set & Venn Diagram"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q13",
+      "question": "একদিনে জামাল যতটুকু কাজ করে, রহিম ও করিম একত্রে তার দ্বিগুণ কাজ করে। জামাল একা ৪ মাসে (১২০ দিনে) কাজটি করলে তিনজন একত্রে কত দিনে শেষ করবে?",
+      "options": [
+        "৩০",
+        "৪০",
+        "৫০",
+        "৬০"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মিলিত ক্ষমতা = ১ + ২ = ৩ গুণ জামালের। তাই সময় লাগবে 120 / 3 = ৪০ দিন।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q14",
+      "question": "৮ জন পুরুষ বা ১৮ জন বালক একটি কাজ ৩৬ দিনে করে। ১৬ জন পুরুষ ও ১৮ জন বালক দ্বিগুণ কাজ কত দিনে করবে?",
+      "options": [
+        "২৪",
+        "২৬",
+        "২৮",
+        "৩০"
+      ],
+      "correctIndex": 0,
+      "explanation": "8M = 18B ⇒ 16M + 18B = 36B + 18B = 54B (৩ গুণ লোক)। ১টি কাজ করবে 36/3 = ১২ দিনে, তাই দ্বিগুণ কাজ ২৪ দিনে।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-bcic-ao-feb25-q15",
+      "question": "সমকোণী ত্রিভুজাকৃতির একটি মাঠের অতিভুজ ও ভূমির দৈর্ঘ্য যথাক্রমে ১৩ মিটার ও ৫ মিটার। মাঠটির ক্ষেত্রফল কত বর্গমিটার?",
+      "options": [
+        "৬০",
+        "৬৫",
+        "৩০",
+        "৪৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমকোণী ত্রিভুজের উচ্চতা = √(১৩² − ৫²) = √(১৬৯ − ২৫) = √১৪৪ = ১২ মিটার। অতএব মাঠটির ক্ষেত্রফল = (১/২) × ৫ × ১২ = ৩০ বর্গমিটার।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Pythagorean Theorem & Triangles"
+    }
+  ],
+  "written": []
+}

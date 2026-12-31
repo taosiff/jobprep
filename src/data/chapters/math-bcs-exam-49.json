@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-49",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "49th BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 49th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 49th BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-49-q1",
+      "question": "একটি ঘনকের সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল ৪৮ বর্গমিটার। ঘনকটির কর্ণের দৈর্ঘ্য কত?",
+      "options": [
+        "2√2 মিটার",
+        "2√3 মিটার",
+        "2 মিটার",
+        "2√6 মিটার"
+      ],
+      "correctIndex": 3,
+      "explanation": "ঘনকের পৃষ্ঠের ক্ষেত্রফল 6a² = 48 ⇒ a² = 8 ⇒ a = 2√2 মিটার। কর্ণের দৈর্ঘ্য = a√3 = 2√2 × √3 = 2√6 মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Cube Surface Area & Diagonal"
+    },
+    {
+      "id": "math-bcs-exam-49-q2",
+      "question": "একটি ট্রেন প্রতি সেকেন্ডে ১০০ ফুট বেগে চলছে। এক ব্যক্তির বন্দুকের গুলির বেগ সেকেন্ডে ২০০ ফুট। উক্ত ব্যক্তি চলন্ত ট্রেনের ৩০০ ফুট সামনে একটা স্তম্ভ লক্ষ্য করে গুলি ছুড়লে কত সেকেন্ড পর তা স্তম্ভকে আঘাত করবে?",
+      "options": [
+        "৩",
+        "১.৫",
+        "১",
+        "০.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ট্রেন ও গুলি একই দিকে চলমান হওয়ায় গুলির কার্যকর বেগ = 100 + 200 = 300 ফুট/সেকেন্ড। দূরত্ব = 300 ফুট। সময় = 300 ÷ 300 = ১ সেকেন্ড।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Relative Speed"
+    },
+    {
+      "id": "math-bcs-exam-49-q3",
+      "question": "একটি লোহার গোলক গলিয়ে কয়টি সমান আয়তনের গোলক তৈরি সম্ভব যাদের প্রত্যেকের ব্যাসার্ধ বড় গোলকটির অর্ধেক?",
+      "options": [
+        "৪",
+        "৮",
+        "১৬",
+        "২"
+      ],
+      "correctIndex": 1,
+      "explanation": "গোলকের সংখ্যা = বড় গোলকের আয়তন ÷ ছোট গোলকের আয়তন = (4/3 πR³) ÷ (4/3 π(R/2)³) = R³ ÷ (R³/8) = ৮টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Sphere Volume"
+    },
+    {
+      "id": "math-bcs-exam-49-q4",
+      "question": "logₓ 4 = −2 হলে x = কত?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ 4 = −2 ⇒ x⁻² = 4 ⇒ x² = 1/4 ⇒ x = 1/2 (যেহেতু লগের ভিত্তি x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Logarithms"
+    },
+    {
+      "id": "math-bcs-exam-49-q5",
+      "question": "একটি ত্রিভুজের প্রথম কোণ দ্বিতীয় কোণের অর্ধেক এবং তৃতীয় কোণ প্রথম দুই কোণের বিয়োগফলের তিনগুণ। ২য় কোণটি কত ডিগ্রি?",
+      "options": [
+        "৩০",
+        "৬০",
+        "৯০",
+        "৪৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি ২য় কোণ = x, ১ম কোণ = x/2, ৩য় কোণ = 3(x − x/2) = 3x/2। তিন কোণের সমষ্টি x/2 + x + 3x/2 = 180° ⇒ 3x = 180° ⇒ x = ৬০°।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Triangle Angles"
+    },
+    {
+      "id": "math-bcs-exam-49-q6",
+      "question": "যদি M = {a, b, 1, 2} এবং N = {1, 2} হয় তবে N − M এর মান কত?",
+      "options": [
+        "{ }",
+        "(a, b)",
+        "{0}",
+        "(−a, −b)"
+      ],
+      "correctIndex": 0,
+      "explanation": "N এর সব উপাদান {1, 2} সেট M-এ বিদ্যমান। তাই N − M = {1, 2} − {a, b, 1, 2} = { } (ফাঁকা সেট)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Set Difference"
+    },
+    {
+      "id": "math-bcs-exam-49-q7",
+      "question": "একজন লোক ১ টা কলা ১ মিনিটে খেতে পারে। তাহলে ৫ জন লোকের ৫টা কলা খেতে কত মিনিট সময় লাগবে?",
+      "options": [
+        "৪৫",
+        "২৫",
+        "১",
+        "১০"
+      ],
+      "correctIndex": 2,
+      "explanation": "৫ জন লোক একসাথে প্রত্যেকে ১টি করে কলা খেলে সবারই ১ মিনিট সময় লাগবে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Logical Work Rate"
+    },
+    {
+      "id": "math-bcs-exam-49-q8",
+      "question": "নিচের ধারাটির পরবর্তী সংখ্যা কোনটি? ১, √৯, ৫, √৪৯, .........",
+      "options": [
+        "৮",
+        "৫",
+        "৯",
+        "√৪৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "ধারাটির মানগুলো হলো ১, ৩, ৫, ৭, ... (বিজোড় সংখ্যার ধারা)। তাই পরবর্তী সংখ্যাটি হবে ৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Number Series"
+    },
+    {
+      "id": "math-bcs-exam-49-q9",
+      "question": "একটি বই ১০% ক্ষতিতে বিক্রি করা হলো। বিক্রয়মূল্য ৬০ টাকা বেশি হলে ৫% লাভ হতো। বইটির ক্রয়মূল্য কত?",
+      "options": [
+        "২০০",
+        "৩০০",
+        "৪০০",
+        "৫০০"
+      ],
+      "correctIndex": 2,
+      "explanation": "শর্টকাট: মোট শতকরা পার্থক্য = ১০% + ৫% = ১৫%। প্রশ্নমতে, ১৫% = ৬০ টাকা ⇒ ১০০% = (৬০ × ১০০)/১৫ = ৪০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Profit & Loss"
+    },
+    {
+      "id": "math-bcs-exam-49-q10",
+      "question": "x² + 6x − 27 < 0 অসমতাটির সমাধান সেট নিচের কোনটি?",
+      "options": [
+        "[−9, 3)",
+        "[3, ∞)",
+        "(−9, 3)",
+        "(0, −9)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² + 9x − 3x − 27 < 0 ⇒ (x + 9)(x − 3) < 0 ⇒ −9 < x < 3। সমাধান সেট = (−9, 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Quadratic Inequalities"
+    },
+    {
+      "id": "math-bcs-exam-49-q11",
+      "question": "একটি গুণোত্তর ধারার ৫ম পদটি ৩২ এবং ৮ম পদটি ২৫৬ হলে ধারার সাধারণ অনুপাত কত?",
+      "options": [
+        "৮",
+        "১৬",
+        "২",
+        "১/২"
+      ],
+      "correctIndex": 2,
+      "explanation": "ar⁷ ÷ ar⁴ = 256 ÷ 32 ⇒ r³ = 8 = 2³ ⇒ r = ২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Geometric Progression"
+    },
+    {
+      "id": "math-bcs-exam-49-q12",
+      "question": "একটি থলিতে ৩টি সবুজ এবং ২টি লাল বল আছে। অপর একটি থলিতে ২টি সবুজ এবং ৫টি লাল বল আছে। নিরপেক্ষভাবে প্রত্যেক থলি থেকে একটি করে বল তোলা হলো। দুইটি বলের মধ্যে একটি সবুজ হওয়ার সম্ভাবনা কত?",
+      "options": [
+        "5/7",
+        "2/7",
+        "5/12",
+        "1/4"
+      ],
+      "correctIndex": 0,
+      "explanation": "দুটি বলই লাল হওয়ার সম্ভাবনা = (2/5) × (5/7) = 2/7। অতএব, অন্তত একটি বল সবুজ হওয়ার সম্ভাবনা = 1 − 2/7 = 5/7।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Probability"
+    },
+    {
+      "id": "math-bcs-exam-49-q13",
+      "question": "একটি সমান্তর ধারার ৪র্থ এবং ১২তম পদের যোগফল ২০। ঐ ধারার প্রথম ১৫টি পদের যোগফল কত?",
+      "options": [
+        "100",
+        "150",
+        "200",
+        "300"
+      ],
+      "correctIndex": 1,
+      "explanation": "(a + 3d) + (a + 11d) = 20 ⇒ 2a + 14d = 20। প্রথম ১৫ পদের যোগফল S₁₅ = (15/2)(2a + 14d) = (15/2) × 20 = 150।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Arithmetic Progression"
+    },
+    {
+      "id": "math-bcs-exam-49-q14",
+      "question": "ax + by = a², bx − ay = ab এই সমীকরণের (x, y) এর মান কত?",
+      "options": [
+        "(a, b)",
+        "(b, a)",
+        "(0, a)",
+        "(a, 0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "(১ম সমীকরণ × a) + (২য় সমীকরণ × b) ⇒ x(a² + b²) = a(a² + b²) ⇒ x = a। x = a বসালে a² + by = a² ⇒ y = 0। অতএব (x, y) = (a, 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-exam-49-q15",
+      "question": "দুটি সংখ্যার ল.সা.গু 4x³ + 12x² − 16x − 48, গ.সা.গু 2x + 4। একটি সংখ্যা 4x² + 20x + 24 হলে, অপরটি কত?",
+      "options": [
+        "(x² − 4)",
+        "2(x² − 4)",
+        "4(x² − 4)",
+        "(x + 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "ল.সা.গু = 4(x² − 4)(x + 3), গ.সা.গু = 2(x + 2) এবং একটি সংখ্যা = 4(x + 2)(x + 3)। অপর সংখ্যা = {4(x² − 4)(x + 3) × 2(x + 2)} ÷ {4(x + 2)(x + 3)} = 2(x² − 4)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS • Algebraic LCM & HCF"
+    }
+  ],
+  "written": []
+}

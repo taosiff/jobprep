@@ -1,0 +1,397 @@
+{
+  "id": "math-iba-exam-mba68",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "IBA MBA 68 — All Math (25 MCQs)",
+  "subtitle": "Complete IBA MBA 68 quantitative questions from IBA Recent Math Q Bank (SRS)",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS",
+  "summaryPoints": [
+    "Complete IBA MBA 68 math section: 25 verified questions.",
+    "Authentic IBA/recent govt bank exam wording and traps."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-iba-exam-mba68-q1",
+      "question": "A set consists of x consecutive integers, including 2. The sum of the integers in the set is -11. What is (are) the possible value(s) of x?",
+      "options": [
+        "10",
+        "11",
+        "22",
+        "11 and 22"
+      ],
+      "correctIndex": 3,
+      "explanation": "For x consecutive integers with sum -11, x × average = -11, so 2x × average = -22, meaning x must divide 22 (possible x ∈ {1, 2, 11, 22}). Since 2 must be in the set: x = 1 gives {-11}; x = 2 gives {-6, -5}; x = 11 gives {-6, -5, ..., 4} (includes 2, sum = -11); x = 22 gives {-11, -10, ..., 10} (includes 2, sum = -11). Thus both 11 and 22 are valid.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Consecutive"
+    },
+    {
+      "id": "math-iba-exam-mba68-q2",
+      "question": "What is the least integer that can be expressed as a product of four different integers, each of which has a value between -5 and 4, inclusive?",
+      "options": [
+        "-360",
+        "-240",
+        "-180",
+        "-120"
+      ],
+      "correctIndex": 1,
+      "explanation": "To minimize the product, make it negative with the largest possible magnitude by choosing three distinct negative integers of largest magnitude and one positive integer of largest magnitude: (-5) × (-4) × (-3) × 4 = -240.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-exam-mba68-q3",
+      "question": "In a video game, a player earns 1 rank point for every 6 monsters defeated, and 1 badge point for every 9 monsters defeated. However, there is no fractional rank point or badge point, implying that defeating 8 monsters will earn 1 rank point and zero badge point. 'n' is a positive integer that represents the number of monsters defeated. How many different values 'n' can have given that the player ends up with the same number of rank points and badge points?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "∞"
+      ],
+      "correctIndex": 0,
+      "explanation": "We need ⌊n/6⌋ = ⌊n/9⌋ for positive integer n. Both equal 0 when n ∈ {1, 2, 3, 4, 5} (5 values). Both equal 1 when 6 ≤ n ≤ 11 and 9 ≤ n ≤ 17, giving n ∈ {9, 10, 11} (3 values). For n ≥ 12, ⌊n/6⌋ ≥ 2 while ⌊n/9⌋ ≤ 1 until n = 18, where ⌊18/6⌋ = 3 > 2 = ⌊18/9⌋, and rank points always stay strictly ahead thereafter. Total = 5 + 3 = 8.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Number Properties - Sign & Fractions"
+    },
+    {
+      "id": "math-iba-exam-mba68-q4",
+      "question": "If y = 2x + 3, then which of the following intervals consists of the values of x such that xy < 0?",
+      "options": [
+        "0 < x ≤ 3/2",
+        "-3/2 ≤ x < 0",
+        "-3/2 < x < 0",
+        "-3/2 < x < 3/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Substitute y = 2x + 3 into xy < 0: x(2x + 3) < 0. The boundary roots are x = -3/2 and x = 0. Since the product is strictly negative only when x and (2x + 3) have opposite signs, -3/2 < x < 0.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Inequalities"
+    },
+    {
+      "id": "math-iba-exam-mba68-q5",
+      "question": "If 25⁷.⁵ × 5².⁵ / 125¹.⁵ = 5ˣ, the value of x is?",
+      "options": [
+        "8",
+        "11",
+        "13",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert all terms to base 5: 25⁷.⁵ = (5²)⁷.⁵ = 5¹⁵ and 125¹.⁵ = (5³)¹.⁵ = 5⁴.⁵. Thus 5¹⁵ × 5².⁵ ÷ 5⁴.⁵ = 5^(15 + 2.5 - 4.5) = 5¹³, so x = 13. (Note: the printed solution had a typo writing 5¹⁴ instead of 5¹⁵, though its final answer 13 is right.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Exponents"
+    },
+    {
+      "id": "math-iba-exam-mba68-q6",
+      "question": "If x = (2 - √2) / (2 + √2), find the value of (x - 3)².",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rationalize x: x = (2 - √2)² / (2² - (√2)²) = (4 - 4√2 + 2) / 2 = 3 - 2√2. Thus x - 3 = -2√2, and (x - 3)² = (-2√2)² = 8. (Note: the printed solution has a typo 'Ans: 15' despite correctly computing 8.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-exam-mba68-q7",
+      "question": "Hamim and Milon were taking turns to shoot air guns. For every 3 shots by Milon, Hamim took 5 shots. The odds of hitting the target by Hamim and Milon are 1/3 and 1/2 respectively. If Milon ends up with 27 missed shots, how many targets did the duo hit together?",
+      "options": [
+        "40",
+        "57",
+        "59",
+        "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "Milon hits 1/2 and misses 1/2 of his shots. With 27 misses, Milon took 27 × 2 = 54 shots and hit 27 targets. Since Milon : Hamim shots = 3 : 5, Hamim took 54 × (5/3) = 90 shots and hit 90 × (1/3) = 30 targets. Together they hit 27 + 30 = 57 targets.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-mba68-q8",
+      "question": "A certain car dealership sells only full-sized and mid-sized cars. One of its sales representatives received an annual salary of Tk 15,000. He also receives a commission of Tk 800 for each full-sized car he sells and Tk 500 for each mid-sized car he sells. What is the least number of cars he must sell in a year to receive total annual earnings of exactly Tk 25,000?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Required commission = 25,000 - 15,000 = Tk 10,000.\nLet full-sized = f and mid-sized = m: 800f + 500m = 10,000 ⇒ 8f + 5m = 100.\nTo minimize f + m, maximize f (the higher-commission car) so that 100 - 8f is divisible by 5.\nMax f = 10 gives 8(10) + 5m = 100 ⇒ m = 4.\nLeast number of cars = 10 + 4 = 14.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-mba68-q9",
+      "question": "The price of each kindle egg candy is Tk 10. However, a kindle egg candy seller offered customers 1 candy for two returned candy shells. If a boy has Tk 80, how many candies can he get?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initial candies bought with Tk 80 = 80 ÷ 10 = 8 candies (8 shells).\n8 shells → 4 candies (4 shells) → 2 candies (2 shells) → 1 candy.\nTotal candies = 8 + 4 + 2 + 1 = 15.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-mba68-q10",
+      "question": "In a small town, there were 3300 registered voters, 75 percent of whom voted in an election. If Hanson received 594 votes, what percent of the vote did he receive?",
+      "options": [
+        "21%",
+        "24%",
+        "26%",
+        "28%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total votes cast = 3300 × 75% = 3300 × (3/4) = 2475.\nHanson's percentage = (594 ÷ 2475) × 100% = (18 ÷ 75) × 100% = 24%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-mba68-q11",
+      "question": "During the Fall 2025 semester, 30 percent of the students who enrolled in classes at University of Dhaka enrolled in a science course. If no student enrolled in more than one science course, and if 20 percent of the students who enrolled in science enrolled in chemistry, what percentage of the students who enrolled in classes that semester enrolled in a science course other than chemistry?",
+      "options": [
+        "6%",
+        "10%",
+        "14%",
+        "24%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let total students = 100.\nScience students = 30.\nChemistry students = 20% of 30 = 6.\nScience other than chemistry = 30 - 6 = 24, i.e., 24%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-mba68-q12",
+      "question": "An employee of Sicily is entitled to a disability benefit equal to the sum of 60 percent of the first Tk 2,000 of monthly salary and 40 percent of the amount of monthly salary in excess of Tk 2,000. What is the monthly salary of an employee in Tk who receives Tk 1,400 in disability benefits under this plan?",
+      "options": [
+        "2,200",
+        "2,240",
+        "2,500",
+        "3,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benefit from first Tk 2,000 = 60% × 2,000 = Tk 1,200.\nRemaining benefit = 1,400 - 1,200 = Tk 200.\nLet excess salary over Tk 2,000 be x: 40% of x = 200 ⇒ x = 500.\nTotal monthly salary = 2,000 + 500 = Tk 2,500.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-mba68-q13",
+      "question": "A marketing agency is analyzing the performance of 60 different ad campaigns.\n- 32 campaigns used Social Media Ads.\n- Fewer than 35 campaigns used Email Marketing.\n- 12 campaigns used neither Social Media nor Email Marketing.\nWhich of the following could be the number of campaigns that used BOTH Social Media Ads and Email Marketing?",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "17 & 18"
+      ],
+      "correctIndex": 3,
+      "explanation": "n(SM ∪ EM) = 60 - 12 = 48.\nGiven n(SM) = 32 and n(EM) ≤ 34.\nSince n(SM ∪ EM) = n(SM) + n(EM) - n(Both): 48 = 32 + n(EM) - n(Both) ⇒ n(Both) = n(EM) - 16.\nIf n(EM) = 34, Both = 18; if n(EM) = 33, Both = 17. Since n(EM) < 35, Both cannot be 19. Hence 17 & 18 (A & B) are possible.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Set & Venn Diagram"
+    },
+    {
+      "id": "math-iba-exam-mba68-q14",
+      "question": "Solution X is five percent salt by volume. To get a solution which is 4% salt how many cubic centimeters of a solution that is 3.5% salt will have to be added to 500 cubic centimeters of solution X?",
+      "options": [
+        "500",
+        "950",
+        "1000",
+        "1250"
+      ],
+      "correctIndex": 2,
+      "explanation": "By alligation:\n(Qty of 5% sol) : (Qty of 3.5% sol) = (4 - 3.5) : (5 - 4) = 0.5 : 1 = 1 : 2.\nSince Solution X (5%) = 500 cc, required 3.5% solution = 500 × 2 = 1000 cc.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Alligation & Mixture"
+    },
+    {
+      "id": "math-iba-exam-mba68-q15",
+      "question": "Asif finishes 40% of a job in 10 days, Baset finishes 60% in 12 days. They work together 8 days, then Chopol finishes the rest in 7 days. How many days would all three need together for 52% of the job?",
+      "options": [
+        "2.5 days",
+        "3 days",
+        "3.5 days",
+        "4 days"
+      ],
+      "correctIndex": 3,
+      "explanation": "Asif = 25d, Baset = 20d. In 8d they do 8/25 + 8/20 = 72%. Remaining 28% takes Chopol 7d ⇒ Chopol = 25d. Combined rate = 1/25 + 1/20 + 1/25 = 13/100 per day ⇒ 52% in 52/13 = 4 days.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-mba68-q16",
+      "question": "Servers Alpha and Beta together process 2/3 of a dataset in 1 hr 20 min. Alpha crashes, and Beta alone finishes the remaining 1/3 in 50 min. How many hours would Alpha alone take for the full dataset?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Beta does 1/3 in 50 min ⇒ full job in 150 min. In 80 min Beta does 8/15, so Alpha did 2/3 − 8/15 = 2/15 in 80 min. Full job for Alpha = 80×15/2 = 600 min = 10 hours.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-mba68-q17",
+      "question": "Train T averages 100 km/h with a 10-min break every 80 km. Train N averages 50 km/h with a 2-min break every 20 km. Starting together, how far does N go by the time T completes 800 km?",
+      "options": [
+        "350 km",
+        "392 km",
+        "440 km",
+        "515 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "T takes 8 hrs + 9×10 min breaks = 9.5 hrs (570 min). N spends 24 min on last 20 km (no break); remaining 546 min at 26 min per 20 km gives (546/26)×20 = 420 km. Total = 440 km.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Time & Distance"
+    },
+    {
+      "id": "math-iba-exam-mba68-q18",
+      "question": "A 4-digit code (digits 0–9, no repetition) must start with 4 and contain digit 1 in exactly one of positions 2–4. How many valid codes exist?",
+      "options": [
+        "56",
+        "112",
+        "168",
+        "192"
+      ],
+      "correctIndex": 2,
+      "explanation": "Choose position for '1' in 3 ways. Fill remaining 2 slots from the remaining 8 digits (excluding 4 and 1): 8×7 = 56. Total = 3 × 56 = 168.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Permutation & Combination"
+    },
+    {
+      "id": "math-iba-exam-mba68-q19",
+      "question": "Five digits - 0, 5, 6, 7, and 9 - are entered into a security panel in some random order, but the system blocks any arrangement that begins with the digit 0. From all the allowed sequences, one is selected at random. What is the probability that the code appearing in the second position is 9?",
+      "options": [
+        "1/2",
+        "3/16",
+        "9/10",
+        "3/11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total valid 5-digit arrangements not starting with 0 are 5! − 4! = 120 − 24 = 96. For 9 to be in the second position, the first position can be 5, 6, or 7 (3 choices, excluding 0 and 9), and the remaining 3 digits can be arranged in 3! = 6 ways, giving 3 × 6 = 18 favorable codes. Probability = 18/96 = 3/16.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Probability"
+    },
+    {
+      "id": "math-iba-exam-mba68-q20",
+      "question": "A factory produced a small batch of 5 hard drives. Unfortunately, due to a machine error, 2 of the drives are defective, while the other 3 are working perfectly. A quality control manager randomly selects 2 hard drives from the batch to test, one at a time (without putting them back). What is the probability that at least one of the tested drives is defective?",
+      "options": [
+        "2/5",
+        "3/5",
+        "7/10",
+        "9/10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the complement, the probability that both selected drives work is C(3, 2) / C(5, 2) = 3/10. Therefore, the probability that at least one tested drive is defective is 1 − 3/10 = 7/10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Probability"
+    },
+    {
+      "id": "math-iba-exam-mba68-q21",
+      "question": "A researcher records temperature ratios for three different climate zones across five consecutive days. For each zone, the five ratios are treated as five separate numbers.\n\nZone A: 14/15, 15/16, 16/17, 17/18, 18/19\nZone B: 15/14, 16/15, 17/16, 18/17, 19/18\nZone C: 5/13, 6/13, 7/13, 8/13, 9/13\n\nIn how many of the zones is the arithmetic mean of the five recorded ratios strictly less than the median of those ratios?",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B and C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Zone A, the terms are 1 − 1/15, 1 − 1/16, 1 − 1/17, 1 − 1/18, and 1 − 1/19 with median 1 − 1/17. Because 1/15 + 1/19 > 2/17 and 1/16 + 1/18 > 2/17, the mean is strictly less than the median. In Zone B (terms 1 + 1/n), the same inequality makes the mean strictly greater than the median. In Zone C, the terms form an arithmetic progression, so mean = median = 7/13. Thus, only Zone A has mean < median.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Statistics (Mean, Median, Mode, SD)"
+    },
+    {
+      "id": "math-iba-exam-mba68-q22",
+      "question": "A rectangular parking area with sides 40 m and 25 m is surrounded by a walkway of uniform width. The walkway is paved except for a square flowerbed with sides 4 m placed at one corner of the walkway. The area of the paved pathway is 568 m². What is the width of the walkway in meters?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the uniform width be w meters. The outer rectangle measures (40 + 2w) by (25 + 2w). Subtracting the parking area (40 × 25 = 1000 m²) and the 4 m × 4 m flowerbed (16 m²) gives (40 + 2w)(25 + 2w) − 1016 = 568 ⇒ (40 + 2w)(25 + 2w) = 1584. Checking w = 4 yields 48 × 33 = 1584, so w = 4 meters.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-exam-mba68-q23",
+      "question": "Two survey posts, A and B, are located at coordinates (4, -5) and (-8, 7) on a mapping grid. A separate equilateral triangle LMN is constructed so that its height is exactly equal to the distance between posts A and B. What is the area of the triangle LMN?",
+      "options": [
+        "288",
+        "432√3 / 4",
+        "96√3",
+        "576√3 / 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The distance between A(4, −5) and B(−8, 7) is √((−8 − 4)² + (7 − (−5))²) = √(144 + 144) = 12√2. Thus the height of equilateral triangle LMN is h = 12√2, so its side is a = 2h/√3 = 8√6, and its area is (√3/4)a² = h²/√3 = (12√2)²/√3 = 288/√3 = 96√3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    },
+    {
+      "id": "math-iba-exam-mba68-q24",
+      "question": "When the lines y = 3x, y = -3x + 12, and y = 0 intersect in the coordinate plane, they enclose a triangular region. What is the area of this triangle?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "The three lines intersect at (0, 0) (from y = 3x and y = 0), (4, 0) (from y = −3x + 12 and y = 0), and (2, 6) (since 3x = −3x + 12 ⇒ x = 2, y = 6). The enclosed triangle has base 4 along the x-axis and height 6, so its area is (1/2) × 4 × 6 = 12.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    },
+    {
+      "id": "math-iba-exam-mba68-q25",
+      "question": "A surveyor is mapping three landmarks—P, Q, and R—along a straight rural road, starting from a reference post marked 0, where 0 < P < Q < R. The gaps between the post and P, between P and Q, and between P and R follow the proportion 1: 2: 3, respectively. Later, she measures how far each landmark is from a nearby town located at coordinate 15 on the same line. She finds that landmark Q is exactly twice as far from the town as landmark P is. Based on this information, what is the absolute coordinate value of landmark R?",
+      "options": [
+        "9",
+        "27",
+        "36",
+        "45"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the distance from 0 to P be k (k > 0). From (P − 0) : (Q − P) : (R − P) = 1 : 2 : 3, we have P = k, Q = k + 2k = 3k, and R = k + 3k = 4k. Since Q is twice as far from 15 as P is, |3k − 15| = 2|k − 15|. With k > 0, the only valid solution occurs when 5 < k < 15: 3k − 15 = 2(15 − k) ⇒ 5k = 45 ⇒ k = 9. Therefore, R = 4 × 9 = 36.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    }
+  ],
+  "written": []
+}

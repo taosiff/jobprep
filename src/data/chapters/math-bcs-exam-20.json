@@ -1,0 +1,156 @@
+{
+  "id": "math-bcs-exam-20",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "20th BCS — All Math (9 MCQs)",
+  "subtitle": "Complete 20th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 20th BCS math paper: 9 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-20-q1",
+      "question": "বার্ষিক ৪½% সরল সুদে কত টাকা বিনিয়োগ করলে ৪ বছরে তা ৮২৬ টাকা হবে?",
+      "options": [
+        "৪৫৮ টাকা",
+        "৬৫০ টাকা",
+        "৭০০ টাকা",
+        "৭২৫ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "৪ বছরে ৪.৫% হারে ১০০ টাকার সুদ = ৪×৪.৫ = ১৮ টাকা, অর্থাৎ সুদাসল ১১৮ টাকা। আসল = (৮২৬ × ১০০)/১১৮ = ৭০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Simple Interest"
+    },
+    {
+      "id": "math-bcs-exam-20-q2",
+      "question": "পিতার বর্তমান বয়স পুত্রের বয়সের চারগুণ। ৬ বছর পূর্বে পিতার বয়স পুত্রের বয়সের দশগুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত?",
+      "options": [
+        "৫৬ এবং ১৪ বৎসর",
+        "৩২ এবং ৮ বৎসর",
+        "৩৬ এবং ৯ বৎসর",
+        "৪০ এবং ১০ বৎসর"
+      ],
+      "correctIndex": 2,
+      "explanation": "পুত্রের বয়স x হলে পিতা ৪x। ৬ বছর পূর্বে: ৪x − ৬ = ১০(x − ৬) ⇒ ৬x = ৫৪ ⇒ x = ৯। সুতরাং পিতা ৩৬ বছর ও পুত্র ৯ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Age Problems"
+    },
+    {
+      "id": "math-bcs-exam-20-q3",
+      "question": "দুটি নল দ্বারা একটি চৌবাচ্চা ৮ মিনিটে পূর্ণ হয়। নল দুটি খুলে দেওয়ার ৪ মিনিট পর প্রথম নলটি বন্ধ করে দেওয়াতে চৌবাচ্চাটি পূর্ণ হতে আর ৬ মিনিট লাগল। প্রত্যেক নল দ্বারা পৃথকভাবে চৌবাচ্চাটি পূর্ণ হতে কত সময় লাগবে?",
+      "options": [
+        "১৮ মি. এবং ১২ মি.",
+        "২৪ মি. এবং ১২ মি.",
+        "১৫ মি. এবং ১২ মি.",
+        "১০ মি. এবং ১২ মি."
+      ],
+      "correctIndex": 1,
+      "explanation": "দুটি নল একত্রে ৪ মিনিটে ৪/৮ = ১/২ অংশ পূর্ণ করে। বাকি ১/২ অংশ ২য় নল ৬ মিনিটে পূর্ণ করে ⇒ ২য় নল একাকী ১২ মিনিটে পূর্ণ করে। ১ম নলের সময় = (১২×৮)/(১২−৮) = ২৪ মিনিট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Pipes & Cisterns"
+    },
+    {
+      "id": "math-bcs-exam-20-q4",
+      "question": "x/y এর সঙ্গে কত যোগ করলে যোগফল 2y/x হবে?",
+      "options": [
+        "(2y² - x²) / xy",
+        "(x² - 2y²) / xy",
+        "(x² + 2y²) / xy",
+        "(x² - y²) / xy"
+      ],
+      "correctIndex": 0,
+      "explanation": "নির্ণেয় রাশি = 2y/x − x/y = (2y² − x²) / xy।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Algebraic Fractions"
+    },
+    {
+      "id": "math-bcs-exam-20-q5",
+      "question": "ঢাকা হতে চট্টগ্রামের দূরত্ব ৩০০ কি.মি.। ঢাকা হতে একটি ট্রেন সকাল ৭ টায় ছেড়ে গিয়ে বিকেল ৩ টায় চট্টগ্রাম পৌঁছে। ট্রেনটির গড় গতি ঘণ্টায় কত ছিল?",
+      "options": [
+        "২৪.৫ কি.মি",
+        "৩৭.৫ কি.মি",
+        "৪২.০ কি.মি",
+        "৪৫.০ কি.মি"
+      ],
+      "correctIndex": 1,
+      "explanation": "সকাল ৭টা থেকে বিকেল ৩টা পর্যন্ত মোট সময় = ৮ ঘণ্টা। গড় গতিবেগ = ৩০০ / ৮ = ৩৭.৫ কি.মি./ঘণ্টা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Time, Speed & Distance"
+    },
+    {
+      "id": "math-bcs-exam-20-q6",
+      "question": "একটি সমদ্বিবাহু ত্রিভুজের ভূমি ১৬ মি. এবং অপর দুটি বাহুর প্রতিটি ১০ মিটার হলে, ত্রিভুজটির ক্ষেত্রফল কত?",
+      "options": [
+        "৩৬ ব.মি",
+        "৪২ ব.মি",
+        "৫০ ব.মি",
+        "৪৮ ব.মি"
+      ],
+      "correctIndex": 3,
+      "explanation": "ভূমির অর্ধেক = ১৬/২ = ৮ মি.। উচ্চতা = √(১০² − ৮²) = √৩৬ = ৬ মি.। ক্ষেত্রফল = ½ × ১৬ × ৬ = ৪৮ বর্গমিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Isosceles Triangle Area"
+    },
+    {
+      "id": "math-bcs-exam-20-q7",
+      "question": "দুটি সংখ্যার অনুপাত ৫:৮। উভয়ের সাথে ২ যোগ করলে অনুপাতটি ২:৩ হয়। সংখ্যা দুটি কী কী?",
+      "options": [
+        "৭ ও ১১",
+        "১২ ও ১৮",
+        "১০ ও ২৪",
+        "১০ ও ১৬"
+      ],
+      "correctIndex": 3,
+      "explanation": "(৫x+২)/(৮x+২) = ২/৩ ⇒ ১৬x+৪ = ১৫x+৬ ⇒ x = ২। সংখ্যা দুটি ৫×২ = ১০ এবং ৮×২ = ১৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Ratio & Proportion"
+    },
+    {
+      "id": "math-bcs-exam-20-q8",
+      "question": "একটি সরল রেখার উপর অঙ্কিত বর্গ ঐ সরল রেখার অর্ধেকের উপর অঙ্কিত বর্গের কত গুণ?",
+      "options": [
+        "দ্বিগুণ",
+        "তিনগুণ",
+        "চারগুণ",
+        "পাঁচগুণ"
+      ],
+      "correctIndex": 2,
+      "explanation": "রেখার দৈর্ঘ্য x হলে বর্গের ক্ষেত্রফল x²; অর্ধেক x/2-এর উপর বর্গের ক্ষেত্রফল x²/4। অনুপাত = x² ÷ (x²/4) = ৪ গুণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Area Scaling"
+    },
+    {
+      "id": "math-bcs-exam-20-q9",
+      "question": "x ও y এর মানের গড় ৯ এবং z = ১২ হলে x, y এবং z এর মানের গড় কত হবে?",
+      "options": [
+        "৬",
+        "৯",
+        "১০",
+        "১২"
+      ],
+      "correctIndex": 2,
+      "explanation": "x + y = ২ × ৯ = ১৮। অতএব (x + y + z)/৩ = (১৮ + ১২)/৩ = ৩০/৩ = ১০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Arithmetic Mean"
+    }
+  ],
+  "written": []
+}

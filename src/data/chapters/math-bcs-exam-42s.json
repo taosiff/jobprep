@@ -1,0 +1,231 @@
+{
+  "id": "math-bcs-exam-42s",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "42nd BCS (Special) — All Math (14 MCQs)",
+  "subtitle": "Complete 42nd BCS (Special) Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 42nd BCS (Special) math paper: 14 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-42s-q1",
+      "question": "একটি চৌবাচ্চায় ৮০০০ লিটার পানি ধরে। চৌবাচ্চাটির দৈর্ঘ্য ২.৫৬ মিটার এবং প্রস্থ ১.২৫ মিটার। চৌবাচ্চাটির গভীরতা কত?",
+      "options": [
+        "১.৫ মিটার",
+        "২.৫ মিটার",
+        "৩ মিটার",
+        "৩.৫ মিটার"
+      ],
+      "correctIndex": 1,
+      "explanation": "১ ঘনমিটার = ১০০০ লিটার ⇒ ৮০০০ লিটার = ৮ ঘনমিটার।\nক্ষেত্রফল = ২.৫৬ × ১.২৫ = ৩.২ বর্গমিটার।\n∴ গভীরতা = আয়তন ÷ ক্ষেত্রফল = ৮ ÷ ৩.২ = ২.৫ মিটার।\nশর্টকাট: (লিটার ÷ ১০০০) ÷ (দৈর্ঘ্য × প্রস্থ) = ৮ ÷ ৩.২ = ২.৫ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • পরিমিতি (আয়তঘন)"
+    },
+    {
+      "id": "math-bcs-exam-42s-q2",
+      "question": "এক বর্গক্ষেত্রের এক বাহু অপর একটি বর্গক্ষেত্রের পরিসীমার সমান হলে বর্গক্ষেত্র দুটির কর্ণের অনুপাত কত হবে?",
+      "options": [
+        "1:2",
+        "5:2",
+        "2:1",
+        "4:1"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, ছোট বর্গক্ষেত্রের বাহু = a, এর পরিসীমা = 4a এবং কর্ণ = √2·a।\nবড় বর্গক্ষেত্রের বাহু = 4a, এর কর্ণ = √2·(4a) = 4√2·a।\n∴ কর্ণের অনুপাত = 4√2·a : √2·a = 4 : 1।\nশর্টকাট: কর্ণের অনুপাত = বাহুর অনুপাত = 4a : a = 4 : 1।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • বর্গক্ষেত্র ও কর্ণ"
+    },
+    {
+      "id": "math-bcs-exam-42s-q3",
+      "question": "আপনার মোবাইল ফোনের মাসিক বিল এসেছে ৪২০ টাকা। যদি ১ বছর পর ১০% বৃদ্ধি পায় এবং আরও ৬ মাস পর ২০% বৃদ্ধি পায়, তাহলে ১৮ মাস পর আপনার বিল কত হবে?",
+      "options": [
+        "৪৬০.২০ টাকা",
+        "৫৫৪.৪০ টাকা",
+        "৬২০.৬০ টাকা",
+        "৭৩০.৮০ টাকা"
+      ],
+      "correctIndex": 1,
+      "explanation": "১২ মাস পর বিল = ৪২০ × ১.১০ = ৪৬২ টাকা।\n১৮ মাস পর বিল = ৪৬২ × ১.২০ = ৫৫৪.৪০ টাকা।\nশর্টকাট: মোট বৃদ্ধি = ১০ + ২০ + (১০×২০)/১০০ = ৩২% ⇒ ৪২০ × ১.৩২ = ৫৫৪.৪০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • ধারাবাহিক শতকরা বৃদ্ধি"
+    },
+    {
+      "id": "math-bcs-exam-42s-q4",
+      "question": "টাকায় ৩ টি এবং ৫ টি দরে সমান সংখ্যক আমলকি ক্রয় করে এক ব্যক্তি টাকায় ৪ টি করে আমলকি বিক্রয় করলেন। ঐ ব্যক্তির শতকরা কত লাভ বা ক্ষতি হলো তা নির্ণয় করুন।",
+      "options": [
+        "৪.২৫%",
+        "৫.২৫%",
+        "৬.২৫%",
+        "৭.২৫%"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমান সংখ্যক ধরতে ৩, ৫ ও ৪-এর ল.সা.গু ৬০ নিই (বা প্রতি প্রকারে ১৫টি)।\n১৫টি করে মোট ৩০টি আমলকির ক্রয়মূল্য = ১৫/৩ + ১৫/৫ = ৫ + ৩ = ৮ টাকা।\n৩০টির বিক্রয়মূল্য = ৩০/৪ = ৭.৫ টাকা।\nক্ষতি = ৮ − ৭.৫ = ০.৫ টাকা ⇒ ক্ষতির হার = (০.৫/৮) × ১০০% = ৬.২৫%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • লাভ-ক্ষতি"
+    },
+    {
+      "id": "math-bcs-exam-42s-q5",
+      "question": "নিচের ধারার শেষ সংখ্যা কত? ৩, ৯, ২৭, ৮১, .......?",
+      "options": [
+        "২৪১",
+        "২৪৩",
+        "২৪৫",
+        "২৪৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "এটি একটি গুণোত্তর ধারা যার সাধারণ অনুপাত r = ৯ ÷ ৩ = ৩ (অর্থাৎ ৩¹, ৩², ৩³, ৩⁴, ...)।\n∴ পরবর্তী পদ = ৩⁵ = ৮১ × ৩ = ২৪৩।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • গুণোত্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-42s-q6",
+      "question": "secA + tanA = 5/2 হলে secA − tanA = ?",
+      "options": [
+        "1/2",
+        "1/5",
+        "2/5",
+        "5/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "আমরা জানি, sec²A − tan²A = 1\n⇒ (secA + tanA)(secA − tanA) = 1\n⇒ (5/2)(secA − tanA) = 1 ⇒ secA − tanA = 2/5।\nশর্টকাট: secA ± tanA পরস্পরের গুণাত্মক বিপরীত; তাই 5/2-এর বিপরীত 2/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • ত্রিকোণমিতিক অভেদ"
+    },
+    {
+      "id": "math-bcs-exam-42s-q7",
+      "question": "বৃত্তের ব্যাস চারগুণ বৃদ্ধি পেলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+      "options": [
+        "৪",
+        "৮",
+        "১২",
+        "১৬"
+      ],
+      "correctIndex": 3,
+      "explanation": "বৃত্তের ক্ষেত্রফল ব্যাসের বর্গের সমানুপাতিক (A = πd²/4)।\nব্যাস ৪ গুণ হলে ক্ষেত্রফল হবে = ৪² = ১৬ গুণ (বিসিএস উত্তর অনুযায়ী ১৬)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • বৃত্তের ক্ষেত্রফল"
+    },
+    {
+      "id": "math-bcs-exam-42s-q8",
+      "question": "P(A) = 1/3, P(B) = 2/3; A ও B স্বাধীন হলে P(B/A) = কত?",
+      "options": [
+        "3/4",
+        "2/3",
+        "1/3",
+        "1/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "A ও B স্বাধীন ঘটনা হলে P(A ∩ B) = P(A)·P(B)।\n∴ P(B/A) = P(A ∩ B)/P(A) = P(B) = 2/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • শর্তাধীন সম্ভাব্যতা"
+    },
+    {
+      "id": "math-bcs-exam-42s-q9",
+      "question": "5 + 8 + 11 + 14 + .... ধারাটির কত তম পদ 302?",
+      "options": [
+        "60 তম পদ",
+        "70 তম পদ",
+        "90 তম পদ",
+        "100 তম পদ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধারাটির ১ম পদ a = 5, সাধারণ অন্তর d = 8 − 5 = 3।\nn তম পদ = a + (n − 1)d = 302\n⇒ 5 + (n − 1)3 = 302 ⇒ 3(n − 1) = 297 ⇒ n − 1 = 99 ⇒ n = 100।\nশর্টকাট: n = (শেষ পদ − ১ম পদ)/অন্তর + 1 = (302 − 5)/3 + 1 = 99 + 1 = 100।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • সমান্তর ধারা"
+    },
+    {
+      "id": "math-bcs-exam-42s-q10",
+      "question": "১ থেকে ৪৯ পর্যন্ত সংখ্যাগুলোর গড় কত?",
+      "options": [
+        "২৫",
+        "৩০",
+        "৩৫",
+        "৪৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "ক্রমিক স্বাভাবিক সংখ্যার গড় = (১ম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • গড় নির্ণয়"
+    },
+    {
+      "id": "math-bcs-exam-42s-q11",
+      "question": "এক ব্যক্তি ব্যাংকে ৫১০ টাকা চেক দিয়ে ২০ টাকার এবং ৫০ টাকার নোট প্রদানের জন্য অনুরোধ করলেন। কত প্রকারে তার অনুরোধ রক্ষা করা সম্ভব?",
+      "options": [
+        "৩ প্রকারে",
+        "৪ প্রকারে",
+        "৬ প্রকারে",
+        "৫ প্রকারে"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, ২০ টাকার নোট xটি এবং ৫০ টাকার নোট yটি (x, y ≥ 1)।\n20x + 50y = 510 ⇒ 2x + 5y = 51।\n2x জোড় হওয়ায় 5y অবশ্যই বিজোড় হবে, অর্থাৎ y বিজোড়: y ∈ {1, 3, 5, 7, 9}।\nপ্রতিটি মানের জন্য (x, y) = (23, 1), (18, 3), (13, 5), (8, 7), (3, 9) — মোট ৫ প্রকারে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • গণনা নীতি ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-42s-q12",
+      "question": "logₓ(1/9) = −2 হলে x এর মান কত?",
+      "options": [
+        "3",
+        "2",
+        "1/3",
+        "−1/9"
+      ],
+      "correctIndex": 0,
+      "explanation": "logₓ(1/9) = −2 ⇒ x⁻² = 1/9 = 3⁻²।\n∴ x = 3 (ভিত্তি x > 0)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-42s-q13",
+      "question": "x² − 3x − 10 > 0 অসমতাটির সমাধান কত?",
+      "options": [
+        "(−∞, −1) ∪ (4, +∞)",
+        "(−∞, −2) ∪ (5, +∞)",
+        "(∞, 2) ∪ (5, +∞)",
+        "(−5, −∞) ∪ (∞, 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² − 3x − 10 > 0 ⇒ (x − 5)(x + 2) > 0।\nসন্ধিবিন্দু −2 ও 5। ধনাত্মক মানের জন্য x < −2 অথবা x > 5।\n∴ সমাধান: (−∞, −2) ∪ (5, +∞)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • দ্বিঘাত অসমতা"
+    },
+    {
+      "id": "math-bcs-exam-42s-q14",
+      "question": "৩০ কি.মি. পথ পাড়ি দিতে জয়নুল রনির থেকে ২ ঘণ্টা সময় বেশি লেগেছে। জয়নুল যদি তার গতি দ্বিগুণ করত তাহলে রনির থেকে ১ ঘণ্টা সময় কম লাগত। জয়নুলের গতি কত ছিল?",
+      "options": [
+        "৪ কি.মি./ঘণ্টা",
+        "৫ কি.মি./ঘণ্টা",
+        "৬ কি.মি./ঘণ্টা",
+        "৭.৫ কি.মি./ঘণ্টা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধরি, জয়নুলের গতি = x কি.মি./ঘণ্টা এবং রনির গতি = y কি.মি./ঘণ্টা।\nশর্তমতে: 30/x − 30/y = 2 ... (i) এবং 30/y − 30/(2x) = 1 ... (ii)।\n(i) ও (ii) যোগ করে: 30/x − 15/x = 3 ⇒ 15/x = 3 ⇒ x = 5 কি.মি./ঘণ্টা।\nশর্টকাট: গতি দ্বিগুণ করলে সময়ের পার্থক্য ২ − (−১) = ৩ ঘণ্টা কমে ⇒ আগের সময় = ২ × ৩ = ৬ ঘণ্টা ⇒ গতি = ৩০ ÷ ৬ = ৫ কি.মি./ঘণ্টা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • সময়, দূরত্ব ও গতিবেগ"
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,634 @@
+{
+  "id": "math-bcs-topic-03-ratio-avg-age",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "Topic 03: Ratio, Mixture, Average, Age & Unitary (37 MCQs)",
+  "subtitle": "10th–50th BCS Preliminary • অনুপাত, মিশ্রণ, গড়, বয়স ও ঐকিক",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Total BCS questions in this topic: 37 (6.6% of BCS Math).",
+    "Bangla topic: অনুপাত, মিশ্রণ, গড়, বয়স ও ঐকিক.",
+    "Every solution includes step-by-step math and shortcuts where applicable."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-01",
+      "front": "১ হতে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় কত?",
+      "back": "২৫",
+      "mnemonic": "ক্রমিক স্বাভাবিক সংখ্যার সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-02",
+      "front": "৬০ লিটার কেরোসিন ও পেট্রোলের অনুপাত ৭ : ৩। ঐ মিশ্রণে আর কত লিটার পেট্রোল মিশালে অনুপাত ৩ : ৭ হবে?",
+      "back": "৮০",
+      "mnemonic": "কেরোসিন = ৬০ × (৭/১০) = ৪২ লিটার এবং পেট্রোল = ১৮ লিটার। ধরি, x লিটার পেট্রোল মিশাতে হবে। শর্তমতে, ৪২ / (১৮ + x) = ৩/৭ ⇒ ৫৪ + ৩x = ২৯৪ ⇒ ৩x = ২৪০ ⇒ x ",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-03",
+      "front": "একটি পাত্রে দুধ ও পানির অনুপাত ৫ : ২। যদি পানি অপেক্ষা দুধের পরিমাণ ৬ লিটার বেশি হয় তবে পানির পরিমাণ কত?",
+      "back": "৪ লি.",
+      "mnemonic": "ধরি, দুধ ৫x ও পানি ২x লিটার। প্রশ্নমতে, ৫x - ২x = ৬ ⇒ ৩x = ৬ ⇒ x = ২। সুতরাং পানির পরিমাণ = ২ × ২ = ৪ লিটার।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-04",
+      "front": "১০টি সংখ্যার যোগফল ৪৬২। এদের প্রথম ৪টির গড় ৫২ এবং শেষ ৫টির গড় ৩৮ হলে, পঞ্চম সংখ্যাটি কত?",
+      "back": "৬৪",
+      "mnemonic": "প্রথম ৪টির সমষ্টি = ৪ × ৫২ = ২০৮ এবং শেষ ৫টির সমষ্টি = ৫ × ৩৮ = ১৯০। মোট ৯টি সংখ্যার সমষ্টি = ২০৮ + ১৯০ = ৩৯৮। সুতরাং পঞ্চম সংখ্যাটি = ৪৬২ - ৩৯৮ = ৬৪।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-05",
+      "front": "৫:১৮, ৭:২, এবং ৩:৬ এর মিশ্র অনুপাত কত?",
+      "back": "৩৫:৭২",
+      "mnemonic": "মিশ্র অনুপাত = (পূর্বরাশিগুলোর গুণফল) : (উত্তররাশিগুলোর গুণফল) = (৫ × ৭ × ৩) : (১৮ × ২ × ৬) = ১০৫ : ২১৬ = ৩৫ : ৭২।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-06",
+      "front": "a:b = 4:7 এবং b:c = 5:6 হলে, a:b:c = কত?",
+      "back": "20:35:42",
+      "mnemonic": "উভয় অনুপাতে b সমান করলে: a:b = (4×5):(7×5) = 20:35 এবং b:c = (5×7):(6×7) = 35:42। সুতরাং a:b:c = 20:35:42।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-07",
+      "front": "একটি সোনার গহনার ওজন ১৬ গ্রাম, তাতে সোনার পরিমাণ : তামার পরিমাণ = ৩ : ১। তাতে আর কী পরিমাণ সোনা মেশালে অনুপাত ৪ : ১ হবে?",
+      "back": "৪ গ্রাম",
+      "mnemonic": "গহনায় সোনা = ১৬×(৩/৪) = ১২ গ্রাম ও তামা = ৪ গ্রাম। যেহেতু তামা অপরিবর্তিত (৪ গ্রাম), ৪:১ অনুপাতের জন্য সোনা লাগবে ৪×৪ = ১৬ গ্রাম। অতিরিক্ত সোনা = ১৬ ",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-fc-08",
+      "front": "৬, ৮, ১০ এর গাণিতিক গড় ৭, ৯ এবং কোন সংখ্যার গাণিতিক গড়ের সমান?",
+      "back": "৮",
+      "mnemonic": "উভয় ক্ষেত্রে সংখ্যা ৩টি হওয়ায় যোগফল সমান হবে। ৬+৮+১০ = ২৪; অতএব ৭+৯+x = ২৪ ⇒ x = ২৪−১৬ = ৮।",
+      "tag": "Ratio, Mixture, Average, Age & Unitary"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q1",
+      "question": "১ হতে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় কত?",
+      "options": [
+        "২৩",
+        "২৪.৫",
+        "২৫",
+        "২৫.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্রমিক স্বাভাবিক সংখ্যার সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • গড়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q2",
+      "question": "৬০ লিটার কেরোসিন ও পেট্রোলের অনুপাত ৭ : ৩। ঐ মিশ্রণে আর কত লিটার পেট্রোল মিশালে অনুপাত ৩ : ৭ হবে?",
+      "options": [
+        "৭০",
+        "৮০",
+        "৯০",
+        "৯৮"
+      ],
+      "correctIndex": 1,
+      "explanation": "কেরোসিন = ৬০ × (৭/১০) = ৪২ লিটার এবং পেট্রোল = ১৮ লিটার। ধরি, x লিটার পেট্রোল মিশাতে হবে। শর্তমতে, ৪২ / (১৮ + x) = ৩/৭ ⇒ ৫৪ + ৩x = ২৯৪ ⇒ ৩x = ২৪০ ⇒ x = ৮০। শর্টকাট: [মোট মিশ্রণ ÷ ছোট অনুপাত] × অনুপাতের পার্থক্য = (৬০ ÷ ৩) × (৭ - ৩) = ৮০ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • অনুপাত ও মিশ্রণ"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q3",
+      "question": "একটি পাত্রে দুধ ও পানির অনুপাত ৫ : ২। যদি পানি অপেক্ষা দুধের পরিমাণ ৬ লিটার বেশি হয় তবে পানির পরিমাণ কত?",
+      "options": [
+        "১৪ লি.",
+        "৬ লি.",
+        "১০ লি.",
+        "৪ লি."
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, দুধ ৫x ও পানি ২x লিটার। প্রশ্নমতে, ৫x - ২x = ৬ ⇒ ৩x = ৬ ⇒ x = ২। সুতরাং পানির পরিমাণ = ২ × ২ = ৪ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • অনুপাত ও মিশ্রণ"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q4",
+      "question": "১০টি সংখ্যার যোগফল ৪৬২। এদের প্রথম ৪টির গড় ৫২ এবং শেষ ৫টির গড় ৩৮ হলে, পঞ্চম সংখ্যাটি কত?",
+      "options": [
+        "৬৫",
+        "৬৪",
+        "৫৮",
+        "৫৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্রথম ৪টির সমষ্টি = ৪ × ৫২ = ২০৮ এবং শেষ ৫টির সমষ্টি = ৫ × ৩৮ = ১৯০। মোট ৯টি সংখ্যার সমষ্টি = ২০৮ + ১৯০ = ৩৯৮। সুতরাং পঞ্চম সংখ্যাটি = ৪৬২ - ৩৯৮ = ৬৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • গড়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q5",
+      "question": "৫:১৮, ৭:২, এবং ৩:৬ এর মিশ্র অনুপাত কত?",
+      "options": [
+        "৭২:১০৫",
+        "৭২:৩৫",
+        "৩৫:৭২",
+        "১০৫:৭২"
+      ],
+      "correctIndex": 2,
+      "explanation": "মিশ্র অনুপাত = (পূর্বরাশিগুলোর গুণফল) : (উত্তররাশিগুলোর গুণফল) = (৫ × ৭ × ৩) : (১৮ × ২ × ৬) = ১০৫ : ২১৬ = ৩৫ : ৭২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS • মিশ্র অনুপাত"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q6",
+      "question": "a:b = 4:7 এবং b:c = 5:6 হলে, a:b:c = কত?",
+      "options": [
+        "4:7:6",
+        "20:35:24",
+        "20:35:42",
+        "24:35:30"
+      ],
+      "correctIndex": 2,
+      "explanation": "উভয় অনুপাতে b সমান করলে: a:b = (4×5):(7×5) = 20:35 এবং b:c = (5×7):(6×7) = 35:42। সুতরাং a:b:c = 20:35:42।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS • Compound Ratio"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q7",
+      "question": "একটি সোনার গহনার ওজন ১৬ গ্রাম, তাতে সোনার পরিমাণ : তামার পরিমাণ = ৩ : ১। তাতে আর কী পরিমাণ সোনা মেশালে অনুপাত ৪ : ১ হবে?",
+      "options": [
+        "১২ গ্রাম",
+        "৪ গ্রাম",
+        "৩ গ্রাম",
+        "৬ গ্রাম"
+      ],
+      "correctIndex": 1,
+      "explanation": "গহনায় সোনা = ১৬×(৩/৪) = ১২ গ্রাম ও তামা = ৪ গ্রাম। যেহেতু তামা অপরিবর্তিত (৪ গ্রাম), ৪:১ অনুপাতের জন্য সোনা লাগবে ৪×৪ = ১৬ গ্রাম। অতিরিক্ত সোনা = ১৬ − ১২ = ৪ গ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q8",
+      "question": "৬, ৮, ১০ এর গাণিতিক গড় ৭, ৯ এবং কোন সংখ্যার গাণিতিক গড়ের সমান?",
+      "options": [
+        "৫",
+        "৮",
+        "৬",
+        "১০"
+      ],
+      "correctIndex": 1,
+      "explanation": "উভয় ক্ষেত্রে সংখ্যা ৩টি হওয়ায় যোগফল সমান হবে। ৬+৮+১০ = ২৪; অতএব ৭+৯+x = ২৪ ⇒ x = ২৪−১৬ = ৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Arithmetic Mean"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q9",
+      "question": "পিতার বর্তমান বয়স পুত্রের বয়সের চারগুণ। ৬ বছর পূর্বে পিতার বয়স পুত্রের বয়সের দশগুণ ছিল। পিতা ও পুত্রের বর্তমান বয়স কত?",
+      "options": [
+        "৫৬ এবং ১৪ বৎসর",
+        "৩২ এবং ৮ বৎসর",
+        "৩৬ এবং ৯ বৎসর",
+        "৪০ এবং ১০ বৎসর"
+      ],
+      "correctIndex": 2,
+      "explanation": "পুত্রের বয়স x হলে পিতা ৪x। ৬ বছর পূর্বে: ৪x − ৬ = ১০(x − ৬) ⇒ ৬x = ৫৪ ⇒ x = ৯। সুতরাং পিতা ৩৬ বছর ও পুত্র ৯ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Age Problems"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q10",
+      "question": "দুটি সংখ্যার অনুপাত ৫:৮। উভয়ের সাথে ২ যোগ করলে অনুপাতটি ২:৩ হয়। সংখ্যা দুটি কী কী?",
+      "options": [
+        "৭ ও ১১",
+        "১২ ও ১৮",
+        "১০ ও ২৪",
+        "১০ ও ১৬"
+      ],
+      "correctIndex": 3,
+      "explanation": "(৫x+২)/(৮x+২) = ২/৩ ⇒ ১৬x+৪ = ১৫x+৬ ⇒ x = ২। সংখ্যা দুটি ৫×২ = ১০ এবং ৮×২ = ১৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Ratio & Proportion"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q11",
+      "question": "x ও y এর মানের গড় ৯ এবং z = ১২ হলে x, y এবং z এর মানের গড় কত হবে?",
+      "options": [
+        "৬",
+        "৯",
+        "১০",
+        "১২"
+      ],
+      "correctIndex": 2,
+      "explanation": "x + y = ২ × ৯ = ১৮। অতএব (x + y + z)/৩ = (১৮ + ১২)/৩ = ৩০/৩ = ১০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "20th BCS • Arithmetic Mean"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q12",
+      "question": "একটি সোনার গহনার ওজন ১৬ গ্রাম। তাতে সোনার পরিমাণ : তামার পরিমাণ = ৩:১। তাতে আর কী পরিমাণ সোনা মেশালে অনুপাত ৪:১ হবে?",
+      "options": [
+        "১২ গ্রাম",
+        "৪ গ্রাম",
+        "৩ গ্রাম",
+        "৬ গ্রাম"
+      ],
+      "correctIndex": 1,
+      "explanation": "সোনা = ১৬×(৩/৪) = ১২ গ্রাম, তামা = ৪ গ্রাম। (১২+x)/৪ = ৪/১ ⇒ ১২+x = ১৬ ⇒ x = ৪ গ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q13",
+      "question": "১০০০ টাকা ক ও খ ১:৪ অনুপাতে ভাগ করে নেয়। খ এর অংশ সে এবং তার মা ও মেয়ের মধ্যে ২:১:১ অনুপাতে ভাগ করে। মেয়ে কত টাকা পাবে?",
+      "options": [
+        "১০০ টাকা",
+        "৪০০ টাকা",
+        "২০ টাকা",
+        "২০০ টাকা"
+      ],
+      "correctIndex": 3,
+      "explanation": "খ পায় = ১০০০ × (৪/৫) = ৮০০ টাকা। মা ও মেয়ের সাথে ২:১:১ (মোট ৪ ভাগ) অনুপাতে ভাগ করলে মেয়ে পাবে ৮০০ × (১/৪) = ২০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Ratio & Distribution"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q14",
+      "question": "এক ব্যক্তি তার স্ত্রীর থেকে ৫ বছরে বড়। তার স্ত্রীর বয়স ছেলের বয়সের ৪ গুণ। ৫ বছর পরে ছেলের বয়স ১২ হলে বর্তমানে ঐ ব্যক্তির বয়স কত?",
+      "options": [
+        "৬৫ বছর",
+        "২৮ বছর",
+        "৩৩ বছর",
+        "৫৩ বছর"
+      ],
+      "correctIndex": 2,
+      "explanation": "ছেলের বর্তমান বয়স = ১২ − ৫ = ৭ বছর। স্ত্রীর বয়স = ৭ × ৪ = ২৮ বছর। ঐ ব্যক্তির বয়স = ২৮ + ৫ = ৩৩ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Age Problems"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q15",
+      "question": "৬০ মিটার বিশিষ্ট একটি বাঁশকে ৩:৭:১০ অনুপাতে ভাগ করলে, টুকরাগুলোর সাইজ কত?",
+      "options": [
+        "৮ মিটার, ২২ মিটার, ৩০ মিটার",
+        "১০ মিটার, ২০ মিটার, ৩০ মিটার",
+        "৯ মিটার, ২১ মিটার, ৩০ মিটার",
+        "১২ মিটার, ২০ মিটার, ২৮ মিটার"
+      ],
+      "correctIndex": 2,
+      "explanation": "অনুপাতের যোগফল = ৩+৭+১০ = ২০। প্রতি ভাগ = ৬০/২০ = ৩ মিটার। টুকরাগুলো ৩×৩ = ৯, ৭×৩ = ২১ এবং ১০×৩ = ৩০ মিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "22nd BCS • Ratio & Distribution"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q16",
+      "question": "৭২ কেজি ওজন বিশিষ্ট একটি মিশ্রণ A এর ১৭ ভাগ, B এর ৩ ভাগ এবং C এর ৪ ভাগ দ্বারা গঠিত। মিশ্রণে B কতটুকু আছে?",
+      "options": [
+        "৯ কেজি",
+        "১২ কেজি",
+        "১৭ কেজি",
+        "৫১ কেজি"
+      ],
+      "correctIndex": 0,
+      "explanation": "অনুপাতের যোগফল = ১৭ + ৩ + ৪ = ২৪। মিশ্রণে B এর পরিমাণ = (৩/২৪) × ৭২ = ৯ কেজি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q17",
+      "question": "টিপুর বোনের বয়স টিপুর বয়সের ও তার বাবার বয়সের মধ্য সমানুপাতী। টিপুর বয়স ১২ বৎসর, বাবার বয়স ৪৮ বৎসর হলে বোনের বয়স কত?",
+      "options": [
+        "১৬ বৎসর",
+        "২৪ বৎসর",
+        "১৮ বৎসর",
+        "২০ বৎসর"
+      ],
+      "correctIndex": 1,
+      "explanation": "মধ্য সমানুপাতী = √(প্রথম রাশি × তৃতীয় রাশি) = √(১২ × ৪৮) = √৫৭৬ = ২৪ বৎসর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • বয়স ও সমানুপাত"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q18",
+      "question": "একজন শ্রমিক প্রতিদিন প্রথম ৮টি ঘণ্টা কাজের জন্য ঘণ্টায় ১০ টাকা করে এবং পরবর্তী সময়ে ঘণ্টায় ১৫ টাকা করে মজুরী পায়। দৈনিক ১০ ঘণ্টা কাজ করলে তার ঘণ্টাপ্রতি গড় মজুরী কত?",
+      "options": [
+        "১১ টাকা",
+        "১২ টাকা",
+        "১২.৫০ টাকা",
+        "১৩ টাকা"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রথম ৮ ঘণ্টার মজুরি = ৮ × ১০ = ৮০ টাকা এবং পরবর্তী ২ ঘণ্টার মজুরি = ২ × ১৫ = ৩০ টাকা। মোট ১০ ঘণ্টায় আয় = ৮০ + ৩০ = ১১০ টাকা। অতএব ঘণ্টাপ্রতি গড় মজুরি = ১১০ ÷ ১০ = ১১ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "24th BCS (Cancelled) • গড়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q19",
+      "question": "পিতা ও মাতার বয়সের গড় ৪৫ বৎসর। আবার পিতা, মাতা ও এক পুত্রের বয়সের গড় ৩৬ বৎসর। পুত্রের বয়স--?",
+      "options": [
+        "৯ বছর",
+        "১৪ বছর",
+        "১৫ বছর",
+        "১৮ বছর"
+      ],
+      "correctIndex": 3,
+      "explanation": "পিতা, মাতা ও পুত্রের বয়সের সমষ্টি = ৩৬ × ৩ = ১০৮ বছর এবং পিতা ও মাতার বয়সের সমষ্টি = ৪৫ × ২ = ৯০ বছর। সুতরাং পুত্রের বয়স = ১০৮ − ৯০ = ১৮ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • গড় ও বয়স"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q20",
+      "question": "একটি জারে দুধ ও পানির অনুপাত ৫:১, দুধের পরিমাণ যদি পানির পরিমাণ অপেক্ষা ৮ লিটার বেশি হয়, তবে পানির পরিমাণ কত?",
+      "options": [
+        "২ লিটার",
+        "৪ লিটার",
+        "৬ লিটার",
+        "৮ লিটার"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি দুধ ৫x ও পানি x লিটার। প্রশ্নমতে, ৫x − x = ৮ ⇒ ৪x = ৮ ⇒ x = ২ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "26th BCS • অনুপাত ও মিশ্রণ"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q21",
+      "question": "পিতা, মাতা ও পুত্রের বয়সের গড় ৩৭ বছর। আবার পিতা ও পুত্রের বয়সের গড় ৩৫ বছর। মাতার বয়স কত?",
+      "options": [
+        "৩৮ বছর",
+        "৪১ বছর",
+        "৪৫ বছর",
+        "৪৮ বছর"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মোট বয়স = ৩৭ × ৩ = ১১১ বছর এবং পিতা ও পুত্রের মোট বয়স = ৩৫ × ২ = ৭০ বছর। অতএব মাতার বয়স = ১১১ − ৭০ = ৪১ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS • গড় ও বয়স"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q22",
+      "question": "৩, ৯ ও ৪ এর চতুর্থ সমানুপাতিক কত?",
+      "options": [
+        "৪",
+        "১৪",
+        "১৬",
+        "১২"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ম × ৪র্থ = ২য় × ৩য় ⇒ ৩ × ৪র্থ = ৯ × ৪ = ৩৬ ⇒ ৪র্থ সমানুপাতিক = ৩৬ ÷ ৩ = ১২।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "30th BCS • সমানুপাত (Proportion)"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q23",
+      "question": "যদি Q/P = 1/4 হয়, তবে (P + Q)/(P - Q) এর মান?",
+      "options": [
+        "5/3",
+        "2/3",
+        "3/5",
+        "5/7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Q/P = 1/4 ⇒ P/Q = 4/1। যোজন-বিয়োজন করে: (P + Q)/(P - Q) = (4 + 1)/(4 - 1) = 5/3। শর্টকাট: P = 4, Q = 1 বসালেই (4+1)/(4-1) = 5/3।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS • অনুপাত ও যোজন-বিয়োজন (Ratio & Componendo-Dividendo)"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q24",
+      "question": "তিন সদস্যের একটি বিতর্ক দলের সদস্যদের গড় বয়স ২৪ বছর। যদি কোন সদস্যের বয়সই ২১ বছরের নিচে না হয়, তবে তাদের কোনো একজনের সর্বোচ্চ বয়স কত হতে পারে?",
+      "options": [
+        "২৫",
+        "৩০",
+        "২৮",
+        "৩২"
+      ],
+      "correctIndex": 1,
+      "explanation": "তিনজনের মোট বয়স = ৩ × ২৪ = ৭২ বছর। একজনের বয়স সর্বোচ্চ হতে হলে বাকি দুজনের বয়স সর্বনিম্ন (২১ করে) হতে হবে। অতএব সর্বোচ্চ বয়স = ৭২ - (২১ + ২১) = ৩০ বছর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • গড় ও বয়স (Average & Age)"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q25",
+      "question": "m সংখ্যক সংখ্যার গড় x এবং n সংখ্যক সংখ্যার গড় y হলে সব সংখ্যার গড় কত?",
+      "options": [
+        "(x + y)/(mn)",
+        "(x + y)/(m + n)",
+        "(mx + ny)/(m + n)",
+        "(mx + ny)/(mn)"
+      ],
+      "correctIndex": 2,
+      "explanation": "m সংখ্যক সংখ্যার সমষ্টি = mx এবং n সংখ্যক সংখ্যার সমষ্টি = ny। মোট (m + n)টি সংখ্যার গড় = (mx + ny)/(m + n)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "33rd BCS • গড় (Average)"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q26",
+      "question": "তিনটি ক্রমিক সংখ্যার গুণফল তাদের যোগফলের ৫ গুণ। সংখ্যা তিনটির গড় কত?",
+      "options": [
+        "৬",
+        "৩",
+        "৫",
+        "৪"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধরি, সংখ্যা তিনটি (x - 1), x, (x + 1); যাদের গড় x ও যোগফল 3x।\nপ্রশ্নমতে, x(x² - 1) = 5 × 3x ⇒ x² - 1 = 15 (x ≠ 0) ⇒ x² = 16 ⇒ x = 4।\nঅর্থাৎ সংখ্যা ৩টি হলো ৩, ৪, ৫ এবং গড় ৪।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • ক্রমিক সংখ্যা ও গড়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q27",
+      "question": "২০ ফুট লম্বা একটি বাঁশ এমন ভাবে কেটে দু-ভাগ করা হলো যেন ছোট অংশ বড় অংশের দুই-তৃতীয়াংশ হয়, ছোট অংশের দৈর্ঘ্য কত ফুট?",
+      "options": [
+        "৬",
+        "৭",
+        "৮",
+        "১০"
+      ],
+      "correctIndex": 2,
+      "explanation": "বড় অংশ : ছোট অংশ = ৩ : ২ (মোট ভাগ = ৫)।\nঅতএব ছোট অংশের দৈর্ঘ্য = ২০ × (২/৫) = ৮ ফুট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS • অনুপাত ও অংশ বিভাজন"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q28",
+      "question": "৬০ লিটার ফলের রসে আম ও কমলার অনুপাত ২ : ১। কমলার রসের পরিমাণ কত লিটার বৃদ্ধি করলে অনুপাতটি ১ : ২ হবে?",
+      "options": [
+        "৪০ লি.",
+        "৫০ লি.",
+        "৬০ লি.",
+        "৭০ লি."
+      ],
+      "correctIndex": 2,
+      "explanation": "৬০ লিটারে আম = ৬০ × (২/৩) = ৪০ লিটার এবং কমলা = ২০ লিটার।\nনতুন অনুপাত ১ : ২ করতে ৪০ লিটার আমের সাথে কমলা লাগবে ৪০ × ২ = ৮০ লিটার।\nঅতএব কমলার রস বাড়াতে হবে = (৮০ - ২০) = ৬০ লিটার।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • মিশ্রণ ও অনুপাত"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q29",
+      "question": "১০০ জন শিক্ষার্থীর পরিসংখ্যানে গড় নম্বর ৭০। এদের মধ্যে ৬০ জন ছাত্রীর গড় নম্বর ৭৫ হলে, ছাত্রদের গড় নম্বর কত?",
+      "options": [
+        "৬২.৫",
+        "৬৫.৫",
+        "২৫০০",
+        "২৬০০"
+      ],
+      "correctIndex": 0,
+      "explanation": "১০০ জনের মোট নম্বর = ১০০ × ৭০ = ৭০০০ এবং ৬০ জন ছাত্রীর মোট নম্বর = ৬০ × ৭৫ = ৪৫০০।\nবাকি ৪০ জন ছাত্রের মোট নম্বর = ৭০০০ - ৪৫০০ = ২৫০০।\nছাত্রদের গড় নম্বর = ২৫০০ ÷ ৪০ = ৬২.৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS • গড় (Average)"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q30",
+      "question": "261 টি আম তিন ভাইয়ের মধ্যে 1/3 : 1/5 : 1/9 অনুপাতে ভাগ করে দিলে প্রথম ভাই কতটি আম পাবে?",
+      "options": [
+        "45",
+        "81",
+        "90",
+        "135"
+      ],
+      "correctIndex": 3,
+      "explanation": "হর 3, 5, 9-এর ল.সা.গু 45 দিয়ে গুণ করলে পূর্ণসংখ্যার অনুপাত = 15 : 9 : 5 (যোগফল 29)।\nঅতএব প্রথম ভাই পাবে = 261 × (15/29) = 9 × 15 = 135 টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS • ভগ্নাংশের অনুপাত ও বণ্টন"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q31",
+      "question": "পনির ও তপনের আয়ের অনুপাত ৪:৩। তপন ও রবিনের আয়ের অনুপাত ৫:৪। পনিরের আয় ১২০ টাকা হলে, রবিনের আয় কত?",
+      "options": [
+        "36 টাকা",
+        "12 টাকা",
+        "72 টাকা",
+        "84 টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "পনির:তপন = ৪:৩ = ২০:১৫ এবং তপন:রবিন = ৫:৪ = ১৫:১২। অতএব পনির:তপন:রবিন = ২০:১৫:১২। ২০ ভাগ = ১২০ ⇒ ১ ভাগ = ৬। রবিনের আয় = ১২ × ৬ = ৭২ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS • ধারাবাহিক অনুপাত"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q32",
+      "question": "১ থেকে ৪৯ পর্যন্ত সংখ্যাগুলোর গড় কত?",
+      "options": [
+        "২৫",
+        "৩০",
+        "৩৫",
+        "৪৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "ক্রমিক স্বাভাবিক সংখ্যার গড় = (১ম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS (Special) • গড় নির্ণয়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q33",
+      "question": "১৮ এবং ৭২ এর গুণোত্তর গড় কোনটি?",
+      "options": [
+        "৪৫",
+        "১২৯৬",
+        "৩৬",
+        "৪"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুটি সংখ্যা a ও b-এর গুণোত্তর গড় = √(ab) = √(১৮ × ৭২) = √(৯ × ২ × ২ × ৩৬) = ৩ × ২ × ৬ = ৩৬।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS • গুণোত্তর গড়"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q34",
+      "question": "যদি x : y = 2 : 3 এবং y : z = 5 : 7 হয় তবে x : y : z = ?",
+      "options": [
+        "6: 9: 14",
+        "10: 15: 21",
+        "2: 5: 7",
+        "3: 5: 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "y-এর মান সমান করতে: x : y = 2 : 3 = 10 : 15 এবং y : z = 5 : 7 = 15 : 21।\n∴ x : y : z = 10 : 15 : 21।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS • ধারাবাহিক অনুপাত"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q35",
+      "question": "১০০ হতে বড় দুইটি পূর্ণসংখ্যার যোগফল ৩০০ হলে সংখ্যা দুইটির অনুপাত কত?",
+      "options": [
+        "১:৯",
+        "২:৫",
+        "২:৩",
+        "৩:৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "২:৩ অনুপাতে ভাগ করলে সংখ্যা দুটি = (৩০০×২)/৫ = ১২০ এবং (৩০০×৩)/৫ = ১৮০, যা উভয়ই ১০০ হতে বড় পূর্ণসংখ্যা (অন্য অনুপাতগুলো থেকে পূর্ণসংখ্যা বা > ১০০ পাওয়া যায় না)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS • অনুপাত ও পূর্ণসংখ্যা"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q36",
+      "question": "যদি x : y = 4 : 3, y : z = 5 : 4 এবং x = 200 হয় তবে z এর মান কত?",
+      "options": [
+        "100/3",
+        "800/3",
+        "150",
+        "120"
+      ],
+      "correctIndex": 3,
+      "explanation": "x : y = 20 : 15 এবং y : z = 15 : 12 ⇒ x : y : z = 20 : 15 : 12। x = 200 হলে 1 একক = 10; অতএব z = 12 × 10 = 120।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS • Continued Ratio"
+    },
+    {
+      "id": "math-bcs-topic-03-ratio-avg-age-q37",
+      "question": "যদি a/b = b/c = 2/3 হয়, তবে a : c এর মান কত হবে?",
+      "options": [
+        "2 : 3",
+        "3 : 4",
+        "4 : 9",
+        "9 : 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "a/c = (a/b) × (b/c) = (2/3) × (2/3) = 4/9। অতএব a : c = 4 : 9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS • Ratio"
+    }
+  ],
+  "written": []
+}

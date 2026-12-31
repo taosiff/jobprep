@@ -1,0 +1,199 @@
+{
+  "id": "math-iba-topic-06-exp-log-series",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "Topic 06: Exponents, Roots, Logarithms & Series (8 MCQs)",
+  "subtitle": "IBA Recent Math (SRS — 8 Exams) • সূচক, মূল, লগারিদম ও ধারা",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS (8 Recent Exams)",
+  "summaryPoints": [
+    "Total IBA questions in this topic: 8 (5.2% of IBA Recent Math).",
+    "Focus on 'None of these' traps, inequalities, number properties, and multi-step word problems."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-01",
+      "front": "If 25⁷.⁵ × 5².⁵ / 125¹.⁵ = 5ˣ, the value of x is?",
+      "back": "13",
+      "mnemonic": "Convert all terms to base 5: 25⁷.⁵ = (5²)⁷.⁵ = 5¹⁵ and 125¹.⁵ = (5³)¹.⁵ = 5⁴.⁵. Thus 5¹⁵ × 5².⁵ ÷ 5⁴.⁵ = 5^(15 + 2.5 - 4.5) = 5¹³, so x = 13. (Note: t",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-02",
+      "front": "Which of the following is the largest?",
+      "back": "27⁹",
+      "mnemonic": "Rewrite each option in comparable powers: 4⁴ × 1024 = 2⁸ × 2¹⁰ = 2¹⁸ < 2²⁷; 2²⁷ < 3²⁷ = (3³)⁹ = 27⁹; and 5¹⁸ = (5²)⁹ = 25⁹ < 27⁹. Hence 27⁹ is the lar",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-03",
+      "front": "If 2ˣ + 2ʸ = 2²², what is the value of x + y?",
+      "back": "42",
+      "mnemonic": "For integers x and y, 2ˣ + 2ʸ = 2²² only holds when x = y, because 2²¹ + 2²¹ = 2 × 2²¹ = 2²². Thus x = y = 21, and x + y = 42.",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-04",
+      "front": "Netflix subscribers drop by one-fifth every 4 years. If Netflix currently has 100,000 subscribers, how many subscribers will it have in 12 years from now?",
+      "back": "51200",
+      "mnemonic": "A drop of 1/5 leaves 4/5 of subscribers every 4 years. Over 12 years, there are 12 ÷ 4 = 3 periods. Subscribers = 100,000 × (4/5)³ = 100,000 × 64/125 ",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-05",
+      "front": "২৩, ২৫, ২৭, _________, ৪৫ ধারাটির যোগফল কত?",
+      "back": "৪০৮",
+      "mnemonic": "এটি একটি সমান্তর ধারা যার ১ম পদ = ২৩, সাধারণ অন্তর = ২, শেষ পদ = ৪৫।\nপদসংখ্যা n = (৪৫ - ২৩) ÷ ২ + ১ = ১২।\nগড় = (২৩ + ৪৫) ÷ ২ = ৩৪।\nযোগফল = ৩৪ × ১২ = ",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-06",
+      "front": "৪, ৫, ৭, ১১, ১৯, ৩৫, ......... ধারাটির পরবর্তী পদ কোনটি?",
+      "back": "৬৭",
+      "mnemonic": "পদগুলোর পার্থক্য যথাক্রমে ১, ২, ৪, ৮, ১৬ (প্রতিবার দ্বিগুণ হচ্ছে)।\nপরবর্তী পার্থক্য = ১৬ × ২ = ৩২।\nঅতএব পরবর্তী পদ = ৩৫ + ৩২ = ৬৭।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-07",
+      "front": "বিশেষ ক্রমানুযায়ী সাজানো ১, ৩, ৬, ১১, ১৮, ২৯, ৪২, ............ ধারাটির পরবর্তী সংখ্যাটি কত হবে?",
+      "back": "৫৯",
+      "mnemonic": "পদগুলোর পার্থক্য যথাক্রমে ২, ৩, ৫, ৭, ১১, ১৩ (ধারাবাহিক মৌলিক সংখ্যা)।\nপরবর্তী মৌলিক সংখ্যা = ১৭।\nঅতএব পরবর্তী সংখ্যা = ৪২ + ১৭ = ৫৯।",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-fc-08",
+      "front": "Complete the series: 2u, 7o, 31i, 127e, ____?",
+      "back": "511a",
+      "mnemonic": "Letters follow vowels in reverse order: u, o, i, e, a.\nNumbers follow 2ⁿ - 1 for odd powers (after 2): 7 = 2³ - 1, 31 = 2⁵ - 1, 127 = 2⁷ - 1.\nNext num",
+      "tag": "Exponents, Roots, Logarithms & Series"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-iba-topic-06-exp-log-series-q1",
+      "question": "If 25⁷.⁵ × 5².⁵ / 125¹.⁵ = 5ˣ, the value of x is?",
+      "options": [
+        "8",
+        "11",
+        "13",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert all terms to base 5: 25⁷.⁵ = (5²)⁷.⁵ = 5¹⁵ and 125¹.⁵ = (5³)¹.⁵ = 5⁴.⁵. Thus 5¹⁵ × 5².⁵ ÷ 5⁴.⁵ = 5^(15 + 2.5 - 4.5) = 5¹³, so x = 13. (Note: the printed solution had a typo writing 5¹⁴ instead of 5¹⁵, though its final answer 13 is right.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Exponents"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q2",
+      "question": "Which of the following is the largest?",
+      "options": [
+        "2²⁷",
+        "5¹⁸",
+        "4⁴ × 1024",
+        "27⁹"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rewrite each option in comparable powers: 4⁴ × 1024 = 2⁸ × 2¹⁰ = 2¹⁸ < 2²⁷; 2²⁷ < 3²⁷ = (3³)⁹ = 27⁹; and 5¹⁸ = (5²)⁹ = 25⁹ < 27⁹. Hence 27⁹ is the largest.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Exponents"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q3",
+      "question": "If 2ˣ + 2ʸ = 2²², what is the value of x + y?",
+      "options": [
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "For integers x and y, 2ˣ + 2ʸ = 2²² only holds when x = y, because 2²¹ + 2²¹ = 2 × 2²¹ = 2²². Thus x = y = 21, and x + y = 42.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Exponents"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q4",
+      "question": "Netflix subscribers drop by one-fifth every 4 years. If Netflix currently has 100,000 subscribers, how many subscribers will it have in 12 years from now?",
+      "options": [
+        "8000",
+        "40000",
+        "51200",
+        "60000"
+      ],
+      "correctIndex": 2,
+      "explanation": "A drop of 1/5 leaves 4/5 of subscribers every 4 years. Over 12 years, there are 12 ÷ 4 = 3 periods. Subscribers = 100,000 × (4/5)³ = 100,000 × 64/125 = 51,200.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AM 2025 (June) • Exponents"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q5",
+      "question": "২৩, ২৫, ২৭, _________, ৪৫ ধারাটির যোগফল কত?",
+      "options": [
+        "৪০৬",
+        "৪০৭",
+        "৪০৮",
+        "৪০৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "এটি একটি সমান্তর ধারা যার ১ম পদ = ২৩, সাধারণ অন্তর = ২, শেষ পদ = ৪৫।\nপদসংখ্যা n = (৪৫ - ২৩) ÷ ২ + ১ = ১২।\nগড় = (২৩ + ৪৫) ÷ ২ = ৩৪।\nযোগফল = ৩৪ × ১২ = ৪০৮।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q6",
+      "question": "৪, ৫, ৭, ১১, ১৯, ৩৫, ......... ধারাটির পরবর্তী পদ কোনটি?",
+      "options": [
+        "৬৭",
+        "৬৮",
+        "৬৯",
+        "৭৩"
+      ],
+      "correctIndex": 0,
+      "explanation": "পদগুলোর পার্থক্য যথাক্রমে ১, ২, ৪, ৮, ১৬ (প্রতিবার দ্বিগুণ হচ্ছে)।\nপরবর্তী পার্থক্য = ১৬ × ২ = ৩২।\nঅতএব পরবর্তী পদ = ৩৫ + ৩২ = ৬৭।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q7",
+      "question": "বিশেষ ক্রমানুযায়ী সাজানো ১, ৩, ৬, ১১, ১৮, ২৯, ৪২, ............ ধারাটির পরবর্তী সংখ্যাটি কত হবে?",
+      "options": [
+        "৫৯",
+        "৬৬",
+        "৬৪",
+        "৭২"
+      ],
+      "correctIndex": 0,
+      "explanation": "পদগুলোর পার্থক্য যথাক্রমে ২, ৩, ৫, ৭, ১১, ১৩ (ধারাবাহিক মৌলিক সংখ্যা)।\nপরবর্তী মৌলিক সংখ্যা = ১৭।\nঅতএব পরবর্তী সংখ্যা = ৪২ + ১৭ = ৫৯।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Series"
+    },
+    {
+      "id": "math-iba-topic-06-exp-log-series-q8",
+      "question": "Complete the series: 2u, 7o, 31i, 127e, ____?",
+      "options": [
+        "254u",
+        "322o",
+        "486i",
+        "511a"
+      ],
+      "correctIndex": 3,
+      "explanation": "Letters follow vowels in reverse order: u, o, i, e, a.\nNumbers follow 2ⁿ - 1 for odd powers (after 2): 7 = 2³ - 1, 31 = 2⁵ - 1, 127 = 2⁷ - 1.\nNext number = 2⁹ - 1 = 512 - 1 = 511, giving 511a.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Series"
+    }
+  ],
+  "written": []
+}

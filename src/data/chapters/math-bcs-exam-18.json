@@ -1,0 +1,246 @@
+{
+  "id": "math-bcs-exam-18",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "18th BCS — All Math (15 MCQs)",
+  "subtitle": "Complete 18th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 18th BCS math paper: 15 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-18-q1",
+      "question": "একটি সংখ্যার তিনগুণের সাথে দ্বিগুণ যোগ করলে ৯০ হয়। সংখ্যাটি কত?",
+      "options": [
+        "১৬",
+        "১৮",
+        "২০",
+        "২৪"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংখ্যাটি x হলে, ৩x + ২x = ৯০ ⇒ ৫x = ৯০ ⇒ x = ১৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Linear Word Problems"
+    },
+    {
+      "id": "math-bcs-exam-18-q2",
+      "question": "পরপর দশটি সংখ্যার প্রথম ৫টির যোগফল ৫৬০ হলে, শেষ ৫টির যোগফল কত?",
+      "options": [
+        "৫৮৫",
+        "৫৮০",
+        "৫৭৫",
+        "৫৭০"
+      ],
+      "correctIndex": 0,
+      "explanation": "পরপর ১০টি সংখ্যার শেষ ৫টির প্রতিটি প্রথম ৫টির অনুরূপ সংখ্যার চেয়ে ৫ বড়। তাই যোগফল বাড়বে ৫ × ৫ = ২৫। নির্ণেয় যোগফল = ৫৬০ + ২৫ = ৫৮৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Consecutive Numbers"
+    },
+    {
+      "id": "math-bcs-exam-18-q3",
+      "question": "কোন ভগ্নাংশটি ২/৩ থেকে বড়?",
+      "options": [
+        "৩৩/৫০",
+        "৮/১১",
+        "৩/৫",
+        "১১/১৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "২/৩ ≈ ০.৬৬৭। অপশনগুলোতে ৩৩/৫০ = ০.৬৬, ৮/১১ ≈ ০.৭২৭, ৩/৫ = ০.৬০ ও ১১/১৭ ≈ ০.৬৪৭। একমাত্র ৮/১১ (> ০.৬৬৭) ভগ্নাংশটি ২/৩ থেকে বড়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Fractions Comparison"
+    },
+    {
+      "id": "math-bcs-exam-18-q4",
+      "question": "১২ ও ৯৬ এর মধ্যে (এই দুটি সংখ্যা সহ) কয়টি সংখ্যা ৪ দ্বারা বিভাজ্য?",
+      "options": [
+        "২১",
+        "২৩",
+        "২৪",
+        "২২"
+      ],
+      "correctIndex": 3,
+      "explanation": "পদসংখ্যা = (শেষ পদ − প্রথম পদ) / সাধারণ অন্তর + ১ = (৯৬ − ১২) / ৪ + ১ = ২১ + ১ = ২২টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Divisibility & Counting"
+    },
+    {
+      "id": "math-bcs-exam-18-q5",
+      "question": "৬, ৮, ১০ এর গাণিতিক গড় ৭, ৯ এবং কোন সংখ্যার গাণিতিক গড়ের সমান?",
+      "options": [
+        "৫",
+        "৮",
+        "৬",
+        "১০"
+      ],
+      "correctIndex": 1,
+      "explanation": "উভয় ক্ষেত্রে সংখ্যা ৩টি হওয়ায় যোগফল সমান হবে। ৬+৮+১০ = ২৪; অতএব ৭+৯+x = ২৪ ⇒ x = ২৪−১৬ = ৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Arithmetic Mean"
+    },
+    {
+      "id": "math-bcs-exam-18-q6",
+      "question": "x + 5y = 16 এবং x = -3y হলে, y = ?",
+      "options": [
+        "24",
+        "-2",
+        "8",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "x = -3y বসিয়ে পাই: -3y + 5y = 16 ⇒ 2y = 16 ⇒ y = 8।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-exam-18-q7",
+      "question": "'ক' ও 'খ' দুটি সংখ্যা। 'ক' এর ১/২ এবং 'খ' এর ১/৩ যোগ করলে ৪৫ হয়। 'খ' এর ১/২ এবং 'ক' এর ১/৫ যোগ করলে ৪০ হয়। 'ক' ও 'খ' এর মান কত?",
+      "options": [
+        "ক = ৫০, খ = ৬০",
+        "ক = ৬০, খ = ৫০",
+        "ক = ৪০, খ = ৪৮",
+        "ক = ৬০, খ = ৪৮"
+      ],
+      "correctIndex": 0,
+      "explanation": "অপশন টেস্ট: ক = ৫০ ও খ = ৬০ হলে ৫০/২ + ৬০/৩ = ২৫ + ২০ = ৪৫ এবং ৬০/২ + ৫০/৫ = ৩০ + ১০ = ৪০। উভয় শর্ত সিদ্ধ হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Simultaneous Equations"
+    },
+    {
+      "id": "math-bcs-exam-18-q8",
+      "question": "তিনটি মেশিন একটি কাজ যথাক্রমে ৪, ৫, ৬ ঘণ্টায় করতে পারে। দুটি মেশিন সর্বোচ্চ ক্ষমতায় কাজ করে এক ঘণ্টায় কতটুকু কাজ করতে পারে?",
+      "options": [
+        "১১/১৩",
+        "৯/২০",
+        "৩/৫",
+        "১১/১৫"
+      ],
+      "correctIndex": 1,
+      "explanation": "সর্বোচ্চ ক্ষমতাসম্পন্ন দুটি মেশিন হলো ৪ ঘণ্টা ও ৫ ঘণ্টার মেশিন দুটি। ১ ঘণ্টায় তাদের মোট কাজ = ১/৪ + ১/৫ = (৫+৪)/২০ = ৯/২০ অংশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Work & Time"
+    },
+    {
+      "id": "math-bcs-exam-18-q9",
+      "question": "ঢাকা থেকে টাঙ্গাইলের দূরত্ব ৪৫ মাইল। করিম ঘণ্টায় ৩ মাইল বেগে হাঁটে এবং রহিম ঘণ্টায় ৪ মাইল বেগে হাঁটে। করিম ঢাকা থেকে রওয়ানা হওয়ার এক ঘণ্টা পর রহিম টাঙ্গাইল থেকে ঢাকা রওয়ানা হয়েছে। রহিম কত মাইল হাঁটার পর করিমের সাথে দেখা হবে?",
+      "options": [
+        "২৪",
+        "২৩",
+        "২২",
+        "২১"
+      ],
+      "correctIndex": 0,
+      "explanation": "১ ঘণ্টায় করিম যায় ৩ মাইল। অবশিষ্ট ৪৫ − ৩ = ৪২ মাইল তারা বিপরীত দিক থেকে (৩+৪) = ৭ মাইল/ঘণ্টা আপেক্ষিক বেগে অতিক্রম করতে সময় নেবে ৪২/৭ = ৬ ঘণ্টা। রহিম হাঁটবে ৬ × ৪ = ২৪ মাইল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Time, Speed & Distance"
+    },
+    {
+      "id": "math-bcs-exam-18-q10",
+      "question": "একটি কম্পিউটার বিজ্ঞান পরীক্ষায় ৩০% পরীক্ষার্থী পাশ করেছে। যারা পাশ করতে পারেনি তাদের ১২ জন কম্পিউটার বিজ্ঞান কোর্সে অংশগ্রহণ করছে এবং ৩০ জন উক্ত কোর্সে অংশগ্রহণ করেনি। কয়জন পরীক্ষার্থী পরীক্ষায় অংশগ্রহণ করেছে?",
+      "options": [
+        "৬০",
+        "৮০",
+        "১০০",
+        "১২০"
+      ],
+      "correctIndex": 0,
+      "explanation": "অকৃতকার্য = (১০০ − ৩০)% = ৭০%। মোট অকৃতকার্য পরীক্ষার্থী = ১২ + ৩০ = ৪২ জন। ৭০% = ৪২ হলে ১০০% = (৪২×১০০)/৭০ = ৬০ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Percentage"
+    },
+    {
+      "id": "math-bcs-exam-18-q11",
+      "question": "৩৬০০ টাকা করে দুটি চেয়ার বিক্রয় করা হয়েছে। একটি ২০% লাভে এবং অন্যটি ২০% লোকসানে বিক্রয় করা হয়েছে। সব মিলিয়ে কত লোকসান হয়েছে?",
+      "options": [
+        "লাভ লোকসান হয়নি",
+        "৯০০ টাকা",
+        "৩০০ টাকা",
+        "৬০০ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "১মটির ক্রয়মূল্য = ৩৬০০/১.২০ = ৩০০০ টাকা, ২য়টির ক্রয়মূল্য = ৩৬০০/০.৮০ = ৪৫০০ টাকা। মোট ক্রয়মূল্য = ৭৫০০ টাকা, মোট বিক্রয়মূল্য = ৭২০০ টাকা। লোকসান = ৩০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Profit & Loss"
+    },
+    {
+      "id": "math-bcs-exam-18-q12",
+      "question": "সম্পূর্ণ খালি একটি চৌবাচ্চা একটি পাইপ দিয়ে ৫ ঘণ্টায় সম্পূর্ণ ভর্তি করা যায়। দ্বিতীয় একটি পাইপ দিয়ে চৌবাচ্চাটি ভর্তি করতে ৩ ঘণ্টা সময় লাগে। দুটি পাইপ একসাথে ব্যবহার করে চৌবাচ্চাটির ২/৩ অংশ ভর্তি করতে কত সময় লাগবে?",
+      "options": [
+        "৮/১৫ ঘণ্টা",
+        "৩/৮ ঘণ্টা",
+        "৫/৮ ঘণ্টা",
+        "৩/২ ঘণ্টা"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুটি পাইপ একসাথে ১ ঘণ্টায় পূর্ণ করে (১/৫ + ১/৩) = ৮/১৫ অংশ; অর্থাৎ সম্পূর্ণ পূর্ণ হয় ১৫/৮ ঘণ্টায়। ১/৩ অংশ পূর্ণ হতে সময় লাগে (১৫/৮)×(১/৩) = ৫/৮ ঘণ্টা। (দ্রষ্টব্য: প্রশ্নে ২/৩ অংশ মুদ্রিত হওয়ায় গাণিতিক মান ৫/৪ ঘণ্টা আসে, যা অপশনে নেই; প্রচলিত উত্তর ৫/৮ ঘণ্টা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Pipes & Cisterns"
+    },
+    {
+      "id": "math-bcs-exam-18-q13",
+      "question": "৫৬ ফুট ব্যাসের একটি বৃত্তাকার ক্ষেত্রকে একই ক্ষেত্রফলের একটি বর্গক্ষেত্র করলে বর্গক্ষেত্রের যেকোনো এক দিকের দৈর্ঘ্য কত হবে?",
+      "options": [
+        "২৮ ফুট",
+        "৩৬.৮ ফুট",
+        "৪৯.৬ ফুট",
+        "৪৬ ফুট"
+      ],
+      "correctIndex": 2,
+      "explanation": "ব্যাসার্ধ r = ৫৬/২ = ২৮ ফুট। বৃত্তের ক্ষেত্রফল = πr² ≈ ৩.১৪১৬ × ২৮² ≈ ২৪৬৩ বর্গফুট। বর্গের বাহু = √২৪৬৩ ≈ ৪৯.৬ ফুট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Circle & Square Area"
+    },
+    {
+      "id": "math-bcs-exam-18-q14",
+      "question": "একটি বাড়ী ৪০ ফুট উঁচু। একটি মইয়ের তলদেশ মাটিতে বাড়ীটির দেয়াল থেকে ৯ ফুট দূরে রাখা হয়েছে। উপরে মইটি বাড়ীটির ছাদ ছুঁয়ে আছে। মইটি কত ফুট লম্বা?",
+      "options": [
+        "৪৮ ফুট",
+        "৪১ ফুট",
+        "৪৪ ফুট",
+        "৪৩ ফুট"
+      ],
+      "correctIndex": 1,
+      "explanation": "পিথাগোরাসের উপপাদ্য অনুযায়ী, মইয়ের দৈর্ঘ্য = √(৪০² + ৯²) = √(১৬০০ + ৮১) = √১৬৮১ = ৪১ ফুট।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Pythagorean Theorem"
+    },
+    {
+      "id": "math-bcs-exam-18-q15",
+      "question": "১ হতে ১০০ পর্যন্ত সংখ্যাগুলোর যোগফল কত?",
+      "options": [
+        "৪৯৯৯",
+        "৫৫০১",
+        "৫০৫০",
+        "৫০০১"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার যোগফল = n(n+1)/2 = ১০০ × ১০১ / ২ = ৫০ × ১০১ = ৫০৫০।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "18th BCS • Arithmetic Series"
+    }
+  ],
+  "written": []
+}

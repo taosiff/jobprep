@@ -1,0 +1,367 @@
+{
+  "id": "math-iba-exam-mba67",
+  "subject": "math",
+  "partId": "math-iba-recent",
+  "title": "IBA MBA 67 — All Math (23 MCQs)",
+  "subtitle": "Complete IBA MBA 67 quantitative questions from IBA Recent Math Q Bank (SRS)",
+  "examTakers": [
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "IBA Recent Math Q Bank by SRS",
+  "summaryPoints": [
+    "Complete IBA MBA 67 math section: 23 verified questions.",
+    "Authentic IBA/recent govt bank exam wording and traps."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-iba-exam-mba67-q1",
+      "question": "If x is a positive integer, which of the following must be odd?",
+      "options": [
+        "x + 1",
+        "x⁴ - 4x²",
+        "x³ - x + 1",
+        "x³ + 2x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factor x³ - x = x(x - 1)(x + 1), which is the product of three consecutive integers and therefore always even. Adding 1 gives an odd integer for every integer x. Shortcut: test x = 1 (odd) and x = 2 (even); only x³ - x + 1 stays odd in both cases.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Number Properties - Odd-Even"
+    },
+    {
+      "id": "math-iba-exam-mba67-q2",
+      "question": "For positive integers x, y, and z, the function (x ? y ? z) means that z/xʸ is an integer, but z/xʸ⁺¹ is not. If (x ? 2 ? 144), then which of the following is NOT a possible value of x?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here y = 2 and z = 144 = 2⁴ × 3², so 144/x² must be an integer while 144/x³ is not an integer. Testing x = 2: 144/2² = 36 (integer) and 144/2³ = 18 (also an integer!), which violates the condition. For x = 3, 4, 6, 12, x² divides 144 but x³ does not. Thus x cannot be 2.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Number Properties - Prime Factorization"
+    },
+    {
+      "id": "math-iba-exam-mba67-q3",
+      "question": "(x - 2)² + (x - 1)² + x² + (x + 1)² + (x + 2)² evaluates to which of the following?",
+      "options": [
+        "5x + x²",
+        "5x² + 10",
+        "5x² + 10x + 20",
+        "x² + 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Expanding and pairing symmetric terms: [(x - 2)² + (x + 2)²] + [(x - 1)² + (x + 1)²] + x² = (2x² + 8) + (2x² + 2) + x² = 5x² + 10. Shortcut: plug in x = 0 -> 4 + 1 + 0 + 1 + 4 = 10, eliminating A and C; plug in x = 1 -> 1 + 0 + 1 + 4 + 9 = 15, matching 5(1)² + 10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Algebraic Equations"
+    },
+    {
+      "id": "math-iba-exam-mba67-q4",
+      "question": "In a wildfire haven, the ratio of giraffes to zebras is 37:43. If there are 300 more zebras than giraffes, how many giraffes are there?",
+      "options": [
+        "1560",
+        "1850",
+        "2060",
+        "2150"
+      ],
+      "correctIndex": 1,
+      "explanation": "The difference in ratio parts is 43 - 37 = 6 parts, which corresponds to 300 animals. Thus 1 part = 300 ÷ 6 = 50, and the number of giraffes = 37 × 50 = 1850.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-mba67-q5",
+      "question": "A bag contains some bank notes of Tk 2, Tk 5, and Tk 10 denominations. The ratio of the values of these bank notes is 7:2:3. If the total amount of money is Tk 360, how many bank notes of Tk 5 are there in the bag?",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the total values of Tk 2, Tk 5, and Tk 10 notes be 7x, 2x, and 3x. Then 7x + 2x + 3x = 12x = 360 => x = 30. Value of Tk 5 notes = 2(30) = Tk 60, so number of Tk 5 notes = 60 ÷ 5 = 12.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Ratio & Proportion"
+    },
+    {
+      "id": "math-iba-exam-mba67-q6",
+      "question": "The ratio of the present ages of Raju, Kamal, and Jibon are 5:7:8. Eight years ago, the sum of their ages was 56. What will be their ages eight years later?",
+      "options": [
+        "20, 28, 32",
+        "28, 36, 40",
+        "16, 28, 36",
+        "24, 36, 44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let present ages be 5x, 7x, and 8x.\n8 years ago, sum = (5x - 8) + (7x - 8) + (8x - 8) = 20x - 24 = 56\n⇒ 20x = 80 ⇒ x = 4.\nPresent ages = 20, 28, 32.\nEight years later: 20 + 8 = 28, 28 + 8 = 36, 32 + 8 = 40 (28, 36, 40).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Age"
+    },
+    {
+      "id": "math-iba-exam-mba67-q7",
+      "question": "The average weight of 50 balls is 2 lbs. If the weight of the container is included, the average weight increases by 0.05 lbs. What is the weight of the container?",
+      "options": [
+        "2.55 lbs",
+        "3.25 lbs",
+        "4.55 lbs",
+        "5 lbs"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total weight of 50 balls = 50 × 2 = 100 lbs.\nWith container (51 items), new average = 2 + 0.05 = 2.05 lbs, so new total = 51 × 2.05 = 104.55 lbs.\nContainer weight = 104.55 - 100 = 4.55 lbs.\nShortcut: Old avg + new count × increase = 2 + 51 × 0.05 = 4.55 lbs.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Average"
+    },
+    {
+      "id": "math-iba-exam-mba67-q8",
+      "question": "Practice Perfect tuition center provides 45-minute classes at Tk 12 per class. If the number of minutes Durlov spent in tuition this month was 132 greater than the number of taka spent, how many classes did he attend?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the number of classes attended = x.\nMinutes spent = 45x, Taka spent = 12x.\nGiven 45x - 12x = 132 ⇒ 33x = 132 ⇒ x = 4.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-mba67-q9",
+      "question": "Akil has 5 fewer pens than Kibria. If Akil gives Kibria 5 pens, Kibria will then have 4 times as many pens as Akil. How many pens does Akil have?",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let Akil have x pens, so Kibria has x + 5 pens.\nAfter giving 5 pens: Akil has x - 5, Kibria has x + 10.\nGiven 4(x - 5) = x + 10 ⇒ 4x - 20 = x + 10 ⇒ 3x = 30 ⇒ x = 10.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Simple Equation"
+    },
+    {
+      "id": "math-iba-exam-mba67-q10",
+      "question": "If 6x + 5y = 70% of 10y, what is the value of y/x?",
+      "options": [
+        "6/5",
+        "5/2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "6x + 5y = 70% of 10y = 7y\n⇒ 6x = 7y - 5y = 2y\n⇒ y/x = 6/2 = 3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-mba67-q11",
+      "question": "Hamid sold a certain number of B-grade papers for Tk 1.00 each and a certain number of A-grade papers for Tk 1.25 each. He did not sell any other type. If r percent of the store's revenues came from B-grade paper and if p percent of the papers sold were B-graded, which of the following expresses r in terms of p?",
+      "options": [
+        "100p/(125 - p)",
+        "p/(500 - 100p)",
+        "400p/(500 - p)",
+        "500p/(125 - 100p)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let total papers sold = 100. B-grade = p, A-grade = 100 - p.\nRevenue from B = p × 1 = p.\nRevenue from A = (100 - p) × 1.25 = (5/4)(100 - p).\nTotal revenue = p + (500 - 5p)/4 = (500 - p)/4.\nSo r = [p ÷ ((500 - p)/4)] × 100 = 400p/(500 - p).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Percentage"
+    },
+    {
+      "id": "math-iba-exam-mba67-q12",
+      "question": "Babu imports pens and sells them at a profit of 80%. However, due to the recent change in dollar exchange rate, his import cost has increased by 20%. If he does not change his selling price, what should be his profit now?",
+      "options": [
+        "40%",
+        "48%",
+        "50%",
+        "52%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let initial CP = 100, so SP = 180.\nNew CP = 100 + 20% = 120; SP remains 180.\nNew profit % = ((180 - 120) ÷ 120) × 100% = (60 ÷ 120) × 100% = 50%.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-exam-mba67-q13",
+      "question": "Anwar bought a pen and sold it at 10% profit. If the purchase price was 10% less and the selling price was Tk. 5 less, then he would have made a profit of 20%. What was the cost of the pen?",
+      "options": [
+        "Tk 200",
+        "Tk 250",
+        "Tk 300",
+        "Tk 350"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let CP = 100x, so initial SP = 110x.\nNew CP = 90x; new SP at 20% profit = 90x × 1.20 = 108x.\nDifference in SP = 110x - 108x = 2x = Tk 5 ⇒ x = 2.5.\nCost price = 100 × 2.5 = Tk 250.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Profit & Loss"
+    },
+    {
+      "id": "math-iba-exam-mba67-q14",
+      "question": "In a club, 20% of the members are more than 20 years old and 60% of the men are less than or equal to 60 years old. Forty percent of the members are engineers by profession. If 25% of the members above the age of 60 are engineers, what percentage of the non-engineers are less than or equal to 60 years old?",
+      "options": [
+        "54%",
+        "60%",
+        "64%",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "The given data is contradictory/insufficient: '20% are more than 20 years old' implies 80% are ≤ 20, yet age ≤ 60 and > 60 breakdowns for all members (not just men) are not provided. Thus it cannot be determined from the given options (none of these).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Set & Venn Diagram"
+    },
+    {
+      "id": "math-iba-exam-mba67-q15",
+      "question": "Twelve workers fold 60 sheets of cloth in 9 minutes. If each worker folds at the same constant rate, how many minutes will it take 27 workers to fold 180 sheets?",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "Time = 9 × (12/27) × (180/60) = 9 × (4/9) × 3 = 12 minutes, so 'none of these' is correct.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Unitary Method"
+    },
+    {
+      "id": "math-iba-exam-mba67-q16",
+      "question": "A vending machine dispenses candles in a repeating cycle of 10 different colors. If 3 candles cost Tk. 25, what is the minimum amount needed to guarantee 3 candles of the same color?",
+      "options": [
+        "Tk. 100",
+        "Tk. 145",
+        "Tk. 175",
+        "Tk. 200"
+      ],
+      "correctIndex": 2,
+      "explanation": "Worst case (Pigeonhole Principle): 10 + 10 + 1 = 21 candles. Since 3 cost Tk. 25, 21 cost 7 × 25 = Tk. 175.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Unitary Method"
+    },
+    {
+      "id": "math-iba-exam-mba67-q17",
+      "question": "Apu must finish a project in 40 days and hires 15 workers who take exactly 40 days to finish it. After how many days can Apu let 5 workers leave and still finish on time?",
+      "options": [
+        "20",
+        "25",
+        "27",
+        "none of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total work = 15×40 = 600 worker-days. Dropping to 10 workers before day 40 leaves the project short of 600 worker-days, so he cannot grant leave before completion ('none of these').",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Work"
+    },
+    {
+      "id": "math-iba-exam-mba67-q18",
+      "question": "Nabil ran the first 5 km of a 10 km race at 12 km/h and finished the entire race in 55 minutes. What was his constant speed (km/h) for the last 5 km?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "5/12 + 5/v = 55/60 = 11/12 ⇒ 5/v = 6/12 = 1/2 ⇒ v = 10 km/h.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Distance"
+    },
+    {
+      "id": "math-iba-exam-mba67-q19",
+      "question": "Zahir covers 58 km in 6.5 hrs (48 km cycling, rest walking). Doing 40 km cycling and rest walking takes 80 min longer. Find the ratio of cycling speed to walking speed.",
+      "options": [
+        "5:2",
+        "3:1",
+        "7:3",
+        "8:5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Replacing 8 km cycling by walking adds 80/60 = 4/3 hr ⇒ 8/w − 8/c = 4/3 ⇒ 1/w − 1/c = 1/6. Testing c:w = 3:1 (c=12, w=4): 1/4 − 1/12 = 2/12 = 1/6 ✓.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Time & Distance"
+    },
+    {
+      "id": "math-iba-exam-mba67-q20",
+      "question": "A jar contains 60 jelly beans - 40 white beans, 'Y' yellow beans, 'R' red beans, and 'P' purple beans. If a jelly bean is to be chosen at random, the probability that the jelly bean is neither red nor purple is 0.85. What is the value of 'Y'?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "A bean that is neither red nor purple must be either white or yellow. Thus, (40 + Y) / 60 = 0.85 ⇒ 40 + Y = 51 ⇒ Y = 11.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Probability"
+    },
+    {
+      "id": "math-iba-exam-mba67-q21",
+      "question": "Wall-to-Wall carpeting is installed in a hallway at a cost of Tk 425 per square feet. If the hallway's perimeter is 44% of its area and its length is 50 feet, determine total carpeting costs in Taka.",
+      "options": [
+        "182,950",
+        "125,500",
+        "106,250",
+        "72,165"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the width be w feet. With length = 50 ft, perimeter = 2(50 + w) and area = 50w. Since perimeter is 44% of area, 2(50 + w) = 0.44 × 50w ⇒ 100 + 2w = 22w ⇒ 20w = 100 ⇒ w = 5 ft. Thus area = 50 × 5 = 250 sq ft, and total cost = 250 × 425 = Tk 106,250.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-exam-mba67-q22",
+      "question": "In rectangle ABDC (with top side AB, bottom side CD, left side AC, and right side BD), points E and F lie on CD in the order C, E, F, D, and segment XY is parallel to AB with X on AC and Y on BD (intersecting BE at P and BF at Q). X is the middle point of AC. The areas of triangle EBF and triangle FDB are equal. If CE = EF and QY is 2 cm, what is the ratio of the area of quadrilateral ABEC to triangle BEF?",
+      "options": [
+        "4:1",
+        "5:1",
+        "6:1",
+        "5:2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Triangles EBF and FDB share the same height BD and have equal areas, so their bases are equal: EF = FD. Since CE = EF, we have CE = EF = FD = CD/3. Drawing diagonal CB, triangles CBE, EBF, and FDB have equal bases and the same height BD, so each has equal area (say, 1 unit). Because diagonal CB halves the rectangle, Area(△ABC) = Area(△CBD) = 3 units. Hence Area(quadrilateral ABEC) = Area(△ABC) + Area(△CBE) = 3 + 1 = 4 units, giving the ratio 4:1.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Rectangles & Polygons"
+    },
+    {
+      "id": "math-iba-exam-mba67-q23",
+      "question": "The graph of which of the following equations is a straight line that is parallel to line M (passing through (4, 0) and (0, -3)) and intersects the positive direction of the Y-axis?",
+      "options": [
+        "4y + 3x = 2",
+        "4y - 3x = -2",
+        "4y - 3x = 4",
+        "4y - 3x = -4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Line M passes through (4, 0) and (0, −3), so its slope is (−3 − 0)/(0 − 4) = 3/4. A parallel line must have slope 3/4 and, to intersect the positive y-axis, a positive y-intercept. Rewriting 4y − 3x = 4 gives y = (3/4)x + 1, which has slope 3/4 and positive y-intercept 1.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Coordinate Geometry"
+    }
+  ],
+  "written": []
+}

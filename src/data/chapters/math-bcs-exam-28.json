@@ -1,0 +1,111 @@
+{
+  "id": "math-bcs-exam-28",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "28th BCS — All Math (6 MCQs)",
+  "subtitle": "Complete 28th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 28th BCS math paper: 6 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-28-q1",
+      "question": "If you count 1 to 100, how many 5s will you pass on the way?",
+      "options": [
+        "10",
+        "11",
+        "18",
+        "19"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ থেকে ১০০ পর্যন্ত ৫ অঙ্কবিশিষ্ট সংখ্যা ১৯টি (৫, ১৫, ২৫, ৩৫, ৪৫, ৫০–৫৯, ৬৫, ৭৫, ৮৫, ৯৫) এবং ৫৫-তে দুটি ৫ থাকায় মোট ২০টি ৫ রয়েছে। প্রদত্ত অপশনের মধ্যে ২০ না থাকায় ৫-যুক্ত সংখ্যার গণনা হিসেবে ১৯ সঠিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • অঙ্ক ও সংখ্যা গণনা"
+    },
+    {
+      "id": "math-bcs-exam-28-q2",
+      "question": "A farmer had 17 hens, all but 9 died. How many live hens were left?",
+      "options": [
+        "0",
+        "9",
+        "8",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "'All but 9 died' অর্থ ৯টি বাদে বাকি সব মারা গেছে। অতএব জীবিত মুরগির সংখ্যা ৯টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • গাণিতিক যুক্তি"
+    },
+    {
+      "id": "math-bcs-exam-28-q3",
+      "question": "If two typists can type two pages in two minutes, how many typists will it take to type 18 pages in six minutes?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁T₁/W₁ = M₂T₂/W₂ ⇒ (2 × 2)/2 = (M₂ × 6)/18 ⇒ 2 = M₂/3 ⇒ M₂ = 6 জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • কাজ ও সময়"
+    },
+    {
+      "id": "math-bcs-exam-28-q4",
+      "question": "Two men, starting at the same point, walk in opposite directions for 4 meters, turn left and walk another 3 meters. What is the distance between them?",
+      "options": [
+        "7 meters",
+        "14 meters",
+        "10 meters",
+        "6 meters"
+      ],
+      "correctIndex": 2,
+      "explanation": "শুরু বিন্দু (0, 0) থেকে একজন পূর্বদিকে ৪ ও বামে (উত্তরে) ৩ গেলে অবস্থান (4, 3); অপরজন পশ্চিমে ৪ ও বামে (দক্ষিণে) ৩ গেলে অবস্থান (−4, −3)। মধ্যবর্তী দূরত্ব = √[(4 − (−4))² + (3 − (−3))²] = √(8² + 6²) = √100 = 10 meters।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • পিথাগোরাসের উপপাদ্য ও দূরত্ব"
+    },
+    {
+      "id": "math-bcs-exam-28-q5",
+      "question": "30% of 10 is 10% of which?",
+      "options": [
+        "30",
+        "60",
+        "40",
+        "600"
+      ],
+      "correctIndex": 0,
+      "explanation": "ধরি সংখ্যাটি z। প্রশ্নমতে, 10 × 30% = z × 10% ⇒ 3 = 0.1z ⇒ z = 30।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • শতকরা"
+    },
+    {
+      "id": "math-bcs-exam-28-q6",
+      "question": "Divide 30 by half and add 10. What do you get?",
+      "options": [
+        "25",
+        "45",
+        "55",
+        "70"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Divide by half' অর্থ ১/২ (0.5) দিয়ে ভাগ করা। অতএব 30 ÷ (1/2) + 10 = 30 × 2 + 10 = 60 + 10 = 70।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS • ভগ্নাংশের ভাগ"
+    }
+  ],
+  "written": []
+}

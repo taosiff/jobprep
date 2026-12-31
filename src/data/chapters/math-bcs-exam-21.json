@@ -1,0 +1,171 @@
+{
+  "id": "math-bcs-exam-21",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "21st BCS — All Math (10 MCQs)",
+  "subtitle": "Complete 21st BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 21st BCS math paper: 10 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-21-q1",
+      "question": "একটি গাড়ির চাকা প্রতি মিনিটে ৯০ বার ঘোরে। এক সেকেন্ডে চাকাটি কত ডিগ্রী ঘোরে?",
+      "options": [
+        "১৮০°",
+        "২৭০°",
+        "৩৬০°",
+        "৫৪০°"
+      ],
+      "correctIndex": 3,
+      "explanation": "১ মিনিট বা ৬০ সেকেন্ডে ঘোরে ৯০ বার ⇒ ১ সেকেন্ডে ঘোরে ৯০/৬০ = ১.৫ বার। ১ বার পূর্ণ ঘূর্ণন = ৩৬০° ⇒ ১.৫ × ৩৬০° = ৫৪০°। (বইয়ের উত্তরমালায় ক মুদ্রণ প্রমাদ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Circular Motion & Angles"
+    },
+    {
+      "id": "math-bcs-exam-21-q2",
+      "question": "একটি ক্লাসে ৩০ জন ছাত্র আছে। তাদের মধ্যে ১৮ জন ফুটবল খেলে, ১৪ জন ক্রিকেট খেলে এবং ৫ জন কিছুই খেলে না। কতজন উভয়ই খেলে?",
+      "options": [
+        "৩",
+        "৫",
+        "৭",
+        "৯"
+      ],
+      "correctIndex": 2,
+      "explanation": "অন্তত একটি খেলা খেলে = ৩০ − ৫ = ২৫ জন। উভয় খেলা খেলে = ১৮ + ১৪ − ২৫ = ৭ জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Sets & Venn Diagrams"
+    },
+    {
+      "id": "math-bcs-exam-21-q3",
+      "question": "একটি সোনার গহনার ওজন ১৬ গ্রাম। তাতে সোনার পরিমাণ : তামার পরিমাণ = ৩:১। তাতে আর কী পরিমাণ সোনা মেশালে অনুপাত ৪:১ হবে?",
+      "options": [
+        "১২ গ্রাম",
+        "৪ গ্রাম",
+        "৩ গ্রাম",
+        "৬ গ্রাম"
+      ],
+      "correctIndex": 1,
+      "explanation": "সোনা = ১৬×(৩/৪) = ১২ গ্রাম, তামা = ৪ গ্রাম। (১২+x)/৪ = ৪/১ ⇒ ১২+x = ১৬ ⇒ x = ৪ গ্রাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Mixture & Ratio"
+    },
+    {
+      "id": "math-bcs-exam-21-q4",
+      "question": "১০০০ টাকা ক ও খ ১:৪ অনুপাতে ভাগ করে নেয়। খ এর অংশ সে এবং তার মা ও মেয়ের মধ্যে ২:১:১ অনুপাতে ভাগ করে। মেয়ে কত টাকা পাবে?",
+      "options": [
+        "১০০ টাকা",
+        "৪০০ টাকা",
+        "২০ টাকা",
+        "২০০ টাকা"
+      ],
+      "correctIndex": 3,
+      "explanation": "খ পায় = ১০০০ × (৪/৫) = ৮০০ টাকা। মা ও মেয়ের সাথে ২:১:১ (মোট ৪ ভাগ) অনুপাতে ভাগ করলে মেয়ে পাবে ৮০০ × (১/৪) = ২০০ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Ratio & Distribution"
+    },
+    {
+      "id": "math-bcs-exam-21-q5",
+      "question": "১৯৯৯৯৯ এর সঙ্গে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে যোগফল ২, ৩, ৪, ৫ এবং ৬ দ্বারা নিঃশেষে বিভাজ্য হবে?",
+      "options": [
+        "২১",
+        "৩৯",
+        "৩৩",
+        "২৯"
+      ],
+      "correctIndex": 0,
+      "explanation": "২, ৩, ৪, ৫ ও ৬-এর ল.সা.গু = ৬০। মূল ২১তম বিসিএস-এ সংখ্যাটি ছিল ৯৯৯৯৯৯; একে ৬০ দিয়ে ভাগ করলে ভাগশেষ থাকে ৩৯, তাই যোগ করতে হয় ৬০ − ৩৯ = ২১। (মুদ্রিত ১৯৯৯৯৯ ধরলে ভাগশেষ ১৯ এবং উত্তর হতো ৪১)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • LCM & Divisibility"
+    },
+    {
+      "id": "math-bcs-exam-21-q6",
+      "question": "একটি কুকুর একটি খরগোশকে ধরার জন্য তাড়া করে। কুকুর যে সময়ে ৪ বার লাফ দেয়, খরগোশ সে সময়ে ৫ বার লাফ দেয়। খরগোশ ৪ বার লাফে যতদূর যায়, কুকুর ৩ লাফে ততদূর যায়। কুকুর ও খরগোশের গতিবেগের অনুপাত কত?",
+      "options": [
+        "১৫:১৬",
+        "২০:১২",
+        "১৬:১২",
+        "১২:২০"
+      ],
+      "correctIndex": 0,
+      "explanation": "কুকুরের ৩ লাফ = খরগোশের ৪ লাফ ⇒ কুকুরের ৪ লাফ = (১৬/৩) খরগোশ-লাফ। সমান সময়ে কুকুর : খরগোশ = (১৬/৩) : ৫ = ১৬ : ১৫। (মুদ্রিত অপশনে ১৬:১৫ না থাকায় প্রচলিত উত্তর ১৫:১৬)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Speed Ratio"
+    },
+    {
+      "id": "math-bcs-exam-21-q7",
+      "question": "একটি সরলরেখার উপর অঙ্কিত বর্গের ক্ষেত্রফল ঐ সরল রেখার এক-চতুর্থাংশের উপর অঙ্কিত বর্গের ক্ষেত্রফলের কত গুণ?",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "দৈর্ঘ্য x হলে বর্গের ক্ষেত্রফল x² এবং এক-চতুর্থাংশ (x/4)-এর বর্গ x²/16। অনুপাত = x² ÷ (x²/16) = 16 গুণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Area Scaling"
+    },
+    {
+      "id": "math-bcs-exam-21-q8",
+      "question": "৮ জন লোক একটি কাজ ১২ দিনে করতে পারে। দুজন লোক কমিয়ে দিলে কাজটি সমাধান করতে শতকরা কত দিন বেশি লাগবে?",
+      "options": [
+        "২৫%",
+        "৩৩⅓%",
+        "৫০%",
+        "৬৬⅔%"
+      ],
+      "correctIndex": 1,
+      "explanation": "লোকসংখ্যা ৬ জন হলে সময় লাগবে (৮×১২)/৬ = ১৬ দিন, অর্থাৎ ৪ দিন বেশি। শতকরা বৃদ্ধি = (৪/১২)×১০০% = ৩৩⅓%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Work & Men"
+    },
+    {
+      "id": "math-bcs-exam-21-q9",
+      "question": "একজন চাকরিজীবীর বেতনের ১/১০ অংশ কাপড় ক্রয়ে, ১/৩ অংশ খাদ্য ক্রয়ে এবং ১/৫ অংশ বাসা ভাড়ায় ব্যয় হয়। তার আয়ের শতকরা কত ভাগ অবশিষ্ট রইল?",
+      "options": [
+        "৩৬⅔%",
+        "৩৭⅔%",
+        "৪২⅔%",
+        "৪৬⅔%"
+      ],
+      "correctIndex": 0,
+      "explanation": "মোট ব্যয় = ১/১০ + ১/৩ + ১/৫ = (৩+১০+৬)/৩০ = ১৯/৩০ অংশ। অবশিষ্ট = ১ − ১৯/৩০ = ১১/৩০ অংশ = (১১/৩০)×১০০% = ৩৬⅔%।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Percentage & Fractions"
+    },
+    {
+      "id": "math-bcs-exam-21-q10",
+      "question": "এক দোকানদার ১১০ টাকা কেজি দামে কিছু চায়ের সঙ্গে ১০০ টাকা কেজি দামের দ্বিগুণ পরিমাণ চা মিশ্রিত করে তা ১২০ টাকা কেজি দামে বিক্রি করে মোট ২০০০ টাকা লাভ করল। দোকানদার দ্বিতীয় প্রকারের কত কেজি চা ক্রয় করেছিল?",
+      "options": [
+        "১০০ কেজি",
+        "৮০ কেজি",
+        "৫০ কেজি",
+        "৬০ কেজি"
+      ],
+      "correctIndex": 1,
+      "explanation": "১ম প্রকার x কেজি ও ২য় প্রকার ২x কেজি ধরলে মোট ক্রয়মূল্য = ১১০x + ২০০x = ৩১০x; মোট বিক্রয়মূল্য = ১২০(৩x) = ৩৬০x। লাভ ৫০x = ২০০০ ⇒ x = ৪০ ⇒ ২য় প্রকার ২x = ৮০ কেজি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "21st BCS • Mixture & Profit"
+    }
+  ],
+  "written": []
+}

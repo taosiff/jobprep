@@ -1,0 +1,126 @@
+{
+  "id": "math-bcs-exam-13",
+  "subject": "math",
+  "partId": "math-bcs-prev",
+  "title": "13th BCS — All Math (7 MCQs)",
+  "subtitle": "Complete 13th BCS Preliminary Mathematical Reasoning questions with solutions",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "১০–৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান",
+  "summaryPoints": [
+    "Complete 13th BCS math paper: 7 verified questions.",
+    "Practice under timed mode (1 min per question) to match BCS Preliminary pace."
+  ],
+  "quickFormulasOrRules": [],
+  "flashcards": [],
+  "mcqs": [
+    {
+      "id": "math-bcs-exam-13-q1",
+      "question": "যদি x³ + hx + 10 = 0 এর একটি সমাধান 2 হয়, তবে h এর মান কত?",
+      "options": [
+        "10",
+        "9",
+        "-9",
+        "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "সমীকরণটিতে x = 2 বসিয়ে পাই: 2³ + h(2) + 10 = 0 ⇒ 8 + 2h + 10 = 0 ⇒ 2h = -18 ⇒ h = -9।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • বহুপদী সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-13-q2",
+      "question": "y = 3x + 2, y = -3x + 2 এবং y = -2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কী?",
+      "options": [
+        "একটি সমবাহু ত্রিভুজ",
+        "একটি সমদ্বিবাহু ত্রিভুজ",
+        "একটি বিষমবাহু ত্রিভুজ",
+        "একটি সমকোণী ত্রিভুজ"
+      ],
+      "correctIndex": 1,
+      "explanation": "রেখা তিনটির ছেদবিন্দু যথাক্রমে (0, 2), (4/3, -2) ও (-4/3, -2)। শীর্ষবিন্দু (0, 2) থেকে অপর দুই বিন্দুর দূরত্ব সমান = √{(4/3)² + 4²} = (4√10)/3, এবং ভূমি = 8/3। তাই ত্রিভুজটি সমদ্বিবাহু।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • স্থানাঙ্ক জ্যামিতি"
+    },
+    {
+      "id": "math-bcs-exam-13-q3",
+      "question": "৩২ এর ২ ভিত্তিক লগারিদম কত?",
+      "options": [
+        "৩",
+        "৪",
+        "৫",
+        "৬"
+      ],
+      "correctIndex": 2,
+      "explanation": "log₂(32) = log₂(2⁵) = 5 × log₂(2) = 5 × 1 = 5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • লগারিদম"
+    },
+    {
+      "id": "math-bcs-exam-13-q4",
+      "question": "[2 - 3(2 - 3)⁻¹]⁻¹ এর মান কত?",
+      "options": [
+        "5",
+        "-5",
+        "1/5",
+        "-1/5"
+      ],
+      "correctIndex": 2,
+      "explanation": "[2 - 3(-1)⁻¹]⁻¹ = [2 - 3(-1)]⁻¹ = [2 + 3]⁻¹ = 5⁻¹ = 1/5।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • সূচক"
+    },
+    {
+      "id": "math-bcs-exam-13-q5",
+      "question": "কোনো পরীক্ষায় একজন ছাত্র n সংখ্যক প্রশ্নের ২০টি প্রশ্ন হতে ১৫টি প্রশ্নের শুদ্ধ উত্তর দেয় এবং বাকি প্রশ্নগুলোর এক তৃতীয়াংশের শুদ্ধ উত্তর দিতে পারে। এভাবে সে যদি ৫০% প্রশ্নের শুদ্ধ উত্তর দিতে থাকে তবে ঐ পরীক্ষার প্রশ্নের সংখ্যা কত ছিল?",
+      "options": [
+        "২০টি",
+        "৩০টি",
+        "৪০টি",
+        "৫০টি"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রশ্নমতে, ১৫ + (n - ২০)/৩ = n/২ ⇒ (৪৫ + n - ২০)/৩ = n/২ ⇒ ২n + ৫০ = ৩n ⇒ n = ৫০টি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • শতকরা ও সমীকরণ"
+    },
+    {
+      "id": "math-bcs-exam-13-q6",
+      "question": "একটি ১০,০০০ টাকা বিলের উপর এককালীন ৪০% কমতি এবং পর পর ৩৬% ও ৪% কমতির পার্থক্য কত টাকা?",
+      "options": [
+        "শূন্য",
+        "১৪৪",
+        "২৫৬",
+        "৪০০"
+      ],
+      "correctIndex": 1,
+      "explanation": "পরপর ৩৬% ও ৪% কমতির সমতুল্য ছাড় = ৩৬ + ৪ - (৩৬ × ৪)/১০০ = ৪০ - ১.৪৪ = ৩৮.৫৬%। এককালীন ৪০% ছাড়ের সাথে পার্থক্য = ১.৪৪%। সুতরাং ১০,০০০ টাকার ১.৪৪% = ১৪৪ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • শতকরা ও ছাড়"
+    },
+    {
+      "id": "math-bcs-exam-13-q7",
+      "question": "একটি লোক খাড়া উপর দিকে M মাইল দূরত্ব অতিক্রম করে প্রতি মাইল ২ মিনিটে এবং খাড়া দক্ষিণ দিকে পূর্বস্থলে ফিরে আসে। প্রতি মিনিটে ২ মাইল হিসেবে, লোকটির গড় গতিবেগ ঘণ্টায় কত?",
+      "options": [
+        "৪৫",
+        "৪৮",
+        "৭৫",
+        "২৪"
+      ],
+      "correctIndex": 1,
+      "explanation": "মোট দূরত্ব = M + M = ২M মাইল। যেতে সময় = ২M মিনিট, ফিরতে সময় = M/২ মিনিট। মোট সময় = ২.৫M মিনিট = M/২৪ ঘণ্টা। গড় বেগ = ২M ÷ (M/২৪) = ৪৮ মাইল/ঘণ্টা। শর্টকাট: ২v₁v₂/(v₁+v₂) = ২×৩০×১২০/(৩০+১২০) = ৪৮।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • গড় গতিবেগ"
+    }
+  ],
+  "written": []
+}

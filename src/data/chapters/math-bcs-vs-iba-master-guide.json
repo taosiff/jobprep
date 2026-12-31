@@ -1,0 +1,439 @@
+{
+  "id": "math-bcs-vs-iba-master-guide",
+  "subject": "math",
+  "partId": "math-bcs-vs-iba-guide",
+  "title": "BCS vs. IBA Math — Complete Analysis & 8-Week Dual Study Guide",
+  "subtitle": "Real topic weightage from 561 BCS (10th–50th) + 154 IBA Recent Qs • Differences, Roadmap, 15 Formula Cards & 20 Mixed Diagnostic MCQs",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "BIBM"
+  ],
+  "createdAt": "2027-01-01",
+  "sourceNote": "Data-driven analysis of 10th–50th BCS Math + IBA Recent Math Q Bank by SRS",
+  "notesMarkdown": "## 1. Real Data Weightage: BCS (10th–50th, 561 Qs) vs. IBA Recent (154 Qs)\n\n| Topic | BCS Math (`561` Qs) | IBA Recent (`154` Qs) | Focus Priority |\n|---|---|---|---|\n| 01. Number Properties, Primes, Remainder & LCM-HCF | 90 (16.0%) | 24 (15.6%) | Both high-yield |\n| 02. Percentage, Profit-Loss & Interest | 59 (10.5%) | 19 (12.3%) | Both high-yield |\n| 03. Ratio, Mixture, Average, Age & Unitary | 37 (6.6%) | 29 (18.8%) | IBA heavier |\n| 04. Time & Work, Pipe, Distance, Train & Boat | 30 (5.3%) | 22 (14.3%) | IBA heavier |\n| 05. Algebraic Expressions, Equations & Inequalities | 101 (18.0%) | 24 (15.6%) | Both high-yield |\n| 06. Exponents, Roots, Logarithms & Series | 77 (13.7%) | 8 (5.2%) | BCS heavier |\n| 07. Sets, Venn Diagram, Grid & Functions | 23 (4.1%) | 4 (2.6%) | Both high-yield |\n| 08. Permutation, Combination, Probability & Stats | 28 (5.0%) | 10 (6.5%) | Both high-yield |\n| 09. Geometry, Mensuration & Solid Geometry | 96 (17.1%) | 10 (6.5%) | BCS heavier |\n| 10. Coordinate Geometry, Trigonometry & Mental Math | 20 (3.6%) | 4 (2.6%) | Both high-yield |\n\n---\n\n## 2. Core Differences: BCS Math vs. IBA Math\n\n| Dimension | BCS Preliminary Math (`BPSC`) | IBA / NSI / Petrobangla / BIDA / BCIC Math (`IBA`) |\n|---|---|---|\n| **Language** | Mostly **Bangla** (clear, direct textbook phrasing) | Mix of **English** (dense 2–4 line word problems) & Bangla (BCIC/govt exams) |\n| **Difficulty Style** | Direct formula, standard Class 8–10 algebra & geometry | **Conceptual + trap-heavy**: sign/zero/negative traps, `must be true`, multi-step word problems |\n| **Options & Traps** | 4 options (`ক–ঘ`), rarely `\"None of these\"` | 5 options (`A–E`), frequent **`\"None of these\"` / `\"কোনটিই নয়\"`** — NEVER skip verifying exact value! |\n| **Heavy Topics** | Formula Algebra, Geometry theorems, Logs/Series, Sets, P&C/Prob | **Number Properties** (odd/even, +/-, remainders, primes), **Ratio/Percentage/Profit-Loss**, **Time & Work/Distance**, **Inequalities**, **Coordinate/Solid Geo** |\n| **Time Pressure** | ~1 min/question (usually manageable with shortcuts) | **45–60 sec/question** under strict negative marking — smart elimination & plug-in is mandatory |\n| **Calculator** | Not allowed | Not allowed — mental math, fractions (`1/8 = 12.5%`, `1/6 = 16.67%`), and factoring save huge time |\n\n---\n\n## 3. How to Prepare for BOTH Together — 8-Week Dual Study Roadmap\n\n> **Golden Rule:** Never study BCS and IBA separately from scratch! Build the **concept once** using simple formulas, drill **BCS Topic-Wise** to lock speed & formulas, then immediately jump to **IBA Topic-Wise** on the same topic to master hard traps and English word problems.\n\n| Week | Shared Topic to Master | Step 1: BCS Practice (Foundation + Speed) | Step 2: IBA Practice (Traps + Logic) |\n|---|---|---|---|\n| **Week 1** | **Numbers & Exponents** | Topic 01 (`numbers`) + Topic 06 (`exp-log-series`) | IBA Topic 01 (odd/even, +/-, remainder, primes) + Topic 06 |\n| **Week 2** | **Percentage, Profit-Loss & Interest** | Topic 02 (`percent-profit`) — memorize `x ± y + xy/100` | IBA Topic 02 — watch markup vs discount vs cost-price base! |\n| **Week 3** | **Ratio, Mixture, Average & Age** | Topic 03 (`ratio-avg-age`) — alligation cross method | IBA Topic 03 — weighted average & unit-ratio shortcuts |\n| **Week 4** | **Time & Work, Pipe, Distance & Train** | Topic 04 (`time-work-dist`) — LCM work method | IBA Topic 04 — relative speed, breaks, circular track, variable `c` |\n| **Week 5** | **Algebra, Equations & Inequalities** | Topic 05 (`algebra-ineq`) — identities & absolute value | IBA Topic 05 — quadratic min/max, inequalities with negative numbers |\n| **Week 6** | **Sets, Venn Diagrams & Functions** | Topic 07 (`sets-func`) — 2-set & 3-set formulas | IBA Topic 07 — 2×2 grid method & overlapping sets |\n| **Week 7** | **P&C, Probability & Statistics** | Topic 08 (`pnc-prob-stat`) — `nPr` vs `nCr`, complement `1 − P(none)` | IBA Topic 08 — \"at least 1\", restrictions, median/SD logic |\n| **Week 8** | **Geometry, Coordinate & Mixed Mocks** | Topic 09 (`geometry`) + Topic 10 (`coord-trig`) | IBA Topic 09 (Solid/Pythagorean) + Topic 10 (Coordinate) + Full Exam-Wise papers! |\n\n---\n\n## 4. Daily 60-Minute Dual Math Routine\n1. **15 min:** Review 3–5 formulas/flashcards from this week's topic.\n2. **20 min:** Solve **10–15 BCS Topic-Wise MCQs** (aim for 100% accuracy + shortcut mastery).\n3. **20 min:** Solve **6–8 IBA Topic-Wise MCQs** (read every word slowly; test `-1, 0, 1/2, 2` on algebra/number-property traps; double-check `\"None of these\"`!).\n4. **5 min:** Bookmark every tricky question with **`Add to Revision`** so it stays pinned in your **Set-by-Set / Saved Revision Queue**.\n",
+  "summaryPoints": [
+    "BCS Math covers 561 authentic MCQs (10th–50th BCS); IBA Recent covers 154 authentic MCQs across 8 exams.",
+    "BCS emphasizes standard Bangla textbook formulas (Algebra, Geometry, Series, Logs, Sets).",
+    "IBA emphasizes tricky English word problems, Number Properties (+/-, 0, odd/even, remainder), Ratios, Work/Distance, Inequalities & 'None of these' traps.",
+    "Best strategy: Master each topic ONCE, drill BCS Topic-Wise for formula speed, then immediately solve IBA Topic-Wise on the same chapter for trap immunity."
+  ],
+  "quickFormulasOrRules": [
+    "Number Plug-in Rule (IBA #1 weapon): Always test x = -2, -1/2, 0, 1/2, 1, 2 on 'must be true' & inequality questions!",
+    "Successive % Change: Net % = x + y + (xy)/100 (use negative sign for discount/decrease).",
+    "Work/Pipe LCM Rule: Total work = LCM of days/hours; Efficiency = Total ÷ Time (no messy fractions!).",
+    "Average Speed Trap: NEVER average speeds directly! Always use Total Distance ÷ Total Time.",
+    "At Least 1 Probability/Counting: P(at least 1) = 1 − P(none).",
+    "Circular Track Opposite vs Same: Opposite crossings/hr = v₁ + v₂; Same direction = |v₁ − v₂|."
+  ],
+  "flashcards": [
+    {
+      "id": "mg-fc-01",
+      "front": "What numbers must you test on IBA 'must be odd/positive/greater' questions?",
+      "back": "Test ALL 6 regimes: negative integer (-2), negative fraction (-1/2), zero (0), positive fraction (1/2), 1, and positive integer (2).",
+      "mnemonic": "The 6 Magic Tests: -2, -½, 0, ½, 1, 2!",
+      "tag": "IBA Trap"
+    },
+    {
+      "id": "mg-fc-02",
+      "front": "Successive % change formula (e.g., +20% then −20%)?",
+      "back": "Net % = x + y + xy/100. For +20% and −20%: 20 − 20 − 400/100 = −4% (always a loss!).",
+      "mnemonic": "Same +x% and −x% → always −(x²/100)%!",
+      "tag": "Percent"
+    },
+    {
+      "id": "mg-fc-03",
+      "front": "Alligation (Mixture) shortcut ratio?",
+      "back": "Ratio of Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper).",
+      "mnemonic": "Cross-subtract around the Mean!",
+      "tag": "Mixture"
+    },
+    {
+      "id": "mg-fc-04",
+      "front": "Man-Day-Work universal formula?",
+      "back": "(M₁ × D₁ × H₁) / W₁ = (M₂ × D₂ × H₂) / W₂.",
+      "mnemonic": "MDH over Work!",
+      "tag": "Unitary"
+    },
+    {
+      "id": "mg-fc-05",
+      "front": "Average speed for equal distances at speeds a and b?",
+      "back": "2ab / (a + b) — NOT (a + b)/2! For unequal distances: Total Distance ÷ Total Time.",
+      "mnemonic": "Equal distance → 2ab/(a+b)!",
+      "tag": "Distance"
+    },
+    {
+      "id": "mg-fc-06",
+      "front": "Convert km/h to m/s and vice versa?",
+      "back": "km/h → m/s: multiply by 5/18. m/s → km/h: multiply by 18/5.",
+      "mnemonic": "Smaller unit (m/s) → smaller top (5/18)!",
+      "tag": "Train"
+    },
+    {
+      "id": "mg-fc-07",
+      "front": "Boat & Stream quick formulas?",
+      "back": "Boat (still water) = (Down + Up)/2. Current = (Down − Up)/2.",
+      "mnemonic": "Add/2 = Boat • Subtract/2 = Stream!",
+      "tag": "Boat"
+    },
+    {
+      "id": "mg-fc-08",
+      "front": "Compound vs Simple Interest difference for 2 years?",
+      "back": "CI − SI = P × (r/100)².",
+      "mnemonic": "2-year gap = Principal × (r%)²!",
+      "tag": "Interest"
+    },
+    {
+      "id": "mg-fc-09",
+      "front": "Sum of first n odd numbers / natural numbers?",
+      "back": "Odd: 1+3+5+...+(2n−1) = n². Natural: n(n+1)/2. AP Sum: n × (First + Last)/2.",
+      "mnemonic": "Odd sum = n²!",
+      "tag": "Series"
+    },
+    {
+      "id": "mg-fc-10",
+      "front": "2-set Venn diagram formula?",
+      "back": "Total = A + B − Both + Neither.",
+      "mnemonic": "Add singles, minus overlap, plus neither!",
+      "tag": "Sets"
+    },
+    {
+      "id": "mg-fc-11",
+      "front": "Permutation (nPr) vs Combination (nCr)?",
+      "back": "Order matters (Captain + Vice-Captain, codes, seating) → nPr. Order doesn't matter (committee, team) → nCr.",
+      "mnemonic": "Role/Order = P • Group/Team = C!",
+      "tag": "P&C"
+    },
+    {
+      "id": "mg-fc-12",
+      "front": "Core Pythagorean Triples to memorize?",
+      "back": "(3,4,5), (5,12,13), (8,15,17), (7,24,25), (9,40,41) — and all their multiples (e.g., 6,8,10)!",
+      "mnemonic": "3-4-5, 5-12-13, 8-15-17, 7-24-25!",
+      "tag": "Geometry"
+    },
+    {
+      "id": "mg-fc-13",
+      "front": "Scaling a 3D box (all edges × k) affects volume how?",
+      "back": "Surface area scales by k²; Volume scales by k³ (e.g., doubling all edges → 2³ = 8× volume!).",
+      "mnemonic": "Length k • Area k² • Volume k³!",
+      "tag": "Solid Geo"
+    },
+    {
+      "id": "mg-fc-14",
+      "front": "Key Inequality rule when multiplying/dividing by a negative?",
+      "back": "FLIP the inequality sign (< becomes >, ≤ becomes ≥). And for |ax − b| < c → −c < ax − b < c.",
+      "mnemonic": "Negative multiply/divide = FLIP!",
+      "tag": "Inequality"
+    },
+    {
+      "id": "mg-fc-15",
+      "front": "Common Log & Exponent values?",
+      "back": "logₐ(a) = 1, logₐ(1) = 0, log(ab) = log a + log b, log(aⁿ) = n log a. a⁰ = 1, a⁻ⁿ = 1/aⁿ.",
+      "mnemonic": "Multiply→Add logs • Power→Pull front!",
+      "tag": "Logs"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "math-bcs-vs-iba-master-guide-q1",
+      "question": "নিচের কোন সংখ্যাটি মৌলিক?",
+      "options": [
+        "৯১",
+        "১৪৩",
+        "৪৭",
+        "৮৭"
+      ],
+      "correctIndex": 2,
+      "explanation": "৯১ = ৭ × ১৩, ১৪৩ = ১১ × ১৩ এবং ৮৭ = ৩ × ২৯ (যৌগিক)। কিন্তু ৪৭-কে ১ ও ৪৭ ছাড়া অন্য কোনো সংখ্যা দিয়ে ভাগ যায় না। শর্টকাট: √৪৭ ≈ ৬.৮, তাই ৭-এর নিচের মৌলিক সংখ্যা (২, ৩, ৫) দিয়ে ভাগ না গেলে সংখ্যাটি মৌলিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • মৌলিক সংখ্যা"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q2",
+      "question": "If x is a positive integer, which of the following must be odd?",
+      "options": [
+        "x + 1",
+        "x⁴ - 4x²",
+        "x³ - x + 1",
+        "x³ + 2x - 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factor x³ - x = x(x - 1)(x + 1), which is the product of three consecutive integers and therefore always even. Adding 1 gives an odd integer for every integer x. Shortcut: test x = 1 (odd) and x = 2 (even); only x³ - x + 1 stays odd in both cases.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Number Properties - Odd-Even"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q3",
+      "question": "কোনো একটি জিনিস নির্মাতা ২০% লাভে ও খুচরা বিক্রেতা ২০% লাভে বিক্রয় করে। ঐ জিনিসের নির্মাতা খরচ ১০০ টাকা হলে, খুচরা মূল্য কত?",
+      "options": [
+        "১৪০ টাকা",
+        "১২০ টাকা",
+        "১৪৪ টাকা",
+        "১২৪ টাকা"
+      ],
+      "correctIndex": 2,
+      "explanation": "নির্মাতার বিক্রয়মূল্য = ১০০ + ১০০-এর ২০% = ১২০ টাকা। খুচরা বিক্রয়মূল্য = ১২০ + ১২০-এর ২০% = ১২০ × ১.২ = ১৪৪ টাকা। শর্টকাট: পরপর x% ও y% লাভে মোট বৃদ্ধি = x + y + (xy/১০০) = ২০ + ২০ + ৪ = ৪৪%, অর্থাৎ ১৪৪ টাকা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • লাভ ও ক্ষতি"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q4",
+      "question": "If 6x + 5y = 70% of 10y, what is the value of y/x?",
+      "options": [
+        "6/5",
+        "5/2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "6x + 5y = 70% of 10y = 7y\n⇒ 6x = 7y - 5y = 2y\n⇒ y/x = 6/2 = 3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 67 • Percentage"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q5",
+      "question": "১ হতে ৪৯ পর্যন্ত ক্রমিক সংখ্যাগুলোর গড় কত?",
+      "options": [
+        "২৩",
+        "২৪.৫",
+        "২৫",
+        "২৫.৫"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্রমিক স্বাভাবিক সংখ্যার সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ) ÷ ২ = (১ + ৪৯) ÷ ২ = ৫০ ÷ ২ = ২৫।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • গড়"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q6",
+      "question": "ইস্পাতে লোহা ও কার্বনের অনুপাত ৪৯ : ১ হলে ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ কত?",
+      "options": [
+        "৪০ কেজি",
+        "৪ কেজি",
+        "২০ কেজি",
+        "২ কেজি"
+      ],
+      "correctIndex": 1,
+      "explanation": "অনুপাতের রাশিগুলোর যোগফল = ৪৯ + ১ = ৫০। ২০০ কেজি ইস্পাতে কার্বনের পরিমাণ = ২০০ × (১/৫০) = ৪ কেজি।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (Feb) • Ratio & Proportion"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q7",
+      "question": "ক ঘণ্টায় ১০ কি.মি এবং খ ঘণ্টায় ১৫ কি.মি বেগে একই সময় একই স্থান থেকে রাজশাহীর পথে রওনা হলো। ক ১০:১০ মিনিটের সময় এবং খ ৯:৪০ মিনিটের সময় রাজশাহী পৌঁছাল। রওনা হওয়ার স্থান থেকে রাজশাহীর দূরত্ব কত কি.মি?",
+      "options": [
+        "২০ কি. মি",
+        "২৫ কি. মি",
+        "১৫ কি. মি",
+        "২৮ কি. মি"
+      ],
+      "correctIndex": 2,
+      "explanation": "সময়ের ব্যবধান = ১০:১০ - ৯:৪০ = ৩০ মিনিট = ১/২ ঘণ্টা। ধরি, দূরত্ব x কি.মি। শর্তমতে, x/১০ - x/১৫ = ১/২ ⇒ (৩x - ২x)/৩০ = ১/২ ⇒ x/৩০ = ১/২ ⇒ x = ১৫ কি.মি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • সময়, দূরত্ব ও বেগ"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q8",
+      "question": "মেশিন ক, খ ও গ একসাথে একটি কাজ ৪ ঘণ্টায় শেষ করে। মেশিন খ ও গ একসাথে কাজটি ৫ ঘণ্টায় শেষ করলে মেশিন ক একা কত ঘণ্টায় কাজটি করবে?",
+      "options": [
+        "৬",
+        "১২",
+        "১৮",
+        "২০"
+      ],
+      "correctIndex": 3,
+      "explanation": "ক-এর ১ ঘণ্টার কাজ = 1/4 − 1/5 = 1/20 অংশ। সুতরাং একা কাজটি করতে ২০ ঘণ্টা লাগবে।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Time & Work"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q9",
+      "question": "a + b = 5 এবং a - b = 3 হলে, ab এর মান কত?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "সূত্র: ab = {(a + b)/2}² - {(a - b)/2}² = (5/2)² - (3/2)² = 25/4 - 9/4 = 16/4 = 4। শর্টকাট: 4ab = (a+b)² - (a-b)² = 25 - 9 = 16 ⇒ ab = 4।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • বীজগাণিতিক সূত্র"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q10",
+      "question": "If 3 < x < 7 and 5 > y > 2, which of the following must be true?",
+      "options": [
+        "x + y > 8",
+        "x - y > 0",
+        "x - 2y < 2",
+        "2x - y > 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Given 3 < x < 7 and 2 < y < 5, we have 6 < 2x < 14 and -5 < -y < -2. Adding gives 1 < 2x - y < 12, so 2x - y > 1 must always be true. The others can fail (e.g., x = 3.5, y = 4.5 makes x + y = 8 and x - y = -1; x = 6.9, y = 2.1 makes x - 2y = 2.7).",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "Petro Central AM 2024 • Inequalities"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q11",
+      "question": "১৯, ৩৩, ৫১, ৭৩— পরবর্তী সংখ্যাটি কত?",
+      "options": [
+        "৮৫",
+        "১২১",
+        "৯৯",
+        "৯৮"
+      ],
+      "correctIndex": 2,
+      "explanation": "পার্থক্যগুলো হলো: ৩৩ - ১৯ = ১৪, ৫১ - ৩৩ = ১৮, ৭৩ - ৫১ = ২২। প্রতিবার পার্থক্য ৪ করে বাড়ছে। পরবর্তী পার্থক্য = ২২ + ৪ = ২৬। সুতরাং পরবর্তী সংখ্যা = ৭৩ + ২৬ = ৯৯।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS • ধারা ও সংখ্যা ক্রম"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q12",
+      "question": "If 25⁷.⁵ × 5².⁵ / 125¹.⁵ = 5ˣ, the value of x is?",
+      "options": [
+        "8",
+        "11",
+        "13",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert all terms to base 5: 25⁷.⁵ = (5²)⁷.⁵ = 5¹⁵ and 125¹.⁵ = (5³)¹.⁵ = 5⁴.⁵. Thus 5¹⁵ × 5².⁵ ÷ 5⁴.⁵ = 5^(15 + 2.5 - 4.5) = 5¹³, so x = 13. (Note: the printed solution had a typo writing 5¹⁴ instead of 5¹⁵, though its final answer 13 is right.)",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Exponents"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q13",
+      "question": "f(x) = x² + 1/x + 1 এর অনুরূপ কোনটি?",
+      "options": [
+        "f(1) = 1",
+        "f(0) = 1",
+        "f(-1) = 1",
+        "f(1) = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "x = 1 বসালে পাই, f(1) = 1² + 1/1 + 1 = 1 + 1 + 1 = 3। সুতরাং f(1) = 3 সঠিক। (উল্লেখ্য, প্রদত্ত রাশিতে x = -1 বসালেও 1-1+1 = 1 হয়, তবে সরকারি উত্তর f(1) = 3)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS • Functions"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q14",
+      "question": "If f(a) = a - 5 and g(b) = 5 - b, what is the value of the expression |f(x)| - |g(x)| + |f(g(x))|?",
+      "options": [
+        "|x - 5|",
+        "2x + 15",
+        "|-x|",
+        "|2x - 3|"
+      ],
+      "correctIndex": 2,
+      "explanation": "We have |f(x)| = |x - 5| and |g(x)| = |5 - x| = |x - 5|, so |f(x)| - |g(x)| = 0. Next, f(g(x)) = (5 - x) - 5 = -x. Hence the expression equals |-x|.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Function"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q15",
+      "question": "২০ সদস্য বিশিষ্ট একটি ফুটবল দল থেকে একজন অধিনায়ক এবং একজন সহ-অধিনায়ক কতভাবে নির্বাচন করা যাবে?",
+      "options": [
+        "২০",
+        "১৯০",
+        "৩৮০",
+        "৭৬০"
+      ],
+      "correctIndex": 2,
+      "explanation": "অধিনায়ক ২০ ভাবে এবং অবশিষ্ট ১৯ জন থেকে সহ-অধিনায়ক ১৯ ভাবে নির্বাচন করা যায়। মোট উপায় = ²⁰P₂ = ২০ × ১৯ = ৩৮০। (দ্রষ্টব্য: পদবি ভিন্ন না হলে ২০C₂ = ১৯০ হতো)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "23rd BCS • Permutations"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q16",
+      "question": "From 4 engineers and 6 technicians, how many teams of 3 can be formed with at least 1 engineer?",
+      "options": [
+        "100",
+        "112",
+        "120",
+        "130"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total ways − teams with 0 engineers = C(10,3) − C(6,3) = 120 − 20 = 100.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "NSI AD 2025 • Permutation & Combination"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q17",
+      "question": "সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য যদি a হয়, তবে ক্ষেত্রফল হবে—",
+      "options": [
+        "(√3/4)a²",
+        "√(3/2)a²",
+        "a²",
+        "√(1/2)a²"
+      ],
+      "correctIndex": 0,
+      "explanation": "সমবাহু ত্রিভুজের উচ্চতা h = (√3/2)a। সুতরাং ক্ষেত্রফল = (1/2) × ভূমি × উচ্চতা = (1/2) × a × (√3/2)a = (√3/4)a²।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS • ত্রিভুজ"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q18",
+      "question": "একটি আয়তাকার বাক্সের ধারণক্ষমতা ১২ ঘনফুট। দৈর্ঘ্য, প্রস্থ ও উচ্চতা দ্বিগুণ করলে নতুন ধারণক্ষমতা কত ঘনফুট হবে?",
+      "options": [
+        "২৫",
+        "৫৪",
+        "৭২",
+        "কোনটিই নয়"
+      ],
+      "correctIndex": 3,
+      "explanation": "নতুন আয়তন = 2×2×2×12 = ৯৬ ঘনফুট, যা অপশনে নেই ⇒ সঠিক উত্তর কোনটিই নয়।",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "BCIC AO 2025 (June) • Solid Geometry"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q19",
+      "question": "y = 3x + 2, y = -3x + 2 এবং y = -2 দ্বারা গঠিত জ্যামিতিক চিত্রটি কী?",
+      "options": [
+        "একটি সমবাহু ত্রিভুজ",
+        "একটি সমদ্বিবাহু ত্রিভুজ",
+        "একটি বিষমবাহু ত্রিভুজ",
+        "একটি সমকোণী ত্রিভুজ"
+      ],
+      "correctIndex": 1,
+      "explanation": "রেখা তিনটির ছেদবিন্দু যথাক্রমে (0, 2), (4/3, -2) ও (-4/3, -2)। শীর্ষবিন্দু (0, 2) থেকে অপর দুই বিন্দুর দূরত্ব সমান = √{(4/3)² + 4²} = (4√10)/3, এবং ভূমি = 8/3। তাই ত্রিভুজটি সমদ্বিবাহু।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS • স্থানাঙ্ক জ্যামিতি"
+    },
+    {
+      "id": "math-bcs-vs-iba-master-guide-q20",
+      "question": "Two survey posts, A and B, are located at coordinates (4, -5) and (-8, 7) on a mapping grid. A separate equilateral triangle LMN is constructed so that its height is exactly equal to the distance between posts A and B. What is the area of the triangle LMN?",
+      "options": [
+        "288",
+        "432√3 / 4",
+        "96√3",
+        "576√3 / 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The distance between A(4, −5) and B(−8, 7) is √((−8 − 4)² + (7 − (−5))²) = √(144 + 144) = 12√2. Thus the height of equilateral triangle LMN is h = 12√2, so its side is a = 2h/√3 = 8√6, and its area is (√3/4)a² = h²/√3 = (12√2)²/√3 = 288/√3 = 96√3.",
+      "examTaker": "IBA",
+      "difficulty": "High",
+      "yearTag": "IBA MBA 68 • Coordinate Geometry"
+    }
+  ],
+  "written": []
+}
