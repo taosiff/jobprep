@@ -272,6 +272,20 @@ export const MathAnalysisPanel: React.FC<MathAnalysisPanelProps> = ({
     }
   }, [doneWeeks]);
 
+  useEffect(() => {
+    const onCloud = () => {
+      try {
+        const raw = localStorage.getItem(ROADMAP_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(parsed)) setDoneWeeks(parsed);
+      } catch {
+        // ignore storage errors
+      }
+    };
+    window.addEventListener('jobprep-cloud-restored', onCloud);
+    return () => window.removeEventListener('jobprep-cloud-restored', onCloud);
+  }, []);
+
   const chapterMap = useMemo(() => {
     const map = new Map<string, StudyChapter>();
     for (const c of allChapters) map.set(c.id, c);

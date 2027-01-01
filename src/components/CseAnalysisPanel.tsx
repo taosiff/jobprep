@@ -64,6 +64,20 @@ export const CseAnalysisPanel: React.FC<CseAnalysisPanelProps> = ({
     }
   }, [roadmapDone]);
 
+  useEffect(() => {
+    const onCloud = () => {
+      try {
+        const raw = localStorage.getItem(ROADMAP_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(parsed)) setRoadmapDone(parsed);
+      } catch {
+        // ignore storage errors
+      }
+    };
+    window.addEventListener('jobprep-cloud-restored', onCloud);
+    return () => window.removeEventListener('jobprep-cloud-restored', onCloud);
+  }, []);
+
   const chapterMap = useMemo(() => {
     const m = new Map<string, StudyChapter>();
     for (const c of chapters) m.set(c.id, c);

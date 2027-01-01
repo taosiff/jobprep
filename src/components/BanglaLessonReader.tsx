@@ -131,6 +131,9 @@ export const BanglaLessonReader: React.FC<BanglaLessonReaderProps> = ({
     setCardIndex(0);
     setFlipped(false);
     setOpenQaIndices([0]);
+    const onCloud = () => setUnderstoodIds(loadUnderstoodMap()[chapter.id] ?? []);
+    window.addEventListener('jobprep-cloud-restored', onCloud);
+    return () => window.removeEventListener('jobprep-cloud-restored', onCloud);
   }, [chapter.id]);
 
   const toggleUnderstood = (segId: string) => {

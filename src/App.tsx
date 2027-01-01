@@ -7,15 +7,18 @@ import {
   BookOpen,
   BookOpenCheck,
   CalendarDays,
+  Cloud,
   Compass,
   Download,
   FileCheck,
   Menu,
   PlusCircle,
+  RefreshCw,
   ShieldCheck,
   Upload,
   X,
 } from 'lucide-react';
+import { AdminSyncModal, SyncStatus } from './components/AdminSyncModal';
 import { BanglaTutorBookView } from './components/BanglaTutorBookView';
 import { BlueprintsView } from './components/BlueprintsView';
 import { ChapterReaderView } from './components/ChapterReaderView';
@@ -49,6 +52,20 @@ import {
   formatIsoDateLocal,
 } from './utils/revisionEngine';
 import { loadStudyState, saveStudyState } from './utils/storage';
+import {
+  AdminAuthSession,
+  CloudSyncPayload,
+  clearAdminSession,
+  findOrCreateSyncGist,
+  loadAdminSession,
+  mergeCloudPayloads,
+  pullFromGist,
+  pushToGist,
+  readLocalExtras,
+  saveAdminSession,
+  verifyGitHubToken,
+  writeLocalExtras,
+} from './utils/cloudSync';
 
 type NavTab =
   | 'subjects'
@@ -157,12 +174,178 @@ export const App: React.FC = () => {
   const [writtenChapterFilter, setWrittenChapterFilter] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
+  // Admin Login & Cross-PC GitHub Gist Cloud Sync state
+  const [adminSession, setAdminSession] = useState<AdminAuthSession | null>(() =>
+    loadAdminSession()
+  );
+  const [syncModalOpen, setSyncModalOpen] = useState(false);
+  const [syncStatus, setSyncStatus] = useState<SyncStatus>('idle');
+  const [syncError, setSyncError] = useState<string | null>(null);
+
   const navDepthRef = useRef(0);
   const isApplyingHashRef = useRef(false);
+  const studyStateRef = useRef(studyState);
+  const adminSessionRef = useRef(adminSession);
+  const skipNextAutoPushRef = useRef(false);
+  const lastPullAtRef = useRef(0);
+  const syncTimerRef = useRef<number | null>(null);
+
+  studyStateRef.current = studyState;
+  adminSessionRef.current = adminSession;
 
   useEffect(() => {
     saveStudyState(studyState);
   }, [studyState]);
+
+  const buildLocalPayload = useCallback((): CloudSyncPayload => ({
+    schemaVersion: 1,
+    updatedAt: new Date().toISOString(),
+    studyState: studyStateRef.current,
+    extras: readLocalExtras(),
+  }), []);
+
+  const performCloudSync = useCallback(
+    async (session: AdminAuthSession, silent = false) => {
+      if (!silent) setSyncStatus('syncing');
+      else setSyncStatus('syncing');
+      setSyncError(null);
+      try {
+        const remote = await pullFromGist(session.token, session.gistId);
+        const local = buildLocalPayload();
+        const merged = remote ? mergeCloudPayloads(local, remote) : local;
+
+        // Apply merged state without triggering a duplicate auto-push
+        skipNextAutoPushRef.current = true;
+        setStudyState(merged.studyState);
+        saveStudyState(merged.studyState);
+        writeLocalExtras(merged.extras);
+
+        await pushToGist(session.token, session.gistId, merged);
+
+        const updatedSession: AdminAuthSession = {
+          ...session,
+          lastSyncedAt: new Date().toISOString(),
+        };
+        setAdminSession(updatedSession);
+        saveAdminSession(updatedSession);
+        lastPullAtRef.current = Date.now();
+        setSyncStatus('synced');
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : 'Cloud sync failed.';
+        setSyncError(msg);
+        setSyncStatus('error');
+        if (!silent) throw err;
+      }
+    },
+    [buildLocalPayload]
+  );
+
+  const handleAdminLogin = useCallback(
+    async (rawToken: string) => {
+      const token = rawToken.trim();
+      setSyncStatus('syncing');
+      setSyncError(null);
+      try {
+        const user = await verifyGitHubToken(token);
+        const local = buildLocalPayload();
+        const { gistId, remotePayload } = await findOrCreateSyncGist(token, local);
+        const merged = remotePayload ? mergeCloudPayloads(local, remotePayload) : local;
+
+        skipNextAutoPushRef.current = true;
+        setStudyState(merged.studyState);
+        saveStudyState(merged.studyState);
+        writeLocalExtras(merged.extras);
+
+        await pushToGist(token, gistId, merged);
+
+        const nextSession: AdminAuthSession = {
+          token,
+          username: user.login,
+          name: user.name,
+          avatarUrl: user.avatar_url,
+          gistId,
+          lastSyncedAt: new Date().toISOString(),
+        };
+        setAdminSession(nextSession);
+        saveAdminSession(nextSession);
+        lastPullAtRef.current = Date.now();
+        setSyncStatus('synced');
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : 'Admin login failed.';
+        setSyncError(msg);
+        setSyncStatus('error');
+        throw err;
+      }
+    },
+    [buildLocalPayload]
+  );
+
+  const handleSyncNow = useCallback(async () => {
+    const sess = adminSessionRef.current;
+    if (!sess) return;
+    await performCloudSync(sess, false);
+  }, [performCloudSync]);
+
+  const handleAdminLogout = useCallback(() => {
+    clearAdminSession();
+    setAdminSession(null);
+    setSyncStatus('idle');
+    setSyncError(null);
+  }, []);
+
+  // Auto-pull on initial load when already signed in
+  useEffect(() => {
+    const sess = adminSessionRef.current;
+    if (!sess) return;
+    void performCloudSync(sess, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Auto-pull when returning to this browser tab (>60s since last sync)
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.visibilityState !== 'visible') return;
+      const sess = adminSessionRef.current;
+      if (!sess) return;
+      if (Date.now() - lastPullAtRef.current < 60_000) return;
+      void performCloudSync(sess, true);
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, [performCloudSync]);
+
+  // Debounced auto-push whenever progress changes locally
+  useEffect(() => {
+    const sess = adminSessionRef.current;
+    if (!sess) return;
+    if (skipNextAutoPushRef.current) {
+      skipNextAutoPushRef.current = false;
+      return;
+    }
+    if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
+    syncTimerRef.current = window.setTimeout(async () => {
+      const currentSess = adminSessionRef.current;
+      if (!currentSess) return;
+      setSyncStatus('syncing');
+      try {
+        await pushToGist(currentSess.token, currentSess.gistId, buildLocalPayload());
+        const updated: AdminAuthSession = {
+          ...currentSess,
+          lastSyncedAt: new Date().toISOString(),
+        };
+        setAdminSession(updated);
+        saveAdminSession(updated);
+        setSyncStatus('synced');
+        setSyncError(null);
+      } catch (err) {
+        setSyncError(err instanceof Error ? err.message : 'Auto-sync failed.');
+        setSyncStatus('error');
+      }
+    }, 2500);
+    return () => {
+      if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
+    };
+  }, [studyState, buildLocalPayload]);
 
   // Helper to navigate and push real browser history entry so Back/Forward work natively
   const navigateTo = useCallback(
@@ -861,29 +1044,67 @@ export const App: React.FC = () => {
         </div>
       </div>
 
-      {/* Footer Backup */}
-      <div className="border-t border-slate-200/80 pt-3 flex items-center justify-between gap-2 px-1">
+      {/* Admin Login / Cloud Sync Button */}
+      <div className="border-t border-slate-200/80 pt-3 space-y-2.5">
         <button
-          onClick={handleExportBackup}
-          className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
+          onClick={() => setSyncModalOpen(true)}
+          className={`flex w-full items-center justify-between gap-2 rounded-xl border px-3 py-2 text-left transition cursor-pointer ${
+            adminSession
+              ? syncStatus === 'error'
+                ? 'border-rose-200 bg-rose-50 text-rose-800 hover:bg-rose-100'
+                : 'border-emerald-200 bg-emerald-50 text-emerald-900 hover:bg-emerald-100'
+              : 'border-teal-200 bg-teal-50/80 text-teal-900 hover:bg-teal-100'
+          }`}
         >
-          <Download className="h-3.5 w-3.5" />
-          Backup
+          <span className="inline-flex items-center gap-2 min-w-0">
+            {adminSession ? (
+              syncStatus === 'syncing' ? (
+                <RefreshCw className="h-3.5 w-3.5 shrink-0 animate-spin text-teal-700" />
+              ) : (
+                <Cloud className="h-3.5 w-3.5 shrink-0 text-emerald-700" />
+              )
+            ) : (
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-teal-700" />
+            )}
+            <span className="truncate text-[11px] font-semibold">
+              {adminSession ? `@${adminSession.username}` : 'Admin Login'}
+            </span>
+          </span>
+          <span className="text-[10px] font-semibold shrink-0 opacity-80">
+            {adminSession
+              ? syncStatus === 'syncing'
+                ? 'Syncing'
+                : syncStatus === 'error'
+                ? 'Error'
+                : 'Synced'
+              : 'Sync PCs'}
+          </span>
         </button>
-        <label className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500 hover:text-slate-900 cursor-pointer">
-          <Upload className="h-3.5 w-3.5" />
-          Restore
-          <input
-            type="file"
-            accept="application/json"
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) handleImportBackup(f);
-              e.target.value = '';
-            }}
-          />
-        </label>
+
+        {/* Footer Backup */}
+        <div className="flex items-center justify-between gap-2 px-1">
+          <button
+            onClick={handleExportBackup}
+            className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
+          >
+            <Download className="h-3.5 w-3.5" />
+            Backup
+          </button>
+          <label className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500 hover:text-slate-900 cursor-pointer">
+            <Upload className="h-3.5 w-3.5" />
+            Restore
+            <input
+              type="file"
+              accept="application/json"
+              className="hidden"
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                if (f) handleImportBackup(f);
+                e.target.value = '';
+              }}
+            />
+          </label>
+        </div>
       </div>
     </div>
   );
@@ -942,8 +1163,21 @@ export const App: React.FC = () => {
           </button>
 
           <button
+            onClick={() => setSyncModalOpen(true)}
+            className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold shrink-0 cursor-pointer ${
+              adminSession
+                ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
+                : 'bg-slate-50 border-slate-200 text-slate-700'
+            }`}
+            title="Admin Login & Cloud Sync"
+          >
+            <Cloud className="h-3 w-3" />
+            {adminSession ? 'Synced' : 'Admin'}
+          </button>
+
+          <button
             onClick={() => navigateTo({ tab: 'tracker' })}
-            className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-1 text-xs font-semibold text-teal-800"
+            className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-1 text-xs font-semibold text-teal-800 shrink-0"
           >
             <Activity className="h-3 w-3" />
             {inProgressCount > 0 ? `${inProgressCount} active` : 'Tracker'}
@@ -1396,6 +1630,20 @@ export const App: React.FC = () => {
           )}
         </main>
       </div>
+
+      <AdminSyncModal
+        open={syncModalOpen}
+        onClose={() => setSyncModalOpen(false)}
+        session={adminSession}
+        syncStatus={syncStatus}
+        syncError={syncError}
+        studyState={studyState}
+        onLogin={handleAdminLogin}
+        onSyncNow={handleSyncNow}
+        onLogout={handleAdminLogout}
+        onExportBackup={handleExportBackup}
+        onImportBackup={handleImportBackup}
+      />
     </div>
   );
 };
