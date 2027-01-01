@@ -55,7 +55,9 @@ import { loadStudyState, saveStudyState } from './utils/storage';
 import {
   AdminAuthSession,
   CloudSyncPayload,
+  LOCAL_ACTION_EVENT,
   clearAdminSession,
+  extractMagicSyncToken,
   findOrCreateSyncGist,
   loadAdminSession,
   mergeCloudPayloads,
@@ -189,6 +191,7 @@ export const App: React.FC = () => {
   const skipNextAutoPushRef = useRef(false);
   const lastPullAtRef = useRef(0);
   const syncTimerRef = useRef<number | null>(null);
+  const dirtyForCloudRef = useRef(false);
 
   studyStateRef.current = studyState;
   adminSessionRef.current = adminSession;
@@ -293,35 +296,26 @@ export const App: React.FC = () => {
     setSyncError(null);
   }, []);
 
-  // Auto-pull on initial load when already signed in
+  // Auto-sign in via 1-tap Magic Sync Link (#sync=<token>) OR auto-pull when already signed in
   useEffect(() => {
+    const magicToken = extractMagicSyncToken(window.location.hash);
+    if (magicToken) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+      void handleAdminLogin(magicToken).catch(() => {
+        setSyncModalOpen(true);
+      });
+      return;
+    }
     const sess = adminSessionRef.current;
     if (!sess) return;
     void performCloudSync(sess, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Auto-pull when returning to this browser tab (>60s since last sync)
-  useEffect(() => {
-    const onVisibility = () => {
-      if (document.visibilityState !== 'visible') return;
-      const sess = adminSessionRef.current;
-      if (!sess) return;
-      if (Date.now() - lastPullAtRef.current < 60_000) return;
-      void performCloudSync(sess, true);
-    };
-    document.addEventListener('visibilitychange', onVisibility);
-    return () => document.removeEventListener('visibilitychange', onVisibility);
-  }, [performCloudSync]);
-
-  // Debounced auto-push whenever progress changes locally
-  useEffect(() => {
+  const scheduleCloudPush = useCallback(() => {
     const sess = adminSessionRef.current;
     if (!sess) return;
-    if (skipNextAutoPushRef.current) {
-      skipNextAutoPushRef.current = false;
-      return;
-    }
+    dirtyForCloudRef.current = true;
     if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
     syncTimerRef.current = window.setTimeout(async () => {
       const currentSess = adminSessionRef.current;
@@ -329,6 +323,7 @@ export const App: React.FC = () => {
       setSyncStatus('syncing');
       try {
         await pushToGist(currentSess.token, currentSess.gistId, buildLocalPayload());
+        dirtyForCloudRef.current = false;
         const updated: AdminAuthSession = {
           ...currentSess,
           lastSyncedAt: new Date().toISOString(),
@@ -341,11 +336,54 @@ export const App: React.FC = () => {
         setSyncError(err instanceof Error ? err.message : 'Auto-sync failed.');
         setSyncStatus('error');
       }
-    }, 2500);
+    }, 2000);
+  }, [buildLocalPayload]);
+
+  // Listen for reading/roadmap actions outside studyState (Bangla reader, CSE/Math roadmaps)
+  useEffect(() => {
+    const onLocalAction = () => scheduleCloudPush();
+    window.addEventListener(LOCAL_ACTION_EVENT, onLocalAction);
+    return () => window.removeEventListener(LOCAL_ACTION_EVENT, onLocalAction);
+  }, [scheduleCloudPush]);
+
+  // Flush unsaved progress immediately when closing or switching away on phone/PC
+  useEffect(() => {
+    const onPageHide = () => {
+      const currentSess = adminSessionRef.current;
+      if (!currentSess || !dirtyForCloudRef.current) return;
+      dirtyForCloudRef.current = false;
+      void pushToGist(currentSess.token, currentSess.gistId, buildLocalPayload(), true).catch(() => {});
+    };
+    window.addEventListener('pagehide', onPageHide);
+    return () => window.removeEventListener('pagehide', onPageHide);
+  }, [buildLocalPayload]);
+
+  // Auto-pull when returning to this browser tab (>60s since last sync)
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.visibilityState !== 'visible') return;
+      const sess = adminSessionRef.current;
+      if (!sess) return;
+      if (dirtyForCloudRef.current) return;
+      if (Date.now() - lastPullAtRef.current < 60_000) return;
+      void performCloudSync(sess, true);
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, [performCloudSync]);
+
+  // Debounced auto-push whenever progress changes locally
+  useEffect(() => {
+    if (!adminSessionRef.current) return;
+    if (skipNextAutoPushRef.current) {
+      skipNextAutoPushRef.current = false;
+      return;
+    }
+    scheduleCloudPush();
     return () => {
       if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
     };
-  }, [studyState, buildLocalPayload]);
+  }, [studyState, scheduleCloudPush]);
 
   // Helper to navigate and push real browser history entry so Back/Forward work natively
   const navigateTo = useCallback(

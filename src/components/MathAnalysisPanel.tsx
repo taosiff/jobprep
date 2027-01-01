@@ -296,6 +296,7 @@ export const MathAnalysisPanel: React.FC<MathAnalysisPanelProps> = ({
     setDoneWeeks((prev) =>
       prev.includes(week) ? prev.filter((w) => w !== week) : [...prev, week]
     );
+    window.dispatchEvent(new Event('jobprep-local-action'));
   };
 
   const openTopic = (chapterId: string) => {

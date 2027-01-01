@@ -4,6 +4,7 @@ import {
   CheckCircle2,
   Cloud,
   CloudOff,
+  Copy,
   Download,
   ExternalLink,
   Eye,
@@ -12,11 +13,12 @@ import {
   LogOut,
   RefreshCw,
   ShieldCheck,
+  Smartphone,
   Upload,
   X,
 } from 'lucide-react';
 import { UserStudyState } from '../types';
-import { AdminAuthSession, TOKEN_CREATE_URL } from '../utils/cloudSync';
+import { AdminAuthSession, TOKEN_CREATE_URL, buildMagicSyncUrl } from '../utils/cloudSync';
 
 export type SyncStatus = 'idle' | 'syncing' | 'synced' | 'error';
 
@@ -51,8 +53,25 @@ export const AdminSyncModal: React.FC<AdminSyncModalProps> = ({
   const [showToken, setShowToken] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [localError, setLocalError] = useState<string | null>(null);
+  const [copiedLink, setCopiedLink] = useState(false);
 
   if (!open) return null;
+
+  const magicUrl = session ? buildMagicSyncUrl(session.token) : '';
+  const qrUrl = magicUrl
+    ? `https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=6&data=${encodeURIComponent(magicUrl)}`
+    : '';
+
+  const handleCopyMagicLink = async () => {
+    if (!magicUrl) return;
+    try {
+      await navigator.clipboard.writeText(magicUrl);
+      setCopiedLink(true);
+      window.setTimeout(() => setCopiedLink(false), 2500);
+    } catch {
+      setLocalError('Could not copy automatically — please copy the link manually.');
+    }
+  };
 
   const chaptersPracticed = Object.values(studyState.chapterProgress).filter(
     (p) => (p.practiceCount ?? 0) > 0
@@ -303,6 +322,48 @@ export const AdminSyncModal: React.FC<AdminSyncModalProps> = ({
                   <LogOut className="h-3.5 w-3.5" />
                   Sign Out
                 </button>
+              </div>
+
+              {/* 1-Tap Phone / Other PC Connect */}
+              <div className="rounded-xl border border-indigo-200 bg-indigo-50/60 p-3.5 space-y-2.5">
+                <div className="flex items-center gap-1.5 text-xs font-semibold text-indigo-950">
+                  <Smartphone className="h-3.5 w-3.5 text-indigo-700" />
+                  Connect Phone or Another PC (1-Tap — No Typing!)
+                </div>
+                <div className="flex items-center gap-3">
+                  {qrUrl && (
+                    <img
+                      src={qrUrl}
+                      alt="Scan to sign in on phone"
+                      className="h-24 w-24 rounded-lg border border-indigo-200 bg-white p-1 shrink-0"
+                    />
+                  )}
+                  <div className="space-y-2 text-[11px] text-slate-700 leading-relaxed min-w-0">
+                    <p>
+                      Scan this QR with your <strong>phone camera</strong> or send yourself the 1-tap link to instantly sync on another PC.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={handleCopyMagicLink}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-700 px-3 py-1.5 text-[11px] font-semibold text-white hover:bg-indigo-800 cursor-pointer transition"
+                    >
+                      {copiedLink ? (
+                        <>
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          Copied 1-Tap Link!
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3.5 w-3.5" />
+                          Copy 1-Tap Login Link
+                        </>
+                      )}
+                    </button>
+                    <p className="text-[10px] text-slate-500">
+                      Private key link — keep it only for your own devices.
+                    </p>
+                  </div>
+                </div>
               </div>
             </>
           )}

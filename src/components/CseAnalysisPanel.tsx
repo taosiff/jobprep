@@ -93,6 +93,7 @@ export const CseAnalysisPanel: React.FC<CseAnalysisPanelProps> = ({
     setRoadmapDone((prev) =>
       prev.includes(step) ? prev.filter((s) => s !== step) : [...prev, step]
     );
+    window.dispatchEvent(new Event('jobprep-local-action'));
   };
 
   const filteredPredictions = useMemo(() => {

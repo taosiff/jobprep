@@ -7,11 +7,13 @@ import {
   Clock,
   Lightbulb,
   Play,
+  Shuffle,
   SlidersHorizontal,
   Trophy,
   XCircle,
 } from 'lucide-react';
 import { SUBJECT_META } from '../data/jobBlueprints';
+import { buildShuffledExam } from '../utils/mcqShuffle';
 import {
   ExamAttemptRecord,
   ExamTakerId,
@@ -80,6 +82,7 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
   const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [elapsedSec, setElapsedSec] = useState<number>(0);
+  const [shuffleNonce, setShuffleNonce] = useState<number>(1);
 
   useEffect(() => {
     if (preset) {
@@ -89,6 +92,7 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
       if (typeof preset.initialNegativeMark === 'number') {
         setNegativeMark(preset.initialNegativeMark);
       }
+      setShuffleNonce((n) => n + 1);
       setIsRunning(true);
     }
   }, [preset]);
@@ -128,6 +132,11 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
     }
     return flat;
   }, [allChapters, preset, selectedSubject, selectedTaker]);
+
+  const { orderedQuestions: displayPool, optionOrderByQId } = useMemo(() => {
+    void shuffleNonce;
+    return buildShuffledExam(activePool);
+  }, [activePool, shuffleNonce]);
 
   const timeLimitSec = Math.max(60, activePool.length * 45);
 
@@ -332,12 +341,13 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
                 setAnswers({});
                 setIsSubmitted(false);
                 setElapsedSec(0);
+                setShuffleNonce((n) => n + 1);
                 setIsRunning(true);
               }}
               className="inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-teal-800 disabled:opacity-40 cursor-pointer"
             >
               <Play className="h-4 w-4" />
-              Start Exam
+              Start Exam (Shuffled)
             </button>
           </div>
         </div>
@@ -408,18 +418,29 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
             );
           })()}
           {!isSubmitted && (
-            <button
-              type="button"
-              onClick={() => setInstantFeedback((prev) => !prev)}
-              className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${
-                instantFeedback
-                  ? 'border-teal-200 bg-teal-50 text-teal-800'
-                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-              }`}
-              title="Toggle showing the correct answer immediately after clicking"
-            >
-              {instantFeedback ? 'Instant Ans: ON' : 'Exam Mode'}
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={() => setShuffleNonce((n) => n + 1)}
+                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-600 hover:border-teal-300 hover:bg-teal-50 hover:text-teal-800 transition cursor-pointer"
+                title="Re-shuffle question and option order right now"
+              >
+                <Shuffle className="h-3 w-3" />
+                Shuffle
+              </button>
+              <button
+                type="button"
+                onClick={() => setInstantFeedback((prev) => !prev)}
+                className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${
+                  instantFeedback
+                    ? 'border-teal-200 bg-teal-50 text-teal-800'
+                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                }`}
+                title="Toggle showing the correct answer immediately after clicking"
+              >
+                {instantFeedback ? 'Instant Ans: ON' : 'Exam Mode'}
+              </button>
+            </>
           )}
           <span
             className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-xs font-semibold ${
@@ -503,10 +524,12 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
                 setAnswers({});
                 setIsSubmitted(false);
                 setElapsedSec(0);
+                setShuffleNonce((n) => n + 1);
               }}
-              className="rounded-xl border border-teal-300 bg-white px-4 py-2 text-xs font-semibold text-teal-800 hover:bg-teal-50 cursor-pointer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-teal-300 bg-white px-4 py-2 text-xs font-semibold text-teal-800 hover:bg-teal-50 cursor-pointer"
             >
-              Retake
+              <Shuffle className="h-3.5 w-3.5" />
+              Retake (New Order)
             </button>
           </div>
         </div>
@@ -514,9 +537,10 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
 
       {/* Question List */}
       <div className="space-y-4">
-        {activePool.map((q, index) => {
+        {displayPool.map((q, index) => {
           const chosen = answers[q.id];
           const showSolution = isSubmitted || (instantFeedback && chosen !== undefined);
+          const optOrder = optionOrderByQId[q.id] ?? [0, 1, 2, 3];
 
           return (
             <div
@@ -576,9 +600,10 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
               )}
 
               <div className="space-y-2">
-                {q.options.map((opt, optIdx) => {
-                  const isPicked = chosen === optIdx;
-                  const isRight = q.correctIndex === optIdx;
+                {optOrder.map((origIdx, displayIdx) => {
+                  const opt = q.options[origIdx];
+                  const isPicked = chosen === origIdx;
+                  const isRight = q.correctIndex === origIdx;
 
                   let style =
                     'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50';
@@ -594,12 +619,12 @@ export const McqExamView: React.FC<McqExamViewProps> = ({
 
                   return (
                     <button
-                      key={optIdx}
-                      onClick={() => handleSelectOption(q.id, optIdx)}
+                      key={`${q.id}-${origIdx}`}
+                      onClick={() => handleSelectOption(q.id, origIdx)}
                       className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition cursor-pointer ${style}`}
                     >
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current text-xs font-semibold">
-                        {String.fromCharCode(65 + optIdx)}
+                        {String.fromCharCode(65 + displayIdx)}
                       </span>
                       <span className="flex-1">{opt}</span>
                       {showSolution && isRight && (

@@ -36,6 +36,9 @@ export function loadUnderstoodMap(): Record<string, string[]> {
 export function saveUnderstoodMap(map: Record<string, string[]>): void {
   try {
     localStorage.setItem(BANGLA_TUTOR_STORAGE_KEY, JSON.stringify(map));
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new Event('jobprep-local-action'));
+    }
   } catch {
     // ignore storage errors
   }

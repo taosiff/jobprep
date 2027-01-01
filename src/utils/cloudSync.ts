@@ -10,6 +10,29 @@ export const BANGLA_TUTOR_STORAGE_KEY = 'bangla-tutor-understood-v1';
 export const CSE_ROADMAP_KEY = 'cse-roadmap-done-v1';
 export const MATH_ROADMAP_KEY = 'math-dual-roadmap-done-v1';
 export const CLOUD_RESTORED_EVENT = 'jobprep-cloud-restored';
+export const LOCAL_ACTION_EVENT = 'jobprep-local-action';
+
+export function notifyLocalAction(): void {
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new Event(LOCAL_ACTION_EVENT));
+  }
+}
+
+export function buildMagicSyncUrl(token: string): string {
+  if (typeof window === 'undefined') return '';
+  return `${window.location.origin}${window.location.pathname}#sync=${encodeURIComponent(token.trim())}`;
+}
+
+export function extractMagicSyncToken(hash: string): string | null {
+  const m = /^#sync=([^&]+)/.exec(hash ?? '');
+  if (!m) return null;
+  try {
+    const decoded = decodeURIComponent(m[1]).trim();
+    return decoded || null;
+  } catch {
+    return null;
+  }
+}
 
 export interface AdminAuthSession {
   token: string;
@@ -369,11 +392,13 @@ export async function pullFromGist(
 export async function pushToGist(
   token: string,
   gistId: string,
-  payload: CloudSyncPayload
+  payload: CloudSyncPayload,
+  keepalive = false
 ): Promise<void> {
   const res = await fetch(`https://api.github.com/gists/${gistId}`, {
     method: 'PATCH',
     headers: ghHeaders(token),
+    keepalive,
     body: JSON.stringify({
       files: {
         [SYNC_FILENAME]: {
