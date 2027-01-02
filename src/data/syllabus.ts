@@ -1158,6 +1158,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       banglaLabel: 'Set 01–78 (20 MCQs/Set)',
       description: 'Bangladesh Affairs, International Affairs & Current Affairs (2024–25) — 1559 verified MCQs in 78 clean sets (20 MCQs/set)',
       chapters: [
+        { id: 'gk-bma-updated-2026', group: '2025–26 Updated Edition (Must Practice)', title: '95 BMA Special GK — 2025–26 Updated MCQs (64 MCQs)', topics: ['2025–26 Updates', 'Outdated Facts Fixed'], resources: [BMA_GK] },
         { id: 'gk-bma-set-01', group: 'Sets 01–20', title: 'Set 01 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
         { id: 'gk-bma-set-02', group: 'Sets 01–20', title: 'Set 02 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
         { id: 'gk-bma-set-03', group: 'Sets 01–20', title: 'Set 03 (20 MCQs)', topics: ['Bangladesh Affairs'], resources: [BMA_GK] },
@@ -1244,7 +1245,15 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       description: '34 Petrobangla & Power Sector previous Bangladesh Affairs, International Affairs & General Science MCQs (451 MCQs)',
       chapters: [
         {
+          id: 'gk-petrobangla-updated-2026',
+          group: '2025–26 Updated Edition (Must Practice)',
+          title: 'Petrobangla Prev GK — 2025–26 Updated MCQs (72 MCQs)',
+          topics: ['2025–26 Updates', 'Energy & Power Sector', 'Current Stats'],
+          resources: [PETRO_EMINENT],
+        },
+        {
           id: 'gk-petrobangla-prev',
+          group: 'Original Previous Bank (with Update Notes)',
           title: 'Petrobangla Prev — GK & General Science (451 MCQs)',
           topics: ['Bangladesh Affairs', 'International Affairs', 'Energy & Power Sector', 'General Science'],
           resources: [PETRO_EMINENT],

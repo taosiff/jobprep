@@ -247,6 +247,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       chapter.partId === 'gk-bcs-prev-bd' ||
       chapter.partId === 'gk-bcs-prev-intl' ||
       chapter.partId === 'gk-bcs-prediction-current' ||
+      chapter.partId === 'bma-gk' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
       chapter.partId === 'mp3-international' ||
