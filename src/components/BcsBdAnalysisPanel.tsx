@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  Play,
   Search,
   Sparkles,
   Target,
@@ -23,7 +24,13 @@ const PRED_KEY = 'bcs-bd-pred-done-v1';
 
 type TabId = 'weightage' | 'outdated' | 'context' | 'predictions';
 
-export const BcsBdAnalysisPanel: React.FC = () => {
+interface BcsBdAnalysisPanelProps {
+  onStartUpdatedMcqs?: () => void;
+}
+
+export const BcsBdAnalysisPanel: React.FC<BcsBdAnalysisPanelProps> = ({
+  onStartUpdatedMcqs,
+}) => {
   const [expanded, setExpanded] = useState(true);
   const [tab, setTab] = useState<TabId>('predictions');
   const [outdatedSearch, setOutdatedSearch] = useState('');
@@ -245,15 +252,27 @@ export const BcsBdAnalysisPanel: React.FC = () => {
                   <p className="text-xs text-slate-600">
                     পুরোনো বিসিএসের যে প্রশ্নগুলো সময়সাপেক্ষ বা পরিবর্তিত তথ্যের ওপর নির্ভরশীল — নিচে <strong>পুরোনো উত্তর বনাম ২০২৫–২৬ আপডেট</strong> দেখানো হলো।
                   </p>
-                  <div className="relative w-full sm:w-64">
-                    <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
-                    <input
-                      type="text"
-                      value={outdatedSearch}
-                      onChange={(e) => setOutdatedSearch(e.target.value)}
-                      placeholder="Search outdated topic or BCS..."
-                      className="w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3 py-1.5 text-xs focus:border-teal-500 focus:outline-none"
-                    />
+                  <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                    {onStartUpdatedMcqs && (
+                      <button
+                        type="button"
+                        onClick={onStartUpdatedMcqs}
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800 cursor-pointer shrink-0"
+                      >
+                        <Play className="h-3.5 w-3.5" />
+                        Practice All {BCS_BD_OUTDATED_WATCHLIST.length} Updated MCQs
+                      </button>
+                    )}
+                    <div className="relative flex-1 sm:w-56">
+                      <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+                      <input
+                        type="text"
+                        value={outdatedSearch}
+                        onChange={(e) => setOutdatedSearch(e.target.value)}
+                        placeholder="Search outdated topic or BCS..."
+                        className="w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3 py-1.5 text-xs focus:border-teal-500 focus:outline-none"
+                      />
+                    </div>
                   </div>
                 </div>
 

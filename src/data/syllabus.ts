@@ -946,6 +946,7 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
       banglaLabel: 'সালভিত্তিক বিসিএস বাংলাদেশ বিষয়াবলি (১০–৫০তম) ও সাজেশন',
       description: 'George\'s MP3 বাংলাদেশ — 42 BCS exams (981 MCQs), 146 outdated→2025–26 updated Qs, real topic weightage & Next-BCS Prediction Dashboard',
       chapters: [
+        { id: 'gk-bcs-bd-updated-2026', group: '2025–26 Updated Edition (Must Practice)', title: '২০২৫–২৬ আপডেটকৃত প্রশ্নব্যাংক — All 146 Updated MCQs (5 Sets)', topics: ['২০২৫–২৬ আপডেট', 'অর্থনৈতিক সমীক্ষা ও সংস্কার'], resources: [BCS_BD_GK_PDF] },
         { id: 'gk-bcs-bd-50', group: 'Recent BCS (40th–50th)', title: '৫০তম বিসিএস — 50th BCS (26 MCQs, 1 Updated)', topics: ["অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
         { id: 'gk-bcs-bd-49s', group: 'Recent BCS (40th–50th)', title: '৪৯তম বিসিএস (বিশেষ) — 49th BCS (Special) (19 MCQs, 1 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
         { id: 'gk-bcs-bd-48s', group: 'Recent BCS (40th–50th)', title: '৪৮তম বিসিএস (বিশেষ) — 48th BCS (Special) (22 MCQs, 3 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },

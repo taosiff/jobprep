@@ -241,6 +241,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       chapter.partId === 'cliffs-toefl' ||
       chapter.partId === 'math-bcs-prev' ||
       chapter.partId === 'math-iba-recent' ||
+      chapter.partId === 'gk-bcs-prev-bd' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
       chapter.partId === 'mp3-international' ||
@@ -1178,7 +1179,14 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       )}
 
       {/* Interactive BCS Bangladesh Affairs Analysis, Outdated Watchlist & Next-BCS Predictions */}
-      {activePart.id === 'gk-bcs-prev-bd' && <BcsBdAnalysisPanel />}
+      {activePart.id === 'gk-bcs-prev-bd' && (
+        <BcsBdAnalysisPanel
+          onStartUpdatedMcqs={() => {
+            const upd = partBuiltChapters.find((c) => c.id === 'gk-bcs-bd-updated-2026');
+            if (upd) onStartChapterMcq(upd);
+          }}
+        />
+      )}
 
       {/* Grouped Chapter List */}
       {(activePart.id === 'petrobangla-prev' || activePart.id === 'buet-nondept-prev') &&
