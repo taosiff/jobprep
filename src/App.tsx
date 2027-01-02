@@ -12,9 +12,11 @@ import {
   Download,
   FileCheck,
   Menu,
+  Moon,
   PlusCircle,
   RefreshCw,
   ShieldCheck,
+  Sun,
   Upload,
   X,
 } from 'lucide-react';
@@ -29,6 +31,7 @@ import { MistakesBankView } from './components/MistakesBankView';
 import { ModelTestsView } from './components/ModelTestsView';
 import { RevisionSheetView } from './components/RevisionSheetView';
 import { RevisionView } from './components/RevisionView';
+import { BrandLogoSvg } from './components/SubjectIllustrations';
 import { HubId, SubjectsView } from './components/SubjectsView';
 import { TrackerView, classifyProgress } from './components/TrackerView';
 import { WrittenExamView } from './components/WrittenExamView';
@@ -52,6 +55,7 @@ import {
   formatIsoDateLocal,
 } from './utils/revisionEngine';
 import { loadStudyState, saveStudyState } from './utils/storage';
+import { StudyTheme, THEME_OPTIONS, applyTheme, loadTheme } from './utils/theme';
 import {
   AdminAuthSession,
   CloudSyncPayload,
@@ -156,7 +160,16 @@ export const App: React.FC = () => {
   const initialParsed = useMemo(() => parseHash(window.location.hash), []);
 
   const [studyState, setStudyState] = useState<UserStudyState>(() => loadStudyState());
+  const [studyTheme, setStudyTheme] = useState<StudyTheme>(() => loadTheme());
   const [activeTab, setActiveTab] = useState<NavTab>(initialParsed.tab ?? 'subjects');
+
+  useEffect(() => {
+    applyTheme(studyTheme);
+  }, [studyTheme]);
+
+  const cycleTheme = useCallback(() => {
+    setStudyTheme((prev) => (prev === 'paper' ? 'sepia' : prev === 'sepia' ? 'night' : 'paper'));
+  }, []);
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | null>(
     initialParsed.subject ?? null
   );
@@ -892,14 +905,14 @@ export const App: React.FC = () => {
           onClick={() =>
             navigateTo({ tab: 'subjects', subject: null, partId: null, hub: null })
           }
-          className="flex items-center gap-2.5 px-2 text-left cursor-pointer"
+          className="flex items-center gap-2.5 px-1.5 text-left cursor-pointer group"
         >
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-xs font-bold text-white">
-            G9
-          </div>
-          <div>
-            <p className="text-sm font-semibold text-slate-900 leading-tight">Grade-9 Prep BD</p>
-            <p className="text-[11px] text-slate-400">BB • Petrobangla • NSI • BUET</p>
+          <BrandLogoSvg className="h-9 w-9 shadow-xs transition group-hover:scale-105" />
+          <div className="min-w-0">
+            <p className="font-display text-sm font-bold text-slate-900 leading-tight">
+              Grade-9 Prep BD
+            </p>
+            <p className="text-[10.5px] text-slate-400 truncate">BB • Petrobangla • NSI • BUET</p>
           </div>
         </button>
 
@@ -1082,8 +1095,36 @@ export const App: React.FC = () => {
         </div>
       </div>
 
-      {/* Admin Login / Cloud Sync Button */}
+      {/* Study Theme Switcher + Admin Login / Cloud Sync */}
       <div className="border-t border-slate-200/80 pt-3 space-y-2.5">
+        <div
+          className="grid grid-cols-3 gap-1 rounded-xl border border-slate-200 bg-slate-50 p-1"
+          role="group"
+          aria-label="Study theme"
+        >
+          {THEME_OPTIONS.map((opt) => {
+            const isSelected = studyTheme === opt.id;
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                onClick={() => setStudyTheme(opt.id)}
+                title={opt.description}
+                className={`inline-flex items-center justify-center gap-1 rounded-lg px-1.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                  isSelected
+                    ? 'bg-white text-slate-900 shadow-2xs ring-1 ring-slate-200'
+                    : 'text-slate-500 hover:text-slate-800'
+                }`}
+              >
+                {opt.id === 'paper' && <Sun className="h-3 w-3 text-amber-500 shrink-0" />}
+                {opt.id === 'sepia' && <BookOpen className="h-3 w-3 text-amber-700 shrink-0" />}
+                {opt.id === 'night' && <Moon className="h-3 w-3 text-indigo-400 shrink-0" />}
+                <span>{opt.label}</span>
+              </button>
+            );
+          })}
+        </div>
+
         <button
           onClick={() => setSyncModalOpen(true)}
           className={`flex w-full items-center justify-between gap-2 rounded-xl border px-3 py-2 text-left transition cursor-pointer ${
@@ -1200,18 +1241,32 @@ export const App: React.FC = () => {
             </span>
           </button>
 
-          <button
-            onClick={() => setSyncModalOpen(true)}
-            className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold shrink-0 cursor-pointer ${
-              adminSession
-                ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
-                : 'bg-slate-50 border-slate-200 text-slate-700'
-            }`}
-            title="Admin Login & Cloud Sync"
-          >
-            <Cloud className="h-3 w-3" />
-            {adminSession ? 'Synced' : 'Admin'}
-          </button>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={cycleTheme}
+              title={`Theme: ${studyTheme} (tap to switch)`}
+              className="inline-flex items-center justify-center rounded-full border border-slate-200 bg-slate-50 p-1.5 text-slate-700 cursor-pointer"
+              aria-label="Switch study theme"
+            >
+              {studyTheme === 'paper' && <Sun className="h-3.5 w-3.5 text-amber-500" />}
+              {studyTheme === 'sepia' && <BookOpen className="h-3.5 w-3.5 text-amber-700" />}
+              {studyTheme === 'night' && <Moon className="h-3.5 w-3.5 text-indigo-400" />}
+            </button>
+
+            <button
+              onClick={() => setSyncModalOpen(true)}
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold shrink-0 cursor-pointer ${
+                adminSession
+                  ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
+                  : 'bg-slate-50 border-slate-200 text-slate-700'
+              }`}
+              title="Admin Login & Cloud Sync"
+            >
+              <Cloud className="h-3 w-3" />
+              {adminSession ? 'Synced' : 'Admin'}
+            </button>
+          </div>
 
           <button
             onClick={() => navigateTo({ tab: 'tracker' })}

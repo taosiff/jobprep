@@ -37,6 +37,13 @@ import { BcsIntlAnalysisPanel } from './BcsIntlAnalysisPanel';
 import { CseAnalysisPanel } from './CseAnalysisPanel';
 import { EngLitAnalysisPanel } from './EngLitAnalysisPanel';
 import { MathAnalysisPanel } from './MathAnalysisPanel';
+import {
+  HomeHeroBackdropSvg,
+  ProgressRingSvg,
+  SUBJECT_VISUAL_THEME,
+  SectionEmblemSvg,
+  SubjectEmblemSvg,
+} from './SubjectIllustrations';
 
 export type HubId = 'petrobangla-prev' | 'buet-nondept-prev';
 
@@ -533,6 +540,12 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   if (!selectedSubject) {
     const petroTotalMcqs = petroStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
     const buetTotalMcqs = buetNonDeptStatuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
+    const totalBuiltSets = statuses.length;
+    const totalAllMcqs = statuses.reduce((sum, s) => sum + s.chapter.mcqs.length, 0);
+    const totalAllWritten = statuses.reduce((sum, s) => sum + s.chapter.written.length, 0);
+    const totalAllCards = statuses.reduce((sum, s) => sum + s.chapter.flashcards.length, 0);
+    const totalLearnedSets = statuses.filter((s) => s.status !== 'UNLEARNED').length;
+    const overallPct = totalBuiltSets > 0 ? Math.round((totalLearnedSets / totalBuiltSets) * 100) : 0;
 
     const trackerSummary = (() => {
       let inProgress = 0;
@@ -558,26 +571,65 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
 
     return (
       <div className="space-y-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="flex flex-col gap-1">
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Subjects</h1>
-            <p className="text-sm text-slate-500">
-              Choose a subject, then pick a book or section to study notes, take MCQs, and track 10-day revisions.
-            </p>
+        {/* Refined Eye-Pleasing Study Hero Banner */}
+        <section className="relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs sm:p-7">
+          <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-teal-500 via-sky-500 to-indigo-500" />
+          <HomeHeroBackdropSvg />
+
+          <div className="relative flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-2xl space-y-3">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-200/80 bg-teal-50 px-3 py-1 text-[11px] font-semibold text-teal-800">
+                <BookMarked className="h-3.5 w-3.5" />
+                Bangladesh Govt &amp; Bank Prep
+              </span>
+              <h1 className="font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                Study Index &amp; Question Bank
+              </h1>
+              <p className="text-sm leading-relaxed text-slate-600">
+                Pick a subject and section to study structured notes, practice shuffled MCQs, save hard sets to your revision queue, and track every 10-day review.
+              </p>
+              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-700 tabular-nums">
+                  <strong className="text-slate-900">{totalBuiltSets.toLocaleString()}</strong> Sets
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-700 tabular-nums">
+                  <strong className="text-slate-900">{totalAllMcqs.toLocaleString()}</strong> MCQs
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-700 tabular-nums">
+                  <strong className="text-slate-900">{totalAllWritten.toLocaleString()}</strong> Written
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-700 tabular-nums">
+                  <strong className="text-slate-900">{totalAllCards.toLocaleString()}</strong> Cards
+                </span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-4 lg:flex-col lg:items-end lg:gap-3">
+              <div className="flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/80 px-4 py-2.5">
+                <ProgressRingSvg pct={overallPct} size={64} strokeWidth={6} label="Done" />
+                <div className="text-xs leading-snug">
+                  <p className="font-semibold text-slate-900 tabular-nums">
+                    {totalLearnedSets} / {totalBuiltSets} sets
+                  </p>
+                  <p className="text-slate-500">practiced so far</p>
+                </div>
+              </div>
+
+              <button
+                onClick={onOpenTracker}
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 shadow-2xs transition hover:border-teal-300 hover:text-teal-800 cursor-pointer"
+              >
+                <Activity className="h-3.5 w-3.5 text-teal-600" />
+                <span className="tabular-nums">
+                  <strong>{trackerSummary.inProgress}</strong> In Progress •{' '}
+                  <strong>{trackerSummary.opened}</strong> Opened •{' '}
+                  <strong>{trackerSummary.completed}</strong> Done
+                </span>
+                <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+              </button>
+            </div>
           </div>
-          <button
-            onClick={onOpenTracker}
-            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 hover:border-teal-300 hover:text-teal-800 cursor-pointer shadow-2xs"
-          >
-            <Activity className="h-3.5 w-3.5 text-teal-600" />
-            <span>
-              <strong>{trackerSummary.inProgress}</strong> In Progress •{' '}
-              <strong>{trackerSummary.opened}</strong> Opened •{' '}
-              <strong>{trackerSummary.completed}</strong> Done
-            </span>
-            <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-          </button>
-        </div>
+        </section>
 
         {trackerSummary.topSession && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3">
@@ -585,7 +637,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               <Clock className="h-4 w-4 text-amber-600 shrink-0" />
               <span className="truncate">
                 <strong>In Progress:</strong> {trackerSummary.topSession.title}{' '}
-                <span className="text-xs font-semibold text-amber-800">
+                <span className="text-xs font-semibold text-amber-800 tabular-nums">
                   ({trackerSummary.topSession.answeredCount}/{trackerSummary.topSession.totalCount})
                 </span>
               </span>
@@ -631,6 +683,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SUBJECT_ORDER.map((subj) => {
             const meta = SUBJECT_META[subj];
+            const vTheme = SUBJECT_VISUAL_THEME[subj];
             const parts = SYLLABUS[subj];
             const totalSlots = parts.reduce((acc, p) => acc + p.chapters.length, 0);
             const subjectStatuses = statuses.filter((s) => s.chapter.subject === subj);
@@ -638,7 +691,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             const learnedCount = subjectStatuses.filter((s) => s.status !== 'UNLEARNED').length;
             const overdueCount = subjectStatuses.filter((s) => s.status === 'OVERDUE').length;
             const mcqCount = subjectStatuses.reduce((a, s) => a + s.chapter.mcqs.length, 0);
-            const pct = totalSlots > 0 ? Math.round((builtCount / totalSlots) * 100) : 0;
+            const pct = totalSlots > 0 ? Math.round((learnedCount / totalSlots) * 100) : 0;
+            const visibleParts = parts.slice(0, 4);
+            const hiddenCount = parts.length - visibleParts.length;
 
             return (
               <button
@@ -649,53 +704,71 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                   setSearchQuery('');
                   onSelectSubject(subj);
                 }}
-                className="group flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 text-left shadow-xs transition hover:border-teal-300 hover:shadow-sm cursor-pointer"
+                className={`group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white text-left shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md cursor-pointer ${vTheme.borderHoverClass}`}
               >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span
-                      className={`inline-flex rounded-md border px-2 py-0.5 text-[11px] font-medium ${meta.badgeClass}`}
-                    >
-                      {parts.length} {parts.length === 1 ? 'Section' : 'Sections'}
-                    </span>
-                    {overdueCount > 0 ? (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
-                        {overdueCount} due &gt;10d
+                <div className={`h-1 w-full ${vTheme.stripClass}`} />
+
+                <div className="flex flex-1 flex-col justify-between p-5">
+                  <div>
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex items-center gap-3 min-w-0">
+                        <SubjectEmblemSvg kind={subj} />
+                        <div className="min-w-0">
+                          <h2
+                            className={`font-display text-lg font-bold text-slate-900 leading-tight transition-colors ${vTheme.accentTextClass}`}
+                          >
+                            {meta.label}
+                          </h2>
+                          <p className="mt-0.5 truncate text-xs text-slate-500">
+                            {meta.banglaLabel}
+                          </p>
+                        </div>
+                      </div>
+
+                      {overdueCount > 0 ? (
+                        <span className="shrink-0 inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800 tabular-nums">
+                          {overdueCount} due
+                        </span>
+                      ) : (
+                        <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
+                      )}
+                    </div>
+
+                    <div className="mt-4 flex flex-wrap gap-1.5">
+                      {visibleParts.map((p) => (
+                        <span
+                          key={p.id}
+                          className="max-w-full truncate rounded-md border border-slate-200/80 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600"
+                        >
+                          {p.label}
+                        </span>
+                      ))}
+                      {hiddenCount > 0 && (
+                        <span className="rounded-md border border-slate-200/80 bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+                          +{hiddenCount} more
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="mt-5 space-y-2 border-t border-slate-100 pt-3.5">
+                    <div className="flex items-center justify-between text-xs text-slate-500 tabular-nums">
+                      <span>
+                        <strong className="text-slate-800">{builtCount}</strong>/{totalSlots} sets •{' '}
+                        <span className={`inline-flex rounded-md border px-1.5 py-0 text-[10px] font-semibold ${meta.badgeClass}`}>
+                          {parts.length} sec
+                        </span>
                       </span>
-                    ) : (
-                      <ChevronRight className="h-4 w-4 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
-                    )}
-                  </div>
-
-                  <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
-                    {meta.label}
-                  </h2>
-                  <p className="text-xs text-slate-500 mt-0.5">{meta.banglaLabel}</p>
-
-                  <div className="mt-3 space-y-1">
-                    {parts.map((p) => (
-                      <p key={p.id} className="text-xs text-slate-600 truncate">
-                        • {p.label}
-                        {p.banglaLabel ? ` (${p.banglaLabel})` : ''}
-                      </p>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="mt-5 pt-3 border-t border-slate-100 space-y-2">
-                  <div className="flex items-center justify-between text-xs text-slate-500">
-                    <span>
-                      <strong className="text-slate-800">{builtCount}</strong>/{totalSlots} sets ready
-                    </span>
-                    <span>
-                      {learnedCount} learned • {mcqCount} MCQs
-                    </span>
-                  </div>
-                  <div className="h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
-                    <div
-                      className="h-full rounded-full bg-teal-600 transition-all"
-                      style={{ width: `${pct}%` }}
-                    />
+                      <span>
+                        {learnedCount} done • <strong className="text-slate-800">{mcqCount.toLocaleString()}</strong> MCQs
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                      <div
+                        className={`h-full rounded-full transition-all duration-300 ${vTheme.barClass}`}
+                        style={{ width: `${Math.max(pct, builtCount > 0 && learnedCount === 0 ? 4 : pct)}%` }}
+                      />
+                    </div>
                   </div>
                 </div>
               </button>
@@ -705,27 +778,47 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           {petroStatuses.length > 0 && (
             <button
               onClick={() => onSelectHub('petrobangla-prev')}
-              className="group flex flex-col justify-between rounded-2xl border border-teal-200/90 bg-gradient-to-br from-teal-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-teal-400 hover:shadow-sm cursor-pointer"
+              className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-teal-200/90 bg-gradient-to-br from-teal-50/60 via-white to-white text-left shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-teal-400 hover:shadow-md cursor-pointer"
             >
-              <div>
-                <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex rounded-md border border-teal-200 bg-teal-50 px-2 py-0.5 text-[11px] font-semibold text-teal-800">
-                    Prev Exam Bank • 5 Subjects
+              <div className={`h-1 w-full ${SUBJECT_VISUAL_THEME.petrobangla.stripClass}`} />
+              <div className="flex flex-1 flex-col justify-between p-5">
+                <div>
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <SubjectEmblemSvg kind="petrobangla" />
+                      <div className="min-w-0">
+                        <h2 className="font-display text-lg font-bold text-slate-900 leading-tight group-hover:text-teal-700">
+                          Petrobangla Prev
+                        </h2>
+                        <p className="mt-0.5 truncate text-xs text-slate-500">
+                          পেট্রোবাংলা ও বিদ্যুৎ-জ্বালানি বিগত প্রশ্ন
+                        </p>
+                      </div>
+                    </div>
+                    <ChevronRight className="h-4 w-4 shrink-0 text-teal-400 transition group-hover:translate-x-0.5 group-hover:text-teal-700" />
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {['Bangla', 'English', 'Math', 'GK', 'ICT'].map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md border border-teal-200/70 bg-teal-50 px-2 py-0.5 text-[11px] font-medium text-teal-800"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                    <span className="rounded-md border border-slate-200/80 bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                      BAPEX • Titas • PGCL
+                    </span>
+                  </div>
+                </div>
+                <div className="mt-5 flex items-center justify-between border-t border-teal-100 pt-3.5 text-xs text-slate-600 tabular-nums">
+                  <span>
+                    <strong className="text-slate-900">{petroStatuses.length}</strong> subjects ready
                   </span>
-                  <ChevronRight className="h-4 w-4 text-teal-400 transition group-hover:translate-x-0.5 group-hover:text-teal-700" />
+                  <span className="font-semibold text-teal-700">
+                    {petroTotalMcqs.toLocaleString()} MCQs
+                  </span>
                 </div>
-                <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
-                  Petrobangla Prev
-                </h2>
-                <p className="text-xs text-slate-500 mt-0.5">পেট্রোবাংলা ও বিদ্যুৎ-জ্বালানি বিগত প্রশ্ন (Eminent)</p>
-                <div className="mt-3 space-y-1">
-                  <p className="text-xs text-slate-600 truncate">• Bangla, English, Math, GK &amp; ICT</p>
-                  <p className="text-xs text-slate-600 truncate">• BAPEX, Titas, GTCL, PGCL, BREB, DESCO, NESCO</p>
-                </div>
-              </div>
-              <div className="mt-5 pt-3 border-t border-teal-100 flex items-center justify-between text-xs text-slate-600">
-                <span><strong className="text-slate-900">{petroStatuses.length}</strong> subjects ready</span>
-                <span className="font-semibold text-teal-700">{petroTotalMcqs} MCQs</span>
               </div>
             </button>
           )}
@@ -733,27 +826,47 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           {buetNonDeptStatuses.length > 0 && (
             <button
               onClick={() => onSelectHub('buet-nondept-prev')}
-              className="group flex flex-col justify-between rounded-2xl border border-indigo-200/90 bg-gradient-to-br from-indigo-50/60 via-white to-white p-5 text-left shadow-xs transition hover:border-indigo-400 hover:shadow-sm cursor-pointer"
+              className="group relative overflow-hidden flex flex-col justify-between rounded-2xl border border-indigo-200/90 bg-gradient-to-br from-indigo-50/60 via-white to-white text-left shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-400 hover:shadow-md cursor-pointer"
             >
-              <div>
-                <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex rounded-md border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[11px] font-semibold text-indigo-800">
-                    BUET Non-Dept • 5 Subjects
+              <div className={`h-1 w-full ${SUBJECT_VISUAL_THEME.buet.stripClass}`} />
+              <div className="flex flex-1 flex-col justify-between p-5">
+                <div>
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <SubjectEmblemSvg kind="buet" />
+                      <div className="min-w-0">
+                        <h2 className="font-display text-lg font-bold text-slate-900 leading-tight group-hover:text-indigo-700">
+                          BUET Non-Dept Prev
+                        </h2>
+                        <p className="mt-0.5 truncate text-xs text-slate-500">
+                          বুয়েট ভিত্তিক নন-ডিপার্টমেন্ট বিগত প্রশ্ন
+                        </p>
+                      </div>
+                    </div>
+                    <ChevronRight className="h-4 w-4 shrink-0 text-indigo-400 transition group-hover:translate-x-0.5 group-hover:text-indigo-700" />
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {['Bangla', 'English', 'Math', 'GK', 'ICT'].map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md border border-indigo-200/70 bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-800"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                    <span className="rounded-md border border-slate-200/80 bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                      BPDB • DESCO • EGCB
+                    </span>
+                  </div>
+                </div>
+                <div className="mt-5 flex items-center justify-between border-t border-indigo-100 pt-3.5 text-xs text-slate-600 tabular-nums">
+                  <span>
+                    <strong className="text-slate-900">{buetNonDeptStatuses.length}</strong> subjects ready
                   </span>
-                  <ChevronRight className="h-4 w-4 text-indigo-400 transition group-hover:translate-x-0.5 group-hover:text-indigo-700" />
+                  <span className="font-semibold text-indigo-700">
+                    {buetTotalMcqs.toLocaleString()} MCQs
+                  </span>
                 </div>
-                <h2 className="mt-3 text-lg font-semibold text-slate-900 group-hover:text-indigo-700">
-                  BUET Based Non-Dept Prev
-                </h2>
-                <p className="text-xs text-slate-500 mt-0.5">বুয়েট ভিত্তিক নন-ডিপার্টমেন্ট বিগত প্রশ্ন</p>
-                <div className="mt-3 space-y-1">
-                  <p className="text-xs text-slate-600 truncate">• Bangla, English, Math, GK &amp; ICT</p>
-                  <p className="text-xs text-slate-600 truncate">• BADC, BAPEX, BIWTA, CPGCBL, DESCO, EGCB, BPDB, BREB, RNPL</p>
-                </div>
-              </div>
-              <div className="mt-5 pt-3 border-t border-indigo-100 flex items-center justify-between text-xs text-slate-600">
-                <span><strong className="text-slate-900">{buetNonDeptStatuses.length}</strong> subjects ready</span>
-                <span className="font-semibold text-indigo-700">{buetTotalMcqs} MCQs</span>
               </div>
             </button>
           )}
@@ -773,25 +886,36 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
 
   // LEVEL 2: INSIDE A SUBJECT — CLEAN CLICKABLE BOOK / SECTION CARDS
   if (!activePart) {
+    const subjVTheme = SUBJECT_VISUAL_THEME[selectedSubject];
+
     return (
       <div className="space-y-6">
-        <div className="space-y-3">
-          <button
-            onClick={() => onSelectSubject(null)}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 cursor-pointer"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            All Subjects
-          </button>
+        <button
+          onClick={() => onSelectSubject(null)}
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 transition hover:text-slate-900 cursor-pointer"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" />
+          All Subjects
+        </button>
 
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
-                {meta.label}
-              </h1>
-              <p className="text-sm text-slate-500">
-                Choose a book or section below to open its notes and practice sets.
-              </p>
+        {/* Subject Hero Banner */}
+        <section className="relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 shadow-xs sm:p-6">
+          <div className={`absolute inset-x-0 top-0 h-1 ${subjVTheme.stripClass}`} />
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center gap-3.5 min-w-0">
+              <SubjectEmblemSvg kind={selectedSubject} sizeClass="h-12 w-12" />
+              <div className="min-w-0">
+                <h1 className="font-display text-2xl font-bold tracking-tight text-slate-900 leading-tight">
+                  {meta.label}
+                </h1>
+                <p className="mt-0.5 text-xs text-slate-500">
+                  {meta.banglaLabel} •{' '}
+                  <span className="tabular-nums">
+                    {parts.length} {parts.length === 1 ? 'Section' : 'Sections'} •{' '}
+                    {subjectBuiltChapters.length} Sets • {subjectTotalMcqs.toLocaleString()} MCQs
+                  </span>
+                </p>
+              </div>
             </div>
 
             {subjectBuiltChapters.length > 0 && (
@@ -804,22 +928,22 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       subjectBuiltChapters
                     )
                   }
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-50 cursor-pointer"
                 >
                   <BookOpen className="h-3.5 w-3.5 text-teal-700" />
                   Revise All (No MCQ)
                 </button>
                 <button
                   onClick={() => onStartAllSubjectMcq(selectedSubject, subjectBuiltChapters)}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-teal-800 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-teal-700 px-3.5 py-2 text-xs font-semibold text-white shadow-2xs transition hover:bg-teal-800 cursor-pointer"
                 >
                   <Play className="h-3.5 w-3.5" />
-                  All {meta.short} MCQ ({subjectTotalMcqs})
+                  All {meta.short} MCQ ({subjectTotalMcqs.toLocaleString()})
                 </button>
               </div>
             )}
           </div>
-        </div>
+        </section>
 
         {subjectBuiltChapters.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-slate-200 bg-white p-12 text-center space-y-2">
@@ -838,6 +962,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
               const partMcqs = partChapters.reduce((sum, c) => sum + c.mcqs.length, 0);
               const partWritten = partChapters.reduce((sum, c) => sum + c.written.length, 0);
               const partCards = partChapters.reduce((sum, c) => sum + c.flashcards.length, 0);
+              const learnedInPart = partBuilt.filter((s) => s.status !== 'UNLEARNED').length;
+              const partPct =
+                partChapters.length > 0
+                  ? Math.round((learnedInPart / partChapters.length) * 100)
+                  : 0;
               const isSliced30 =
                 (part.id === 'petrobangla-prev' || part.id === 'buet-nondept-prev') &&
                 partChapters.length === 1 &&
@@ -848,6 +977,20 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                 new Set(part.chapters.map((c) => c.group).filter(Boolean) as string[])
               );
               const partHero = partChapters.find((c) => c.heroImageUrl)?.heroImageUrl;
+
+              const highlightBadge =
+                part.id === 'math-bcs-vs-iba-guide'
+                  ? { label: 'Analysis Guide', cls: 'bg-violet-50 text-violet-800 border-violet-200' }
+                  : part.id === 'bangla-class9-book'
+                  ? { label: 'Easy Reader', cls: 'bg-emerald-50 text-emerald-800 border-emerald-200' }
+                  : partMcqs === 0 && partWritten > 0
+                  ? { label: 'Solved Bank', cls: 'bg-teal-50 text-teal-800 border-teal-200' }
+                  : part.id.includes('prediction') ||
+                    part.id.includes('bcs-prev') ||
+                    part.id === 'bma-gk' ||
+                    part.id === 'petrobangla-prev'
+                  ? { label: '2025–26 Updated', cls: 'bg-amber-50 text-amber-800 border-amber-200' }
+                  : null;
 
               return (
                 <div
@@ -869,9 +1012,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       setSearchQuery('');
                     }
                   }}
-                  className="group overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200 bg-white text-left shadow-xs transition hover:border-teal-400 hover:shadow-md cursor-pointer"
+                  className={`group overflow-hidden flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white text-left shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md cursor-pointer ${subjVTheme.borderHoverClass}`}
                 >
-                  {partHero && (
+                  {partHero ? (
                     <div className="relative h-28 w-full overflow-hidden bg-slate-100 border-b border-slate-100">
                       <img
                         src={`${import.meta.env.BASE_URL}${partHero.replace(/^\/+/, '')}`}
@@ -880,96 +1023,137 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                         loading="lazy"
                       />
                     </div>
+                  ) : (
+                    <div className={`h-1 w-full opacity-80 ${subjVTheme.stripClass}`} />
                   )}
+
                   <div className="p-5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-lg bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-800">
-                        <BookMarked className="h-3.5 w-3.5" />
-                        {partMcqs === 0 && partWritten > 0
-                          ? `${displaySetCount} Chapters • ${partWritten.toLocaleString()} Solved Qs`
-                          : `${displaySetCount} ${displaySetCount === 1 ? 'Set' : 'Sets'} • ${partMcqs} MCQs${partWritten > 0 ? ` + ${partWritten} Written` : ''}`}
-                      </span>
-                      {overdueCount > 0 ? (
-                        <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
-                          {overdueCount} due &gt;10d
-                        </span>
-                      ) : (
-                        <ChevronRight className="h-4 w-4 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
+                    <div>
+                      <div className="flex items-start justify-between gap-2.5">
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <SectionEmblemSvg partId={part.id} subject={selectedSubject} />
+                          <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                            <span className="inline-flex items-center rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700 tabular-nums">
+                              {partMcqs === 0 && partWritten > 0
+                                ? `${displaySetCount} Ch • ${partWritten.toLocaleString()} Qs`
+                                : `${displaySetCount} ${displaySetCount === 1 ? 'Set' : 'Sets'} • ${partMcqs.toLocaleString()} MCQs`}
+                            </span>
+                            {highlightBadge && (
+                              <span
+                                className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold ${highlightBadge.cls}`}
+                              >
+                                {highlightBadge.label}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                        {overdueCount > 0 ? (
+                          <span className="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800 tabular-nums">
+                            {overdueCount} due
+                          </span>
+                        ) : (
+                          <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-600" />
+                        )}
+                      </div>
+
+                      <h2
+                        className={`font-display mt-3.5 text-[17px] font-bold leading-snug text-slate-900 transition-colors ${subjVTheme.accentTextClass}`}
+                      >
+                        {part.label}
+                      </h2>
+                      {part.description && (
+                        <p className="mt-1 text-xs leading-relaxed text-slate-500">
+                          {part.description}
+                        </p>
+                      )}
+
+                      {groups.length > 0 && (
+                        <div className="mt-3 flex flex-wrap gap-1.5">
+                          {groups.slice(0, 4).map((g) => (
+                            <span
+                              key={g}
+                              className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600"
+                            >
+                              {g}
+                            </span>
+                          ))}
+                          {groups.length > 4 && (
+                            <span className="rounded-md border border-slate-200 bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
+                              +{groups.length - 4}
+                            </span>
+                          )}
+                        </div>
                       )}
                     </div>
 
-                    <h2 className="mt-3.5 text-lg font-semibold text-slate-900 group-hover:text-teal-700">
-                      {part.label}
-                    </h2>
-                    {part.description && (
-                      <p className="mt-1 text-xs leading-relaxed text-slate-500">
-                        {part.description}
-                      </p>
-                    )}
+                    <div className="mt-5 space-y-3" onClick={(e) => e.stopPropagation()}>
+                      {partChapters.length > 0 && (
+                        <div className="space-y-1">
+                          <div className="flex items-center justify-between text-[11px] text-slate-500 tabular-nums">
+                            <span>
+                              {learnedInPart}/{partChapters.length} practiced
+                            </span>
+                            <span>{partPct}%</span>
+                          </div>
+                          <div className="h-1 w-full overflow-hidden rounded-full bg-slate-100">
+                            <div
+                              className={`h-full rounded-full transition-all duration-300 ${subjVTheme.barClass}`}
+                              style={{ width: `${partPct}%` }}
+                            />
+                          </div>
+                        </div>
+                      )}
 
-                    {groups.length > 0 && (
-                      <div className="mt-3 flex flex-wrap gap-1.5">
-                        {groups.map((g) => (
-                          <span
-                            key={g}
-                            className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600"
-                          >
-                            {g}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-
-                  <div
-                    className="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2"
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <span className="text-[11px] text-slate-500">
-                      {partCards > 0 ? `${partCards} flashcards` : 'Click to open sets'}
-                    </span>
-                    {partChapters.length > 0 && (
-                      <div className="flex items-center gap-1.5">
-                        {partMcqs === 0 && partWritten > 0 ? (
-                          <button
-                            onClick={() => {
-                              onSelectPartId(part.id);
-                              setSelectedGroup('ALL');
-                              setStatusFilter('ALL');
-                              setSearchQuery('');
-                            }}
-                            className="inline-flex items-center gap-1 rounded-lg bg-teal-700 px-3 py-1 text-[11px] font-semibold text-white hover:bg-teal-800 cursor-pointer"
-                          >
-                            Open Solved Bank
-                            <ArrowRight className="h-3 w-3" />
-                          </button>
-                        ) : (
-                          <>
-                            <button
-                              onClick={() =>
-                                onOpenRevisionSheet(
-                                  `${part.label} — Revision (No MCQ)`,
-                                  part.description ?? 'Core notes and direct Q&A',
-                                  partChapters
-                                )
-                              }
-                              className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
-                            >
-                              Revise
-                            </button>
-                            <button
-                              onClick={() => onStartAllSubjectMcq(selectedSubject, partChapters)}
-                              className="inline-flex items-center gap-1 rounded-lg bg-teal-700 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-teal-800 cursor-pointer"
-                            >
-                              <Play className="h-3 w-3" />
-                              MCQ ({partMcqs})
-                            </button>
-                          </>
+                      <div className="flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
+                        <span className="text-[11px] text-slate-500 tabular-nums">
+                          {partCards > 0
+                            ? `${partCards} flashcards`
+                            : partWritten > 0
+                            ? `${partWritten} written`
+                            : 'Click to open sets'}
+                        </span>
+                        {partChapters.length > 0 && (
+                          <div className="flex items-center gap-1.5">
+                            {partMcqs === 0 && partWritten > 0 ? (
+                              <button
+                                onClick={() => {
+                                  onSelectPartId(part.id);
+                                  setSelectedGroup('ALL');
+                                  setStatusFilter('ALL');
+                                  setSearchQuery('');
+                                }}
+                                className="inline-flex items-center gap-1 rounded-lg bg-teal-700 px-3 py-1 text-[11px] font-semibold text-white hover:bg-teal-800 cursor-pointer"
+                              >
+                                Open Solved Bank
+                                <ArrowRight className="h-3 w-3" />
+                              </button>
+                            ) : (
+                              <>
+                                <button
+                                  onClick={() =>
+                                    onOpenRevisionSheet(
+                                      `${part.label} — Revision (No MCQ)`,
+                                      part.description ?? 'Core notes and direct Q&A',
+                                      partChapters
+                                    )
+                                  }
+                                  className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+                                >
+                                  Revise
+                                </button>
+                                <button
+                                  onClick={() => onStartAllSubjectMcq(selectedSubject, partChapters)}
+                                  className="inline-flex items-center gap-1 rounded-lg bg-teal-700 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-teal-800 cursor-pointer tabular-nums"
+                                >
+                                  <Play className="h-3 w-3" />
+                                  MCQ ({partMcqs.toLocaleString()})
+                                </button>
+                              </>
+                            )}
+                          </div>
                         )}
                       </div>
-                    )}
-                  </div>
+                    </div>
                   </div>
                 </div>
               );
@@ -1047,13 +1231,16 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
         })()}
 
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
-              {activePart.label}
-            </h1>
-            {activePart.description && (
-              <p className="text-sm text-slate-500 mt-0.5">{activePart.description}</p>
-            )}
+          <div className="flex items-start gap-3.5 min-w-0">
+            <SectionEmblemSvg partId={activePart.id} subject={selectedSubject} sizeClass="h-11 w-11" />
+            <div className="min-w-0">
+              <h1 className="font-display text-2xl font-bold tracking-tight text-slate-900 leading-tight">
+                {activePart.label}
+              </h1>
+              {activePart.description && (
+                <p className="text-sm text-slate-500 mt-0.5 leading-relaxed">{activePart.description}</p>
+              )}
+            </div>
           </div>
 
           {partBuiltChapters.length > 0 && partTotalMcqs > 0 && (
