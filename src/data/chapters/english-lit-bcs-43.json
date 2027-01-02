@@ -1,0 +1,260 @@
+{
+  "id": "english-lit-bcs-43",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "43rd BCS — English Literature (15 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Romantic Period, American & World Literature",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 43rd BCS",
+  "summaryPoints": [
+    "43rd BCS includes 15 verified English Literature MCQs.",
+    "Main periods tested: Romantic Period, American & World Literature."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-43-fc-01",
+      "front": "Who wrote the play 'The Way of the World'?",
+      "back": "Answer: William Congreve — 'The Way of the World' হলো Restoration যুগের নাট্যকার William Congreve রচিত শ্রেষ্ঠ কমেডি নাটক। এর প্রধান চরিত্রগুলো হলো Mirabell, Millament, Fainall, Lady Wishford। তাঁর অন্যান্য ",
+      "mnemonic": "43rd BCS • William Congreve",
+      "tag": "Neoclassical & Metaphysical"
+    },
+    {
+      "id": "english-lit-bcs-43-fc-02",
+      "front": "'Better to reign in Hell, than serve in Heav'n' – Who wrote this?",
+      "back": "Answer: John Milton — 'Better to reign in Hell than serve in Heaven' (স্বর্গে দাসত্বের চেয়ে নরকের রাজত্ব শ্রেয়) হলো মহাকবি John Milton রচিত 'Paradise Lost' মহাকাব্যের একটি বিখ্যাত উক্তি। এই মহাকাব্যের ম",
+      "mnemonic": "43rd BCS • John Milton",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-43-q01",
+      "question": "Who wrote the play 'The Way of the World'?",
+      "options": [
+        "William Shakespeare",
+        "William Congreve",
+        "Ben Jonson",
+        "Oscar Wilde"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The Way of the World' হলো Restoration যুগের নাট্যকার William Congreve রচিত শ্রেষ্ঠ কমেডি নাটক। এর প্রধান চরিত্রগুলো হলো Mirabell, Millament, Fainall, Lady Wishford। তাঁর অন্যান্য নাটক: Love for Love, The Old Bachelor, The Mourning Bride।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q02",
+      "question": "'Better to reign in Hell, than serve in Heav'n' – Who wrote this?",
+      "options": [
+        "Geoffrey Chaucer",
+        "Christopher Marlowe",
+        "John Milton",
+        "P. B. Shelley"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Better to reign in Hell than serve in Heaven' (স্বর্গে দাসত্বের চেয়ে নরকের রাজত্ব শ্রেয়) হলো মহাকবি John Milton রচিত 'Paradise Lost' মহাকাব্যের একটি বিখ্যাত উক্তি। এই মহাকাব্যের মূলভাব 'To justify the ways of God to men'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q03",
+      "question": "Who is not an Irish writer?",
+      "options": [
+        "Oscar Wilde",
+        "James Joyce",
+        "Jonathan Swift",
+        "D. H. Lawrence"
+      ],
+      "correctIndex": 3,
+      "explanation": "অপশনে উল্লেখিত Oscar Wilde, James Joyce ও Jonathan Swift আইরিশ লেখক; কিন্তু D. H. Lawrence (David Herbert Richards Lawrence) ছিলেন ইংল্যান্ডের নটিংহ্যামশায়ারের ব্রিটিশ ঔপন্যাসিক। তাঁর বিখ্যাত উপন্যাস: Sons and Lovers, The Rainbow, Lady Chatterley's Lover।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q04",
+      "question": "'No Second Troy' is a –",
+      "options": [
+        "short story",
+        "novel",
+        "poem",
+        "drama"
+      ],
+      "correctIndex": 2,
+      "explanation": "'No Second Troy' হলো ১৯২৩ সালে নোবেলজয়ী আইরিশ কবি W. B. Yeats রচিত একটি বিখ্যাত কবিতা (poem)। কবি তাঁর প্রেমিকা মডগনকে (Maud Gonne) হেলেনের সাথে তুলনা করে কবিতাটি রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q05",
+      "question": "Who is not a Modern poet?",
+      "options": [
+        "W. B. Yeats",
+        "W. H. Auden",
+        "John Keats",
+        "T. S. Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "John Keats ছিলেন Romantic Age (1798-1832)-এর বিখ্যাত কবি, যিনি 'Poet of Beauty' ও 'Poet of Sensuousness' নামে পরিচিত। প্রশ্নে উল্লেখিত অন্য তিনজন (W. B. Yeats, W. H. Auden, T. S. Eliot) Modern যুগের কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q06",
+      "question": "Who is the author of the novel 'The God of Small Things'?",
+      "options": [
+        "Thomas Hardy",
+        "Jhumpa Lahiri",
+        "R. K. Narayan",
+        "Arundhati Roy"
+      ],
+      "correctIndex": 3,
+      "explanation": "ভারতীয় লেখিকা Arundhati Roy 'The God of Small Things' উপন্যাসের জন্য ১৯৯৭ সালে ম্যান বুকার পুরস্কার লাভ করেন। অন্যদিকে Thomas Hardy (Tess of the D'Urbervilles), Jhumpa Lahiri (Interpreter of Maladies) ও R. K. Narayan (The Guide, Malgudi Days)-এর লেখক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q07",
+      "question": "Which of the following novels is not written by an English writer?",
+      "options": [
+        "A Passage to India",
+        "Sons and Lovers",
+        "One Hundred Years of Solitude",
+        "Pride and Prejudice"
+      ],
+      "correctIndex": 2,
+      "explanation": "'One Hundred Years of Solitude' উপন্যাসটি লিখেছেন ১৯৮২ সালে নোবেলজয়ী কলম্বিয়ান লেখক Gabriel Garcia Marquez (তাঁর অন্যান্য রচনা: Love in the Time of Cholera, Chronicle of a Death Foretold)। বাকি তিনটি ইংরেজ লেখকদের রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q08",
+      "question": "Who is the poet of the poem 'Ozymandias'?",
+      "options": [
+        "P. B. Shelley",
+        "William Wordsworth",
+        "S. T. Coleridge",
+        "John Keats"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Ozymandias' হলো Romantic যুগের অন্যতম শ্রেষ্ঠ কবি P. B. Shelley রচিত একটি বিখ্যাত সনেট, যার মূলভাব 'All things of great and small will perish' (ছোট কিংবা বড় সকল বস্তুই ধ্বংস হবে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q09",
+      "question": "'Moby Dick' a novel, was written by –",
+      "options": [
+        "Herman Melville",
+        "Nathaniel Hawthorne",
+        "Mark Twain",
+        "William Faulkner"
+      ],
+      "correctIndex": 0,
+      "explanation": "আমেরিকান ঔপন্যাসিক, কবি ও ছোটগল্পকার Herman Melville তিমি (whale)-এর বিরুদ্ধে প্রতিশোধ স্পৃহাকে উপজীব্য করে 'Moby Dick' উপন্যাসটি রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q10",
+      "question": "'If Winter comes, can Spring be far behind?' – Who wrote this?",
+      "options": [
+        "William Blake",
+        "S. T. Coleridge",
+        "Lord Byron",
+        "P. B. Shelley"
+      ],
+      "correctIndex": 3,
+      "explanation": "উক্তিটি P. B. Shelley-এর 'Ode to the West Wind' কবিতা থেকে নেওয়া, যার ভাবার্থ দুঃখের পর সুখ অবশ্যই আসবে। তাঁর আরও বিখ্যাত উক্তি: 'Our sweetest songs are those that tell of the saddest thought' এবং 'Poets are the unacknowledged legislators of the world'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q11",
+      "question": "O'Henry was from –",
+      "options": [
+        "Canada",
+        "America",
+        "England",
+        "Ireland"
+      ],
+      "correctIndex": 1,
+      "explanation": "আমেরিকার বিখ্যাত ছোটগল্পকার O' Henry-এর প্রকৃত নাম William Sydney Porter। তাঁর রচিত বিখ্যাত ছোটগল্পগুলোর মধ্যে রয়েছে 'The Gift of the Magi', 'The Duplicity of Hargraves', 'A Retrieved Reformation', 'The Ransom of Red Chief' ইত্যাদি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q12",
+      "question": "Where is the setting of the play 'Hamlet'?",
+      "options": [
+        "England",
+        "Italy",
+        "France",
+        "Denmark"
+      ],
+      "correctIndex": 3,
+      "explanation": "William Shakespeare রচিত বিখ্যাত ট্র্যাজেডি 'Hamlet'-এর কাহিনি ডেনমার্কের রাজপরিবারকে ঘিরে আবর্তিত। ডেনমার্কের যুবরাজ প্রিন্স হ্যামলেট ও চাচা ক্লডিয়াসের দ্বন্দ্ব নিয়ে রচিত নাটকটির setting হলো ডেনমার্ক (Elsinore, a remote royal castle in Denmark)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q13",
+      "question": "Who is the author of 'Jane Eyre'?",
+      "options": [
+        "Charlotte Bronte",
+        "Emily Bronte",
+        "Jane Austen",
+        "Mary Shelley"
+      ],
+      "correctIndex": 0,
+      "explanation": "Victorian যুগের নারী সাহিত্যিক Charlotte Bronte-এর আত্মজীবনীমূলক উপন্যাস 'Jane Eyre', যেখানে তাঁর ছাত্রজীবন ও শিক্ষিকা জীবনের চিত্র ফুটে উঠেছে। এর প্রধান চরিত্র Jane Eyre ও Rochester।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q14",
+      "question": "The most famous romantic poet of English literature is –",
+      "options": [
+        "John Dryden",
+        "Alexander Pope",
+        "William Wordsworth",
+        "T. S. Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "১৭৯৮ সালে 'Lyrical Ballads' প্রকাশের মাধ্যমে রোমান্টিক যুগের সূচনাকারী William Wordsworth-কে 'Pioneer of Romantic age' ও 'Father of Romantic age' বলা হয়। অপশনের বাকিদের মধ্যে John Dryden (Restoration), Alexander Pope (Augustan) এবং T. S. Eliot (Modern) যুগের।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    },
+    {
+      "id": "english-lit-bcs-43-q15",
+      "question": "— was both a poet and a painter.",
+      "options": [
+        "John Keats",
+        "Spenser",
+        "William Blake",
+        "John Donne"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Blake (1757-1827) ছিলেন একাধারে একজন কবি (poet), যাজক (priest) ও চিত্রকর (painter)। চিত্রখোদাইকারী James Basire-এর অধীনে শিক্ষানবীশির পর তিনি নিজেই চিত্রকর ও প্রকাশক হিসেবে কাজ করেন, তাই তাঁকে 'poet and painter' বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "43rd BCS"
+    }
+  ]
+}

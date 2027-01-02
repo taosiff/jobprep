@@ -1,0 +1,170 @@
+{
+  "id": "english-lit-bcs-45",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "45th BCS — English Literature (9 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Victorian Period, Romantic Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 45th BCS",
+  "summaryPoints": [
+    "45th BCS includes 9 verified English Literature MCQs.",
+    "Main periods tested: Victorian Period, Romantic Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-45-fc-01",
+      "front": "Who is not a Victorian poet?",
+      "back": "Answer: William Wordsworth — William Wordsworth ভিক্টোরিয়ান যুগের নন, বরং তিনি Romantic যুগের শ্রেষ্ঠ কবি ('Poet of Nature', 'Father of Romantic Age')। বাকি তিনজন—Alfred Tennyson, Robert Browning এবং Matthew ",
+      "mnemonic": "45th BCS • William Wordsworth",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-45-fc-02",
+      "front": "Which of the following novels was written by George Orwell?",
+      "back": "Answer: 1984 — 1984 (1949) হলো Modern যুগের লেখক George Orwell-এর বিখ্যাত dystopian উপন্যাস (Winston Smith, Big Brother)। অন্যদিকে Brave New World (Aldous Huxley), A Clockwork Orange (Anthony Bur",
+      "mnemonic": "45th BCS • George Orwell",
+      "tag": "Modern & Postmodern"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-45-q01",
+      "question": "Who is not a Victorian poet?",
+      "options": [
+        "Alfred Tennyson",
+        "Robert Browning",
+        "William Wordsworth",
+        "Matthew Arnold"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Wordsworth ভিক্টোরিয়ান যুগের নন, বরং তিনি Romantic যুগের শ্রেষ্ঠ কবি ('Poet of Nature', 'Father of Romantic Age')। বাকি তিনজন—Alfred Tennyson, Robert Browning এবং Matthew Arnold—Victorian যুগের বিখ্যাত কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q02",
+      "question": "Which of the following novels was written by George Orwell?",
+      "options": [
+        "1984",
+        "Brave New World",
+        "A Clockwork Orange",
+        "For Whom the Bell Tolls"
+      ],
+      "correctIndex": 0,
+      "explanation": "1984 (1949) হলো Modern যুগের লেখক George Orwell-এর বিখ্যাত dystopian উপন্যাস (Winston Smith, Big Brother)। অন্যদিকে Brave New World (Aldous Huxley), A Clockwork Orange (Anthony Burgess) এবং For Whom the Bell Tolls (Ernest Hemingway) রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q03",
+      "question": "The poem 'To His Coy Mistress' was written by – .",
+      "options": [
+        "Andrew Marvell",
+        "John Donne",
+        "George Herbert",
+        "Henry Vaughan"
+      ],
+      "correctIndex": 0,
+      "explanation": "'To His Coy Mistress' হলো Metaphysical কবি Andrew Marvell-এর বিখ্যাত কবিতা (অন্যান্য: The Definition of Love, The Garden)। John Donne (The Good Morrow, The Sun Rising), George Herbert (The Collar, Easter Wings) এবং Henry Vaughan (The Retreat) অন্যান্য Metaphysical কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q04",
+      "question": "The Character, Elizabeth Bennet, appears in the novel –",
+      "options": [
+        "Pride and Prejudice",
+        "Tess of the D'Urbervilles",
+        "Wuthering Heights",
+        "Jane Eyre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elizabeth Bennet হলো Romantic যুগের anti-romantic ঔপন্যাসিক Jane Austen রচিত 'Pride and Prejudice' উপন্যাসের কেন্দ্রীয় চরিত্র। উপন্যাসটির অন্যান্য উল্লেখযোগ্য চরিত্র হলো Mr. Fitzwilliam Darcy, Jane Bennet, Charles Bingley প্রমুখ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q05",
+      "question": "Don Juan was composed by –",
+      "options": [
+        "W. B. Yeats",
+        "E. B. Browning",
+        "George Gordon Byron",
+        "Alexander Pope"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Don Juan' হলো Romantic যুগের 'Rebel Poet' খ্যাত George Gordon Lord Byron রচিত ১৬টি Canto-তে রচিত একটি satirical epic poem। এর প্রধান চরিত্রগুলোর মধ্যে রয়েছে Don Juan, Donna Julia, Alfonso, Dona Jose প্রমুখ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q06",
+      "question": "'Ulysses' is a poem written by –",
+      "options": [
+        "Robert Browning",
+        "Wordsworth",
+        "S. T. Coleridge",
+        "Alfred Tennyson"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Ulysses' হলো Victorian যুগের কবি Alfred Lord Tennyson রচিত Blank Verse ও Dramatic Monologue ধারার একটি বিখ্যাত কবিতা, যা Homer-এর 'Odyssey' অবলম্বনে লেখা। এছাড়া James Joyce-এর 'Ulysses' হলো Modern যুগের বিখ্যাত stream-of-consciousness উপন্যাস (নায়ক Leopold Bloom)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q07",
+      "question": "Who wrote the poem 'Ozymandias'?",
+      "options": [
+        "Thomas Hardy",
+        "Wordsworth",
+        "P. B. Shelley",
+        "Edmund Spenser"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Ozymandias' হলো 'Poet of Hope and Regeneration' খ্যাত Romantic কবি P. B. Shelley রচিত loose iambic pentameter-এ লেখা একটি বিখ্যাত সনেট। মিসরের ফারাও র‍্যামেসিস-২-এর ভগ্ন মূর্তির মাধ্যমে এর মূল বিষয় 'All things of great and small will perish' ফুটিয়ে তোলা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q08",
+      "question": "Clym Yeobright, is the protagonist of the novel –",
+      "options": [
+        "David Copperfield",
+        "Adam Bede",
+        "A passage to India",
+        "The Return of the Native"
+      ],
+      "correctIndex": 3,
+      "explanation": "Clym Yeobright হলো Victorian যুগের ঔপন্যাসিক Thomas Hardy রচিত 'The Return of the Native' উপন্যাসের কেন্দ্রীয় চরিত্র (অন্য চরিত্র: Eustacia Vye, Damon Wildeve, Egdon Heath)। এছাড়া David Copperfield (Charles Dickens), Adam Bede (George Eliot) এবং A Passage to India (E. M. Forster) রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    },
+    {
+      "id": "english-lit-bcs-45-q09",
+      "question": "Desdemona is a character in the following Shakespearean play –",
+      "options": [
+        "Macbeth",
+        "Othello",
+        "Hamlet",
+        "King Lear"
+      ],
+      "correctIndex": 1,
+      "explanation": "Desdemona হলো Elizabethan যুগের নাট্যকার William Shakespeare রচিত বিখ্যাত ট্র্যাজেডি 'Othello'-এর নায়িকা। বিশ্বাসঘাতকতার মিথ্যা অপবাদে Othello Desdemona-কে হত্যা করে এবং পরে সত্য জেনে অনুশোচনায় আত্মহত্যা করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "45th BCS"
+    }
+  ]
+}

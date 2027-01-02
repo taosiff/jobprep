@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-12",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "12th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Modern & Postmodern, American & World Literature",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 12th BCS",
+  "summaryPoints": [
+    "12th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Modern & Postmodern, American & World Literature."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-12-fc-01",
+      "front": "'Caesar and Cleopatra' is-",
+      "back": "Answer: a play by G. B. Shaw — 'Caesar and Cleopatra' (1901) is a historical play written by Irish dramatist George Bernard Shaw (আধুনিক ইংরেজি সাহিত্যের অন্যতম শ্রেষ্ঠ নাট্যকারের ঐতিহাসিক নাটক)।",
+      "mnemonic": "12th BCS • G.B. Shaw",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-12-fc-02",
+      "front": "Who is the greatest modern English dramatist?",
+      "back": "Answer: George Bernard Shaw — George Bernard Shaw is regarded as the greatest modern English dramatist (আধুনিককালের শ্রেষ্ঠ নাট্যকার). Virginia Woolf was a novelist, while Shelley and Coleridge were Romantic po",
+      "mnemonic": "12th BCS • G.B. Shaw",
+      "tag": "Modern & Postmodern"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-12-q01",
+      "question": "'Caesar and Cleopatra' is-",
+      "options": [
+        "a tragedy by Shakespeare",
+        "a play by G. B. Shaw",
+        "a poem by Lord Byron",
+        "a novel by S. T. Coleridge"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Caesar and Cleopatra' (1901) is a historical play written by Irish dramatist George Bernard Shaw (আধুনিক ইংরেজি সাহিত্যের অন্যতম শ্রেষ্ঠ নাট্যকারের ঐতিহাসিক নাটক)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS"
+    },
+    {
+      "id": "english-lit-bcs-12-q02",
+      "question": "Who is the greatest modern English dramatist?",
+      "options": [
+        "Virginia Woolf",
+        "George Bernard Shaw",
+        "P. B. Shelley",
+        "S. T. Coleridge"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Bernard Shaw is regarded as the greatest modern English dramatist (আধুনিককালের শ্রেষ্ঠ নাট্যকার). Virginia Woolf was a novelist, while Shelley and Coleridge were Romantic poets।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS"
+    },
+    {
+      "id": "english-lit-bcs-12-q03",
+      "question": "Who is the author of 'A Farewell to Arms'?",
+      "options": [
+        "T. S. Eliot",
+        "John Milton",
+        "Plato",
+        "Ernest Hemingway"
+      ],
+      "correctIndex": 3,
+      "explanation": "'A Farewell to Arms' (1929) is an autobiographical war novel by renowned American author Ernest Hemingway (যুদ্ধাবস্থায় নর-নারীর প্রেমের সংকট নিয়ে রচিত উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS"
+    },
+    {
+      "id": "english-lit-bcs-12-q04",
+      "question": "Who is the modern philosopher who was awarded Noble Prize in literature?",
+      "options": [
+        "James Baker",
+        "Dr. Kissinger",
+        "Bertrand Russell",
+        "Lenin"
+      ],
+      "correctIndex": 2,
+      "explanation": "British philosopher, mathematician, and writer Bertrand Russell was awarded the Nobel Prize in Literature in 1950 (দার্শনিকদের মধ্যে ১৯৫০ সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS"
+    },
+    {
+      "id": "english-lit-bcs-12-q05",
+      "question": "Who is the most famous satirist in English literature?",
+      "options": [
+        "Alexander Pope",
+        "Jonathan Swift",
+        "William Wordsworth",
+        "Butler"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jonathan Swift is considered the most famous satirist in English literature for his masterpiece 'Gulliver's Travels' (ইংরেজি সাহিত্যের সবচেয়ে বিখ্যাত ব্যঙ্গাত্মক লেখক বা satirist)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "12th BCS"
+    }
+  ]
+}

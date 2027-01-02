@@ -47,6 +47,7 @@ export default defineConfig({
           if (id.includes('src/data/chapters/gk-pred-')) return 'data-gk-pred';
           if (id.includes('src/data/chapters/gk-')) return 'data-gk-other';
           if (id.includes('src/data/chapters/english-grammar-')) return 'data-eng-grammar';
+          if (id.includes('src/data/chapters/english-lit-')) return 'data-eng-lit';
           if (id.includes('src/data/chapters/english-ws')) return 'data-eng-wordsmart';
           if (id.includes('src/data/chapters/english-idioms-') || id.includes('src/data/chapters/english-prep-')) return 'data-eng-visual';
           if (id.includes('src/data/chapters/english-')) return 'data-eng-other';

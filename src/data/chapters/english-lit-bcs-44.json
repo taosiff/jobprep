@@ -1,0 +1,260 @@
+{
+  "id": "english-lit-bcs-44",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "44th BCS — English Literature (15 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Modern & Postmodern",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 44th BCS",
+  "summaryPoints": [
+    "44th BCS includes 15 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Modern & Postmodern."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-44-fc-01",
+      "front": "Francis Bacon is an illustrious –",
+      "back": "Answer: Essayist — Francis Bacon (1561-1626) ছিলেন Elizabethan যুগের শ্রেষ্ঠ গদ্যকার (Essayist), যাঁকে 'Father of English Essay' ও 'First Essayist in English Literature' বলা হয়। তাঁর রচনা Aphoristic ",
+      "mnemonic": "44th BCS • Francis Bacon",
+      "tag": "Renaissance / Elizabethan"
+    },
+    {
+      "id": "english-lit-bcs-44-fc-02",
+      "front": "'Sweet are the uses of adversity' is quoted from Shakespeare's –",
+      "back": "Answer: As you like it — 'Sweet are the uses of adversity' (কষ্টের ফলও মধুর হয়) উক্তিটি William Shakespeare-এর Pastoral Comedy 'As You Like It'-এর দ্বিতীয় অঙ্কের প্রথম দৃশ্যে Forest of Arden-এ নির্বাসিত Du",
+      "mnemonic": "44th BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-44-q01",
+      "question": "Francis Bacon is an illustrious –",
+      "options": [
+        "Essayist",
+        "Dramatist",
+        "Novelist",
+        "Journalist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Francis Bacon (1561-1626) ছিলেন Elizabethan যুগের শ্রেষ্ঠ গদ্যকার (Essayist), যাঁকে 'Father of English Essay' ও 'First Essayist in English Literature' বলা হয়। তাঁর রচনা Aphoristic style-এর জন্য বিখ্যাত (যেমন: Of Studies, Of Truth, Novum Organum)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q02",
+      "question": "'Sweet are the uses of adversity' is quoted from Shakespeare's –",
+      "options": [
+        "Julius Caesar",
+        "Macbeth",
+        "Comedy of Errors",
+        "As you like it"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sweet are the uses of adversity' (কষ্টের ফলও মধুর হয়) উক্তিটি William Shakespeare-এর Pastoral Comedy 'As You Like It'-এর দ্বিতীয় অঙ্কের প্রথম দৃশ্যে Forest of Arden-এ নির্বাসিত Duke Senior-এর উক্তি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q03",
+      "question": "'Life's but a walking shadow, a poor player, that struts and frets his hour upon the stage, And then is heard no mor;' These memorable lines in Shakespearean tragedy are spoken by –",
+      "options": [
+        "Lady Macbeth",
+        "Banquo",
+        "Duncan",
+        "Macbeth"
+      ],
+      "correctIndex": 3,
+      "explanation": "উক্তিটি William Shakespeare-এর ক্ষুদ্রতম Tragedy 'Macbeth'-এর একটি বিখ্যাত soliloquy। স্ত্রী Lady Macbeth-এর মৃত্যুর সংবাদ শুনে Macbeth মানবজীবনের ক্ষণস্থায়িত্ব ও অসারতা সম্পর্কে এই দার্শনিক উক্তিটি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q04",
+      "question": "'All changed, changed utterly; A terrible beauty is born' This extract is taken from W. B. Yeats' poem titled –",
+      "options": [
+        "No Second Troy",
+        "Easter 1916",
+        "The Second Coming",
+        "The Wild Swans at Coole"
+      ],
+      "correctIndex": 1,
+      "explanation": "উদ্ধৃত অংশটুকু আয়ারল্যান্ডের জাতীয় কবি W. B. Yeats-এর 'Easter 1916' কবিতা থেকে নেওয়া। ১৯১৬ সালের Easter Monday-তে ব্রিটিশবিরোধী বিদ্রোহে শহীদদের আত্মত্যাগকে তিনি 'Terrible Beauty' (oxymoron) হিসেবে বর্ণনা করেছেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q05",
+      "question": "The poetic drama 'Murder in the Cathedral' was written by –",
+      "options": [
+        "Harold Pinter",
+        "G. B. Shaw",
+        "T. S. Eliot",
+        "Samuel Beckett"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Murder in the Cathedral' হলো T. S. Eliot (Thomas Stearns Eliot) রচিত একটি বিখ্যাত poetic drama (কাব্যনাট্য), যেখানে দ্বিতীয় হেনরির রাজত্বকালে ক্যান্টারবেরি ক্যাথেড্রালের আর্চবিশপ হত্যার চিত্র ফুটে উঠেছে। তাঁর অন্যান্য নাটক: The Rock, The Family Reunion, The Cocktail Party।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q06",
+      "question": "'All for Love' is a drama written by –",
+      "options": [
+        "John Dryden",
+        "William Congreve",
+        "John Bunyan",
+        "Francis Bacon"
+      ],
+      "correctIndex": 0,
+      "explanation": "'All for Love' হলো 'Father of English Criticism' খ্যাত John Dryden রচিত একটি বিখ্যাত Heroic Tragedy। এটি Shakespeare-এর 'Antony and Cleopatra' অবলম্বনে মিসরের রানি ক্লিওপেট্রা ও অ্যান্টনির প্রেমকাহিনি নিয়ে রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q07",
+      "question": "Caliban is an important character from Shakespeare's –",
+      "options": [
+        "The Tempest",
+        "Hamlet",
+        "Macbeth",
+        "Othello"
+      ],
+      "correctIndex": 0,
+      "explanation": "Caliban হলো William Shakespeare-এর শেষ নাটক (Swan Song) 'The Tempest'-এর একটি অন্যতম চরিত্র ('half human, half monster')। এ নাটকের অন্যান্য চরিত্র হলো Prospero, Ferdinand, Miranda, Ariel প্রমুখ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q08",
+      "question": "'Caesar and Cleopatra' is –",
+      "options": [
+        "A tragedy by William Shakespeare",
+        "A poem by Byron",
+        "A play by Bernard Shaw",
+        "A novel by S. T. Coleridge"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Caesar and Cleopatra' হলো আধুনিক যুগের শ্রেষ্ঠ নাট্যকার G. B. Shaw (Father of Modern English Drama) রচিত একটি নাটক। অন্যদিকে Shakespeare রচিত নাটকগুলো হলো 'Antony and Cleopatra' (tragedy) ও 'Julius Caesar' (historical play)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q09",
+      "question": "Who wrote the picaresque novel titled 'Tom Jones'?",
+      "options": [
+        "Samuel Richardson",
+        "Horace Walpole",
+        "Henry Fielding",
+        "Laurence Sterne"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Tom Jones' (1749) হলো অষ্টাদশ শতাব্দীর অন্যতম শ্রেষ্ঠ ঔপন্যাসিক Henry Fielding (ছদ্মনাম Captain Hercules Vinegar) রচিত একটি comic picaresque উপন্যাস, যেখানে নায়ক Tom-এর আত্মপরিচয় অনুসন্ধান ও ভবঘুরে জীবনের কাহিনি বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q10",
+      "question": "The story of 'Moby Dick' centres on –",
+      "options": [
+        "a mermaid",
+        "a whale",
+        "a crocodile",
+        "a shark"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Moby Dick' (1851) হলো আমেরিকান ঔপন্যাসিক Herman Melville রচিত একটি কালজয়ী উপন্যাস। Captain Ahab-এর পা কামড়ে নেওয়া এক বিশাল স্পার্ম তিমি (whale) 'Moby Dick'-এর বিরুদ্ধে প্রতিশোধ স্পৃহাকে উপজীব্য করে এটি রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q11",
+      "question": "'He prayeth best, who loveth best' – Who said it?",
+      "options": [
+        "John Milton",
+        "John Donne",
+        "Lord Byron",
+        "S. T. Coleridge"
+      ],
+      "correctIndex": 3,
+      "explanation": "লাইনটি 'Poet of Supernaturalism' খ্যাত Romantic কবি Samuel Taylor Coleridge-এর 'The Rime of the Ancient Mariner' (Lyrical Ballads, 1798) কবিতা থেকে নেওয়া। এর মূলভাব 'জীবে দয়া করে যেই জন সেই জন সেবিছে ঈশ্বর'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q12",
+      "question": "'Paradise Lost' attempted to –",
+      "options": [
+        "Justify the ways of man to God",
+        "Show that Satan and God have equal power",
+        "Justify the ways of God to man",
+        "Explain why both good and evil are necessary"
+      ],
+      "correctIndex": 2,
+      "explanation": "John Milton-এর মুক্তছন্দে রচিত মহাকাব্য 'Paradise Lost'-এর মূল বিষয় (theme) হলো 'Justify the ways of God to man'—অর্থাৎ মানুষের প্রতি ঈশ্বরের ন্যায়বিচার ও সৃষ্টিকর্তা মানুষকে কেন স্বর্গ থেকে পৃথিবীতে পাঠালেন (Fall of man) তা ব্যাখ্যা করা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q13",
+      "question": "'Oh, lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed!' The extract is taken from P. B. Shelley's poem –",
+      "options": [
+        "The Cloud",
+        "To a skylark",
+        "Ode to the West Wind",
+        "Adonais"
+      ],
+      "correctIndex": 2,
+      "explanation": "উদ্ধৃত অংশটুকু Revolutionary কবি P. B. Shelley-এর 'Ode to the West Wind' কবিতা থেকে নেওয়া। দুঃখময় পৃথিবী থেকে পশ্চিমা বাতাসে উড়ে যাওয়ার আকুতি থাকলেও শেষে আশাবাদ ফুটে উঠেছে: 'If winter comes, can spring be far behind?'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q14",
+      "question": "Who wrote the short story 'The Ant and The Grasshopper'?",
+      "options": [
+        "Guy de Maupassant",
+        "W. Somerset Maugham",
+        "J. K Rawlings",
+        "O' Henry"
+      ],
+      "correctIndex": 1,
+      "explanation": "রূপকধর্মী শিক্ষামূলক ছোটগল্প 'The Ant and The Grasshopper' লিখেছেন ইংরেজ লেখক William Somerset Maugham। এতে দুই বিপরীত চরিত্রের ভাই—পরিশ্রমী ও মিতব্যয়ী George Ramsey (Ant) এবং অলস ও খামখেয়ালি Tom Ramsey (Grasshopper)-এর জীবনকাহিনি বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    },
+    {
+      "id": "english-lit-bcs-44-q15",
+      "question": "Alexander Pope's 'An Essay on Man' is a –",
+      "options": [
+        "novel",
+        "treatise",
+        "short story",
+        "poem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mock-heroic কবি Alexander Pope রচিত 'An Essay on Man' হলো Iambic Pentameter-এর Heroic Couplets-এ লেখা একটি দার্শনিক কবিতা (poem), যার মূল বিষয়বস্তু 'To vindicate the ways of God to Man'। তাঁর অন্যান্য কাব্য: The Rape of the Lock, The Dunciad।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "44th BCS"
+    }
+  ]
+}

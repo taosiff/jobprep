@@ -1,0 +1,80 @@
+{
+  "id": "english-lit-bcs-11",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "11th BCS — English Literature (3 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Victorian Period, American & World Literature",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 11th BCS",
+  "summaryPoints": [
+    "11th BCS includes 3 verified English Literature MCQs.",
+    "Main periods tested: Victorian Period, American & World Literature."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-11-fc-01",
+      "front": "Who is the poet of the 'Victorian Age'?",
+      "back": "Answer: Robert Browning — Both Robert Browning and Matthew Arnold belong to the Victorian Age (1832–1901), along with Alfred Tennyson; when both appear in options, Robert Browning takes priority (Robert Bro",
+      "mnemonic": "11th BCS • Robert Browning",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-11-fc-02",
+      "front": "Who is the author of 'For Whom the Bell Tolls'?",
+      "back": "Answer: Ernest Hemingway — 'For Whom the Bell Tolls' (1940) is a classic novel by the famous American writer Ernest Hemingway (বিখ্যাত আমেরিকান সাহিত্যিকের কালজয়ী উপন্যাস)।",
+      "mnemonic": "11th BCS • Ernest Hemingway",
+      "tag": "American & World Literature"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-11-q01",
+      "question": "Who is the poet of the 'Victorian Age'?",
+      "options": [
+        "Helen Keller",
+        "Matthew Arnold",
+        "Shakespeare",
+        "Robert Browning"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both Robert Browning and Matthew Arnold belong to the Victorian Age (1832–1901), along with Alfred Tennyson; when both appear in options, Robert Browning takes priority (Robert Browning কে অগ্রাধিকার দিতে হবে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS"
+    },
+    {
+      "id": "english-lit-bcs-11-q02",
+      "question": "Who is the author of 'For Whom the Bell Tolls'?",
+      "options": [
+        "Charles Dickens",
+        "Homer",
+        "Lord Tennyson",
+        "Ernest Hemingway"
+      ],
+      "correctIndex": 3,
+      "explanation": "'For Whom the Bell Tolls' (1940) is a classic novel by the famous American writer Ernest Hemingway (বিখ্যাত আমেরিকান সাহিত্যিকের কালজয়ী উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS"
+    },
+    {
+      "id": "english-lit-bcs-11-q03",
+      "question": "'Justice delayed is justice denied' was stated by-",
+      "options": [
+        "Disraeli",
+        "Emerson",
+        "Gladstone",
+        "Shakespeare"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stated by British statesman William Ewart Gladstone ('Grand Old Man of Britain'), meaning 'বিলম্ব বিচার, বিচারের নামে প্রহসন'. Another famous quote of his is 'Justice hurried is justice buried'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "11th BCS"
+    }
+  ]
+}

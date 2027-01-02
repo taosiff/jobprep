@@ -1,0 +1,200 @@
+{
+  "id": "english-lit-bcs-38",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "38th BCS — English Literature (11 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Neoclassical & Metaphysical, Renaissance / Elizabethan",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 38th BCS",
+  "summaryPoints": [
+    "38th BCS includes 11 verified English Literature MCQs.",
+    "Main periods tested: Neoclassical & Metaphysical, Renaissance / Elizabethan."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-38-fc-01",
+      "front": "Who is the author of 'Man and Superman'?",
+      "back": "Answer: G. B. Shaw — 'Man and Superman' is a famous comedy by George Bernard Shaw, the father of modern English drama and author of 'Arms and the Man', 'Pygmalion', 'Candida', and 'Major Barbara'. (আধু",
+      "mnemonic": "38th BCS • G.B. Shaw",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-38-fc-02",
+      "front": "Which period is known as 'The golden age of English Literature'?",
+      "back": "Answer: The Elizabethan age — The Elizabethan age (1558–1603), named after Queen Elizabeth I, is known as 'The golden age of English Literature'. (রানি এলিজাবেথের নামানুসারে ১৫৫৮–১৬০৩ সময়কালকে Elizabethan Age ",
+      "mnemonic": "38th BCS • Literary Terms & Devices",
+      "tag": "Renaissance / Elizabethan"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-38-q01",
+      "question": "Who is the author of 'Man and Superman'?",
+      "options": [
+        "G. B. Shaw",
+        "Thomas Hardy",
+        "Ernest Hemingway",
+        "Charles Dickens"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Man and Superman' is a famous comedy by George Bernard Shaw, the father of modern English drama and author of 'Arms and the Man', 'Pygmalion', 'Candida', and 'Major Barbara'. (আধুনিক ইংরেজি নাটকের জনক George Bernard Shaw রচিত একটি বিখ্যাত কমেডি নাটক 'Man and Superman'; তাঁর অন্যান্য বিখ্যাত নাটক 'Arms and the Man', 'Pygmalion' ও 'Major Barbara'।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q02",
+      "question": "Which period is known as 'The golden age of English Literature'?",
+      "options": [
+        "The Victorian age",
+        "The Elizabethan age",
+        "The Restoration age",
+        "The Eighteenth century"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Elizabethan age (1558–1603), named after Queen Elizabeth I, is known as 'The golden age of English Literature'. (রানি এলিজাবেথের নামানুসারে ১৫৫৮–১৬০৩ সময়কালকে Elizabethan Age বা 'ইংরেজি সাহিত্যের স্বর্ণযুগ' বলা হয়।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q03",
+      "question": "'Jacobean Period' of English Literature refers to —",
+      "options": [
+        "1558-1603",
+        "1625-1649",
+        "1603-1625",
+        "1649-1660"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Jacobean Period (1603–1625) refers to the reign of King James I after Elizabeth I, followed by the Caroline Period (1625–1649) and Commonwealth Period (1649–1660). (রানি এলিজাবেথের মৃত্যুর পর রাজা James-I-এর শাসনকাল ১৬০৩–১৬২৫ পর্যন্ত 'Jacobean Period' নামে পরিচিত; এরপর Caroline (১৬২৫–১৬৪৯) ও Commonwealth (১৬৪৯–১৬৬০) যুগ আসে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q04",
+      "question": "Where do the following lines occur in? 'Alone, alone, all, all alone, Alone on a wide, wide sea'",
+      "options": [
+        "The Rime of the Ancient Mariner",
+        "Kubla Khan",
+        "The Nightingale",
+        "The Dungeon"
+      ],
+      "correctIndex": 0,
+      "explanation": "These famous lines occur in Romantic poet Samuel Taylor Coleridge's ballad 'The Rime of the Ancient Mariner'. (রোমান্টিক যুগের কবি Samuel Taylor Coleridge-এর বিখ্যাত ব্যালাড 'The Rime of the Ancient Mariner' থেকে এই লাইন দুটি নেওয়া হয়েছে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q05",
+      "question": "'For God's sake hold your tongue and let me love.' This line is written by —",
+      "options": [
+        "Emily Dickinson",
+        "T. S. Eliot",
+        "Matthew Arnold",
+        "John Donne"
+      ],
+      "correctIndex": 3,
+      "explanation": "Written by metaphysical 'Poet of Love' John Donne, this is the opening line of his famous poem 'The Canonization'. (ভালোবাসার কবি ও মেটাফিজিক্যাল কবি John Donne-এর 'The Canonization' কবিতার প্রথম লাইন এটি।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q06",
+      "question": "The play 'The Spanish Tragedy' is written by —",
+      "options": [
+        "Thomas Kyd",
+        "Christopher Marlowe",
+        "Shakespeare",
+        "Ben Johnson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thomas Kyd (University Wits-এর একজন) ১৫৮৫ সালে 'The Spanish Tragedy' নাটকটি রচনা করেন; তিনি English Revenge Tragedy-এর জনক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q07",
+      "question": "The most famous satirist in English Literature is —",
+      "options": [
+        "Jonathan Swift",
+        "Alexander Pope",
+        "Joseph Addison",
+        "Richard Steel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Augustan Period-এর বিখ্যাত ব্যঙ্গরচনাকার (satirist) Jonathan Swift 'Gulliver's Travels' (1726), 'The Modest Proposal', 'A Tale of a Tub' প্রভৃতি রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q08",
+      "question": "Of the following authors, who wrote an epic?",
+      "options": [
+        "John Milton",
+        "Jane Mansfield",
+        "William Cowper",
+        "William Shakespeare"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blind poet নামে খ্যাত John Milton (1608-1674) ইংরেজি সাহিত্যের অন্যতম Epic Poet; তাঁর বিখ্যাত মহাকাব্য 'Paradise Lost' (1667) ও 'Paradise Regained' (1671)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q09",
+      "question": "Who is not a Victorian poet?",
+      "options": [
+        "Mathew Arnold",
+        "Alexander Pope",
+        "Robert Browning",
+        "Alfred Tennyson"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matthew Arnold, Robert Browning ও Alfred Tennyson Victorian যুগের কবি; কিন্তু Alexander Pope হলেন Neo-classical Period (The Augustan Period)-এর বিখ্যাত কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q10",
+      "question": "Who among the following Indian English writer is a famous novelist?",
+      "options": [
+        "Gayatri Chakravorty Spivak",
+        "R. K. Narayan",
+        "Nissim Ezekiel",
+        "Kamala Das"
+      ],
+      "correctIndex": 1,
+      "explanation": "R. K. Narayan ইংরেজি ভাষায় ভারতীয় অন্যতম শ্রেষ্ঠ ঔপন্যাসিক। তাঁর উল্লেখযোগ্য সাহিত্যকর্ম: 'Swami and Friends', 'The Bachelor of Arts', 'Malgudi Days', 'The Financial Expert', 'Waiting for the Mahatma'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    },
+    {
+      "id": "english-lit-bcs-38-q11",
+      "question": "The Literary term 'Euphemism' means —",
+      "options": [
+        "vague idea",
+        "inoffensive expression",
+        "a sonnet",
+        "wise saying"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Euphemism' অর্থ সুভাষণ বা কোমলপ্রকাশ (inoffensive expression), অর্থাৎ কঠোর বা কর্কশ শব্দের বদলে কোমল ও শ্রুতিমধুর শব্দের ব্যবহার (যেমন: মৃত্যুর পরিবর্তে 'kick the bucket')।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "38th BCS"
+    }
+  ]
+}

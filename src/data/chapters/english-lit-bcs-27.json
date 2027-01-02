@@ -1,0 +1,43 @@
+{
+  "id": "english-lit-bcs-27",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "27th BCS — English Literature (1 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Literary Terms & Figures of Speech",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 27th BCS",
+  "summaryPoints": [
+    "27th BCS includes 1 verified English Literature MCQs.",
+    "Main periods tested: Literary Terms & Figures of Speech."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-27-fc-01",
+      "front": "A person who writes about his own life writes –",
+      "back": "Answer: An autobiography — Autobiography means আত্মজীবনী (a book written about one's own life). Biography is অন্যের জীবন নিয়ে লেখা জীবনী, chronicle is কালানুক্রমিক ঘটনাপঞ্জি, and diary is দিনলিপি।",
+      "mnemonic": "27th BCS • Literary Terms & Devices",
+      "tag": "Literary Terms & Figures of Speech"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-27-q01",
+      "question": "A person who writes about his own life writes –",
+      "options": [
+        "A diary",
+        "A biography",
+        "A chronicle",
+        "An autobiography"
+      ],
+      "correctIndex": 3,
+      "explanation": "Autobiography means আত্মজীবনী (a book written about one's own life). Biography is অন্যের জীবন নিয়ে লেখা জীবনী, chronicle is কালানুক্রমিক ঘটনাপঞ্জি, and diary is দিনলিপি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "27th BCS"
+    }
+  ]
+}

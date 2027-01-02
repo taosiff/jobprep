@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-29",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "29th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Victorian Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 29th BCS",
+  "summaryPoints": [
+    "29th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Victorian Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-29-fc-01",
+      "front": "Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream'?",
+      "back": "Answer: William Shakespeare — Both comedies 'The Tempest' (Shakespeare's last play) and 'A Midsummer Night's Dream' were written by William Shakespeare (উভয় কমেডি নাটকের রচয়িতা William Shakespeare).",
+      "mnemonic": "29th BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    },
+    {
+      "id": "english-lit-bcs-29-fc-02",
+      "front": "Who wrote the two famous novels, 'David Copperfield' and 'A Tale of Two cities'?",
+      "back": "Answer: Charles Dickens — Victorian novelist Charles Dickens wrote 'David Copperfield' (1850–1851) and 'A Tale of Two Cities' (1859). His other famous works include 'Oliver Twist', 'Great Expectations', 'Ha",
+      "mnemonic": "29th BCS • Charles Dickens",
+      "tag": "Victorian Period"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-29-q01",
+      "question": "Who wrote the plays, 'The Tempest' and 'The Mid Summer Night's Dream'?",
+      "options": [
+        "Ben Johnson",
+        "Christopher Marlowe",
+        "John Dryden",
+        "William Shakespeare"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both comedies 'The Tempest' (Shakespeare's last play) and 'A Midsummer Night's Dream' were written by William Shakespeare (উভয় কমেডি নাটকের রচয়িতা William Shakespeare).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS"
+    },
+    {
+      "id": "english-lit-bcs-29-q02",
+      "question": "Who wrote the two famous novels, 'David Copperfield' and 'A Tale of Two cities'?",
+      "options": [
+        "Thomas Hardy",
+        "Jane Austen",
+        "George Eliot",
+        "Charles Dickens"
+      ],
+      "correctIndex": 3,
+      "explanation": "Victorian novelist Charles Dickens wrote 'David Copperfield' (1850–1851) and 'A Tale of Two Cities' (1859). His other famous works include 'Oliver Twist', 'Great Expectations', 'Hard Times', and 'Bleak House' (তাঁর রচিত বিখ্যাত উপন্যাসসমূহ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS"
+    },
+    {
+      "id": "english-lit-bcs-29-q03",
+      "question": "'To be or not to be, that is the'-",
+      "options": [
+        "meaning",
+        "question",
+        "answer",
+        "issue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Famous soliloquy from William Shakespeare's tragedy 'Hamlet', spoken by the protagonist Prince Hamlet, expressing human dilemma and indecision (মানবমনের সিদ্ধান্তহীনতা প্রকাশ করে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS"
+    },
+    {
+      "id": "english-lit-bcs-29-q04",
+      "question": "'Into the — of death rode the six hundred.'",
+      "options": [
+        "city",
+        "tunnel",
+        "road",
+        "valley"
+      ],
+      "correctIndex": 3,
+      "explanation": "From Alfred Tennyson's famous poem 'The Charge of the Light Brigade'. The full line is 'Into the valley of death rode the six hundred' (টেনিসনের বিখ্যাত কবিতার পঙ্‌ক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS"
+    },
+    {
+      "id": "english-lit-bcs-29-q05",
+      "question": "'I have a — that one day this nation will live out the true meaning of its creed that all men are created equal.'",
+      "options": [
+        "desire",
+        "hope",
+        "dream",
+        "wish"
+      ],
+      "correctIndex": 2,
+      "explanation": "From Martin Luther King Jr.'s historic 'I Have a Dream' speech delivered on 28 August 1963 at the Lincoln Memorial, Washington D.C., advocating civil rights (যুক্তরাষ্ট্রের নাগরিক অধিকার আন্দোলনের বিখ্যাত ভাষণ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "29th BCS"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "english-lit-bcs-34",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "34th BCS — English Literature (1 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Quotations, Epithets & Misc.",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 34th BCS",
+  "summaryPoints": [
+    "34th BCS includes 1 verified English Literature MCQs.",
+    "Main periods tested: Quotations, Epithets & Misc.."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-34-fc-01",
+      "front": "Who is known as the 'Lady with the Lamp'?",
+      "back": "Answer: Florence Nightingale — Florence Nightingale is famously known as the 'Lady with the Lamp' (সেবা ও শুশ্রূষার জন্য এই উপাধি). Other notable titles: Sarojini Naidu (The Nightingale of India), William Shakes",
+      "mnemonic": "34th BCS • Florence Nightingale",
+      "tag": "Quotations, Epithets & Misc."
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-34-q01",
+      "question": "Who is known as the 'Lady with the Lamp'?",
+      "options": [
+        "Sarojini Nadu",
+        "Hellen Killer",
+        "Florence Nightingale",
+        "Madam Teresa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Florence Nightingale is famously known as the 'Lady with the Lamp' (সেবা ও শুশ্রূষার জন্য এই উপাধি). Other notable titles: Sarojini Naidu (The Nightingale of India), William Shakespeare (The Bard of Avon), Lord Byron (Rebel Poet).",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    }
+  ]
+}

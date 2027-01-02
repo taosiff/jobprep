@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-49",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "49th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Victorian Period, Renaissance / Elizabethan",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 49th BCS",
+  "summaryPoints": [
+    "49th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Victorian Period, Renaissance / Elizabethan."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-49-fc-01",
+      "front": "The novel 'Wuthering Heights' was penned by the author under the penname —",
+      "back": "Answer: Ellis Bell — Emily Brontë published 'Wuthering Heights' (1847) under the pseudonym 'Ellis Bell' to avoid Victorian gender bias (Charlotte used Currer Bell and Anne used Acton Bell). উনিশ শতকের ",
+      "mnemonic": "49th BCS • Emily Brontë",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-49-fc-02",
+      "front": "The play 'Englishmen for My Money' was written by —",
+      "back": "Answer: William Haughton — 'Englishmen for My Money, or A Woman Will Have Her Will' (1598) is an early Elizabethan city comedy written by William Haughton. এলিজাবেথীয় যুগের অন্যতম প্রথম সিটি কমেডি হিসেবে পরি",
+      "mnemonic": "49th BCS • William Haughton",
+      "tag": "Renaissance / Elizabethan"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-49-q01",
+      "question": "The novel 'Wuthering Heights' was penned by the author under the penname —",
+      "options": [
+        "Ellise Bellet",
+        "Ellis Belle",
+        "Ellis Bell",
+        "Una Elis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Emily Brontë published 'Wuthering Heights' (1847) under the pseudonym 'Ellis Bell' to avoid Victorian gender bias (Charlotte used Currer Bell and Anne used Acton Bell). উনিশ শতকের লিঙ্গবৈষম্য এড়াতে এমিলি ব্রন্টি 'Ellis Bell' ছদ্মনামে উপন্যাসটি প্রকাশ করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS"
+    },
+    {
+      "id": "english-lit-bcs-49-q02",
+      "question": "The play 'Englishmen for My Money' was written by —",
+      "options": [
+        "Christopher Marlowe",
+        "Thomas Kyd",
+        "William Haughton",
+        "Ben Johnson"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Englishmen for My Money, or A Woman Will Have Her Will' (1598) is an early Elizabethan city comedy written by William Haughton. এলিজাবেথীয় যুগের অন্যতম প্রথম সিটি কমেডি হিসেবে পরিচিত এই নাটকে পিসারোর তিন কন্যার ইংরেজ প্রেমিকদের পছন্দ ও বিবাহ-সংক্রান্ত হাস্যরস চিত্রিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS"
+    },
+    {
+      "id": "english-lit-bcs-49-q03",
+      "question": "'I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth' the statement occurs in-",
+      "options": [
+        "Robinson Crusoe",
+        "Vanity Fair",
+        "A Doll's House",
+        "Gulliver's Travels"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Part II of Jonathan Swift's 'Gulliver's Travels' (1726), the King of Brobdingnag utters this scathing satire on human pride and corruption after hearing Gulliver's account of Europe. ব্রবডিংন্যাগের রাজা ইউরোপীয় মানুষের অহংকার, দুর্নীতি ও নৈতিক অবক্ষয়ের তীব্র সমালোচনা করে উক্তিটি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS"
+    },
+    {
+      "id": "english-lit-bcs-49-q04",
+      "question": "'Rubiyat of Khayyam' is attributed to",
+      "options": [
+        "Edward FitzGerald",
+        "Scott Fitzgerald",
+        "Thomas Fitzgerald",
+        "William Fitzgerald"
+      ],
+      "correctIndex": 0,
+      "explanation": "Edward FitzGerald translated Persian poet Omar Khayyam's quatrains into English in 1859 as 'Rubaiyat of Omar Khayyam'. পারস্যের কবি ওমর খৈয়ামের ফারসি রুবাইগুলোকে ইংরেজি কাব্যে রূপান্তর করে ফিটজেরাল্ড বিশ্বসাহিত্যে ক্লাসিক মর্যাদা এনে দেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS"
+    },
+    {
+      "id": "english-lit-bcs-49-q05",
+      "question": "Who wrote 'A Vindication of the Rights of Women'?",
+      "options": [
+        "Claire Clairmont",
+        "Marry Wollstonecraft",
+        "Mary Wollstonecraft Godwin",
+        "Mary Shelley"
+      ],
+      "correctIndex": 1,
+      "explanation": "Published in 1792 by pioneering feminist philosopher Mary Wollstonecraft, 'A Vindication of the Rights of Woman' advocates equal education and rational agency for women. মেরি ওলস্টোনক্র্যাফট এই গ্রন্থে নারীদের শিক্ষার সমঅধিকার ও যুক্তিবাদিতার পক্ষে জোরালো যুক্তি তুলে ধরেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "49th BCS"
+    }
+  ]
+}

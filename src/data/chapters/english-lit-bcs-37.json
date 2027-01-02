@@ -1,0 +1,260 @@
+{
+  "id": "english-lit-bcs-37",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "37th BCS — English Literature (15 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Literary Terms & Figures of Speech",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 37th BCS",
+  "summaryPoints": [
+    "37th BCS includes 15 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Literary Terms & Figures of Speech."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-37-fc-01",
+      "front": "'Gerontion' is a poem by —",
+      "back": "Answer: T. S. Eliot — 'Gerontion' বিখ্যাত আধুনিক কবি T. S. Eliot (1888-1965)-এর লেখা কবিতা। শ্রেষ্ঠ রচনা 'The Waste Land'-এর জন্য তিনি ১৯৪৮ সালে সাহিত্যে নোবেল পুরস্কার পান।",
+      "mnemonic": "37th BCS • T.S. Eliot",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-37-fc-02",
+      "front": "Who was written the poem 'Elegy Written in a Country Churchyard'?",
+      "back": "Answer: Thomas Gray — প্রসিদ্ধ ইংরেজ কবি Thomas Gray বন্ধু Richard West-এর মৃত্যুতে দুঃখ প্রকাশ করে অমর শোকগাথা 'Elegy Written in a Country Churchyard' রচনা করেন।",
+      "mnemonic": "37th BCS • Thomas Gray",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-37-q01",
+      "question": "'Gerontion' is a poem by —",
+      "options": [
+        "T. S. Eliot",
+        "W. B. Yeats",
+        "Matthew Arnold",
+        "Robert Browning"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Gerontion' বিখ্যাত আধুনিক কবি T. S. Eliot (1888-1965)-এর লেখা কবিতা। শ্রেষ্ঠ রচনা 'The Waste Land'-এর জন্য তিনি ১৯৪৮ সালে সাহিত্যে নোবেল পুরস্কার পান।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q02",
+      "question": "Who was written the poem 'Elegy Written in a Country Churchyard'?",
+      "options": [
+        "Thomas Gray",
+        "P. B. Shelley",
+        "Robert Frost",
+        "W. B. Yeats"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রসিদ্ধ ইংরেজ কবি Thomas Gray বন্ধু Richard West-এর মৃত্যুতে দুঃখ প্রকাশ করে অমর শোকগাথা 'Elegy Written in a Country Churchyard' রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q03",
+      "question": "Who has written the play 'Volpone'?",
+      "options": [
+        "John Webster",
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "William Shakespeare"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ben Jonson তাঁর বিখ্যাত কমেডি 'Volpone'-তে পশু উপকথা ও হাস্যরসের মাধ্যমে জীবনের লোভ-লালসা ও নীচতা তুলে ধরেছেন। তাঁর অন্যান্য নাটক: 'The Alchemist', 'Everyman in His Humour', 'Epicoene'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q04",
+      "question": "Fill in the Blank. '—' is Shakespeare last play.",
+      "options": [
+        "As you Like It",
+        "Macbeth",
+        "Tempest",
+        "Othello"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Shakespeare মোট ৩৭টি নাটক রচনা করেন; 'The Tempest' তাঁর শেষ কর্ম বা Swan song নামে পরিচিত। 'Macbeth' ও 'Othello' ট্র্যাজেডি এবং 'As You Like It' ও 'Tempest' কমেডি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q05",
+      "question": "Shakespeare composed much of his plays in what sort of verse?",
+      "options": [
+        "Alliterative verse",
+        "Sonnet form",
+        "Iambic pentameter",
+        "Maetylic Haxameter"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Shakespeare তাঁর অধিকাংশ নাটক Iambic pentameter (পাঁচ মাত্রার লাইন বা দশমাত্রিক চরণবিশিষ্ট কবিতা) ছন্দে রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q06",
+      "question": "The repetition of beginning consonant sound is known as —",
+      "options": [
+        "personification",
+        "onomatopoeia",
+        "alliteration",
+        "rhyme"
+      ],
+      "correctIndex": 2,
+      "explanation": "দুই বা ততোধিক শব্দের শুরুতে ব্যঞ্জনবর্ণের (consonant sound) পুনরাবৃত্তিকে alliteration বা অনুপ্রাস বলে (যেমন: 'Ruins seize thee, ruthless King!')।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q07",
+      "question": "What is a funny poem of five lines called?",
+      "options": [
+        "Quartet",
+        "Limerick",
+        "Sixtet",
+        "Haiku"
+      ],
+      "correctIndex": 1,
+      "explanation": "৫ লাইনের হাস্যরসাত্মক কবিতাকে Limerick বলা হয়। Haiku হলো তিন লাইনের ১৭ অক্ষরের জাপানি কবিতা এবং Quartet চারজনের একটি সংগীত দল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q08",
+      "question": "Othello gave Desdemona... as a token of love —",
+      "options": [
+        "Ring",
+        "Handkerchief",
+        "Pendant",
+        "Bangles"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Shakespeare-এর ট্র্যাজেডি 'Othello'-তে ভেনিসের Moorish Captain ওথেলো তার প্রেমিকা ও স্ত্রী Desdemona-কে ভালোবাসার নিদর্শন (token of love) হিসেবে একখানা রুমাল বা Handkerchief দিয়েছিল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q09",
+      "question": "Who wrote 'Biographia Literaria'?",
+      "options": [
+        "Lord Byron",
+        "P. B. Shelley",
+        "S. T. Coleridge",
+        "Charles Lamp"
+      ],
+      "correctIndex": 2,
+      "explanation": "Poet of Supernaturalism খ্যাত Romantic যুগের কবি Samuel Taylor Coleridge-এর সাহিত্য সমালোচনামূলক গ্রন্থ 'Biographia Literaria'। তাঁর বিখ্যাত কবিতা: 'The Rime of the Ancient Mariner', 'Kubla Khan'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q10",
+      "question": "Robert Browning was a — poet. Fill in the gap with appropriate word.",
+      "options": [
+        "Romantic",
+        "Victorian",
+        "Modern",
+        "Elizabethan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Robert Browning ছিলেন Victorian Age (1832-1901)-এর একজন গুরুত্বপূর্ণ সাহিত্যিক ও কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q11",
+      "question": "P. B. Shelley's 'Adonais' is an elegy on the death of —",
+      "options": [
+        "John Milton",
+        "S. T. Coleridge",
+        "John Keats",
+        "Lord Byron"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্রিয় বন্ধু রোমান্টিক কবি John Keats-এর অকাল মৃত্যুতে ব্যথিত হয়ে P. B. Shelley ১৮২১ সালে 'Adonais' নামে বিখ্যাত শোককবিতা (elegy) রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q12",
+      "question": "The comparison of unlike things using the words like or as is known to be —",
+      "options": [
+        "metaphor",
+        "simile",
+        "alliteration",
+        "personification"
+      ],
+      "correctIndex": 1,
+      "explanation": "দুটি ভিন্ন/বৈসাদৃশ্য জিনিসের মাঝে 'like' বা 'as' ব্যবহার করে সরাসরি বৈশিষ্ট্য উল্লেখপূর্বক তুলনা করাকে Simile বলে (যেমন: 'My love is like a red rose')।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q13",
+      "question": "'Restoration period' in English literature refers to —",
+      "options": [
+        "1560",
+        "1660",
+        "1760",
+        "1866"
+      ],
+      "correctIndex": 1,
+      "explanation": "Neo-Classical Period (1660-1798)-এর প্রথম ধাপ Restoration Period শুরু হয় ১৬৬০ সালে; এর পরে আসে Augustan Period (1700-1745) এবং Age of Sensibility (1745-1798)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q14",
+      "question": "'The Sun Also Rises' is a novel written by —",
+      "options": [
+        "Charles Dickens",
+        "Hermanne Melville",
+        "Ernest Hemingway",
+        "Thomas Hardy"
+      ],
+      "correctIndex": 2,
+      "explanation": "আমেরিকার বিখ্যাত ঔপন্যাসিক Ernest Hemingway ১৯২৬ সালে 'The Sun Also Rises' উপন্যাসটি রচনা করেন; এতে প্রথম বিশ্বযুদ্ধ পরবর্তী সামাজিক অবক্ষয় ও প্রধান চরিত্র Jake Barnes-এর কথা বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    },
+    {
+      "id": "english-lit-bcs-37-q15",
+      "question": "Which of the following is not a poetic tradition?",
+      "options": [
+        "The Epic",
+        "The Comic",
+        "The Occult",
+        "The Tragic"
+      ],
+      "correctIndex": 2,
+      "explanation": "গ্রিক দার্শনিক Aristotle কবিতাকে ৩ ভাগে ভাগ করেছেন—Comedy, Tragedy এবং Epic। কিন্তু 'The Occult' অর্থ অতিপ্রাকৃত বা supernaturalism, যা poetic tradition-এর অন্তর্ভুক্ত নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "37th BCS"
+    }
+  ]
+}

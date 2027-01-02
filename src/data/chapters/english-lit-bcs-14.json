@@ -1,0 +1,65 @@
+{
+  "id": "english-lit-bcs-14",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "14th BCS — English Literature (2 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Neoclassical & Metaphysical, American & World Literature",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 14th BCS",
+  "summaryPoints": [
+    "14th BCS includes 2 verified English Literature MCQs.",
+    "Main periods tested: Neoclassical & Metaphysical, American & World Literature."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-14-fc-01",
+      "front": "'Paradise lost' attempted to-",
+      "back": "Answer: Justify the ways of God to man — John Milton's blank-verse epic 'Paradise Lost' aims to 'justify the ways of God to men' (মানুষের প্রতি স্রষ্টার দৃষ্টিভঙ্গি ও ন্যায়বিচার প্রকাশ করা)।",
+      "mnemonic": "14th BCS • John Milton",
+      "tag": "Neoclassical & Metaphysical"
+    },
+    {
+      "id": "english-lit-bcs-14-fc-02",
+      "front": "What is the full name of the great American short story writer O' Henry?",
+      "back": "Answer: William Sydney Porter — William Sydney Porter was an acclaimed American short story writer who wrote under the pen name O' Henry (ছদ্মনাম). 'The Gift of the Magi' is one of his most famous stories।",
+      "mnemonic": "14th BCS • O. Henry",
+      "tag": "American & World Literature"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-14-q01",
+      "question": "'Paradise lost' attempted to-",
+      "options": [
+        "Justify the ways of man to God",
+        "Justify the ways of God to man",
+        "Show that the Satan and God have equal power",
+        "Explain why good and evil are necessary"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Milton's blank-verse epic 'Paradise Lost' aims to 'justify the ways of God to men' (মানুষের প্রতি স্রষ্টার দৃষ্টিভঙ্গি ও ন্যায়বিচার প্রকাশ করা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS"
+    },
+    {
+      "id": "english-lit-bcs-14-q02",
+      "question": "What is the full name of the great American short story writer O' Henry?",
+      "options": [
+        "Walt Whitman",
+        "William Sydney Porter",
+        "Marjorie Kinnam Rawlings",
+        "Mark Twain"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Sydney Porter was an acclaimed American short story writer who wrote under the pen name O' Henry (ছদ্মনাম). 'The Gift of the Magi' is one of his most famous stories।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "14th BCS"
+    }
+  ]
+}

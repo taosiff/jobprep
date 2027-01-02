@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-39",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "39th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Quotations, Epithets & Misc., Renaissance / Elizabethan",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 39th BCS",
+  "summaryPoints": [
+    "39th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Quotations, Epithets & Misc., Renaissance / Elizabethan."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-39-fc-01",
+      "front": "'To be, or not to be — that is the question,' — is a famous soliloquy from, —",
+      "back": "Answer: Hamlet — One of the seven soliloquies in William Shakespeare's revenge tragedy 'Hamlet', spoken by Prince Hamlet and reflecting his deep indecisiveness. (William Shakespeare-এর রিভেঞ্জ ট্র্",
+      "mnemonic": "39th BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    },
+    {
+      "id": "english-lit-bcs-39-fc-02",
+      "front": "'A Christmas Carol' is a — by Charles Dickens.",
+      "back": "Answer: short novel — 'A Christmas Carol' is a famous short novel (novella) by Charles Dickens, published in 1843. (Charles Dickens-এর বিখ্যাত Short novel বা উপন্যাসিকা হলো 'A Christmas Carol', যা ১৮৪৩ ",
+      "mnemonic": "39th BCS • Charles Dickens",
+      "tag": "Victorian Period"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-39-q01",
+      "question": "'To be, or not to be — that is the question,' — is a famous soliloquy from, —",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "King Lear",
+        "Othello"
+      ],
+      "correctIndex": 0,
+      "explanation": "One of the seven soliloquies in William Shakespeare's revenge tragedy 'Hamlet', spoken by Prince Hamlet and reflecting his deep indecisiveness. (William Shakespeare-এর রিভেঞ্জ ট্র্যাজেডি 'Hamlet'-এ মোট ৭টি Soliloquy-র মধ্যে এটি অন্যতম, যা হ্যামলেটের সিদ্ধান্তহীনতার বহিঃপ্রকাশ।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS"
+    },
+    {
+      "id": "english-lit-bcs-39-q02",
+      "question": "'A Christmas Carol' is a — by Charles Dickens.",
+      "options": [
+        "Ballad",
+        "sketch story",
+        "historical novel",
+        "short novel"
+      ],
+      "correctIndex": 3,
+      "explanation": "'A Christmas Carol' is a famous short novel (novella) by Charles Dickens, published in 1843. (Charles Dickens-এর বিখ্যাত Short novel বা উপন্যাসিকা হলো 'A Christmas Carol', যা ১৮৪৩ সালে প্রকাশিত হয়।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS"
+    },
+    {
+      "id": "english-lit-bcs-39-q03",
+      "question": "A person who believes that laws and governments are not necessary is known as—",
+      "options": [
+        "an extremist",
+        "a militant",
+        "an anarchist",
+        "a terrorist"
+      ],
+      "correctIndex": 2,
+      "explanation": "An anarchist is a person who believes that laws and governments are unnecessary, whereas an extremist is চরমপন্থী, a militant is যুদ্ধরত সৈনিক, and a terrorist is সন্ত্রাসবাদী। (Anarchist অর্থ নৈরাজ্যবাদী, যিনি আইন ও সরকারের প্রয়োজন নেই বলে বিশ্বাস করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS"
+    },
+    {
+      "id": "english-lit-bcs-39-q04",
+      "question": "Love for the whole world is called —",
+      "options": [
+        "misanthropy",
+        "philanthropy",
+        "misogyny",
+        "benevolence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Philanthropy means love for all mankind, whereas misanthropy is hatred of mankind, misogyny is hatred of women, and benevolence is kindness/generosity. (Philanthropy অর্থ বিশ্বপ্রেম বা মানবপ্রেম; misanthropy মানববিদ্বেষ, misogyny নারীবিদ্বেষ এবং benevolence দানশীলতা।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS"
+    },
+    {
+      "id": "english-lit-bcs-39-q05",
+      "question": "When we want to mean a government by the richest class we use the term —",
+      "options": [
+        "Oligarchy",
+        "Plutocracy",
+        "Cryptocracy",
+        "Aristocracy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plutocracy means government by the richest class, whereas Oligarchy is rule by a small group, Cryptocracy is hidden rule, and Aristocracy is government by nobles/royal blood. (Plutocracy অর্থ ধনিকতন্ত্র বা ধনী শ্রেণির শাসন; Oligarchy গোষ্ঠীশাসন, Cryptocracy গুপ্তশাসন এবং Aristocracy অভিজাততন্ত্র।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "39th BCS"
+    }
+  ]
+}

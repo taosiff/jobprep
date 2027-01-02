@@ -1,0 +1,80 @@
+{
+  "id": "english-lit-bcs-10",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "10th BCS — English Literature (3 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: American & World Literature, Modern & Postmodern",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 10th BCS",
+  "summaryPoints": [
+    "10th BCS includes 3 verified English Literature MCQs.",
+    "Main periods tested: American & World Literature, Modern & Postmodern."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-10-fc-01",
+      "front": "Who is the author of 'Animal Farm'?",
+      "back": "Answer: George Orwell — George Orwell (real name Eric Arthur Blair, 1903–1950) wrote the allegorical anti-Soviet novel 'Animal Farm' (1945) as well as 'Burmese Days' and 'Nineteen Eighty-Four' (রূপকধর্মী ",
+      "mnemonic": "10th BCS • George Orwell",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-10-fc-02",
+      "front": "Who is the author of 'India Wins Freedom'?",
+      "back": "Answer: Abul Kalam Azad — 'India Wins Freedom' is an autobiographical historical account by Maulana Abul Kalam Azad, India's first Education Minister, detailing British rule and Indian independence (ভারতীয় ",
+      "mnemonic": "10th BCS • Abul Kalam Azad",
+      "tag": "American & World Literature"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-10-q01",
+      "question": "Who is the author of 'Animal Farm'?",
+      "options": [
+        "Thomas More",
+        "George Orwell",
+        "Boris Pasternak",
+        "Charles Dicken"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Orwell (real name Eric Arthur Blair, 1903–1950) wrote the allegorical anti-Soviet novel 'Animal Farm' (1945) as well as 'Burmese Days' and 'Nineteen Eighty-Four' (রূপকধর্মী উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS"
+    },
+    {
+      "id": "english-lit-bcs-10-q02",
+      "question": "Who is the author of 'India Wins Freedom'?",
+      "options": [
+        "Mahatma Gandhi",
+        "J. L. Nehru",
+        "Abul Kalam Azad",
+        "Moulana Akram Khan"
+      ],
+      "correctIndex": 2,
+      "explanation": "'India Wins Freedom' is an autobiographical historical account by Maulana Abul Kalam Azad, India's first Education Minister, detailing British rule and Indian independence (ভারতীয় উপমহাদেশের স্বাধীনতা সংগ্রামের ইতিহাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS"
+    },
+    {
+      "id": "english-lit-bcs-10-q03",
+      "question": "Who is the author of 'A Farewell to Arms'?",
+      "options": [
+        "H.G. Wells",
+        "George Orwell",
+        "Thomas Hardy",
+        "Ernest Hemingway"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ernest Hemingway wrote 'A Farewell to Arms' (1929), 'The Sun Also Rises' (1926), 'For Whom the Bell Tolls' (1940), and 'The Old Man and the Sea' (1952), winning the Nobel Prize in Literature in 1954।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "10th BCS"
+    }
+  ]
+}

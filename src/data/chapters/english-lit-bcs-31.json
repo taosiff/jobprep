@@ -1,0 +1,65 @@
+{
+  "id": "english-lit-bcs-31",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "31st BCS — English Literature (2 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Modern & Postmodern, Literary Terms & Figures of Speech",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 31st BCS",
+  "summaryPoints": [
+    "31st BCS includes 2 verified English Literature MCQs.",
+    "Main periods tested: Modern & Postmodern, Literary Terms & Figures of Speech."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-31-fc-01",
+      "front": "'One day women will have what has so long been denied them — leisure, money and room to themselves.'",
+      "back": "Answer: Liberty — Quoted from Virginia Woolf's (1882–1941) famous essay 'A Room of One's Own' (1929). Here 'room' symbolizes women's liberty (নারীর স্বাধীনতা) and independence.",
+      "mnemonic": "31st BCS • Virginia Woolf",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-31-fc-02",
+      "front": "A formal composition or speech expressing high praise of somebody —",
+      "back": "Answer: eulogy — Eulogy (উচ্চ প্রশংসা) is a formal speech or piece of writing praising someone highly (বক্তৃতা বা লিখিতভাবে কারও উচ্চ প্রশংসা করা). Elegy is শোকগাথা, caricature is ব্যঙ্গচিত্র, and ",
+      "mnemonic": "31st BCS • Literary Terms & Devices",
+      "tag": "Literary Terms & Figures of Speech"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-31-q01",
+      "question": "'One day women will have what has so long been denied them — leisure, money and room to themselves.'",
+      "options": [
+        "Space",
+        "Liberty",
+        "Office",
+        "Capability"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quoted from Virginia Woolf's (1882–1941) famous essay 'A Room of One's Own' (1929). Here 'room' symbolizes women's liberty (নারীর স্বাধীনতা) and independence.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS"
+    },
+    {
+      "id": "english-lit-bcs-31-q02",
+      "question": "A formal composition or speech expressing high praise of somebody —",
+      "options": [
+        "elegy",
+        "eulogy",
+        "caricature",
+        "exaggeration"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eulogy (উচ্চ প্রশংসা) is a formal speech or piece of writing praising someone highly (বক্তৃতা বা লিখিতভাবে কারও উচ্চ প্রশংসা করা). Elegy is শোকগাথা, caricature is ব্যঙ্গচিত্র, and exaggeration is অতিরঞ্জন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "31st BCS"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "english-lit-bcs-15",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "15th BCS — English Literature (6 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Literary Terms & Figures of Speech, Romantic Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 15th BCS",
+  "summaryPoints": [
+    "15th BCS includes 6 verified English Literature MCQs.",
+    "Main periods tested: Literary Terms & Figures of Speech, Romantic Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-15-fc-01",
+      "front": "Which of the following ages in literary history is the latest?",
+      "back": "Answer: The Georgian Age — The Georgian Age (1910–1936), part of the Modern Period, is the latest among the options (আধুনিক যুগের অন্তর্গত সর্বশেষ যুগ). Chronology: Restoration (1660–1700), Augustan (1700–17",
+      "mnemonic": "15th BCS • Literary Terms & Devices",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-15-fc-02",
+      "front": "The first English Dictionary was compiled by-",
+      "back": "Answer: Samuel Johnson — Samuel Johnson (1709–1784) compiled 'A Dictionary of the English Language' in 1755 after nine years of labour (সর্বপ্রথম ইংরেজি অভিধান সংকলন করেন)।",
+      "mnemonic": "15th BCS • Samuel Johnson",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-15-q01",
+      "question": "Which of the following ages in literary history is the latest?",
+      "options": [
+        "The Augustan Age",
+        "The Victorian Age",
+        "The Georgian Age",
+        "The Restoration Age"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Georgian Age (1910–1936), part of the Modern Period, is the latest among the options (আধুনিক যুগের অন্তর্গত সর্বশেষ যুগ). Chronology: Restoration (1660–1700), Augustan (1700–1745), Victorian (1832–1901), Georgian (1910–1936)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    },
+    {
+      "id": "english-lit-bcs-15-q02",
+      "question": "The first English Dictionary was compiled by-",
+      "options": [
+        "Izaak Walton",
+        "Samuel Johnson",
+        "Samuel Butler",
+        "Sir Thomas Browne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Samuel Johnson (1709–1784) compiled 'A Dictionary of the English Language' in 1755 after nine years of labour (সর্বপ্রথম ইংরেজি অভিধান সংকলন করেন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    },
+    {
+      "id": "english-lit-bcs-15-q03",
+      "question": "The 'Poet Laureate' is-",
+      "options": [
+        "the best poet of the century",
+        "a winner of the Nobel prize in poetry",
+        "the Court poet of England",
+        "a classical poet"
+      ],
+      "correctIndex": 2,
+      "explanation": "Poet Laureate means England's royal/court poet appointed by the monarch to compose poems for national occasions (ইংল্যান্ডের রাজকবি বা Court Poet of England)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    },
+    {
+      "id": "english-lit-bcs-15-q04",
+      "question": "Which of the following school of literary writings is connected with a medical theory?",
+      "options": [
+        "Comedy of manners",
+        "Theatre of the absurd",
+        "Heroic Tragedy",
+        "Comedy of Humours"
+      ],
+      "correctIndex": 3,
+      "explanation": "Comedy of Humours, pioneered by Ben Jonson, is based on the ancient medical theory of the four bodily fluids/humours affecting human temperament (চিকিৎসাবিজ্ঞানের তত্ত্বের সাথে সম্পর্কিত সাহিত্যধারা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    },
+    {
+      "id": "english-lit-bcs-15-q05",
+      "question": "Who of the following was both a poet and painter?",
+      "options": [
+        "Keats",
+        "Donne",
+        "Blake",
+        "Spenser"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Blake, a precursor of Romanticism (Pre-Romantic Age), was both a poet and a painter (কবি ও চিত্রকর). His famous works include 'Songs of Innocence' and 'Songs of Experience'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    },
+    {
+      "id": "english-lit-bcs-15-q06",
+      "question": "Who wrote 'Beauty is truth, truth beauty'?",
+      "options": [
+        "Shakespeare",
+        "Wordsworth",
+        "Keats",
+        "Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "Written by John Keats ('Poet of Beauty') in the closing stanza of his famous poem 'Ode on a Grecian Urn' (কবিতার শেষ স্তবকে এই বিখ্যাত উক্তিটি করেন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "15th BCS"
+    }
+  ]
+}

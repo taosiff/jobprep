@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-16",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "16th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Literary Terms & Figures of Speech, Renaissance / Elizabethan",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 16th BCS",
+  "summaryPoints": [
+    "16th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Literary Terms & Figures of Speech, Renaissance / Elizabethan."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-16-fc-01",
+      "front": "Shakespeare is known mostly for his-",
+      "back": "Answer: plays — William Shakespeare (1564–1616), England's national poet, is most famous for his plays (নাটকের জন্যই সর্বাধিক পরিচিত). He wrote 37 plays, 154 sonnets, and 3 narrative poems, but no",
+      "mnemonic": "16th BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    },
+    {
+      "id": "english-lit-bcs-16-fc-02",
+      "front": "A Person who writes about his own life writes –",
+      "back": "Answer: an autobiography — Autobiography (আত্মজীবনী) is a life story written by the person himself/herself, whereas biography is written by someone else, chronicle records historical events in order, and dia",
+      "mnemonic": "16th BCS • Literary Terms & Devices",
+      "tag": "Literary Terms & Figures of Speech"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-16-q01",
+      "question": "Shakespeare is known mostly for his-",
+      "options": [
+        "poetry",
+        "novels",
+        "autobiography",
+        "plays"
+      ],
+      "correctIndex": 3,
+      "explanation": "William Shakespeare (1564–1616), England's national poet, is most famous for his plays (নাটকের জন্যই সর্বাধিক পরিচিত). He wrote 37 plays, 154 sonnets, and 3 narrative poems, but no novels or autobiography।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS"
+    },
+    {
+      "id": "english-lit-bcs-16-q02",
+      "question": "A Person who writes about his own life writes –",
+      "options": [
+        "chronicle",
+        "an autobiography",
+        "a diary",
+        "a biography"
+      ],
+      "correctIndex": 1,
+      "explanation": "Autobiography (আত্মজীবনী) is a life story written by the person himself/herself, whereas biography is written by someone else, chronicle records historical events in order, and diary is a daily journal (দিনলিপি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS"
+    },
+    {
+      "id": "english-lit-bcs-16-q03",
+      "question": "A fantasy is – .",
+      "options": [
+        "an imaginary story",
+        "a funny film",
+        "a history record",
+        "a real-life event"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fantasy means অলীক বা কাল্পনিক গল্প (an imaginary story), distinct from a funny film (মজাদার চলচ্চিত্র), history record (ইতিহাস সংরক্ষণ), or real-life event (বাস্তব জীবনের ঘটনা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS"
+    },
+    {
+      "id": "english-lit-bcs-16-q04",
+      "question": "In which century was the Victorian Period?",
+      "options": [
+        "17th century",
+        "18th century",
+        "19th century",
+        "20th century"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Victorian Period (1832–1901), named after Queen Victoria, belongs to the 19th century (উনবিংশ শতাব্দীর অন্তর্গত; ১৮০০ সালকে 19th century ধরা হয়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS"
+    },
+    {
+      "id": "english-lit-bcs-16-q05",
+      "question": "Which of the following is a correct proverb?",
+      "options": [
+        "Fools rush in where angels fear to tread",
+        "Fools rush in where an angel fears to tread",
+        "A fool rushes in where an angel fears to tread",
+        "Fools rush in where the angels fear to tread"
+      ],
+      "correctIndex": 0,
+      "explanation": "Originating from Neo-classical poet Alexander Pope's 'An Essay on Criticism' (1711), the correct proverb is 'Fools rush in where angels fear to tread' (জ্ঞানী যেথা ভয় পায় মূর্খ সেথা আগে ধায়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "16th BCS"
+    }
+  ]
+}

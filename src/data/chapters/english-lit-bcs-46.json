@@ -1,0 +1,185 @@
+{
+  "id": "english-lit-bcs-46",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "46th BCS — English Literature (10 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Neoclassical & Metaphysical",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 46th BCS",
+  "summaryPoints": [
+    "46th BCS includes 10 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Neoclassical & Metaphysical."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-46-fc-01",
+      "front": "The two cities in 'A Tale of Two Cities' are –",
+      "back": "Answer: London and Paris — ভিক্টোরিয়ান ঔপন্যাসিক Charles Dickens-এর ফরাসি বিপ্লবের প্রেক্ষাপটে রচিত ঐতিহাসিক উপন্যাস 'A Tale of Two Cities'-এ দুটি শহর বলতে London (স্থিতিশীলতা ও শৃঙ্খলা) এবং Paris (বিপ্লব ও",
+      "mnemonic": "46th BCS • Charles Dickens",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-46-fc-02",
+      "front": "The line 'Frailty, thou name is woman' occurs in Shakespeare's play –",
+      "back": "Answer: Hamlet — William Shakespeare-এর Revenge Tragedy 'Hamlet'-এ নায়ক হ্যামলেট তাঁর প্রথম স্বগতোক্তিতে উক্তিটি করেন। বাবার মৃত্যুর পর মা গারট্রুড চাচা ক্লডিয়াসকে বিয়ে করায় হ্যামলেট ক্ষুব্ধ হয",
+      "mnemonic": "46th BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-46-q01",
+      "question": "The two cities in 'A Tale of Two Cities' are –",
+      "options": [
+        "London and Manchester",
+        "London and Paris",
+        "Paris and New York",
+        "Paris and Geneva"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভিক্টোরিয়ান ঔপন্যাসিক Charles Dickens-এর ফরাসি বিপ্লবের প্রেক্ষাপটে রচিত ঐতিহাসিক উপন্যাস 'A Tale of Two Cities'-এ দুটি শহর বলতে London (স্থিতিশীলতা ও শৃঙ্খলা) এবং Paris (বিপ্লব ও বিশৃঙ্খলা)-কে বোঝানো হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q02",
+      "question": "The line 'Frailty, thou name is woman' occurs in Shakespeare's play –",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "Othello",
+        "King Lear"
+      ],
+      "correctIndex": 0,
+      "explanation": "William Shakespeare-এর Revenge Tragedy 'Hamlet'-এ নায়ক হ্যামলেট তাঁর প্রথম স্বগতোক্তিতে উক্তিটি করেন। বাবার মৃত্যুর পর মা গারট্রুড চাচা ক্লডিয়াসকে বিয়ে করায় হ্যামলেট ক্ষুব্ধ হয়ে নারী জাতির দুর্বলতাকে ধিক্কার জানান।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q03",
+      "question": "Who of the following complied an English Dictionary?",
+      "options": [
+        "Samuel Johnson",
+        "T. S. Eliot",
+        "John Dryden",
+        "William Congreve"
+      ],
+      "correctIndex": 0,
+      "explanation": "ইংরেজি সাহিত্যের বিখ্যাত অভিধান প্রণেতা (First Lexicographer in English) Dr. Samuel Johnson দীর্ঘ ৯ বছর পরিশ্রমের পর ১৭৫৫ সালে 'A Dictionary of the English Language' নামে প্রথম ইংরেজি অভিধান প্রণয়ন করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q04",
+      "question": "Which is not a poetry form?",
+      "options": [
+        "Sonnet",
+        "Ballad",
+        "Tale",
+        "Epic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tale (গল্প বা উপাখ্যান) কবিতার কোনো রূপ (Poetry form) নয়। অন্যদিকে Sonnet (১৪ লাইনের গীতিকবিতা), Ballad (ছোট বর্ণনামূলক কবিতা) ও Epic (সুদীর্ঘ বর্ণনামূলক মহাকাব্য) কবিতার রূপ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q05",
+      "question": "'I am a man more sinned against than sinning,' This is uttered by–",
+      "options": [
+        "Horatio",
+        "Hamlet",
+        "King Lear",
+        "Macbeth"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Shakespeare-এর ট্র্যাজেডি 'King Lear'-এ রাজা Lear স্বয়ং উক্তিটি করেন। এর অর্থ—আমি যতটা অন্যায় করেছি, তার চেয়ে অনেক বেশি অন্যায় আমার প্রতি করা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q06",
+      "question": "Which event influenced the literature of the Romantic period?",
+      "options": [
+        "French Revolution",
+        "Industrial Revolutions",
+        "Russian Revolution",
+        "Hundred Years War"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৭৯৮ সালে Wordsworth ও Coleridge-এর 'Lyrical Ballads' প্রকাশের মাধ্যমে সূচিত Romantic যুগের কবিরা French Revolution (ফরাসি বিপ্লব) দ্বারা গভীরভাবে অনুপ্রাণিত হয়েছিলেন; তাই এ যুগকে 'The Age of Revolution' বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q07",
+      "question": "The author of 'A Farewell to Arms' is–",
+      "options": [
+        "Somerset Maughan",
+        "Ernest Hemingway",
+        "D. H. Lawrence",
+        "Jane Austen"
+      ],
+      "correctIndex": 1,
+      "explanation": "'A Farewell to Arms' আমেরিকান লেখক Ernest Hemingway-এর আত্মজীবনীমূলক ও যুদ্ধবিরোধী উপন্যাস। তাঁর অন্যান্য বিখ্যাত উপন্যাস হলো 'The Sun Also Rises', 'For Whom the Bell Tolls', 'The Old Man and the Sea' ইত্যাদি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q08",
+      "question": "Who is the most famous satirist in English literature?",
+      "options": [
+        "Alexander Pope",
+        "Jonathan Swift",
+        "John Dryden",
+        "William Wordsworth"
+      ],
+      "correctIndex": 1,
+      "explanation": "ইংরেজি সাহিত্যের সবচেয়ে বিখ্যাত ব্যঙ্গ-রচয়িতা (Most famous satirist) হলেন Jonathan Swift। অন্যদিকে Alexander Pope 'Mock-heroic poet', John Dryden 'Father of English Criticism' এবং William Wordsworth 'Poet of Nature' নামে পরিচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q09",
+      "question": "Which period is known as 'The Golden Age of English Literature'?",
+      "options": [
+        "The Victorian Age",
+        "The Elizabethan Age",
+        "The Eighteen century",
+        "The Restoration period"
+      ],
+      "correctIndex": 1,
+      "explanation": "রেনেসাঁ ও প্রোটেস্ট্যান্ট রিফর্মেশনের প্রভাবে সমৃদ্ধ Elizabethan Age-কে 'The Golden Age of English Literature' বলা হয়। এ যুগকে 'A Nest of Singing Birds' বা 'An Age of Original Romanticism'-ও বলা হয়ে থাকে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    },
+    {
+      "id": "english-lit-bcs-46-q10",
+      "question": "Which novel is written by an Indian novelist?",
+      "options": [
+        "The Ministry of Utmost Happiness",
+        "The Return of the Native",
+        "Things Fall Apart",
+        "Heart of Darkness"
+      ],
+      "correctIndex": 0,
+      "explanation": "'The Ministry of Utmost Happiness' ভারতীয় ঔপন্যাসিক Arundhati Roy রচিত। অন্যগুলোর মধ্যে 'The Return of the Native' Thomas Hardy (ব্রিটিশ), 'Things Fall Apart' Chinua Achebe (নাইজেরিয়ান) এবং 'Heart of Darkness' Joseph Conrad-এর লেখা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "46th BCS"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-48",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "48th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Romantic Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 48th BCS",
+  "summaryPoints": [
+    "48th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Romantic Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-48-fc-01",
+      "front": "Doctor Faustus is —",
+      "back": "Answer: a tragedy — 'Doctor Faustus' (published 1604) is a famous five-act Elizabethan tragedy by Christopher Marlowe about a scholar who sells his soul to Lucifer for 24 years of unlimited power and ",
+      "mnemonic": "48th BCS • Christopher Marlowe",
+      "tag": "Renaissance / Elizabethan"
+    },
+    {
+      "id": "english-lit-bcs-48-fc-02",
+      "front": "John Keats wrote-",
+      "back": "Answer: Ode on a Grecian Urn — John Keats wrote the famous Pindaric ode 'Ode on a Grecian Urn' (1820), ending with 'Beauty is truth, truth beauty'. অপর অপশনগুলোর মধ্যে 'Ode to the West Wind' শেলির, 'Tintern Abbe",
+      "mnemonic": "48th BCS • John Keats",
+      "tag": "Romantic Period"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-48-q01",
+      "question": "Doctor Faustus is —",
+      "options": [
+        "a comedy",
+        "a tragedy",
+        "a historical novel",
+        "an absurd play"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Doctor Faustus' (published 1604) is a famous five-act Elizabethan tragedy by Christopher Marlowe about a scholar who sells his soul to Lucifer for 24 years of unlimited power and knowledge. অহংকার ও অতি-আকাঙ্ক্ষার করুণ পরিণতি নিয়ে রচিত এই নাটককে 'The first great tragedy of the Elizabethan age' বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS"
+    },
+    {
+      "id": "english-lit-bcs-48-q02",
+      "question": "John Keats wrote-",
+      "options": [
+        "Ode to the West Wind",
+        "Ode on a Grecian Urn",
+        "Tintern Abbey",
+        "The Ancient Mariner"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Keats wrote the famous Pindaric ode 'Ode on a Grecian Urn' (1820), ending with 'Beauty is truth, truth beauty'. অপর অপশনগুলোর মধ্যে 'Ode to the West Wind' শেলির, 'Tintern Abbey' ওয়ার্ডসওয়ার্থের এবং 'The Ancient Mariner' কোলরিজের রচনা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS"
+    },
+    {
+      "id": "english-lit-bcs-48-q03",
+      "question": "Who composed 'Paradise Lost'?",
+      "options": [
+        "John Donne",
+        "John Dryden",
+        "John Keats",
+        "John Milton"
+      ],
+      "correctIndex": 3,
+      "explanation": "John Milton composed the 12-book blank-verse epic 'Paradise Lost' (1667) to 'justify the ways of God to men', depicting Satan's rebellion and the fall of Adam and Eve. অমিত্রাক্ষর ছন্দে রচিত এই মহাকাব্যে আদম ও ইভের স্বর্গপতন ও শয়তানের বিদ্রোহের কাহিনী বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS"
+    },
+    {
+      "id": "english-lit-bcs-48-q04",
+      "question": "Charles Dickens was an English — .",
+      "options": [
+        "Poet",
+        "Playwright",
+        "Politician",
+        "Novelist"
+      ],
+      "correctIndex": 3,
+      "explanation": "Charles Dickens was a foremost novelist of the Victorian Age, renowned for depicting poverty and social injustice in works such as 'David Copperfield', 'A Tale of Two Cities', and 'Great Expectations'. ভিক্টোরিয়ান যুগের এই প্রখ্যাত ঔপন্যাসিক সমাজের দারিদ্র্য ও বৈষম্যের বাস্তব চিত্র তুলে ধরেছেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS"
+    },
+    {
+      "id": "english-lit-bcs-48-q05",
+      "question": "Lord of the Flies was written by —.",
+      "options": [
+        "William Shakespeare",
+        "William Wordsowrth",
+        "William Golding",
+        "T. S. Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Lord of the Flies' (1954) is a symbolic allegorical novel by Nobel laureate William Golding examining the savagery beneath human civilization. সভ্যতার মুখোশের আড়ালে লুকিয়ে থাকা মানুষের বর্বরতা ও নৈতিক দ্বন্দ্ব বিশ্লেষণের জন্য গোল্ডিং ১৯৮৩ সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "48th BCS"
+    }
+  ]
+}

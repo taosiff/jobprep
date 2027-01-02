@@ -1,0 +1,260 @@
+{
+  "id": "english-lit-bcs-40",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "40th BCS — English Literature (15 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Victorian Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 40th BCS",
+  "summaryPoints": [
+    "40th BCS includes 15 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Victorian Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-40-fc-01",
+      "front": "'The Rape of the Lock' by Alexander Pope is a/an –",
+      "back": "Answer: mock-heroic poem — 'The Rape of the Lock' is a famous mock-heroic narrative poem by Augustan poet Alexander Pope that satirizes a trivial incident—the Baron cutting a lock of Belinda's hair—using gra",
+      "mnemonic": "40th BCS • Alexander Pope",
+      "tag": "Neoclassical & Metaphysical"
+    },
+    {
+      "id": "english-lit-bcs-40-fc-02",
+      "front": "Which of the following is not an American poet?",
+      "back": "Answer: W. B. Yeats — W. B. Yeats was a famous Irish poet and dramatist, whereas Robert Frost, Emily Dickinson, and Langston Hughes were all American poets. (W. B. Yeats ছিলেন বিখ্যাত আইরিশ কবি ও নাট্যক",
+      "mnemonic": "40th BCS • W.B. Yeats",
+      "tag": "American & World Literature"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-40-q01",
+      "question": "'The Rape of the Lock' by Alexander Pope is a/an –",
+      "options": [
+        "epic",
+        "ballad",
+        "mock-heroic poem",
+        "elegy"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Rape of the Lock' is a famous mock-heroic narrative poem by Augustan poet Alexander Pope that satirizes a trivial incident—the Baron cutting a lock of Belinda's hair—using grand epic style. (অগাস্টান যুগের প্রধান কবি Alexander Pope-এর বিখ্যাত mock-heroic poem 'The Rape of the Lock', যেখানে বেলিন্ডার চুলের বেণী কেটে নেওয়ার তুচ্ছ ঘটনাকে মহাকাব্যিক ভঙ্গিতে ব্যঙ্গ করা হয়েছে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q02",
+      "question": "Which of the following is not an American poet?",
+      "options": [
+        "Robert Frost",
+        "W. B. Yeats",
+        "Emily Dickinson",
+        "Langston Hughes"
+      ],
+      "correctIndex": 1,
+      "explanation": "W. B. Yeats was a famous Irish poet and dramatist, whereas Robert Frost, Emily Dickinson, and Langston Hughes were all American poets. (W. B. Yeats ছিলেন বিখ্যাত আইরিশ কবি ও নাট্যকার; বাকি তিনজন—Robert Frost, Emily Dickinson ও Langston Hughes—আমেরিকান কবি।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q03",
+      "question": "William Shakespeare was born in –",
+      "options": [
+        "1616",
+        "1664",
+        "1564",
+        "1493"
+      ],
+      "correctIndex": 2,
+      "explanation": "William Shakespeare was born on 23 April 1564 in Stratford-upon-Avon, England, and is honored as the 'Bard of Avon' and National Poet of England. (ইংল্যান্ডের জাতীয় কবি ও 'Bard of Avon' খ্যাত William Shakespeare ১৫৬৪ সালের ২৩ এপ্রিল Stratford-upon-Avon শহরে জন্মগ্রহণ করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q04",
+      "question": "Tennyson's 'In Memoriam' is an elegy on the death of –",
+      "options": [
+        "John Milton",
+        "John Keats",
+        "Arthur Henry Hallam",
+        "Sydney Smith"
+      ],
+      "correctIndex": 2,
+      "explanation": "Victorian poet Alfred Tennyson wrote the elegy 'In Memoriam' (1850), originally titled 'The Way of the Soul', mourning the death of his close friend Arthur Henry Hallam. (ভিক্টোরিয়ান কবি Alfred Tennyson ১৮৫০ সালে তাঁর প্রিয় বন্ধু Arthur Henry Hallam-এর মৃত্যুতে 'In Memoriam' শোকগাথাটি রচনা করেন; এর পূর্ব শিরোনাম ছিল 'The Way of the Soul'।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q05",
+      "question": "'Sweet Helen' make me immortal with a kiss' The sentence has been taken from the play–",
+      "options": [
+        "Romeo and Juliet",
+        "Caesar and Cleopatra",
+        "Doctor Faustus",
+        "Antony and Cleopatra"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spoken by Doctor Faustus in Christopher Marlowe's blank-verse tragedy 'Doctor Faustus' when Mephistopheles conjures Helen of Troy using black magic. (Christopher Marlowe-এর অমিত্রাক্ষর ছন্দে লেখা 'Doctor Faustus' নাটকে মেফিস্টোফিলিসের সাহায্যে হেলেনকে হাজির করার পর তার সৌন্দর্যে মুগ্ধ হয়ে ফস্টাস এ উক্তি করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q06",
+      "question": "'What's in a name? That which we call a rose by and other name Would smell as sweet'– Who said this?",
+      "options": [
+        "Juliet",
+        "Romeo",
+        "Portia",
+        "Rosalind"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spoken by Juliet in William Shakespeare's tragedy 'Romeo and Juliet', conveying that Romeo's family name does not diminish his true worth or her love for him. (Shakespeare-এর বিখ্যাত ট্র্যাজেডি 'Romeo and Juliet' নাটকে নায়িকা জুলিয়েট নাম বা বংশখ্যাতি উপেক্ষা করে রোমিওর প্রতি ভালোবাসা প্রকাশ করতে গিয়ে এই উক্তি করে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q07",
+      "question": "'Man's love is of man's life a thing apart, 'This woman's whole existence.' – This is taken from the poem of —",
+      "options": [
+        "P. B. Shelley",
+        "Lord Byron",
+        "John Keats",
+        "Edmund Spenser"
+      ],
+      "correctIndex": 1,
+      "explanation": "This famous line is taken from the Romantic 'Rebel Poet' Lord Byron's poem 'Don Juan'. (রোমান্টিক যুগের বিদ্রোহী কবি Lord Byron-এর রচিত 'Don Juan' কবিতা থেকে এই বিখ্যাত লাইনটি নেওয়া হয়েছে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q08",
+      "question": "Who translated the 'Rubaiyat of Omar Khyam' into English?",
+      "options": [
+        "Thomas Carlyle",
+        "Edward Fitzgerald",
+        "D. G. Rossetti",
+        "William Thackeray"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 1859, Victorian English poet Edward Fitzgerald translated the Persian 'Rubaiyat' of Omar Khayyam into English; Kazi Nazrul Islam later translated it into Bengali in 1959. (১৮৫৯ সালে ইংরেজ কবি এডওয়ার্ড ফিটজেরাল্ড পারস্য কবি ওমর খৈয়ামের 'রুবাই' ইংরেজিতে অনুবাদ করেন; পরে কাজী নজরুল ইসলাম বাংলায় অনুবাদ করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q09",
+      "question": "'Ulysses' is a novel written by –",
+      "options": [
+        "Joseph Conrad",
+        "Thomas Hardy",
+        "Charles Dickens",
+        "James Joyce"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Ulysses' as a modernist novel was written by James Joyce, whereas the poem 'Ulysses' was written by Alfred Tennyson. ('Ulysses' উপন্যাসটি লিখেছেন James Joyce, আর একই নামের কবিতাটি লিখেছেন Alfred Tennyson।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q10",
+      "question": "The Short story 'The Diamond Necklace' was written by –",
+      "options": [
+        "Guy de Maupassant",
+        "O Henry",
+        "Somerset Maugham",
+        "George Orwell"
+      ],
+      "correctIndex": 0,
+      "explanation": "'The Diamond Necklace' (1884) is a famous short story by French writer Guy de Maupassant depicting an ambitious woman ruined by vanity; his other works include 'Suicides' (1880) and 'Useless Beauty' (1890). (প্রখ্যাত ফরাসি লেখক Guy de Maupassant রচিত 'The Diamond Necklace' (১৮৮৪) ছোটগল্পটিতে এক নারীর বিলাসিতার কারণে নিঃস্ব হওয়ার কাহিনী বর্ণিত হয়েছে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q11",
+      "question": "'All the perfumes of Arabia will not sweeten this little hand' – who said this?",
+      "options": [
+        "Macbeth",
+        "Lady Macbeth",
+        "Lady Macduff",
+        "Macduff"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spoken by Lady Macbeth while sleepwalking in William Shakespeare's tragedy 'Macbeth', haunted by guilt over the murder of King Duncan. (Shakespeare-এর 'Macbeth' নাটকে রাজা ডানকানকে হত্যার পর অনুশোচনায় মানসিক ভারসাম্য হারিয়ে ঘুমের ঘোরে Lady Macbeth এই উক্তিটি করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q12",
+      "question": "'Where are the songs of Spring? Ay, where are they? Think not of them, thou hast thy music too.'– who wrote this?",
+      "options": [
+        "William Wordsworth",
+        "Robert Browning",
+        "John Keats",
+        "Samuel Coleridge"
+      ],
+      "correctIndex": 2,
+      "explanation": "These lines are from Romantic poet John Keats' ode 'To Autumn', reassuring autumn that it has its own rich music and beauty. (রোমান্টিক যুগের 'Poet of Beauty' John Keats তাঁর 'To Autumn' কবিতায় শরৎ ঋতুকে উদ্দেশ্য করে এই চরণ দুটি লিখেছেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q13",
+      "question": "Who is the central character of 'Wuthering Heights' by Emily Bronte?",
+      "options": [
+        "Mr. Earnshaw",
+        "Catherine",
+        "Heathcliff",
+        "Hindley Earnshaw"
+      ],
+      "correctIndex": 2,
+      "explanation": "Published in 1847 under the pseudonym Ellis Bell, Emily Bronte's novel 'Wuthering Heights' has Heathcliff as its central character, alongside Catherine, Edgar Linton, and Nelly Dean. (Ellis Bell ছদ্মনামে Emily Bronte রচিত ১৮৪৭ সালের উপন্যাস 'Wuthering Heights'-এর কেন্দ্রীয় চরিত্র Heathcliff।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q14",
+      "question": "'The old order changeth, yielding place to new.' – This line is extracted from Tennyson's poem–",
+      "options": [
+        "The Lotos-Eaters",
+        "Tithonus",
+        "Locksley Hall",
+        "Morte d' Arhtur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Extracted from Alfred Tennyson's 'Morte d'Arthur', where the dying King Arthur tells Sir Bedivere that change is the inevitable law of the world. (ভিক্টোরিয়ান কবি Alfred Tennyson-এর 'Morte d'Arthur' কবিতায় রাজা আর্থার নাইট বেডিভিয়ারকে উদ্দেশ্য করে পরিবর্তনই জগতের অমোঘ নীতি তা বোঝাতে এ উক্তি করেন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    },
+    {
+      "id": "english-lit-bcs-40-q15",
+      "question": "Who wrote the poem 'The Good-Morrow'?",
+      "options": [
+        "George Herbert",
+        "Andrew Marvell",
+        "John Donne",
+        "Henry Vaughan"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Good-Morrow' is a renowned metaphysical poem by John Donne, celebrated as the Father of Metaphysical Poets and 'Poet of Love'. ('Father of Metaphysical Poets' ও 'Poet of Love' খ্যাত John Donne-এর বিখ্যাত কবিতা 'The Good-Morrow'; তাঁর অন্যান্য উল্লেখযোগ্য কবিতা 'The Sun Rising' ও 'The Canonization'।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "40th BCS"
+    }
+  ]
+}

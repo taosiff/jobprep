@@ -1,0 +1,215 @@
+{
+  "id": "english-lit-bcs-50",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "50th BCS — English Literature (12 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan, Romantic Period",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 50th BCS",
+  "summaryPoints": [
+    "50th BCS includes 12 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan, Romantic Period."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-50-fc-01",
+      "front": "Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?",
+      "back": "Answer: Waiting for Godot — 'Waiting for Godot' is Samuel Beckett's masterpiece and a prime example of Theatre of the Absurd. নাটকের প্রধান দুই চরিত্র Vladimir ও Estragon-এর অসংলগ্ন ও অর্থহীন সংলাপ এবং বিস্মৃ",
+      "mnemonic": "50th BCS • Samuel Beckett",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-50-fc-02",
+      "front": "In Gulliver's Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?",
+      "back": "Answer: peace & wisdom — In Book I ('A Voyage to Lilliput') of Jonathan Swift's political satire 'Gulliver's Travels', Swift highlights pride, lies, and silly rules among the Lilliputians rather than peace",
+      "mnemonic": "50th BCS • Jonathan Swift",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-50-q01",
+      "question": "Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?",
+      "options": [
+        "Pygmalion",
+        "The Skin Game",
+        "Waiting for Godot",
+        "Candida"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Waiting for Godot' is Samuel Beckett's masterpiece and a prime example of Theatre of the Absurd. নাটকের প্রধান দুই চরিত্র Vladimir ও Estragon-এর অসংলগ্ন ও অর্থহীন সংলাপ এবং বিস্মৃতিপরায়ণতা মানব অস্তিত্বের অসারতা, অনিশ্চয়তা ও অর্থহীনতাকে তুলে ধরে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q02",
+      "question": "In Gulliver's Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?",
+      "options": [
+        "pride",
+        "lies",
+        "peace & wisdom",
+        "silly rules"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Book I ('A Voyage to Lilliput') of Jonathan Swift's political satire 'Gulliver's Travels', Swift highlights pride, lies, and silly rules among the Lilliputians rather than peace & wisdom. জোনাথন সুইফট লিলিপুটদের রাজ্যে অহংকার, মিথ্যাচার ও হাস্যকর রীতি তুলে ধরে তৎকালীন সমাজের প্রহসন করেছেন, কিন্তু peace & wisdom (শান্তি ও প্রজ্ঞা) দেখাননি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q03",
+      "question": "'Let me not to the marriage of true minds/Admit impediments...' Lines taken from a sonnet Let by—",
+      "options": [
+        "Spencer",
+        "Petrarch",
+        "Shakespeare",
+        "Donne"
+      ],
+      "correctIndex": 2,
+      "explanation": "These opening lines are from William Shakespeare's famous 'Sonnet 116'. প্রকৃত ভালোবাসা কোনো বাধা বা সময়ের পরিবর্তনে বদলায় না—দুটি মনের আত্মিক ও নিঃস্বার্থ মিলনই এখানে 'marriage of true minds' হিসেবে বর্ণিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q04",
+      "question": "Which of these is not characteristic of English Romantic Poetry?",
+      "options": [
+        "Ordinary life",
+        "Everyday language",
+        "Expression of feelings rather than action or plot",
+        "Inane and gaudy phraseology"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Inane and gaudy phraseology' (তুচ্ছ, কৃত্রিম ও আড়ম্বরপূর্ণ শব্দচয়ন) was criticized by William Wordsworth in 'Preface to Lyrical Ballads' (1800) as a Neoclassical trait, not Romantic poetry. রোমান্টিক কবিতার বৈশিষ্ট্য হলো সাধারণ জীবন, সহজ ভাষা ও আবেগের স্বতঃস্ফূর্ত প্রকাশ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q05",
+      "question": "In which of these poems did Matthew Arnold express a pessimistic worldview—?",
+      "options": [
+        "Scholar Gipsy",
+        "Dover Beach",
+        "Rugby Chapel",
+        "Immortality"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 'Dover Beach', Matthew Arnold expresses a pessimistic worldview marked by the retreat of the 'Sea of Faith' and portrays the modern world as a 'darkling plain'. ভিক্টোরিয়ান যুগের আধ্যাত্মিক সংকট, ধর্মীয় বিশ্বাসের অবক্ষয় ও আধুনিক জীবনের অস্থিরতা এই কবিতায় ফুটে উঠেছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q06",
+      "question": "'Poetry is the spontaneous overflow of powerful feeling—' is a statement ascribed to—",
+      "options": [
+        "Coleridge",
+        "William Wordsworth",
+        "TS Eliot",
+        "IA Richards"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Wordsworth defined poetry in 'Preface to Lyrical Ballads' (1800) as 'the spontaneous overflow of powerful feelings: it takes its origin from emotion recollected in tranquility.' অর্থাৎ কবিতা হলো নির্জনে স্মৃতিচারণের আবেগ থেকে উৎসারিত প্রবল অনুভূতির স্বতঃস্ফূর্ত উচ্ছ্বাস।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q07",
+      "question": "In William Shakespeare's play As You Like It, the Seven Ages of Man speech was delivered by-",
+      "options": [
+        "Oliver",
+        "Orlando",
+        "Jaques",
+        "Rosalind"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Act II, Scene VII of Shakespeare's pastoral comedy 'As You Like It', Melancholy Jaques delivers the 'All the world's a stage' soliloquy dividing human life into Seven Ages. জেকস এই বিখ্যাত স্বগতোক্তিতে মানুষের জন্ম থেকে মৃত্যু পর্যন্ত জীবনকে সাতটি পর্যায়ে (Infant থেকে Second Childishness) ভাগ করেছেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q08",
+      "question": "Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?",
+      "options": [
+        "Jane Eyre",
+        "Emma",
+        "Wuthering Heights",
+        "Persuasio"
+      ],
+      "correctIndex": 2,
+      "explanation": "Emily Brontë's 'Wuthering Heights' (1847) portrays the intense, destructive passion between Heathcliff and Catherine and its resulting multigenerational cruelty and revenge. হিথক্লিফ ও ক্যাথরিনের তীব্র, বিধ্বংসী প্রেম, ঘৃণা ও বংশানুক্রমিক নিষ্ঠুরতার কাহিনী এই ভিক্টোরিয়ান উপন্যাসে চিত্রিত হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q09",
+      "question": "Themes like racial prejudice... are best exemplified in—",
+      "options": [
+        "Shadow of the Moon",
+        "Bhowani Junction",
+        "Kim",
+        "A Passage to India by EM Forster"
+      ],
+      "correctIndex": 3,
+      "explanation": "E. M. Forster's 'A Passage to India' (1924) depicts colonial British India and explores racial prejudice and suspicion between Indians (Dr. Aziz) and the British (Fielding). ঔপনিবেশিক ভারতের পটভূমিতে ব্রিটিশ ও ভারতীয়দের মধ্যকার বর্ণবাদ ও জাতিগত বৈষম্য এই উপন্যাসে ফুটে উঠেছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q10",
+      "question": "Which of these works contains a defence of the right of freedom of speech and expression?",
+      "options": [
+        "Holy Living and Holy Dying",
+        "Areopagitica",
+        "Religio Medici",
+        "A Free Man's Worship"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Milton's prose treatise 'Areopagitica' (1644) opposes government licensing and defends freedom of speech and the press. ১৬৪৩ সালের সরকারি সেন্সরশিপ আইনের বিরুদ্ধে মিল্টন সংবাদপত্র ও মতপ্রকাশের স্বাধীনতার পক্ষে দৃঢ় যুক্তি তুলে ধরেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q11",
+      "question": "The lines 'A Book of Verses underneath the Bough...' are taken from a famous translation work by—",
+      "options": [
+        "Scott Fitzgerald",
+        "Edward Fitzgerald",
+        "William Fitzgerald",
+        "Gerald Fitzgerald"
+      ],
+      "correctIndex": 1,
+      "explanation": "These lines are from 'The Rubaiyat of Omar Khayyam' (1859), translated from Persian into English by Victorian poet Edward FitzGerald. পারস্যের কবি ওমর খৈয়ামের কবিতার এই অনুবাদে এডওয়ার্ড ফিটজেরাল্ড জীবন, আনন্দ ও প্রকৃতির সরল সৌন্দর্য ফুটিয়ে তুলেছেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    },
+    {
+      "id": "english-lit-bcs-50-q12",
+      "question": "The killing of albatross in The Rime of the Ancient Mariner was indicative of-",
+      "options": [
+        "a trigger-happy Mariner",
+        "the essential irrationality of man",
+        "a superstitious Mariner",
+        "the Mariner as a skillful fowler"
+      ],
+      "correctIndex": 1,
+      "explanation": "In S. T. Coleridge's 'The Rime of the Ancient Mariner', shooting the harmless Albatross without reason symbolizes the essential irrationality of man and sin against nature. কোনো যুক্তি বা কারণ ছাড়াই শুভ আলবাট্রস পাখি হত্যা মানুষের অযৌক্তিক প্রবৃত্তি ও প্রকৃতির বিরুদ্ধে পাপের প্রতীক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "50th BCS"
+    }
+  ]
+}

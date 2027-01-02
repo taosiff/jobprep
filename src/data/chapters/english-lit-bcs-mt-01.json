@@ -1,0 +1,260 @@
+{
+  "id": "english-lit-bcs-mt-01",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "Model Test 01 — English Literature (15 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Romantic Period, Neoclassical & Metaphysical",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — Model Test 01",
+  "summaryPoints": [
+    "Model Test 01 includes 15 verified English Literature MCQs.",
+    "Main periods tested: Romantic Period, Neoclassical & Metaphysical."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-mt-01-fc-01",
+      "front": "'Heard melodies are sweet, but those unheard are sweeter.' was stated by-",
+      "back": "Answer: John Keats — Famous line from John Keats's poem 'Ode on a Grecian Urn' (রোমান্টিক কবি জন কিটসের 'Ode on a Grecian Urn' কবিতার বিখ্যাত পঙ্‌ক্তি)।",
+      "mnemonic": "Model Test 01 • John Keats",
+      "tag": "Romantic Period"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-fc-02",
+      "front": "'A Voyage to Lilliput' is written by –",
+      "back": "Answer: Jonathan Swift — 'A Voyage to Lilliput' is Part I of Jonathan Swift's satirical novel 'Gulliver's Travels' (১৭২৬ সালে প্রকাশিত জনাথন সুইফটের বিখ্যাত ব্যঙ্গাত্মক রচনা)।",
+      "mnemonic": "Model Test 01 • Jonathan Swift",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-mt-01-q01",
+      "question": "'Heard melodies are sweet, but those unheard are sweeter.' was stated by-",
+      "options": [
+        "William Wordsworth",
+        "John Keats",
+        "P B Shelley",
+        "William Shakespeare"
+      ],
+      "correctIndex": 1,
+      "explanation": "Famous line from John Keats's poem 'Ode on a Grecian Urn' (রোমান্টিক কবি জন কিটসের 'Ode on a Grecian Urn' কবিতার বিখ্যাত পঙ্‌ক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q02",
+      "question": "'A Voyage to Lilliput' is written by –",
+      "options": [
+        "Thomas Hardy",
+        "S.T. Coleridge",
+        "Lord Byron",
+        "Jonathan Swift"
+      ],
+      "correctIndex": 3,
+      "explanation": "'A Voyage to Lilliput' is Part I of Jonathan Swift's satirical novel 'Gulliver's Travels' (১৭২৬ সালে প্রকাশিত জনাথন সুইফটের বিখ্যাত ব্যঙ্গাত্মক রচনা)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q03",
+      "question": "Who is called 'the Poet of Supernaturalism'?",
+      "options": [
+        "P.B. Shelley",
+        "William Wordsworth",
+        "S.T. Coleridge",
+        "John Keats"
+      ],
+      "correctIndex": 2,
+      "explanation": "Samuel Taylor Coleridge is called the 'Poet of Supernaturalism' for poems like 'The Rime of the Ancient Mariner' and 'Kubla Khan' (অতিপ্রাকৃত বিষয়ের কবি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q04",
+      "question": "Who is the author of 'Songs of Innocence and Experience'?",
+      "options": [
+        "William Blake",
+        "Richardson",
+        "Edmund Burke",
+        "Ben Jonson"
+      ],
+      "correctIndex": 0,
+      "explanation": "William Blake authored the illustrated poetry collections 'Songs of Innocence' and 'Songs of Experience' (প্রি-রোমান্টিক যুগের কবি ও চিত্রকর উইলিয়াম ব্লেকের কাব্যগ্রন্থ)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q05",
+      "question": "Of the following authors, who wrote an epic?",
+      "options": [
+        "John Milton",
+        "Jane Mansfield",
+        "William Cowper",
+        "Christopher Marlowe"
+      ],
+      "correctIndex": 0,
+      "explanation": "John Milton wrote the great English epics 'Paradise Lost' and 'Paradise Regained' (মহাকাব্য রচয়িতা জন মিল্টন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q06",
+      "question": "Which of the following was not a Romantic poet?",
+      "options": [
+        "Tennyson",
+        "Wordsworth",
+        "Shelley",
+        "Keats"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alfred Lord Tennyson was a leading Victorian poet, whereas Wordsworth, Shelley, and Keats were Romantic poets (টেনিসন ভিক্টোরিয়ান যুগের কবি, রোমান্টিক যুগের নন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q07",
+      "question": "Which is the famous novel of Charles Dickens?",
+      "options": [
+        "Da Vinci Code",
+        "Great Expectations",
+        "The White Tiger",
+        "The Green Book"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Great Expectations' (1860) is one of Charles Dickens's most famous Victorian novels (চার্লস ডিকেন্সের বিখ্যাত উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q08",
+      "question": "'The smiles that win, thew tints that glow' who wrote the line?",
+      "options": [
+        "D.H. Lawrence",
+        "Emily Dickinson",
+        "Lord Byron",
+        "Shakespeare"
+      ],
+      "correctIndex": 2,
+      "explanation": "This line is from Lord Byron's lyric poem 'She Walks in Beauty' (লর্ড বায়রনের বিখ্যাত কবিতা 'She Walks in Beauty'-এর পঙ্‌ক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q09",
+      "question": "Who is the writer of 'Things Fall Apart'?",
+      "options": [
+        "Chinua Achebe",
+        "Salman Rushde",
+        "Charles Dickens",
+        "G. B. Shaw"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Things Fall Apart' (1958) is a landmark novel by Nigerian author Chinua Achebe (নাইজেরীয় লেখক চিনুয়া আচেবের বিখ্যাত উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q10",
+      "question": "Who is called 'Bard of Avon'?",
+      "options": [
+        "Edmund Spenser",
+        "William Shakespeare",
+        "Lord Byron",
+        "None of the above"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Shakespeare, born in Stratford-upon-Avon, is famously known as the 'Bard of Avon' (অ্যাভনের চারণকবি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q11",
+      "question": "'The mind is its own place, and in itself can make a heaven of hell, hell of heaven' is quoted by –",
+      "options": [
+        "John Milton",
+        "John Locke",
+        "John Bunyan",
+        "Alexander Pope"
+      ],
+      "correctIndex": 0,
+      "explanation": "Famous line spoken by Satan in John Milton's epic 'Paradise Lost' (Book I) (জন মিল্টনের মহাকাব্য 'Paradise Lost'-এর বিখ্যাত উক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q12",
+      "question": "Who is the author of 'A Golden Age'?",
+      "options": [
+        "Mahfuz Anam",
+        "Shahin Anam",
+        "Tahmima Anam",
+        "Oni Anam"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A Golden Age' (2007) is a celebrated debut novel about the 1971 Bangladesh Liberation War by Bangladeshi-British author Tahmima Anam (তাহমিমা আনামের মুক্তিযুদ্ধভিত্তিক ইংরেজি উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q13",
+      "question": "The main theme of the poem 'I Wandered Lonely as a Cloud' is –",
+      "options": [
+        "Nature exists human imagination",
+        "Nature is harmful for human being",
+        "Nature is beautiful",
+        "We can find solace in nature"
+      ],
+      "correctIndex": 3,
+      "explanation": "William Wordsworth's poem 'I Wandered Lonely as a Cloud' ('Daffodils') shows how memories of nature bring joy and solace to the lonely mind (প্রকৃতির সান্নিধ্য ও স্মৃতি মানুষের মনে সান্ত্বনা ও আনন্দ আনে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q14",
+      "question": "The author of the novel 'The God of Small thing' —",
+      "options": [
+        "Thomas Hardy",
+        "Jhumpa Lahiri",
+        "R.K. Narayan",
+        "Arundhati Roy"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The God of Small Things' (1997) is the Booker Prize-winning novel by Indian writer Arundhati Roy (অরুন্ধতী রায়ের বুকার পুরস্কারপ্রাপ্ত উপন্যাস)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    },
+    {
+      "id": "english-lit-bcs-mt-01-q15",
+      "question": "'We know that what we are but know not what we may be' is a quotation from –",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "Othello",
+        "King Lear"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spoken by Ophelia in Act IV, Scene V of William Shakespeare's tragedy 'Hamlet' (উইলিয়াম শেক্সপিয়ারের 'Hamlet' নাটকের ওফেলিয়ার উক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "Model Test 01"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "english-lit-bcs-17",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "17th BCS — English Literature (2 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Victorian Period, Modern & Postmodern",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 17th BCS",
+  "summaryPoints": [
+    "17th BCS includes 2 verified English Literature MCQs.",
+    "Main periods tested: Victorian Period, Modern & Postmodern."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-17-fc-01",
+      "front": "Browning was the composer of any of the following's poems-",
+      "back": "Answer: Andrea del Sarto — Victorian poet Robert Browning (1812–1889), known as the 'Father of Dramatic Monologue', wrote 'Andrea del Sarto' (1855) along with 'My Last Duchess', 'Fra Lippo Lippi', and 'Rabbi",
+      "mnemonic": "17th BCS • Robert Browning",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-17-fc-02",
+      "front": "Any one of the following pairs are literary collaborators-",
+      "back": "Answer: Eliot and Pound — T. S. Eliot and Ezra Pound were literary collaborators (সাহিত্যিক সহযোগী); Pound heavily edited Eliot's 'The Waste Land'. Other famous pairs include Wordsworth & Coleridge ('Lyrica",
+      "mnemonic": "17th BCS • T.S. Eliot",
+      "tag": "Modern & Postmodern"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-17-q01",
+      "question": "Browning was the composer of any of the following's poems-",
+      "options": [
+        "Two Voices",
+        "The Scholar gipsy",
+        "Andrea del Sarto",
+        "Oenone"
+      ],
+      "correctIndex": 2,
+      "explanation": "Victorian poet Robert Browning (1812–1889), known as the 'Father of Dramatic Monologue', wrote 'Andrea del Sarto' (1855) along with 'My Last Duchess', 'Fra Lippo Lippi', and 'Rabbi Ben Ezra' (নাটকীয় স্বগতোক্তির বিখ্যাত কবি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS"
+    },
+    {
+      "id": "english-lit-bcs-17-q02",
+      "question": "Any one of the following pairs are literary collaborators-",
+      "options": [
+        "Eliot and Pound",
+        "Yeats and Eliot",
+        "People and Dryden",
+        "Shelley and Keats"
+      ],
+      "correctIndex": 0,
+      "explanation": "T. S. Eliot and Ezra Pound were literary collaborators (সাহিত্যিক সহযোগী); Pound heavily edited Eliot's 'The Waste Land'. Other famous pairs include Wordsworth & Coleridge ('Lyrical Ballads') and Norton & Sackville ('Gorboduc').",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "17th BCS"
+    }
+  ]
+}

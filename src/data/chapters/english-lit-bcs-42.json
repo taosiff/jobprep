@@ -1,0 +1,80 @@
+{
+  "id": "english-lit-bcs-42",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "42nd BCS — English Literature (3 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: American & World Literature, Modern & Postmodern",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 42nd BCS",
+  "summaryPoints": [
+    "42nd BCS includes 3 verified English Literature MCQs.",
+    "Main periods tested: American & World Literature, Modern & Postmodern."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-42-fc-01",
+      "front": "'A passage to India' is written by –",
+      "back": "Answer: E. M. Forster — 'A Passage to India' (1924) is a famous novel by English writer E. M. Forster depicting British-Indian tensions during the British Raj, titled after a poem in Walt Whitman's 'Leave",
+      "mnemonic": "42nd BCS • E.M. Forster",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-42-fc-02",
+      "front": "Who wrote 'Dr. Zhivago'?",
+      "back": "Answer: Boris Pasternak — 'Doctor Zhivago' is a renowned novel by Russian poet and novelist Boris Pasternak, first published in Italy in 1957 and awarded the 1958 Nobel Prize in Literature (which he was for",
+      "mnemonic": "42nd BCS • Boris Pasternak",
+      "tag": "American & World Literature"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-42-q01",
+      "question": "'A passage to India' is written by –",
+      "options": [
+        "E. M. Forster",
+        "Nirod C. Chowdhuri",
+        "Rudyard Kipling",
+        "Walt Whitman"
+      ],
+      "correctIndex": 0,
+      "explanation": "'A Passage to India' (1924) is a famous novel by English writer E. M. Forster depicting British-Indian tensions during the British Raj, titled after a poem in Walt Whitman's 'Leaves of Grass'. (ব্রিটিশ ও ভারতীয়দের সম্পর্কের টানাপোড়েন নিয়ে E. M. Forster রচিত ১৯২৪ সালের বিখ্যাত উপন্যাস; শিরোনামটি Walt Whitman-এর 'Leaves of Grass' থেকে নেওয়া।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS"
+    },
+    {
+      "id": "english-lit-bcs-42-q02",
+      "question": "Who wrote 'Dr. Zhivago'?",
+      "options": [
+        "Maxim Gorky",
+        "Boris Pasternak",
+        "Fyodor Dostoyevsky",
+        "Leo Tolstoy"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Doctor Zhivago' is a renowned novel by Russian poet and novelist Boris Pasternak, first published in Italy in 1957 and awarded the 1958 Nobel Prize in Literature (which he was forced by Soviet pressure to decline). (রাশিয়ান কবি ও ঔপন্যাসিক বরিস পাস্তেরনাক 'Doctor Zhivago' উপন্যাসের জন্য ১৯৫৮ সালে নোবেল পুরস্কার পান, যদিও সোভিয়েত সরকারের চাপে তা প্রত্যাখ্যান করতে বাধ্য হন।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS"
+    },
+    {
+      "id": "english-lit-bcs-42-q03",
+      "question": "'For God's sake hold your tongue and let me love' occurs in a novel by –",
+      "options": [
+        "Jane Austen",
+        "Syed Waliullah",
+        "Somerset Maugham",
+        "Robindronath Tagore"
+      ],
+      "correctIndex": 3,
+      "explanation": "Originally the opening line of John Donne's metaphysical poem 'The Canonization', this line is quoted and translated in Rabindranath Tagore's 1929 novel 'Shesher Kobita' by Amit to Labanya. (মূলত John Donne-এর 'The Canonization' কবিতার প্রথম লাইন, যা রবীন্দ্রনাথ ঠাকুরের ১৯২৯ সালের উপন্যাস 'শেষের কবিতা'-য় অমিত লাবণ্যকে উদ্দেশ্য করে উদ্ধৃত ও অনুবাদ করে।)",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "42nd BCS"
+    }
+  ]
+}

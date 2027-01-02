@@ -1,0 +1,290 @@
+{
+  "id": "english-lit-bcs-36",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "36th BCS — English Literature (17 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Romantic Period, Modern & Postmodern",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 36th BCS",
+  "summaryPoints": [
+    "36th BCS includes 17 verified English Literature MCQs.",
+    "Main periods tested: Romantic Period, Modern & Postmodern."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-36-fc-01",
+      "front": "Which of the following books is written by Thomas Hardy?",
+      "back": "Answer: The Return of the Native — 'The Return of the Native' Victorian যুগের অন্যতম প্রধান ঔপন্যাসিক Thomas Hardy (1840-1928) রচিত উপন্যাস। 'Vanity Fair' Thackeray, 'Pride and Prejudice' Jane Austen এবং 'Oliver Twi",
+      "mnemonic": "36th BCS • Thomas Hardy",
+      "tag": "Victorian Period"
+    },
+    {
+      "id": "english-lit-bcs-36-fc-02",
+      "front": "'Frailty, thy name is woman' is a famous dialogue from —",
+      "back": "Answer: W. Shakespeare — 'Frailty, thy name is woman' (চাতুরী, তোমার আরেক নাম নারী) উক্তিটি William Shakespeare রচিত বিখ্যাত ট্র্যাজেডি 'Hamlet' থেকে নেওয়া; মায়ের প্রতি বিরক্ত হয়ে Hamlet এ উক্তি করে।",
+      "mnemonic": "36th BCS • William Shakespeare",
+      "tag": "Quotations, Epithets & Misc."
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-36-q01",
+      "question": "Which of the following books is written by Thomas Hardy?",
+      "options": [
+        "Vanity Fair",
+        "The Return of the Native",
+        "Pride and Prejudice",
+        "Oliver Twist"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The Return of the Native' Victorian যুগের অন্যতম প্রধান ঔপন্যাসিক Thomas Hardy (1840-1928) রচিত উপন্যাস। 'Vanity Fair' Thackeray, 'Pride and Prejudice' Jane Austen এবং 'Oliver Twist' Charles Dickens-এর রচনা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q02",
+      "question": "'Frailty, thy name is woman' is a famous dialogue from —",
+      "options": [
+        "Christopher Marlowe",
+        "John Webstar",
+        "W. Shakespeare",
+        "T. S. Eliot"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Frailty, thy name is woman' (চাতুরী, তোমার আরেক নাম নারী) উক্তিটি William Shakespeare রচিত বিখ্যাত ট্র্যাজেডি 'Hamlet' থেকে নেওয়া; মায়ের প্রতি বিরক্ত হয়ে Hamlet এ উক্তি করে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q03",
+      "question": "The Poem 'The Solitary Reaper' is written by —",
+      "options": [
+        "W. H. Auden",
+        "W. Wordsworth",
+        "W. B. Yeats",
+        "Ezra Pound"
+      ],
+      "correctIndex": 1,
+      "explanation": "'The Solitary Reaper' (1815) প্রকৃতির কবি (Poet of nature) William Wordsworth (1770-1850) রচিত একটি বিখ্যাত Ballad (গাথা), যেখানে এক নিঃসঙ্গ পাহাড়ি মেয়ের ফসল কাটা ও গান গাওয়ার কথা বলা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q04",
+      "question": "'The Merchant of Venice' is a Shakespearean play about —",
+      "options": [
+        "a Jew",
+        "a Moor",
+        "a Roman",
+        "a Turk"
+      ],
+      "correctIndex": 0,
+      "explanation": "'The Merchant of Venice' William Shakespeare-এর একটি বিখ্যাত tragi-comedy নাটক, যার প্রধান চরিত্র Shylock একজন ইহুদি (Jewish) ও সুদ ব্যবসায়ী। অন্যান্য চরিত্র: Portia, Antonio, Bassanio, Jessica।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q05",
+      "question": "The play 'Candida' is by —",
+      "options": [
+        "James Joyce",
+        "Shakespeare",
+        "G. B. Shaw",
+        "Arthur Miller"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Candida' (1898) আধুনিক ইংরেজি নাটকের জনক আইরিশ নাট্যকার George Bernard Shaw-এর একটি কমেডি নাটক। তাঁর অন্যান্য নাটক: 'Arms and the Man', 'Man and the Superman', 'Caesar and Cleopatra', 'Joan of Arc'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q06",
+      "question": "Which of the following writers belongs to the romantic period in English literature?",
+      "options": [
+        "A. Tennyson",
+        "Alexander Pope",
+        "John Dryden",
+        "S. T. Coleridge"
+      ],
+      "correctIndex": 3,
+      "explanation": "ইংরেজি সাহিত্যে ১৭৯৮-১৮৩২ সালকে Romantic Period বলা হয়। প্রদত্ত লেখকদের মধ্যে Samuel Taylor Coleridge এই যুগের একজন বিখ্যাত কবি।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q07",
+      "question": "London town is found a living being in the works of —",
+      "options": [
+        "Thomas Hardy",
+        "Charles Dickens",
+        "W. Congreve",
+        "D. H. Lawrence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Victorian যুগের ঔপন্যাসিক Charles Dickens-এর বিখ্যাত উপন্যাস 'A Tale of Two Cities'-এ লন্ডন ও প্যারিস শহর দুটি জীবন্ত রূপে ফুটে উঠেছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q08",
+      "question": "The Climax of a plot is what happens —",
+      "options": [
+        "in the beginning",
+        "at the height",
+        "at the end",
+        "in the confrontation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Climax শব্দের অর্থ চূড়া বা শেষ প্রান্ত। গল্প, নাটক বা ঘটনার সর্বোচ্চ অবস্থা (at the height) বা turning point-কে Climax বলে, যার পরই পতন (Fall) শুরু হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q09",
+      "question": "'Child is the father of man' is taken from the poem of —",
+      "options": [
+        "W. Wordsworth",
+        "S. T. Coleridge",
+        "P. B. Shelley",
+        "A. C. Swindurne"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Child is the father of man' (ঘুমিয়ে আছে শিশুর পিতা সব শিশুরই অন্তরে) উক্তিটি William Wordsworth-এর লেখা 'My Heart Leaps up when I behold' কবিতা থেকে নেওয়া হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q10",
+      "question": "Shakespeare's 'Measure for measure' is a successful —",
+      "options": [
+        "Tragedy",
+        "Comedy",
+        "Tragi-comedy",
+        "Melo-drama"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Measure for Measure' William Shakespeare-এর একটি problem play হলেও সামগ্রিক বিচারে নাটকটিকে একটি সফল Tragi-comedy হিসেবে বিবেচনা করা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q11",
+      "question": "David Copperfield is a/an — novel.",
+      "options": [
+        "Victorian",
+        "Elizabethan",
+        "Romantic",
+        "Modern"
+      ],
+      "correctIndex": 0,
+      "explanation": "Charles Dickens (1832-1910) রচিত আত্মজীবনীমূলক উপন্যাস 'David Copperfield' Victorian যুগের একটি বিখ্যাত উপন্যাস। তাঁর অন্যান্য রচনা: 'Oliver Twist', 'Great Expectations', 'A Tale of Two Cities'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q12",
+      "question": "The Romantic age in English Literature began with the publication of —",
+      "options": [
+        "Preface of Shakespeare",
+        "Preface to Lyrical Ballads",
+        "Preface to Ancient Mariners",
+        "Preface to Dr. Johnson"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৭৯৮ সালে William Wordsworth ও তাঁর বন্ধু S. T. Coleridge-এর যৌথ প্রচেষ্টায় 'Preface to Lyrical Ballads' প্রকাশের মাধ্যমে ইংরেজি সাহিত্যে Romantic যুগের শুরু হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q13",
+      "question": "Who is known as 'The poet of nature' in English literature?",
+      "options": [
+        "Lord Tennyson",
+        "John Milton",
+        "William Wordsworth",
+        "John Keats"
+      ],
+      "correctIndex": 2,
+      "explanation": "ইংরেজি সাহিত্যে রোমান্টিক কবি William Wordsworth (1770-1850)-কে 'The poet of nature' বা প্রকৃতির কবি বলা হয়। (Tennyson: Representative Poet, Milton: Epic Poet, Keats: Poet of Beauty)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q14",
+      "question": "'A Passage to India' is written by —.",
+      "options": [
+        "E.M. Forster",
+        "Rudyard Kipling",
+        "Galls Worthy",
+        "A. H. Auden"
+      ],
+      "correctIndex": 0,
+      "explanation": "'A Passage to India' (1924) ইংরেজ লেখক Edward Morgan Forster রচিত একটি বিখ্যাত উপন্যাস, যা ব্রিটিশ রাজ ও ১৯২০ সালের ভারতীয় স্বাধীনতা আন্দোলনের ওপর ভিত্তি করে রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q15",
+      "question": "Who of the following writers was not a novelist?",
+      "options": [
+        "Charles Dickens",
+        "W. B. Yeats",
+        "James Joyce",
+        "Jane Austen"
+      ],
+      "correctIndex": 1,
+      "explanation": "উল্লিখিত লেখকদের মধ্যে একমাত্র W. B. Yeats ঔপন্যাসিক নন; তিনি ছিলেন একজন আইরিশ কবি, নাট্যকার ও সমালোচক। Charles Dickens, James Joyce ও Jane Austen ছিলেন ঔপন্যাসিক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q16",
+      "question": "'Gitanjali' of Rabindranath Tagore was translated by —",
+      "options": [
+        "W. B. Yeats",
+        "Robert Frost",
+        "John Keats",
+        "Rudyard Kipling"
+      ],
+      "correctIndex": 0,
+      "explanation": "রবীন্দ্রনাথ ঠাকুর নিজেই 'গীতাঞ্জলি' ইংরেজিতে অনুবাদ করেন ('Song Offerings', ১৯১২), তবে অনুবাদে সহায়তা ও ভূমিকা লেখায় W. B. Yeats-এর নাম বিশেষভাবে জড়িত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    },
+    {
+      "id": "english-lit-bcs-36-q17",
+      "question": "'Elegy written in a country churchyard' is written by —",
+      "options": [
+        "William Wordsworth",
+        "Thomas Gray",
+        "John Keats",
+        "W. B. Yeats"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Elegy Written in a Country Churchyard' কবিতাটি Age of Sensibility (Neoclassical Period)-এর বিখ্যাত কবি Thomas Gray-এর রচনা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "36th BCS"
+    }
+  ]
+}

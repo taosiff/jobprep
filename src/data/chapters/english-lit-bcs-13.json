@@ -1,0 +1,110 @@
+{
+  "id": "english-lit-bcs-13",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "13th BCS — English Literature (5 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Modern & Postmodern, Neoclassical & Metaphysical",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 13th BCS",
+  "summaryPoints": [
+    "13th BCS includes 5 verified English Literature MCQs.",
+    "Main periods tested: Modern & Postmodern, Neoclassical & Metaphysical."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-13-fc-01",
+      "front": "The Rainbow is-",
+      "back": "Answer: a novel by D. H. Lawrence — 'The Rainbow' (1915) is a famous novel by 20th-century English writer D. H. Lawrence (বিংশ শতাব্দীর বিখ্যাত ঔপন্যাসিকের উপন্যাস). Note: Wordsworth's poem 'My Heart Leaps Up' is als",
+      "mnemonic": "13th BCS • D. H. Lawrence",
+      "tag": "Modern & Postmodern"
+    },
+    {
+      "id": "english-lit-bcs-13-fc-02",
+      "front": "'Tom Jones' by Henry Fielding was first published in-",
+      "back": "Answer: the 1st half of 18th century — Henry Fielding's comic novel 'Tom Jones' was published in 1749, which falls in the first half of the 18th century (অষ্টাদশ শতাব্দীর প্রথমার্ধে ১৭৪৯ সালে প্রকাশিত হয়)।",
+      "mnemonic": "13th BCS • Henry Fielding",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-13-q01",
+      "question": "The Rainbow is-",
+      "options": [
+        "a poem by Wordsworth",
+        "a short story by Somerset Maugham",
+        "a novel by D. H. Lawrence",
+        "a verse by Coleridge"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Rainbow' (1915) is a famous novel by 20th-century English writer D. H. Lawrence (বিংশ শতাব্দীর বিখ্যাত ঔপন্যাসিকের উপন্যাস). Note: Wordsworth's poem 'My Heart Leaps Up' is also known as 'The Rainbow'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS"
+    },
+    {
+      "id": "english-lit-bcs-13-q02",
+      "question": "'Tom Jones' by Henry Fielding was first published in-",
+      "options": [
+        "the 1st half of 19th century",
+        "the 2nd half of 19th century",
+        "the 1st half of 18th century",
+        "the 2nd half of 18th century"
+      ],
+      "correctIndex": 2,
+      "explanation": "Henry Fielding's comic novel 'Tom Jones' was published in 1749, which falls in the first half of the 18th century (অষ্টাদশ শতাব্দীর প্রথমার্ধে ১৭৪৯ সালে প্রকাশিত হয়)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS"
+    },
+    {
+      "id": "english-lit-bcs-13-q03",
+      "question": "The literary work 'Kubla Khan' is -",
+      "options": [
+        "A history by Vincent Smith",
+        "A verse by Coleridge",
+        "A drama by Oscar Wilde",
+        "A short story by Somerset Maugham"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Kubla Khan' (1816) is a famous poem by S. T. Coleridge, the 'Poet of Supernaturalism' (অসম্পূর্ণ কবিতাটিতে মোগল শাসক কুবলাই খানের প্রাসাদ জানাডুর বর্ণনা রয়েছে)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS"
+    },
+    {
+      "id": "english-lit-bcs-13-q04",
+      "question": "T. S. Eliot was born in-",
+      "options": [
+        "Ireland",
+        "England",
+        "Wales",
+        "USA"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thomas Stearns Eliot was born in the USA, moved to England in 1914, and became a British citizen in 1927 (যুক্তরাষ্ট্রে জন্মগ্রহণ করেন; ১৯৪৮ সালে সাহিত্যে নোবেল পুরস্কার পান)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS"
+    },
+    {
+      "id": "english-lit-bcs-13-q05",
+      "question": "What was the real name of the great American short writer, O' Henry?",
+      "options": [
+        "Samuel L. Clemens",
+        "William Sydney Porter",
+        "Fits- James O Brien",
+        "William Huntington Wright"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Sydney Porter was the real name of the famous American short story writer O' Henry, known for stories like 'The Gift of the Magi' (প্রকৃত নাম William Sydney Porter)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "13th BCS"
+    }
+  ]
+}

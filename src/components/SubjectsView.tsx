@@ -35,6 +35,7 @@ import { classifyProgress } from './TrackerView';
 import { BcsBdAnalysisPanel } from './BcsBdAnalysisPanel';
 import { BcsIntlAnalysisPanel } from './BcsIntlAnalysisPanel';
 import { CseAnalysisPanel } from './CseAnalysisPanel';
+import { EngLitAnalysisPanel } from './EngLitAnalysisPanel';
 import { MathAnalysisPanel } from './MathAnalysisPanel';
 
 export type HubId = 'petrobangla-prev' | 'buet-nondept-prev';
@@ -236,6 +237,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   const renderSetsOf30 = (chapter: StudyChapter) => {
     const isPrevBank =
       chapter.partId === 'english-grammar' ||
+      chapter.partId === 'english-literature-bcs' ||
       chapter.partId === 'bangla-topic-wise' ||
       chapter.partId === 'english-idioms' ||
       chapter.partId === 'english-prepositions' ||
@@ -1199,6 +1201,16 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             if (upd) onStartChapterMcq(upd);
           }}
           onOpenPredictions={() => onSelectPartId('gk-bcs-prediction-current')}
+        />
+      )}
+
+      {/* Interactive English Literature Analysis, Top Authors & Next-BCS Predictions */}
+      {activePart.id === 'english-literature-bcs' && (
+        <EngLitAnalysisPanel
+          onStartPredictedMcqs={() => {
+            const pred = partBuiltChapters.find((c) => c.id === 'english-lit-predicted-2026');
+            if (pred) onStartChapterMcq(pred);
+          }}
         />
       )}
 

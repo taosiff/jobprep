@@ -1,0 +1,215 @@
+{
+  "id": "english-lit-bcs-35",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "35th BCS — English Literature (12 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Modern & Postmodern, Quotations, Epithets & Misc.",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 35th BCS",
+  "summaryPoints": [
+    "35th BCS includes 12 verified English Literature MCQs.",
+    "Main periods tested: Modern & Postmodern, Quotations, Epithets & Misc.."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-35-fc-01",
+      "front": "Who wrote the following lines: 'All at once I saw a crowd, a host of golden daffodils'?",
+      "back": "Answer: Wordsworth — উদ্ধৃত চরণটি William Wordsworth-এর লেখা 'I Wandered Lonely As a Cloud' (Daffodils) কবিতার তৃতীয় ও চতুর্থ চরণ।",
+      "mnemonic": "35th BCS • William Wordsworth",
+      "tag": "Quotations, Epithets & Misc."
+    },
+    {
+      "id": "english-lit-bcs-35-fc-02",
+      "front": "Who among the following writers is not a Nobel Laureate?",
+      "back": "Answer: Grahame Greene — উল্লিখিত লেখকদের মধ্যে Graham Greene কখনো নোবেল পুরস্কার পাননি। তবে T. S. Eliot (১৯৪৮), William Faulkner (১৯৪৯) এবং Toni Morrison (১৯৯৩) সাহিত্যে নোবেল পুরস্কার পান।",
+      "mnemonic": "35th BCS • Graham Greene",
+      "tag": "Modern & Postmodern"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-35-q01",
+      "question": "Who wrote the following lines: 'All at once I saw a crowd, a host of golden daffodils'?",
+      "options": [
+        "Wordsworth",
+        "Herrick",
+        "Shelley",
+        "Keats"
+      ],
+      "correctIndex": 0,
+      "explanation": "উদ্ধৃত চরণটি William Wordsworth-এর লেখা 'I Wandered Lonely As a Cloud' (Daffodils) কবিতার তৃতীয় ও চতুর্থ চরণ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q02",
+      "question": "Who among the following writers is not a Nobel Laureate?",
+      "options": [
+        "T. S. Eliot",
+        "Toni Morrison",
+        "Grahame Greene",
+        "William Faulkner"
+      ],
+      "correctIndex": 2,
+      "explanation": "উল্লিখিত লেখকদের মধ্যে Graham Greene কখনো নোবেল পুরস্কার পাননি। তবে T. S. Eliot (১৯৪৮), William Faulkner (১৯৪৯) এবং Toni Morrison (১৯৯৩) সাহিত্যে নোবেল পুরস্কার পান।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q03",
+      "question": "The play 'Arms and the Man' is by —",
+      "options": [
+        "James Joyce",
+        "Samuel Beckett",
+        "Arthur Miller",
+        "George Bernard Shaw"
+      ],
+      "correctIndex": 3,
+      "explanation": "যুদ্ধ ও প্রেমের বিষয়বস্তু নিয়ে রচিত 'Arms and the Man' (1894) নাটকটি আধুনিক ইংরেজি নাটকের জনক George Bernard Shaw-এর রচনা। তাঁর অন্যান্য নাটক: 'Man and Superman', 'Pygmalion', 'Candida'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q04",
+      "question": "The 'climax' of a plot is what happens —.",
+      "options": [
+        "in the beginning",
+        "at the end",
+        "at the height",
+        "in the confrontation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Climax শব্দের অর্থ চূড়া বা শেষ প্রান্ত। কোনো গল্প বা নাটকের সর্বোচ্চ অবস্থা (at the height) বা turning point-কে Climax বলে, যার পরপরই পতন (Fall) শুরু হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q05",
+      "question": "Othello is a Shakespeare's play about —.",
+      "options": [
+        "A Jew",
+        "A Roman",
+        "A Turk",
+        "A Moor"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Othello' William Shakespeare-এর একটি বিখ্যাত Tragedy নাটক, যার কেন্দ্রীয় চরিত্র Othello ছিলেন একজন Moor (উত্তর আফ্রিকান)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q06",
+      "question": "The poem 'Isle of Innisfree' is written by —",
+      "options": [
+        "Dylan Thomas",
+        "Ezra Pound",
+        "W. H. Auden",
+        "W. B. Yeats"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Isle of Innisfree' (মূল নাম 'The Lake Isle of Innisfree') কবিতাটির রচয়িতা আইরিশ কবি W. B. Yeats। তাঁর উল্লেখযোগ্য কবিতা: 'The Second Coming', 'Easter', 'The Tower'।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q07",
+      "question": "Riders to the Sea is —",
+      "options": [
+        "an epic poem",
+        "a theatrical adaptation of a poem",
+        "a one-act play",
+        "a novella"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Riders to the Sea' আইরিশ নাট্যকার John Millington Synge-এর একটি বিখ্যাত One-act play (এক অঙ্কবিশিষ্ট বিয়োগান্তক নাটক); এতে আরান দ্বীপবাসী মৌরিয়ার (Maurya) জীবনচিত্র ফুটে উঠেছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q08",
+      "question": "Which of the following writers belong to the Elizabethan period?",
+      "options": [
+        "Christopher Marlowe",
+        "Alexander Pope",
+        "John Dryden",
+        "Samuel Beckett"
+      ],
+      "correctIndex": 0,
+      "explanation": "১৫৫৮-১৬০৩ সময়কাল ইংরেজি সাহিত্যের Elizabethan Period; Christopher Marlowe (1564-1593) এ যুগের ও University Wits-এর বিখ্যাত লেখক। (Dryden: Restoration, Pope: Augustan, Beckett: Post-modern)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q09",
+      "question": "'To be, or not be, that is the question' -is a famous dialogue from —",
+      "options": [
+        "Othello",
+        "Romeo and Juliet",
+        "Hamlet",
+        "Macbeth"
+      ],
+      "correctIndex": 2,
+      "explanation": "'To be, or not to be — that is the question' উক্তিটি William Shakespeare রচিত বিখ্যাত Tragedy নাটক 'Hamlet' থেকে নেওয়া; এর মাধ্যমে মানব মনের সিদ্ধান্তহীনতা প্রকাশ করা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q10",
+      "question": "Class relations and societal conflict is the key understanding of —",
+      "options": [
+        "Feminism",
+        "Formalism",
+        "Structuralism",
+        "Marxism"
+      ],
+      "correctIndex": 3,
+      "explanation": "সমাজে শ্রেণিবিভাজন ও সামাজিক সম্পর্ক নিয়ে আলোচনা করা হয়েছে Marxism (মার্কসবাদ)-এ; এটি শ্রেণিসংগ্রাম বিষয়ে কার্ল মার্কসের রাজনৈতিক ও অর্থনৈতিক মতবাদ।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q11",
+      "question": "Find the odd-man-out —",
+      "options": [
+        "George Eliot",
+        "Thomas Hardy",
+        "Joseph Conrad",
+        "James Joyce"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত অপশনগুলোর মধ্যে একমাত্র George Eliot (1819-1880) Victorian যুগের লেখক ছিলেন; বইয়ের তালিকা অনুযায়ী Thomas Hardy, Joseph Conrad ও James Joyce Modern Age-এর লেখক।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    },
+    {
+      "id": "english-lit-bcs-35-q12",
+      "question": "Find the odd-man-out —",
+      "options": [
+        "The Bluest Eye",
+        "Sula",
+        "As I lay Dying",
+        "A Mercy"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Bluest Eye', 'Sula' ও 'A Mercy' উপন্যাসগুলোর লেখিকা Toni Morrison; অপরদিকে 'As I Lay Dying' উপন্যাসটির লেখক William Faulkner, তাই এটি ভিন্ন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "35th BCS"
+    }
+  ]
+}

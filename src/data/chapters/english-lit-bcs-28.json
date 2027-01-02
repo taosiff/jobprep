@@ -1,0 +1,80 @@
+{
+  "id": "english-lit-bcs-28",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "28th BCS — English Literature (3 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Romantic Period, Neoclassical & Metaphysical",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 28th BCS",
+  "summaryPoints": [
+    "28th BCS includes 3 verified English Literature MCQs.",
+    "Main periods tested: Romantic Period, Neoclassical & Metaphysical."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-28-fc-01",
+      "front": "'If winter comes, can spring be far behind?' These lines were written by –",
+      "back": "Answer: Shelley — Concluding line of 'Ode to the West Wind' by Romantic poet P. B. Shelley, symbolizing hope after adversity (রোমান্টিক কবি শেলীর 'Ode to the West Wind' কবিতার আশাবাদী শেষ পঙ্‌ক্তি)।",
+      "mnemonic": "28th BCS • P.B. Shelley",
+      "tag": "Romantic Period"
+    },
+    {
+      "id": "english-lit-bcs-28-fc-02",
+      "front": "Who did write first English Dictionary?",
+      "back": "Answer: Samuel Johnson — English lexicographer and critic Samuel Johnson compiled 'A Dictionary of the English Language' in 1755 after nine years of effort (নয় বছর সাধনা করে ১৭৫৫ সালে প্রথম ইংরেজি অভিধান স",
+      "mnemonic": "28th BCS • Samuel Johnson",
+      "tag": "Neoclassical & Metaphysical"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-28-q01",
+      "question": "'If winter comes, can spring be far behind?' These lines were written by –",
+      "options": [
+        "Keats",
+        "Frost",
+        "Eliot",
+        "Shelley"
+      ],
+      "correctIndex": 3,
+      "explanation": "Concluding line of 'Ode to the West Wind' by Romantic poet P. B. Shelley, symbolizing hope after adversity (রোমান্টিক কবি শেলীর 'Ode to the West Wind' কবিতার আশাবাদী শেষ পঙ্‌ক্তি)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS"
+    },
+    {
+      "id": "english-lit-bcs-28-q02",
+      "question": "Who did write first English Dictionary?",
+      "options": [
+        "Boswell",
+        "Ben Jonson",
+        "Samuel Johnson",
+        "Milton"
+      ],
+      "correctIndex": 2,
+      "explanation": "English lexicographer and critic Samuel Johnson compiled 'A Dictionary of the English Language' in 1755 after nine years of effort (নয় বছর সাধনা করে ১৭৫৫ সালে প্রথম ইংরেজি অভিধান সংকলন করেন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS"
+    },
+    {
+      "id": "english-lit-bcs-28-q03",
+      "question": "'Animal Farm' was written by –",
+      "options": [
+        "George Orwell",
+        "Stevenson",
+        "Swift",
+        "Mark Twain"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Animal Farm' (1945) is an allegorical anti-Soviet novel by British writer George Orwell (রূপকধর্মী উপন্যাস). His other notable works include 'Burmese Days' (1934) and 'Nineteen Eighty-Four' (1949)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "28th BCS"
+    }
+  ]
+}

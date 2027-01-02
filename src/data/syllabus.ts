@@ -38,6 +38,7 @@ const BCS_MATH_PDF = 'resource/iba based/১০-৫০তম BCS প্রিল
 const IBA_MATH_PDF = 'resource/iba based/IBA Recent Math Q Bank by SRS.pdf';
 const BCS_BD_GK_PDF = 'resource/gk int prev bcs.pdf';
 const BCS_INTL_GK_PDF = 'resource/internation prev gk.pdf';
+const ENG_LIT_PDF = 'resource/Eng literature prev.pdf';
 
 export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   english: [
@@ -66,6 +67,49 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
         { id: 'english-grammar-16-oneword-analogy-trans', group: 'Vocabulary, Idioms & Comprehension', title: "16. One-Word Substitution, Analogy & Translation (40 MCQs)", topics: ["One-Word Suffixes (-phobia/-cide/-logy)", "Analogy Bridge Sentences", "Idiomatic Translation", "Active Voice & Tense Fidelity"], resources: [PHENOM_ENG, PETRO_EMINENT, BUET_NONDEPT] },
         { id: 'english-grammar-17-fill-completion', group: 'Vocabulary, Idioms & Comprehension', title: "17. Fill in the Blanks & Sentence Completion (100 MCQs)", topics: ["Contrast Signals (but/although/yet)", "Support Signals (and/because/therefore)", "Double-Blank Logic", "Contextual Vocabulary"], resources: [PHENOM_ENG, PETRO_EMINENT, BUET_NONDEPT] },
         { id: 'english-grammar-18-comp-lit', group: 'Vocabulary, Idioms & Comprehension', title: "18. Reading Comprehension & English Literature (28 MCQs)", topics: ["Main Idea & Inference", "Author Tone", "Literary Terms & Devices", "Authors, Periods & Works"], resources: [PHENOM_ENG, PETRO_EMINENT, BUET_NONDEPT] },
+      ],
+    },
+    {
+      id: 'english-literature-bcs',
+      label: 'English Literature (10th–50th BCS)',
+      banglaLabel: 'ইংরেজি সাহিত্য — বিসিএস প্রশ্নব্যাংক (১০–৫০তম) ও প্রেডিকশন',
+      description: 'A Gateway to English Literature — 34 exams & Model Tests (247 verified MCQs) + 30 predicted MCQs, top authors frequency & period weightage dashboard',
+      chapters: [
+        { id: 'english-lit-predicted-2026', group: 'Next-BCS Prediction Set (30 MCQs)', title: "Next-BCS Predicted English Literature Set (30 MCQs)", topics: ["Shakespeare", "Romantic & Victorian", "Modern & Absurd Drama", "Literary Terms"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-50', group: 'Recent BCS (40th–50th)', title: "50th BCS — English Literature (12 MCQs)", topics: ["Renaissance / Elizabethan", "Romantic Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-49', group: 'Recent BCS (40th–50th)', title: "49th BCS — English Literature (5 MCQs)", topics: ["Victorian Period", "Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-48', group: 'Recent BCS (40th–50th)', title: "48th BCS — English Literature (5 MCQs)", topics: ["Renaissance / Elizabethan", "Romantic Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-47', group: 'Recent BCS (40th–50th)', title: "47th BCS — English Literature (15 MCQs)", topics: ["Modern & Postmodern", "Neoclassical & Metaphysical"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-46', group: 'Recent BCS (40th–50th)', title: "46th BCS — English Literature (10 MCQs)", topics: ["Renaissance / Elizabethan", "Neoclassical & Metaphysical"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-45', group: 'Recent BCS (40th–50th)', title: "45th BCS — English Literature (9 MCQs)", topics: ["Victorian Period", "Romantic Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-44', group: 'Recent BCS (40th–50th)', title: "44th BCS — English Literature (15 MCQs)", topics: ["Renaissance / Elizabethan", "Modern & Postmodern"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-43', group: 'Recent BCS (40th–50th)', title: "43rd BCS — English Literature (15 MCQs)", topics: ["Romantic Period", "American & World Literature"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-42', group: 'Recent BCS (40th–50th)', title: "42nd BCS — English Literature (3 MCQs)", topics: ["American & World Literature", "Modern & Postmodern"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-41', group: 'Recent BCS (40th–50th)', title: "41st BCS — English Literature (15 MCQs)", topics: ["Modern & Postmodern", "Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-40', group: 'Recent BCS (40th–50th)', title: "40th BCS — English Literature (15 MCQs)", topics: ["Renaissance / Elizabethan", "Victorian Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-39', group: 'Mid BCS (30th–39th)', title: "39th BCS — English Literature (5 MCQs)", topics: ["Quotations, Epithets & Misc.", "Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-38', group: 'Mid BCS (30th–39th)', title: "38th BCS — English Literature (11 MCQs)", topics: ["Neoclassical & Metaphysical", "Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-37', group: 'Mid BCS (30th–39th)', title: "37th BCS — English Literature (15 MCQs)", topics: ["Renaissance / Elizabethan", "Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-36', group: 'Mid BCS (30th–39th)', title: "36th BCS — English Literature (17 MCQs)", topics: ["Romantic Period", "Modern & Postmodern"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-35', group: 'Mid BCS (30th–39th)', title: "35th BCS — English Literature (12 MCQs)", topics: ["Modern & Postmodern", "Quotations, Epithets & Misc."], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-34', group: 'Mid BCS (30th–39th)', title: "34th BCS — English Literature (1 MCQ)", topics: ["Quotations, Epithets & Misc."], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-33', group: 'Mid BCS (30th–39th)', title: "33rd BCS — English Literature (1 MCQ)", topics: ["Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-32', group: 'Mid BCS (30th–39th)', title: "32nd BCS — English Literature (1 MCQ)", topics: ["Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-31', group: 'Mid BCS (30th–39th)', title: "31st BCS — English Literature (2 MCQs)", topics: ["Modern & Postmodern", "Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-30', group: 'Mid BCS (30th–39th)', title: "30th BCS — English Literature (1 MCQ)", topics: ["Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-29', group: 'Classic BCS (10th–29th)', title: "29th BCS — English Literature (5 MCQs)", topics: ["Renaissance / Elizabethan", "Victorian Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-28', group: 'Classic BCS (10th–29th)', title: "28th BCS — English Literature (3 MCQs)", topics: ["Romantic Period", "Neoclassical & Metaphysical"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-27', group: 'Classic BCS (10th–29th)', title: "27th BCS — English Literature (1 MCQ)", topics: ["Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-17', group: 'Classic BCS (10th–29th)', title: "17th BCS — English Literature (2 MCQs)", topics: ["Victorian Period", "Modern & Postmodern"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-16', group: 'Classic BCS (10th–29th)', title: "16th BCS — English Literature (5 MCQs)", topics: ["Literary Terms & Figures of Speech", "Renaissance / Elizabethan"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-15', group: 'Classic BCS (10th–29th)', title: "15th BCS — English Literature (6 MCQs)", topics: ["Literary Terms & Figures of Speech", "Romantic Period"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-14', group: 'Classic BCS (10th–29th)', title: "14th BCS — English Literature (2 MCQs)", topics: ["Neoclassical & Metaphysical", "American & World Literature"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-13', group: 'Classic BCS (10th–29th)', title: "13th BCS — English Literature (5 MCQs)", topics: ["Modern & Postmodern", "Neoclassical & Metaphysical"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-12', group: 'Classic BCS (10th–29th)', title: "12th BCS — English Literature (5 MCQs)", topics: ["Modern & Postmodern", "American & World Literature"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-11', group: 'Classic BCS (10th–29th)', title: "11th BCS — English Literature (3 MCQs)", topics: ["Victorian Period", "American & World Literature"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-10', group: 'Classic BCS (10th–29th)', title: "10th BCS — English Literature (3 MCQs)", topics: ["American & World Literature", "Modern & Postmodern"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-mt-01', group: 'Model Tests (BPSC Standard)', title: "Model Test 01 — English Literature (15 MCQs)", topics: ["Romantic Period", "Neoclassical & Metaphysical"], resources: [ENG_LIT_PDF] },
+        { id: 'english-lit-bcs-mt-02', group: 'Model Tests (BPSC Standard)', title: "Model Test 02 — English Literature (7 MCQs)", topics: ["American & World Literature", "Literary Terms & Figures of Speech"], resources: [ENG_LIT_PDF] },
       ],
     },
     {

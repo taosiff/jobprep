@@ -1,0 +1,43 @@
+{
+  "id": "english-lit-bcs-32",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "32nd BCS — English Literature (1 MCQs)",
+  "subtitle": "Verified English Literature MCQs with Bangla+English explanations • Top focus: Renaissance / Elizabethan",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "A Gateway to English Literature (S M Shamim Ahmed) — 32nd BCS",
+  "summaryPoints": [
+    "32nd BCS includes 1 verified English Literature MCQs.",
+    "Main periods tested: Renaissance / Elizabethan."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-bcs-32-fc-01",
+      "front": "The sentence 'Who would have thought Shylock was so unkind' expresses –.",
+      "back": "Answer: wonder — The sentence expresses wonder (বিস্ময় — 'কে ভেবেছিল যে Shylock এত নির্দয় হবে'). Shylock is the central antagonist in William Shakespeare's play 'The Merchant of Venice'.",
+      "mnemonic": "32nd BCS • William Shakespeare",
+      "tag": "Renaissance / Elizabethan"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-bcs-32-q01",
+      "question": "The sentence 'Who would have thought Shylock was so unkind' expresses –.",
+      "options": [
+        "hyperbole",
+        "interrogation",
+        "command",
+        "wonder"
+      ],
+      "correctIndex": 3,
+      "explanation": "The sentence expresses wonder (বিস্ময় — 'কে ভেবেছিল যে Shylock এত নির্দয় হবে'). Shylock is the central antagonist in William Shakespeare's play 'The Merchant of Venice'.",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "english-lit-predicted-2026",
+  "subject": "english",
+  "partId": "english-literature-bcs",
+  "title": "Next-BCS Predicted English Literature Set (30 MCQs)",
+  "subtitle": "৩০টি হাই-প্রোবাবিলিটি প্রেডিকশন MCQ • Shakespeare, Romantic, Victorian, Modern & World Literature + Literary Devices",
+  "examTakers": [
+    "BPSC",
+    "IBA",
+    "GENERAL"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "বিসিএস প্রিলিমিনারি (১৫ নম্বরের English Literature অংশ) ও পিএসসি-র বিগত প্রশ্নপ্রবণতা বিশ্লেষণ করে Shakespeare, Neoclassical/Metaphysical, Romantic, Victorian, Modern & Absurd Drama, American & World Literature এবং Literary Terms-এর সমন্বয়ে প্রণীত প্রেডিকশন সেট।",
+  "notesMarkdown": "## High-Yield BCS English Literature Cheat-Sheet: Periods, Epithets & Top Authors\n\n| Literary Period / Pillar | Key Timeframe | Epithets & Must-Know Authors | Landmark Works / BCS Triggers |\n|---|---|---|---|\n| **Elizabethan & Jacobean** | 1558–1625 | **William Shakespeare** (*Bard of Avon*), **Christopher Marlowe** (*Father of English Tragedy*), **Edmund Spenser** (*Poet's Poet*) | *Hamlet, Macbeth, Othello, King Lear, The Tempest, Merchant of Venice*; *Doctor Faustus*; *The Faerie Queene* |\n| **Metaphysical & Puritan** | 1603–1660 | **John Donne** (*Poet of Love* / Metaphysical leader), **John Milton** (*Blind Epic Poet*) | *The Canonization*, *A Valediction: Forbidding Mourning*; *Paradise Lost* (1667), *Lycidas*, *Areopagitica* |\n| **Neoclassical / Augustan** | 1660–1798 | **Jonathan Swift** (Satirist), **Alexander Pope** (Mock-heroic master), **Daniel Defoe** (Early Novelist) | *Gulliver's Travels* (Lilliput/Blefuscu), *The Rape of the Lock*, *Robinson Crusoe* (1719) |\n| **Romantic Age** | 1798–1832 | **Wordsworth** (*Poet of Nature*), **Coleridge** (*Poet of Supernaturalism*), **Keats** (*Poet of Beauty*), **Shelley** (*Revolutionary Poet*), **Byron** (*Rebel Poet*), **William Blake** | *Lyrical Ballads* (1798), *Ancient Mariner*, *Ode on a Grecian Urn*, *Ode to the West Wind*, *Don Juan*, *Songs of Innocence and of Experience* |\n| **Victorian Age** | 1832–1901 | **Alfred Tennyson** (Poet Laureate), **Robert Browning** (Dramatic Monologue), **Charles Dickens**, **Thomas Hardy**, **Charlotte Brontë** (*Currer Bell*) | *Ulysses*, *In Memoriam*; *My Last Duchess*; *A Tale of Two Cities*; *Tess of the d'Urbervilles* (Wessex); *Jane Eyre* |\n| **Modern & Absurd Drama** | 1901–1960s | **T.S. Eliot**, **W.B. Yeats**, **G.B. Shaw**, **Samuel Beckett** (Absurd Drama), **George Orwell**, **Virginia Woolf**, **E.M. Forster** | *The Waste Land*, *The Second Coming*, *Arms and the Man*, *Waiting for Godot*, *1984*, *To the Lighthouse*, *A Passage to India* |\n| **American & World** | 19th–21st C. | **Ernest Hemingway**, **Robert Frost**, **Walt Whitman**, **Gabriel García Márquez**, **Chinua Achebe**, **Arundhati Roy**, **Tahmima Anam** | *The Old Man and the Sea*, *Stopping by Woods...*, *Leaves of Grass*, *One Hundred Years of Solitude*, *Things Fall Apart*, *The God of Small Things*, *A Golden Age* |\n\n---\n\n### Quick Literary Terms & Devices Radar\n- **Soliloquy vs Dramatic Monologue:** Soliloquy = character speaks inner thoughts **alone on stage** (*Hamlet*); Dramatic Monologue = poem where one speaker addresses a **silent listener** (*My Last Duchess*).\n- **Sonnet:** 14-line lyric poem in iambic pentameter (Shakespearean: 3 quatrains + 1 couplet `ABAB CDCD EFEF GG`; Petrarchan: Octave + Sestet).\n- **Elegy:** Formal poem of mourning for the dead (e.g., Gray's *Elegy Written in a Country Churchyard*, Milton's *Lycidas*, Shelley's *Adonais*, Tennyson's *In Memoriam*).\n- **Oxymoron vs Metaphor vs Alliteration:** Oxymoron = two contradictory terms side by side (*sweet sorrow*, *deafening silence*); Metaphor = implied comparison without *like/as*; Alliteration = repetition of initial consonant sounds.",
+  "summaryPoints": [
+    "Elizabethan to Neoclassical: Master Shakespeare's great tragedies, comedies, and final play (The Tempest), alongside Donne's Metaphysical conceits, Milton's Paradise Lost, Swift's Gulliver's Travels, and Pope's mock-heroic satire.",
+    "Romantic & Victorian Pillars: Memorize the iconic epithets (Nature, Supernaturalism, Beauty, Revolutionary, Rebel) and Victorian breakthroughs in Dramatic Monologue (Browning), Social Realism (Dickens), Wessex tragedy (Hardy), and Gothic romance (Charlotte Brontë).",
+    "Modern, Absurd & World Literature: Connect T.S. Eliot, W.B. Yeats, G.B. Shaw, Samuel Beckett (Waiting for Godot), Orwell, Woolf, and Forster with American/Postcolonial classics by Hemingway, Frost, Whitman, Marquez, Achebe, Arundhati Roy, and Tahmima Anam.",
+    "Literary Devices: Clearly distinguish Soliloquy vs. Dramatic Monologue, Oxymoron vs. Paradox, Metaphor vs. Simile, and major poetic forms (Sonnet, Elegy, Epic, Satire)."
+  ],
+  "flashcards": [
+    {
+      "id": "english-lit-predicted-2026-fc-01",
+      "front": "What are the top BCS-tested epithets of William Shakespeare and the major Romantic Poets?",
+      "back": "Shakespeare: Bard of Avon; Wordsworth: Poet of Nature; Coleridge: Poet of Supernaturalism; John Keats: Poet of Beauty; P.B. Shelley: Revolutionary Poet; Lord Byron: Rebel Poet.",
+      "mnemonic": "W-Nature, C-Supernatural, K-Beauty, S-Rebel/Rev, B-Rebel!",
+      "tag": "Epithets"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-02",
+      "front": "Name Shakespeare's Four Great Tragedies and his final solo masterpiece.",
+      "back": "Four Great Tragedies: Hamlet, Othello, King Lear, Macbeth (mnemonic: HOKM). Final solo play (swan song): The Tempest (featuring Prospero & Miranda).",
+      "mnemonic": "H-O-K-M = 4 Tragedies; Tempest = Swan Song!",
+      "tag": "Shakespeare"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-03",
+      "front": "Who are the key Metaphysical & Neoclassical figures in BCS English Literature?",
+      "back": "John Donne (Metaphysical leader, Poet of Love), John Milton (Paradise Lost, 1667), Jonathan Swift (Gulliver's Travels), Alexander Pope (The Rape of the Lock), Daniel Defoe (Robinson Crusoe, 1719).",
+      "mnemonic": "Donne-Milton-Swift-Pope-Defoe (DMSPD)",
+      "tag": "Metaphysical & Neoclassical"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-04",
+      "front": "What distinguishes a Soliloquy from a Dramatic Monologue?",
+      "back": "A Soliloquy is spoken by a character alone on stage revealing private thoughts (e.g., Hamlet's 'To be, or not to be'). A Dramatic Monologue is a poem where one speaker addresses a silent listener (e.g., Robert Browning's 'My Last Duchess').",
+      "mnemonic": "Soliloquy = Solo on stage; Monologue = Silent listener!",
+      "tag": "Literary Terms"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-05",
+      "front": "Match the Victorian giants to their signature hallmarks: Tennyson, Browning, Dickens, Hardy, Charlotte Brontë.",
+      "back": "Tennyson: Poet Laureate ('Ulysses', 'In Memoriam'); Browning: Dramatic Monologue ('My Last Duchess'); Dickens: Social novel ('A Tale of Two Cities'); Hardy: Wessex tragedies ('Tess of the d'Urbervilles'); Charlotte Brontë: 'Jane Eyre' (pen name Currer Bell).",
+      "mnemonic": "Currer Bell = Charlotte; Wessex = Hardy!",
+      "tag": "Victorian Age"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-06",
+      "front": "Who are the Modernist & Absurd Drama pillars frequently tested in BCS?",
+      "back": "T.S. Eliot ('The Waste Land'), W.B. Yeats ('The Second Coming'), G.B. Shaw ('Arms and the Man'), Samuel Beckett ('Waiting for Godot' — Theatre of the Absurd), George Orwell ('1984'), Virginia Woolf ('To the Lighthouse' — Stream of Consciousness), E.M. Forster ('A Passage to India').",
+      "mnemonic": "Godot = Beckett (Absurd); Aziz/Marabar = Forster!",
+      "tag": "Modern & Absurd"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-07",
+      "front": "Key American & Postcolonial / Bangladeshi English authors and their signature novels/poems?",
+      "back": "Hemingway ('The Old Man and the Sea'), Robert Frost ('Stopping by Woods...'), Walt Whitman ('Leaves of Grass', 'O Captain! My Captain!'), Gabriel Garcia Marquez ('One Hundred Years of Solitude' — Magical Realism), Chinua Achebe ('Things Fall Apart'), Arundhati Roy ('The God of Small Things' — Booker 1997), Tahmima Anam ('A Golden Age').",
+      "mnemonic": "Achebe took 'Things Fall Apart' from Yeats; Roy = Booker 1997; Anam = 1971!",
+      "tag": "American & World"
+    },
+    {
+      "id": "english-lit-predicted-2026-fc-08",
+      "front": "Quick definitions: Sonnet, Elegy, Oxymoron, Satire, Alliteration.",
+      "back": "Sonnet = 14-line poem; Elegy = mourning poem for the dead; Oxymoron = two opposite words paired ('sweet sorrow', 'living dead'); Satire = ridiculing human folly/vice for reform; Alliteration = repeated initial consonant sounds.",
+      "mnemonic": "Sonnet 14 • Elegy Mourns • Oxy = Opposite!",
+      "tag": "Devices & Forms"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "english-lit-predicted-2026-q01",
+      "question": "Which Shakespearean tragedy contains the bleak soliloquy beginning \"Tomorrow, and tomorrow, and tomorrow / Creeps in this petty pace from day to day\"?",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "Othello",
+        "King Lear"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Act V, Scene V of 'Macbeth', Macbeth delivers this famous soliloquy upon learning of Lady Macbeth's death. বাংলায়: 'ম্যাকবেথ' নাটকের পঞ্চম অঙ্কে লেডি ম্যাকবেথের মৃত্যুর সংবাদ শুনে ম্যাকবেথ এই বিখ্যাত স্বগতোক্তিটি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q02",
+      "question": "Which play by William Shakespeare is widely regarded as his final solo masterpiece (swan song), featuring the exiled magician Prospero and his daughter Miranda?",
+      "options": [
+        "Twelfth Night",
+        "As You Like It",
+        "The Tempest",
+        "A Midsummer Night's Dream"
+      ],
+      "correctIndex": 2,
+      "explanation": "'The Tempest' (c. 1610–11) is considered Shakespeare's final solo play, centered on Prospero, Miranda, Ariel, and Caliban on an enchanted island. বাংলায়: উইলিয়াম শেক্সপিয়রের শেষ একক রচনা (Swan Song) হিসেবে পরিচিত 'দ্য টেম্পেস্ট'-এর মূল চরিত্র প্রসপেরো ও মিরান্ডা।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q03",
+      "question": "In Shakespeare's 'The Merchant of Venice', who delivers the celebrated courtroom speech \"The quality of mercy is not strain'd\" while disguised as a young doctor of law?",
+      "options": [
+        "Shylock",
+        "Antonio",
+        "Bassanio",
+        "Portia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Disguised as the lawyer Balthazar in Act IV, Scene I, Portia appeals to Shylock with this famous plea for mercy to save Antonio. বাংলায়: 'দ্য মার্চেন্ট অব ভেনিস' নাটকে আইনজীবীর ছদ্মবেশে পোরশিয়া (Portia) শাইলকের উদ্দেশে দয়ার মহিমা বর্ণনায় এ উক্তিটি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q04",
+      "question": "\"Cowards die many times before their deaths; / The valiant never taste of death but once.\" — In which Shakespearean play do these lines appear?",
+      "options": [
+        "Julius Caesar",
+        "Antony and Cleopatra",
+        "Coriolanus",
+        "Richard III"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spoken by Julius Caesar to Calpurnia in Act II, Scene II of 'Julius Caesar', dismissing ominous warnings before going to the Senate. বাংলায়: 'জুলিয়াস সিজার' নাটকে সিজার তাঁর স্ত্রী ক্যালপুর্নিয়ার কাছে সাহসের বাণী হিসেবে উক্তিটি করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q05",
+      "question": "Who is celebrated as the foremost leader of the Metaphysical school of poetry and earned the epithet \"Poet of Love\" for works like 'The Canonization' and 'The Sun Rising'?",
+      "options": [
+        "Andrew Marvell",
+        "John Donne",
+        "George Herbert",
+        "Henry Vaughan"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Donne (1572–1631) pioneered Metaphysical poetry with intellectual conceits and is widely called the 'Poet of Love'. বাংলায়: মেটাফিজিক্যাল কাব্যধারার প্রবর্তক জন ডানকে ইংরেজি সাহিত্যে 'Poet of Love' বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q06",
+      "question": "In the opening invocation of his Puritan epic 'Paradise Lost' (1667), John Milton states that his chief purpose is to:",
+      "options": [
+        "Celebrate the triumph of King Arthur",
+        "Chronicle the English Restoration court",
+        "Justify the ways of God to men",
+        "Praise the classical deities of Greece"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Book I, line 26 of 'Paradise Lost', Milton invokes the Heavenly Muse so that he may 'justify the ways of God to men'. বাংলায়: জন মিল্টন তাঁর 'প্যারাডাইস লস্ট' মহাকাব্যের প্রথম খণ্ডেই ঘোষণা করেন যে এর মূল উদ্দেশ্য মানুষের কাছে ঈশ্বরের বিধানের ন্যায্যতা প্রমাণ করা।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q07",
+      "question": "In Jonathan Swift's satirical classic 'Gulliver's Travels' (1726), the fierce war between the empires of Lilliput and Blefuscu arises over which absurd religious dispute?",
+      "options": [
+        "Which end of a boiled egg should be broken",
+        "The permitted length of royal beards",
+        "The color of naval battle flags",
+        "The shape of silver currency coins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Swift satirizes European sectarian conflicts through the Big-Endians and Little-Endians, who wage war over whether to crack boiled eggs at the big or little end. বাংলায়: জোনাথন সুইফটের 'গালিভার্স ট্রাভেলস'-এ লিলিপুট ও ব্লেফুস্কু সাম্রাজ্যের যুদ্ধ বাধে সিদ্ধ ডিমের কোন প্রান্ত ভাঙা হবে তা নিয়ে (ধর্মীয় গোঁড়ামির ব্যঙ্গ)।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q08",
+      "question": "Which Neoclassical mock-heroic poem by Alexander Pope playfully exaggerates a real-life aristocratic feud after Lord Petre cuts off a lock of Arabella Fermor's hair?",
+      "options": [
+        "An Essay on Criticism",
+        "The Dunciad",
+        "Windsor Forest",
+        "The Rape of the Lock"
+      ],
+      "correctIndex": 3,
+      "explanation": "'The Rape of the Lock' (1712/1714) is Pope's masterpiece of mock-heroic satire using epic machinery (sylphs) to ridicule upper-class vanity. বাংলায়: আলেকজান্ডার পোপের 'দ্য রেপ অব দ্য লক' একটি বিখ্যাত Mock-heroic কাব্য, যেখানে বেলিন্ডার চুলের গোছা কেটে নেওয়াকে ঘিরে অভিজাত সমাজকে ব্যঙ্গ করা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q09",
+      "question": "Which Romantic poet famously defined poetry in the Preface to 'Lyrical Ballads' as \"the spontaneous overflow of powerful feelings: it takes its origin from emotion recollected in tranquility\"?",
+      "options": [
+        "Samuel Taylor Coleridge",
+        "William Wordsworth",
+        "John Keats",
+        "William Blake"
+      ],
+      "correctIndex": 1,
+      "explanation": "William Wordsworth wrote this landmark definition in the 1800 Preface to 'Lyrical Ballads', establishing the credo of English Romanticism. বাংলায়: রোমান্টিক যুগের সূচনাকারী ও 'Poet of Nature' উইলিয়াম ওয়ার্ডসওয়ার্থ তাঁর 'লিরিক্যাল ব্যালাডস'-এর ভূমিকায় কবিতার এ কালজয়ী সংজ্ঞা দেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q10",
+      "question": "Who earned the title \"Poet of Supernaturalism\" in the Romantic Age for writing 'The Rime of the Ancient Mariner' and the visionary fragment 'Kubla Khan'?",
+      "options": [
+        "Lord Byron",
+        "Robert Southey",
+        "Samuel Taylor Coleridge",
+        "Percy Bysshe Shelley"
+      ],
+      "correctIndex": 2,
+      "explanation": "S.T. Coleridge excelled in creating eerie, supernatural atmospheres in 'The Rime of the Ancient Mariner', 'Kubla Khan', and 'Christabel'. বাংলায়: এস. টি. কোলরিজকে অতিপ্রাকৃত কল্পনার জন্য 'Poet of Supernaturalism' বলা হয়; তাঁর অমর সৃষ্টি 'দ্য রাইম অব দ্য অ্যানশিয়েন্ট ম্যারিনার' ও 'কুবলা খান'।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q11",
+      "question": "\"Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know.\" — These immortal concluding lines belong to which ode by John Keats?",
+      "options": [
+        "Ode to a Nightingale",
+        "Ode on Melancholy",
+        "To Autumn",
+        "Ode on a Grecian Urn"
+      ],
+      "correctIndex": 3,
+      "explanation": "These lines close 'Ode on a Grecian Urn' (1819), reflecting Keats's philosophy of aesthetic permanence and earning him the title 'Poet of Beauty'. বাংলায়: 'Poet of Beauty' জন কিটসের 'ওড অন আ গ্রেসিয়ান আর্ন' কবিতার শেষ দুই পঙ্‌ক্তি হলো এটি।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q12",
+      "question": "Which Romantic poet authored 'Ode to the West Wind' (\"If Winter comes, can Spring be far behind?\") as well as 'Adonais', an elegy mourning John Keats?",
+      "options": [
+        "Percy Bysshe Shelley",
+        "William Wordsworth",
+        "Lord Byron",
+        "William Blake"
+      ],
+      "correctIndex": 0,
+      "explanation": "P.B. Shelley, known as the 'Revolutionary Poet', wrote 'Ode to the West Wind' (1819) and 'Adonais' (1821). বাংলায়: বিদ্রোহী ও আশাবাদী রোমান্টিক কবি পি. বি. শেলি 'ওড টু দ্য ওয়েস্ট উইন্ড' এবং কিটসের মৃত্যুতে শোকগাথা 'অ্যাডোনেইস' রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q13",
+      "question": "Who is famously known as the \"Rebel Poet\" of English Literature and authored the mock-epic satire 'Don Juan' and 'Childe Harold's Pilgrimage'?",
+      "options": [
+        "William Blake",
+        "Lord Byron",
+        "John Keats",
+        "Thomas Gray"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Gordon Byron (Lord Byron) is called the 'Rebel Poet' of English Literature for his defiant Romantic heroes and satirical masterpiece 'Don Juan'. বাংলায়: ইংরেজি সাহিত্যে 'Rebel Poet' বা বিদ্রোহী কবি হিসেবে পরিচিত লর্ড বায়রন 'ডন জুয়ান' ও 'চাইল্ড হ্যারল্ডস পিলগ্রিমেজ' রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q14",
+      "question": "Which Victorian Poet Laureate composed the dramatic monologue 'Ulysses' (\"To strive, to seek, to find, and not to yield\") and the elegy 'In Memoriam A.H.H.'?",
+      "options": [
+        "Robert Browning",
+        "Matthew Arnold",
+        "Alfred, Lord Tennyson",
+        "Gerard Manley Hopkins"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alfred, Lord Tennyson served as Poet Laureate from 1850 to 1892; 'In Memoriam' mourns his close friend Arthur Henry Hallam. বাংলায়: ভিক্টোরিয়ান যুগের রাজকবি আলফ্রেড লর্ড টেনিসন 'ইউলিসিস' এবং বন্ধু হ্যালামের মৃত্যুতে বিখ্যাত শোককাব্য 'ইন মেমোরিয়াম' রচনা করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q15",
+      "question": "Which Victorian poet is universally recognized as the supreme master of the Dramatic Monologue through poems such as 'My Last Duchess' and 'Fra Lippo Lippi'?",
+      "options": [
+        "Alfred, Lord Tennyson",
+        "Thomas Hardy",
+        "Matthew Arnold",
+        "Robert Browning"
+      ],
+      "correctIndex": 3,
+      "explanation": "Robert Browning perfected the psychological Dramatic Monologue, revealing a speaker's character through speech to a silent listener in 'My Last Duchess'. বাংলায়: ভিক্টোরিয়ান কবি রবার্ট ব্রাউনিং 'ড্রামাটিক মনোলগ' (Dramatic Monologue) ধারার শ্রেষ্ঠ রূপকার; 'মাই লাস্ট ডাচেস' তাঁর অমর সৃষ্টি।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q16",
+      "question": "Which Charles Dickens novel unfolds in London and Paris during the French Revolution and opens with the famous line, \"It was the best of times, it was the worst of times\"?",
+      "options": [
+        "A Tale of Two Cities",
+        "Great Expectations",
+        "Oliver Twist",
+        "David Copperfield"
+      ],
+      "correctIndex": 0,
+      "explanation": "Published in 1859, 'A Tale of Two Cities' contrasts London and Paris around the French Revolution and features Sydney Carton's self-sacrifice. বাংলায়: চার্লস ডিকেন্সের 'আ টেল অব টু সিটিজ' উপন্যাসটি ফরাসি বিপ্লবের পটভূমিতে লন্ডন ও প্যারিস শহরকে কেন্দ্র করে রচিত।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q17",
+      "question": "The tragic novels 'Tess of the d'Urbervilles' and 'Far from the Madding Crowd', set in the semi-fictional English region of \"Wessex\", were written by:",
+      "options": [
+        "Charlotte Brontë",
+        "Thomas Hardy",
+        "George Eliot",
+        "William Makepeace Thackeray"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thomas Hardy created the semi-fictional region of Wessex for his major late-Victorian novels, highlighting fate and social injustice in 'Tess of the d'Urbervilles'. বাংলায়: ওয়েসেক্স (Wessex) অঞ্চলের পটভূমিতে 'টেস অব দ্য ডার্বারভিলস' ও 'ফার ফ্রম দ্য ম্যাডিং ক্রাউড' রচনা করেন টমাস হার্ডি।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q18",
+      "question": "T.S. Eliot's landmark 1922 modernist poem 'The Waste Land'—depicting post-World War I spiritual aridity—famously begins with which line?",
+      "options": [
+        "Things fall apart; the centre cannot hold",
+        "Let us go then, you and I",
+        "April is the cruellest month",
+        "Do not go gentle into that good night"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eliot opens 'The Waste Land' (Part I: 'The Burial of the Dead') with 'April is the cruellest month, breeding / Lilacs out of the dead land'. বাংলায়: টি. এস. এলিয়টের আধুনিকতাবাদী মহাকাব্যিক কবিতা 'দ্য ওয়েস্ট ল্যান্ড'-এর সূচনা পঙ্‌ক্তি হলো 'April is the cruellest month'।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q19",
+      "question": "Which Nobel Prize-winning Irish poet wrote 'The Second Coming' (\"Things fall apart; the centre cannot hold\") and 'Easter, 1916'?",
+      "options": [
+        "Seamus Heaney",
+        "W.H. Auden",
+        "T.S. Eliot",
+        "W.B. Yeats"
+      ],
+      "correctIndex": 3,
+      "explanation": "W.B. Yeats (Nobel Prize in Literature, 1923) wrote 'The Second Coming' (1919/1920), whose famous line also inspired Chinua Achebe's novel 'Things Fall Apart'. বাংলায়: নোবেলজয়ী আইরিশ কবি ডব্লিউ. বি. ইয়েটস 'দ্য সেকেন্ড কামিং' ও 'ইস্টার, ১৯১৬' কবিতা দুটির রচয়িতা।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q20",
+      "question": "Which anti-romantic comedy by George Bernard Shaw mocks idealized notions of war and heroism through Captain Bluntschli, known as the \"chocolate cream soldier\"?",
+      "options": [
+        "Arms and the Man",
+        "Pygmalion",
+        "Man and Superman",
+        "Saint Joan"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 'Arms and the Man' (1894), Captain Bluntschli carries chocolates instead of cartridges, exposing romantic illusions about warfare. বাংলায়: জর্জ বার্নার্ড শ-র 'আর্মস অ্যান্ড দ্য ম্যান' নাটকে যুদ্ধের রোমান্টিকতা ও মেকি বীরত্বকে ব্যঙ্গ করা হয়েছে 'চকলেট ক্রিম সোলজার' চরিত্রটির মাধ্যমে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q21",
+      "question": "Samuel Beckett's 'Waiting for Godot', in which Vladimir and Estragon wait endlessly beside a bare tree, is the defining classic of which theatrical movement?",
+      "options": [
+        "Comedy of Manners",
+        "Theatre of the Absurd",
+        "Jacobean Revenge Tragedy",
+        "Kitchen Sink Realism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Beckett's 'Waiting for Godot' (1953) exemplifies the Theatre of the Absurd, portraying human existence as cyclical, meaningless waiting. বাংলায়: স্যামুয়েল বেকেটের 'ওয়েটিং ফর গডো' হলো 'থিয়েটার অব দ্য অ্যাবসার্ড' (Theatre of the Absurd) ধারার সর্বশ্রেষ্ঠ নাটক।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q22",
+      "question": "In George Orwell's dystopian masterpiece 'Nineteen Eighty-Four' ('1984'), the Party slogan \"War is Peace / Freedom is Slavery / Ignorance is Strength\" exemplifies the concept of:",
+      "options": [
+        "Magical Realism",
+        "Pastoral Idealism",
+        "Doublethink",
+        "Poetic Justice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Orwell coined 'Doublethink' (simultaneously accepting two contradictory beliefs) and 'Big Brother' in '1984' (1949) to expose totalitarian propaganda. বাংলায়: জর্জ অরওয়েলের '১৯৮৪' উপন্যাসে পরস্পরবিরোধী দুটি তথ্য একসঙ্গে সত্য বলে মেনে নেওয়ার মানসিক নিয়ন্ত্রণকে 'Doublethink' বলা হয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q23",
+      "question": "Which modernist woman novelist pioneered the \"Stream of Consciousness\" technique in 'Mrs Dalloway' and 'To the Lighthouse', and wrote the feminist essay 'A Room of One's Own'?",
+      "options": [
+        "Charlotte Brontë",
+        "George Eliot",
+        "Jane Austen",
+        "Virginia Woolf"
+      ],
+      "correctIndex": 3,
+      "explanation": "Virginia Woolf (1882–1941) revolutionized modern fiction with interior monologue and 'Stream of Consciousness' in 'Mrs Dalloway' (1925) and 'To the Lighthouse' (1927). বাংলায়: ভার্জিনিয়া উলফ আধুনিক উপন্যাসে 'Stream of Consciousness' ধারার অন্যতম পথিকৃৎ; তাঁর বিখ্যাত প্রবন্ধ 'আ রুম অব ওয়ানস ওন'।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q24",
+      "question": "Which American Nobel laureate wrote the Pulitzer Prize-winning novella 'The Old Man and the Sea' (1952), portraying the Cuban fisherman Santiago's struggle with a giant marlin?",
+      "options": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "William Faulkner",
+        "John Steinbeck"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ernest Hemingway won the 1953 Pulitzer Prize for 'The Old Man and the Sea' and the 1954 Nobel Prize in Literature; the novella embodies his 'Iceberg Theory'. বাংলায়: আর্নেস্ট হেমিংওয়ের 'দ্য ওল্ড ম্যান অ্যান্ড দ্য সি' উপন্যাসিকার মূল চরিত্র বৃদ্ধ জেলে সান্তিয়াগো; ১৯৫৪ সালে তিনি সাহিত্যে নোবেল পুরস্কার পান।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q25",
+      "question": "Who wrote the celebrated American poem 'Stopping by Woods on a Snowy Evening', ending with the famous refrain \"And miles to go before I sleep\"?",
+      "options": [
+        "Walt Whitman",
+        "Robert Frost",
+        "Emily Dickinson",
+        "Edgar Allan Poe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Robert Frost (1874–1963), four-time Pulitzer winner, wrote 'Stopping by Woods on a Snowy Evening' (1923) and 'The Road Not Taken'. বাংলায়: মার্কিন কবি রবার্ট ফ্রস্টের 'স্টপিং বাই উডস অন আ স্নোয়ি ইভনিং' কবিতার শেষাংশে 'And miles to go before I sleep' চরণটি রয়েছে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q26",
+      "question": "Which Nigerian author wrote the postcolonial classic 'Things Fall Apart' (1958)—depicting Okonkwo's tragic clash with British colonialism—whose title comes from W.B. Yeats's 'The Second Coming'?",
+      "options": [
+        "Wole Soyinka",
+        "Ngũgĩ wa Thiong'o",
+        "Chinua Achebe",
+        "Salman Rushdie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chinua Achebe's 'Things Fall Apart' (1958) portrays Igbo society in Umuofia through Okonkwo's rise and fall, taking its title from Yeats's 'The Second Coming'. বাংলায়: নাইজেরিয়ান সাহিত্যিক চিনুয়া আচেবের বিশ্বখ্যাত উপন্যাস 'থিংস ফল অ্যাপার্ট'-এর শিরোনাম ডব্লিউ. বি. ইয়েটসের কবিতা থেকে নেওয়া।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q27",
+      "question": "Which Bangladeshi-born English-language novelist wrote 'A Golden Age' (2007), the opening novel of her Bengal Trilogy set in Dhaka during the 1971 Liberation War?",
+      "options": [
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Tahmima Anam"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tahmima Anam's debut novel 'A Golden Age' (2007, Commonwealth Writers' Prize for Best First Book) follows Rehana Haque in 1971 Dhaka, followed by 'The Good Muslim' and 'The Bones of Grace'. বাংলায়: বাংলাদেশের ১৯৭১ সালের মুক্তিযুদ্ধের পটভূমিতে রচিত 'আ গোল্ডেন এজ' উপন্যাসের লেখিকা তাহমিমা আনাম।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q28",
+      "question": "In Shakespeare's phrase \"Parting is such sweet sorrow\", placing two contradictory words ('sweet' and 'sorrow') side by side is an example of which figure of speech?",
+      "options": [
+        "Oxymoron",
+        "Alliteration",
+        "Simile",
+        "Hyperbole"
+      ],
+      "correctIndex": 0,
+      "explanation": "An Oxymoron combines two opposing or contradictory terms side by side (e.g., 'sweet sorrow', 'open secret', 'deafening silence'). বাংলায়: দুটি পরস্পরবিরোধী শব্দ পাশাপাশি বসিয়ে বিশেষ অর্থ প্রকাশ করলে তাকে Oxymoron (বিপরীতালঙ্কার) বলে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q29",
+      "question": "What is the standard poetic form defined as a 14-line lyric poem—traditionally written in iambic pentameter—such as those composed by Petrarch and Shakespeare?",
+      "options": [
+        "Elegy",
+        "Sonnet",
+        "Ballad",
+        "Satire"
+      ],
+      "correctIndex": 1,
+      "explanation": "A Sonnet is a 14-line lyric poem, typically structured either as an Italian/Petrarchan sonnet (8+6 lines) or an English/Shakespearean sonnet (3 quatrains + 1 couplet). বাংলায়: সনেট (Sonnet) হলো সাধারণত আইয়াম্বিক পেন্টামিটার ছন্দে রচিত ১৪ চরণের একটি গীতিকবিতা।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    },
+    {
+      "id": "english-lit-predicted-2026-q30",
+      "question": "Which literary term refers to a dramatic speech in which a character speaks their inner thoughts aloud while alone on stage, unaware of any listeners?",
+      "options": [
+        "Soliloquy",
+        "Dramatic Monologue",
+        "Allegory",
+        "Eulogy"
+      ],
+      "correctIndex": 0,
+      "explanation": "A Soliloquy is a speech delivered by a solitary character on stage revealing private thoughts (e.g., Hamlet's 'To be, or not to be'), whereas a Dramatic Monologue addresses a silent listener inside a poem. বাংলায়: মঞ্চে একা অবস্থান করে চরিত্রের আপনমনে ভাবনা প্রকাশকে Soliloquy (স্বগতোক্তি) বলে।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "Next-BCS Prediction"
+    }
+  ]
+}
