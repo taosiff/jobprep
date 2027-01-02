@@ -33,6 +33,7 @@ import {
 } from '../utils/revisionEngine';
 import { classifyProgress } from './TrackerView';
 import { BcsBdAnalysisPanel } from './BcsBdAnalysisPanel';
+import { BcsIntlAnalysisPanel } from './BcsIntlAnalysisPanel';
 import { CseAnalysisPanel } from './CseAnalysisPanel';
 import { MathAnalysisPanel } from './MathAnalysisPanel';
 
@@ -242,6 +243,8 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       chapter.partId === 'math-bcs-prev' ||
       chapter.partId === 'math-iba-recent' ||
       chapter.partId === 'gk-bcs-prev-bd' ||
+      chapter.partId === 'gk-bcs-prev-intl' ||
+      chapter.partId === 'gk-bcs-prediction-current' ||
       chapter.partId === 'petrobangla-prev' ||
       chapter.partId === 'buet-nondept-prev' ||
       chapter.partId === 'mp3-international' ||
@@ -1185,6 +1188,17 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             const upd = partBuiltChapters.find((c) => c.id === 'gk-bcs-bd-updated-2026');
             if (upd) onStartChapterMcq(upd);
           }}
+        />
+      )}
+
+      {/* Interactive BCS International Affairs Analysis, Outdated Watchlist & Next-BCS Predictions */}
+      {activePart.id === 'gk-bcs-prev-intl' && (
+        <BcsIntlAnalysisPanel
+          onStartUpdatedMcqs={() => {
+            const upd = partBuiltChapters.find((c) => c.id === 'gk-bcs-intl-updated-2026');
+            if (upd) onStartChapterMcq(upd);
+          }}
+          onOpenPredictions={() => onSelectPartId('gk-bcs-prediction-current')}
         />
       )}
 

@@ -43,6 +43,8 @@ export default defineConfig({
           if (id.includes('src/data/chapters/gk-mp3-intl')) return 'data-gk-mp3';
           if (id.includes('src/data/chapters/gk-george-bd')) return 'data-gk-george-bd';
           if (id.includes('src/data/chapters/gk-bcs-bd-')) return 'data-gk-bcs-bd';
+          if (id.includes('src/data/chapters/gk-bcs-intl-')) return 'data-gk-bcs-intl';
+          if (id.includes('src/data/chapters/gk-pred-')) return 'data-gk-pred';
           if (id.includes('src/data/chapters/gk-')) return 'data-gk-other';
           if (id.includes('src/data/chapters/english-grammar-')) return 'data-eng-grammar';
           if (id.includes('src/data/chapters/english-ws')) return 'data-eng-wordsmart';

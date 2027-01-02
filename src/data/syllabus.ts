@@ -37,6 +37,7 @@ const CSE_MASTER_PDF = 'resource/CSE prev questions/BD_9th_Grade_CSE_Exam_Analys
 const BCS_MATH_PDF = 'resource/iba based/১০-৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান.pdf';
 const IBA_MATH_PDF = 'resource/iba based/IBA Recent Math Q Bank by SRS.pdf';
 const BCS_BD_GK_PDF = 'resource/gk int prev bcs.pdf';
+const BCS_INTL_GK_PDF = 'resource/internation prev gk.pdf';
 
 export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   english: [
@@ -940,6 +941,69 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
     },
   ],
   gk: [
+    {
+      id: 'gk-bcs-prediction-current',
+      label: 'BCS Prediction & Current Affairs (2025–26)',
+      banglaLabel: 'পরবর্তী বিসিএস সাজেশন ও সাম্প্রতিক MCQ (১৫০টি)',
+      description: '5 exam-grade predicted & current affairs chapters (150 MCQs, 30 per set) covering both International & Bangladesh high-probability upcoming BCS topics',
+      chapters: [
+        { id: 'gk-pred-01-intl-geopolitics-orgs', group: 'International Predictions (90 MCQs)', title: 'প্রেডিকশন ০১: আন্তর্জাতিক ভূ-রাজনীতি, জোট ও জাতিসংঘ (30 MCQs)', topics: ['BRICS+', 'NATO 32', 'Indo-Pacific', 'UN/ICJ/ICC'], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-pred-02-intl-climate-cop-econ', group: 'International Predictions (90 MCQs)', title: 'প্রেডিকশন ০২: জলবায়ু (COP29–31), চুক্তি ও বিশ্ব অর্থনীতি (30 MCQs)', topics: ['COP29–31', 'WTO/IMF/WB', 'LDC Graduation', 'Treaties'], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-pred-03-intl-awards-sports-tech', group: 'International Predictions (90 MCQs)', title: 'প্রেডিকশন ০৩: নোবেল, খেলাধুলা, মহাকাশ ও এআই প্রযুক্তি (30 MCQs)', topics: ['Nobel 2024', 'FIFA 2026', 'AI Act', 'Space'], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-pred-04-bd-reform-politics-history', group: 'Bangladesh Predictions (60 MCQs)', title: 'প্রেডিকশন ০৪: বাংলাদেশ — সংস্কার, জুলাই ২০২৪, ইতিহাস ও কূটনীতি (30 MCQs)', topics: ['সংবিধান সংস্কার', 'জুলাই ২০২৪', 'মুক্তিযুদ্ধ', 'গঙ্গা চুক্তি ২০২৬'], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-pred-05-bd-econ-unesco-projects', group: 'Bangladesh Predictions (60 MCQs)', title: 'প্রেডিকশন ০৫: বাংলাদেশ — অর্থনীতি, ইউনেস্কো ঐতিহ্য, জনশুমারি ও প্রকল্প (30 MCQs)', topics: ['LDC উত্তরণ', 'টাঙ্গাইল শাড়ি ২০২৫', 'জনশুমারি ২০২২', 'মেগা প্রকল্প'], resources: [BCS_BD_GK_PDF] },
+      ],
+    },
+    {
+      id: 'gk-bcs-prev-intl',
+      label: 'Prev BCS International GK (10th–50th)',
+      banglaLabel: 'সালভিত্তিক বিসিএস আন্তর্জাতিক বিষয়াবলি (১০–৫০তম)',
+      description: 'George\'s MP3 আন্তর্জাতিক — 41 BCS exams (760 MCQs), 90 rewritten 2025–26 updated MCQs, real topic weightage & prediction dashboard',
+      chapters: [
+        { id: 'gk-bcs-intl-updated-2026', group: '2025–26 Updated Edition (Must Practice)', title: '২০২৫–২৬ আপডেটকৃত আন্তর্জাতিক প্রশ্নব্যাংক — All 90 Updated MCQs (3 Sets)', topics: ['২০২৫–২৬ আপডেট', 'সদস্যসংখ্যা ও COP'], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-50', group: 'Recent BCS (40th–50th)', title: '৫০তম বিসিএস — 50th BCS (28 MCQs, 2 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-49s', group: 'Recent BCS (40th–50th)', title: '৪৯তম বিসিএস (বিশেষ) — 49th BCS (Special) (20 MCQs, 1 Updated)', topics: ["বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-48s', group: 'Recent BCS (40th–50th)', title: '৪৮তম বিসিএস (বিশেষ) — 48th BCS (Special) (16 MCQs)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-47', group: 'Recent BCS (40th–50th)', title: '৪৭তম বিসিএস — 47th BCS (28 MCQs)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-46', group: 'Recent BCS (40th–50th)', title: '৪৬তম বিসিএস — 46th BCS (23 MCQs, 3 Updated)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-45', group: 'Recent BCS (40th–50th)', title: '৪৫তম বিসিএস — 45th BCS (22 MCQs, 2 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-44', group: 'Recent BCS (40th–50th)', title: '৪৪তম বিসিএস — 44th BCS (18 MCQs, 1 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-43', group: 'Recent BCS (40th–50th)', title: '৪৩তম বিসিএস — 43rd BCS (21 MCQs)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-42', group: 'Recent BCS (40th–50th)', title: '৪২তম বিসিএস — 42nd BCS (18 MCQs, 3 Updated)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-41', group: 'Recent BCS (40th–50th)', title: '৪১তম বিসিএস — 41st BCS (22 MCQs, 2 Updated)', topics: ["জাতিসংঘ ও অঙ্গসংস্থা", "ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-40', group: 'Recent BCS (40th–50th)', title: '৪০তম বিসিএস — 40th BCS (19 MCQs, 3 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-39', group: 'Mid BCS (30th–39th)', title: '৩৯তম বিসিএস — 39th BCS (19 MCQs, 4 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-38', group: 'Mid BCS (30th–39th)', title: '৩৮তম বিসিএস — 38th BCS (17 MCQs, 1 Updated)', topics: ["নোবেল, পুরস্কার, খেলাধুলা ও গ্রন্থ", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-37', group: 'Mid BCS (30th–39th)', title: '৩৭তম বিসিএস — 37th BCS (22 MCQs, 2 Updated)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-36', group: 'Mid BCS (30th–39th)', title: '৩৬তম বিসিএস — 36th BCS (24 MCQs, 3 Updated)', topics: ["জাতিসংঘ ও অঙ্গসংস্থা", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-35', group: 'Mid BCS (30th–39th)', title: '৩৫তম বিসিএস — 35th BCS (20 MCQs, 3 Updated)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-34', group: 'Mid BCS (30th–39th)', title: '৩৪তম বিসিএস — 34th BCS (19 MCQs, 1 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-33', group: 'Mid BCS (30th–39th)', title: '৩৩তম বিসিএস — 33rd BCS (11 MCQs, 1 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "বিজ্ঞান, মহাকাশ ও প্রযুক্তি"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-32', group: 'Mid BCS (30th–39th)', title: '৩২তম বিসিএস — 32nd BCS (11 MCQs)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-31', group: 'Mid BCS (30th–39th)', title: '৩১তম বিসিএস — 31st BCS (10 MCQs, 1 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-30', group: 'Mid BCS (30th–39th)', title: '৩০তম বিসিএস — 30th BCS (14 MCQs, 3 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "বিজ্ঞান, মহাকাশ ও প্রযুক্তি"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-29', group: 'Classic BCS (10th–29th)', title: '২৯তম বিসিএস — 29th BCS (12 MCQs, 2 Updated)', topics: ["জাতিসংঘ ও অঙ্গসংস্থা", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-28', group: 'Classic BCS (10th–29th)', title: '২৮তম বিসিএস — 28th BCS (12 MCQs, 2 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-27', group: 'Classic BCS (10th–29th)', title: '২৭তম বিসিএস — 27th BCS (18 MCQs, 3 Updated)', topics: ["বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-26', group: 'Classic BCS (10th–29th)', title: '২৬তম বিসিএস — 26th BCS (42 MCQs, 2 Updated)', topics: ["জাতিসংঘ ও অঙ্গসংস্থা", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-25', group: 'Classic BCS (10th–29th)', title: '২৫তম বিসিএস — 25th BCS (19 MCQs, 5 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-24', group: 'Classic BCS (10th–29th)', title: '২৪তম বিসিএস — 24th BCS (20 MCQs, 3 Updated)', topics: ["চুক্তি, সনদ, পরিবেশ ও জলবায়ু (COP)", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-24c', group: 'Classic BCS (10th–29th)', title: '২৪তম বিসিএস (বাতিলকৃত) — 24th BCS (Cancelled) (20 MCQs, 2 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "নোবেল, পুরস্কার, খেলাধুলা ও গ্রন্থ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-23', group: 'Classic BCS (10th–29th)', title: '২৩তম বিসিএস — 23rd BCS (20 MCQs, 3 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-22', group: 'Classic BCS (10th–29th)', title: '২২তম বিসিএস — 22nd BCS (17 MCQs, 4 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "নোবেল, পুরস্কার, খেলাধুলা ও গ্রন্থ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-21', group: 'Classic BCS (10th–29th)', title: '২১তম বিসিএস — 21st BCS (17 MCQs, 4 Updated)', topics: ["জাতিসংঘ ও অঙ্গসংস্থা", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-20', group: 'Classic BCS (10th–29th)', title: '২০তম বিসিএস — 20th BCS (18 MCQs, 2 Updated)', topics: ["বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ", "বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-19', group: 'Classic BCS (10th–29th)', title: '১৯তম বিসিএস — 19th BCS (13 MCQs, 3 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "বিশ্ব অর্থনীতি, IMF/WB/WTO ও বাণিজ্য"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-18', group: 'Classic BCS (10th–29th)', title: '১৮তম বিসিএস — 18th BCS (13 MCQs, 2 Updated)', topics: ["বিজ্ঞান, মহাকাশ ও প্রযুক্তি", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-17', group: 'Classic BCS (10th–29th)', title: '১৭তম বিসিএস — 17th BCS (17 MCQs, 1 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-15', group: 'Classic BCS (10th–29th)', title: '১৫তম বিসিএস — 15th BCS (17 MCQs, 2 Updated)', topics: ["আন্তর্জাতিক ও আঞ্চলিক জোট", "বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-14', group: 'Classic BCS (10th–29th)', title: '১৪তম বিসিএস — 14th BCS (20 MCQs, 2 Updated)', topics: ["ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-13', group: 'Classic BCS (10th–29th)', title: '১৩তম বিসিএস — 13th BCS (20 MCQs, 7 Updated)', topics: ["বিশ্ব অর্থনীতি, IMF/WB/WTO ও বাণিজ্য", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-12', group: 'Classic BCS (10th–29th)', title: '১২তম বিসিএস — 12th BCS (11 MCQs, 1 Updated)', topics: ["বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ", "বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-11', group: 'Classic BCS (10th–29th)', title: '১১তম বিসিএস — 11th BCS (16 MCQs, 1 Updated)', topics: ["বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত", "আন্তর্জাতিক ও আঞ্চলিক জোট"], resources: [BCS_INTL_GK_PDF] },
+        { id: 'gk-bcs-intl-10', group: 'Classic BCS (10th–29th)', title: '১০তম বিসিএস — 10th BCS (16 MCQs, 3 Updated)', topics: ["বিশ্ব ইতিহাস, সভ্যতা ও বিশ্বযুদ্ধ", "জাতিসংঘ ও অঙ্গসংস্থা"], resources: [BCS_INTL_GK_PDF] },
+      ],
+    },
     {
       id: 'gk-bcs-prev-bd',
       label: 'Prev BCS Bangladesh GK (10th–50th)',

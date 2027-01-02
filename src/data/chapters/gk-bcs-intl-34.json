@@ -1,0 +1,321 @@
+{
+  "id": "gk-bcs-intl-34",
+  "subject": "gk",
+  "partId": "gk-bcs-prev-intl",
+  "title": "৩৪তম বিসিএস (34th BCS) — আন্তর্জাতিক বিষয়াবলি",
+  "subtitle": "19টি যাচাইকৃত MCQ • 1টি সময়সাপেক্ষ প্রশ্নে ২০২৫–২৬ আপডেট যুক্ত",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "George's MP3 আন্তর্জাতিক — ৩৪তম বিসিএস (internation prev gk.pdf)",
+  "summaryPoints": [
+    "৩৪তম বিসিএস আন্তর্জাতিক বিষয়াবলিতে মোট ১৯টি প্রশ্ন সংকলিত।",
+    "এর মধ্যে ১টি প্রশ্ন সময়সাপেক্ষ/পরিবর্তিত — ব্যাখ্যায় ২০২৫–২৬ আপডেট সংযুক্ত করা হয়েছে।",
+    "শীর্ষ আলোচিত অধ্যায়: বিশ্ব ভূগোল, প্রণালি, রাজধানী ও সীমান্ত, জাতিসংঘ ও অঙ্গসংস্থা, নোবেল, পুরস্কার, খেলাধুলা ও গ্রন্থ।"
+  ],
+  "flashcards": [
+    {
+      "id": "gk-bcs-intl-34-fc-01",
+      "front": "এশিয়ার হিন্দু রাষ্ট্র কোনটি?",
+      "back": "বিসিএস উত্তর: নেপাল | বর্তমান আপডেট (২০২৫–২৬): ২০০৬ সালে ধর্মনিরপেক্ষ ঘোষণা এবং ২০১৫ সালের নতুন সংবিধানেও ধর্মনিরপেক্ষ রাষ্ট্র হিসেবে স্বীকৃত হওয়ায় বর্তমানে এশিয়ায় বা বিশ্বে কোনো আনুষ্ঠানিক হিন্দু রাষ্ট্র নেই।",
+      "mnemonic": "৩৪তম বিসিএস",
+      "tag": "আপডেট সতর্কতা"
+    },
+    {
+      "id": "gk-bcs-intl-34-fc-02",
+      "front": "‘তাহরির স্কয়ার’ কোথায় অবস্থিত?",
+      "back": "বিসিএস উত্তর: কায়রো",
+      "mnemonic": "৩৪তম বিসিএস",
+      "tag": "ভূ-রাজনীতি, যুদ্ধ ও আন্তর্জাতিক সম্পর্ক"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "gk-bcs-intl-34-q01",
+      "question": "‘তাহরির স্কয়ার’ কোথায় অবস্থিত?",
+      "options": [
+        "সিউল",
+        "আম্মান",
+        "কায়রো",
+        "তেহরান"
+      ],
+      "correctIndex": 2,
+      "explanation": "মিসরের রাজধানী কায়রোতে 'তাহরির স্কয়ার' অবস্থিত, যা ২০১১ সালের আরব বসন্ত ও গণঅভ্যুত্থানের কেন্দ্রবিন্দু ছিল।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q02",
+      "question": "কোনটি D-৮ ভুক্ত দেশ নয়?",
+      "options": [
+        "নাইজেরিয়া",
+        "ভারত",
+        "মালয়েশিয়া",
+        "তুরস্ক"
+      ],
+      "correctIndex": 1,
+      "explanation": "D-8 (Developing-8) এর সদস্য দেশগুলো হলো বাংলাদেশ, মিসর, ইন্দোনেশিয়া, ইরান, মালয়েশিয়া, নাইজেরিয়া, পাকিস্তান ও তুরস্ক (এবং ২০২৪ সালের ডিসেম্বরে আজারবাইজান নতুন সদস্য হিসেবে যোগ দিয়েছে)। ভারত এর সদস্য নয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q03",
+      "question": "অ্যামনেস্টি ইন্টারন্যাশনাল এর সদর দপ্তর -",
+      "options": [
+        "লন্ডন",
+        "নিউইয়র্ক",
+        "প্যারিস",
+        "ভিয়েনা"
+      ],
+      "correctIndex": 0,
+      "explanation": "আন্তর্জাতিক মানবাধিকার সংস্থা অ্যামনেস্টি ইন্টারন্যাশনাল (Amnesty International)-এর সদর দপ্তর যুক্তরাজ্যের লন্ডনে অবস্থিত। এটি ১৯৬১ সালে প্রতিষ্ঠিত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q04",
+      "question": "“আরব বসন্ত” বলতে কি বোঝায়?",
+      "options": [
+        "আরবের বিভিন্ন দেশে গণজাগরণ",
+        "আরব অঞ্চলে বসন্তকাল",
+        "আরব রাজতন্ত্র",
+        "আরবীয় মহিলাদের ক্ষমতায়ন"
+      ],
+      "correctIndex": 0,
+      "explanation": "২০১০ সালের ডিসেম্বরে তিউনিসিয়া থেকে শুরু হয়ে মিসর, লিবিয়া, সিরিয়া, ইয়েমেনসহ আরব বিশ্বের বিভিন্ন দেশে স্বৈরশাসনের বিরুদ্ধে যে গণজাগরণ ও বিক্ষোভ ছড়িয়ে পড়ে, তাকে 'আরব বসন্ত' (Arab Spring) বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q05",
+      "question": "আয়তনে পৃথিবীর সবচেয়ে ছোট দেশ-",
+      "options": [
+        "ফিজি",
+        "ভ্যাটিকান",
+        "কুয়েত",
+        "মালদ্বীপ"
+      ],
+      "correctIndex": 1,
+      "explanation": "আয়তন ও জনসংখ্যা উভয় দিক থেকে পৃথিবীর ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি (আয়তন প্রায় ০.৪৯ বর্গকিলোমিটার)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q06",
+      "question": "এশিয়ার হিন্দু রাষ্ট্র কোনটি?",
+      "options": [
+        "নেপাল",
+        "ভারত",
+        "ভুটান",
+        "মালদ্বীপ"
+      ],
+      "correctIndex": 0,
+      "explanation": "বইয়ের উত্তরপত্রে '-' দেওয়া হয়েছে এবং ব্যাখ্যায় উল্লেখ আছে যে ২০০৬ সালে আইন পাসের মাধ্যমে নেপালকে ধর্মনিরপেক্ষ রাষ্ট্র হিসেবে ঘোষণা করা হয় (পূর্বে নেপাল এশিয়ার একমাত্র হিন্দু রাষ্ট্র ছিল)।\n\n[বর্তমান আপডেট (২০২৫–২৬)]: ২০০৬ সালে ধর্মনিরপেক্ষ ঘোষণা এবং ২০১৫ সালের নতুন সংবিধানেও ধর্মনিরপেক্ষ রাষ্ট্র হিসেবে স্বীকৃত হওয়ায় বর্তমানে এশিয়ায় বা বিশ্বে কোনো আনুষ্ঠানিক হিন্দু রাষ্ট্র নেই।",
+      "examTaker": "BPSC",
+      "difficulty": "High",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q07",
+      "question": "‘লয়াজিরগা’ কোন দেশের আইনসভা?",
+      "options": [
+        "ফিজি",
+        "সিরিয়া",
+        "লেবানন",
+        "আফগানিস্তান"
+      ],
+      "correctIndex": 3,
+      "explanation": "লয়া জিরগা (Loya Jirga) হলো আফগানিস্তানের ঐতিহ্যবাহী মহাপরিষদ বা জাতীয় আইনসভা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q08",
+      "question": "কোপেনহেগেন কোন দেশের রাজধানী?",
+      "options": [
+        "ডেনমার্ক",
+        "বেলজিয়াম",
+        "ভিয়েতনাম",
+        "আর্মেনিয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": "কোপেনহেগেন (Copenhagen) ইউরোপের দেশ ডেনমার্কের রাজধানী ও বৃহত্তম শহর।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q09",
+      "question": "শ্যামদেশ কোন দেশের পুরাতন নাম?",
+      "options": [
+        "মিসর",
+        "ইরাক",
+        "ভিয়েতনাম",
+        "থাইল্যান্ড"
+      ],
+      "correctIndex": 3,
+      "explanation": "দক্ষিণ-পূর্ব এশিয়ার দেশ থাইল্যান্ডের পূর্ব নাম ছিল শ্যামদেশ (Siam)। ১৯৩৯ সালে এর নাম পরিবর্তন করে থাইল্যান্ড রাখা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q10",
+      "question": "Who is known as the 'Lady of the lamp'?",
+      "options": [
+        "Sorojini Naidu",
+        "Florence Nightingale",
+        "Hellen Keller",
+        "Madame Teresa"
+      ],
+      "correctIndex": 1,
+      "explanation": "আধুনিক নার্সিংয়ের অগ্রদূত ফ্লোরেন্স নাইটিঙ্গেল (Florence Nightingale)-কে ক্রিমিয়ার যুদ্ধে আহত সৈনিকদের রাতে লণ্ঠন হাতে সেবা করার জন্য 'Lady with the Lamp' বা 'Lady of the lamp' বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q11",
+      "question": "'World No-Tobacco day' is observed on-",
+      "options": [
+        "May 25",
+        "May 28",
+        "May 30",
+        "May 31"
+      ],
+      "correctIndex": 3,
+      "explanation": "বিশ্ব স্বাস্থ্য সংস্থা (WHO)-এর উদ্যোগে প্রতি বছর ৩১ মে বিশ্ব তামাকমুক্ত দিবস (World No Tobacco Day) পালিত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q12",
+      "question": "Euro is the currency of -",
+      "options": [
+        "Asia",
+        "Europe",
+        "America",
+        "Africa"
+      ],
+      "correctIndex": 1,
+      "explanation": "ইউরো (Euro) ইউরোপ মহাদেশের ইউরোপীয় ইউনিয়নের অন্তর্ভুক্ত ইউরোজোনের দেশগুলোর অভিন্ন মুদ্রা।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q13",
+      "question": "For which of the following disciplines Nobel Prize is awarded?",
+      "options": [
+        "Physics and Chemistry",
+        "Physiology or Medicine",
+        "Literature, Peace and Economics",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "পদার্থবিজ্ঞান, রসায়ন, চিকিৎসাবিজ্ঞান, সাহিত্য, শান্তি এবং অর্থনীতি—এই ৬টি বিষয়েই নোবেল পুরস্কার প্রদান করা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q14",
+      "question": "Lunar eclipse occurs on-",
+      "options": [
+        "A new moon day",
+        "A full moon day",
+        "A half moon day",
+        "A moonless day"
+      ],
+      "correctIndex": 1,
+      "explanation": "চন্দ্রগ্রহণ (Lunar eclipse) পূর্ণিমার দিনে (A full moon day) ঘটে, যখন পৃথিবী সূর্য ও চাঁদের মাঝখানে চলে আসে।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q15",
+      "question": "In cricket game the length of pitch between the two wickets is-",
+      "options": [
+        "24 yards",
+        "23 yards",
+        "22 yards",
+        "21 yards"
+      ],
+      "correctIndex": 2,
+      "explanation": "ক্রিকেট খেলায় দুই উইকেটের মধ্যবর্তী পিচের দৈর্ঘ্য ২২ গজ (22 yards বা ২০.১২ মিটার)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q16",
+      "question": "IMF (International Monetary Fund) is the result of-",
+      "options": [
+        "Hawana Conference",
+        "Geneva Conference",
+        "Rome Conference",
+        "Brettonwood Conference"
+      ],
+      "correctIndex": 3,
+      "explanation": "১৯৪৪ সালের জুলাইয়ে অনুষ্ঠিত ব্রেটন উডস সম্মেলনের (Bretton Woods Conference) সিদ্ধান্ত অনুযায়ী আন্তর্জাতিক মুদ্রা তহবিল (IMF) এবং বিশ্বব্যাংক (IBRD) গঠিত হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q17",
+      "question": "The International Court of Justice is located in-",
+      "options": [
+        "New York",
+        "London",
+        "Geneva",
+        "Hague"
+      ],
+      "correctIndex": 3,
+      "explanation": "আন্তর্জাতিক বিচার আদালত (International Court of Justice - ICJ) জাতিসংঘের প্রধান বিচারিক অঙ্গ, যা নেদারল্যান্ডসের হেগ (The Hague) শহরের পিস প্যালেসে অবস্থিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q18",
+      "question": "Badminton is the national sport of -",
+      "options": [
+        "Malaysia",
+        "Scotland",
+        "China",
+        "Nepal"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্রদত্ত অপশনগুলোতে প্রকৃত সঠিক উত্তর নেই; ব্যাডমিন্টন মূলত ইন্দোনেশিয়ার জাতীয় খেলা। (বিকল্পগুলোর মধ্যে মালয়েশিয়ায় ব্যাডমিন্টন অত্যন্ত জনপ্রিয় ও প্রচলিত উত্তর হিসেবে বিবেচিত হয়; চীনের জাতীয় খেলা টেবিল টেনিস এবং নেপালের ভলিবল)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    },
+    {
+      "id": "gk-bcs-intl-34-q19",
+      "question": "Which one of the following ecosystems covers the largest area of the earth's surface?",
+      "options": [
+        "Desert Ecosystem",
+        "Mountain Ecosystem",
+        "Fresh water Ecosystem",
+        "Marine Ecosystem"
+      ],
+      "correctIndex": 3,
+      "explanation": "পৃথিবীপৃষ্ঠের প্রায় ৭১% জলভাগ হওয়ায় সামুদ্রিক বাস্তুতন্ত্র (Marine Ecosystem) পৃথিবীর বৃহত্তম বাস্তুতন্ত্র।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "34th BCS"
+    }
+  ]
+}
