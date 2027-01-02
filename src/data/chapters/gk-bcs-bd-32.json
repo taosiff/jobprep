@@ -1,0 +1,201 @@
+{
+  "id": "gk-bcs-bd-32",
+  "subject": "gk",
+  "partId": "gk-bcs-prev-bd",
+  "title": "৩২তম বিসিএস (32nd BCS) — বাংলাদেশ বিষয়াবলি",
+  "subtitle": "11টি যাচাইকৃত MCQ • 0টি সময়সাপেক্ষ প্রশ্নে ২০২৫–২৬ আপডেট যুক্ত",
+  "examTakers": [
+    "BPSC"
+  ],
+  "createdAt": "2027-01-02",
+  "sourceNote": "George's MP3 বাংলাদেশ — ৩২তম বিসিএস প্রিলিমিনারি (gk int prev bcs.pdf)",
+  "summaryPoints": [
+    "৩২তম বিসিএস প্রিলিমিনারিতে মোট ১১টি বাংলাদেশ বিষয়াবলির প্রশ্ন সংকলিত।",
+    "এর মধ্যে ০টি প্রশ্ন সময়সাপেক্ষ/পুরোনো তথ্যনির্ভর — ব্যাখ্যায় ২০২৫–২৬ সালের আপডেট সংযুক্ত করা হয়েছে।",
+    "শীর্ষ আলোচিত অধ্যায়: কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ, সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো, ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত।"
+  ],
+  "flashcards": [
+    {
+      "id": "gk-bcs-bd-32-fc-01",
+      "front": "কোন জেলায় চা বাগান বেশি?",
+      "back": "বিসিএস উত্তর: মৌলভীবাজার",
+      "mnemonic": "৩২তম বিসিএস",
+      "tag": "কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ"
+    },
+    {
+      "id": "gk-bcs-bd-32-fc-02",
+      "front": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য - প্রস্থের অনুপাত কত?",
+      "back": "বিসিএস উত্তর: ১০ : ৬",
+      "mnemonic": "৩২তম বিসিএস",
+      "tag": "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"
+    }
+  ],
+  "written": [],
+  "mcqs": [
+    {
+      "id": "gk-bcs-bd-32-q01",
+      "question": "কোন জেলায় চা বাগান বেশি?",
+      "options": [
+        "সিলেট",
+        "হবিগঞ্জ",
+        "মৌলভীবাজার",
+        "বান্দরবান"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশের মোট চা বাগানের সিংহভাগই মৌলভীবাজার জেলায় অবস্থিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q02",
+      "question": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য - প্রস্থের অনুপাত কত?",
+      "options": [
+        "৮ : ৫",
+        "১০ : ৬",
+        "১১ : ৮",
+        "১১ : ৭"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য ও প্রস্থের অনুপাত ১০ : ৬ (বা ৫ : ৩)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q03",
+      "question": "‘আলোকিত মানুষ চাই’ কোন প্রতিষ্ঠানের শ্লোগান?",
+      "options": [
+        "জাতীয় গ্রন্থ কেন্দ্র",
+        "বিশ্ব সাহিত্য কেন্দ্র",
+        "সুশাসনের জন্য নাগরিক",
+        "পাবলিক লাইব্রেরী"
+      ],
+      "correctIndex": 1,
+      "explanation": "অধ্যাপক আবদুল্লাহ আবু সায়ীদ প্রতিষ্ঠিত ‘বিশ্বসাহিত্য কেন্দ্র’-এর স্লোগান হলো ‘আলোকিত মানুষ চাই’।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q04",
+      "question": "‘সোনালিকা’ ও ‘আকবর’ বাংলাদেশের কৃষিক্ষেত্রে কিসের নাম?",
+      "options": [
+        "উন্নত কৃষি যন্ত্রপাতির নাম",
+        "উন্নত জাতের ধানের নাম",
+        "দুটি কৃষি বিষয়ক বেসরকারি সংস্থার নাম",
+        "উন্নত জাতের গমের নাম"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘সোনালিকা’ ও ‘আকবর’ বাংলাদেশে চাষকৃত উন্নত জাতের গমের নাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q05",
+      "question": "বাংলাদেশের কৃষিতে ‘দোয়েল’-",
+      "options": [
+        "জাতীয় পাখির নাম",
+        "কৃষি সংস্থার নাম",
+        "উন্নত জাতের গমের নাম",
+        "কৃষি যন্ত্রের নাম"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশের কৃষিক্ষেত্রে ‘দোয়েল’ হলো একটি উন্নত জাতের গমের নাম।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q06",
+      "question": "বাংলাদেশের কোন জেলাটি বাংলাদেশ-ভারত সীমান্তের মধ্যে নয়?",
+      "options": [
+        "পঞ্চগড়",
+        "সাতক্ষীরা",
+        "হবিগঞ্জ",
+        "কক্সবাজার"
+      ],
+      "correctIndex": 3,
+      "explanation": "কক্সবাজার জেলার সীমান্ত মিয়ানমারের সাথে সংযুক্ত, ভারতের সাথে নয়; অপর তিনটি জেলা ভারতীয় সীমান্তবর্তী।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q07",
+      "question": "বাংলাদেশের (White Gold) কোনটি?",
+      "options": [
+        "ইলিশ",
+        "পাট",
+        "রূপা",
+        "চিংড়ি"
+      ],
+      "correctIndex": 3,
+      "explanation": "বৈদেশিক মুদ্রা অর্জনে গুরুত্বপূর্ণ অবদানের জন্য চিংড়িকে বাংলাদেশের ‘হোয়াইট গোল্ড’ বা সাদা সোনা বলা হয়।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q08",
+      "question": "তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?",
+      "options": [
+        "করিমগঞ্জ",
+        "খোয়াই",
+        "পেট্রাপোল",
+        "ডাউকি"
+      ],
+      "correctIndex": 3,
+      "explanation": "সিলেটের তামাবিল সীমান্তের অপর পাশে ভারতের মেঘালয় রাজ্যের ডাউকি শহর অবস্থিত।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q09",
+      "question": "বাংলাদেশ রেলওয়ের সর্ববৃহৎ কারখানা কোথায়?",
+      "options": [
+        "চট্টগ্রাম",
+        "পাকশি",
+        "সৈয়দপুর",
+        "আখাউড়া"
+      ],
+      "correctIndex": 2,
+      "explanation": "নীলফামারী জেলার সৈয়দপুরে অবস্থিত রেলওয়ে কারখানা বাংলাদেশের বৃহত্তম রেলওয়ে কারখানা (১৮৭০ সালে প্রতিষ্ঠিত)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q10",
+      "question": "BTRC-এর ইংরেজি পূর্ণরূপ কোনটি?",
+      "options": [
+        "Bangladesh Telephone Regulatory Commission",
+        "Bangladesh Telecommunication Regulatory Commission",
+        "Bangladesh Telecom Regulatory Commission",
+        "Bangladesh Telephone and Telegraph Regulatory Commission"
+      ],
+      "correctIndex": 1,
+      "explanation": "BTRC-এর পূর্ণরূপ Bangladesh Telecommunication Regulatory Commission (বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন)।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    },
+    {
+      "id": "gk-bcs-bd-32-q11",
+      "question": "প্রথম বাংলাদেশি এভারেস্ট বিজয়ী মুসা ইব্রাহীম কোন সালে মাউন্ট এভারেস্ট শৃঙ্গে আরোহণ করেন?",
+      "options": [
+        "২০০৮",
+        "২০১১",
+        "২০০৯",
+        "২০১০"
+      ],
+      "correctIndex": 3,
+      "explanation": "প্রথম বাংলাদেশি হিসেবে মুসা ইব্রাহীম ২০১০ সালের ২৩ মে মাউন্ট এভারেস্টের চূড়ায় আরোহণ করেন।",
+      "examTaker": "BPSC",
+      "difficulty": "Standard",
+      "yearTag": "32nd BCS"
+    }
+  ]
+}

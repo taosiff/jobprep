@@ -36,6 +36,7 @@ const WS_BOOK = 'resource/iba based/ENGLISH/Word_Smart_1_COMPLETE_16_Parts_Maste
 const CSE_MASTER_PDF = 'resource/CSE prev questions/BD_9th_Grade_CSE_Exam_Analysis_and_Question_Bank.pdf';
 const BCS_MATH_PDF = 'resource/iba based/১০-৫০তম BCS প্রিলিমিনারি গাণিতিক সমস্যা সমাধান.pdf';
 const IBA_MATH_PDF = 'resource/iba based/IBA Recent Math Q Bank by SRS.pdf';
+const BCS_BD_GK_PDF = 'resource/gk int prev bcs.pdf';
 
 export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
   english: [
@@ -939,6 +940,56 @@ export const SYLLABUS: Record<SubjectId, SubjectPart[]> = {
     },
   ],
   gk: [
+    {
+      id: 'gk-bcs-prev-bd',
+      label: 'Prev BCS Bangladesh GK (10th–50th)',
+      banglaLabel: 'সালভিত্তিক বিসিএস বাংলাদেশ বিষয়াবলি (১০–৫০তম) ও সাজেশন',
+      description: 'George\'s MP3 বাংলাদেশ — 42 BCS exams (981 MCQs), 146 outdated→2025–26 updated Qs, real topic weightage & Next-BCS Prediction Dashboard',
+      chapters: [
+        { id: 'gk-bcs-bd-50', group: 'Recent BCS (40th–50th)', title: '৫০তম বিসিএস — 50th BCS (26 MCQs, 1 Updated)', topics: ["অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-49s', group: 'Recent BCS (40th–50th)', title: '৪৯তম বিসিএস (বিশেষ) — 49th BCS (Special) (19 MCQs, 1 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-48s', group: 'Recent BCS (40th–50th)', title: '৪৮তম বিসিএস (বিশেষ) — 48th BCS (Special) (22 MCQs, 3 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-47', group: 'Recent BCS (40th–50th)', title: '৪৭তম বিসিএস — 47th BCS (33 MCQs, 4 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-46', group: 'Recent BCS (40th–50th)', title: '৪৬তম বিসিএস — 46th BCS (34 MCQs, 5 Updated)', topics: ["অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-45', group: 'Recent BCS (40th–50th)', title: '৪৫তম বিসিএস — 45th BCS (37 MCQs, 4 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-44', group: 'Recent BCS (40th–50th)', title: '৪৪তম বিসিএস — 44th BCS (37 MCQs, 4 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-43', group: 'Recent BCS (40th–50th)', title: '৪৩তম বিসিএস — 43rd BCS (38 MCQs, 1 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-42s', group: 'Recent BCS (40th–50th)', title: '৪২তম বিসিএস (বিশেষ) — 42nd BCS (Special) (25 MCQs, 1 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-41', group: 'Recent BCS (40th–50th)', title: '৪১তম বিসিএস — 41st BCS (39 MCQs, 2 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-40', group: 'Recent BCS (40th–50th)', title: '৪০তম বিসিএস — 40th BCS (36 MCQs, 8 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-39s', group: 'Mid BCS (30th–39th)', title: '৩৯তম বিসিএস (বিশেষ) — 39th BCS (Special) (16 MCQs, 4 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-38', group: 'Mid BCS (30th–39th)', title: '৩৮তম বিসিএস — 38th BCS (34 MCQs, 4 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-37', group: 'Mid BCS (30th–39th)', title: '৩৭তম বিসিএস — 37th BCS (33 MCQs, 5 Updated)', topics: ["অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-36', group: 'Mid BCS (30th–39th)', title: '৩৬তম বিসিএস — 36th BCS (35 MCQs, 4 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-35', group: 'Mid BCS (30th–39th)', title: '৩৫তম বিসিএস — 35th BCS (34 MCQs, 6 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-34', group: 'Mid BCS (30th–39th)', title: '৩৪তম বিসিএস — 34th BCS (13 MCQs, 1 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-33', group: 'Mid BCS (30th–39th)', title: '৩৩তম বিসিএস — 33rd BCS (15 MCQs, 3 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-32', group: 'Mid BCS (30th–39th)', title: '৩২তম বিসিএস — 32nd BCS (11 MCQs)', topics: ["কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-31', group: 'Mid BCS (30th–39th)', title: '৩১তম বিসিএস — 31st BCS (10 MCQs, 4 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "জনশুমারি, জেলা, প্রশাসন ও স্থানীয় সরকার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-30', group: 'Mid BCS (30th–39th)', title: '৩০তম বিসিএস — 30th BCS (11 MCQs, 1 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-29', group: 'Classic BCS (10th–29th)', title: '২৯তম বিসিএস — 29th BCS (14 MCQs, 2 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-28', group: 'Classic BCS (10th–29th)', title: '২৮তম বিসিএস — 28th BCS (12 MCQs, 2 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "জনশুমারি, জেলা, প্রশাসন ও স্থানীয় সরকার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-27', group: 'Classic BCS (10th–29th)', title: '২৭তম বিসিএস — 27th BCS (25 MCQs, 7 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "পররাষ্ট্রনীতি, স্বীকৃতি, চুক্তি ও আন্তর্জাতিক"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-26', group: 'Classic BCS (10th–29th)', title: '২৬তম বিসিএস — 26th BCS (44 MCQs, 6 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-25', group: 'Classic BCS (10th–29th)', title: '২৫তম বিসিএস — 25th BCS (21 MCQs, 4 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-24', group: 'Classic BCS (10th–29th)', title: '২৪তম বিসিএস — 24th BCS (21 MCQs, 9 Updated)', topics: ["অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-24c', group: 'Classic BCS (10th–29th)', title: '২৪তম বিসিএস (বাতিলকৃত) — 24th BCS (Cancelled) (22 MCQs)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-23', group: 'Classic BCS (10th–29th)', title: '২৩তম বিসিএস — 23rd BCS (4 MCQs, 2 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "অর্থনীতি, বাজেট, বাণিজ্য ও ব্যাংক"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-22', group: 'Classic BCS (10th–29th)', title: '২২তম বিসিএস — 22nd BCS (24 MCQs, 4 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-21', group: 'Classic BCS (10th–29th)', title: '২১তম বিসিএস — 21st BCS (20 MCQs, 6 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-20', group: 'Classic BCS (10th–29th)', title: '২০তম বিসিএস — 20th BCS (20 MCQs, 3 Updated)', topics: ["সংবিধান, সংসদ, নির্বাচন ও সংস্কার", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-19', group: 'Classic BCS (10th–29th)', title: '১৯তম বিসিএস — 19th BCS (24 MCQs, 7 Updated)', topics: ["কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-18', group: 'Classic BCS (10th–29th)', title: '১৮তম বিসিএস — 18th BCS (14 MCQs, 5 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংবিধান, সংসদ, নির্বাচন ও সংস্কার"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-17', group: 'Classic BCS (10th–29th)', title: '১৭তম বিসিএস — 17th BCS (19 MCQs)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-16', group: 'Classic BCS (10th–29th)', title: '১৬তম বিসিএস — 16th BCS (23 MCQs, 6 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-15', group: 'Classic BCS (10th–29th)', title: '১৫তম বিসিএস — 15th BCS (19 MCQs, 6 Updated)', topics: ["ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-14', group: 'Classic BCS (10th–29th)', title: '১৪তম বিসিএস — 14th BCS (21 MCQs, 2 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-13', group: 'Classic BCS (10th–29th)', title: '১৩তম বিসিএস — 13th BCS (21 MCQs, 4 Updated)', topics: ["মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-12', group: 'Classic BCS (10th–29th)', title: '১২তম বিসিএস — 12th BCS (17 MCQs, 3 Updated)', topics: ["কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ", "সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-11', group: 'Classic BCS (10th–29th)', title: '১১তম বিসিএস — 11th BCS (18 MCQs, 1 Updated)', topics: ["কৃষি, সম্পদ, গ্যাস ও বিদ্যুৎ", "ভূগোল, নদ-নদী, জলবায়ু ও সীমান্ত"], resources: [BCS_BD_GK_PDF] },
+        { id: 'gk-bcs-bd-10', group: 'Classic BCS (10th–29th)', title: '১০তম বিসিএস — 10th BCS (20 MCQs, 1 Updated)', topics: ["সংস্কৃতি, ঐতিহ্য, নৃ-গোষ্ঠী ও ইউনেস্কো", "মুক্তিযুদ্ধ, ভাষা আন্দোলন ও ইতিহাস"], resources: [BCS_BD_GK_PDF] },
+      ],
+    },
     {
       id: 'mp3-international',
       label: 'MP3 International',

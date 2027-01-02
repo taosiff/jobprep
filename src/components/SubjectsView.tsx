@@ -32,6 +32,7 @@ import {
   formatIsoDateLocal,
 } from '../utils/revisionEngine';
 import { classifyProgress } from './TrackerView';
+import { BcsBdAnalysisPanel } from './BcsBdAnalysisPanel';
 import { CseAnalysisPanel } from './CseAnalysisPanel';
 import { MathAnalysisPanel } from './MathAnalysisPanel';
 
@@ -1175,6 +1176,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
           onOpenChapterReader={onOpenChapterReader}
         />
       )}
+
+      {/* Interactive BCS Bangladesh Affairs Analysis, Outdated Watchlist & Next-BCS Predictions */}
+      {activePart.id === 'gk-bcs-prev-bd' && <BcsBdAnalysisPanel />}
 
       {/* Grouped Chapter List */}
       {(activePart.id === 'petrobangla-prev' || activePart.id === 'buet-nondept-prev') &&
